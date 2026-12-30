@@ -10,12 +10,14 @@
 |---|---|
 | `data/_companies.json` | 公司清單：市值、產業、島形、顏色。網站與算圖程式都讀這個檔 |
 | `data/{slug}.json` | 每家公司一個檔，頁面上的文字與數字都從這裡來 |
+| `data/{slug}.ext.json` | 擴充資料：據點座標、關鍵技術與示意圖、員工福利、競爭對手、股東、資本配置、併購、環境足跡、常見問題、冷知識。沒有這個檔也能跑，頁面會少那些區塊 |
 | `data/_marketcap.json` | 市值查核紀錄 |
-| `src/meta.mjs` | 插圖圖說、拆解圖編號、產業圖解 |
+| `src/meta.mjs` | 插圖圖說、拆解圖與技術剖析圖的編號說明、產業圖解 |
+| `src/world.json` | 世界地圖底圖（Natural Earth 110m，Equal Earth 投影） |
 | `src/site.css`、`src/site.js` | 樣式與互動 |
 | `build.mjs` | 靜態網站產生器，沒有相依套件 |
-| `scripts/check.mjs` | 檢查公司資料檔的格式 |
-| `art/*.py` | 插畫的 Blender 程式 |
+| `scripts/check.mjs`、`scripts/check-ext.mjs` | 檢查公司資料檔與擴充檔的格式 |
+| `art/*.py` | 插畫的 Blender 程式：`islands.py` 島、`scenes.py` 起點與拆解與員工、`tech.py` 技術剖析、`icons.py` 示意圖小圖示 |
 | `assets/img/` | 算好的插畫（WebP）與標籤座標（JSON） |
 
 推到 `main`，GitHub Actions 會自動重建並發布。本機預覽：
@@ -28,11 +30,11 @@ node build.mjs && npx http-server dist
 
 首頁島群、排名、產業篩選、比較、供應商矩陣都會自動更新，不用改版面，也不限產業。
 
-1. `data/_companies.json` 加一筆：`label`（畫在島上的英文名）、`cap`（兆美元）、`industry`、顏色與 `seed`（任意整數，決定島的外形）。`shape` 可用 `round`、`hex`、`chip`、`window`、`twin`、`bubble`、`taiwan`，或 `null` 為自然島形。
-2. 新增 `data/{slug}.json`。照著現有檔案寫，再檢查：
+1. `data/_companies.json` 加一筆：`label`（畫在島上的英文名）、`cap`（兆美元）、`industry`、顏色與 `seed`（任意整數，決定島的外形）。`shape` 可用 `round`、`hex`、`chip`、`window`、`twin`、`bubble`、`battery`、`drop`、`coin`、`pill`、`store`、`taiwan`，或 `null` 為自然島形。
+2. 新增 `data/{slug}.json`（必要）與 `data/{slug}.ext.json`（擴充，建議）。照著現有檔案寫，再檢查：
 
 ```bash
-node scripts/check.mjs {slug}
+node scripts/check.mjs {slug} && node scripts/check-ext.mjs {slug}
 ```
 
 3. 算島。沒寫專屬地標也能跑，會先用通用的大樓，名稱寫在大看板上；要專屬造型就在 `art/islands.py` 加一個同名函式（主角，用 `name_on()` 把名稱寫在造型上）與 `ex_{slug}`（配角）。
@@ -41,9 +43,11 @@ node scripts/check.mjs {slug}
 python art/islands.py {slug} && python art/scenes.py crowd-{slug}
 ```
 
-4. 可省略：`src/meta.mjs` 的 `MARKS`、`ORIGIN`、`BUILD` 圖說，以及 `art/scenes.py` 的 `origin_{slug}`、`build_{slug}`。沒有的圖網站會自動略過。
+4. 可省略：`src/meta.mjs` 的 `MARKS`、`ORIGIN`、`BUILD`、`TECHPARTS` 圖說，以及 `art/scenes.py` 的 `origin_{slug}`、`build_{slug}` 與 `art/tech.py` 的同名函式。沒有的圖網站會自動略過。
 
 供應鏈不一定要用科技業的分類。`supply.upstream[].tier` 可以寫任何名稱（例如「探勘」「煉製」「資金來源」），段落標題也能用 `supply.labels` 改寫：`title`、`upstream`、`downstream`、`customers`、`local`。
+
+技術示意圖不用畫圖：在擴充檔的 `tech[].diagram` 選一種類型（`flow`、`hub`、`layers`、`compare`、`bars`），指定小圖示名稱即可，可用的名稱列在 `scripts/check-ext.mjs`。
 
 ## 島的階梯
 

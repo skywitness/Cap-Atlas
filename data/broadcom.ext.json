@@ -1,0 +1,942 @@
+{
+ "slug": "broadcom",
+ "sites": {
+  "intro": "總部在加州帕羅奧圖，辦公室遍布美國、亞洲與歐洲，北美員工占 48%。邏輯晶片多由台積電代工，自家工廠只做射頻濾波器與雷射等特殊元件，分布在科羅拉多、賓州與新加坡，成品倉庫設在馬來西亞。",
+  "items": [
+   {
+    "name": "總部",
+    "city": "帕羅奧圖",
+    "country": "美國",
+    "lat": 37.4025,
+    "lng": -122.1445,
+    "kind": "總部",
+    "body": "原 VMware 園區，約 56.1 萬平方英尺（5.2 萬平方公尺），用電百分之百碳中和。土地向史丹佛大學租用。",
+    "src": [
+     "x1",
+     "x2"
+    ]
+   },
+   {
+    "name": "爾灣研發園區",
+    "city": "爾灣",
+    "country": "美國",
+    "lat": 33.6656,
+    "lng": -117.7566,
+    "kind": "研發",
+    "body": "原 Broadcom Corp. 的大本營。2017 年賣掉再租回，2026 年 9 月花 3.25 億美元買回其中兩棟大樓。",
+    "src": [
+     "x4"
+    ]
+   },
+   {
+    "name": "柯林斯堡廠",
+    "city": "柯林斯堡",
+    "country": "美國",
+    "lat": 40.523,
+    "lng": -105.018,
+    "kind": "生產",
+    "body": "公司最大的自有工廠，生產手機用的 FBAR 濾波器。蘋果 2023 年說，它的訂單支撐廠內 1,100 多個工作。",
+    "src": [
+     "x2",
+     "x5"
+    ]
+   },
+   {
+    "name": "布萊尼斯維爾廠",
+    "city": "布萊尼斯維爾",
+    "country": "美國",
+    "lat": 40.556,
+    "lng": -75.62,
+    "kind": "生產",
+    "body": "光學系統部門在賓州的製造據點。主管 2026 年 9 月說，美國與新加坡的雷射工廠產能正年增到三倍以上。",
+    "src": [
+     "x2",
+     "x7"
+    ]
+   },
+   {
+    "name": "夏洛特廠",
+    "city": "夏洛特",
+    "country": "美國",
+    "lat": 35.227,
+    "lng": -80.843,
+    "kind": "生產",
+    "body": "北卡羅來納州的製造據點。2025 年改裝封閉式循環水設備，一年省下約 3,400 立方公尺的水。",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "name": "拉斯維加斯資料中心",
+    "city": "拉斯維加斯",
+    "country": "美國",
+    "lat": 36.07,
+    "lng": -115.2,
+    "kind": "資料中心",
+    "body": "公司的主要機房，向 Switch 租用，全部使用再生能源。VMware 原本在美國的機房多數搬到這裡。",
+    "src": [
+     "x1",
+     "x2"
+    ]
+   },
+   {
+    "name": "新加坡晶圓廠",
+    "city": "新加坡",
+    "country": "新加坡",
+    "lat": 1.43,
+    "lng": 103.84,
+    "kind": "生產",
+    "body": "與美國廠分擔砷化鎵、磷化銦等化合物半導體製造，用來做雷射與射頻元件。",
+    "src": [
+     "x1",
+     "x7"
+    ]
+   },
+   {
+    "name": "新加坡載板廠（與凸版合資）",
+    "city": "新加坡裕廊",
+    "country": "新加坡",
+    "lat": 1.333,
+    "lng": 103.742,
+    "kind": "生產",
+    "body": "2026 年 9 月啟用，約 9.5 萬平方公尺，做 AI 晶片用的高階載板（承載晶片的多層電路板），用來緩解缺料。",
+    "src": [
+     "x6",
+     "x7"
+    ]
+   },
+   {
+    "name": "馬來西亞倉儲中心",
+    "city": "檳城",
+    "country": "馬來西亞",
+    "lat": 5.3,
+    "lng": 100.4,
+    "kind": "物流",
+    "body": "全球主要倉庫，兩處合計 47.1 萬平方英尺（4.4 萬平方公尺），多數成品先存放在這裡再出貨。",
+    "src": [
+     "x1",
+     "x3"
+    ]
+   },
+   {
+    "name": "邦加羅爾辦公室",
+    "city": "邦加羅爾",
+    "country": "印度",
+    "lat": 12.97,
+    "lng": 77.59,
+    "kind": "辦公室",
+    "body": "當地兩處辦公室之一在 2023 年取得 LEED 白金級綠建築認證，這是最高等級。",
+    "src": [
+     "x2",
+     "x3"
+    ]
+   },
+   {
+    "name": "普納辦公室",
+    "city": "普納",
+    "country": "印度",
+    "lat": 18.55,
+    "lng": 73.9,
+    "kind": "辦公室",
+    "body": "當地有兩處辦公室，都取得 LEED 白金級認證，裝有省水設備與進階電表。",
+    "src": [
+     "x2",
+     "x3"
+    ]
+   },
+   {
+    "name": "索菲亞辦公室",
+    "city": "索菲亞",
+    "country": "保加利亞",
+    "lat": 42.698,
+    "lng": 23.322,
+    "kind": "辦公室",
+    "body": "歐洲據點之一，用電全部來自太陽能與水力，並取得 WELL 白金級健康建築認證。",
+    "src": [
+     "x2",
+     "x3"
+    ]
+   },
+   {
+    "name": "慕尼黑辦公室",
+    "city": "慕尼黑",
+    "country": "德國",
+    "lat": 48.137,
+    "lng": 11.575,
+    "kind": "辦公室",
+    "body": "2008 年以 2,150 萬歐元買下英飛凌設在這裡的手機濾波器事業，補強射頻產品線。",
+    "src": [
+     "x8",
+     "x3"
+    ]
+   },
+   {
+    "name": "新竹與台北辦公室",
+    "city": "新竹",
+    "country": "台灣",
+    "lat": 24.8,
+    "lng": 120.99,
+    "kind": "辦公室",
+    "body": "公司通訊錄列有新竹、台北兩處。台灣在 FY2026 是最大交貨地，出貨金額 258 億美元。",
+    "src": [
+     "x3",
+     "x9"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "共同封裝光學（CPO）",
+   "tag": "光通訊",
+   "lead": "把負責發光傳訊的零件搬到交換器晶片旁邊，訊號少走一段銅線，機房就能省電。",
+   "body": "資料中心用光纖連接伺服器，但晶片只懂電訊號，中間要有人翻譯。傳統做法是在交換器面板插上一支支光模組，電訊號得先在電路板上跑一段路，沿途衰減，還要靠額外晶片補強，很耗電。CPO 把轉換用的光引擎和交換晶片封裝在同一塊載板上，光纖直接接到晶片旁。雷射容易老化，所以留在外面做成可抽換的模組。缺點是維修麻煩：插拔式模組壞了換一支就好，光引擎壞了檢查與更換要花更久，各埠也得用同一種光學規格。",
+   "why": "博通同時有交換晶片、光引擎與自製雷射，能整套賣。它說 CPO 的光學耗電比插拔模組少 65%，在 Meta 實驗室累計 100 萬連接埠小時沒有斷線。",
+   "diagram": null,
+   "src": [
+    "x10",
+    "x11",
+    "x12",
+    "x7"
+   ]
+  },
+  {
+   "name": "3.5D 面對面堆疊",
+   "tag": "先進封裝",
+   "lead": "把兩片晶片面對面貼在一起，像夾心餅乾，資料上下傳不必繞遠路。",
+   "body": "單一晶片的面積有上限，AI 晶片想變更強，只能把好幾片拼在一起。以前是並排放在中介層上，資料要橫向跑；或把晶片朝同一方向往上疊，訊號要穿過矽片裡的垂直導孔。博通的 3.5D XDSiP 把上下兩片晶片的電路面對面，用銅接點直接貼合，接點數最多變成 7 倍，晶片之間傳輸的耗電少 90%。這疊晶片再和記憶體並排封裝，一顆可放進超過 6,000 平方毫米的矽片與最多 12 組高頻寬記憶體。它要搭配台積電的 CoWoS 先進封裝，能做多少也受那邊的產能限制。",
+   "why": "客戶想要比單顆晶片更大的 AI 加速器，博通連封裝一起設計。第一款產品在 2026 年 2 月出貨給富士通，其他客戶的加速器下半年起跟進。",
+   "diagram": {
+    "type": "layers",
+    "title": "3.5D 堆疊的剖面，由上到下",
+    "layers": [
+     {
+      "icon": "cores",
+      "label": "上層運算晶片",
+      "note": "電路面朝下"
+     },
+     {
+      "icon": "lock",
+      "label": "銅接點貼合",
+      "note": "不走矽穿孔，接點最多 7 倍"
+     },
+     {
+      "icon": "chip",
+      "label": "下層晶片",
+      "note": "電路面朝上，與上層相對"
+     },
+     {
+      "icon": "wafer",
+      "label": "中介層",
+      "note": "旁邊並排放高頻寬記憶體"
+     },
+     {
+      "icon": "package",
+      "label": "封裝載板",
+      "note": "把整顆晶片接到電路板"
+     }
+    ]
+   },
+   "src": [
+    "x13",
+    "x14",
+    "x15"
+   ]
+  },
+  {
+   "name": "FBAR 濾波器",
+   "tag": "手機射頻",
+   "lead": "手機同時收到很多頻率的訊號，濾波器像篩子，只讓要用的那一段通過。",
+   "body": "手機要在擁擠的電波裡挑出自己的頻段，挑不乾淨就會收訊差、講電話斷續。FBAR 是一層極薄的壓電材料（通電會振動），夾在兩片電極之間，懸空架著。薄膜的厚度決定它只對某個頻率共振，頻率對的訊號順利通過，其他的被擋下。把很多個小薄膜串接起來，就能切出乾淨的頻段。博通說它比另一種常見的表面聲波濾波器切得更俐落，訊號損失少 0.3 至 0.5 分貝，最多省下 50 毫安培電流。缺點是製程特殊，得用自己的工廠生產。",
+   "why": "這是少數博通堅持自己製造的產品，主力工廠在科羅拉多。蘋果 2023 年簽下數十億美元的多年採購合約，2026 年 7 月又把雙方合作延長到 2031 年。",
+   "diagram": {
+    "type": "flow",
+    "title": "手機怎麼挑出要用的訊號",
+    "steps": [
+     {
+      "icon": "antenna",
+      "label": "天線",
+      "note": "同時收到許多頻率"
+     },
+     {
+      "icon": "funnel",
+      "label": "FBAR 濾波",
+      "note": "薄膜只對特定頻率共振"
+     },
+     {
+      "icon": "chart",
+      "label": "放大訊號",
+      "note": "把留下的微弱訊號放大"
+     },
+     {
+      "icon": "phone",
+      "label": "手機解讀",
+      "note": "轉成通話、影片與網頁"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "x16",
+    "x17",
+    "x1",
+    "x5",
+    "x8"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "博通公開的福利細節很少，永續報告只列項目，沒寫育嬰假週數。以下以美國員工為主，標明來自徵才網站 Built In 的，是員工評論整理，不是公司公告。",
+  "items": [
+   {
+    "cat": "股票與退休",
+    "title": "多數員工領公司股票",
+    "value": null,
+    "body": "公司說絕大多數員工都拿得到股票獎勵，分年取得。它也把低離職率歸因於這項制度。",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "員工認股計畫",
+    "value": null,
+    "body": "美國員工可參加員工認股計畫，用薪水買公司股票，公司沒有在永續報告裡公布折扣。",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "401(k) 退休金配比",
+    "value": "6%",
+    "body": "Built In 整理員工評論：薪資 6% 以內，員工存多少，公司就補多少。公司報告只列出退休規劃。",
+    "src": [
+     "x18",
+     "x2"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "帶薪育嬰假",
+    "value": null,
+    "body": "涵蓋產假、陪產假與領養假。公司沒公布週數，Built In 上有員工說比頂尖科技公司短。",
+    "src": [
+     "x2",
+     "x18"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "生育與領養補助",
+    "value": null,
+    "body": "美國員工有生育治療相關福利與領養費用協助，金額沒有公開。",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "進修學費補助",
+    "value": "54 萬美元",
+    "body": "這是 2025 年公司報銷的學費總額。兼職員工也能申請，柯林斯堡廠有設備維護技術員靠它念完電子工程學位。",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "柯林斯堡廠內診所",
+    "value": "1,300 人",
+    "body": "與醫療機構 UCHealth 合作，開診時間配合各班次，1,300 多名員工與承包商可以就近看病。",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "捐款公司加碼",
+    "value": "760 萬美元",
+    "body": "員工捐款給公益團體，公司相對再捐一份。2025 年公司配捐總額約 760 萬美元。",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "cat": "飲食與交通",
+    "title": "通勤補助",
+    "value": null,
+    "body": "美國員工有通勤福利，另有心理健康諮詢、喪假與公司付費的壽險。",
+    "src": [
+     "x2"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "輝達",
+   "country": "美國",
+   "field": "AI 晶片與機房網路",
+   "body": "賣現成的 GPU，也賣用自家晶片做的乙太網路交換器。IDC 統計，它在資料中心交換器品牌中排第一。",
+   "metric": {
+    "label": "2026 Q3 機房乙太網路市占",
+    "value": "20.3%"
+   },
+   "src": [
+    "x19"
+   ]
+  },
+  {
+   "name": "Marvell",
+   "country": "美國",
+   "field": "客製 AI 晶片與光通訊",
+   "body": "業務最像博通，替雲端公司設計專用晶片，也賣光通訊晶片。規模比博通小得多，資料中心營收年增 75%。",
+   "metric": {
+    "label": "最新一季資料中心營收",
+    "value": "26.5 億美元"
+   },
+   "src": [
+    "x20"
+   ]
+  },
+  {
+   "name": "聯發科",
+   "country": "台灣",
+   "field": "客製 AI 晶片",
+   "body": "打進博通大客戶 Google。陳福陽在法說會說，第八代 TPU 的 v8t 由聯發科做，博通做 v8i。占比為 Counterpoint 預估。",
+   "metric": {
+    "label": "2028 年客製 AI 晶片出貨占比預估",
+    "value": "26%"
+   },
+   "src": [
+    "x7",
+    "x21"
+   ]
+  },
+  {
+   "name": "微軟、Nutanix 與紅帽",
+   "country": "美國",
+   "field": "企業虛擬化軟體",
+   "body": "搶收不滿 VMware 漲價的客戶。CloudBolt 調查 302 家企業，86% 正在減用，但完全搬走的只有 4%。",
+   "metric": {
+    "label": "計畫 2028 年前減用（Virtified 調查）",
+    "value": "50%"
+   },
+   "src": [
+    "x22",
+    "x23"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "股權分散，指數基金與大型資產管理公司合計最多，沒有人能單獨控制。共同創辦人暨董事長 Samueli 持股 1.8%，執行長陳福陽約 0.02%。",
+  "asOf": "2026-09-30",
+  "items": [
+   {
+    "name": "先鋒集團（四家合計）",
+    "type": "機構",
+    "pct": 10.2,
+    "note": "2026 年起分成多家申報"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 8.3,
+    "note": "2026 年 6 月底數字"
+   },
+   {
+    "name": "資本集團（三家合計）",
+    "type": "機構",
+    "pct": 6.6,
+    "note": null
+   },
+   {
+    "name": "道富",
+    "type": "機構",
+    "pct": 4.2,
+    "note": null
+   },
+   {
+    "name": "富達（FMR）",
+    "type": "機構",
+    "pct": 2.7,
+    "note": "第三季減持 1,690 萬股"
+   },
+   {
+    "name": "摩根大通",
+    "type": "機構",
+    "pct": 2.0,
+    "note": null
+   },
+   {
+    "name": "Henry Samueli",
+    "type": "創辦人",
+    "pct": 1.8,
+    "note": "2026-02-24 委託書"
+   },
+   {
+    "name": "摩根士丹利",
+    "type": "機構",
+    "pct": 1.7,
+    "note": null
+   }
+  ],
+  "src": [
+   "x24"
+  ]
+ },
+ "capital": {
+  "intro": "博通把現金優先發給股東，FY2026 股利 124 億美元，比研發還多。自己蓋的廠不多，資本支出長年只有四到六億美元，FY2026 才跳到 19.6 億，用來擴充載板與雷射產能。",
+  "rows": [
+   {
+    "fy": "FY2022",
+    "rnd": 49.2,
+    "capex": 4.2,
+    "buyback": 70.0,
+    "dividend": 70.3
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 52.5,
+    "capex": 4.5,
+    "buyback": 58.2,
+    "dividend": 76.5
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 93.1,
+    "capex": 5.5,
+    "buyback": 71.8,
+    "dividend": 98.1
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 109.8,
+    "capex": 6.2,
+    "buyback": 24.5,
+    "dividend": 111.4
+   },
+   {
+    "fy": "FY2026",
+    "rnd": 118.3,
+    "capex": 19.6,
+    "buyback": 84.5,
+    "dividend": 123.9
+   }
+  ],
+  "note": "財年結束於 11 月初前後。FY2022 股利含特別股。庫藏股不含替員工扣繳稅款而收回的股票。FY2024 起含 VMware。",
+  "src": [
+   "x25",
+   "x26",
+   "x27",
+   "x28",
+   "x7"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2023",
+   "name": "VMware",
+   "value": 690,
+   "body": "虛擬化軟體龍頭。買下後停賣永久授權、改成訂閱，並把遠端桌面部門以 40 億美元賣給 KKR。",
+   "src": [
+    "x8",
+    "x22"
+   ]
+  },
+  {
+   "year": "2016",
+   "name": "Broadcom Corp.",
+   "value": 370,
+   "body": "買下通訊晶片同業並沿用對方名字，Wi-Fi、藍牙與交換晶片都來自這裡。",
+   "src": [
+    "x8"
+   ]
+  },
+  {
+   "year": "2018",
+   "name": "CA Technologies",
+   "value": 189,
+   "body": "大型主機軟體商，是收購高通失敗後，公司第一次大舉轉進軟體。",
+   "src": [
+    "x8"
+   ]
+  },
+  {
+   "year": "2019",
+   "name": "賽門鐵克企業資安部門",
+   "value": 107,
+   "body": "取得端點防護與賽門鐵克品牌，隔年把 300 人的資安服務部門賣給埃森哲。",
+   "src": [
+    "x8"
+   ]
+  },
+  {
+   "year": "2014",
+   "name": "LSI",
+   "value": 66,
+   "body": "得到儲存晶片與客製晶片業務。固態硬碟控制晶片轉賣希捷，網路處理器以 6.5 億美元賣給英特爾。",
+   "src": [
+    "x8",
+    "x29"
+   ]
+  },
+  {
+   "year": "2017",
+   "name": "Brocade",
+   "value": 59,
+   "body": "含承接的債務。只留下儲存網路設備，為了不和思科等客戶競爭，把一般網路設備部門賣掉。",
+   "src": [
+    "x30",
+    "x33"
+   ]
+  },
+  {
+   "year": "2013",
+   "name": "CyOptics",
+   "value": 4,
+   "body": "光通訊晶片與零件商，買下後擴充了公司的光纖產品線。",
+   "src": [
+    "x8"
+   ]
+  },
+  {
+   "year": "2014",
+   "name": "PLX Technology",
+   "value": 3.1,
+   "body": "做 PCIe 交換晶片，用來在電腦與伺服器內連接多個零件。",
+   "src": [
+    "x8",
+    "x34"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "博通多數晶片委外製造，自身排放比 2021 年少四成，但供應鏈排放兩年增加五成以上。用水與廢棄物最多的是科羅拉多的濾波器工廠。",
+  "items": [
+   {
+    "label": "2025 財年用電量",
+    "value": "5.08 億度",
+    "note": "42% 來自再生能源",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "label": "2025 財年自身排放",
+    "value": "18.0 萬公噸",
+    "note": "範疇一與二，比 2021 年少 40%",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "label": "2025 財年供應鏈等排放",
+    "value": "291 萬公噸",
+    "note": "2023 財年為 185 萬公噸",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "label": "2025 財年取水量",
+    "value": "199 萬立方公尺",
+    "note": "主要用在柯林斯堡廠",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "label": "柯林斯堡廠直接排放",
+    "value": "降 91%",
+    "note": "2025 年與 2016 年相比",
+    "src": [
+     "x2"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "我家裡有博通的東西嗎？",
+   "a": "很可能有，只是看不到商標。蘋果手機的射頻濾波器、許多電視機上盒與寬頻數據機、Wi-Fi 路由器，都用過博通的晶片，樹莓派這種迷你電腦的處理器也是它做的。你上網時經過的資料中心交換器，核心常是博通的 Tomahawk 系列晶片。",
+   "src": [
+    "x5",
+    "x8",
+    "x32"
+   ]
+  },
+  {
+   "q": "Google 為什麼不自己做完 TPU？",
+   "a": "設計架構是一回事，做成能量產的晶片是另一回事。Google 決定晶片要算什麼，博通負責把規格變成電路，加上高速傳輸介面，再管台積電的製造與封裝。這些能力要很多年累積，Google 花錢買時間。它現在也找聯發科分擔一款，Counterpoint 認為是想省下 15% 至 20% 的加價。",
+   "src": [
+    "x8",
+    "x7",
+    "x21"
+   ]
+  },
+  {
+   "q": "晶片公司為什麼要買 VMware？",
+   "a": "原本想買的是高通。2018 年被美國政府以國安為由擋下後，博通改從企業軟體找成長。它先買大型主機軟體商 CA，再買賽門鐵克的企業部門，2023 年買下 VMware。買下後常轉賣非核心部門，VMware 也停賣永久授權，只收訂閱費。",
+   "src": [
+    "x8",
+    "x22"
+   ]
+  },
+  {
+   "q": "博通和輝達哪裡不一樣？",
+   "a": "輝達賣通用的 GPU，同一款賣給很多客戶；博通替少數大客戶量身訂做，做好後只供那家使用。代價是客戶只有幾家，前五大就占博通營收一半，少一家影響就很大。兩家在機房網路上是直接對手。",
+   "src": [
+    "x7",
+    "x19",
+    "x1"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "總部蓋在史丹佛的土地上",
+   "body": "博通擁有建築物，土地向史丹佛大學租了 40 年，租約 2046 年 5 月到期，而且沒有續租選項。",
+   "src": [
+    "x1"
+   ]
+  },
+  {
+   "title": "園區賣掉九年又買回來",
+   "body": "2017 年以 4.43 億美元賣掉爾灣園區，再租回其中兩棟。2026 年 9 月花 3.25 億美元買回，比前屋主的買價便宜 3,000 萬。",
+   "src": [
+    "x4"
+   ]
+  },
+  {
+   "title": "創業資本一人 5,000 美元",
+   "body": "1991 年教授 Samueli 與學生 Nicholas 各出 5,000 美元，在家裡創立 Broadcom Corp.，25 年後賣了 370 億美元。",
+   "src": [
+    "x31",
+    "x8"
+   ]
+  },
+  {
+   "title": "董事長有一支冰球隊",
+   "body": "Samueli 夫婦 2005 年以 7,500 萬美元向迪士尼買下安納罕鴨隊，這是北美職業冰球聯盟的球隊。",
+   "src": [
+    "x31"
+   ]
+  },
+  {
+   "title": "樹莓派的心臟是博通晶片",
+   "body": "全球玩家與學校愛用的迷你電腦樹莓派，第一代用的就是博通 BCM2835 晶片，之後的主力機型也沿用博通處理器。",
+   "src": [
+    "x32",
+    "x8"
+   ]
+  }
+ ],
+ "sources": {
+  "x1": {
+   "title": "Broadcom Inc. Form 10-K for fiscal year ended November 1, 2026",
+   "publisher": "博通（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/avgo-20261101.htm",
+   "date": "2026-12-16"
+  },
+  "x2": {
+   "title": "2025 Corporate Responsibility Report",
+   "publisher": "博通",
+   "url": "https://docs.broadcom.com/doc/corporate-responsibility-report",
+   "date": "2026"
+  },
+  "x3": {
+   "title": "Broadcom contact page（各地辦公室清單）",
+   "publisher": "博通",
+   "url": "https://www.broadcom.com/company/contact/manufacturing",
+   "date": null
+  },
+  "x4": {
+   "title": "Broadcom Buys Back Irvine Campus for $325M",
+   "publisher": "Orange County Business Journal",
+   "url": "https://www.ocbj.com/oc-homepage/broadcom-buys-back-irvine-campus-for-325m/",
+   "date": "2026-09-14"
+  },
+  "x5": {
+   "title": "Apple announces multibillion-dollar deal with Broadcom",
+   "publisher": "蘋果",
+   "url": "https://www.apple.com/newsroom/2023/05/apple-announces-multibillion-dollar-deal-with-broadcom/",
+   "date": "2023-05-23"
+  },
+  "x6": {
+   "title": "AST completes Singapore’s first high-end FC-BGA substrate facility",
+   "publisher": "博通",
+   "url": "https://www.broadcom.com/company/news/product-releases/64741",
+   "date": "2026-09-29"
+  },
+  "x7": {
+   "title": "Broadcom (AVGO) Q3 2026 Earnings Call Transcript",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/09/09/broadcom-avgo-q3-2026-earnings-call-transcript/",
+   "date": "2026-09-09"
+  },
+  "x8": {
+   "title": "Broadcom",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Broadcom",
+   "date": null
+  },
+  "x9": {
+   "title": "Form 10-K FY2026：Segment Information",
+   "publisher": "博通（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/R97.htm",
+   "date": "2026-12-16"
+  },
+  "x10": {
+   "title": "Nvidia Unveils Game-Changing Optical Network Switch（共同封裝光學）",
+   "publisher": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/co-packaged-optics",
+   "date": "2025-03-25"
+  },
+  "x11": {
+   "title": "Co-Packaged Optics — a deep dive",
+   "publisher": "APNIC Blog",
+   "url": "https://blog.apnic.net/2025/05/07/co-packaged-optics-a-deep-dive/",
+   "date": "2025-05-07"
+  },
+  "x12": {
+   "title": "Broadcom Showcases Industry-Leading Quality and Reliability of Co-Packaged Optics",
+   "publisher": "博通",
+   "url": "https://www.broadcom.com/company/news/product-releases/63616",
+   "date": "2025-10-01"
+  },
+  "x13": {
+   "title": "Broadcom unveils gigantic 3.5D XDSiP platform for AI XPUs",
+   "publisher": "Tom’s Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/broadcom-unveils-gigantic-3-5d-xdsip-platform-for-ai-xpus-6000mm2-of-stacked-silicon-with-12-hbm-modules",
+   "date": "2024-12-07"
+  },
+  "x14": {
+   "title": "Broadcom 3.5D XDSiP with Face-To-Face 3.5D For 2026 XPUs and Beyond",
+   "publisher": "ServeTheHome",
+   "url": "https://www.servethehome.com/broadcom-3-5d-xdsip-with-face-to-face-3-5d-for-2026-xpus-and-beyond/",
+   "date": "2024-12-05"
+  },
+  "x15": {
+   "title": "Broadcom ships 2nm custom compute SoC on 3.5D XDSiP（新聞稿）",
+   "publisher": "博通",
+   "url": "https://www.broadcom.com/company/news/product-releases/63946",
+   "date": "2026-02-26"
+  },
+  "x16": {
+   "title": "Thin-film bulk acoustic resonator",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thin-film_bulk_acoustic_resonator",
+   "date": null
+  },
+  "x17": {
+   "title": "FBAR Filters",
+   "publisher": "博通",
+   "url": "https://www.broadcom.com/pages/en/rf_microwave/fbar_filters/",
+   "date": null
+  },
+  "x18": {
+   "title": "Broadcom Inc. Compensation & Benefits FAQ（員工評論整理）",
+   "publisher": "Built In",
+   "url": "https://builtin.com/company/broadcom-inc/faq/compensation-benefits",
+   "date": null
+  },
+  "x19": {
+   "title": "Ethernet Switch Market Surges 51.4% to $22.3B in 3Q26",
+   "publisher": "IDC",
+   "url": "https://www.idc.com/resource-center/blog/ethernet-switch-market-surges-51-4-to-22-3b-in-3q26-as-ai-infrastructure-demand-drives-record-datacenter-spending/",
+   "date": "2026-12-10"
+  },
+  "x20": {
+   "title": "Marvell Technology Q3 2027: Data Center Now 84% of Revenue",
+   "publisher": "24/7 Wall St.",
+   "url": "https://247wallst.com/cards/marvell-technology-q3-2027-earnings-mrvl-01m8ss1pn82m1rfr39r7bnsxjy",
+   "date": "2026-12-01"
+  },
+  "x21": {
+   "title": "MediaTek to Contribute 1 in 4 AI ASIC Server Compute Shipments in 2028",
+   "publisher": "Counterpoint Research",
+   "url": "https://counterpointresearch.com/en/insights/MediaTek-to-Contribute-1-in-4-AI-ASIC-Server-Compute-Shipments-in-2028",
+   "date": "2026-04-29"
+  },
+  "x22": {
+   "title": "Two years after Broadcom acquisition: VMware exodus fails to materialize",
+   "publisher": "heise online",
+   "url": "https://heise.de/-11193449",
+   "date": "2026-02-27"
+  },
+  "x23": {
+   "title": "Half of VMware users plan to reduce usage by 2028",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/2026/03/24/vmware_usage_reduction_analysis/",
+   "date": "2026-03-24"
+  },
+  "x24": {
+   "title": "Who Holds Broadcom Inc. (AVGO)? Top 13F Holders at Q3 2026",
+   "publisher": "sec-api.io",
+   "url": "https://sec-api.io/insights/who-holds-broadcom-inc-avgo-top-13f-holders-at-q3-2026-top-10-read-own-31-4-vanguard-10-2-sec-filing-analysis",
+   "date": "2026-12-11"
+  },
+  "x25": {
+   "title": "XBRL：ResearchAndDevelopmentExpense（CIK 1730168）",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/ResearchAndDevelopmentExpense.json",
+   "date": null
+  },
+  "x26": {
+   "title": "XBRL：PaymentsToAcquirePropertyPlantAndEquipment（CIK 1730168）",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
+   "date": null
+  },
+  "x27": {
+   "title": "XBRL：PaymentsForRepurchaseOfCommonStock（CIK 1730168）",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+   "date": null
+  },
+  "x28": {
+   "title": "XBRL：PaymentsOfDividends（CIK 1730168）",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/PaymentsOfDividends.json",
+   "date": null
+  },
+  "x29": {
+   "title": "LSI Corporation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/LSI_Corporation",
+   "date": null
+  },
+  "x30": {
+   "title": "Broadcom seals $5.9 billion Brocade acquisition",
+   "publisher": "RCR Wireless",
+   "url": "https://rcrwireless.com/20171121/devices/broadcom-seals-5-9-billion-brocade-acquisition",
+   "date": "2017-11-21"
+  },
+  "x31": {
+   "title": "Henry Samueli",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Henry_Samueli",
+   "date": null
+  },
+  "x32": {
+   "title": "Raspberry Pi",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Raspberry_Pi",
+   "date": null
+  },
+  "x34": {
+   "title": "PLX Technology",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/PLX_Technology",
+   "date": null
+  },
+  "x33": {
+   "title": "Brocade Communications Systems",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Brocade_Communications_Systems",
+   "date": null
+  }
+ }
+}

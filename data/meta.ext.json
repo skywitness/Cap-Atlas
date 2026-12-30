@@ -1,0 +1,1069 @@
+{
+ "slug": "meta",
+ "sites": {
+  "intro": "總部在加州門洛帕克，辦公室遍布 90 多個城市。花最多錢的據點是資料中心：2025 年底自有 30 處，多數在美國，近年新開工的萊巴嫩與斯特金郡都是 1 GW 級園區。",
+  "items": [
+   {
+    "name": "門洛帕克總部",
+    "city": "門洛帕克",
+    "country": "美國",
+    "lat": 37.485,
+    "lng": -122.148,
+    "kind": "總部",
+    "body": "接手昇陽電腦的舊園區再擴建。蓋瑞設計的 MPK 21 屋頂有 1.5 公頃花園，種了 200 多棵樹。",
+    "src": [
+     "x1",
+     "x50"
+    ]
+   },
+   {
+    "name": "紐約法利大樓",
+    "city": "紐約",
+    "country": "美國",
+    "lat": 40.751,
+    "lng": -73.995,
+    "kind": "辦公室",
+    "body": "2020 年租下曼哈頓賓州車站區老郵局大樓的全部辦公空間，約 6.8 萬平方公尺，是紐約總部。",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "name": "Meta Lab 第五大道店",
+    "city": "紐約",
+    "country": "美國",
+    "lat": 40.761,
+    "lng": -73.975,
+    "kind": "門市",
+    "body": "2026 年 3 月簽下 10 年租約，五層樓約 1,400 平方公尺，是洛杉磯之後第二家旗艦店，展售 AI 眼鏡與頭戴裝置。",
+    "src": [
+     "x2"
+    ]
+   },
+   {
+    "name": "Reality Labs 雷德蒙園區",
+    "city": "雷德蒙",
+    "country": "美國",
+    "lat": 47.69,
+    "lng": -122.15,
+    "kind": "研發",
+    "body": "AI 眼鏡與虛擬實境部門的主要研發園區，2026 年 1 月該部門裁員，這裡受影響最大。",
+    "src": [
+     "x5",
+     "x6"
+    ]
+   },
+   {
+    "name": "倫敦國王十字辦公室",
+    "city": "倫敦",
+    "country": "英國",
+    "lat": 51.537,
+    "lng": -0.126,
+    "kind": "研發",
+    "body": "2022 年啟用，近 5,000 個工作位。當時公司說倫敦是美國以外最大的工程據點，有 4,000 多人。",
+    "src": [
+     "x3"
+    ]
+   },
+   {
+    "name": "都柏林國際總部",
+    "city": "都柏林",
+    "country": "愛爾蘭",
+    "lat": 53.327,
+    "lng": -6.229,
+    "kind": "總部",
+    "body": "歐洲、中東與非洲業務的總部。愛爾蘭員工約 1,800 人，2026 年 5 月有約 350 個職位面臨裁撤。",
+    "src": [
+     "x4"
+    ]
+   },
+   {
+    "name": "新加坡資料中心",
+    "city": "新加坡",
+    "country": "新加坡",
+    "lat": 1.326,
+    "lng": 103.7,
+    "kind": "資料中心",
+    "body": "官網列出的唯一亞洲自建資料中心，2018 年動工，投資逾 14 億新加坡幣，營運人力 100 多人。",
+    "src": [
+     "x7"
+    ]
+   },
+   {
+    "name": "呂勒奧資料中心",
+    "city": "呂勒奧",
+    "country": "瑞典",
+    "lat": 65.617,
+    "lng": 22.13,
+    "kind": "資料中心",
+    "body": "2013 年啟用，第一座美國以外的資料中心，位在北極圈邊緣，累計投資逾 87 億瑞典克朗。",
+    "src": [
+     "x8",
+     "x7"
+    ]
+   },
+   {
+    "name": "克隆尼資料中心",
+    "city": "克隆尼",
+    "country": "愛爾蘭",
+    "lat": 53.41,
+    "lng": -6.45,
+    "kind": "資料中心",
+    "body": "都柏林近郊，2016 年動工，投資 14 億歐元，營運人力 300 多人。",
+    "src": [
+     "x7"
+    ]
+   },
+   {
+    "name": "Hyperion 園區",
+    "city": "里奇蘭教區",
+    "country": "美國",
+    "lat": 32.5,
+    "lng": -91.65,
+    "kind": "資料中心",
+    "body": "興建中的最大園區，占地 9 平方公里、投資逾 500 億美元，規劃用電 5 GW。",
+    "src": [
+     "x7",
+     "x9"
+    ]
+   },
+   {
+    "name": "Prometheus 園區",
+    "city": "新奧爾巴尼",
+    "country": "美國",
+    "lat": 40.08,
+    "lng": -82.75,
+    "kind": "資料中心",
+    "body": "已運轉的 AI 叢集，部分設備放在防風雨帳篷裡。Epoch AI 估計運算設備用電 833 MW。",
+    "src": [
+     "x10"
+    ]
+   },
+   {
+    "name": "萊巴嫩資料中心",
+    "city": "萊巴嫩",
+    "country": "美國",
+    "lat": 40.05,
+    "lng": -86.47,
+    "kind": "資料中心",
+    "body": "印第安納州的 1 GW 園區，2026 年 2 月動工，投資逾 100 億美元，同時跑 AI 與社群服務。",
+    "src": [
+     "x11"
+    ]
+   },
+   {
+    "name": "斯特金郡資料中心",
+    "city": "艾德蒙頓近郊",
+    "country": "加拿大",
+    "lat": 53.85,
+    "lng": -113.2,
+    "kind": "資料中心",
+    "body": "2026 年動工，加拿大第一座，投資逾 130 億加幣，尖峰需要約 3,000 名施工人員。",
+    "src": [
+     "x12",
+     "x7"
+    ]
+   },
+   {
+    "name": "普賴恩維爾資料中心",
+    "city": "普賴恩維爾",
+    "country": "美國",
+    "lat": 44.29,
+    "lng": -120.88,
+    "kind": "資料中心",
+    "body": "2010 年動工，是最早自己興建的機房之一，累計投資逾 20 億美元，營運人力 350 多人。",
+    "src": [
+     "x7"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "推薦與廣告排序系統",
+   "tag": "機器學習",
+   "lead": "先用粗略的模型從海量內容挑出一小批，再用精細的模型排名次，最後只給你看幾則。",
+   "body": "你滑一下手機，系統要在不到一秒內，從數十億則貼文與數千萬則廣告裡挑出幾則。每則都精算會太慢也太貴，所以做成漏斗：第一關「檢索」用較輕的模型，把廣告從數千萬則篩到幾千則；後面的排序模型再預測你會不會停留、點擊或購買，逐關縮小範圍。限制在第一關，這裡漏掉的廣告，後面再準也救不回來。2026 年新版的檢索系統 Andromeda 每秒可評分逾 10 億則廣告，讓粗篩的準度接近精排。",
+   "why": "Meta 靠廣告吃飯，挑得愈準，廣告主願意出的價愈高。公司說，新版檢索讓 Facebook 廣告轉換從 2025 年起多了 2.4%。",
+   "diagram": null,
+   "src": [
+    "x14",
+    "x15",
+    "x16"
+   ]
+  },
+  {
+   "name": "肌電手環",
+   "tag": "人機介面",
+   "lead": "手環讀取手腕肌肉的微弱電訊號，手指輕輕一動，就能操作眼鏡上的畫面。",
+   "body": "眼鏡沒有鍵盤與觸控螢幕，用講的又會吵到旁人。Meta 的手環貼著皮膚收集肌肉放電，這種技術叫表面肌電圖。大腦要手指動，訊號會先傳到前臂肌肉，手環上的電極收到後，由 AI 模型判讀成點選、滑動或手寫字母。公司用近 20 萬名受試者的資料訓練，新用戶不必逐一校正。限制是速度：論文裡手寫輸入每分鐘約 21 個英文字，比手機打字的 36 個慢，手腕構造特殊的人也未必適用。",
+   "why": "眼鏡要取代部分手機功能，得有不必掏手機的操作方式。Meta 把手環搭著 799 美元起的顯示眼鏡賣，替硬體部門多開一條產品線。",
+   "diagram": {
+    "type": "flow",
+    "title": "動一下手指，眼鏡怎麼知道",
+    "steps": [
+     {
+      "icon": "brain",
+      "label": "大腦下指令",
+      "note": "想讓拇指滑一下"
+     },
+     {
+      "icon": "person",
+      "label": "肌肉放電",
+      "note": "手腕產生微弱電訊號"
+     },
+     {
+      "icon": "watch",
+      "label": "手環收訊",
+      "note": "電極貼著皮膚，不必扎針"
+     },
+     {
+      "icon": "chip",
+      "label": "AI 判讀",
+      "note": "模型認出是滑動還是點選"
+     },
+     {
+      "icon": "glasses",
+      "label": "眼鏡執行",
+      "note": "畫面捲動、選取或寫字"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "x17",
+    "x18",
+    "x19"
+   ]
+  },
+  {
+   "name": "WhatsApp 端對端加密",
+   "tag": "資訊安全",
+   "lead": "訊息在你手機上鎖好才送出，只有收件人的手機有鑰匙，連 WhatsApp 也打不開。",
+   "body": "一般網路服務由公司保管鑰匙，伺服器被駭或收到政府要求時，內容就可能外流。WhatsApp 採用以 Signal 協定為基礎的做法：鑰匙在用戶手機上產生，伺服器只負責轉送看不懂的密文，而且每傳一則訊息就換一把鑰匙，偷到一把也解不開其他訊息。限制有三：官方程式沒有公開原始碼，外界難以完整查驗；跟企業對話時，內容到了對方手上就由對方保管；啟用 Meta 代管或 AI 代理的聊天，不算端對端加密。",
+   "why": "全球超過 30 億人用它聊天，信任是留住人的條件。私訊不能拿來投廣告，Meta 改向企業收傳訊費，並在動態分頁賣廣告。",
+   "diagram": {
+    "type": "compare",
+    "title": "誰拿著鑰匙",
+    "left": {
+     "title": "一般傳訊服務",
+     "icon": "server",
+     "points": [
+      "公司伺服器保管鑰匙",
+      "伺服器能讀到內容",
+      "被駭時內容可能外流"
+     ]
+    },
+    "right": {
+     "title": "端對端加密",
+     "icon": "lock",
+     "points": [
+      "鑰匙只在雙方手機裡",
+      "伺服器只看到密文",
+      "每則訊息換一把新鑰匙"
+     ]
+    }
+   },
+   "src": [
+    "x20",
+    "x21",
+    "x53"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "官網說明福利會因國家而異，也不列金額。以下帶數字的項目，部分取自替 Meta 員工服務的理財顧問公司整理，以美國全職員工為準。",
+  "items": [
+   {
+    "cat": "休假",
+    "title": "年假加自選假",
+    "value": "至少 4 週",
+    "body": "每年有薪假至少四個工作週，國定假日另計，再加兩天可自由安排的「自選日」，病假不算在內。",
+    "src": [
+     "x22"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "每五年一次長休",
+    "value": "30 天",
+    "body": "做滿五年可帶薪休息 30 天，之後每五年一次，官網註明要看績效。",
+    "src": [
+     "x22"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "有薪育嬰假",
+    "value": "4 個月",
+    "body": "新手父母都有帶薪假，領養也適用，另外補助生育治療、領養與代孕。4 個月是顧問公司整理的數字。",
+    "src": [
+     "x22",
+     "x23"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "股票按季入帳",
+    "value": "分 4 年",
+    "body": "到職與每年 2 月考核後發限制型股票（分批到手的公司股票），四年內每季歸屬一次。",
+    "src": [
+     "x23"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "401(k) 提撥補助",
+    "value": "12,250 美元",
+    "body": "公司補到法定個人提撥上限的一半，2026 年最多 12,250 美元，入帳後立刻全歸員工。",
+    "src": [
+     "x23"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "醫療與就醫協助",
+    "value": null,
+    "body": "醫療、牙科與眼科保險涵蓋眷屬，有專人協助安排就醫，也提供第二意見諮詢與心理健康資源。",
+    "src": [
+     "x22"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "身心健康補助",
+    "value": "2,000 美元",
+    "body": "健身、心理、理財或照顧家人的支出可以報帳，顧問公司整理的年度上限是 2,000 美元。",
+    "src": [
+     "x22",
+     "x23"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "異地工作日",
+    "value": null,
+    "body": "每年有一定天數可以到其他城市或國家工作。平時多數部門仍要求每週進辦公室三天。",
+    "src": [
+     "x22",
+     "x52"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "理財與法律諮詢",
+    "value": null,
+    "body": "提供理財教練、報稅課程，以及員工本人與父母都能使用的法律協助方案。",
+    "src": [
+     "x22"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "字節跳動 TikTok",
+   "country": "中國",
+   "field": "短影音與廣告",
+   "body": "短影音搶走用戶時間。2025 年海外營收估計成長近五成，占比首度超過三成，整體營收逼近 Meta。",
+   "metric": {
+    "label": "2025 年營收（Sacra 估計）",
+    "value": "1,860 億美元"
+   },
+   "src": [
+    "x24"
+   ]
+  },
+  {
+   "name": "Google 的 YouTube",
+   "country": "美國",
+   "field": "影音廣告",
+   "body": "長片與電視螢幕占優勢，Shorts 則正面對上 Reels。廣告成長 9%，比 Meta 同季的 26% 慢。",
+   "metric": {
+    "label": "2026 Q3 廣告營收",
+    "value": "112 億美元"
+   },
+   "src": [
+    "x25",
+    "x54"
+   ]
+  },
+  {
+   "name": "Snap",
+   "country": "美國",
+   "field": "年輕人社群",
+   "body": "以年輕人為主。每日用戶是 Meta 應用合計的七分之一，單季營收 17.2 億美元，差距超過 30 倍。",
+   "metric": {
+    "label": "2026 Q3 每日活躍用戶",
+    "value": "4.95 億"
+   },
+   "src": [
+    "x26",
+    "x54"
+   ]
+  },
+  {
+   "name": "OpenAI",
+   "country": "美國",
+   "field": "AI 助理與廣告",
+   "body": "和 Meta 搶 AI 助理用戶。2026 年 2 月起在 ChatGPT 放廣告，半年多後年化收入達 10 億美元。",
+   "metric": {
+    "label": "每週活躍用戶，2026-10",
+    "value": "12 億"
+   },
+   "src": [
+    "x27",
+    "x28"
+   ]
+  },
+  {
+   "name": "雷鳥、阿里巴巴與小米",
+   "country": "中國",
+   "field": "智慧眼鏡",
+   "body": "以中國品牌為主。IDC 統計 2026 年第二季智慧眼鏡與頭戴裝置，Meta 占 68.7%，第二名雷鳥 3.6%。",
+   "metric": {
+    "label": "阿里巴巴 2026 Q2 市占",
+    "value": "2.6%"
+   },
+   "src": [
+    "x29"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "祖克柏只有 13.5% 的股份，卻有 60.8% 的投票權，因為他的 B 類股一股十票。其他股東聯合起來也無法在表決中贏過他。以下比例以持股除以 A、B 兩類股總數換算。",
+  "asOf": "2026-09-30",
+  "items": [
+   {
+    "name": "Mark Zuckerberg",
+    "type": "創辦人",
+    "pct": 13.5,
+    "note": "投票權 60.8%，2026-04-01"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 6.8,
+    "note": null
+   },
+   {
+    "name": "先鋒資本管理",
+    "type": "機構",
+    "pct": 5.6,
+    "note": "先鋒集團拆分後的主體之一"
+   },
+   {
+    "name": "富達（FMR）",
+    "type": "機構",
+    "pct": 4.0,
+    "note": null
+   },
+   {
+    "name": "道富",
+    "type": "機構",
+    "pct": 3.6,
+    "note": null
+   },
+   {
+    "name": "Geode 資本管理",
+    "type": "機構",
+    "pct": 2.1,
+    "note": null
+   },
+   {
+    "name": "摩根大通",
+    "type": "機構",
+    "pct": 1.9,
+    "note": null
+   }
+  ],
+  "src": [
+   "x30",
+   "x31",
+   "x32"
+  ]
+ },
+ "capital": {
+  "intro": "2021 年公司花最多錢買回自家股票，2025 年變成蓋資料中心。資本支出四年增為 3.8 倍，買回少了四成，2025 年第四季一股都沒買。2024 年才開始發股利。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": 246.6,
+    "capex": 192.4,
+    "buyback": 445.4,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2022",
+    "rnd": 353.4,
+    "capex": 320.4,
+    "buyback": 279.6,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 384.8,
+    "capex": 281.0,
+    "buyback": 197.7,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 438.7,
+    "capex": 392.3,
+    "buyback": 301.3,
+    "dividend": 50.7
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 573.7,
+    "capex": 722.2,
+    "buyback": 262.5,
+    "dividend": 53.2
+   }
+  ],
+  "note": "資本支出含融資租賃本金；買回與股利採現金流量表數字，不含替員工扣繳股票稅的支出。",
+  "src": [
+   "x33",
+   "x34",
+   "x35",
+   "x36",
+   "x13"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2014",
+   "name": "WhatsApp",
+   "value": 190,
+   "body": "2014 年 2 月宣布，公司史上最大併購。如今用戶超過 30 億，靠企業傳訊與廣告收費。",
+   "src": [
+    "x37",
+    "x21",
+    "x53"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "Scale AI",
+   "value": 143,
+   "body": "買下 AI 資料標註公司 49% 股權，同時請來執行長 Alexandr Wang 帶 AI 部門。",
+   "src": [
+    "x38"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "依視路陸遜梯卡",
+   "value": 35,
+   "body": "彭博引述知情人士，Meta 買進近 3% 股權，綁住雷朋母公司這個眼鏡夥伴。",
+   "src": [
+    "x39"
+   ]
+  },
+  {
+   "year": "2014",
+   "name": "Oculus VR",
+   "value": 23,
+   "body": "虛擬實境頭戴裝置公司，後來成為 Reality Labs 的起點，這個部門至今仍虧損。",
+   "src": [
+    "x37",
+    "x13"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "Manus",
+   "value": 20,
+   "body": "中國團隊創立的 AI 代理公司，價格為媒體估計。2026 年 4 月中國發改委下令撤銷交易。",
+   "src": [
+    "x40"
+   ]
+  },
+  {
+   "year": "2012",
+   "name": "Instagram",
+   "value": 10,
+   "body": "買下時還沒有任何營收。美國政府 2020 年提告要求拆分，2025 年一審敗訴後上訴。",
+   "src": [
+    "x37",
+    "x56"
+   ]
+  },
+  {
+   "year": "2022",
+   "name": "Kustomer",
+   "value": 10,
+   "body": "客服軟體公司，買下一年多就分拆出去，新一輪估值只剩 2.5 億美元。",
+   "src": [
+    "x41"
+   ]
+  },
+  {
+   "year": "2019",
+   "name": "CTRL-labs",
+   "value": null,
+   "body": "做神經訊號手環的新創，彭博報導價格 5 億至 10 億美元，技術用在今天的肌電手環。",
+   "src": [
+    "x42",
+    "x17"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "AI 機房讓用電與碳排同時暴增。Meta 說 2025 年用電百分之百以潔淨與再生能源抵配，但也承認正在重新評估 2030 年淨零目標。",
+  "items": [
+   {
+    "label": "2025 年用電量",
+    "value": "248.5 億度",
+    "note": "年增 35%，是 2021 年的 2.6 倍",
+    "src": [
+     "x43",
+     "x45"
+    ]
+   },
+   {
+    "label": "2025 年碳排放",
+    "value": "1,186 萬公噸",
+    "note": "年增 45%，抵配潔淨能源後的淨值",
+    "src": [
+     "x43",
+     "x45"
+    ]
+   },
+   {
+    "label": "資料中心用電效率",
+    "value": "PUE 1.08",
+    "note": "每 1 度運算用電，另耗 0.08 度",
+    "src": [
+     "x43"
+    ]
+   },
+   {
+    "label": "簽約潔淨能源",
+    "value": "逾 30 GW",
+    "note": "遍及七國，其中近 12 GW 已運轉",
+    "src": [
+     "x44",
+     "x45"
+    ]
+   },
+   {
+    "label": "資料中心用水效率",
+    "value": "0.14 公升／度",
+    "note": "比前一年改善 26%",
+    "src": [
+     "x44"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "Meta 會用手機麥克風偷聽我聊天嗎？",
+   "a": "公司一再否認。Facebook 在 2016 年聲明，不會用麥克風決定廣告內容；Instagram 負責人 Mosseri 在 2025 年也說，真的偷錄，手機會耗電、麥克風燈會亮。他的解釋是廣告主會提供你逛過的商品紀錄。這是公司說法，外界無法完整查驗。",
+   "src": [
+    "x46",
+    "x47"
+   ]
+  },
+  {
+   "q": "WhatsApp 會拿我的訊息投廣告嗎？",
+   "a": "Meta 說不會，私訊、通話與群組都不用於廣告。2025 年 6 月起，廣告只出現在「動態」分頁，依據是國家或城市、語言、追蹤的頻道，以及你點過哪些廣告。如果把 WhatsApp 加進 Meta 帳號管理中心，就會再參考你在其他 Meta 帳號的資料。",
+   "src": [
+    "x53"
+   ]
+  },
+  {
+   "q": "股東能把祖克柏換掉嗎？",
+   "a": "幾乎不可能。公司有兩種股票，市場上買得到的 A 類股一股一票，祖克柏手上的 B 類股一股十票。他持股只有 13.5%，投票權卻有 60.8%，董事選舉與重大議案他一個人就能過半。貝萊德持有的 A 類股比例排名第一，投票權也只有 2.8%。",
+   "src": [
+    "x30",
+    "x57"
+   ]
+  },
+  {
+   "q": "社群公司為什麼要蓋海底電纜？",
+   "a": "《TechCrunch》引述的數據指出，Meta 的服務約占全球行動網路流量 22%，自己有線路，調度才能自己決定。它投資過 20 多條海纜，正在蓋的 Waterworth 長 5 萬公里，比地球赤道還長，會連接美國、巴西、南非與印度，完全由 Meta 持有。",
+   "src": [
+    "x48",
+    "x49"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "招牌背面留著前房客名字",
+   "body": "總部原是昇陽電腦的園區。Facebook 搬進來後把舊招牌翻面使用，背面的昇陽標誌刻意保留，提醒員工別走上同樣的路。",
+   "src": [
+    "x50"
+   ]
+  },
+  {
+   "title": "臉書的藍色與色弱有關",
+   "body": "祖克柏是紅綠色弱。他在 2010 年告訴《紐約客》，藍色是他看得最豐富的顏色，所有的藍都看得見。",
+   "src": [
+    "x51"
+   ]
+  },
+  {
+   "title": "手環用上火星車的材料",
+   "body": "肌電手環的織帶用 Vectran 纖維編成，美國火星探測車著陸時的緩衝墊也用這種材料，拉不斷但很柔軟。",
+   "src": [
+    "x17"
+   ]
+  },
+  {
+   "title": "做過 TikTok 翻版又收掉",
+   "body": "2018 年 Facebook 推出短影音 App「Lasso」，瞄準青少年，不到兩年就在 2020 年 7 月關閉。",
+   "src": [
+    "x37"
+   ]
+  },
+  {
+   "title": "一條海纜的速度",
+   "body": "2029 年啟用的 Petal 海纜連接美國與法國，每秒可傳 1 Pb，公司說夠全球四分之三的人同時聽串流音樂。",
+   "src": [
+    "x48"
+   ]
+  }
+ ],
+ "sources": {
+  "x1": {
+   "title": "Expanding Our Home in Menlo Park",
+   "publisher": "Meta",
+   "url": "https://about.fb.com/news/2018/09/expanding-our-home-in-menlo-park/",
+   "date": "2018-09-04"
+  },
+  "x2": {
+   "title": "Meta Establishes New York City Retail Flagship at Vornado Realty Trust's 697 Fifth Avenue",
+   "publisher": "Vornado（Finviz）",
+   "url": "https://finviz.com/news/338280/meta-establishes-new-york-city-retail-flagship-at-vornado-realty-trusts-697-fifth-avenue",
+   "date": "2026-03-18"
+  },
+  "x3": {
+   "title": "Officially Opening Meta's London King's Cross Offices",
+   "publisher": "Meta",
+   "url": "https://about.fb.com/news/2022/03/the-prince-of-wales-and-the-duchess-of-cornwall-are-officially-opening-metas-london-kings-cross-offices/",
+   "date": "2022-03-31"
+  },
+  "x4": {
+   "title": "Around 350 Irish-based jobs under threat at Meta",
+   "publisher": "RTÉ",
+   "url": "https://www.rte.ie/news/business/2026/0520/1574223-meta-jobs/",
+   "date": "2026-05-20"
+  },
+  "x5": {
+   "title": "Meta & Gehry present design for Building Z in Redmond",
+   "publisher": "Urbanize Seattle",
+   "url": "https://seattle.urbanize.city/node/14715",
+   "date": null
+  },
+  "x6": {
+   "title": "Seattle-area layoffs at Meta（Reality Labs 相關報導彙整）",
+   "publisher": "GeekWire",
+   "url": "https://www.geekwire.com/tag/reality-labs/",
+   "date": null
+  },
+  "x7": {
+   "title": "Our global data center fleet",
+   "publisher": "Meta Data Centers",
+   "url": "https://datacenters.atmeta.com/all-locations/",
+   "date": null
+  },
+  "x8": {
+   "title": "Data Center Update: Luleå Goes Live",
+   "publisher": "Meta",
+   "url": "https://about.fb.com/news/2013/06/data-center-update-lulea-goes-live/",
+   "date": "2013-06-12"
+  },
+  "x9": {
+   "title": "Hyperion Data Center",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hyperion_Data_Center",
+   "date": null
+  },
+  "x10": {
+   "title": "Meta Prometheus, Frontier Data Centers",
+   "publisher": "Epoch AI",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/meta-prometheus",
+   "date": "2026-12-14"
+  },
+  "x11": {
+   "title": "Meta's New Data Center in Lebanon, Indiana",
+   "publisher": "Meta",
+   "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana/",
+   "date": null
+  },
+  "x12": {
+   "title": "Breaking Ground on Meta's First Data Center in Canada",
+   "publisher": "Meta",
+   "url": "https://about.fb.com/news/2026/07/breaking-ground-on-metas-first-data-center-in-canada/",
+   "date": null
+  },
+  "x13": {
+   "title": "Meta Platforms Form 10-K for fiscal year 2025",
+   "publisher": "Meta（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+   "date": "2026-01-29"
+  },
+  "x14": {
+   "title": "Meta Andromeda: Supercharging Advantage+ automation with the next-gen personalized ads retrieval engine",
+   "publisher": "Engineering at Meta",
+   "url": "https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/",
+   "date": "2024-12-02"
+  },
+  "x15": {
+   "title": "Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design",
+   "publisher": "Engineering at Meta",
+   "url": "https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/",
+   "date": "2026-10-28"
+  },
+  "x16": {
+   "title": "Scaling the Instagram Explore recommendations system",
+   "publisher": "Engineering at Meta",
+   "url": "https://engineering.fb.com/2023/08/09/ml-applications/scaling-instagram-explore-recommendations-system/",
+   "date": "2023-08-09"
+  },
+  "x17": {
+   "title": "Meta Ray-Ban Display: AI Glasses With an EMG Wristband",
+   "publisher": "Meta",
+   "url": "https://about.fb.com/news/2025/09/meta-ray-ban-display-ai-glasses-emg-wristband/",
+   "date": "2025-09-17"
+  },
+  "x18": {
+   "title": "Meta turns the wrist into a computer interface",
+   "publisher": "heise online",
+   "url": "https://www.heise.de/en/news/Meta-turns-the-wrist-into-a-computer-interface-10500065.html",
+   "date": null
+  },
+  "x19": {
+   "title": "Meta's wristband interface",
+   "publisher": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/meta-wristband-interface",
+   "date": null
+  },
+  "x20": {
+   "title": "About end-to-end encryption",
+   "publisher": "WhatsApp Help Center",
+   "url": "https://faq.whatsapp.com/820124435853543",
+   "date": null
+  },
+  "x21": {
+   "title": "Prekey Pogo: Investigating Security and Privacy Issues in WhatsApp's Handshake Mechanism",
+   "publisher": "arXiv",
+   "url": "https://arxiv.org/pdf/2504.07323v2",
+   "date": null
+  },
+  "x22": {
+   "title": "Benefits",
+   "publisher": "Meta Careers",
+   "url": "https://www.metacareers.com/benefits/",
+   "date": null
+  },
+  "x23": {
+   "title": "Meta employee benefits guide",
+   "publisher": "Coldstream Wealth Management",
+   "url": "https://www.coldstream.com/?p=38248",
+   "date": null
+  },
+  "x24": {
+   "title": "ByteDance revenue, valuation & funding",
+   "publisher": "Sacra",
+   "url": "https://sacra.com/c/bytedance/",
+   "date": null
+  },
+  "x25": {
+   "title": "YouTube living room TV ad revenue, Q3 2026 earnings",
+   "publisher": "Tubefilter",
+   "url": "https://www.tubefilter.com/2026/10/28/youtube-living-room-tv-ad-revenue-q3-2026-earnings/",
+   "date": "2026-10-28"
+  },
+  "x26": {
+   "title": "Snap reports sales below analyst estimates in Q3 2026 earnings",
+   "publisher": "StockStory",
+   "url": "https://stockstory.org/us/stocks/nyse/snap/news/earnings/snap-nysesnap-reports-sales-below-analyst-estimates-in-q3-2026-earnings-stock-drops",
+   "date": null
+  },
+  "x27": {
+   "title": "Over 90 per cent of OpenAI users access its products for free",
+   "publisher": "Indian Television Dot Com",
+   "url": "https://indiantelevision.com/technology/over-90-per-cent-of-openai-users-access-its-products-for-free/",
+   "date": null
+  },
+  "x28": {
+   "title": "OpenAI says its ad business has already hit $1B in annualized revenue",
+   "publisher": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/08/31/openai-says-its-ad-business-has-already-hit-1b-in-annualized-revenue/",
+   "date": "2026-08-31"
+  },
+  "x29": {
+   "title": "Smart Glasses Growth Cools to 35% as Meta Doubles Down on Distribution",
+   "publisher": "IDC",
+   "url": "https://www.idc.com/resource-center/blog/smart-glasses-growth-cools-to-35-as-meta-doubles-down-on-distribution/",
+   "date": "2026-09-16"
+  },
+  "x30": {
+   "title": "Meta Platforms 2026 Proxy Statement (DEF 14A)",
+   "publisher": "Meta（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm",
+   "date": "2026-04-16"
+  },
+  "x31": {
+   "title": "Meta Platforms (META) Holders",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/META/holders/",
+   "date": null
+  },
+  "x32": {
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "publisher": "Meta（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm",
+   "date": "2026-10-22"
+  },
+  "x33": {
+   "title": "Meta Reports Fourth Quarter and Full Year 2025 Results",
+   "publisher": "Meta Investor Relations",
+   "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+   "date": "2026-01-28"
+  },
+  "x34": {
+   "title": "Meta Reports Fourth Quarter and Full Year 2023 Results; Initiates Quarterly Dividend",
+   "publisher": "Meta Investor Relations",
+   "url": "https://investor.atmeta.com/investor-news/press-release-details/2024/Meta-Reports-Fourth-Quarter-and-Full-Year-2023-Results-Initiates-Quarterly-Dividend/default.aspx",
+   "date": "2024-02-01"
+  },
+  "x35": {
+   "title": "Meta Reports Fourth Quarter and Full Year 2022 Results",
+   "publisher": "Meta Investor Relations",
+   "url": "https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-Fourth-Quarter-and-Full-Year-2022-Results/default.aspx",
+   "date": "2023-02-01"
+  },
+  "x36": {
+   "title": "Meta Reports Fourth Quarter and Full Year 2021 Results",
+   "publisher": "Meta Investor Relations",
+   "url": "https://investor.atmeta.com/investor-news/press-release-details/2022/Meta-Reports-Fourth-Quarter-and-Full-Year-2021-Results/default.aspx",
+   "date": "2022-02-02"
+  },
+  "x37": {
+   "title": "Meta Platforms",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Meta_Platforms",
+   "date": null
+  },
+  "x38": {
+   "title": "Meta Superintelligence Labs",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Meta_Superintelligence_Labs",
+   "date": null
+  },
+  "x39": {
+   "title": "Meta Invests $3.5B in Ray-Ban, Oakley Maker to Create AI Smart Glasses",
+   "publisher": "eWeek",
+   "url": "https://www.eweek.com/news/meta-invests-essilorluxottica-ai-smart-glasses/",
+   "date": null
+  },
+  "x40": {
+   "title": "China vetoes Meta's $2B Manus deal after months-long probe",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/04/27/china-vetoes-metas-2b-manus-deal-after-months-long-probe/",
+   "date": "2026-04-27"
+  },
+  "x41": {
+   "title": "Kustomer, acquired by Meta last year for $1B, spins out",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2023/05/16/kustomer-meta-spin-out",
+   "date": "2023-05-16"
+  },
+  "x42": {
+   "title": "Facebook buys brain-reading neural interface startup CTRL-labs for $500M-$1B",
+   "publisher": "SiliconANGLE",
+   "url": "https://siliconangle.com/2019/09/23/fb-buys-brain-reading-neural-interface-startup-ctrl-labs-500m-1b/",
+   "date": "2019-09-23"
+  },
+  "x43": {
+   "title": "Meta 2026 Sustainability Report",
+   "publisher": "Meta Sustainability",
+   "url": "https://sustainability.atmeta.com/asset/2026-sustainability-report/",
+   "date": "2026-11-19"
+  },
+  "x44": {
+   "title": "Meta Launches 2026 Sustainability Report",
+   "publisher": "Meta Sustainability",
+   "url": "https://sustainability.atmeta.com/blog/2026/11/19/meta-launches-2026-sustainability-report/",
+   "date": "2026-11-19"
+  },
+  "x45": {
+   "title": "Meta to reevaluate net zero timeline on the back of record emissions",
+   "publisher": "Data Center Dynamics",
+   "url": "https://datacenterdynamics.com/en/news/meta-to-reevaluate-net-zero-timeline-on-the-back-of-record-emissions",
+   "date": "2026-11"
+  },
+  "x46": {
+   "title": "Instagram says it is not listening to users' microphones to serve ads",
+   "publisher": "gHacks",
+   "url": "https://www.ghacks.net/2025/10/02/instagram-says/",
+   "date": "2025-10-02"
+  },
+  "x47": {
+   "title": "Facebook Not Listening to Conversations With Microphone",
+   "publisher": "TIME",
+   "url": "https://time.com/4355425/facebook-microphone-listening-eavesdrop/",
+   "date": "2016-06"
+  },
+  "x48": {
+   "title": "Meta is building one of the world's biggest undersea cable networks",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/10/03/meta-building-undersea-cables-petal-us-france-mark-zuckerberg/",
+   "date": "2026-10-03"
+  },
+  "x49": {
+   "title": "Meta confirms ‘Project Waterworth,’ a global subsea cable project spanning 50,000 kilometers",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2025/02/14/meta-confirms-project-waterworth-a-global-subsea-cable-project-spanning-50000km/",
+   "date": "2025-02-14"
+  },
+  "x50": {
+   "title": "Zuckerberg's not-so-subtle message to Facebook employees: Don't end up like Sun Microsystems",
+   "publisher": "GeekWire",
+   "url": "https://www.geekwire.com/2014/zuckerbergs-not-subtle-message-facebook-employees-dont-end-like-sun-microsystems/",
+   "date": null
+  },
+  "x51": {
+   "title": "Five facts about Mark Zuckerberg on his 30th birthday",
+   "publisher": "CBS News",
+   "url": "https://www.cbsnews.com/news/five-facts-about-mark-zuckerberg-on-his-30th-birthday",
+   "date": null
+  },
+  "x52": {
+   "title": "Instagram chief tells employees to return to office five days a week for 'tough' 2026",
+   "publisher": "Los Angeles Times（Yahoo）",
+   "url": "https://www.yahoo.com/news/articles/instagram-chief-tells-employees-return-011453219.html",
+   "date": "2025-12-02"
+  },
+  "x53": {
+   "title": "Helping You Find More Channels and Businesses on WhatsApp",
+   "publisher": "Meta",
+   "url": "https://about.fb.com/news/2025/06/helping-you-find-more-channels-businesses-on-whatsapp/",
+   "date": "2025-06-16"
+  },
+  "x54": {
+   "title": "Meta Reports Third Quarter 2026 Results",
+   "publisher": "Meta Investor Relations",
+   "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+   "date": "2026-10-21"
+  },
+  "x56": {
+   "title": "FTC v. Meta",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/FTC_v._Meta",
+   "date": null
+  },
+  "x57": {
+   "title": "Meta shareholders sue Zuckerberg to block his non-voting share plan",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/meta-shareholders-sue-zuckerberg-class-c-shares",
+   "date": "2026-10-28"
+  }
+ }
+}

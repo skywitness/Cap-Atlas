@@ -1,0 +1,172 @@
+{
+ "slug": "apple",
+ "sites": {
+  "intro": "總部在加州庫比蒂諾，美國第二大據點是德州奧斯汀，兩地加上愛爾蘭科克、慕尼黑與以色列分擔研發和營運。組裝多半在合作廠商的亞洲工廠，2026 年起休士頓也開始出貨 Mac mini。蘋果自有的八座資料中心分布在美國、丹麥與中國。",
+  "items": [
+   {"name":"Apple Park","city":"庫比蒂諾","country":"美國","lat":37.335,"lng":-122.009,"kind":"總部","body":"2017 年啟用的環形總部，基地 360 英畝，容納 1.2 萬多名員工，八成是綠地。造價估計 50 億美元。","src":["x1"]},
+   {"name":"奧斯汀園區","city":"奧斯汀","country":"美國","lat":30.43,"lng":-97.74,"kind":"辦公室","body":"總部以外最大的美國園區，員工超過 1 萬人。職務包括工程、研發、營運、財務與客服，也有晶片實驗室。","src":["x2","x3","x4"]},
+   {"name":"休士頓製造園區","city":"休士頓","country":"美國","lat":29.76,"lng":-95.37,"kind":"生產","body":"組裝自家資料中心用的 AI 伺服器，2026 年 12 月起也出貨 Mac mini。園區內另設先進製造中心，免費教中小企業。","src":["x2"]},
+   {"name":"梅薩資料中心","city":"梅薩","country":"美國","lat":33.35,"lng":-111.60,"kind":"資料中心","body":"蘋果稱它是全球指揮中心，2017 年 3 月開始服務用戶。2025 財年用電 5.63 億度，是八座自有機房中最多的。","src":["x5"]},
+   {"name":"梅登資料中心","city":"梅登","country":"美國","lat":35.58,"lng":-81.21,"kind":"資料中心","body":"位於北卡羅來納州，2025 財年用電 4.70 億度，僅次於梅薩。蘋果在附近蓋了太陽能與沼氣燃料電池設施。","src":["x5"]},
+   {"name":"霍利希爾園區","city":"科克","country":"愛爾蘭","lat":51.91,"lng":-8.51,"kind":"辦公室","body":"1980 年從一座小工廠起步，現在是歐洲、中東、印度與非洲總部，全愛爾蘭員工逾 6,000 人。2026 年 2 月啟用可容 1,300 人的新大樓。","src":["x6","x7"]},
+   {"name":"歐洲晶片設計中心","city":"慕尼黑","country":"德國","lat":48.146,"lng":11.56,"kind":"研發","body":"蘋果在歐洲最大的工程據點，巴伐利亞有 2,000 多名工程師做處理器、電源管理與無線晶片。2021 年起兩度各承諾投資 10 億歐元。","src":["x8"]},
+   {"name":"以色列研發中心","city":"赫茲利亞","country":"以色列","lat":32.16,"lng":34.81,"kind":"研發","body":"2015 年開設，另有海法與耶路撒冷據點。《以色列時報》2022 年報導全國約 2,000 人，參與開發 M1 系列晶片。","src":["x9"]},
+   {"name":"巴特西發電廠","city":"倫敦","country":"英國","lat":51.482,"lng":-0.145,"kind":"辦公室","body":"把舊燃煤發電廠改成英國總部，六層樓、逾 50 萬平方英尺。2023 年時英國員工近 8,000 人，樓下還有一家 Apple Store。","src":["x10"]},
+   {"name":"維堡資料中心","city":"維堡","country":"丹麥","lat":56.45,"lng":9.40,"kind":"資料中心","body":"2020 年啟用，全年多數時間直接用外面的冷空氣降溫。供電設計不需要備用柴油發電機，2025 財年用電 7,100 萬度。","src":["x5"]},
+   {"name":"深圳應用研究實驗室","city":"深圳","country":"中國","lat":22.52,"lng":114.07,"kind":"研發","body":"2024 年 10 月啟用，第一期 2 萬平方公尺。替 iPhone、iPad 與 Vision Pro 做測試，就近配合當地供應商。","src":["x11","x12"]},
+   {"name":"鴻海鄭州廠（代工）","city":"鄭州","country":"中國","lat":34.55,"lng":113.85,"kind":"生產","body":"廠房與工人都屬於鴻海，是全球最大的 iPhone 工廠。財新 2024 年報導，淡季約 10 萬人，旺季增到 20 萬人。","src":["x13"]},
+   {"name":"班加羅爾辦公室","city":"班加羅爾","country":"印度","lat":12.98,"lng":77.60,"kind":"辦公室","body":"租下 Embassy Zenith 大樓約 38.9 萬平方英尺，租期十年。最新一次擴租在 2026 年 2 月見報。","src":["x14"]},
+   {"name":"宏茂橋園區","city":"新加坡","country":"新加坡","lat":1.375,"lng":103.86,"kind":"辦公室","body":"1981 年以 72 人開張，現在是亞太營運中心，員工逾 3,600 人。2024 年宣布投資超過 2.5 億美元擴建，部分空間留給 AI 職務。","src":["x15"]},
+   {"name":"第五大道店","city":"紐約","country":"美國","lat":40.7638,"lng":-73.973,"kind":"門市","body":"2006 年開幕，入口是每邊 9.8 公尺的玻璃立方體，賣場藏在廣場地下。蘋果全球有 530 多家直營門市，美國約占一半。","src":["x16","x17"]}
+  ]
+ },
+ "tech": [
+  {"name":"統一記憶體架構","tag":"晶片設計","lead":"讓電腦的幾個大腦共用同一張書桌，資料放著就能一起用，不必來回影印。",
+   "body":"傳統電腦裡，處理器（CPU）用主記憶體，獨立顯示卡（GPU）另有自己的記憶體，資料要在兩邊來回複製，費時又耗電。蘋果從 2020 年的 M1 起，把記憶體和處理器放進同一個封裝，CPU、GPU 與神經引擎（專門算 AI 的單元）直接讀同一份資料。最大的 M5 Ultra 可配 512GB，每秒搬 1.2TB，能把大型 AI 模型整個放進一台桌機。代價有兩個：記憶體買了之後不能再加；幾件吃重的工作同時跑時，大家搶同一塊空間，不夠用就會變慢。",
+   "why":"記憶體大小成了蘋果自己定的規格。配 M5 Ultra 的 Mac Studio 從 5,499 美元起跳，蘋果主打它能在桌上跑大型 AI 模型，賣給開發者與研究人員。",
+   "diagram":null,"src":["x18","x19","x20"]},
+  {"name":"私有雲端運算","tag":"AI 與隱私","lead":"手機算不動的 AI 工作送到雲端，算完就刪，連蘋果員工也看不到內容。",
+   "body":"雲端 AI 通常得先看懂你的資料才能回答，用戶只能相信業者不會留存。蘋果 2024 年推出的私有雲端運算（PCC）改用技術限制自己：手機先確認伺服器跑的是公開登錄過的軟體，再用那台伺服器的公鑰加密請求；請求經第三方中繼站轉送，藏住來源 IP；伺服器回覆後就刪除資料，每次重開機還會換掉硬碟的加密金鑰。2026 年蘋果首次把它搬到別人的機房，最重的工作在 Google Cloud 的輝達 GPU 上執行。蘋果 6 月時說，這部分的保護會在夏季預覽期間逐步補齊。",
+   "why":"蘋果可以借用 Google 與輝達的算力追上 AI，同時維持隱私這個賣點。手機只信任蘋果簽核過的軟體，機房屬於誰都一樣。",
+   "diagram":{"type":"flow","title":"一個請求在私有雲端的旅程","steps":[
+     {"icon":"phone","label":"手機判斷","note":"簡單的自己算，難的才送出"},
+     {"icon":"search","label":"查驗伺服器","note":"只認公開登錄過的軟體"},
+     {"icon":"lock","label":"加密請求","note":"只有那台伺服器能解開"},
+     {"icon":"switch","label":"第三方中繼","note":"藏住使用者的 IP 位址"},
+     {"icon":"server","label":"運算後刪除","note":"回覆送出，資料不留存"}],"loop":false},
+   "src":["x21","x22"]},
+  {"name":"3D 列印鈦金屬錶殼","tag":"製造工藝","lead":"用雷射把鈦粉一層層熔成錶殼，同樣的材料以前做一只，現在能做兩只。",
+   "body":"以前的鈦金屬錶殼先鍛造再切削，大量材料被削掉。2025 年起，Apple Watch Ultra 3 與鈦金屬版 Series 11 改用 3D 列印：每台機器有六道雷射同時工作，把直徑約 50 微米、像細沙的回收鈦粉熔接起來，每層 60 微米，疊 900 多層、花約 20 小時才成形。列印還能在錶殼內側做出鍛造碰不到的紋理，讓金屬與天線用的塑膠黏得更牢，改善防水。難處在速度與精度互相拉扯，鈦粉的含氧量也要壓低，否則遇熱有爆炸風險。",
+   "why":"原料用量減半，蘋果估計 2025 年省下 400 多公噸鈦原料。iPhone Air 的 USB-C 插孔也用同一種鈦粉列印，機身才能做得那麼薄。",
+   "diagram":{"type":"compare","title":"錶殼的兩種做法","left":{"title":"以前：鍛造再切削","icon":"gear","points":["從大塊鈦材往下削","削掉的部分成為廢料","內側死角加工不到"]},"right":{"title":"現在：3D 列印","icon":"watch","points":["六道雷射逐層熔接鈦粉","疊 900 多層，約 20 小時","原料用量少一半","內側可做出特殊紋理"]}},
+   "src":["x23"]}
+ ],
+ "benefits": {
+  "intro":"以下以美國員工為主，門市員工也適用多數項目；各國制度不同。蘋果官網很少寫具體數字，部分金額來自公司文件，網友回報的數字會另外註明。",
+  "items":[
+   {"cat":"股票與退休","title":"打折買自家股票","value":"85 折","body":"每半年一期，可從薪水提撥 1% 到 10%，用期初或期末較低價格的 85% 買進。每年能買的股票市值上限 2.5 萬美元。","src":["x24"]},
+   {"cat":"股票與退休","title":"人人有資格領股票","value":null,"body":"官網寫明所有員工都有資格獲得股票獎勵，包含門市人員。401(k) 退休金由公司相對提撥，官網沒有公布比例。","src":["x25"]},
+   {"cat":"育兒與家庭","title":"有薪育兒假","value":null,"body":"2014 年公布的制度是生產者產前最多 4 週、產後最多 14 週，另一位家長 6 週。官網現在只寫有薪假與漸進復工，未列週數。","src":["x25","x26"]},
+   {"cat":"育兒與家庭","title":"不孕治療與照顧假","value":null,"body":"醫療方案涵蓋不孕治療、幼兒健檢與疫苗。家人生病可請有薪假，公司也免費協助找托兒、長照與法律服務。","src":["x25"]},
+   {"cat":"醫療與保險","title":"園區診所與健身房","value":null,"body":"主要園區有駐點醫師、護理師、營養師與針灸師。Apple Park 的健身中心約 9,300 平方公尺；離園區遠的人可申請運動補助。","src":["x1","x25"]},
+   {"cat":"學習成長","title":"企業大學與學費補助","value":null,"body":"內部的 Apple University 開課講解公司文化與組織運作。與職涯相關的正式進修，可報銷部分費用，包含學費。","src":["x25"]},
+   {"cat":"飲食與交通","title":"園區餐廳與單車","value":"7 間","body":"Apple Park 有 7 間 Caffè Macs 員工餐廳，最大的一間可坐約 3,000 人。園區備有 1,000 輛單車給員工代步。","src":["x1"]},
+   {"cat":"員工優惠","title":"自家產品員工價","value":null,"body":"官網稱員工能用「全世界最好的價格」買蘋果產品，沒有寫折扣。薪資網站 Levels.fyi 整理的員工回報是 75 折。","src":["x25","x27"]},
+   {"cat":"其他","title":"捐款一比一配捐","value":"1 萬美元","body":"員工捐 1 美元，公司跟著捐 1 美元；當志工每小時公司捐 25 美元。兩者合計每人每年上限 1 萬美元。","src":["x25"]}
+  ]
+ },
+ "competitors":[
+  {"name":"三星電子","country":"南韓","field":"智慧型手機","body":"2026 年第三季出貨 5,780 萬支排第一，只比蘋果多 40 萬支。整體市場大減 21.2%，蘋果市占反而創第三季新高。","metric":{"label":"2026 Q3 全球手機出貨市占（IDC）","value":"22.4%"},"src":["x28"]},
+  {"name":"華為","country":"中國","field":"中國高階手機","body":"IDC 初步統計，2026 年第三季中國市場整體衰退 15.4%，華為仍成長 17.3% 排第一；蘋果市占 17.8%，落後約 3 個百分點。","metric":{"label":"2026 Q3 中國手機出貨市占（IDC）","value":"21.1%"},"src":["x29"]},
+  {"name":"Google","country":"美國","field":"手機作業系統與 AI","body":"Android 裝在多數廠牌的手機上，使用量約是 iOS 的 2.6 倍。兩家又互相依賴：Google 提供 Gemini 技術給新版 Siri。","metric":{"label":"2026 年 11 月全球行動系統使用占比（Android）","value":"72.1%"},"src":["x30","x22"]},
+  {"name":"聯想","country":"中國","field":"個人電腦","body":"全球 PC 出貨第一，第三季 1,490 萬台。Mac 以 9.5% 排第四，出貨雖減 11%，衰退幅度比整體市場的 20% 小。","metric":{"label":"2026 Q3 全球 PC 出貨市占（IDC）","value":"23.8%"},"src":["x31"]},
+  {"name":"Spotify","country":"瑞典","field":"音樂串流","body":"Apple Music 的主要對手，每月 7.88 億人使用。蘋果沒有定期公布 Apple Music 訂閱人數，無法直接比較。","metric":{"label":"2026 Q3 付費訂閱數","value":"3.06 億"},"src":["x32"]}
+ ],
+ "owners": {
+  "intro":"蘋果只有一種普通股，一股一票，沒有創辦人特別股。持股最多的是幫投資人管指數基金的資產管理公司，12 位董事與高階主管合計只有 0.06%。",
+  "asOf":"2026-09-30",
+  "items":[
+   {"name":"先鋒集團","type":"機構","pct":9.42,"note":"三個申報主體合計，為下限"},
+   {"name":"貝萊德","type":"機構","pct":7.89,"note":"Business Quant 估算"},
+   {"name":"道富集團","type":"機構","pct":4.28,"note":null},
+   {"name":"Geode 資本管理","type":"機構","pct":2.58,"note":"五年前為 1.58%"},
+   {"name":"富達（FMR）","type":"機構","pct":2.55,"note":"第三季加碼 4,460 萬股"},
+   {"name":"摩根士丹利","type":"機構","pct":1.68,"note":"含代客戶持有"},
+   {"name":"波克夏海瑟威","type":"公司","pct":1.57,"note":"2023 年第三季為 5.89%"}
+  ],
+  "src":["x33","x34"]
+ },
+ "capital": {
+  "intro":"五年下來，買回自家股票是最大支出，每年都在 775 億美元以上。研發費用四年增加 74%，2026 財年跳到 458 億美元。資本支出只有 90 億美元，組裝靠代工廠，部分 AI 運算用的是 Google 的機房。",
+  "rows":[
+   {"fy":"FY2022","rnd":262.5,"capex":107.1,"buyback":894.0,"dividend":148.4},
+   {"fy":"FY2023","rnd":299.2,"capex":109.6,"buyback":775.5,"dividend":150.3},
+   {"fy":"FY2024","rnd":313.7,"capex":94.5,"buyback":949.5,"dividend":152.3},
+   {"fy":"FY2025","rnd":345.5,"capex":127.2,"buyback":907.1,"dividend":154.2},
+   {"fy":"FY2026","rnd":457.7,"capex":90.4,"buyback":863.9,"dividend":157.2}
+  ],
+  "note":"財年到 9 月底。資本支出、回購與股利取自現金流量表；資本支出為購置不動產、廠房與設備，不含融資租賃。","src":["x35","x36"]
+ },
+ "deals":[
+  {"year":"2014","name":"Beats Electronics","value":30,"body":"買下耳機品牌與 Beats Music 串流服務，至今仍是蘋果金額最大的併購。","src":["x37","x38"]},
+  {"year":"2026","name":"Q.ai","value":20,"body":"以色列新創，從臉部細微動作判讀無聲說話。價格未公開，多數媒體報約 20 億美元，也有報 16 億。","src":["x38","x39"]},
+  {"year":"2024","name":"Globalstar 投資","value":15,"body":"11 億美元預付衛星網路，4 億美元買子公司 20% 權益，支援 iPhone 衛星求救。Amazon 正申請接手股權。","src":["x40","x41"]},
+  {"year":"2019","name":"Intel 手機數據機事業","value":10,"body":"接收約 2,200 名員工與大批專利，後來做出自研的 C1 數據機，2025 年首度用在 iPhone 16e。","src":["x42","x43"]},
+  {"year":"2018","name":"Shazam","value":4,"body":"聽一段音樂就能認出歌名的 App，媒體估價約 4 億美元，之後併入 Siri 與 Apple Music。","src":["x37"]},
+  {"year":"2013","name":"PrimeSense","value":3.6,"body":"以色列 3D 感測公司，曾為微軟 Kinect 提供技術，後來用在 Face ID 臉部辨識。","src":["x37","x44"]},
+  {"year":"2008","name":"P.A. Semi","value":2.8,"body":"矽谷的晶片設計公司，技術與團隊後來用在蘋果自研的處理器。","src":["x37"]}
+ ],
+ "footprint": {
+  "intro":"蘋果自家辦公室、門市與機房的用電，全數以再生能源抵足；碳排放大頭在供應商製造與產品使用。目標是 2030 年整條價值鏈碳中和，把排放減到 2015 年的四分之一，剩下用碳權抵銷。",
+  "items":[
+   {"label":"2025 財年用電量","value":"37.4 億度","note":"資料中心約占七成","src":["x5"]},
+   {"label":"2025 財年總排放量","value":"1,530 萬公噸","note":"二氧化碳當量，比 2015 年少 60%","src":["x5"]},
+   {"label":"產品製造占排放","value":"53%","note":"產品使用占 27%、運輸 16%","src":["x5"]},
+   {"label":"產品使用回收材料","value":"30%","note":"2025 年出貨產品的材料比重","src":["x5"]},
+   {"label":"2025 財年用水","value":"17.96 億加侖","note":"約 680 萬公噸，12% 為再生水","src":["x5"]}
+  ]
+ },
+ "faq":[
+  {"q":"為什麼蘋果自己不開工廠？","a":"年報說大部分製造交給外包夥伴，可以壓低營運成本，代價是對生產與出貨的控制變少。《紐約時報》2012 年訪問的前主管則強調速度：第一代 iPhone 上市前臨時改用玻璃螢幕，中國工廠半夜叫醒 8,000 名工人，幾天內就能日產一萬多支。需要改一顆螺絲，隔壁工廠三小時就能交貨。","src":["x35","x45"]},
+  {"q":"iPhone 有可能改在美國製造嗎？","a":"技術上可以，成本會高很多。美銀分析師 2025 年估計，美國組裝加測試的人工要 200 美元，中國約 40 美元。韋德布希的 Dan Ives 估美製 iPhone 要賣 3,500 美元，搬一成供應鏈得花三年、300 億美元。蘋果目前在休士頓組裝的是 Mac mini 與 AI 伺服器，零件仍來自世界各地。","src":["x46","x2"]},
+  {"q":"蘋果為什麼一直買回自己的股票？","a":"買回後流通股數變少，剩下每一股分到的獲利就變多。蘋果從 2012 年底開始回購，到 2026 年第二季累計超過 8,800 億美元，總股數少了 44%，所以當年的一股現在代表的公司份額多了約八成。截至 2026 年 9 月底，董事會核准的額度還剩約 1,140 億美元。","src":["x47","x33"]},
+  {"q":"為什麼 Mac 買了以後不能自己加記憶體？","a":"從 2020 年的 M1 開始，記憶體和處理器封裝在一起，CPU、GPU 與神經引擎共用，沒有可以抽換的插槽。好處是資料不用來回複製，速度快又省電。壞處是容量在下單那一刻就固定，之後不夠用時，系統會拿硬碟空間頂替，速度會慢下來，所以買之前要先想好用途。","src":["x18","x20"]}
+ ],
+ "trivia":[
+  {"title":"蘋果園裡沒有麥金塔蘋果","body":"Apple Park 種了 9,000 棵樹，包含好幾種蘋果樹，偏偏少了 Mac 名字由來的 McIntosh 品種，因為它不適應當地氣候。","src":["x1"]},
+  {"title":"為了找樹，買下聖誕樹農場","body":"總部基地原有的 4,000 棵樹只有不到 100 棵能用。負責種樹的 Dave Muffly 團隊到處找樹，蘋果乾脆買下莫哈維沙漠一座聖誕樹農場。","src":["x1"]},
+  {"title":"同一位創辦人賣給蘋果兩次","body":"Aviad Maizels 創辦的 PrimeSense 在 2013 年賣給蘋果，技術後來用在 Face ID。他再創 Q.ai，2026 年又被蘋果買走。","src":["x39","x44"]},
+  {"title":"iTunes 不准拿來造核武","body":"iTunes 的軟體授權條款明文規定，使用者不得把它用於開發、設計、製造飛彈，或核子、化學與生物武器。","src":["x48"]},
+  {"title":"拆手機的機器人有名字","body":"蘋果的回收機器都有名字：Daisy 能拆 36 款 iPhone，Dave 專拆震動馬達取回稀土磁鐵，Taz 從音訊模組裡分離磁鐵，2025 年又多了 Cora。","src":["x5"]}
+ ],
+ "sources": {
+  "x1":{"title":"Apple Park","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Apple_Park","date":null},
+  "x2":{"title":"Apple begins Mac mini final assembly in Houston","publisher":"Apple","url":"https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/","date":"2026-12-15"},
+  "x3":{"title":"Apple to build new campus in Austin and add jobs across the US","publisher":"Apple","url":"https://www.apple.com/newsroom/2018/12/apple-to-build-new-campus-in-austin-and-add-jobs-across-the-us/","date":"2018-12-13"},
+  "x4":{"title":"Austin - Careers at Apple","publisher":"Apple","url":"https://www.apple.com/careers/us/work-at-apple/locations/austin.html","date":null},
+  "x5":{"title":"Environmental Progress Report 2026（涵蓋 2025 財年）","publisher":"Apple","url":"https://www.apple.com/environment/pdf/Apple_Environmental_Progress_Report_2026.pdf","date":"2026-04"},
+  "x6":{"title":"Apple deepens Irish footprint with new Cork hub and first permanent Dublin office","publisher":"ThinkBusiness","url":"https://www.thinkbusiness.ie/articles/apple-expands-ireland-cork-dublin-offices-2026/","date":"2026-02"},
+  "x7":{"title":"Cork - Careers at Apple","publisher":"Apple","url":"https://www.apple.com/careers/us/work-at-apple/locations/cork.html","date":null},
+  "x8":{"title":"Apple accelerates investment in Germany to expand Silicon Design Centre","publisher":"Apple","url":"https://www.apple.com/uk/newsroom/2023/03/apple-accelerates-investment-in-germany-to-expand-silicon-design-center/","date":"2023-03"},
+  "x9":{"title":"Apple picks Jerusalem for new development center in Israel","publisher":"The Times of Israel","url":"https://www.timesofisrael.com/apple-to-open-new-development-center-in-jerusalem/","date":"2022-07"},
+  "x10":{"title":"Apple supports more than 550,000 jobs across the U.K.","publisher":"Apple","url":"https://www.apple.com/uk/newsroom/2023/09/apple-supports-more-than-550000-jobs-across-the-uk/","date":"2023-09"},
+  "x11":{"title":"Apple Opens Extensive Research Lab in Shenzhen, China","publisher":"MacRumors","url":"https://www.macrumors.com/2024/10/11/apple-opens-research-lab-shenzhen-china/","date":"2024-10-11"},
+  "x12":{"title":"Apple opens its most extensive lab outside US in China amid fierce rivalry with Huawei","publisher":"South China Morning Post","url":"https://www.scmp.com/tech/big-tech/article/3282013/apple-opens-its-most-extensive-lab-outside-us-china-amid-fierce-rivalry-huawei","date":"2024-10"},
+  "x13":{"title":"Extra Jobs and Higher Wages at Foxconn's iPhone City for Latest Model","publisher":"Caixin Global","url":"https://www.caixinglobal.com/2024-08-14/extra-jobs-and-higher-wages-at-foxconns-iphone-city-for-latest-model-102226222.html","date":"2024-08-14"},
+  "x14":{"title":"Apple commits to Rs 1,333 crore office lease over 10-year tenure in Bengaluru","publisher":"Business Today","url":"https://www.businesstoday.in/technology/news/story/apple-commits-to-rs-1333-crore-office-lease-over-10-year-tenure-in-bengaluru-517908-2026-02-25","date":"2026-02-25"},
+  "x15":{"title":"Apple builds on 40 years in Singapore with expanded campus","publisher":"Apple","url":"https://www.apple.com/sg/newsroom/2024/04/apple-builds-on-40-years-in-singapore-with-expanded-campus/","date":"2024-04"},
+  "x16":{"title":"Apple Fifth Avenue","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Apple_Fifth_Avenue","date":null},
+  "x17":{"title":"Apple will open a new store in Reading, England, on December 3","publisher":"MacTech","url":"https://www.mactech.com/2026/11/23/apple-will-open-a-new-store-in-reading-england-on-december-3/","date":"2026-11-23"},
+  "x18":{"title":"Apple unleashes M1","publisher":"Apple","url":"https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/","date":"2020-11-10"},
+  "x19":{"title":"Apple introduces new Mac Studio with M5 Max and M5 Ultra","publisher":"Apple","url":"https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/","date":"2026-08-25"},
+  "x20":{"title":"How Much Unified Memory Do I Need in a Mac?","publisher":"Yahoo Tech","url":"https://tech.yahoo.com/ai/apple-intelligence/articles/much-unified-memory-mac-025300560.html","date":null},
+  "x21":{"title":"Private Cloud Compute: A new frontier for AI privacy in the cloud","publisher":"Apple Security Research","url":"https://security.apple.com/blog/private-cloud-compute/","date":"2024-06-10"},
+  "x22":{"title":"Expanding Private Cloud Compute","publisher":"Apple Security Research","url":"https://security.apple.com/blog/expanding-pcc/","date":"2026-06-08"},
+  "x23":{"title":"Mapping the future with 3D-printed titanium Apple Watch cases","publisher":"Apple","url":"https://www.apple.com/newsroom/2025/11/mapping-the-future-with-3d-printed-titanium-apple-watch-cases/","date":"2025-11"},
+  "x24":{"title":"Apple Inc. Employee Stock Purchase Plan（10-Q Exhibit 10.1）","publisher":"SEC","url":"https://www.sec.gov/Archives/edgar/data/320193/000032019325000008/a10-qexhibit10112282024.htm","date":"2024-11-06"},
+  "x25":{"title":"Benefits - Careers at Apple","publisher":"Apple","url":"https://www.apple.com/careers/us/life-at-apple/benefits.html","date":null},
+  "x26":{"title":"Apple Expands Employee Benefit Programs in Health and Wellness, Education, and Philanthropy","publisher":"MacRumors","url":"https://www.macrumors.com/2014/10/02/apple-benefits-program/","date":"2014-10-02"},
+  "x27":{"title":"Apple Benefits","publisher":"Levels.fyi","url":"https://www.levels.fyi/companies/apple/benefits","date":null},
+  "x28":{"title":"Global Smartphone Shipments Drop Record High of 21.2% in Q3 2026 as the Memory Crisis Hits Hard","publisher":"IDC","url":"https://idc.com/prodserv/smartphone-market-share.jsp","date":"2026-11-26"},
+  "x29":{"title":"IDC: Apple gains ground as China's smartphone shipments plunge 15.4% in Q3 2026","publisher":"9to5Mac","url":"https://9to5mac.com/2026/10/13/idc-apple-gains-ground-as-chinas-smartphone-shipments-plunge-15-4-in-q3-2026/","date":"2026-10-13"},
+  "x30":{"title":"Mobile Operating System Market Share Worldwide - November 2026","publisher":"StatCounter","url":"https://gs.statcounter.com/os-market-share/mobile/worldwide","date":"2026-11"},
+  "x31":{"title":"IDC: Mac shipments drop 11% in Q3 as global PC market slides 20%","publisher":"9to5Mac","url":"https://9to5mac.com/2026/10/08/idc-mac-shipments-drop-11-in-q3-as-global-pc-market-slides-20/","date":"2026-10-08"},
+  "x32":{"title":"Spotify Reports Third Quarter 2026 Earnings","publisher":"Spotify","url":"https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/","date":"2026-10-22"},
+  "x33":{"title":"Who Holds Apple Inc. (AAPL)? Top 13F Holders at Q3 2026","publisher":"sec-api.io","url":"https://sec-api.io/insights/who-holds-apple-inc-aapl-top-13f-holders-at-q3-2026-vanguard-9-4-berkshire-1-6-sec-filing-analysis","date":"2026-12-11"},
+  "x34":{"title":"Apple Inc. (AAPL) Institutional Ownership","publisher":"Business Quant","url":"https://businessquant.com/stocks/aapl/institutional-ownership/","date":null},
+  "x35":{"title":"Form 10-K for the fiscal year ended September 26, 2026","publisher":"Apple／SEC","url":"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000026/aapl-20260926.htm","date":"2026-11-03"},
+  "x36":{"title":"Apple Inc. 歷年 10-K 財務數據（XBRL company facts）","publisher":"SEC","url":"https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json","date":null},
+  "x37":{"title":"List of mergers and acquisitions by Apple","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Apple","date":null},
+  "x38":{"title":"Apple's new acquisition could solve my biggest AI problem","publisher":"9to5Mac","url":"https://9to5mac.com/2026/01/29/apples-new-acquisition-could-solve-my-biggest-ai-problem/","date":"2026-01-29"},
+  "x39":{"title":"Apple Acquired \"Silent Speech\" Startup Q.ai","publisher":"UploadVR","url":"https://www.uploadvr.com/apple-acquired-silent-speech-startup-q-ai/","date":"2026-01"},
+  "x40":{"title":"Amazon takes over Apple's shares in satellite provider Globalstar","publisher":"heise online","url":"https://www.heise.de/en/news/Amazon-takes-over-Apple-s-shares-in-satellite-provider-Globalstar-11311497.html","date":"2026-05"},
+  "x41":{"title":"Amazon to Acquire Apple's Globalstar Stake in Satellite Deal","publisher":"MacRumors","url":"https://www.macrumors.com/2026/05/27/amazon-apple-globalstar-deal/","date":"2026-05-27"},
+  "x42":{"title":"Apple to acquire the majority of Intel's smartphone modem business","publisher":"Apple","url":"https://www.apple.com/newsroom/2019/07/apple-to-acquire-the-majority-of-intels-smartphone-modem-business/","date":"2019-07-25"},
+  "x43":{"title":"Apple will spend more than $500 billion in the U.S. over the next four years","publisher":"Apple","url":"https://www.apple.com/newsroom/2025/02/apple-will-spend-more-than-500-billion-usd-in-the-us-over-the-next-four-years/","date":"2025-02-24"},
+  "x44":{"title":"PrimeSense","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/PrimeSense","date":null},
+  "x45":{"title":"Apple's overseas manufacturing operations offer flexibility, not just savings - report","publisher":"AppleInsider","url":"https://appleinsider.com/articles/12/01/22/apples_overseas_manufacturing_operations_offer_much_needed_flexibility_not_just_savings","date":"2012-01-22"},
+  "x46":{"title":"Here's how much a made-in-the-USA iPhone would cost","publisher":"CNBC／NBC San Diego","url":"https://www.nbcsandiego.com/news/business/money-report/heres-how-much-a-made-in-the-usa-iphone-would-cost/3801615/","date":"2025-04"},
+  "x47":{"title":"Apple Bought Back More Than $880 Billion of Its Own Stock During Tim Cook's 15 Years as CEO","publisher":"The Motley Fool","url":"https://www.fool.com/investing/2026/09/13/apple-bought-back-880-billion-stock-tim-cook/","date":"2026-09-13"},
+  "x48":{"title":"Software License Agreement for iTunes","publisher":"Apple","url":"https://www.apple.com/legal/sla/docs/iTunes.pdf","date":null}
+ }
+}

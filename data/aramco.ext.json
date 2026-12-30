@@ -1,0 +1,984 @@
+{
+  "slug": "aramco",
+  "sites": {
+    "intro": "總部與加瓦爾油田、阿布蓋格處理廠都在沙國東部，靠管線串在一起。西岸紅海邊的煉油廠與港口，2026 年成了主要出口。海外據點以煉油廠為主，集中在美國、南韓與中國。",
+    "items": [
+      {
+        "name": "達蘭總部園區",
+        "city": "達蘭",
+        "country": "沙烏地阿拉伯",
+        "lat": 26.3,
+        "lng": 50.13,
+        "kind": "總部",
+        "body": "占地約 58 平方公里，辦公大樓、研究中心與員工社區連成一片，住宅區約住 1.1 萬人。",
+        "src": [
+          "x4"
+        ]
+      },
+      {
+        "name": "加瓦爾油田",
+        "city": "艾哈薩",
+        "country": "沙烏地阿拉伯",
+        "lat": 25.43,
+        "lng": 49.62,
+        "kind": "生產",
+        "body": "全球最大的陸上傳統油田，長逾 200 公里、最寬 36 公里，2018 年底日產能 380 萬桶。",
+        "src": [
+          "x2",
+          "x41"
+        ]
+      },
+      {
+        "name": "阿布蓋格處理廠",
+        "city": "阿布蓋格",
+        "country": "沙烏地阿拉伯",
+        "lat": 25.94,
+        "lng": 49.67,
+        "kind": "生產",
+        "body": "全球最大的原油穩定廠，把原油裡易揮發的氣體去掉，才能安全裝船。2019 年曾遭無人機攻擊。",
+        "src": [
+          "x1",
+          "x4"
+        ]
+      },
+      {
+        "name": "賈富拉氣田",
+        "city": "艾哈薩",
+        "country": "沙烏地阿拉伯",
+        "lat": 24.64,
+        "lng": 49.87,
+        "kind": "生產",
+        "body": "面積約 1.7 萬平方公里，估計有 229 兆立方英尺天然氣，2025 年 12 月開始出氣。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "謝巴油田",
+        "city": "魯卜哈利沙漠",
+        "country": "沙烏地阿拉伯",
+        "lat": 22.51,
+        "lng": 53.95,
+        "kind": "生產",
+        "body": "在沙丘間開出的油田，日產能 100 萬桶，離達蘭約 800 公里，自備機場與員工宿舍。",
+        "src": [
+          "x2",
+          "x5"
+        ]
+      },
+      {
+        "name": "塔納吉布與薩法尼亞",
+        "city": "塔納吉布",
+        "country": "沙烏地阿拉伯",
+        "lat": 27.86,
+        "lng": 48.77,
+        "kind": "生產",
+        "body": "外海是全球最大的海上傳統油田薩法尼亞；岸上的塔納吉布天然氣廠 2025 年 12 月啟用。",
+        "src": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "name": "拉斯坦努拉煉油廠",
+        "city": "拉斯坦努拉",
+        "country": "沙烏地阿拉伯",
+        "lat": 26.71,
+        "lng": 50.07,
+        "kind": "生產",
+        "body": "1945 年開始煉油，現在每天可煉 55 萬桶，旁邊是主要出口碼頭。2026 年 3 月遇襲停工 16 天。",
+        "src": [
+          "x2",
+          "x1",
+          "x4"
+        ]
+      },
+      {
+        "name": "朱拜勒 SATORP",
+        "city": "朱拜勒",
+        "country": "沙烏地阿拉伯",
+        "lat": 27.0,
+        "lng": 49.65,
+        "kind": "生產",
+        "body": "與道達爾能源合資，阿美占 62.5%，每天可煉 46.5 萬桶，正在旁邊擴建石化廠 Amiral。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "延布煉油廠與出口港",
+        "city": "延布",
+        "country": "沙烏地阿拉伯",
+        "lat": 24.0,
+        "lng": 38.2,
+        "kind": "物流",
+        "body": "東西向輸油管的終點。三座煉油廠合計每天 110 萬桶，2026 年荷莫茲受阻後成為出口主力。",
+        "src": [
+          "x1",
+          "x9"
+        ]
+      },
+      {
+        "name": "吉贊煉油廠",
+        "city": "吉贊",
+        "country": "沙烏地阿拉伯",
+        "lat": 17.32,
+        "lng": 42.37,
+        "kind": "生產",
+        "body": "靠近葉門邊界，每天可煉 40 萬桶。2026 年 11 月遇襲，一名工人死亡，部分作業暫停。",
+        "src": [
+          "x1",
+          "x6"
+        ]
+      },
+      {
+        "name": "Motiva 亞瑟港煉油廠",
+        "city": "德州亞瑟港",
+        "country": "美國",
+        "lat": 29.89,
+        "lng": -93.96,
+        "kind": "生產",
+        "body": "阿美全資持有，每天可煉 65 萬桶，公司稱是北美單一廠區最大的煉油廠。",
+        "src": [
+          "x1",
+          "x42"
+        ]
+      },
+      {
+        "name": "休士頓研究中心",
+        "city": "休士頓",
+        "country": "美國",
+        "lat": 29.76,
+        "lng": -95.37,
+        "kind": "研發",
+        "body": "占地約 6 萬平方英尺的實驗室與研究空間，與波士頓、底特律並列阿美在美國的三處研究據點。",
+        "src": [
+          "x7"
+        ]
+      },
+      {
+        "name": "S-Oil 溫山煉油廠",
+        "city": "蔚山",
+        "country": "南韓",
+        "lat": 35.45,
+        "lng": 129.34,
+        "kind": "生產",
+        "body": "阿美持股約 62%，每天可煉 66.9 萬桶，正在加蓋直接做石化原料的蒸汽裂解裝置。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "浙江石化",
+        "city": "舟山",
+        "country": "中國",
+        "lat": 30.33,
+        "lng": 121.96,
+        "kind": "生產",
+        "body": "透過榮盛石化間接持股 5.1%，每天可煉 80 萬桶。阿美有權供應其中 48 萬桶原油。",
+        "src": [
+          "x1",
+          "x28"
+        ]
+      },
+      {
+        "name": "格但斯克煉油廠",
+        "city": "格但斯克",
+        "country": "波蘭",
+        "lat": 54.35,
+        "lng": 18.74,
+        "kind": "生產",
+        "body": "與波蘭 Orlen 合資，阿美持股三成，每天可煉 21 萬桶，是年報所列煉油廠中唯一在歐洲的。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "喜入原油儲槽",
+        "city": "鹿兒島",
+        "country": "日本",
+        "lat": 31.37,
+        "lng": 130.54,
+        "kind": "物流",
+        "body": "阿美在日本的兩個交貨點之一，另一個在沖繩。原油先存在這裡，可就近交給亞洲客戶。",
+        "src": [
+          "x1"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "水平井與注水採油",
+      "tag": "開採",
+      "lead": "在油田外圍灌水把油往中間推，再用橫著鑽的井，一口氣貼著油層收油。",
+      "body": "原油藏在岩石的細孔裡，抽久了壓力下降就流不出來。阿美在油田邊緣往地下灌水，維持壓力，也把油推向中央的生產井。1978 年起，公司從波斯灣抽海水、除去雜質，用大管線送進加瓦爾，取代地下水。生產井先往下鑽，再轉彎橫著穿過油層，有的再分出好幾條支線，有些井接觸油層逾 5 公里。難處在水會跟著油跑出來，所以井裡裝閥門擋水，並用電腦模擬油水怎麼移動。公司說 AI 導引鑽頭讓接觸長度多了約 10%。",
+      "why": "一口井收得多，井就可以少鑽，油田也耗得慢。2025 年每桶油當量的平均開採成本只有 3.51 美元，每年只抽走約 1% 到 2% 的可採量（2018 年資料）。",
+      "diagram": null,
+      "src": [
+        "x2",
+        "x8",
+        "x3",
+        "x1"
+      ]
+    },
+    {
+      "name": "東西向輸油管",
+      "tag": "輸送",
+      "lead": "一條橫越沙漠的油管，讓東岸的原油不必坐船過荷莫茲海峽，也能從紅海出口。",
+      "body": "沙國的大油田都在東岸，油輪出海要過狹窄的荷莫茲海峽。1980 年代兩伊戰爭期間，公司蓋了 1,200 公里的油管通到紅海的延布，沿途用加壓站接力推送。原本每天最多輸 500 萬桶；2026 年 3 月把原本送天然氣液的第二條管線改裝原油，八天內拉到 700 萬桶。限制有兩個：港口裝船跟不上，延布碼頭每天約只能裝 400 萬到 450 萬桶；加壓站也怕攻擊，2026 年 9 月有三座受損，全線停輸，重啟後要好幾週才能恢復滿載。",
+      "why": "公司說 2026 年戰事期間，這條管線約 15 天就賺回當年的建造成本。第二季平均每桶賣 108.1 美元，產量雖少，上游獲利仍比前一年多 14%。",
+      "diagram": {
+        "type": "flow",
+        "title": "原油怎麼繞過荷莫茲海峽",
+        "steps": [
+          {
+            "icon": "oilwell",
+            "label": "東部油田",
+            "note": "加瓦爾等油田產油"
+          },
+          {
+            "icon": "refinery",
+            "label": "阿布蓋格",
+            "note": "去掉易揮發氣體，讓原油穩定"
+          },
+          {
+            "icon": "motor",
+            "label": "加壓站",
+            "note": "沿途一站接一站往西推"
+          },
+          {
+            "icon": "pipeline",
+            "label": "橫越沙漠",
+            "note": "1,200 公里，最多日送 700 萬桶"
+          },
+          {
+            "icon": "ship",
+            "label": "延布港",
+            "note": "在紅海岸裝上油輪"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "x9",
+        "x10",
+        "x11",
+        "x12",
+        "x39",
+        "x2"
+      ]
+    },
+    {
+      "name": "頁岩氣水力壓裂",
+      "tag": "天然氣開採",
+      "lead": "用高壓液體把地下幾千公尺深的緻密岩石撐出裂縫，鎖在裡面的天然氣才流得出來。",
+      "body": "一般氣田的岩石有空隙，鑽進去氣就會自己冒出來。頁岩很緻密，氣鎖在層與層之間，得先鑽水平井，再把摻了沙的液體用高壓灌進去，把岩石撐裂；液體退出後，沙粒留在縫裡撐著，讓氣沿縫流進井裡。這種做法要用大量的水，在沙漠尤其麻煩。阿美開發出可用海水取代淡水的壓裂液，也把採油帶出的水回收再用。鑽井用會走路的鑽機，整座移到下一口井，效率較高。目前賈富拉第一期氣廠每天處理 4.5 億立方英尺。",
+      "why": "沙國發電還在燒原油。公司預計非傳統天然氣全面投產後，每天可替下約 50 萬桶原油，拿去做價值更高的產品，附帶的凝結油也能賣錢。",
+      "diagram": {
+        "type": "compare",
+        "title": "傳統氣田與頁岩氣田",
+        "left": {
+          "title": "傳統氣田",
+          "icon": "flame",
+          "points": [
+            "岩石有空隙，氣會流動",
+            "鑽進氣層就能開採",
+            "不必先把岩石壓裂"
+          ]
+        },
+        "right": {
+          "title": "賈富拉頁岩氣",
+          "icon": "drop",
+          "points": [
+            "氣鎖在緻密的頁岩裡",
+            "水平井加高壓液體撐出裂縫",
+            "可用海水，省下淡水"
+          ]
+        }
+      },
+      "src": [
+        "x13",
+        "x14",
+        "x15",
+        "x3"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "阿美把福利分成沙國籍與外籍兩套：沙國員工有補充退休金、購屋貸款與公費留學，外籍員工有住房、子女學校與長假。以下依徵才網頁與年報整理，實際依職等與合約而定。",
+    "items": [
+      {
+        "cat": "休假",
+        "title": "外籍員工年假",
+        "value": "最多 38 天",
+        "body": "以日曆天計算的有薪年假，另有 9 到 11 天國定假日。國定假日天數每年略有不同。",
+        "src": [
+          "x17"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "八折買公司股票",
+        "value": "8 折",
+        "body": "員工購股計畫以市價八折認購，買進後要持有滿一年。2025 年發出約 4,200 萬股。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "儲蓄計畫相對提撥",
+        "value": "最高 100%",
+        "body": "沙國員工自願存錢，離職時公司依年資加碼：滿一年加存款的 5%，滿十年最多加到 100%。",
+        "src": [
+          "x16"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "補充退休金",
+        "value": "每年資 2%",
+        "body": "沙國員工退休金以最後兩年平均薪資的 2% 乘上年資計算，與政府社會保險合併成終身收入。",
+        "src": [
+          "x16"
+        ]
+      },
+      {
+        "cat": "員工優惠",
+        "title": "免息購屋貸款",
+        "value": "免息",
+        "body": "符合資格的沙國員工可借錢買房或自建，從薪水按月扣還；部分人還能免費分到公司開發的建地。",
+        "src": [
+          "x16",
+          "x1"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "員工與眷屬免費醫療",
+        "value": null,
+        "body": "由約翰霍普金斯阿美醫療（JHAH）或特約醫院提供；沙國員工的牙科治療要自付費用。",
+        "src": [
+          "x16",
+          "x17"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "公司自辦的學校",
+        "value": "1940 年起",
+        "body": "外籍員工子女可讀營區內的美式課程學校，從學齡前到九年級；也可申請補助讀國際學校或海外寄宿學校。",
+        "src": [
+          "x17",
+          "x18"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "公費念大學",
+        "value": "月領 4,000 里亞爾",
+        "body": "沙國高中畢業生錄取後，先在達蘭讀一年預備課程並領津貼（約 1,067 美元），再由公司出錢送出國念學士，畢業後安排進公司。",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "cat": "飲食與交通",
+        "title": "社區餐廳、球場與巴士",
+        "value": "免費巴士",
+        "body": "四個公司社區都有三餐供應的食堂，泳池、健身房、高爾夫球場與海灘免費使用，冷氣巴士接送上班與購物。",
+        "src": [
+          "x17",
+          "x20"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "埃克森美孚",
+      "country": "美國",
+      "field": "原油、天然氣、煉油",
+      "body": "2025 年產量是 40 多年來最高。成長來自美國二疊紀盆地與蓋亞那，出口不必經過荷莫茲海峽。",
+      "metric": {
+        "label": "2025 年日產量",
+        "value": "470 萬桶油當量"
+      },
+      "src": [
+        "x21"
+      ]
+    },
+    {
+      "name": "俄羅斯石油（Rosneft）",
+      "country": "俄羅斯",
+      "field": "對中國、印度的原油銷售",
+      "body": "俄國最大產油商。俄國與沙國同是中國前幾大原油來源。公司說高利率、高稅負與一次性因素使 2025 年獲利大減。",
+      "metric": {
+        "label": "2025 年淨利年減",
+        "value": "73%"
+      },
+      "src": [
+        "x23",
+        "x24"
+      ]
+    },
+    {
+      "name": "ADNOC（阿布達比國家石油）",
+      "country": "阿拉伯聯合大公國",
+      "field": "波斯灣原油",
+      "body": "阿聯 2026 年 5 月退出 OPEC，不再受配額限制。戰前日產 340 萬桶，目標 2027 年產能 500 萬桶。",
+      "metric": {
+        "label": "阿聯日產能",
+        "value": "485 萬桶"
+      },
+      "src": [
+        "x22"
+      ]
+    },
+    {
+      "name": "雪佛龍",
+      "country": "美國",
+      "field": "原油、天然氣、煉油",
+      "body": "前身就是 1933 年拿到沙國特許權的加州標準石油。2025 年併入 Hess，產量創紀錄，油價下跌使淨利少三成。",
+      "metric": {
+        "label": "2025 年淨利",
+        "value": "124.8 億美元"
+      },
+      "src": [
+        "x25",
+        "x2"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "沙國政府直接持股 81.48%，主權基金與旗下公司再持有 16%，在外流通的不到 2.5%。原油產量上限也由政府決定，小股東很難左右公司。沙國股市 2026 年 2 月起開放所有外國人直接買賣。",
+    "asOf": "2025-12-31",
+    "items": [
+      {
+        "name": "沙烏地阿拉伯政府",
+        "type": "政府",
+        "pct": 81.48,
+        "note": "直接持有，2024 年賣出 0.7%"
+      },
+      {
+        "name": "公共投資基金（PIF）與旗下公司",
+        "type": "政府",
+        "pct": 16.0,
+        "note": "沙國主權基金，分三次受讓"
+      },
+      {
+        "name": "公眾股東",
+        "type": "機構",
+        "pct": 2.48,
+        "note": "含散戶與員工，外資約占兩成七"
+      },
+      {
+        "name": "公司庫藏股",
+        "type": "公司",
+        "pct": 0.04,
+        "note": "留給員工持股計畫用"
+      }
+    ],
+    "src": [
+      "x1",
+      "x26"
+    ]
+  },
+  "capital": {
+    "intro": "錢主要發給股東，也就是沙國政府。2023、2024 年在固定股利外加發績效股利，2024 年發出 1,242.5 億美元，超過當年自由現金流 853 億；2025 年降回 854.5 億。資本支出逐年增加，多用在天然氣與維持產能。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": 10.3,
+        "capex": 319.1,
+        "buyback": 0,
+        "dividend": 750.2
+      },
+      {
+        "fy": "FY2022",
+        "rnd": 11.8,
+        "capex": 376.4,
+        "buyback": 0,
+        "dividend": 750.2
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 13.9,
+        "capex": 422.2,
+        "buyback": 0,
+        "dividend": 977.8
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 15.5,
+        "capex": 503.7,
+        "buyback": 10.0,
+        "dividend": 1242.5
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 14.5,
+        "capex": 507.9,
+        "buyback": 0,
+        "dividend": 854.5
+      }
+    ],
+    "note": "研發為損益表認列數。資本支出不含對外投資。股利只算付給母公司股東的部分。2024 年買回的股票來自政府釋股，供員工持股計畫；2026 年 3 月另核准最多 30 億美元買回，9 月底已用 6.1 億。",
+    "src": [
+      "x30",
+      "x29",
+      "x28",
+      "x27",
+      "x1",
+      "x40"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2020",
+      "name": "SABIC（70%）",
+      "value": 691,
+      "body": "向主權基金買下沙國最大石化公司七成股權。石化景氣轉差，2025 年起陸續賣掉歐美業務。",
+      "src": [
+        "x31",
+        "x1"
+      ]
+    },
+    {
+      "year": "2023",
+      "name": "榮盛石化（10%）",
+      "value": 34,
+      "body": "入股中國民營石化廠，換到對浙江石化每天 48 萬桶的長期供油權。",
+      "src": [
+        "x28"
+      ]
+    },
+    {
+      "year": "2023",
+      "name": "Valvoline 全球產品事業",
+      "value": 27.6,
+      "body": "買下美國潤滑油品牌的全球產品事業全部股權，與自家基礎油業務互補。",
+      "src": [
+        "x28"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "HUMAIN（49%）",
+      "value": 26,
+      "body": "與主權基金共同持有的 AI 公司，除現金外還移轉自家 AI 與運算資產。",
+      "src": [
+        "x32"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "Petro Rabigh（增持 22.5%）",
+      "value": 7.0,
+      "body": "向日本住友化學買股，對這家紅海岸煉油石化廠的持股升到約六成，正升級設備提高產品價值。",
+      "src": [
+        "x1"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "HORSE Powertrain（10%）",
+      "value": 6.9,
+      "body": "與雷諾、吉利合作的引擎公司，生產燃油車與油電混合車用的動力系統。",
+      "src": [
+        "x1"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "福建煉化合資案（25%）",
+      "value": 6.7,
+      "body": "與中國石化等合蓋每天 32 萬桶的煉油石化廠，預計 2030 年完工。金額為首筆投資。",
+      "src": [
+        "x1"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "Esmax（100%）",
+      "value": 3.7,
+      "body": "買下智利的加油站與燃料通路商，是阿美在南美的第一筆零售投資。",
+      "src": [
+        "x1"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "公司強調自家開採過程的碳排很低，目標 2050 年自家營運淨零。批評者則說，油氣被買家燒掉的排放才是大宗，公司目標沒有納入。",
+    "items": [
+      {
+        "label": "2025 年自家營運直接排放",
+        "value": "5,800 萬噸",
+        "note": "二氧化碳當量，年增 3.4%",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "label": "2025 年上游碳強度",
+        "value": "每桶 10.0 公斤",
+        "note": "每桶油當量，前一年 9.7 公斤",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "label": "歸給阿美的 2025 年排放",
+        "value": "18.6 億噸",
+        "note": "InfluenceMap 估計，全球最多",
+        "src": [
+          "x33"
+        ]
+      },
+      {
+        "label": "2025 年淡水用量",
+        "value": "7,850 萬立方公尺",
+        "note": "年減 5.4%",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "label": "累計種植紅樹林",
+        "value": "逾 4,900 萬棵",
+        "note": "2025 年約種 600 萬棵",
+        "src": [
+          "x1",
+          "x3"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "阿美的油還能挖多久？",
+      "a": "照 2025 年底的帳面，特許權範圍內還有 2,472 億桶油當量，除以當年日產量 1,289 萬桶，約可挖 52 年。這是簡單除法，實際會變：新探勘會增加儲量，產量也由沙國政府決定。數字還含天然氣，單看原油與凝結油是 1,865 億桶。",
+      "src": [
+        "x1"
+      ]
+    },
+    {
+      "q": "油價大漲，阿美就能全部賺走嗎？",
+      "a": "不能。沙國政府按油價分級抽權利金：每桶 70 美元以下抽 15%，70 到 100 美元的部分抽 45%，超過 100 美元的部分抽 80%。扣掉成本後還要再繳所得稅。2025 年母公司付給政府的稅與權利金約 898 億美元，另付政府股利約 697 億。",
+      "src": [
+        "x1"
+      ]
+    },
+    {
+      "q": "荷莫茲海峽受阻，阿美怎麼出口？",
+      "a": "改走紅海。2026 年 3 月公司把東西向輸油管推到每天 700 萬桶，從延布等港裝船，也動用海外儲槽。但產量仍受影響，第二季油氣日產量掉到 946 萬桶油當量，第三季回到 1,105 萬桶，前一年同季是 1,327 萬桶。",
+      "src": [
+        "x9",
+        "x39",
+        "x40"
+      ]
+    },
+    {
+      "q": "公司說碳排低，為什麼還被列為最大排放者？",
+      "a": "兩邊算的範圍不同。阿美公布的是開採過程，每桶約 10 公斤二氧化碳，公司說在主要產油商中偏低。InfluenceMap 把賣出的油氣燃燒後的排放也算進來，所以排第一。2023 年聯合國人權專家曾去信公司，質疑它的擴產與氣候目標衝突。",
+      "src": [
+        "x1",
+        "x33",
+        "x34"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "第一口油井流了 45 年",
+      "body": "1938 年出油的達曼 7 號井累計產油逾 3,200 萬桶，1982 年因需求低迷才關閉。員工說，它不用幫浦每天還能出 1,800 桶。",
+      "src": [
+        "x35"
+      ]
+    },
+    {
+      "title": "國王帶 500 輛車看油田",
+      "body": "1939 年春天，沙國國王率 2,000 人、500 輛車橫越沙漠來達蘭，在營地旁搭起 350 頂白帳篷，並親手打開第一批出口原油的閥門。",
+      "src": [
+        "x36",
+        "x35"
+      ]
+    },
+    {
+      "title": "辦公室小弟當上執行長",
+      "body": "Ali Al-Naimi 少年時因哥哥過世，接下他在阿美月薪 90 里亞爾的工作，1988 年成為首位沙國籍執行長，後來當了石油部長。",
+      "src": [
+        "x38"
+      ]
+    },
+    {
+      "title": "油田旁養了 351 隻大羚羊",
+      "body": "阿拉伯大羚羊 1972 年野外只剩 11 隻。阿美在謝巴油田旁圍起保護區復育，2025 年有 351 隻，另有 62 隻鴕鳥。",
+      "src": [
+        "x37"
+      ]
+    },
+    {
+      "title": "為了省錢，造了 27 座島",
+      "body": "馬尼法油田在淺海，公司蓋 27 座人工島、用堤道相連，改用便宜的陸上鑽機開採，支出比一般海上開發少約 27%。",
+      "src": [
+        "x2"
+      ]
+    }
+  ],
+  "sources": {
+    "x1": {
+      "title": "Annual Report 2025",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf",
+      "date": "2026-03-10"
+    },
+    "x2": {
+      "title": "Saudi Aramco Prospectus (IPO)",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/images/investors/saudi-aramco-prospectus-en-051219.pdf",
+      "date": "2019-11"
+    },
+    "x3": {
+      "title": "2025 Sustainability Report",
+      "publisher": "Saudi Aramco",
+      "url": "https://india.aramco.com/-/media/aramcoindia/sustainability/aramco-sustainability-reports/2025-saudi-aramco-sustainability-report-full-en.pdf",
+      "date": "2026"
+    },
+    "x4": {
+      "title": "Houthi attack hits Aramco’s historic nerve centre in Saudi Arabia",
+      "publisher": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/10/14/houthi-attack-hits-aramcos-historic-nerve-centre-in-saudi-arabia/",
+      "date": "2026-10-14"
+    },
+    "x5": {
+      "title": "Shaybah oil field and recovery plant",
+      "publisher": "Saudi Aramco",
+      "url": "https://aramco.com/en/who-we-are/mega-projects/shaybah",
+      "date": null
+    },
+    "x6": {
+      "title": "Attack on Saudi Aramco’s Jazan refinery kills worker, halts some operations",
+      "publisher": "Zawya（路透）",
+      "url": "https://www.zawya.com/en/business/oil-gas/attack-on-saudi-aramcos-jazan-refinery-kills-worker-halts-some-operations-2563428",
+      "date": "2026-11-26"
+    },
+    "x7": {
+      "title": "Global research centers",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/what-we-do/energy-innovation/global-research-centers",
+      "date": null
+    },
+    "x8": {
+      "title": "Ambitious Achievement: Qurayyah seawater backfilling Master Gas System since 1978",
+      "publisher": "Aramco Life（The Arabian Sun）",
+      "url": "https://www.aramcolife.com/en/publications/the-arabian-sun/articles/2021/week-05/qurayyah-seawater-mgs",
+      "date": "2021-01-27"
+    },
+    "x9": {
+      "title": "Q1 2026 Results Webcast Presentation Script",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q1/saudi-aramco-q1-2026-webcast-presentation-script-english.pdf",
+      "date": "2026-05-10"
+    },
+    "x10": {
+      "title": "Q3 2026 Results Webcast Presentation Script",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-webcast-presentation-script-english.pdf",
+      "date": "2026-11-03"
+    },
+    "x11": {
+      "title": "East–West Crude Oil Pipeline",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/East%E2%80%93West_Crude_Oil_Pipeline",
+      "date": null
+    },
+    "x12": {
+      "title": "Saudi Arabia restarts East-West oil pipeline, sources say",
+      "publisher": "The Korea Times（路透）",
+      "url": "https://www.koreatimes.co.kr/world/20260923/saudi-arabia-restarts-east-west-oil-pipeline-sources-say",
+      "date": "2026-09-23"
+    },
+    "x13": {
+      "title": "Unconventional resources",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/creating-value/products/gas/unconventional-resources",
+      "date": null
+    },
+    "x14": {
+      "title": "Jafurah: the jewel of our unconventional gas program",
+      "publisher": "Saudi Aramco",
+      "url": "https://aramco.com/en/magazine/elements/2022/jafurah-the-jewel-of-our-unconventional-gas-program",
+      "date": "2022-12-29"
+    },
+    "x15": {
+      "title": "Aramco Achieves Startup of the ‘Jewel’ of Its Unconventional Gas Ambitions",
+      "publisher": "JPT（SPE）",
+      "url": "https://jpt.spe.org/aramco-achieves-startup-of-the-jewel-of-its-unconventional-gas-ambitions",
+      "date": "2026-02"
+    },
+    "x16": {
+      "title": "Our offer for Saudi employees",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/careers/for-saudi-applicants/jobs-and-benefits/our-offer",
+      "date": null
+    },
+    "x17": {
+      "title": "Rewards and benefits（外籍員工）",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/careers/for-international-applicants/your-benefits",
+      "date": null
+    },
+    "x18": {
+      "title": "International schools",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/careers/for-international-applicants/international-schools",
+      "date": null
+    },
+    "x19": {
+      "title": "College degree program",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/careers/for-saudi-applicants/student-opportunities/college-degree-program",
+      "date": null
+    },
+    "x20": {
+      "title": "Life in Saudi Arabia",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/careers/for-international-applicants/life-in-saudi-arabia",
+      "date": null
+    },
+    "x21": {
+      "title": "ExxonMobil post 2025 earnings of $28.8 billion",
+      "publisher": "Oil & Gas Journal",
+      "url": "https://ogj.com/general-interest/companies/news/55354309/exxonmobil-post-2025-earnings-of-288-billion",
+      "date": "2026-01-30"
+    },
+    "x22": {
+      "title": "UAE announces it will leave Opec",
+      "publisher": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/04/28/uae-announces-it-will-leave-opec/",
+      "date": "2026-04-28"
+    },
+    "x23": {
+      "title": "Russian Oil Giant Rosneft Announces 73% Drop in 2025 Net Income",
+      "publisher": "Kyiv Post",
+      "url": "https://www.kyivpost.com/post/73011",
+      "date": "2026-04-01"
+    },
+    "x24": {
+      "title": "Where China gets its oil: Crude imports in 2025 reveal stockpiling and changing fortunes of certain suppliers",
+      "publisher": "哥倫比亞大學全球能源政策中心",
+      "url": "https://www.energypolicy.columbia.edu/where-china-gets-its-oil-crude-imports-in-2025-reveal-stockpiling-and-changing-fortunes-of-certain-suppliers-including-those-sanctioned/",
+      "date": "2026-01-29"
+    },
+    "x25": {
+      "title": "Chevron Q4 2025 net income drops 12.5% to $2.84bn",
+      "publisher": "Offshore Technology",
+      "url": "https://www.offshore-technology.com/news/chevron-q4-2025-net-income-drops/",
+      "date": "2026-02-02"
+    },
+    "x26": {
+      "title": "Saudi listed securities now open to all foreign investors",
+      "publisher": "Ashurst",
+      "url": "https://www.ashurstperkinscoie.com/en/insights/saudi-listed-securities-now-open-to-all-foreign-investors",
+      "date": "2026-01"
+    },
+    "x27": {
+      "title": "Annual Report 2024",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/annual-reports/saudi-aramco-ara-2024-english.pdf",
+      "date": "2025-03"
+    },
+    "x28": {
+      "title": "Annual Report 2023",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/annual-reports/saudi-aramco-ara-2023-english.pdf",
+      "date": "2024-03"
+    },
+    "x29": {
+      "title": "Annual Report 2022",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/annual-reports/saudi-aramco-ara-2022-english.pdf",
+      "date": "2023-03"
+    },
+    "x30": {
+      "title": "Annual Report 2021",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/annual-reports/saudi-aramco-ara-2021-english.pdf",
+      "date": "2022-03"
+    },
+    "x31": {
+      "title": "Annual Report 2020",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/annual-reports/saudi-aramco-ara-2020-english.pdf",
+      "date": "2021-03"
+    },
+    "x32": {
+      "title": "PIF and Aramco close HUMAIN transaction to accelerate HUMAIN’s global growth",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/news-media/news/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humains-global-growth",
+      "date": "2026-11-01"
+    },
+    "x33": {
+      "title": "Emissionen fossiler Konzerne: Erdgas treibt den Rekord（引述 InfluenceMap《Carbon Majors 2025》）",
+      "publisher": "CleanThinking.de",
+      "url": "https://www.cleanthinking.de/emissionen-fossiler-konzerne-rekord-2025/",
+      "date": "2026-12-10"
+    },
+    "x34": {
+      "title": "UN experts challenge Saudi Aramco over climate change",
+      "publisher": "Dawn（AFP）",
+      "url": "https://www.dawn.com/news/1772509",
+      "date": "2023-08-27"
+    },
+    "x35": {
+      "title": "This Day in History (1988): Marking the 50th anniversary of Well No. 7",
+      "publisher": "Aramco Life（The Arabian Sun）",
+      "url": "https://aramcolife.com/en/publications/the-arabian-sun/articles/2023/week-09-articles/this-day-in-history-march-2-2023",
+      "date": "2023-03-02"
+    },
+    "x36": {
+      "title": "Well Done, Well Seven",
+      "publisher": "Aramco World",
+      "url": "https://archive.aramcoworld.com/issue/198803/well.done.well.seven.htm",
+      "date": "1988-05"
+    },
+    "x37": {
+      "title": "Shaybah wildlife sanctuary",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/sustainability/environment/biodiversity-initiatives/shaybah-wildlife-sanctuary",
+      "date": null
+    },
+    "x38": {
+      "title": "Saudi Arabia’s enduring energy minister",
+      "publisher": "Arab News",
+      "url": "https://www.arabnews.com/node/1028491",
+      "date": null
+    },
+    "x39": {
+      "title": "H1 2026 Results Webcast Presentation Script",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/h1/saudi-aramco-h1-2026-webcast-presentation-script-english.pdf",
+      "date": "2026-08-04"
+    },
+    "x40": {
+      "title": "Third Quarter and Nine Months Interim Report 2026",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+      "date": "2026-11-03"
+    },
+    "x41": {
+      "title": "Ghawar Field",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ghawar_Field",
+      "date": null
+    },
+    "x42": {
+      "title": "Our history",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/who-we-are/overview/our-history",
+      "date": null
+    }
+  }
+}

@@ -1,0 +1,1047 @@
+{
+ "slug": "amazon",
+ "sites": {
+  "intro": "總部在西雅圖，第二總部在華盛頓特區旁的阿靈頓，歐洲總部在盧森堡。2025 年底全球使用面積約 7,600 萬平方公尺，近九成是倉庫、資料中心與相關設施。機房從維吉尼亞州起家，現在往印第安納州與台北擴張。",
+  "items": [
+   {
+    "name": "西雅圖總部園區",
+    "city": "西雅圖",
+    "country": "美國",
+    "lat": 47.616,
+    "lng": -122.339,
+    "kind": "總部",
+    "body": "與貝爾維尤合計逾 50 棟大樓。2026 年 2 月西雅圖約 4.9 萬人，比 2020 年少 1.1 萬人。",
+    "src": [
+     "x1",
+     "x2"
+    ]
+   },
+   {
+    "name": "第二總部 HQ2",
+    "city": "阿靈頓",
+    "country": "美國",
+    "lat": 38.858,
+    "lng": -77.054,
+    "kind": "總部",
+    "body": "近 8,500 人上班。原本預計 2024 年前創造 1 萬個職缺，二期工程自 2023 年起暫停。",
+    "src": [
+     "x3"
+    ]
+   },
+   {
+    "name": "盧森堡歐洲總部",
+    "city": "盧森堡",
+    "country": "盧森堡",
+    "lat": 49.611,
+    "lng": 6.13,
+    "kind": "總部",
+    "body": "歐洲業務的管理中心。2025 年 12 月傳出裁減 370 人，約占當地員工 8.5%。",
+    "src": [
+     "x4"
+    ]
+   },
+   {
+    "name": "北維吉尼亞機房群",
+    "city": "勞登郡一帶",
+    "country": "美國",
+    "lat": 39.03,
+    "lng": -77.48,
+    "kind": "資料中心",
+    "body": "AWS 在 2006 年開張時的第一批機房所在地。2010 年起，亞馬遜在全州投資逾 1,900 億美元。",
+    "src": [
+     "x5",
+     "x3"
+    ]
+   },
+   {
+    "name": "Project Rainier 園區",
+    "city": "新卡萊爾",
+    "country": "美國",
+    "lat": 41.7,
+    "lng": -86.51,
+    "kind": "資料中心",
+    "body": "給 Anthropic 用的 AI 機房群。Epoch AI 估計運算設備用電約 1 GW，造價 393 億美元。",
+    "src": [
+     "x6"
+    ]
+   },
+   {
+    "name": "AWS 台北區域",
+    "city": "台北",
+    "country": "台灣",
+    "lat": 25.05,
+    "lng": 121.53,
+    "kind": "資料中心",
+    "body": "2025 年 6 月啟用，有三組電力與冷卻各自獨立的機房，企業可以把資料留在台灣境內。",
+    "src": [
+     "x7"
+    ]
+   },
+   {
+    "name": "什里夫波特物流中心",
+    "city": "什里夫波特",
+    "country": "美國",
+    "lat": 32.47,
+    "lng": -93.87,
+    "kind": "物流",
+    "body": "五層樓、約 28 萬平方公尺，機器人數量是一般倉庫的 10 倍，滿載時會僱 2,500 人。",
+    "src": [
+     "x8"
+    ]
+   },
+   {
+    "name": "亞馬遜航空樞紐",
+    "city": "希布倫",
+    "country": "美國",
+    "lat": 39.05,
+    "lng": -84.66,
+    "kind": "物流",
+    "body": "2021 年啟用的貨機轉運中心，投資 15 億美元，占地逾 240 公頃，規劃 2,000 多個工作。",
+    "src": [
+     "x9"
+    ]
+   },
+   {
+    "name": "布里斯本機器人倉庫",
+    "city": "布里斯本",
+    "country": "澳洲",
+    "lat": -27.77,
+    "lng": 153.02,
+    "kind": "物流",
+    "body": "興建中，投資逾 7.5 億澳幣，面積 15 萬平方公尺，2028 年完工後一年可處理逾 1.25 億件包裹。",
+    "src": [
+     "x10"
+    ]
+   },
+   {
+    "name": "韋斯特伯勒機器人廠",
+    "city": "韋斯特伯勒",
+    "country": "美國",
+    "lat": 42.27,
+    "lng": -71.62,
+    "kind": "生產",
+    "body": "約 3.3 萬平方公尺，製造分揀設備；同州的北雷丁廠組裝搬貨架的 Hercules 機器人。",
+    "src": [
+     "x11"
+    ]
+   },
+   {
+    "name": "Leo 衛星工廠",
+    "city": "柯克蘭",
+    "country": "美國",
+    "lat": 47.68,
+    "lng": -122.18,
+    "kind": "生產",
+    "body": "約 1.6 萬平方公尺，自行製造低軌網路衛星，產能全開時每天最多造 5 顆。",
+    "src": [
+     "x12"
+    ]
+   },
+   {
+    "name": "甘迺迪太空中心衛星廠房",
+    "city": "梅里特島",
+    "country": "美國",
+    "lat": 28.52,
+    "lng": -80.68,
+    "kind": "發射與測試",
+    "body": "衛星上火箭前的最後一站，總投資逾 1.4 億美元，可以同時準備三次發射任務。",
+    "src": [
+     "x13"
+    ]
+   },
+   {
+    "name": "奧斯汀晶片實驗室",
+    "city": "奧斯汀",
+    "country": "美國",
+    "lat": 30.4,
+    "lng": -97.72,
+    "kind": "研發",
+    "body": "Annapurna Labs 在這裡開發 Trainium 晶片，2026 年 3 月讓媒體入內參觀。",
+    "src": [
+     "x14"
+    ]
+   },
+   {
+    "name": "海得拉巴園區",
+    "city": "海得拉巴",
+    "country": "印度",
+    "lat": 17.42,
+    "lng": 78.34,
+    "kind": "辦公室",
+    "body": "亞馬遜全球最大的單棟辦公大樓，也是第一棟在美國以外自有的，設有 1.5 萬個工作位。",
+    "src": [
+     "x15"
+    ]
+   },
+   {
+    "name": "Cascade 小型核電廠",
+    "city": "里奇蘭",
+    "country": "美國",
+    "lat": 46.47,
+    "lng": -119.33,
+    "kind": "能源",
+    "body": "與電力公司合作的規劃案，最多 12 座小型反應爐、共 960 MW，目標 2030 年代發電。",
+    "src": [
+     "x16"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "倉儲機器人與隨機存放",
+   "tag": "物流自動化",
+   "lead": "東西哪裡有空就放哪裡，電腦記住位置，再派機器人把整座貨架搬到人面前。",
+   "body": "傳統倉庫替每種商品留固定位置，空間常閒置，撿貨員也要走很遠。亞馬遜反過來做：員工把商品塞進任何有空的格子，掃描條碼記下位置，同一種牙膏可能散在 50 處。訂單進來，系統挑最近的一座貨架，讓扁平的 Hercules 機器人鑽到底下抬起，沿地面標記開到撿貨站，最多能扛 567 公斤。限制在取放：格子又擠又亂，機械手很難判斷和施力，這一步仍以人工為主，有觸覺的 Vulcan 機器人才剛接手一部分。",
+   "why": "德意志銀行 2016 年估計，下單到出貨從 60 至 75 分鐘縮到 15 分鐘，同樣面積多放 50% 的貨，租金與人力跟著省。",
+   "diagram": null,
+   "src": [
+    "x17",
+    "x18",
+    "x19",
+    "x20"
+   ]
+  },
+  {
+   "name": "區域化物流網",
+   "tag": "作業研究",
+   "lead": "把美國切成八個能自給自足的小區，貨先囤在附近，下單後就不必橫越全國。",
+   "body": "2021 年以前，美國任何一座倉庫都可能出貨給任何一位顧客。倉庫愈蓋愈多，運輸路線的組合暴增，成本上升、速度反而變慢。亞馬遜花一年半用最佳化模型重劃網路，2023 年 3 月上線八個互相連通的區域，再用機器學習預測各地會買什麼，先把貨擺進去。區內出貨比例從 62% 升到 76%。代價是同一件商品要在多個地方備貨，預測失準就會缺貨或積壓，冷門商品仍得跨區調度。",
+   "why": "公司論文說，美國每件商品的服務成本因此省下超過 0.45 美元，是 2018 年以來首次下降，當日與隔日到貨也能開給更多地區。",
+   "diagram": {
+    "type": "compare",
+    "title": "一件包裹怎麼送到你家",
+    "left": {
+     "title": "以前：全國一張網",
+     "icon": "globe",
+     "points": [
+      "任何倉庫都能出貨",
+      "62% 訂單由同區出貨",
+      "常要長途轉運"
+     ]
+    },
+    "right": {
+     "title": "現在：八個區域",
+     "icon": "pin",
+     "points": [
+      "熱門商品先囤在附近",
+      "76% 訂單由同區出貨",
+      "倉庫到顧客距離少 15%",
+      "中途轉手次數少 12%"
+     ]
+    }
+   },
+   "src": [
+    "x21",
+    "x22"
+   ]
+  },
+  {
+   "name": "S3 的抹除碼儲存",
+   "tag": "雲端儲存",
+   "lead": "把檔案切片、加上可推算的備援片，分散到很多硬碟，壞掉幾顆也救得回來。",
+   "body": "S3 是 AWS 的雲端儲存服務，用數千萬顆硬碟存放超過 500 兆個物件，硬碟每天都有故障。整份檔案多抄幾次很安全，但很占空間。S3 另外採用抹除碼：檔案切成 k 片，再算出 m 片同位片（用數學關係互相推算的備援資料），這些片只要任意留下 k 片就能還原。資料至少放在三個可用區，也就是彼此相隔數公里以上的機房群。限制是還原要額外讀取與計算，所以系統得不停巡檢修復，並避開太忙的硬碟。",
+   "why": "備援占的空間變少，AWS 才能把每 GB 月費從 2006 年的 15 美分降到約 2 美分，企業資料放進來後，也順手用它的運算與 AI 服務。",
+   "diagram": {
+    "type": "flow",
+    "title": "一個檔案怎麼存進 S3",
+    "steps": [
+     {
+      "icon": "document",
+      "label": "上傳檔案",
+      "note": "單一物件最大 50 TB"
+     },
+     {
+      "icon": "gear",
+      "label": "切成 k 片",
+      "note": "再算出 m 片同位片"
+     },
+     {
+      "icon": "datacenter",
+      "label": "分散存放",
+      "note": "至少三個可用區的硬碟"
+     },
+     {
+      "icon": "search",
+      "label": "巡檢修復",
+      "note": "發現劣化就自動重建"
+     },
+     {
+      "icon": "key",
+      "label": "讀回檔案",
+      "note": "湊滿任意 k 片即可還原"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "x23",
+    "x24",
+    "x25"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以下以美國員工為準，正職全職員工多半從第一天就適用。倉庫與辦公室員工用同一套健保方案，股票則看職級與工時。",
+  "items": [
+   {
+    "cat": "醫療與保險",
+    "title": "第一天就有健保",
+    "value": "每週 5 美元",
+    "body": "基本方案只保員工本人，週繳 5 美元，看家庭醫師與心理諮商自付 5 美元。2026 年有 5.1 萬人選這個方案。",
+    "src": [
+     "x26"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "產假與育嬰假",
+    "value": "最多 20 週",
+    "body": "生產的員工最多 20 週有薪假，伴侶最多 6 週，天數看年資。復職後 8 週內可以先減少工時。",
+    "src": [
+     "x26",
+     "x27"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "沒休完的假換成錢",
+    "value": null,
+    "body": "配偶的公司沒有帶薪育嬰假時，員工可以把自己沒用完的天數折成底薪領回。收養與代孕費用最多補助 1 萬美元。",
+    "src": [
+     "x28"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "進修學費預付",
+    "value": "5,250 美元",
+    "body": "Career Choice 計畫每年最多預付 5,250 美元，可讀學位或證照，美國合作學校逾 475 所。2025 年有 10.5 萬人參加。",
+    "src": [
+     "x29",
+     "x26"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "401(k) 相對提撥",
+    "value": "薪資 2%",
+    "body": "員工存進退休帳戶的頭 4% 薪水，公司補一半，等於最多 2%。做滿三年，公司補的部分才全歸自己。",
+    "src": [
+     "x28"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "限制型股票",
+    "value": null,
+    "body": "依職級發給限制型股票（分批到手的公司股票），每週排班 30 小時以上才符合資格，休育嬰假期間照常歸屬。",
+    "src": [
+     "x28"
+    ]
+   },
+   {
+    "cat": "員工優惠",
+    "title": "生鮮雜貨折扣",
+    "value": "8 折",
+    "body": "2026 年 10 月起，全食超市店內買 8 折，網購生鮮與日用品 9 折，都不設上限；另送 Prime 會員。",
+    "src": [
+     "x29"
+    ]
+   },
+   {
+    "cat": "飲食與交通",
+    "title": "通勤補助",
+    "value": null,
+    "body": "指定據點的辦公室員工可免費拿大眾運輸票卡，停車、腳踏車租用與共乘費用最多補助一半，部分地區有接駁車。",
+    "src": [
+     "x28"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "帶狗上班",
+    "value": null,
+    "body": "北美部分辦公室開放員工帶狗上班，要先登記。西雅圖總部有附消防栓的狗公園，櫃檯會發狗零食。",
+    "src": [
+     "x1",
+     "x30"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "沃爾瑪",
+   "country": "美國",
+   "field": "零售與電商",
+   "body": "用數千家門市就近出貨，生鮮領先。美國電商最近一季成長 23%，市集銷售增加近五成。",
+   "metric": {
+    "label": "全球電商年增率，截至 2026-10",
+    "value": "17%"
+   },
+   "src": [
+    "x31"
+   ]
+  },
+  {
+   "name": "微軟 Azure",
+   "country": "美國",
+   "field": "雲端運算",
+   "body": "企業本來就用它的辦公軟體與作業系統，順勢搬上 Azure。全球市占排第二，AWS 是 26%。",
+   "metric": {
+    "label": "2026 Q3 雲端基礎建設市占",
+    "value": "19%"
+   },
+   "src": [
+    "x32"
+   ]
+  },
+  {
+   "name": "Google 雲端",
+   "country": "美國",
+   "field": "雲端運算與 AI",
+   "body": "同樣自研 AI 晶片，2026 年第三季營收翻倍到 307 億美元，成長比 AWS 快，規模約為三分之二。",
+   "metric": {
+    "label": "2026 Q3 雲端基礎建設市占",
+    "value": "16%"
+   },
+   "src": [
+    "x32",
+    "x33"
+   ]
+  },
+  {
+   "name": "拼多多與 Temu",
+   "country": "中國",
+   "field": "低價跨境電商",
+   "body": "母公司 PDD 靠低價商品搶市場，2026 年第三季營收與一年前持平，並把行銷費用砍掉約 17%。",
+   "metric": {
+    "label": "2026 Q3 營收",
+    "value": "162 億美元"
+   },
+   "src": [
+    "x34"
+   ]
+  },
+  {
+   "name": "SpaceX 的 Starlink",
+   "country": "美國",
+   "field": "衛星網路",
+   "body": "低軌衛星上網的領先者，已有上千萬名用戶。亞馬遜的 Leo 起步較晚，部分衛星還要請它發射。",
+   "metric": {
+    "label": "消費者用戶，2026-09",
+    "value": "1,360 萬"
+   },
+   "src": [
+    "x35",
+    "x36"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "一股一票，沒有特別投票權。創辦人貝佐斯仍是最大個人股東並擔任執行董事長，但持股不到一成，重大決議要靠大型基金支持。",
+  "asOf": "2026-09-30",
+  "items": [
+   {
+    "name": "Jeff Bezos",
+    "type": "創辦人",
+    "pct": 8.1,
+    "note": "2026 年 11 月 13 日申報數"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 6.92,
+    "note": null
+   },
+   {
+    "name": "先鋒資本管理",
+    "type": "機構",
+    "pct": 5.91,
+    "note": "先鋒集團拆分後的主體之一"
+   },
+   {
+    "name": "道富",
+    "type": "機構",
+    "pct": 3.7,
+    "note": null
+   },
+   {
+    "name": "富達（FMR）",
+    "type": "機構",
+    "pct": 2.98,
+    "note": null
+   },
+   {
+    "name": "Geode 資本管理",
+    "type": "機構",
+    "pct": 2.19,
+    "note": null
+   },
+   {
+    "name": "先鋒投資組合管理",
+    "type": "機構",
+    "pct": 1.09,
+    "note": "先鋒集團另一個主體"
+   }
+  ],
+  "src": [
+   "x37",
+   "x38",
+   "x39"
+  ]
+ },
+ "capital": {
+  "intro": "錢幾乎全花在機房、晶片與倉庫。2025 年資本支出是 2023 年的 2.7 倍，2026 年公司預估約 2,200 億美元。五年內只在 2022 年買回過 60 億美元股票，從未發放現金股利。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": 560.5,
+    "capex": 554.0,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2022",
+    "rnd": 732.1,
+    "capex": 583.2,
+    "buyback": 60.0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 856.2,
+    "capex": 481.3,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 885.4,
+    "capex": 776.6,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 1085.2,
+    "capex": 1283.2,
+    "buyback": 0,
+    "dividend": 0
+   }
+  ],
+  "note": "研發欄採財報的「技術與基礎設施」費用，含 AWS 機房營運成本，比一般定義的研發寬。資本支出為現金購置，已扣除處分收入與補助，不含融資租賃。",
+  "src": [
+   "x39",
+   "x40",
+   "x43",
+   "x42"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2026",
+   "name": "OpenAI 特別股",
+   "value": 500,
+   "body": "2026 年分三季付清，換到特別股，OpenAI 同時加碼向 AWS 租算力。",
+   "src": [
+    "x44"
+   ]
+  },
+  {
+   "year": "2023–2026",
+   "name": "Anthropic 投資",
+   "value": 180,
+   "body": "可轉債 80 億加特別股 100 億美元，2026 年 9 月底帳面值已達約 2,387 億美元。",
+   "src": [
+    "x44"
+   ]
+  },
+  {
+   "year": "2017",
+   "name": "全食超市",
+   "value": 137,
+   "body": "買下高價有機超市，取得實體門市與生鮮供應鏈，到今天仍是最大筆的整間收購。",
+   "src": [
+    "x45"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "Globalstar",
+   "value": 109,
+   "body": "衛星電信商，取得頻譜與手機直連衛星的技術，預計 2027 年完成交割。",
+   "src": [
+    "x44"
+   ]
+  },
+  {
+   "year": "2022",
+   "name": "米高梅影業",
+   "value": 86,
+   "body": "現金 61 億加承接債務 25 億美元，買到大批電影與影集片庫，補強 Prime Video。",
+   "src": [
+    "x43"
+   ]
+  },
+  {
+   "year": "2023",
+   "name": "One Medical",
+   "value": 35,
+   "body": "連鎖基層診所，會員付年費看診，目前併在北美部門底下。",
+   "src": [
+    "x39"
+   ]
+  },
+  {
+   "year": "2020",
+   "name": "Zoox",
+   "value": 12,
+   "body": "自駕計程車公司，價格為媒體報導值。2026 年 8 月在拉斯維加斯開始收費載客。",
+   "src": [
+    "x46",
+    "x47"
+   ]
+  },
+  {
+   "year": "2018",
+   "name": "Ring",
+   "value": 11.5,
+   "body": "視訊門鈴品牌，2023 年因隱私問題付 580 萬美元與聯邦貿易委員會和解。",
+   "src": [
+    "x45"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "公司承諾 2040 年達到淨零碳排，但 AI 機房大量興建，2025 年排放不減反增 16%。它說用電已連續三年百分之百由再生能源抵配，報告沒有公布總用電度數。",
+  "items": [
+   {
+    "label": "2025 年碳排放",
+    "value": "8,085 萬公噸",
+    "note": "年增 16%，76% 來自供應鏈等間接排放",
+    "src": [
+     "x26"
+    ]
+   },
+   {
+    "label": "外購電力的碳排放",
+    "value": "374 萬公噸",
+    "note": "年增 34%，主因是資料中心用電",
+    "src": [
+     "x26"
+    ]
+   },
+   {
+    "label": "無碳能源專案",
+    "value": "42 GW",
+    "note": "712 個以上，遍及 30 國，含未完工",
+    "src": [
+     "x26"
+    ]
+   },
+   {
+    "label": "資料中心用水效率",
+    "value": "0.12 公升／度",
+    "note": "每度電的取水量，比前一年少 20%",
+    "src": [
+     "x26"
+    ]
+   },
+   {
+    "label": "電動送貨車",
+    "value": "逾 5.2 萬輛",
+    "note": "2025 年底，目標 10 萬輛",
+    "src": [
+     "x26"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "為什麼 AWS 一當機，很多網站跟著掛？",
+   "a": "許多服務都把主機放在同一個區域，也就是北維吉尼亞的 us-east-1。2025 年 10 月 19 日深夜，AWS 內部資料庫 DynamoDB 的網址管理程式出錯，把地址清成空白，依賴它的其他服務連不上，連鎖反應持續約 14.5 小時才完全恢復。",
+   "src": [
+    "x48"
+   ]
+  },
+  {
+   "q": "亞馬遜為什麼從來不發股利？",
+   "a": "它把賺來的錢都拿去蓋倉庫和機房。截至 2026 年 9 月底的 12 個月，自由現金流是負 424 億美元，沒有多餘現金可發。《Motley Fool》統計，2026 年 8 月五家市值 3 兆美元以上的公司裡，只有它從沒發過股利。",
+   "src": [
+    "x49",
+    "x50"
+   ]
+  },
+  {
+   "q": "台灣有亞馬遜購物網站嗎？",
+   "a": "沒有台灣專屬的站點，消費者要從美國、日本等海外站下單，再看賣家寄不寄台灣。亞馬遜在台灣做的是另外兩件事：「全球開店」協助台灣賣家把貨賣到海外站點，以及 2025 年 6 月啟用的 AWS 台北區域。",
+   "src": [
+    "x51",
+    "x45",
+    "x7"
+   ]
+  },
+  {
+   "q": "貝佐斯還能控制亞馬遜嗎？",
+   "a": "他是執行董事長，持股約 8.1%，沒有超級投票權，不能單獨決定事情。委託書顯示，2026 年 2 月他另有約 6,800 萬股只能投票、不能處分。他也持續賣股，2024 年賣出約 136 億美元，2025 年約 57 億美元。",
+   "src": [
+    "x37",
+    "x38"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "辦公桌是用門板做的",
+   "body": "1995 年貝佐斯嫌桌子貴，到對街買門板裝上桌腳。後來門板桌成了節儉的象徵，公司還設了「門板桌獎」。",
+   "src": [
+    "x52"
+   ]
+  },
+  {
+   "title": "總部門口的免費香蕉",
+   "body": "2015 年起，西雅圖總部外的攤位免費送香蕉給任何路人，發香蕉的人叫 banista，一年多就送出 100 萬根。",
+   "src": [
+    "x53"
+   ]
+  },
+  {
+   "title": "硬碟疊起來直達太空站",
+   "body": "AWS 說，把 S3 用的數千萬顆硬碟疊起來，高度夠到國際太空站，幾乎還能再折返一次。",
+   "src": [
+    "x25"
+   ]
+  },
+  {
+   "title": "辦公室裡有四萬株植物",
+   "body": "西雅圖總部的 The Spheres 玻璃溫室種了 1,000 多種、4 萬株植物，員工可以進去開會或工作。",
+   "src": [
+    "x1"
+   ]
+  },
+  {
+   "title": "S3 起步只有 15 座機櫃",
+   "body": "2006 年剛上線時約 400 個儲存節點，總容量 1 PB。二十年後容量來到數百 EB，放大了十萬倍以上。",
+   "src": [
+    "x25"
+   ]
+  }
+ ],
+ "sources": {
+  "x1": {
+   "title": "Puget Sound Headquarters（HQ1）",
+   "publisher": "Amazon.jobs",
+   "url": "https://amazon.jobs/content/en/locations/hq1",
+   "date": null
+  },
+  "x2": {
+   "title": "Amazon is no longer Seattle's top employer, but its Bellevue headcount continues to climb",
+   "publisher": "KUOW",
+   "url": "https://www.kuow.org/economy/2026-02-27/amazon-is-no-longer-seattle-s-top-employer-but-its-bellevue-headcount-continues-to-climb",
+   "date": "2026-02-27"
+  },
+  "x3": {
+   "title": "Amazon's HQ2 hiring stalled in 2025",
+   "publisher": "Virginia Business",
+   "url": "https://virginiabusiness.com/amazons-hq2-hiring-stalled-in-2025/",
+   "date": null
+  },
+  "x4": {
+   "title": "Amazon is set to lay off 370 workers at its European HQ",
+   "publisher": "Engadget",
+   "url": "https://www.engadget.com/big-tech/amazon-is-set-to-lay-off-370-workers-at-its-european-hq-154037845.html",
+   "date": null
+  },
+  "x5": {
+   "title": "Learn about AWS's long-term commitment to Virginia",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
+   "date": "2023-06-07"
+  },
+  "x6": {
+   "title": "Anthropic-Amazon New Carlisle, Frontier Data Centers",
+   "publisher": "Epoch AI",
+   "url": "https://epoch.ai/data/ai-data-centers/directory/anthropic-amazon-new-carlisle",
+   "date": "2026-10-19"
+  },
+  "x7": {
+   "title": "Amazon Launches Infrastructure Region in Taiwan",
+   "publisher": "Amazon Press Center",
+   "url": "https://press.aboutamazon.com/2025/6/amazon-launches-infrastructure-region-in-taiwan",
+   "date": "2025-06-05"
+  },
+  "x8": {
+   "title": "Amazon unveils the next generation of fulfillment centers powered by AI and 10 times more robotics",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/operations/amazon-fulfillment-center-robotics-ai",
+   "date": "2024-10-09"
+  },
+  "x9": {
+   "title": "Welcome to the Amazon Air Hub",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/operations/welcome-to-the-amazon-air-hub",
+   "date": "2021-08-11"
+  },
+  "x10": {
+   "title": "Amazon is investing AU$750 million in a robotics fulfillment center in Australia",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/company-news/australia-robotics-fulfillment-center",
+   "date": "2026-03-10"
+  },
+  "x11": {
+   "title": "Amazon's sprawling warehouse robot factories offer a glimpse into modern US manufacturing",
+   "publisher": "Business Insider（AOL）",
+   "url": "https://www.aol.com/amazons-sprawling-warehouse-robot-factories-090001333.html",
+   "date": "2025-05-27"
+  },
+  "x12": {
+   "title": "Inside the Project Kuiper satellite production facility in Kirkland",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/innovation-at-amazon/inside-project-kuiper-satellite-facility-kirkland",
+   "date": "2024-06-27"
+  },
+  "x13": {
+   "title": "Amazon Leo payload processing facility at Kennedy Space Center",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-florida-satellite-facility",
+   "date": "2025-07-24"
+  },
+  "x14": {
+   "title": "An exclusive tour of Amazon's Trainium lab, the chip that's won over Anthropic, OpenAI, even Apple",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/03/22/an-exclusive-tour-of-amazons-trainium-lab-the-chip-thats-won-over-anthropic-openai-even-apple/",
+   "date": "2026-03-22"
+  },
+  "x15": {
+   "title": "Inside HYD13: Amazon's largest office building in the world at Hyderabad, India",
+   "publisher": "Amazon India",
+   "url": "https://www.aboutamazon.in/news/workplace/amazons-largest-office-building-is-in-hyderabad",
+   "date": "2024-03-05"
+  },
+  "x16": {
+   "title": "Cascade Advanced Energy Facility: Amazon's small modular reactor project",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/sustainability/amazon-smr-nuclear-energy",
+   "date": "2025-10-16"
+  },
+  "x17": {
+   "title": "This company built one of the world's most efficient warehouses by embracing chaos",
+   "publisher": "Quartz",
+   "url": "https://classic.qz.com/perfect-company-2/1172282/this-company-built-one-of-the-worlds-most-efficient-warehouses-by-embracing-chaos/",
+   "date": null
+  },
+  "x18": {
+   "title": "Amazon launches a new AI foundation model to power its robotic fleet and deploys its 1 millionth robot",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/operations/amazon-million-robots-ai-foundation-model",
+   "date": "2025-06-30"
+  },
+  "x19": {
+   "title": "Stowing Is a “Beautiful Problem” That Amazon Is Solving With Robots",
+   "publisher": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/amazon-warehouse-robots-2659064182",
+   "date": null
+  },
+  "x20": {
+   "title": "Meet the robots in Amazon's fulfillment centers",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/operations/amazon-robotics-robots-fulfillment-center",
+   "date": "2024-10-09"
+  },
+  "x21": {
+   "title": "Regionalize and Scale: Amazon's Fulfillment Network Design for Faster and Cheaper Delivery（摘要）",
+   "publisher": "INFORMS Journal on Applied Analytics（EconPapers）",
+   "url": "https://econpapers.repec.org/RePEc:inm:orinte:v:56:y:2026:i:1:p:23-41",
+   "date": null
+  },
+  "x22": {
+   "title": "Doug Herrington: How Amazon is delivering at its fastest speeds ever",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/operations/doug-herrington-amazon-prime-delivery-speed",
+   "date": "2023-07-31"
+  },
+  "x23": {
+   "title": "Building and operating a pretty big storage system called S3",
+   "publisher": "All Things Distributed",
+   "url": "https://www.allthingsdistributed.com/2023/07/building-and-operating-a-pretty-big-storage-system.html",
+   "date": "2023-07-27"
+  },
+  "x24": {
+   "title": "Amazon S3 FAQs",
+   "publisher": "AWS",
+   "url": "https://aws.amazon.com/s3/faqs/",
+   "date": null
+  },
+  "x25": {
+   "title": "Twenty years of Amazon S3 and building what's next",
+   "publisher": "AWS News Blog",
+   "url": "https://aws.amazon.com/blogs/aws/twenty-years-of-amazon-s3-and-building-whats-next/",
+   "date": "2026-03-13"
+  },
+  "x26": {
+   "title": "2025 Amazon Sustainability Report",
+   "publisher": "Amazon",
+   "url": "https://sustainability.aboutamazon.com/2025-amazon-sustainability-report.pdf",
+   "date": null
+  },
+  "x27": {
+   "title": "Employee Benefits",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/workplace/employee-benefits",
+   "date": null
+  },
+  "x28": {
+   "title": "U.S. Benefits (Excluding Hawaii)",
+   "publisher": "Amazon.jobs",
+   "url": "https://www.amazon.jobs/content/en/our-workplace/benefits-us",
+   "date": null
+  },
+  "x29": {
+   "title": "Amazon raises minimum starting pay and adds grocery, banking benefits",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/workplace/amazon-raises-minimum-starting-pay-adds-grocery-banking-benefits",
+   "date": null
+  },
+  "x30": {
+   "title": "Amazon headquarters Seattle photo tour",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/amazon-offices/amazon-headquarters-seattle-photo-tour",
+   "date": null
+  },
+  "x31": {
+   "title": "Walmart Releases Q3 FY27 Earnings",
+   "publisher": "Walmart",
+   "url": "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings",
+   "date": "2026-11-19"
+  },
+  "x32": {
+   "title": "Synergy: Enterprise cloud infrastructure spending jumped 55% YoY in Q3",
+   "publisher": "Data Center Dynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/synergy-enterprise-cloud-infrastructure-spending-jumped-55-yoy-in-q3/",
+   "date": "2026-10-30"
+  },
+  "x33": {
+   "title": "Google Cloud revenue doubles to $30.7bn, beating forecasts",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/google-cloud-revenue-doubles-q3-2026",
+   "date": "2026-10-28"
+  },
+  "x34": {
+   "title": "PDD Holdings Announces Third Quarter 2026 Unaudited Financial Results",
+   "publisher": "PDD Holdings（Finviz）",
+   "url": "https://finviz.com/news/425032/pdd-holdings-announces-third-quarter-2026-unaudited-financial-results",
+   "date": "2026-11-19"
+  },
+  "x35": {
+   "title": "SpaceX Third Quarter 2026 Results (Exhibit 99.1 to Form 8-K)",
+   "publisher": "SpaceX（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+   "date": "2026-10-20"
+  },
+  "x36": {
+   "title": "Amazon's Leo Satellite Network Tops 450 as SpaceX Rocket Adds 24 More",
+   "publisher": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/fd7c4158-d0c6-43b1-bd74-d9f4f9bdcfc5",
+   "date": "2026-12-22"
+  },
+  "x37": {
+   "title": "Who Holds Amazon.com, Inc. (AMZN)? Top 13F Holders at Q3 2026",
+   "publisher": "sec-api.io",
+   "url": "https://sec-api.io/insights/who-holds-amazon-com-inc-amzn-top-13f-holders-at-q3-2026-bezos-8-1-vanguard-7-9-sec-filing-analysis",
+   "date": "2026-12-11"
+  },
+  "x38": {
+   "title": "2026 Proxy Statement（DEF 14A）",
+   "publisher": "Amazon（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm",
+   "date": "2026-04-09"
+  },
+  "x39": {
+   "title": "Form 10-K for the fiscal year ended December 31, 2025",
+   "publisher": "Amazon（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+   "date": "2026-02-06"
+  },
+  "x40": {
+   "title": "Form 10-K for the fiscal year ended December 31, 2023",
+   "publisher": "Amazon（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+   "date": "2024-02-02"
+  },
+  "x42": {
+   "title": "Shareholder Meeting Q&A 2023",
+   "publisher": "Amazon Investor Relations",
+   "url": "https://s2.q4cdn.com/299287126/files/doc_downloads/2023/shareholder_meeting_qa_answers_2023.pdf",
+   "date": null
+  },
+  "x43": {
+   "title": "Form 10-K for the fiscal year ended December 31, 2022",
+   "publisher": "Amazon（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+   "date": "2023-02-03"
+  },
+  "x44": {
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "publisher": "Amazon（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "date": "2026-10-30"
+  },
+  "x45": {
+   "title": "Amazon (company)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Amazon_(company)",
+   "date": null
+  },
+  "x46": {
+   "title": "Why did Amazon just buy autonomous driving start-up Zoox?",
+   "publisher": "Yahoo",
+   "url": "https://news.yahoo.com/amazon-closes-1-2b-deal-183903830.html",
+   "date": null
+  },
+  "x47": {
+   "title": "Zoox launches first airport robotaxi service in major milestone",
+   "publisher": "FOX 32 Chicago",
+   "url": "https://www.fox32chicago.com/news/zoox-las-vegas-airport",
+   "date": "2026-09-06"
+  },
+  "x48": {
+   "title": "Summary of the Amazon DynamoDB Service Disruption in the Northern Virginia (US-EAST-1) Region",
+   "publisher": "AWS",
+   "url": "https://aws.amazon.com/message/101925/",
+   "date": null
+  },
+  "x49": {
+   "title": "Amazon Is the Only $3 Trillion Company That Has Never Paid a Dividend",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2026/08/13/amazon-is-the-only-3-trillion-company-that-has-nev/",
+   "date": "2026-08-13"
+  },
+  "x50": {
+   "title": "Amazon.com Announces Third Quarter Results",
+   "publisher": "Amazon（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
+   "date": "2026-10-29"
+  },
+  "x51": {
+   "title": "亞馬遜全球開店公布 2026 年發展策略，與全家、DPD 合作跨境寄件",
+   "publisher": "時報資訊（旺得富理財網）",
+   "url": "https://wantrich.chinatimes.com/news/20251029900643-420201",
+   "date": "2025-10-29"
+  },
+  "x52": {
+   "title": "How a door became a desk, and a symbol of Amazon",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/workplace/how-a-door-became-a-desk-and-a-symbol-of-amazon",
+   "date": "2018-01-17"
+  },
+  "x53": {
+   "title": "Amazon Hits 1 Million Banana Milestone",
+   "publisher": "Patch",
+   "url": "https://patch.com/washington/seattle/amazon-hits-1-million-banana-milestone",
+   "date": null
+  }
+ }
+}

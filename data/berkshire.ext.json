@@ -1,0 +1,1039 @@
+{
+ "slug": "berkshire",
+ "sites": {
+  "intro": "總部在內布拉斯加州奧馬哈，只管資金與人事，實際營運散在各子公司的據點。八成員工在美國，鐵路、電網與休息站都在北美。海外則以再保險、切削刀具與英國電網為主，保險事業在美國以外的 24 國有辦公室。",
+  "items": [
+   {
+    "name": "波克夏總部",
+    "city": "奧馬哈",
+    "country": "美國",
+    "lat": 41.258,
+    "lng": -95.966,
+    "kind": "總部",
+    "body": "28 名員工在一棟辦公大樓裡管理整個集團。巴菲特在這棟樓上班超過 64 年，家離公司只要六、七分鐘車程。",
+    "src": [
+     "x1",
+     "x4"
+    ]
+   },
+   {
+    "name": "GEICO 總部",
+    "city": "貝塞斯達",
+    "country": "美國",
+    "lat": 38.984,
+    "lng": -77.094,
+    "kind": "辦公室",
+    "body": "2026 年 6 月宣布從三公里外的舊園區遷入，租下六層樓。GEICO 有 29,541 名員工。",
+    "src": [
+     "x5",
+     "x1"
+    ]
+   },
+   {
+    "name": "BNSF 鐵路總部",
+    "city": "沃思堡",
+    "country": "美國",
+    "lat": 32.86,
+    "lng": -97.29,
+    "kind": "辦公室",
+    "body": "貨運鐵路的總部。公司以一座集中的營運中心調度列車，全線有約 6,700 輛機車、27 座貨櫃轉運站。",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "name": "巴斯托國際門戶",
+    "city": "巴斯托",
+    "country": "美國",
+    "lat": 34.9,
+    "lng": -117.09,
+    "kind": "物流",
+    "body": "規劃中的貨櫃轉運園區，占地約 18 平方公里，2026 年 6 月市議會通過，投資最多 40 億美元。",
+    "src": [
+     "x6"
+    ]
+   },
+   {
+    "name": "McLane 零售配送總部",
+    "city": "坦普爾",
+    "country": "美國",
+    "lat": 31.1,
+    "lng": -97.34,
+    "kind": "物流",
+    "body": "負責便利商店等零售通路，在 20 州有 27 座配送中心，供貨給全美約 43,100 個零售據點。",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "name": "Nebraska Furniture Mart 德州店",
+    "city": "科洛尼",
+    "country": "美國",
+    "lat": 33.07,
+    "lng": -96.87,
+    "kind": "門市",
+    "body": "達拉斯北郊的家具家電賣場，賣場與倉庫在同一個屋頂下，約 17 萬平方公尺。",
+    "src": [
+     "x7",
+     "x1"
+    ]
+   },
+   {
+    "name": "Lubrizol 總部",
+    "city": "威克利夫",
+    "country": "美國",
+    "lat": 41.6,
+    "lng": -81.47,
+    "kind": "研發",
+    "body": "開發機油添加劑、塗料與保養品原料。Lubrizol 在六大洲有逾 100 處辦公室、實驗室與工廠。",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "name": "OxyChem 總部",
+    "city": "達拉斯",
+    "country": "美國",
+    "lat": 32.78,
+    "lng": -96.8,
+    "kind": "辦公室",
+    "body": "2026 年 1 月併入，生產氯、燒鹼與 PVC。在美國十州有 21 座工廠，另有加拿大與智利兩處。",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "name": "Cove Point 液化天然氣站",
+    "city": "盧斯比",
+    "country": "美國",
+    "lat": 38.385,
+    "lng": -76.41,
+    "kind": "能源",
+    "body": "可進口、儲存與出口液化天然氣，波克夏能源持有 75% 權益，並負責營運。",
+    "src": [
+     "x1",
+     "x10"
+    ]
+   },
+   {
+    "name": "AltaLink 輸電網",
+    "city": "卡加利",
+    "country": "加拿大",
+    "lat": 51.05,
+    "lng": -114.07,
+    "kind": "能源",
+    "body": "只做輸電的公用事業，線路約 1.3 萬公里、變電所約 310 座，供應亞伯達省約 85% 人口。",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "name": "Northern Powergrid 配電網",
+    "city": "英格蘭東北部",
+    "country": "英國",
+    "lat": 54.97,
+    "lng": -1.61,
+    "kind": "能源",
+    "body": "把電送到約 400 萬個用戶，收費由英國主管機關管制。2025 年底有 3,162 名員工。",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "name": "通用再保險德國公司",
+    "city": "科隆",
+    "country": "德國",
+    "lat": 50.94,
+    "lng": 6.96,
+    "kind": "辦公室",
+    "body": "General Reinsurance AG 的所在地，歐洲與其他國際再保險業務多從這裡直接承作。",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "name": "NetJets 歐洲營運中心",
+    "city": "里斯本",
+    "country": "葡萄牙",
+    "lat": 38.72,
+    "lng": -9.14,
+    "kind": "辦公室",
+    "body": "私人飛機分時服務的歐洲基地，全球總部在俄亥俄州哥倫布。整個機隊近 1,100 架。",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "name": "ISCAR 總部與工廠",
+    "city": "特芬",
+    "country": "以色列",
+    "lat": 32.99,
+    "lng": 35.27,
+    "kind": "生產",
+    "body": "製造碳化鎢切削刀片，屬於 IMC 集團。IMC 有 14,206 名員工，產品有很大部分在以色列生產。",
+    "src": [
+     "x9",
+     "x1",
+     "x2"
+    ]
+   },
+   {
+    "name": "ISCAR 台灣分公司",
+    "city": "台中",
+    "country": "台灣",
+    "lat": 24.14,
+    "lng": 120.64,
+    "kind": "辦公室",
+    "body": "2004 年 5 月成立，銷售切削刀具並提供加工建議。ISCAR 的刀具從 1986 年就賣進台灣。",
+    "src": [
+     "x8"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "保險浮存金",
+   "tag": "保險與投資",
+   "lead": "保戶先付保費，理賠之後才發生；中間這段時間，錢可以先拿去投資。",
+   "body": "保險公司先收錢、後賠錢。修車很快結案，醫療過失或石綿這類責任險，可能幾十年後才付。舊保單的錢付出去，新保單的保費又進來，手上總有一池別人的錢，這就是浮存金。它在帳上是負債，卻沒有到期日，也不會像銀行存款那樣被擠兌。波克夏拿它買股票與國庫券，賺賠都歸自己。前提是保費要收得夠：理賠加費用一旦超過保費，這筆錢就有了成本。遇到超大天災，公司自己也說會賠得非常多。",
+   "why": "1970 年只有 3,900 萬美元，2026 年 9 月是 1,785 億。2025 年產險每收 100 美元，理賠與費用只花 87.1，等於免費借錢還有賺。",
+   "diagram": null,
+   "src": [
+    "x12",
+    "x11",
+    "x13",
+    "x3",
+    "x1"
+   ]
+  },
+  {
+   "name": "內在價值怎麼估",
+   "tag": "投資與估價",
+   "lead": "一家公司值多少錢，要看它往後還能拿出多少現金，再換算成今天的價值。",
+   "body": "波克夏的定義是：一家公司在剩餘壽命裡能拿出的現金，折算成今天的價值。折算是因為十年後的 1 塊錢不如今天的 1 塊錢值錢，利率愈高差愈多。帳面價值只記過去花了多少，內在價值看未來。巴菲特用念大學比喻：學費加上少領的薪水是帳面價值，一生多賺的薪水折回畢業那天，才是內在價值。它只是估計，兩個人看同一份資料，答案也會不同；利率或前景一變就要重算，所以公司從不公布自己算出的數字。",
+   "why": "買公司、買股票、買回自家股票都用同一把尺。股價低於保守估計的內在價值才買回，2026 年第三季因此花了 96 億美元。",
+   "diagram": {
+    "type": "flow",
+    "title": "從未來的現金，推回今天該付的價格",
+    "steps": [
+     {
+      "icon": "search",
+      "label": "挑看得懂的",
+      "note": "前景無法預測的公司先刪掉"
+     },
+     {
+      "icon": "coins",
+      "label": "估未來現金",
+      "note": "往後每年能拿出多少現金"
+     },
+     {
+      "icon": "clock",
+      "label": "折成現值",
+      "note": "利率愈高，未來的錢愈不值錢"
+     },
+     {
+      "icon": "tag",
+      "label": "跟價格比",
+      "note": "市價要低於保守的估計"
+     },
+     {
+      "icon": "contract",
+      "label": "買進或放棄",
+      "note": "不夠便宜，就等下一個機會"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "x13",
+    "x27",
+    "x1",
+    "x3"
+   ]
+  },
+  {
+   "name": "再保險分層",
+   "tag": "風險管理",
+   "lead": "保險公司怕一次賠太多，就付錢把一部分風險轉給另一家保險公司。",
+   "body": "大颶風會讓保險公司的獲利大起大落，所以它會付保費，把風險轉給再保險公司。做法有兩種。比例再保是保費與理賠照固定比例分；超額再保是原公司先扛一筆，超過的部分才由再保公司賠。2017 年與 AIG 的合約屬於後者：AIG 自己負擔前 250 億美元，再往上 250 億由波克夏賠 80%，一次收下 102 億美元保費。難在定價，今天收的錢要夠賠幾十年後的帳，同年底公司就把這筆合約的預估理賠調高約 18 億美元。",
+   "why": "波克夏旗下美國保險公司的資本約 3,330 億美元，接得住別人不敢接的大單，也很少花錢再把風險轉出去，利潤都留在自己手上。",
+   "diagram": {
+    "type": "layers",
+    "title": "2017 年 AIG 合約：理賠金額落在哪層，由誰付",
+    "layers": [
+     {
+      "icon": "umbrella",
+      "label": "500 億美元以上",
+      "note": "超出合約上限，AIG 自己負擔"
+     },
+     {
+      "icon": "shield",
+      "label": "250 至 500 億",
+      "note": "波克夏賠 80%，AIG 賠 20%"
+     },
+     {
+      "icon": "coins",
+      "label": "0 至 250 億",
+      "note": "AIG 先自己賠"
+     },
+     {
+      "icon": "contract",
+      "label": "保費 102 億",
+      "note": "AIG 一次付清，波克夏先投資"
+     }
+    ]
+   },
+   "src": [
+    "x11",
+    "x14",
+    "x1"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "波克夏沒有集團共用的福利制度，由各子公司自訂，公司也表明不用自家股票獎酬員工。以下取自 GEICO、BNSF、Pilot、PacifiCorp 與 NetJets 在美國的公開資料，工會員工依團體協約另計。",
+  "items": [
+   {
+    "cat": "股票與退休",
+    "title": "GEICO：退休金提撥",
+    "value": "6%",
+    "body": "401(k) 是美國的自提退休帳戶。員工存進薪水，公司最多相對提撥 6%，從第一天起就完全歸員工所有。",
+    "src": [
+     "x15"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "GEICO：異地上班",
+    "value": "每年 4 週",
+    "body": "每年最多四週可以在美國境內任何地方工作，平日依職務採混合辦公。",
+    "src": [
+     "x15"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "GEICO：學費預付",
+    "value": "逾 220 所",
+    "body": "2022 年推出的 GEICO Strive 與 220 多所學校及教育機構合作，學費由公司預付，不必先墊再報帳。",
+    "src": [
+     "x16"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "BNSF：鐵路專屬年金",
+    "value": null,
+    "body": "除了 401(k)，還有美國鐵路退休委員會發的年金。時薪與月薪員工的福利內容不同。",
+    "src": [
+     "x17"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "BNSF：有薪病假",
+    "value": "4 天",
+    "body": "2023 年與列車員工會 SMART-TD 達成協議，多給 4 天有薪病假，並可把最多 3 天事假轉成病假。",
+    "src": [
+     "x18"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "Pilot：有薪育嬰假",
+    "value": "6 週",
+    "body": "出生、收養或寄養都適用，最多 6 週；生產的媽媽可能再有 6 週恢復假。收養每名孩子最多補助 8,000 美元。",
+    "src": [
+     "x19"
+    ]
+   },
+   {
+    "cat": "飲食與交通",
+    "title": "Pilot：油錢與餐點折扣",
+    "value": "15 美分",
+    "body": "每月 75 加侖以內，每加侖便宜 15 美分；門市人員與司機每個合格班次有最多 12 美元的折扣餐。",
+    "src": [
+     "x19"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "PacifiCorp：退休提撥",
+    "value": "最高 10%",
+    "body": "非工會新員工，公司每年固定提撥薪資的 4%，員工自己存的前 6% 再等額加碼。",
+    "src": [
+     "x20"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "NetJets：到職就有健保",
+    "value": "第 1 天",
+    "body": "飛行員的健康保險從到職當天生效。可選飛 7 天休 7 天的班表，年資滿 10 年有 4 週休假。",
+    "src": [
+     "x21"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "Progressive",
+   "country": "美國",
+   "field": "汽車保險",
+   "body": "2025 年與 State Farm 幾乎並列美國第一，領先約 7 個百分點；GEICO 連年漲價後流失客戶。",
+   "metric": {
+    "label": "2025 年美國車險市占",
+    "value": "18.60%"
+   },
+   "src": [
+    "x23",
+    "x1"
+   ]
+  },
+  {
+   "name": "State Farm",
+   "country": "美國",
+   "field": "汽車保險",
+   "body": "2025 年以不到 0.1 個百分點的差距守住第一，保費 693 億美元，GEICO 是 427 億。",
+   "metric": {
+    "label": "2025 年美國車險市占",
+    "value": "18.64%"
+   },
+   "src": [
+    "x23",
+    "x1"
+   ]
+  },
+  {
+   "name": "慕尼黑再保險",
+   "country": "德國",
+   "field": "再保險",
+   "body": "AM Best 把再保公司依會計準則分兩組排名，它在其中一組居首；波克夏在另一組排第二，保費少 7.9%。",
+   "metric": {
+    "label": "AM Best 2026 年排名",
+    "value": "IFRS 17 組第 1"
+   },
+   "src": [
+    "x24"
+   ]
+  },
+  {
+   "name": "聯合太平洋鐵路",
+   "country": "美國",
+   "field": "貨運鐵路",
+   "body": "美國西部的主要對手。營業比率是每收 100 元花掉的成本，愈低愈賺錢，BNSF 同季約 63.9%。",
+   "metric": {
+    "label": "2026 Q3 營業比率",
+    "value": "59.1%"
+   },
+   "src": [
+    "x25",
+    "x2",
+    "x1"
+   ]
+  },
+  {
+   "name": "黑石",
+   "country": "美國",
+   "field": "收購企業",
+   "body": "替退休基金等客戶募資買公司，之後多半會再轉賣；波克夏用自己的錢買，買了幾乎不賣。",
+   "metric": {
+    "label": "2026 Q3 管理資產",
+    "value": "1.37 兆美元"
+   },
+   "src": [
+    "x26",
+    "x27"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "A 股一股一票，B 股的經濟權益是 A 股的 1/1,500，投票權只有 1/10,000。巴菲特的遺產握有 38.4% 的 A 股，因此占 29.6% 投票權，由三名子女共同行使。這些股票預計在 2034 年底前全部捐給四個基金會。",
+  "asOf": "2026-09-30",
+  "items": [
+   {
+    "name": "華倫．巴菲特遺產",
+    "type": "內部人",
+    "pct": 12.9,
+    "note": "2026-12-14；投票權 29.6%"
+   },
+   {
+    "name": "先鋒集團",
+    "type": "機構",
+    "pct": 7.8,
+    "note": "五個申報實體合計"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 5.6,
+    "note": "2025 年底，依委託書股數換算"
+   },
+   {
+    "name": "道富集團",
+    "type": "機構",
+    "pct": 3.7,
+    "note": null
+   },
+   {
+    "name": "Geode",
+    "type": "機構",
+    "pct": 2.0,
+    "note": null
+   },
+   {
+    "name": "摩根士丹利",
+    "type": "機構",
+    "pct": 1.4,
+    "note": null
+   },
+   {
+    "name": "富達（FMR）",
+    "type": "機構",
+    "pct": 0.9,
+    "note": "一季內減少 37.8%"
+   }
+  ],
+  "src": [
+   "x28",
+   "x29",
+   "x22",
+   "x44"
+  ]
+ },
+ "capital": {
+  "intro": "公司不揭露集團的研發費用。固定花費是電網、鐵路與休息站等設備，2025 年 209 億美元裡，能源事業占一半。買回自家股票看價格決定：2021 年 271 億美元，2025 年一股都沒買，2026 年前九個月又買 144 億。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": null,
+    "capex": 132.8,
+    "buyback": 270.6,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2022",
+    "rnd": null,
+    "capex": 154.6,
+    "buyback": 78.5,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2023",
+    "rnd": null,
+    "capex": 194.1,
+    "buyback": 91.7,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2024",
+    "rnd": null,
+    "capex": 189.8,
+    "buyback": 29.2,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2025",
+    "rnd": null,
+    "capex": 209.3,
+    "buyback": 0,
+    "dividend": 0
+   }
+  ],
+  "note": "資本支出含購置出租用設備。1967 年之後沒有發過現金股利，因此記為 0。不含收購公司與買進股票的支出。",
+  "src": [
+   "x30",
+   "x12",
+   "x1",
+   "x3"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2016",
+   "name": "Precision Castparts",
+   "value": 327,
+   "body": "航太金屬零件商。巴菲特坦承買貴了，2020 年為此認列減損；2025 年稅前獲利增加 34%。",
+   "src": [
+    "x32",
+    "x34",
+    "x1"
+   ]
+  },
+  {
+   "year": "2010",
+   "name": "BNSF 鐵路",
+   "value": 265,
+   "body": "買下其餘 77.5% 股權，全部股權價值 345 億美元。近五年平均每年上繳 41 億美元股利。",
+   "src": [
+    "x33",
+    "x1"
+   ]
+  },
+  {
+   "year": "1998",
+   "name": "通用再保險（General Re）",
+   "value": 220,
+   "body": "當時美國最大的產險再保公司，浮存金占合併後集團的三分之二。",
+   "src": [
+    "x14"
+   ]
+  },
+  {
+   "year": "2022",
+   "name": "Alleghany",
+   "value": 115,
+   "body": "保險與再保險集團，帶進約 140 億美元浮存金，玩具商 Jazwares 也在其中。",
+   "src": [
+    "x30"
+   ]
+  },
+  {
+   "year": "2023",
+   "name": "Pilot 休息站",
+   "value": 108,
+   "body": "2023 與 2024 年買下其餘 61.4% 股權，變成全資擁有。2025 年稅前獲利少 69%。",
+   "src": [
+    "x12",
+    "x1"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "OxyChem",
+   "value": 97,
+   "body": "西方石油的化學事業，生產氯、燒鹼與 PVC。環境責任由賣方保留。",
+   "src": [
+    "x35",
+    "x2"
+   ]
+  },
+  {
+   "year": "2011",
+   "name": "Lubrizol",
+   "value": 87,
+   "body": "機油與燃料添加劑大廠，每股 135 美元現金。2025 年營收 62 億美元。",
+   "src": [
+    "x36",
+    "x1"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "Taylor Morrison",
+   "value": 68,
+   "body": "上市建商，每股 72.5 美元現金，含負債約 85 億美元，之後與 Clayton 的建屋業務整合。",
+   "src": [
+    "x37"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "公司的永續頁面只列出各子公司的連結，沒有集團合計。以下取自能源與鐵路兩個事業，BNSF 近年的減量與油耗數字為媒體引述。",
+  "items": [
+   {
+    "label": "能源事業的非碳發電占比",
+    "value": "44%",
+    "note": "2025 年，含外購電；2005 年 15%",
+    "src": [
+     "x10"
+    ]
+   },
+   {
+    "label": "能源事業的燃煤發電占比",
+    "value": "27%",
+    "note": "2005 年 71%，計畫 2049 年停用",
+    "src": [
+     "x10"
+    ]
+   },
+   {
+    "label": "再生能源與儲能累計投資",
+    "value": "451 億美元",
+    "note": "2025 年底；2028 年前再投 49 億",
+    "src": [
+     "x10"
+    ]
+   },
+   {
+    "label": "BNSF 溫室氣體排放",
+    "value": "減少 20%",
+    "note": "相對 2018 年；2030 年目標 30%",
+    "src": [
+     "x39",
+     "x1"
+    ]
+   },
+   {
+    "label": "BNSF 每千總噸英里油耗",
+    "value": "1.14 加侖",
+    "note": "2024 年；路透稱六大鐵路最差",
+    "src": [
+     "x40"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "近 39 萬人的公司，總部為什麼只有 28 人？",
+   "a": "人事、預算與日常決策都交給子公司，總部不設中間管理層，也不訂業績目標。執行長只管幾件大事：資金怎麼用、投資，以及評估各事業的表現。蒙格說，這樣設計是為了避開總部官僚的壞處，也讓能幹的經理人願意留下來。也有股東批評，這會讓各公司的勞動與安全標準不一。",
+   "src": [
+    "x1",
+    "x41",
+    "x22"
+   ]
+  },
+  {
+   "q": "賺這麼多錢，為什麼不發現金股利？",
+   "a": "公司的原則是：留下的每 1 美元，只要能替股東創造超過 1 美元的市值，就不發。1965 年之後只在 1967 年發過一次，每股 10 美分，共 101,755 美元，巴菲特說像一場惡夢。董事會每年檢討一次；他過世後，有分析師認為這項政策會被重新質疑。",
+   "src": [
+    "x1",
+    "x31",
+    "x48"
+   ]
+  },
+  {
+   "q": "A 股一股八十幾萬美元，一般人怎麼買？",
+   "a": "可以買 B 股。1 股 A 股能換 1,500 股 B 股，反過來不行。B 股 1996 年發行，是為了擋掉想把波克夏拆成小額基金、再收高額手續費的業者。A 股 2026 年 12 月 1 日收在 859,800 美元，換算 B 股不到 600 美元。",
+   "src": [
+    "x1",
+    "x43",
+    "x42"
+   ]
+  },
+  {
+   "q": "巴菲特過世後，誰說了算？",
+   "a": "執行長 Greg Abel 決定經營與投資，買回股票前要先徵詢董事長。董事長 Howard Buffett 不管日常營運，負責守住文化。巴菲特的遺產有 29.6% 投票權，由三名子女一起行使。這些股票要在 2034 年底前捐完，到時候家族的影響力會跟著變小。",
+   "src": [
+    "x45",
+    "x28",
+    "x44"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "股價高到電腦裝不下",
+   "body": "2021 年 5 月，A 股逼近 429,496.7295 美元，是那斯達克用 32 位元能記的最高價，部分報價一度暫停。",
+   "src": [
+    "x46"
+   ]
+  },
+  {
+   "title": "跟 89 歲老太太握手成交",
+   "body": "1983 年他買下 Rose Blumkin 的家具店，沒查帳也沒請律師。她六年後在隔壁開店競爭，99 歲又把店面賣給他，這次簽了競業條款。",
+   "src": [
+    "x7",
+    "x47"
+   ]
+  },
+  {
+   "title": "每 20 分鐘繳稅百萬",
+   "body": "2024 年繳給美國國稅局 268 億美元。巴菲特算過，全年日夜每 20 分鐘開一張 100 萬美元支票，到年底還繳不完。",
+   "src": [
+    "x31"
+   ]
+  },
+  {
+   "title": "董事開一次會領 900 美元",
+   "body": "親自出席 900 美元，電話參加 300 美元，2025 年領最多的董事拿 7,000 美元。公司也不替董事買責任險。",
+   "src": [
+    "x22"
+   ]
+  },
+  {
+   "title": "怕薪水比老闆高",
+   "body": "露營車廠 Forest River 創辦人賣公司時，看過巴菲特的年薪，說自己不想領得比老闆多，只要 10 萬美元，另加獲利獎金。",
+   "src": [
+    "x31"
+   ]
+  }
+ ],
+ "sources": {
+  "x1": {
+   "title": "Berkshire Hathaway Inc. 2025 Annual Report",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+   "date": "2026-02-28"
+  },
+  "x2": {
+   "title": "Form 10-Q for the quarterly period ended September 30, 2026",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+   "date": "2026-11-07"
+  },
+  "x3": {
+   "title": "Third Quarter Earnings 2026",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/news/nov0726.pdf",
+   "date": "2026-11-07"
+  },
+  "x4": {
+   "title": "Thanksgiving Message from Warren Buffett",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/news/nov1025.pdf",
+   "date": "2025-11-10"
+  },
+  "x5": {
+   "title": "GEICO officially relocates headquarters to downtown Bethesda",
+   "publisher": "GEICO",
+   "url": "https://www.geico.com/about/pressreleases/2026/20260622/",
+   "date": "2026-06-22"
+  },
+  "x6": {
+   "title": "BNSF wins local approval for new $4B California rail intermodal project",
+   "publisher": "FreightWaves",
+   "url": "https://www.freightwaves.com/?p=574122",
+   "date": "2026-06-17"
+  },
+  "x7": {
+   "title": "Berkshire Hathaway Inc. 2013 Annual Report",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/2013ar/2013ar.pdf",
+   "date": "2014-02-28"
+  },
+  "x8": {
+   "title": "ISCAR Taiwan Ltd.",
+   "publisher": "ISCAR",
+   "url": "https://www.iscar.com/en-hq/contact-iscar/taiwan",
+   "date": null
+  },
+  "x9": {
+   "title": "ISCAR Metalworking",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/ISCAR_Metalworking",
+   "date": null
+  },
+  "x10": {
+   "title": "2026 Berkshire Hathaway Energy Investor Presentation",
+   "publisher": "Berkshire Hathaway Energy",
+   "url": "https://www.berkshirehathaway.com/bhenergy/BHE2026InvestPresent.pdf",
+   "date": "2026"
+  },
+  "x11": {
+   "title": "Berkshire Hathaway Inc. 2017 Annual Report",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/2017ar/2017ar.pdf",
+   "date": "2018-02-24"
+  },
+  "x12": {
+   "title": "Berkshire Hathaway Inc. 2023 Annual Report",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+   "date": "2024-02-24"
+  },
+  "x13": {
+   "title": "An Owner's Manual",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/ownman.pdf",
+   "date": null
+  },
+  "x14": {
+   "title": "Chairman's Letter - 1998",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/1998pdf.pdf",
+   "date": null
+  },
+  "x15": {
+   "title": "Senior Engineer - (Workday Payroll) HYBRID, GEICO",
+   "publisher": "Built In",
+   "url": "https://builtin.com/job/senior-engineer-workday-payroll-hybrid/9148526",
+   "date": "2026"
+  },
+  "x16": {
+   "title": "GEICO Launches New Company-wide Education Benefit",
+   "publisher": "GEICO",
+   "url": "https://www.geico.com/about/pressreleases/2022/20220126/",
+   "date": "2022-01-26"
+  },
+  "x17": {
+   "title": "BNSF Careers: Benefits Overview",
+   "publisher": "BNSF Railway",
+   "url": "https://jobs.bnsf.com/content/Benefits/",
+   "date": null
+  },
+  "x18": {
+   "title": "BNSF offers additional sick leave days to SMART-TD",
+   "publisher": "FreightWaves",
+   "url": "https://www.freightwaves.com/news/bnsf-reaches-sick-leave-agreement-with-train-conductors-union",
+   "date": "2023-05-25"
+  },
+  "x19": {
+   "title": "Benefits at Pilot",
+   "publisher": "Pilot",
+   "url": "https://jobs.pilotflyingj.com/benefits",
+   "date": null
+  },
+  "x20": {
+   "title": "Sr. Retirement & Benefits Analyst, PacifiCorp",
+   "publisher": "JobTarget / PacifiCorp",
+   "url": "https://www.jobtarget.com/jobs/jt-w26612ob0t/sr-retirement-benefits-analyst-portland-oregon",
+   "date": "2026-12-23"
+  },
+  "x21": {
+   "title": "NetJets Pilot Careers",
+   "publisher": "NetJets",
+   "url": "https://netjets.com/en-us/netjets-careers-pilot-jobs",
+   "date": null
+  },
+  "x22": {
+   "title": "2026 Proxy Statement",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/meet01/2026proxystatement.pdf",
+   "date": "2026-03-13"
+  },
+  "x23": {
+   "title": "State Farm, Progressive hold 37% of auto insurance market share, NAIC data shows",
+   "publisher": "Repairer Driven News",
+   "url": "https://www.repairerdrivennews.com/2026/03/31/state-farm-progressive-hold-37-of-auto-insurance-market-share-naic-data-shows/",
+   "date": "2026-03-31"
+  },
+  "x24": {
+   "title": "Munich Re, Lloyd's Top List of 50 Largest Global Reinsurers: AM Best",
+   "publisher": "Insurance Journal",
+   "url": "https://www.insurancejournal.com/news/international/2026/08/18/881981.htm",
+   "date": "2026-08-18"
+  },
+  "x25": {
+   "title": "Union Pacific Reports Third Quarter 2026 Results",
+   "publisher": "SEC EDGAR / Union Pacific",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000100885/000010088526000319/a2026-10x228xkex991earning.htm",
+   "date": "2026-10-22"
+  },
+  "x26": {
+   "title": "Blackstone Third Quarter 2026 Results",
+   "publisher": "SEC EDGAR / Blackstone",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001393818/000119312526428297/d160590dex991.htm",
+   "date": "2026-10"
+  },
+  "x27": {
+   "title": "Berkshire – Past, Present and Future",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/SpecialLetters/WEB%20past%20present%20future%202014.pdf",
+   "date": "2015-02-27"
+  },
+  "x28": {
+   "title": "Schedule 13D/A: Estate of Warren E. Buffett",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001067983/000119312526505717/primary_doc.xml",
+   "date": "2026-12"
+  },
+  "x29": {
+   "title": "Who holds Berkshire Hathaway (BRK.B): top 13F holders at Q3 2026",
+   "publisher": "sec-api.io",
+   "url": "https://sec-api.io/insights/who-holds-berkshire-hathaway-brk-b-top-13f-holders-at-q3-2026-vanguard-7-8-buffett-29-6-of-votes-sec-filing-analysis",
+   "date": "2026-12-14"
+  },
+  "x30": {
+   "title": "Berkshire Hathaway Inc. 2022 Annual Report",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/2022ar/2022ar.pdf",
+   "date": "2023-02-25"
+  },
+  "x31": {
+   "title": "Berkshire Hathaway Inc. 2024 Annual Report",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/2024ar/2024ar.pdf",
+   "date": "2025-02-22"
+  },
+  "x32": {
+   "title": "Berkshire Hathaway Inc. 2016 Annual Report",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/2016ar/2016ar.pdf",
+   "date": "2017-02-25"
+  },
+  "x33": {
+   "title": "Berkshire Hathaway Inc. 2010 Annual Report",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/2010ar/2010ar.pdf",
+   "date": "2011-02-26"
+  },
+  "x34": {
+   "title": "Berkshire Hathaway Inc. 2020 Annual Report",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/2020ar/2020ar.pdf",
+   "date": "2021-02-27"
+  },
+  "x35": {
+   "title": "Berkshire Hathaway Inc. Completes Acquisition of OxyChem",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/news/jan0226.pdf",
+   "date": "2026-01-02"
+  },
+  "x36": {
+   "title": "Berkshire Hathaway Inc. 2011 Annual Report",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/2011ar/2011ar.pdf",
+   "date": "2012-02-25"
+  },
+  "x37": {
+   "title": "Berkshire Hathaway Completes Acquisition of Taylor Morrison",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/news/jul2426.pdf",
+   "date": "2026-07-24"
+  },
+  "x39": {
+   "title": "BNSF Releases 2025 Impact Report",
+   "publisher": "Railway Age",
+   "url": "https://www.railwayage.com/freight/class-i/bnsf-releases-2025-impact-report/?RAchannel=freight",
+   "date": "2026"
+  },
+  "x40": {
+   "title": "How the US freight rail industry got dirtier than coal power plants",
+   "publisher": "Reuters / AJOT",
+   "url": "https://www.ajot.com/news/how-the-us-freight-rail-industry-got-dirtier-than-coal-power-plants",
+   "date": "2025"
+  },
+  "x41": {
+   "title": "Vice Chairman's Thoughts – Past and Future",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/SpecialLetters/CTM%20past%20present%20future%202014.pdf",
+   "date": "2015-02-27"
+  },
+  "x42": {
+   "title": "Berkshire Hathaway",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
+   "date": null
+  },
+  "x43": {
+   "title": "Chairman's Letter - 1996",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/1996.html",
+   "date": null
+  },
+  "x44": {
+   "title": "News Release: July 14, 2026 share donations",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/news/jul1426.pdf",
+   "date": "2026-07-14"
+  },
+  "x45": {
+   "title": "Warren E. Buffett Becomes Chairman Emeritus, Remains Director; Howard G. Buffett Elected Chairman",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+   "date": "2026-09-18"
+  },
+  "x46": {
+   "title": "Nasdaq's 32-bit code can't handle Berkshire Hathaway's monster share price",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/2021/05/07/bug_warren_buffett_rollover_nasdaq/",
+   "date": "2021-05-07"
+  },
+  "x47": {
+   "title": "Chairman's Letter - 1992",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/letters/1992.html",
+   "date": null
+  },
+  "x48": {
+   "title": "The 'Buffett premium' is gone: What the legend's passing means for Berkshire's stock",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/02/warren-buffetts-death-berkshire-stock.html",
+   "date": "2026-12-02"
+  }
+ }
+}

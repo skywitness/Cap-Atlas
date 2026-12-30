@@ -1,0 +1,985 @@
+{
+  "slug": "spacex",
+  "sites": {
+    "intro": "總部與 Starship 都在德州南端的星際基地，獵鷹火箭在加州霍桑製造，衛星在華盛頓州雷德蒙德生產，AI 機房集中在孟菲斯一帶。招股書列出的主要廠房全在美國，海外多為銷售與支援辦公室，另有逾 400 處地面站分布各國。",
+    "items": [
+      {
+        "name": "星際基地（Starbase）",
+        "city": "星際基地",
+        "country": "美國",
+        "lat": 25.997,
+        "lng": -97.157,
+        "kind": "總部",
+        "body": "Starship 的研發、製造、試驗與發射都在這裡，興建中的 Gigabay 廠房可容納 85 公尺高的火箭。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "霍桑工廠",
+        "city": "霍桑",
+        "country": "美國",
+        "lat": 33.921,
+        "lng": -118.328,
+        "kind": "生產",
+        "body": "2024 年以前的總部，生產獵鷹火箭、天龍號、梅林與猛禽引擎，也做 Starlink 用戶終端。",
+        "src": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "name": "麥格雷戈引擎試驗場",
+        "city": "麥格雷戈",
+        "country": "美國",
+        "lat": 31.4,
+        "lng": -97.46,
+        "kind": "發射與測試",
+        "body": "15 座專用試車台，梅林與猛禽引擎的驗收試車和飛行後檢測主要在這裡做。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "雷德蒙德衛星工廠",
+        "city": "雷德蒙德",
+        "country": "美國",
+        "lat": 47.69,
+        "lng": -122.11,
+        "kind": "生產",
+        "body": "2026 年初平均每週生產約 70 顆 Starlink 衛星，天線、推進器與雷射都在廠內做。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "巴斯特羅普工廠",
+        "city": "巴斯特羅普",
+        "country": "美國",
+        "lat": 30.15,
+        "lng": -97.4,
+        "kind": "生產",
+        "body": "每天生產數萬套 Starlink 套件；計畫擴建一倍以上，加做太陽能電池與 AI 衛星。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "甘迺迪太空中心與卡納維爾角",
+        "city": "卡納維爾角",
+        "country": "美國",
+        "lat": 28.608,
+        "lng": -80.604,
+        "kind": "發射與測試",
+        "body": "39A 與 40 號兩座發射台，送衛星也送太空人；另有助推器與天龍號整修廠，並興建 Starship 發射台。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "范登堡 4 號發射台",
+        "city": "范登堡太空軍基地",
+        "country": "美國",
+        "lat": 34.632,
+        "lng": -120.611,
+        "kind": "發射與測試",
+        "body": "西岸發射場，負責極地與高傾角軌道，旁邊的 4 號西側場地專供獵鷹助推器降落。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "長灘無人船母港",
+        "city": "長灘",
+        "country": "美國",
+        "lat": 33.754,
+        "lng": -118.216,
+        "kind": "物流",
+        "body": "無人船「Of Course I Still Love You」的母港，在太平洋上接住范登堡發射的助推器。",
+        "src": [
+          "x1",
+          "x3"
+        ]
+      },
+      {
+        "name": "Colossus 資料中心",
+        "city": "孟菲斯",
+        "country": "美國",
+        "lat": 35.06,
+        "lng": -90.157,
+        "kind": "資料中心",
+        "body": "改裝舊廠房而成的 AI 機房，首個叢集 122 天上線，用來訓練 Grok，也出租算力。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "Colossus II 發電廠",
+        "city": "南黑文",
+        "country": "美國",
+        "lat": 34.98,
+        "lng": -90.035,
+        "kind": "能源",
+        "body": "密西西比州 2026 年 3 月核准 41 部燃氣渦輪，約 1.2 GW，供應 Colossus II。",
+        "src": [
+          "x4",
+          "x1"
+        ]
+      },
+      {
+        "name": "帕羅奧圖 AI 總部",
+        "city": "帕羅奧圖",
+        "country": "美國",
+        "lat": 37.41,
+        "lng": -122.148,
+        "kind": "研發",
+        "body": "併購 xAI 後成為 AI 部門總部，設計與訓練 Grok 的工程師在這裡上班。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "Terafab 晶片廠（規畫中）",
+        "city": "格萊姆斯郡",
+        "country": "美國",
+        "lat": 30.54,
+        "lng": -95.99,
+        "kind": "生產",
+        "body": "第一期投資逾 168 億美元、創造 3,000 個職缺，將生產地面與太空用的 AI 晶片。",
+        "src": [
+          "x5"
+        ]
+      },
+      {
+        "name": "路易斯安那星際基地（規畫中）",
+        "city": "佩坎島",
+        "country": "美國",
+        "lat": 29.65,
+        "lng": -92.45,
+        "kind": "發射與測試",
+        "body": "計畫投資 1,000 億美元，2027 年動工、最快 2029 年首射，最終設 10 座發射台。",
+        "src": [
+          "x6"
+        ]
+      },
+      {
+        "name": "都柏林辦公室",
+        "city": "都柏林",
+        "country": "愛爾蘭",
+        "lat": 53.35,
+        "lng": -6.26,
+        "kind": "辦公室",
+        "body": "徵才頁顯示，Starlink 的歐洲、中東與非洲業務、客服和國際稅務團隊設在這裡。",
+        "src": [
+          "x7"
+        ]
+      },
+      {
+        "name": "倫敦辦公室",
+        "city": "倫敦",
+        "country": "英國",
+        "lat": 51.507,
+        "lng": -0.128,
+        "kind": "辦公室",
+        "body": "2026 年 12 月有 21 個職缺，以 AI 產品的企業業務與工程支援為主，是海外開缺最多的城市。",
+        "src": [
+          "x7"
+        ]
+      },
+      {
+        "name": "新加坡辦公室",
+        "city": "新加坡",
+        "country": "新加坡",
+        "lat": 1.283,
+        "lng": 103.851,
+        "kind": "辦公室",
+        "body": "負責 Starlink 亞太企業銷售與客服，也招募 Grok 的內容安全與企業導入人員。",
+        "src": [
+          "x7"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "火箭回收",
+      "tag": "可重複使用火箭",
+      "lead": "火箭把衛星推到高空後自己飛回來，直立降落，整修後再飛下一趟。",
+      "body": "傳統火箭飛一次就丟。獵鷹 9 號的第一節（下半截，含九具引擎）在分離後掉頭，最多點火三次：先折返，再減速以免衝入大氣時過熱，最後在落地前煞車。四片鈦合金格柵翼負責轉向，四支腳架在觸地前張開。降落點可以是發射場旁的陸地，或海上的無人船。代價是得留一部分燃料，載重會下降：用完即棄時可送 22.8 公噸，海上回收時約 17.5 公噸。第二節至今仍是一次性的，Starship 才打算兩節都回收。",
+      "why": "招股書說每枚第一節認證可飛 40 次，2025 年 165 次發射中有 157 次用的是飛過的火箭。發射成本低，自家 Starlink 才鋪得起上萬顆衛星。",
+      "diagram": null,
+      "src": [
+        "x1",
+        "x8",
+        "x9"
+      ]
+    },
+    {
+      "name": "衛星雷射網路",
+      "tag": "太空通訊",
+      "lead": "衛星之間用雷射互傳資料，海上或南極沒有地面站，也能一顆接一顆送回網路。",
+      "body": "低軌衛星飛得低，訊號往返快，但每顆看得到的地面範圍小。早期 Starlink 衛星得同時看到用戶和地面站才能服務，大洋中央就沒有訊號。SpaceX 在每顆 V2 Mini 衛星上裝三具雷射，單條最高每秒 200 Gb，讓資料在衛星間接力，直到抵達有地面站的地方。用戶端是一片相位陣列天線，用電子方式改變波束方向，不必轉動就能追著衛星跑。限制是雷射必須在高速飛行中精準對準；資料最後仍要靠地面站接上網際網路，附近用戶太多時也會塞車。",
+      "why": "有了雷射，航空、海運和軍方客戶在遠洋與極地也能用，這些企業與政府客戶 2025 年帶來 41.8 億美元營收。公司還打算用同一套技術串起 AI 衛星。",
+      "diagram": {
+        "type": "flow",
+        "title": "一筆資料從船上到網際網路",
+        "steps": [
+          {
+            "icon": "ship",
+            "label": "遠洋船隻",
+            "note": "附近海面沒有地面站"
+          },
+          {
+            "icon": "dish",
+            "label": "相位陣列天線",
+            "note": "電子方式追蹤頭頂的衛星"
+          },
+          {
+            "icon": "satellite",
+            "label": "第一顆衛星",
+            "note": "在約 550 公里高空接收"
+          },
+          {
+            "icon": "fiber",
+            "label": "雷射接力",
+            "note": "單條最高 200 Gbps"
+          },
+          {
+            "icon": "antenna",
+            "label": "地面站",
+            "note": "全球逾 400 處"
+          },
+          {
+            "icon": "globe",
+            "label": "網際網路",
+            "note": "接上光纖骨幹"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "x1",
+        "x10",
+        "x11"
+      ]
+    },
+    {
+      "name": "猛禽全流量引擎",
+      "tag": "火箭引擎",
+      "lead": "Starship 用的甲烷引擎，每一滴燃料都送進主燃燒室，推力大又適合重複使用。",
+      "body": "火箭引擎要靠渦輪帶動幫浦，把燃料高速壓進燃燒室。獵鷹用的梅林引擎會分出一小部分燃料專門推渦輪，燒完直接排掉，簡單但浪費。猛禽改用兩個預燃室：一個富氧、一個富燃料，讓全部推進劑先通過渦輪，再進主燃燒室燒完。推渦輪的熱量攤給更多氣體，溫度較低，零件壽命較長。燃料用液態甲烷，燒起來積碳少，理論上也能在火星就地製造。這種設計很難做，在猛禽之前只有兩款走到試車台，猛禽是第一款真正飛上天的。",
+      "why": "Starship 兩節共裝 39 具猛禽。第三代推力約 250 公噸，比第一代多三成五、重量少四分之一，招股書把它列為 Starship 大載重的基礎。",
+      "diagram": {
+        "type": "compare",
+        "title": "兩種引擎怎麼推動渦輪",
+        "left": {
+          "title": "梅林（獵鷹 9 號）",
+          "icon": "flame",
+          "points": [
+            "燃料是煤油加液態氧",
+            "分一小股燃料推渦輪",
+            "推完渦輪的廢氣直接排掉"
+          ]
+        },
+        "right": {
+          "title": "猛禽（Starship）",
+          "icon": "rocket",
+          "points": [
+            "燃料是液態甲烷加液態氧",
+            "全部推進劑先通過渦輪",
+            "再進主燃燒室燒完",
+            "渦輪溫度較低、積碳少"
+          ]
+        }
+      },
+      "src": [
+        "x12",
+        "x1"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下適用美國員工，整理自招股書與 2026 年 12 月的徵才頁。公司沒有公開完整福利手冊，育嬰假週數等細節查不到。",
+    "items": [
+      {
+        "cat": "股票與退休",
+        "title": "折價買自家股票",
+        "value": "最低 85 折",
+        "body": "員工可提撥 1% 到 100% 薪資，每半年買一次公司股票，價格不低於期初與期末較低價的 85%，每年上限 2.5 萬美元。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "限制型股票分批入帳",
+        "value": "4–5 年",
+        "body": "發放的股票常見做法是到職滿一年先拿 25%，之後每季入帳，分四年給完；也有分五年的版本。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "401(k) 退休帳戶",
+        "value": null,
+        "body": "美國員工都能參加，公司可酌情加碼提撥，但招股書說 2025 年一毛都沒有提撥。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "有薪特休",
+        "value": "3 週",
+        "body": "徵才頁寫明可累積 3 週有薪特休，另有 10 天以上的有薪國定假日，病假依公司政策與州法累積。",
+        "src": [
+          "x13"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "醫療、牙科與視力",
+        "value": null,
+        "body": "提供醫療、牙科、視力保險，以及短期與長期失能險、壽險。公司沒有公布員工要自付多少保費。",
+        "src": [
+          "x13"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "有薪育嬰假",
+        "value": null,
+        "body": "徵才頁只說提供有薪育嬰假，沒有寫週數。星際基地另有 Ad Astra 私校，從幼兒園收到高中。",
+        "src": [
+          "x13",
+          "x14"
+        ]
+      },
+      {
+        "cat": "飲食與交通",
+        "title": "西雅圖通勤接駁",
+        "value": "週一至五",
+        "body": "雷德蒙德廠有公司接駁車往返西雅圖特定地點；巴斯特羅普廠正在規畫通勤車、機場接駁與共享單車。",
+        "src": [
+          "x13",
+          "x15"
+        ]
+      },
+      {
+        "cat": "其他",
+        "title": "星際基地員工村",
+        "value": "數百人",
+        "body": "招股書說有數百名員工與家屬住在基地。公司自己經營員工住宅、旅館與餐廳，並協助提供學校等市政服務。",
+        "src": [
+          "x1",
+          "x16"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "中國航天科技集團",
+      "country": "中國",
+      "field": "火箭發射",
+      "body": "中國的國營發射主力，2025 年發射次數全球第二，但只有 SpaceX 的四成，送上天的航天器差距更大。",
+      "metric": {
+        "label": "2025 年軌道發射（SpaceX 為 165 次）",
+        "value": "68 次"
+      },
+      "src": [
+        "x17"
+      ]
+    },
+    {
+      "name": "亞馬遜 Leo",
+      "country": "美國",
+      "field": "衛星寬頻",
+      "body": "Starlink 最直接的對手，目標是逾 3,200 顆衛星。美國主管機關 2026 年 6 月放寬了原訂的部署期限。",
+      "metric": {
+        "label": "已發射的量產衛星（2026-12）",
+        "value": "逾 450 顆"
+      },
+      "src": [
+        "x18"
+      ]
+    },
+    {
+      "name": "藍色起源",
+      "country": "美國",
+      "field": "大型可回收火箭",
+      "body": "貝佐斯的公司，新葛倫火箭已飛三次、回收兩次。2026 年 5 月試車爆炸，發射台嚴重受損，之後未再發射。",
+      "metric": {
+        "label": "新葛倫近地軌道運力",
+        "value": "約 45 公噸"
+      },
+      "src": [
+        "x19"
+      ]
+    },
+    {
+      "name": "Rocket Lab",
+      "country": "美國",
+      "field": "小型發射與衛星",
+      "body": "電子號只能送 300 公斤，主攻小衛星客戶；與獵鷹 9 號同級距的中子號首飛已延到 2027 年以後。",
+      "metric": {
+        "label": "電子號累計發射（2026-12）",
+        "value": "105 次"
+      },
+      "src": [
+        "x20",
+        "x21"
+      ]
+    },
+    {
+      "name": "AST SpaceMobile",
+      "country": "美國",
+      "field": "手機直連衛星",
+      "body": "與 AT&T、Verizon 合作，用大面積天線直連一般手機，還沒正式商轉；45 顆衛星的目標延到 2027 年中。",
+      "metric": {
+        "label": "在軌衛星（2026-11）",
+        "value": "13 顆"
+      },
+      "src": [
+        "x22"
+      ]
+    },
+    {
+      "name": "CoreWeave",
+      "country": "美國",
+      "field": "AI 算力出租",
+      "body": "專門出租 GPU 的雲端業者，用電規模與 SpaceX 同級，2026 年第三季營收 36.6 億美元。",
+      "metric": {
+        "label": "營運中電力（2026-09，SpaceX 為 1.7 GW）",
+        "value": "逾 1.7 GW"
+      },
+      "src": [
+        "x23"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "馬斯克說了算。B 類股每股 10 票，他握有約 82% 投票權；公司章程還規定，要撤換他的執行長或董事長職務，必須由 B 類股股東表決，而 B 類股幾乎都在他手上。除馬斯克外，比例由各股東申報的持股數除以流通股數換算。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "馬斯克",
+        "type": "創辦人",
+        "pct": 44.7,
+        "note": "含 13 億股未達標的限制股"
+      },
+      {
+        "name": "Alphabet",
+        "type": "公司",
+        "pct": 4.1,
+        "note": "2015 年入股"
+      },
+      {
+        "name": "Valor 股權夥伴",
+        "type": "機構",
+        "pct": 3.3,
+        "note": "董事 Gracias 的投資公司"
+      },
+      {
+        "name": "Founders Fund",
+        "type": "機構",
+        "pct": 2.3,
+        "note": "提爾的基金，第三季減少 26%"
+      },
+      {
+        "name": "富達",
+        "type": "機構",
+        "pct": 1.8,
+        "note": "2015 年與 Google 同時投資"
+      },
+      {
+        "name": "Vy Capital",
+        "type": "機構",
+        "pct": 1.8,
+        "note": null
+      },
+      {
+        "name": "沙烏地公共投資基金",
+        "type": "政府",
+        "pct": 1.1,
+        "note": "2026 年 6 月底持股"
+      },
+      {
+        "name": "Gigafund",
+        "type": "機構",
+        "pct": 0.9,
+        "note": null
+      }
+    ],
+    "src": [
+      "x24",
+      "x25",
+      "x26",
+      "x27",
+      "x28",
+      "x29",
+      "x1"
+    ]
+  },
+  "capital": {
+    "intro": "上市前不公開財報，經查核的年度數字只有三年。資本支出兩年內從 44 億增到 207 億美元，其中 AI 部門從 4.6 億衝到 127.3 億。研發費在 2025 年增加約 1.5 倍，主因是 GPU 折舊與雲端算力。公司從未發過股利。",
+    "rows": [
+      {
+        "fy": "FY2023",
+        "rnd": 21.1,
+        "capex": 44.2,
+        "buyback": 1.7,
+        "dividend": 0
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 34.6,
+        "capex": 111.6,
+        "buyback": 10.2,
+        "dividend": 0
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 86.4,
+        "capex": 207.4,
+        "buyback": 11.3,
+        "dividend": 0
+      }
+    ],
+    "note": "含追溯併入的 xAI 與 X。資本支出為購置廠房設備的現金，不含融資租賃。上市前的買回是向員工與既有股東收購，並非在公開市場買庫藏股。招股書只揭露三個完整年度。",
+    "src": [
+      "x1"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2026",
+      "name": "xAI",
+      "value": 2500,
+      "body": "全股票併購馬斯克的 AI 公司，帶進 Grok、X 平台與 Colossus 機房。",
+      "src": [
+        "x2"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Cursor",
+      "value": 600,
+      "body": "以股票買下 AI 寫程式工具，11 月底宣布併入 Grok Build。",
+      "src": [
+        "x30",
+        "x31"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "X（由 xAI 收購）",
+      "value": 330,
+      "body": "xAI 以股票併購 X，不含約 120 億美元債務；一年後兩者隨 xAI 進入 SpaceX。",
+      "src": [
+        "x32"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "EchoStar 頻譜",
+      "value": 196,
+      "body": "買 65 MHz 頻譜做手機直連。2026 年 5 月先移轉給信託，到 9 月底還沒最終交割。",
+      "src": [
+        "x1",
+        "x24"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Grain 800 MHz 頻譜",
+      "value": 80,
+      "body": "穿牆力強的低頻段，要做自己的行動網路。價格是媒體報導，雙方未證實，仍待審查。",
+      "src": [
+        "x33"
+      ]
+    },
+    {
+      "year": "2021",
+      "name": "Swarm Technologies",
+      "value": 5.2,
+      "body": "做微型衛星與物聯網通訊的新創，團隊後來參與開發手機直連酬載。",
+      "src": [
+        "x2",
+        "x11"
+      ]
+    },
+    {
+      "year": "2023",
+      "name": "Pioneer Aerospace",
+      "value": 0.02,
+      "body": "從破產程序中買下降落傘供應商，金額僅 220 萬美元。",
+      "src": [
+        "x2"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "SpaceX 還沒有發表過完整的永續報告或碳排總量，以下出自招股書、監管文件與媒體報導。爭議集中在孟菲斯一帶的燃氣發電，以及衛星重返大氣層的影響。",
+    "items": [
+      {
+        "label": "Colossus II 燃氣發電許可容量",
+        "value": "約 1.2 GW",
+        "note": "41 部渦輪，2026 年 3 月核准",
+        "src": [
+          "x4"
+        ]
+      },
+      {
+        "label": "單部渦輪超標排放",
+        "value": "近 5 倍",
+        "note": "11 月 4 日數小時，公司自行通報",
+        "src": [
+          "x4"
+        ]
+      },
+      {
+        "label": "孟菲斯廢水回收廠",
+        "value": "每日 1,000 萬加侖",
+        "note": "興建中，12 月復工，用於機房冷卻",
+        "src": [
+          "x34"
+        ]
+      },
+      {
+        "label": "半年內脫離軌道的衛星",
+        "value": "260 顆",
+        "note": "2025 年 12 月至 2026 年 5 月",
+        "src": [
+          "x35"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "台灣現在能用 Starlink 嗎？",
+      "a": "截至 2026 年 11 月還不行。立法院 7 月修法，讓衛星業者可不受外資直接持股 49% 上限與董事長國籍的限制。但 NCC 說 Starlink 修法後還沒來洽談，數發部長則說對方認為台灣 4G、5G 已經很普及，商機有限。",
+      "src": [
+        "x36",
+        "x37",
+        "x38"
+      ]
+    },
+    {
+      "q": "SpaceX 還要去火星嗎？",
+      "a": "要，但先去月球。馬斯克 2026 年 2 月說，公司重心改為在月球建一座能自行擴張的城市，估計不到 10 年；火星城市約 5 到 7 年後開始動工。他 2025 年還說 2026 年底前要發射無人火星任務，後來延後了。",
+      "src": [
+        "x39"
+      ]
+    },
+    {
+      "q": "股東有辦法換掉馬斯克嗎？",
+      "a": "幾乎不可能。章程規定，免除他的執行長與董事長職務，要由 B 類股過半數表決權同意，而流通在外的 B 類股約 98% 由他掌握。B 類股還能單獨選出 51% 的董事席次，所以 SpaceX 屬於交易所定義的「受控公司」。",
+      "src": [
+        "x1",
+        "x24",
+        "x25"
+      ]
+    },
+    {
+      "q": "為什麼想把資料中心送上太空？",
+      "a": "公司的理由是太陽能幾乎不中斷，又能省掉申請電網與蓋廠房的時間。招股書也承認，要等 Starship 能完全重複使用，大量部署才划算；晶片上了軌道就不打算維修，得先在地面測到故障率夠低。",
+      "src": [
+        "x1"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "無人船的名字來自科幻小說",
+      "body": "「Of Course I Still Love You」等船名，取自英國作家 Iain M. Banks《文明》系列小說裡的太空船。",
+      "src": [
+        "x3"
+      ]
+    },
+    {
+      "title": "天龍號首飛載了一輪起司",
+      "body": "2010 年 12 月，天龍號首次入軌時偷偷帶了一整輪起司，向英國喜劇團體 Monty Python 的「起司店」橋段致敬。",
+      "src": [
+        "x40"
+      ]
+    },
+    {
+      "title": "獵鷹的名字出自星際大戰",
+      "body": "獵鷹系列火箭以電影《星際大戰》裡的虛構太空船「千年鷹號」（Millennium Falcon）命名。",
+      "src": [
+        "x9"
+      ]
+    },
+    {
+      "title": "總部所在地是自己的城市",
+      "body": "星際基地在 2025 年 5 月經居民投票成立為市，人口約 500 人，首任市長是 SpaceX 的一名副總裁，沒有對手競選。",
+      "src": [
+        "x41"
+      ]
+    },
+    {
+      "title": "一枚火箭飛了 37 次",
+      "body": "編號 B1067 的獵鷹 9 號第一節已發射並降落 37 次，是同型火箭的最高紀錄。獵鷹 9 號降落 701 次中成功 688 次。",
+      "src": [
+        "x42"
+      ]
+    }
+  ],
+  "sources": {
+    "x1": {
+      "title": "EU Prospectus (approved by BaFin)",
+      "publisher": "SpaceX",
+      "url": "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf",
+      "date": "2026-06-05"
+    },
+    "x2": {
+      "title": "SpaceX",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SpaceX",
+      "date": null
+    },
+    "x3": {
+      "title": "Autonomous spaceport drone ship",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Autonomous_spaceport_drone_ship",
+      "date": null
+    },
+    "x4": {
+      "title": "Elon Musk's SpaceXSI Discloses \"Ongoing\" Air Pollution Violations at Its Gas-fired Colossus 2 Data Center",
+      "publisher": "DeSmog",
+      "url": "https://www.desmog.com/2026/12/14/elon-musk-spacexsi-air-pollution-violations-colossus2-ai-data-center/",
+      "date": "2026-12-14"
+    },
+    "x5": {
+      "title": "Governor Abbott Announces SpaceX Expansion In Grimes County",
+      "publisher": "Office of the Texas Governor",
+      "url": "https://gov.texas.gov/news/post/governor-abbott-announces-spacex-expansion-in-grimes-county",
+      "date": "2026-08-06"
+    },
+    "x6": {
+      "title": "SpaceX Launches New Era of Commercial Spaceflight with $100 Billion Louisiana Campus",
+      "publisher": "Louisiana Economic Development",
+      "url": "https://www.opportunitylouisiana.gov/news/spacex-launches-new-era-of-commercial-spaceflight-with-100-billion-louisiana-campus",
+      "date": "2026-08-25"
+    },
+    "x7": {
+      "title": "SpaceX Global – Job Board",
+      "publisher": "SpaceX（Greenhouse）",
+      "url": "https://job-boards.greenhouse.io/spacexglobal",
+      "date": "2026-12-30"
+    },
+    "x8": {
+      "title": "SpaceX reusable launch system development program",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SpaceX_reusable_launch_system_development_program",
+      "date": null
+    },
+    "x9": {
+      "title": "Falcon 9",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Falcon_9",
+      "date": null
+    },
+    "x10": {
+      "title": "How Does Starlink Use Satellite Laser Communications?",
+      "publisher": "New Space Economy",
+      "url": "https://newspaceeconomy.ca/2026/05/29/how-does-starlink-use-satellite-laser-communications/",
+      "date": "2026-05-29"
+    },
+    "x11": {
+      "title": "Starlink",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Starlink",
+      "date": null
+    },
+    "x12": {
+      "title": "SpaceX Raptor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SpaceX_Raptor",
+      "date": null
+    },
+    "x13": {
+      "title": "Antenna Engineer – Parabolic & Waveguide (Starlink)：Compensation and Benefits",
+      "publisher": "SpaceX（Greenhouse）",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8692102002",
+      "date": "2026-12"
+    },
+    "x14": {
+      "title": "Teacher, Ad Astra (Starbase, TX)",
+      "publisher": "SpaceX（Greenhouse）",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8862213002",
+      "date": "2026-12"
+    },
+    "x15": {
+      "title": "Manager, Spaceport Transportation (Bastrop)",
+      "publisher": "SpaceX（Greenhouse）",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8970765002",
+      "date": "2026-12-12"
+    },
+    "x16": {
+      "title": "Manager, Facilities – Residential (Spaceport)",
+      "publisher": "SpaceX（Greenhouse）",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8907632002",
+      "date": "2026-12-19"
+    },
+    "x17": {
+      "title": "Global Orbital Space Launches: 2025 Year in Review",
+      "publisher": "BryceTech",
+      "url": "https://brycetech.com/reports/report-documents/global-orbital-activity-2025/BryceTech_Orbital_Launches_2025.pdf",
+      "date": null
+    },
+    "x18": {
+      "title": "Amazon Leo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Amazon_Leo",
+      "date": null
+    },
+    "x19": {
+      "title": "New Glenn",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/New_Glenn",
+      "date": null
+    },
+    "x20": {
+      "title": "Rocket Lab Electron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rocket_Lab_Electron",
+      "date": null
+    },
+    "x21": {
+      "title": "Rocket Lab: Record Q3 Revenue Reaches $268 Million And Backlog Grows To $3.57 Billion",
+      "publisher": "Pulse 2.0",
+      "url": "https://pulse2.com/rocket-lab-record-q3-revenue-reaches-268-million-and-backlog-grows-to-3-57-billion/",
+      "date": "2026-11"
+    },
+    "x22": {
+      "title": "AST SpaceMobile D2D satellite launch target slips again",
+      "publisher": "Light Reading",
+      "url": "https://lightreading.com/satellite/ast-spacemobile-d2d-satellite-launch-target-slips-again",
+      "date": "2026-11-10"
+    },
+    "x23": {
+      "title": "CoreWeave tops 1.7GW active power as backlog reaches $132.5B",
+      "publisher": "Baxtel",
+      "url": "https://baxtel.com/news/coreweave-tops-1-7gw-active-power-as-backlog-reaches-132-5b",
+      "date": "2026-11-12"
+    },
+    "x24": {
+      "title": "Form 10-Q for the quarterly period ended September 30, 2026",
+      "publisher": "SpaceX（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+      "date": "2026-10-22"
+    },
+    "x25": {
+      "title": "Musk Discloses 48.4% SpaceX Stake Worth Over $900B in SEC Filing",
+      "publisher": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/musk-sec-filing-spacex-stake-6-42-billion-shares",
+      "date": "2026-08-13"
+    },
+    "x26": {
+      "title": "Appaloosa raises SpaceX stake as Ontario Teachers cuts 41.0%, as of Sep 30",
+      "publisher": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/spacex-institutional-holders-ontario-teachers-appaloosa-polar-viking-2026-12-23",
+      "date": "2026-12-23"
+    },
+    "x27": {
+      "title": "Alphabet Holds 29 Stocks, but 95% of Its Stock Portfolio Is One: $84 Billion of SpaceX",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/alphabet-holds-29-stocks-but-95-of-its-stock-portfolio-is-one-84-billion-of-spacex",
+      "date": null
+    },
+    "x28": {
+      "title": "$17 Billion of SpaceX Stock Left Peter Thiel's Fund Last Quarter",
+      "publisher": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/11/14/17-billion-of-spacex-stock-left-peter-thiels-fund-last-quarter/",
+      "date": "2026-11-14"
+    },
+    "x29": {
+      "title": "SpaceX Stock Is Everywhere: Google, Nvidia, AMD, Harvard Disclose Stakes",
+      "publisher": "Webull",
+      "url": "https://www.webull.ca/news-detail/15419051930960896",
+      "date": "2026-08"
+    },
+    "x30": {
+      "title": "Form 8-K – Completion of Acquisition of Anysphere, Inc. (Cursor)",
+      "publisher": "SpaceX（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm",
+      "date": "2026-08-14"
+    },
+    "x31": {
+      "title": "SpaceX folds Cursor into Grok Build",
+      "publisher": "The New Stack",
+      "url": "https://thenewstack.io/spacex-cursor-grok-build/",
+      "date": "2026-12-01"
+    },
+    "x32": {
+      "title": "Musk says his xAI startup bought X at $33 billion valuation",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2025/03/28/musk-xai-startup-bought-x-twitter-33-billion-valuation/",
+      "date": "2025-03-28"
+    },
+    "x33": {
+      "title": "SpaceX Acquires Grain Management's 800 MHz Spectrum Portfolio to Launch Standalone Starlink Mobile Carrier",
+      "publisher": "SatNews",
+      "url": "https://satnews.com/2026/10/11/spacex-acquires-grain-managements-800-mhz-spectrum-portfolio/",
+      "date": "2026-10-11"
+    },
+    "x34": {
+      "title": "Work resumes on SpaceXSI's graywater recycling plant in Southwest Memphis",
+      "publisher": "WSMV",
+      "url": "https://www.wsmv.com/2026/12/22/work-resumes-spacexsis-graywater-recycling-plant-southwest-memphis/",
+      "date": "2026-12-22"
+    },
+    "x35": {
+      "title": "Don't lose sleep over reports of 260 Starlink satellites deorbiting",
+      "publisher": "Engadget",
+      "url": "https://engadget.com/2212810/spacex-starlink-satellites-deorbit-reports",
+      "date": "2026-07-16"
+    },
+    "x36": {
+      "title": "Starlink yet to resume Taiwan talks: officials",
+      "publisher": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/11/2003867532",
+      "date": "2026-11-11"
+    },
+    "x37": {
+      "title": "鬆綁法規促星鏈來台？NCC：修法後彈性更大",
+      "publisher": "中央社",
+      "url": "https://cna.com.tw/news/aipl/202607130043.aspx",
+      "date": "2026-07-13"
+    },
+    "x38": {
+      "title": "Bill seen easing way for Starlink's entry passes Legislative Yuan",
+      "publisher": "Focus Taiwan（中央社）",
+      "url": "https://focustaiwan.tw/business/202607210011",
+      "date": "2026-07-21"
+    },
+    "x39": {
+      "title": "In a reversal, SpaceX prioritizes 'city' on the moon over Mars project, Musk says",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/science/space/spacex-prioritizes-moon-before-mars-musk-says-rcna258168",
+      "date": "2026-02-09"
+    },
+    "x40": {
+      "title": "Wheel of Cheese Launched Into Space On Private Spacecraft",
+      "publisher": "Space.com",
+      "url": "https://www.space.com/10459-wheel-cheese-launched-space-private-spacecraft.html",
+      "date": "2010-12-09"
+    },
+    "x41": {
+      "title": "Starbase, Texas",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Starbase,_Texas",
+      "date": null
+    },
+    "x42": {
+      "title": "List of Falcon 9 first-stage boosters",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_Falcon_9_first-stage_boosters",
+      "date": null
+    }
+  }
+}

@@ -11,6 +11,10 @@
     "broadcom": {"label": "Broadcom", "cap": 1.9, "industry": "半導體", "seed": 85, "zoom": 1.32, "shape": "hex", "lo": "#EE8093", "hi": "#BF2F4C", "mark": "#B52A47", "wash": "#FCEEF1"},
     "meta": {"label": "Meta", "cap": 1.85, "industry": "網路與軟體", "seed": 97, "zoom": 1.36, "shape": "twin", "lo": "#C6C1F7", "hi": "#8F88E8", "mark": "#6E65D6", "wash": "#F2F1FE"},
     "tsmc": {"label": "TSMC", "cap": 1.78, "industry": "半導體", "seed": 104, "zoom": 1.1, "shape": "taiwan", "lo": "#B9EAE2", "hi": "#5CC4B6", "mark": "#2A9D8E", "wash": "#EAF8F5"},
-    "tesla": {"label": "Tesla", "cap": 1.52, "industry": "汽車與能源", "seed": 117, "zoom": 1.12, "shape": "battery", "lo": "#E2EBF2", "hi": "#9DB2C7", "mark": "#5D7085", "wash": "#F1F4F7"}
+    "tesla": {"label": "Tesla", "cap": 1.52, "industry": "汽車與能源", "seed": 117, "zoom": 1.12, "shape": "battery", "lo": "#E2EBF2", "hi": "#9DB2C7", "mark": "#5D7085", "wash": "#F1F4F7"},
+    "aramco": {"label": "Aramco", "cap": 1.69, "industry": "能源", "seed": 131, "zoom": 1.12, "shape": "drop", "lo": "#F8E3AE", "hi": "#DDA63B", "mark": "#B9811A", "wash": "#FDF7E8"},
+    "berkshire": {"label": "Berkshire", "cap": 1.26, "industry": "金融與控股", "seed": 143, "zoom": 1.1, "shape": "coin", "lo": "#DCC6B0", "hi": "#9A7454", "mark": "#8A6242", "wash": "#F8F3EE"},
+    "lilly": {"label": "Lilly", "cap": 1.2, "industry": "醫療製藥", "seed": 157, "zoom": 1.12, "shape": "pill", "lo": "#FCDCE5", "hi": "#F08FAE", "mark": "#CC4F78", "wash": "#FEF2F6"},
+    "walmart": {"label": "Walmart", "cap": 0.99, "industry": "零售與電商", "seed": 163, "zoom": 1.12, "shape": "store", "lo": "#FFE08A", "hi": "#4C9BE0", "mark": "#1F6FBF", "wash": "#EFF6FD", "bands": ["#6FB1EA", "#FFD665"]}
   }
 }

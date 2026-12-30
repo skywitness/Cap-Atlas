@@ -1,0 +1,1003 @@
+{
+ "slug": "tesla",
+ "sites": {
+  "intro": "總部在德州奧斯汀的工廠裡，工程總部留在加州帕羅奧圖。汽車在加州、德州、上海與柏林近郊四地組裝，儲能櫃在加州、德州與上海生產。德州這幾年一路往上游延伸，連鋰都自己煉。",
+  "items": [
+   {
+    "name": "德州超級工廠",
+    "city": "奧斯汀",
+    "country": "美國",
+    "lat": 30.221,
+    "lng": -97.619,
+    "kind": "總部",
+    "body": "總部兼最大工廠，做 Model Y、Cybercab 與 4680 電池。2025 年底 16,506 人，一年少 22%。",
+    "src": [
+     "x9",
+     "x10",
+     "x2"
+    ]
+   },
+   {
+    "name": "弗里蒙特工廠",
+    "city": "弗里蒙特",
+    "country": "美國",
+    "lat": 37.494,
+    "lng": -121.945,
+    "kind": "生產",
+    "body": "買自豐田與通用合資廠，年產能逾 55 萬輛。停產的 Model S、X 產線改做 Optimus 機器人。",
+    "src": [
+     "x11",
+     "x2"
+    ]
+   },
+   {
+    "name": "全球工程總部",
+    "city": "帕羅奧圖",
+    "country": "美國",
+    "lat": 37.411,
+    "lng": -122.148,
+    "kind": "研發",
+    "body": "2023 年設在惠普舊園區。公司把總部遷到德州後，工程與 AI 團隊的據點仍留在矽谷。",
+    "src": [
+     "x12"
+    ]
+   },
+   {
+    "name": "內華達超級工廠",
+    "city": "史帕克斯",
+    "country": "美國",
+    "lat": 39.538,
+    "lng": -119.44,
+    "kind": "生產",
+    "body": "約 50 萬平方公尺，做 Powerwall 與 Semi 卡車，也自製儲能用磷酸鐵鋰電池芯。",
+    "src": [
+     "x13",
+     "x2"
+    ]
+   },
+   {
+    "name": "拉斯羅普儲能廠",
+    "city": "拉斯羅普",
+    "country": "美國",
+    "lat": 37.79,
+    "lng": -121.29,
+    "kind": "生產",
+    "body": "2022 年啟用的第一座儲能櫃專用廠，前身是百貨公司的物流中心，年產能 40 GWh。",
+    "src": [
+     "x45",
+     "x2"
+    ]
+   },
+   {
+    "name": "德州儲能廠",
+    "city": "布魯克夏",
+    "country": "美國",
+    "lat": 29.79,
+    "lng": -95.95,
+    "kind": "生產",
+    "body": "休士頓近郊，2026 年投產。滿載時每週做 200 台 Megapack 3，年產能約 50 GWh。",
+    "src": [
+     "x14",
+     "x2"
+    ]
+   },
+   {
+    "name": "紐約超級工廠",
+    "city": "水牛城",
+    "country": "美國",
+    "lat": 42.86,
+    "lng": -78.84,
+    "kind": "生產",
+    "body": "廠房由紐約州出資興建再出租。2025 年底有 2,399 名全職員工，2026 年起生產太陽能板。",
+    "src": [
+     "x15"
+    ]
+   },
+   {
+    "name": "德州煉鋰廠",
+    "city": "羅布斯敦",
+    "country": "美國",
+    "lat": 27.79,
+    "lng": -97.7,
+    "kind": "生產",
+    "body": "2026 年 1 月宣布運轉，把鋰輝石煉成電池用氫氧化鋰，規劃年產量夠做 30 GWh 電池。",
+    "src": [
+     "x16",
+     "x2",
+     "x29"
+    ]
+   },
+   {
+    "name": "上海超級工廠",
+    "city": "上海",
+    "country": "中國",
+    "lat": 30.87,
+    "lng": 121.77,
+    "kind": "生產",
+    "body": "產能最大的車廠，一年逾 95 萬輛。2026 年中國內銷下滑，過半產量改為出口。",
+    "src": [
+     "x17",
+     "x2",
+     "x47"
+    ]
+   },
+   {
+    "name": "上海儲能廠",
+    "city": "上海",
+    "country": "中國",
+    "lat": 30.9,
+    "lng": 121.8,
+    "kind": "生產",
+    "body": "2025 年 2 月投產，第一年做出 2,000 多台 Megapack，多數銷往歐洲與澳洲。",
+    "src": [
+     "x18",
+     "x53",
+     "x2"
+    ]
+   },
+   {
+    "name": "柏林超級工廠",
+    "city": "格林海德",
+    "country": "德國",
+    "lat": 52.4,
+    "lng": 13.8,
+    "kind": "生產",
+    "body": "歐洲唯一的整車廠，2022 年投產，年產能逾 37.5 萬輛 Model Y，正在增設電池產線。",
+    "src": [
+     "x19",
+     "x2"
+    ]
+   },
+   {
+    "name": "Tesla Automation",
+    "city": "普呂姆",
+    "country": "德國",
+    "lat": 50.21,
+    "lng": 6.42,
+    "kind": "研發",
+    "body": "替自家工廠設計自動化產線與設備，前身是 2017 年買下的 Grohmann，另在德國三地設點。",
+    "src": [
+     "x20",
+     "x8"
+    ]
+   },
+   {
+    "name": "好萊塢 Tesla Diner",
+    "city": "洛杉磯",
+    "country": "美國",
+    "lat": 34.091,
+    "lng": -118.343,
+    "kind": "門市",
+    "body": "2025 年 7 月開幕的餐廳兼充電站，有 80 支充電樁、250 多個座位，邊充電邊看大螢幕電影。",
+    "src": [
+     "x21"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "純視覺自動駕駛",
+   "tag": "人工智慧",
+   "lead": "車子只靠鏡頭看路，再由一套神經網路直接決定方向盤要轉多少、該加速還是煞車。",
+   "body": "Waymo 等同業另裝光達，用雷射量距離，硬體比較貴。特斯拉 2021 年起連雷達都拿掉，只用車身四周的鏡頭。影像、導航地圖與車速輸入同一套神經網路，輸出就是轉向和加減速，中間不寫「看到水坑怎麼辦」這類規則，全靠車隊每天累積約 500 年份的駕駛資料學習。工程師可以要模型畫出它理解的立體路況，藉此除錯。限制是鏡頭會被遮住：美國公路安全局認定，在強光、濃霧與揚塵下，系統沒有及時警告駕駛。",
+   "why": "鏡頭隨每輛車出廠就裝好，賣車的同時也在累積訓練資料。這套軟體按月收費，也是無人計程車業務的基礎。",
+   "diagram": null,
+   "src": [
+    "x22",
+    "x23",
+    "x24",
+    "x49"
+   ]
+  },
+  {
+   "name": "乾式電極",
+   "tag": "電池製造",
+   "lead": "做電池極片時省掉溶劑和烤箱，直接把粉末壓成薄膜，貼到金屬箔上。",
+   "body": "傳統做法把活性材料加溶劑調成漿，塗在金屬箔上，再送進很長的烤箱烘乾，還要回收揮發的溶劑，占地又耗電。乾式電極改用少量鐵氟龍類黏著劑，高速攪拌時會拉成細絲，像蜘蛛網一樣抓住粉末，滾壓成膜後直接貼上金屬箔。特斯拉 2019 年買下 Maxwell 取得這項技術，2020 年公開構想，直到 2026 年 1 月才確認正負極都用乾式量產。馬斯克形容放大量產「極其困難」，也澄清電池總成本不會因此砍半。",
+   "why": "馬斯克說正極製造成本會明顯降低。電池不足正限制特斯拉的車輛產量，自製的 4680 電池芯供應 Cybercab、Semi 與部分 Model Y。",
+   "diagram": {
+    "type": "compare",
+    "title": "極片怎麼做出來",
+    "left": {
+     "title": "濕式塗布",
+     "icon": "drop",
+     "points": [
+      "粉末加溶劑調成漿",
+      "塗上金屬箔再進烤箱",
+      "要設備回收溶劑"
+     ]
+    },
+    "right": {
+     "title": "乾式電極",
+     "icon": "cell",
+     "points": [
+      "粉末加黏著劑乾混",
+      "滾壓成膜直接貼上",
+      "不用烤箱，廠房較小"
+     ]
+    }
+   },
+   "src": [
+    "x25",
+    "x26",
+    "x27",
+    "x51",
+    "x2"
+   ]
+  },
+  {
+   "name": "虛擬電廠",
+   "tag": "能源軟體",
+   "lead": "用軟體把幾萬戶人家的電池串起來，缺電時一起放電，效果等於多開一座電廠。",
+   "body": "夏天傍晚用電衝高、太陽能又下線，電力公司得開燃氣機組應急。特斯拉的做法是請裝了 Powerwall 家用電池的住戶報名，平時各用各的，電網吃緊時由軟體平台同時下令放電。2026 年 10 月 6 日，加州 8.5 萬多戶一起送出超過 600 MW，比多數燃氣調峰電廠還大。屋主可以領錢，2024 年特斯拉付出近 1,000 萬美元。限制是每次只能撐幾個小時，而且要靠足夠多家庭先花錢裝電池、願意加入。",
+   "why": "住戶多了一筆收入，家用電池更好賣；特斯拉不必自己蓋電廠，也能參與電網調度。2025 年底全球有 21.3 萬台 Powerwall 加入。",
+   "diagram": {
+    "type": "hub",
+    "title": "一座看不見的電廠",
+    "center": {
+     "icon": "cloud",
+     "label": "調度軟體"
+    },
+    "spokes": [
+     {
+      "icon": "house",
+      "label": "住家電池",
+      "note": "加州單次動員 8.5 萬戶"
+     },
+     {
+      "icon": "solar",
+      "label": "屋頂太陽能",
+      "note": "白天先把電池充滿"
+     },
+     {
+      "icon": "powerplant",
+      "label": "電力公司",
+      "note": "用電尖峰時發出請求"
+     },
+     {
+      "icon": "battery",
+      "label": "一起放電",
+      "note": "最高送出 600 多 MW"
+     },
+     {
+      "icon": "coins",
+      "label": "屋主領錢",
+      "note": "2024 年近 1,000 萬美元"
+     }
+    ]
+   },
+   "src": [
+    "x28",
+    "x29",
+    "x30",
+    "x1"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以下以美國全職員工為準，取自 2025 年年報與 2026 年 8 月的職缺公告，多數項目從到職第一天適用。",
+  "items": [
+   {
+    "cat": "股票與退休",
+    "title": "85 折買公司股票",
+    "value": "85 折",
+    "body": "可用最多 15% 薪水買股票，價格是六個月期間頭尾兩天較低股價的 85%。",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "401(k) 提撥補助",
+    "value": "3,000 美元",
+    "body": "員工存進退休帳戶的頭 6% 薪水，公司補一半，每年上限 3,000 美元，做滿一年後歸員工所有。",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "股票納入薪酬",
+    "value": "92%",
+    "body": "92% 的員工納入含股票在內的整體獎酬方案，公司在年報中強調員工持股是薪酬主軸。",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "免保費的健保選項",
+    "value": "0 美元",
+    "body": "醫療、牙科與眼科都有不必從薪水扣保費的方案，另提供公司出錢的壽險與意外險。",
+    "src": [
+     "x31"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "生育與收養補助",
+    "value": null,
+    "body": "涵蓋生育治療、收養與代孕，另有給新手父母的「Tesla Babies」方案和臨時托兒資源。",
+    "src": [
+     "x31"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "有薪假與育嬰假",
+    "value": null,
+    "body": "月薪制員工採彈性休假，時薪制依工時累積，國定假日與育嬰假都有薪水，公司未公布週數。",
+    "src": [
+     "x31",
+     "x1"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "學徒與進修計畫",
+    "value": "7,000 人",
+    "body": "約 7,000 人接受進修補助，多讀工程與 AI。2025 年有 2.9 萬人升遷或轉職，69% 的主管從內部升上來。",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "cat": "飲食與交通",
+    "title": "通勤與員工折扣",
+    "value": null,
+    "body": "提供通勤補助、員工優惠平台，也能自費加保寵物險與法律服務。",
+    "src": [
+     "x31"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "比亞迪",
+   "country": "中國",
+   "field": "電動車與儲能",
+   "body": "純電車銷量 2025 年超過特斯拉，還有插電混動車。2025 年儲能系統出貨也升到全球第三。",
+   "metric": {
+    "label": "2026 年 11 月總銷量",
+    "value": "50 萬輛"
+   },
+   "src": [
+    "x32",
+    "x35",
+    "x45"
+   ]
+  },
+  {
+   "name": "Waymo",
+   "country": "美國",
+   "field": "無人計程車",
+   "body": "Alphabet 旗下公司，載客規模遠大於 Robotaxi。新車裝鏡頭、光達與雷達共 23 個，路線與特斯拉相反。",
+   "metric": {
+    "label": "每週載客，2026-12",
+    "value": "逾 92.5 萬趟"
+   },
+   "src": [
+    "x33",
+    "x49"
+   ]
+  },
+  {
+   "name": "小米汽車",
+   "country": "中國",
+   "field": "電動車",
+   "body": "手機品牌跨界造車，在特斯拉第二大市場正面競爭。2026 年 11 月銷量創新高，新款增程休旅車占近四成。",
+   "metric": {
+    "label": "2026 年 11 月中國零售量",
+    "value": "5.1 萬輛"
+   },
+   "src": [
+    "x34"
+   ]
+  },
+  {
+   "name": "陽光電源",
+   "country": "中國",
+   "field": "大型儲能",
+   "body": "與特斯拉連續三年包辦全球出貨前兩名，在歐洲排第一。特斯拉則守住北美第一。",
+   "metric": {
+    "label": "與特斯拉、比亞迪 2025 年合計市占",
+    "value": "30%"
+   },
+   "src": [
+    "x35"
+   ]
+  },
+  {
+   "name": "智元與宇樹",
+   "country": "中國",
+   "field": "人形機器人",
+   "body": "人形機器人出貨的前兩名，已用在樂園導覽、工廠與研究單位。Optimus 剛開始早期生產，預計 2027 年底才外賣。",
+   "metric": {
+    "label": "智元 2026 Q3 出貨市占",
+    "value": "28.8%"
+   },
+   "src": [
+    "x36",
+    "x2",
+    "x52"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "特斯拉一股一票，馬斯克持股 19.8%，是最大股東，但沒有過半。2025 年薪酬案給他的 4.24 億股尚未達標，投票時依其他股東的比例計算，不算在這裡。",
+  "asOf": "2026-09-30",
+  "items": [
+   {
+    "name": "Elon Musk",
+    "type": "內部人",
+    "pct": 19.8,
+    "note": "含信託與受限股票"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 5.42,
+    "note": null
+   },
+   {
+    "name": "先鋒資本管理",
+    "type": "機構",
+    "pct": 4.67,
+    "note": "先鋒集團拆分後的主體之一"
+   },
+   {
+    "name": "道富",
+    "type": "機構",
+    "pct": 3.0,
+    "note": null
+   },
+   {
+    "name": "Geode 資本管理",
+    "type": "機構",
+    "pct": 1.77,
+    "note": null
+   },
+   {
+    "name": "巴克萊",
+    "type": "機構",
+    "pct": 1.53,
+    "note": null
+   },
+   {
+    "name": "景順",
+    "type": "機構",
+    "pct": 1.47,
+    "note": null
+   },
+   {
+    "name": "先鋒投資組合管理",
+    "type": "機構",
+    "pct": 1.26,
+    "note": "先鋒集團另一個主體"
+   }
+  ],
+  "src": [
+   "x4",
+   "x37"
+  ]
+ },
+ "capital": {
+  "intro": "研發支出從 2021 到 2025 年增為 2.5 倍，錢流向自駕、機器人與晶片。2025 年資本支出回落，2026 年公司預計拉高到約 200 億美元。成立至今從未發放現金股利。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": 25.9,
+    "capex": 64.8,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2022",
+    "rnd": 30.8,
+    "capex": 71.6,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 39.7,
+    "capex": 89.0,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 45.4,
+    "capex": 113.4,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 64.1,
+    "capex": 85.3,
+    "buyback": 0,
+    "dividend": 0
+   }
+  ],
+  "note": "資本支出為購置廠房設備，不含融資租賃與太陽能系統。",
+  "src": [
+   "x1",
+   "x5",
+   "x6",
+   "x52"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2016",
+   "name": "SolarCity",
+   "value": 26,
+   "body": "全股票買下馬斯克任董事長的太陽能公司。股東控告圖利，2022 年一審判馬斯克勝訴。",
+   "src": [
+    "x38",
+    "x5"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "SpaceX 股權",
+   "value": 20,
+   "body": "原本買的是 xAI 特別股，xAI 併入 SpaceX 後換成普通股，持股不到 1%。",
+   "src": [
+    "x3",
+    "x1"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "未具名 AI 硬體公司",
+   "value": 19.5,
+   "body": "以股票支付，其中 17.3 億美元要等技術成功部署才給。公司至今沒有公布名字。",
+   "src": [
+    "x3",
+    "x39"
+   ]
+  },
+  {
+   "year": "2019",
+   "name": "Maxwell",
+   "value": 2.1,
+   "body": "超級電容廠，買來取得乾式電極技術，後來把電容本業賣掉，技術用在 4680 電池。",
+   "src": [
+    "x7",
+    "x51"
+   ]
+  },
+  {
+   "year": "2017",
+   "name": "Grohmann",
+   "value": 1.1,
+   "body": "德國自動化設備商，收購後逐步停接其他客戶訂單，專替特斯拉設計產線。",
+   "src": [
+    "x8",
+    "x20"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "EMAG 部分資產",
+   "value": null,
+   "body": "德國工具機廠，設備可做機器人關節零件。2026 年 12 月德國反壟斷機關放行。",
+   "src": [
+    "x40"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "特斯拉主打產品替車主省下的碳排。造電動車的碳排比燃油車高，公司估計要開約 3.85 萬英里，也就是四年左右才打平。",
+  "items": [
+   {
+    "label": "2025 年客戶避免的碳排",
+    "value": "3,700 萬公噸",
+    "note": "公司估計，含車輛、儲能與太陽能",
+    "src": [
+     "x29"
+    ]
+   },
+   {
+    "label": "超充站再生能源",
+    "value": "100%",
+    "note": "以再生能源抵配用電，連續五年",
+    "src": [
+     "x29"
+    ]
+   },
+   {
+    "label": "2025 年回收電池材料",
+    "value": "逾 1.4 萬公噸",
+    "note": "自家與合作回收商合計",
+    "src": [
+     "x41"
+    ]
+   },
+   {
+    "label": "柏林廠用水量",
+    "value": "30 萬立方公尺",
+    "note": "許可上限 140 萬立方公尺",
+    "src": [
+     "x41"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "台灣什麼時候能用 FSD？",
+   "a": "還沒有日期。交通部 2026 年 12 月 24 日核定道路測試，系統在台改名「TESLA 智慧輔助駕駛」，至少要跑 5,600 公里、涵蓋 40 種場景。特斯拉預計 2027 年第一季測完，之後還要審查並取得型式安全合格證。它屬於 Level 2，駕駛仍須全程監督。",
+   "src": [
+    "x42"
+   ]
+  },
+  {
+   "q": "特斯拉的電池開幾年會不行？",
+   "a": "公司 2023 年影響力報告說，Model 3 與 Model Y 長程版開 20 萬英里（約 32 萬公里）後，電池容量平均少 15%，Model S 與 X 少 12%。它估計美國的車大約就在這個里程報廢。這是公司統計的平均值，換算成年數要看你一年開多少。",
+   "src": [
+    "x43"
+   ]
+  },
+  {
+   "q": "沒有方向盤的 Cybercab 為什麼能上路？",
+   "a": "美國的車輛安全標準採廠商自行認證，不必事先送審。特斯拉認定部分標準不適用於沒有駕駛座的車，因此自行宣告合格。公路安全局 2026 年 9 月展開調查，要看它的依據站不站得住腳。對手 Zoox 當年也走過這條路，最後改為申請豁免才開始收費載客。",
+   "src": [
+    "x44"
+   ]
+  },
+  {
+   "q": "買特斯拉為什麼不用找經銷商？",
+   "a": "它只在官網和直營店賣車。年報說，這樣比較好控制庫存、保固維修和售價，也能直接聽到車主意見；過去不靠傳統廣告也賣得動，行銷費用相對低。代價是交車與維修全得自己來，美國有些州的法律還不准車廠直接賣車，經銷商公會也告過它。",
+   "src": [
+    "x1"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "工廠門牌就叫特斯拉路",
+   "body": "奧斯汀總部登記在特斯拉路 1 號，這條路原名 Harold Green Road。柏林廠的地址也是 Tesla Straße 1。",
+   "src": [
+    "x4",
+    "x19",
+    "x9"
+   ]
+  },
+  {
+   "title": "紐約廠年租金 1 美元",
+   "body": "紐約州蓋好廠房租給特斯拉，象徵性年租 1 美元，條件是在州內僱用足夠人數，2025 年底目標是 3,460 個職位。",
+   "src": [
+    "x15"
+   ]
+  },
+  {
+   "title": "還抱著 11,509 枚比特幣",
+   "body": "特斯拉 2021 年買進 15 億美元比特幣，也曾讓人用它買車，49 天後喊停。2026 年 9 月帳上還有 11,509 枚。",
+   "src": [
+    "x3",
+    "x45"
+   ]
+  },
+  {
+   "title": "無人計程車只有兩個座位",
+   "body": "特斯拉說，叫車服務有 85% 的行程只載一或兩人，做小車更省電，也不必載著空座位跑。",
+   "src": [
+    "x29"
+   ]
+  },
+  {
+   "title": "名字念法有兩種",
+   "body": "公司名是向發明家尼古拉．特斯拉致敬。英文念「TESS-la」或「TEZ-la」，公司代表說兩種都對。",
+   "src": [
+    "x45"
+   ]
+  }
+ ],
+ "sources": {
+  "x1": {
+   "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2025",
+   "publisher": "Tesla（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+   "date": "2026-01-29"
+  },
+  "x2": {
+   "title": "Tesla Q3 2026 Update (Exhibit 99.1)",
+   "publisher": "Tesla（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+   "date": "2026-10-21"
+  },
+  "x3": {
+   "title": "Tesla, Inc. Form 10-Q for the quarter ended September 30, 2026",
+   "publisher": "Tesla（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+   "date": "2026-10-22"
+  },
+  "x4": {
+   "title": "Tesla, Inc. 2026 Proxy Statement (Schedule 14A)",
+   "publisher": "Tesla 投資人關係",
+   "url": "https://ir.tesla.com/_flysystem/s3/sec/000110465926116700/tm267596-1_def14a-gen.pdf",
+   "date": "2026-10-19"
+  },
+  "x5": {
+   "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2022",
+   "publisher": "Tesla 投資人關係",
+   "url": "https://ir.tesla.com/_flysystem/s3/sec/000095017023001409/tsla-20221231-gen.pdf",
+   "date": "2023-01-31"
+  },
+  "x6": {
+   "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2023",
+   "publisher": "Tesla 投資人關係",
+   "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828024002390/tsla-20231231-gen.pdf",
+   "date": "2024-01-29"
+  },
+  "x7": {
+   "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2019",
+   "publisher": "Tesla 投資人關係",
+   "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459020004475/tsla-10k_20191231-gen.pdf",
+   "date": "2020-02-13"
+  },
+  "x8": {
+   "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2017",
+   "publisher": "Tesla 投資人關係",
+   "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459018002956/tsla-10k_20171231-gen.pdf",
+   "date": "2018-02-23"
+  },
+  "x9": {
+   "title": "Gigafactory Texas",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gigafactory_Texas",
+   "date": null
+  },
+  "x10": {
+   "title": "Tesla's Texas factory workforce reportedly shrunk 22% in 2025",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/04/03/teslas-texas-factory-workforce-reportedly-shrunk-22-in-2025/",
+   "date": "2026-04-03"
+  },
+  "x11": {
+   "title": "Tesla Fremont Factory",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tesla_Fremont_Factory",
+   "date": null
+  },
+  "x12": {
+   "title": "Tesla to open global engineering HQ in Palo Alto",
+   "publisher": "Palo Alto Online",
+   "url": "https://www.paloaltoonline.com/?p=99836",
+   "date": "2023-02-22"
+  },
+  "x13": {
+   "title": "Gigafactory Nevada",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gigafactory_Nevada",
+   "date": null
+  },
+  "x14": {
+   "title": "Tesla Is Ramping Up Megapack 3 Production at Its Texas Megafactory",
+   "publisher": "Drive Tesla",
+   "url": "https://driveteslacanada.ca/news/tesla-ramping-up-megapack-3-production-texas-megafactory/",
+   "date": null
+  },
+  "x15": {
+   "title": "Giga New York meets state job target（2025 年底員工數與租約）",
+   "publisher": "Teslarati",
+   "url": "https://www.teslarati.com/?p=300450",
+   "date": "2026-02-18"
+  },
+  "x16": {
+   "title": "Tesla lithium refinery, ‘largest in America,’ now operating in Texas",
+   "publisher": "KXAN",
+   "url": "https://www.kxan.com/news/texas/tesla-lithium-refinery-largest-in-america-now-operating-in-texas/amp/",
+   "date": "2026-01"
+  },
+  "x17": {
+   "title": "Gigafactory Shanghai",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gigafactory_Shanghai",
+   "date": null
+  },
+  "x18": {
+   "title": "Tesla's Shanghai Megafactory delivers over 2,000 energy storage units in 2025",
+   "publisher": "新華社（People's Daily Online）",
+   "url": "https://en.people.cn/n3/2026/0130/c90000-20420981.html",
+   "date": "2026-01-30"
+  },
+  "x19": {
+   "title": "Gigafactory Berlin-Brandenburg",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gigafactory_Berlin-Brandenburg",
+   "date": null
+  },
+  "x20": {
+   "title": "Tesla Automation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tesla_Automation",
+   "date": null
+  },
+  "x21": {
+   "title": "First-ever Tesla Diner opens in Hollywood",
+   "publisher": "Fox Business",
+   "url": "https://www.foxbusiness.com/economy/first-ever-tesla-diner-opens-hollywood",
+   "date": "2025-07"
+  },
+  "x22": {
+   "title": "Tesla VP explains why end-to-end AI is the future of self-driving",
+   "publisher": "Teslarati",
+   "url": "https://www.teslarati.com/?p=295899",
+   "date": "2025-10-24"
+  },
+  "x23": {
+   "title": "Thread：Ashok Elluswamy 在 ICCV 2025 的演講整理",
+   "publisher": "Thread Reader（@bradsferguson）",
+   "url": "https://threadreaderapp.com/thread/1982161471644545387",
+   "date": null
+  },
+  "x24": {
+   "title": "Tesla is one step away from having to recall FSD in NHTSA visibility crash probe",
+   "publisher": "Electrek",
+   "url": "https://electrek.co/2026/03/19/nhtsa-upgrades-tesla-fsd-visibility-investigation-3-2-million-vehicles/",
+   "date": "2026-03-19"
+  },
+  "x25": {
+   "title": "Tesla's Dry Electrode Manufacturing: From Patent to Factory Reality",
+   "publisher": "Rigaku",
+   "url": "https://rigaku.com/industries/environment-and-energy/batteries/blog/tesla-dry-electrode-manufacturing",
+   "date": null
+  },
+  "x26": {
+   "title": "Tesla confirms that it finally solved its 4680 battery's dry cathode process",
+   "publisher": "Teslarati",
+   "url": "https://www.teslarati.com/tesla-confirms-finally-solved-4680-battery-dry-cathode-process/",
+   "date": "2026-01-28"
+  },
+  "x27": {
+   "title": "Elon Musk confirms Tesla dry cathode tech could “significantly reduce” battery costs",
+   "publisher": "The Driven",
+   "url": "https://thedriven.io/2026/05/27/elon-musk-confirms-tesla-dry-cathode-tech-could-significantly-reduce-battery-costs/",
+   "date": "2026-05-27"
+  },
+  "x28": {
+   "title": "Tesla Powerwalls supply most of record 745 MW California grid dispatch",
+   "publisher": "Electrek",
+   "url": "https://electrek.co/2026/10/14/tesla-powerwall-sunrun-record-745-mw-california-grid-dispatch/",
+   "date": "2026-10-14"
+  },
+  "x29": {
+   "title": "Tesla 2025 Impact Report highlights",
+   "publisher": "EVwire",
+   "url": "https://evwire.com/p/tesla-2025-impact-report-highlights",
+   "date": null
+  },
+  "x30": {
+   "title": "Tesla California VPP dispatch during heatwave",
+   "publisher": "Drive Tesla",
+   "url": "https://driveteslacanada.ca/news/tesla-california-vpp-500mw-powerwall-heatwave/",
+   "date": "2026-09-10"
+  },
+  "x31": {
+   "title": "Sr. Software Engineer, AI（職缺公告附福利清單）",
+   "publisher": "Tesla（DiversityJobs）",
+   "url": "https://diversityjobs.com/career/16987527/Sr-Software-Engineer-Ai-California-Palo-Alto",
+   "date": "2026-08-17"
+  },
+  "x32": {
+   "title": "BYD's November sales rise to 500,170, the most since December 2024, as exports climb 31%",
+   "publisher": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/byd-november-2026-sales-two-year-high/",
+   "date": "2026-12-01"
+  },
+  "x33": {
+   "title": "Waymo Tops 925,000 Weekly Rides as Fleet Passes 7,000",
+   "publisher": "GoodCarBadCar",
+   "url": "https://www.goodcarbadcar.net/waymo-925000-weekly-rides-7000-vehicles-december-2026/",
+   "date": "2026-12"
+  },
+  "x34": {
+   "title": "Xiaomi Auto delivers record 51,254 vehicles in November",
+   "publisher": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/08/xiaomi-auto-delivers-51254-vehicles-nov-2026/",
+   "date": "2026-12-08"
+  },
+  "x35": {
+   "title": "Chinese integrators capture 76% of global BESS market as dominance expands",
+   "publisher": "Wood Mackenzie",
+   "url": "https://www.woodmac.com/press-releases/2026-bess-market-share-chinese-integrators-76-percent-global-dominance-2025/",
+   "date": "2026"
+  },
+  "x36": {
+   "title": "Global humanoid robot shipments top 16,000 units in Q3 2026",
+   "publisher": "Counterpoint Research",
+   "url": "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service",
+   "date": null
+  },
+  "x37": {
+   "title": "Tesla (TSLA) Holders",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/TSLA/holders/",
+   "date": null
+  },
+  "x38": {
+   "title": "History of Tesla, Inc.",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Tesla,_Inc.",
+   "date": null
+  },
+  "x39": {
+   "title": "Tesla's secret $2 billion AI hardware acquisition closes",
+   "publisher": "Electrek",
+   "url": "https://electrek.co/2026/07/24/tesla-secret-2-billion-ai-hardware-acquisition-closes",
+   "date": "2026-07-24"
+  },
+  "x40": {
+   "title": "Tesla receives approval to buy parts of machine-tool maker EMAG",
+   "publisher": "Drive Tesla",
+   "url": "https://driveteslacanada.ca/news/germany-clears-tesla-emag-acquisition-optimus/",
+   "date": "2026-12-23"
+  },
+  "x41": {
+   "title": "Tesla's 2025 Impact Report: 37M tons of CO2 avoided, 14,000 tons of batteries recycled",
+   "publisher": "Not a Tesla App",
+   "url": "https://notateslaapp.com/news/4421/tesla-2025-impact-report-37m-tons-of-co2-avoided-14000-tons-of-batteries-recycled-more",
+   "date": null
+  },
+  "x42": {
+   "title": "Tesla FSD 在台更名 TAD 智慧輔助駕駛，交通部已核准 12 月 28 開始測試",
+   "publisher": "INSIDE",
+   "url": "https://www.inside.com.tw/article/43254-tesla-tw-tad-fsd",
+   "date": "2026-12-24"
+  },
+  "x43": {
+   "title": "Average Tesla Model 3, Model Y Battery Degradation After 200,000 Miles Impresses",
+   "publisher": "InsideEVs",
+   "url": "https://insideevs.com/news/723734/tesla-model3y-battery-capacity-degradation-200000miles/",
+   "date": "2024"
+  },
+  "x44": {
+   "title": "Feds launch investigation into Tesla's Cybercab deployment",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/09/04/feds-launch-investigation-into-teslas-cybercab-deployment/",
+   "date": "2026-09-04"
+  },
+  "x45": {
+   "title": "Tesla, Inc.",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+   "date": null
+  },
+  "x47": {
+   "title": "特斯拉中國 10 月銷量暴跌 66%，上海廠出口卻狂飆創高！",
+   "publisher": "理財周刊",
+   "url": "https://www.moneyweekly.com.tw/_Article?AID=261458",
+   "date": "2026-11-11"
+  },
+  "x49": {
+   "title": "Waymo's new Ojai robotaxi is cheaper to build, harder to break, and made in China",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/waymo-ojai-robotaxi-geely-sixth-generation-fleet-cost",
+   "date": "2026-05"
+  },
+  "x51": {
+   "title": "Tesla aims to bolster Optimus with newest company acquisition",
+   "publisher": "Teslarati",
+   "url": "https://www.teslarati.com/tesla-bolster-optimus-company-acquisition-emag-germany/",
+   "date": null
+  },
+  "x52": {
+   "title": "FULL TRANSCRIPT: Tesla (TSLA) Q3 2026 earnings call",
+   "publisher": "EVwire",
+   "url": "https://evwire.com/p/tesla-tsla-q3-2026-earnings-call-full-transcript",
+   "date": "2026-10-22"
+  },
+  "x53": {
+   "title": "Tesla Shanghai Megafactory ships 1,000th Megapack to Europe",
+   "publisher": "上海市政府",
+   "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250801/21184e3c087742feb4f05d492a66035b.html",
+   "date": "2025-08-01"
+  }
+ }
+}

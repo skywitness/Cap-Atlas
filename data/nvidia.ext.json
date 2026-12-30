@@ -1,0 +1,986 @@
+{
+  "slug": "nvidia",
+  "sites": {
+    "intro": "總部在加州聖塔克拉拉，沒有自己的晶圓廠。員工分布在 38 國，研發據點除了美國，主要在以色列、印度、台灣與中國。晶片和機櫃在合作夥伴的工廠生產，原本集中在台灣，現在也在德州、亞利桑那設線。",
+    "items": [
+      {
+        "name": "總部 Endeavor 與 Voyager",
+        "city": "聖塔克拉拉",
+        "country": "美國",
+        "lat": 37.3707,
+        "lng": -121.9636,
+        "kind": "總部",
+        "body": "兩棟三角形屋頂大樓，合計 125 萬平方英尺（約 11.6 萬平方公尺），中間隔著一座公園。",
+        "src": [
+          "x2",
+          "x1"
+        ]
+      },
+      {
+        "name": "奧斯汀辦公室",
+        "city": "奧斯汀",
+        "country": "美國",
+        "lat": 30.397,
+        "lng": -97.72,
+        "kind": "辦公室",
+        "body": "2025 年租下近 10 萬平方英尺，是奧斯汀當年最大的新辦公室租約。",
+        "src": [
+          "x4"
+        ]
+      },
+      {
+        "name": "約克尼穆研發中心",
+        "city": "約克尼穆",
+        "country": "以色列",
+        "lat": 32.66,
+        "lng": 35.11,
+        "kind": "研發",
+        "body": "來自 2020 年買下的 Mellanox，負責伺服器間的高速連線，也是超級電腦 Israel-1 的所在地。",
+        "src": [
+          "x5"
+        ]
+      },
+      {
+        "name": "基里亞特蒂文園區（規劃中）",
+        "city": "基里亞特蒂文",
+        "country": "以色列",
+        "lat": 32.713,
+        "lng": 35.127,
+        "kind": "研發",
+        "body": "占地 9 公頃，可容納 1 萬人，是目前以色列員工數的兩倍。2027 年動工，2031 年開始進駐。",
+        "src": [
+          "x6"
+        ]
+      },
+      {
+        "name": "台灣新總部「星群」（規劃中）",
+        "city": "台北",
+        "country": "台灣",
+        "lat": 25.106,
+        "lng": 121.513,
+        "kind": "辦公室",
+        "body": "位於北投士林科技園區，可容納約 4,000 人，預計 2030 年進駐；目前在台員工約 1,000 人。",
+        "src": [
+          "x7"
+        ]
+      },
+      {
+        "name": "邦加羅爾辦公室",
+        "city": "邦加羅爾",
+        "country": "印度",
+        "lat": 12.99,
+        "lng": 77.7,
+        "kind": "研發",
+        "body": "2026 年 4 月起租約 76 萬平方英尺，為期 10 年，租金總額逾 1.3 億美元。",
+        "src": [
+          "x8"
+        ]
+      },
+      {
+        "name": "普納辦公室",
+        "city": "普納",
+        "country": "印度",
+        "lat": 18.551,
+        "lng": 73.88,
+        "kind": "研發",
+        "body": "八層樓、37.5 萬平方英尺，2024 年續租 10 年。印度員工占全公司 12.6%。",
+        "src": [
+          "x9",
+          "x10"
+        ]
+      },
+      {
+        "name": "海得拉巴園區",
+        "city": "海得拉巴",
+        "country": "印度",
+        "lat": 17.44,
+        "lng": 78.38,
+        "kind": "辦公室",
+        "body": "取得 LEED 金級綠建築認證，現場有太陽能板，處理過的廢水會回收再用。",
+        "src": [
+          "x10",
+          "x3"
+        ]
+      },
+      {
+        "name": "上海辦公室",
+        "city": "上海",
+        "country": "中國",
+        "lat": 31.2,
+        "lng": 121.6,
+        "kind": "辦公室",
+        "body": "新園區在 2026 財年啟用。2025 年 5 月媒體報導上海約有 2,000 人，多為銷售與支援。",
+        "src": [
+          "x10",
+          "x11"
+        ]
+      },
+      {
+        "name": "越南研發中心",
+        "city": "河內",
+        "country": "越南",
+        "lat": 21.028,
+        "lng": 105.854,
+        "kind": "研發",
+        "body": "2024 年 12 月宣布與越南政府合作設立，以軟體開發為主，是公司在越南的第一個研發中心。",
+        "src": [
+          "x12"
+        ]
+      },
+      {
+        "name": "德國工業 AI 雲（德國電信）",
+        "city": "慕尼黑",
+        "country": "德國",
+        "lat": 48.137,
+        "lng": 11.575,
+        "kind": "資料中心",
+        "body": "由德國電信營運的機房，最多裝 1 萬顆輝達 Blackwell GPU，租給德國企業訓練與執行 AI。",
+        "src": [
+          "x13"
+        ]
+      },
+      {
+        "name": "緯創沃斯堡廠（代工夥伴）",
+        "city": "沃斯堡",
+        "country": "美國",
+        "lat": 32.97,
+        "lng": -97.3,
+        "kind": "生產",
+        "body": "由緯創經營，組裝輝達的運算系統，已創造 500 多個工作。",
+        "src": [
+          "x14"
+        ]
+      },
+      {
+        "name": "鴻海休士頓廠（代工夥伴）",
+        "city": "休士頓",
+        "country": "美國",
+        "lat": 29.76,
+        "lng": -95.37,
+        "kind": "生產",
+        "body": "由鴻海經營，預計 2027 年初開始生產貨櫃式 AI 機房，運到現場最快 14 天就能啟用。",
+        "src": [
+          "x14"
+        ]
+      },
+      {
+        "name": "台積電亞利桑那廠（代工夥伴）",
+        "city": "鳳凰城",
+        "country": "美國",
+        "lat": 33.775,
+        "lng": -112.158,
+        "kind": "生產",
+        "body": "2025 年 10 月產出第一片美國製 Blackwell 晶圓。封裝廠艾克爾也在鄰近的皮奧里亞設園區，補上後段。",
+        "src": [
+          "x15",
+          "x14"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "GPU 平行運算",
+      "tag": "晶片架構",
+      "lead": "把一件大工作拆成幾萬件小工作，交給上萬個小核心同時算，比一個接一個算快得多。",
+      "body": "CPU 像幾位什麼都會的主廚，核心少但每顆都強，適合有先後順序的工作。GPU 像上萬個只會切菜的幫手，單一核心簡單，但能同時動手。畫遊戲畫面要替幾百萬個像素各算一次顏色，AI 要把巨大的數字表格相乘，這些計算彼此獨立，正好分給很多核心。GeForce RTX 5090 有 21,760 個 CUDA 核心，輝達自家的 Vera CPU 只有 88 核。限制是工作要能拆開：一步等一步的程式還是適合 CPU，所以資料中心裡兩種晶片會搭著用。",
+      "why": "同一種平行運算晶片先賣給玩家，再賣給 AI 公司。開發者用 CUDA 平台寫程式來調用這些核心，換別家晶片就得改寫，客戶因此不容易離開。",
+      "diagram": null,
+      "src": [
+        "x16",
+        "x17",
+        "x18",
+        "x1"
+      ]
+    },
+    {
+      "name": "DLSS：讓 AI 補畫面",
+      "tag": "遊戲繪圖",
+      "lead": "顯示卡只真正算出一小部分像素，其餘由 AI 猜出來，遊戲畫面又順又清楚。",
+      "body": "要讓遊戲看起來像真的，每個像素都得模擬光線，計算量大到顯示卡跟不上。DLSS 的做法是先用低解析度算出畫面，再由訓練過的 AI 模型放大，並在兩張真實畫面之間補上新畫面。AI 靠前後畫面的動態資訊判斷物體往哪裡移動。輝達說 2026 年 1 月推出的 4.5 版，每 24 個像素有 23 個由 AI 畫出。9 月上市的 DLSS 5 再往前一步，直接用 AI 加上擬真的光影與材質。難處是不能蓋掉美術原本的設計，所以輝達讓開發者逐區控制 AI 要改多少。",
+      "why": "DLSS 5 上市時只支援 GeForce RTX 50 系列與雲端遊戲 GeForce NOW，給玩家換機理由。整個 DLSS 系列已有 750 多款遊戲採用，成了顯示卡的賣點。",
+      "diagram": {
+        "type": "compare",
+        "title": "傳統繪圖與 DLSS 4.5",
+        "left": {
+          "title": "傳統繪圖",
+          "icon": "monitor",
+          "points": [
+            "每個像素都由顯示卡計算",
+            "光線模擬愈真、畫面愈卡"
+          ]
+        },
+        "right": {
+          "title": "DLSS 4.5",
+          "icon": "brain",
+          "points": [
+            "24 個像素只算 1 個",
+            "其餘 23 個由 AI 補上",
+            "靠動態資訊補出中間畫面"
+          ]
+        }
+      },
+      "src": [
+        "x19",
+        "x20"
+      ]
+    },
+    {
+      "name": "45°C 溫水液冷",
+      "tag": "機房散熱",
+      "lead": "用比泡湯還熱的水幫晶片降溫，熱氣直接散到室外，不必開耗電的冰水機。",
+      "body": "AI 機櫃的耗電集中在一小塊地方，用冷風很難帶走熱。輝達的 Rubin 機櫃全部改用液體散熱，機器裡沒有風扇。冷卻液是 75% 的水加 25% 丙二醇，流過緊貼晶片的金屬冷板，把熱帶走。入口水溫可以到 45°C，比多數地方的室外空氣還熱，所以只要用乾式冷卻器吹風就能散熱，不必開冰水機，水也在封閉管路裡循環，幾乎不蒸發。限制在氣候：鳳凰城這類炎熱地區，一年仍可能有幾天要開冰水機。",
+      "why": "輝達說冷卻曾占機房用電最多四成，50 MW 的機房改用液冷，一年可省 400 多萬美元電費與水費。省下的電能拿來多跑幾顆 GPU。",
+      "diagram": {
+        "type": "flow",
+        "title": "溫水怎麼帶走晶片的熱",
+        "steps": [
+          {
+            "icon": "drop",
+            "label": "45°C 進水",
+            "note": "水與丙二醇混合液進機櫃"
+          },
+          {
+            "icon": "chip",
+            "label": "流過冷板",
+            "note": "緊貼晶片，直接吸走熱"
+          },
+          {
+            "icon": "server",
+            "label": "熱水流出",
+            "note": "整櫃沒有風扇"
+          },
+          {
+            "icon": "wind",
+            "label": "室外散熱",
+            "note": "乾式冷卻器吹風降溫"
+          }
+        ],
+        "loop": true
+      },
+      "src": [
+        "x21",
+        "x10"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以美國全職員工的制度為主，育嬰假與全公司休假日適用全球員工。薪酬裡股票比重高，福利設計也圍繞股票與退休儲蓄。",
+    "items": [
+      {
+        "cat": "股票與退休",
+        "title": "員工認股計畫",
+        "value": "85 折",
+        "body": "每次加入為期兩年，分四次買股。以加入時或買進時較低的股價再打 85 折，股價漲愈多賺愈多。",
+        "src": [
+          "x23"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "401(k) 退休金配比",
+        "value": "11,500 美元",
+        "body": "公司每年最多補這個數字：前 6,000 美元一比一相對提撥，接下來的 11,000 美元補一半。",
+        "src": [
+          "x22"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "全球帶薪育嬰假",
+        "value": "22 週",
+        "body": "生產的員工最多 22 週，另一半、領養或代孕的家長最多 12 週，全球員工都適用。",
+        "src": [
+          "x10"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "生育、領養、代孕補助",
+        "value": null,
+        "body": "符合條件的領養、代孕與不孕治療費用可以報銷，也有補助給照顧發展遲緩家人的員工。",
+        "src": [
+          "x10"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "全公司一起休的假",
+        "value": "每年 8 天",
+        "body": "稱為 free days，每季安排兩天，全員同時休息。公司說這是聽了員工意見才設的制度。",
+        "src": [
+          "x10",
+          "x25"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "月薪制不計特休天數",
+        "value": null,
+        "body": "美國月薪員工不累積特休天數，和主管談好就能休；另有每年 80 小時帶薪病假。",
+        "src": [
+          "x25"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "幫還學生貸款",
+        "value": "3 萬美元",
+        "body": "畢業三年內的員工，公司最多幫忙還 3 萬美元學貸。另有進修學費補助。",
+        "src": [
+          "x24",
+          "x10"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "灣區免費診所會員",
+        "value": null,
+        "body": "舊金山灣區員工免費加入 Crossover Health 診所，在公司附近就能看診，18 歲以上眷屬也可使用。",
+        "src": [
+          "x26"
+        ]
+      },
+      {
+        "cat": "其他",
+        "title": "捐款公司加碼",
+        "value": "1 萬美元",
+        "body": "員工捐款或當志工，公司每年最多相對捐出 1 萬美元；新人報到先收到 25 美元，指定捐給喜歡的團體。",
+        "src": [
+          "x27"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "超微（AMD）",
+      "country": "美國",
+      "field": "AI GPU 與伺服器 CPU",
+      "body": "最直接的 GPU 對手。2026 年第三季推出 MI450，整櫃系統 Helios 正在放量，但資料中心營收不到輝達的十分之一。",
+      "metric": {
+        "label": "2026 Q3 資料中心營收",
+        "value": "85 億美元"
+      },
+      "src": [
+        "x28"
+      ]
+    },
+    {
+      "name": "Google TPU",
+      "country": "美國",
+      "field": "自研 AI 晶片",
+      "body": "原本只給自家用，現在租給或賣給 Anthropic、Meta 等公司，在大型模型訓練上直接搶單。",
+      "metric": {
+        "label": "與 Anthropic 簽約容量",
+        "value": "5 GW"
+      },
+      "src": [
+        "x31"
+      ]
+    },
+    {
+      "name": "博通",
+      "country": "美國",
+      "field": "客製 AI 晶片與網路",
+      "body": "替 Google、OpenAI、Meta 設計專用晶片，也賣乙太網路交換晶片，同時在算力與網路兩塊競爭。",
+      "metric": {
+        "label": "FY2026 AI 半導體營收",
+        "value": "580 億美元"
+      },
+      "src": [
+        "x30",
+        "x1"
+      ]
+    },
+    {
+      "name": "華為",
+      "country": "中國",
+      "field": "中國 AI 晶片",
+      "body": "輝達退出後接下中國市場。昇騰 950PR 已打進阿里巴巴、字節跳動與騰訊，但晶圓代工產能吃緊。",
+      "metric": {
+        "label": "2026 年 AI 晶片營收華為自己預估",
+        "value": "120 億美元"
+      },
+      "src": [
+        "x29"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "只有一種普通股，一股一票。黃仁勳是最大個人股東，持股約 3.4%，不足以單獨決定公司事務。他 2026 年 11 月因違反行為準則辭職，11 天後由董事會復職。前三大股東都以指數基金為主。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "先鋒集團（三家合計）",
+        "type": "機構",
+        "pct": 9.11,
+        "note": "2026 年起分成多家申報"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 8.04,
+        "note": "2026 年 6 月底數字"
+      },
+      {
+        "name": "道富",
+        "type": "機構",
+        "pct": 4.26,
+        "note": null
+      },
+      {
+        "name": "富達（FMR）",
+        "type": "機構",
+        "pct": 3.88,
+        "note": "第三季減持 9,320 萬股"
+      },
+      {
+        "name": "黃仁勳",
+        "type": "創辦人",
+        "pct": 3.37,
+        "note": "2026-11-22 申報"
+      },
+      {
+        "name": "Geode",
+        "type": "機構",
+        "pct": 2.55,
+        "note": null
+      },
+      {
+        "name": "摩根大通",
+        "type": "機構",
+        "pct": 1.92,
+        "note": null
+      },
+      {
+        "name": "普信",
+        "type": "機構",
+        "pct": 1.54,
+        "note": null
+      }
+    ],
+    "src": [
+      "x32",
+      "x33"
+    ]
+  },
+  "capital": {
+    "intro": "輝達不蓋工廠，資本支出只有營收的 3% 左右，現金主要買回自家股票，FY2026 花了 401 億美元。研發四年增為三倍半。股利每年不到 10 億美元。",
+    "rows": [
+      {
+        "fy": "FY2022",
+        "rnd": 52.7,
+        "capex": 9.8,
+        "buyback": 0,
+        "dividend": 4.0
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 73.4,
+        "capex": 18.3,
+        "buyback": 100.4,
+        "dividend": 4.0
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 86.8,
+        "capex": 10.7,
+        "buyback": 95.3,
+        "dividend": 4.0
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 129.1,
+        "capex": 32.4,
+        "buyback": 337.1,
+        "dividend": 8.3
+      },
+      {
+        "fy": "FY2026",
+        "rnd": 185.0,
+        "capex": 60.4,
+        "buyback": 400.9,
+        "dividend": 9.7
+      }
+    ],
+    "note": "財年結束於 1 月底。資本支出為購置不動產、設備與無形資產的現金支出；庫藏股不含替員工扣繳稅款的部分。",
+    "src": [
+      "x34",
+      "x35",
+      "x36",
+      "x37",
+      "x1"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2026",
+      "name": "投資 OpenAI",
+      "value": 300,
+      "body": "2 月宣布參與募資。OpenAI 是 ChatGPT 開發商，也是輝達 GPU 與 Vera CPU 的客戶。",
+      "src": [
+        "x38"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "取得 Groq 技術授權",
+      "value": 200,
+      "body": "媒體報導約 200 億美元。Groq 做加速 AI 回答的晶片，創辦人與團隊加入輝達，公司仍獨立。",
+      "src": [
+        "x39",
+        "x1"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "收購 Hugging Face",
+      "value": 129,
+      "body": "全球最大開放 AI 模型平台，歐盟正在審查。通過的話，會是輝達史上最大的收購。",
+      "src": [
+        "x40"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "投資 Anthropic",
+      "value": 100,
+      "body": "11 月 Anthropic 上市時，同步以私募方式買進約 100 億美元股票。",
+      "src": [
+        "x38"
+      ]
+    },
+    {
+      "year": "2020",
+      "name": "收購 Mellanox",
+      "value": 69,
+      "body": "以色列網通公司，補上 GPU 之間的高速連線，現在的資料中心網路業務由此而來。",
+      "src": [
+        "x41",
+        "x5"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "入股 Lumentum 等三家",
+      "value": 60,
+      "body": "Lumentum、Coherent 與 Marvell 各 20 億美元，前兩家做雷射，用來確保光通訊零件供應。",
+      "src": [
+        "x38"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "入股英特爾",
+      "value": 50,
+      "body": "以每股 23.28 美元買下約 4% 股權，並合作開發資料中心與個人電腦晶片。",
+      "src": [
+        "x42"
+      ]
+    },
+    {
+      "year": "2000",
+      "name": "買下 3dfx 資產",
+      "value": null,
+      "body": "買進昔日 3D 顯示卡對手的技術資產，2002 年 4 月完成交割，3dfx 後來破產。",
+      "src": [
+        "x43"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "公司自己用電 100% 對應乾淨電力，但那只占一小部分。排放幾乎都來自供應鏈製造，兩年增為近三倍，而且沒算進客戶使用晶片時的用電。",
+    "items": [
+      {
+        "label": "FY2026 自用電量",
+        "value": "約 10.1 億度",
+        "note": "全由乾淨電力抵換，兩年增八成",
+        "src": [
+          "x10"
+        ]
+      },
+      {
+        "label": "FY2026 供應鏈等間接排放",
+        "value": "1,070 萬公噸",
+        "note": "FY2024 為 364 萬公噸",
+        "src": [
+          "x10"
+        ]
+      },
+      {
+        "label": "FY2026 自身排放",
+        "value": "1.04 萬公噸",
+        "note": "範疇一與二，市場基準",
+        "src": [
+          "x10"
+        ]
+      },
+      {
+        "label": "FY2026 取水量",
+        "value": "45.1 萬立方公尺",
+        "note": "總部園區用再生水澆灌",
+        "src": [
+          "x10"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "玩遊戲的顯示卡和 AI 晶片一樣嗎？",
+      "a": "同一家族，用途不同。兩者共用 CUDA 平台，用同一套方法平行計算。差別在記憶體與連線：GeForce RTX 5090 配 32 GB 顯示記憶體，資料中心的 Rubin GPU 每顆最多配 288 GB 高頻寬記憶體，還能 72 顆連成一台用。前者一張裝進電腦，後者整櫃賣給機房。",
+      "src": [
+        "x17",
+        "x18"
+      ]
+    },
+    {
+      "q": "為什麼輝達一直投資自己的客戶？",
+      "a": "2026 年已投資至少 700 億美元，許多對象會回頭買它的晶片。Futurum 分析師說，投資多半會變成訂單回來。批評者稱這是循環交易，AI 熱潮若退，營收和投資會一起縮水；輝達也在季報提醒這項風險，財務長說之後會挑得更嚴。",
+      "src": [
+        "x38",
+        "x45"
+      ]
+    },
+    {
+      "q": "黃仁勳一個人說了算嗎？",
+      "a": "不算。他持股約 3.4%，一股一票，和一般股東一樣。2026 年 11 月他因違反公司行為準則辭職，董事會先由財務長代理，11 天後才讓他復職，並首次另設董事長。公司由董事會決定去留，大股東多是指數基金。",
+      "src": [
+        "x32",
+        "x33",
+        "x47"
+      ]
+    },
+    {
+      "q": "輝達自己有工廠嗎？",
+      "a": "沒有。它只做設計與軟體，晶圓交給台積電等廠生產，再由鴻海、緯創等公司組裝。所以一年 2,159 億美元營收，只花 60 億美元在資本支出。代價是產能要跟別人搶，得先付訂金、簽長約才訂得到晶圓與記憶體。",
+      "src": [
+        "x1",
+        "x35",
+        "x14"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "公司名差點撞名衛生紙",
+      "body": "創辦人原想叫 NVision，發現已是一款衛生紙的牌子，改從拉丁文 invidia（羨慕、嫉妒）取名 Nvidia。",
+      "src": [
+        "x43"
+      ]
+    },
+    {
+      "title": "總部到處都是三角形",
+      "body": "3D 繪圖用三角形拼出物體。第一款晶片 NV1 改用曲面失敗，後來回到三角形才活下來，總部因此處處是三角形。",
+      "src": [
+        "x2"
+      ]
+    },
+    {
+      "title": "大樓名字藏著公司發音",
+      "body": "Endeavor 與 Voyager 的開頭音「En」和「V」合起來就是 Nvidia 的開頭，同時也是太空船的名字。",
+      "src": [
+        "x46"
+      ]
+    },
+    {
+      "title": "創業紀念牌被拆又掛回",
+      "body": "1993 年創辦人在加州 Denny’s 餐廳談創業，座位掛有紀念牌。2026 年 11 月黃仁勳辭職時牌子被拆，店家隨後掛回，並說座位還留著。",
+      "src": [
+        "x44"
+      ]
+    },
+    {
+      "title": "畫面 96% 是 AI 猜的",
+      "body": "輝達說，開啟 DLSS 4.5 時，螢幕上每 24 個像素有 23 個由 AI 產生，顯示卡只實際計算其中一個。",
+      "src": [
+        "x19"
+      ]
+    }
+  ],
+  "sources": {
+    "x1": {
+      "title": "NVIDIA Form 10-K for fiscal year ended January 25, 2026",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "date": "2026-02-25"
+    },
+    "x2": {
+      "title": "Triangles are stamped all over Nvidia’s $920 million headquarters, and there’s a symbolic reason why",
+      "publisher": "Fortune",
+      "url": "https://dc.fortune.com/2025/08/19/nvidia-hq-triangles-symbolism-history-graphics",
+      "date": "2025-08-19"
+    },
+    "x3": {
+      "title": "Contact NVIDIA（全球辦公室清單）",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/en-eu/contact",
+      "date": null
+    },
+    "x4": {
+      "title": "Here are Austin’s biggest office leases of 2025",
+      "publisher": "The Real Deal",
+      "url": "https://therealdeal.com/texas/austin/2025/12/31/here-are-austins-biggest-office-lease-of-2025",
+      "date": "2025-12-31"
+    },
+    "x5": {
+      "title": "Nvidia doubles down on its “second home” Israel, officially announces major new campus",
+      "publisher": "Ynet",
+      "url": "https://www.ynetnews.com/article/bkcegg11q11g",
+      "date": "2025-12-18"
+    },
+    "x6": {
+      "title": "Jensen Huang: Israel has become Nvidia’s second home",
+      "publisher": "Globes",
+      "url": "https://en.globes.co.il/en/article-1001529537",
+      "date": "2025-12-18"
+    },
+    "x7": {
+      "title": "直擊輝達員工大會！黃仁勳揭新總部「星群」預計 2030 進駐",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/91057/nvidia-taiwan-constellation",
+      "date": "2026-05-27"
+    },
+    "x8": {
+      "title": "Nvidia doubles down on India with massive 10-year bet",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rises-doubles-down-144904666.html",
+      "date": "2026-04-28"
+    },
+    "x9": {
+      "title": "Nvidia extends lease for 3.75 lakh sq ft office in Pune’s Yerwada",
+      "publisher": "Construction World",
+      "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/nvidia-extends-lease-for-3.75-lakh-sq-ft-office-in-punes-yerwada/62997",
+      "date": "2024-09-26"
+    },
+    "x10": {
+      "title": "NVIDIA Sustainability Report Fiscal Year 2026",
+      "publisher": "NVIDIA",
+      "url": "https://images.nvidia.com/aem-dam/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2026.pdf",
+      "date": "2026"
+    },
+    "x11": {
+      "title": "NVIDIA Said to Build Shanghai R&D Hub Amid U.S. Export Curbs",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/news/2025/05/16/news-nvidia-said-to-build-shanghai-rd-hub-amid-u-s-export-curbs-but-core-design-could-stay-abroad/",
+      "date": "2025-05-16"
+    },
+    "x12": {
+      "title": "NVIDIA to Open Vietnam R&D Center to Bolster AI Development",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-to-open-vietnam-r-d-center-to-bolster-ai-development",
+      "date": "2024-12-05"
+    },
+    "x13": {
+      "title": "AI sovereignty for Germany and Europe: Deutsche Telekom launches one of Europe’s largest AI factories with NVIDIA",
+      "publisher": "德國電信",
+      "url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2025/11/ai-sovereignty-for-germany-and-europe",
+      "date": "2025-11"
+    },
+    "x14": {
+      "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+      "date": "2026-12-01"
+    },
+    "x15": {
+      "title": "NVIDIA and TSMC Celebrate First NVIDIA Blackwell Wafer Produced in the US",
+      "publisher": "NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/tsmc-blackwell-manufacturing/",
+      "date": "2025-10-17"
+    },
+    "x16": {
+      "title": "What’s the Difference Between a CPU and a GPU?",
+      "publisher": "NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/2009/12/16/whats-the-difference-between-a-cpu-and-a-gpu",
+      "date": "2009-12-16"
+    },
+    "x17": {
+      "title": "GeForce RTX 5090（規格）",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/",
+      "date": null
+    },
+    "x18": {
+      "title": "Inside the NVIDIA Vera Rubin Platform: Six New Chips, One AI Supercomputer",
+      "publisher": "NVIDIA",
+      "url": "https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer/",
+      "date": "2026-01-05"
+    },
+    "x19": {
+      "title": "NVIDIA DLSS 5 Delivers AI-Powered Breakthrough in Visual Fidelity for Games",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-dlss-5-delivers-ai-powered-breakthrough-in-visual-fidelity-for-games",
+      "date": "2026-03-16"
+    },
+    "x20": {
+      "title": "NVIDIA DLSS 5 Available Now: 3D-Guided Neural Rendering Debuts In NBA 2K27",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/news/dlss-5-3d-guided-neural-rendering/",
+      "date": "2026-09-01"
+    },
+    "x21": {
+      "title": "Hotter Than a Hot Tub: The 45°C Breakthrough to Cool AI’s Biggest Machines",
+      "publisher": "NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/liquid-cooling-ai-factories/",
+      "date": "2026-06-22"
+    },
+    "x22": {
+      "title": "NVIDIA 401(k) Retirement Plan",
+      "publisher": "NVIDIA Benefits",
+      "url": "https://www.nvidia.com/en-us/benefits/money/401k/",
+      "date": null
+    },
+    "x23": {
+      "title": "Employee Stock Purchase Plan",
+      "publisher": "NVIDIA Benefits",
+      "url": "https://www.nvidia.com/en-us/benefits/money/espp/",
+      "date": null
+    },
+    "x24": {
+      "title": "Financial Benefits & Support",
+      "publisher": "NVIDIA Benefits",
+      "url": "https://www.nvidia.com/en-us/benefits/money/",
+      "date": null
+    },
+    "x25": {
+      "title": "Personal Time Off (PTO) and Holidays",
+      "publisher": "NVIDIA Benefits",
+      "url": "https://www.nvidia.com/en-us/benefits/time-off/",
+      "date": null
+    },
+    "x26": {
+      "title": "Care Close to Work（灣區合作診所）",
+      "publisher": "NVIDIA Benefits",
+      "url": "https://www.nvidia.com/en-us/benefits/health/care-close-to-work/",
+      "date": null
+    },
+    "x27": {
+      "title": "NVIDIA Foundation",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/foundation/",
+      "date": null
+    },
+    "x28": {
+      "title": "AMD’s Record $13.4 Billion Quarter Lifts Operating Profit",
+      "publisher": "Unite.AI",
+      "url": "https://www.unite.ai/amds-record-13-4-billion-quarter-lifts-operating-profit-123",
+      "date": "2026-11"
+    },
+    "x29": {
+      "title": "Huawei braces for $12 billion in AI chip revenue",
+      "publisher": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/huawei-expects-12-billion-in-ai-chip-revenue-this-year-as-nvidias-china-market-share-hits-zero",
+      "date": "2026-05-05"
+    },
+    "x30": {
+      "title": "Broadcom (AVGO) Q4 2026 Earnings Call Transcript",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-q4-2026-earnings-153026247.html",
+      "date": "2026-12"
+    },
+    "x31": {
+      "title": "Google 內部研究員與 Anthropic、Meta 搶 TPU 算力（TNW 報導）",
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/google-tpu-compute-internal-researchers-anthropic",
+      "date": "2026-05-18"
+    },
+    "x32": {
+      "title": "Who Holds NVIDIA Corporation (NVDA)? Top 13F Holders at Q3 2026",
+      "publisher": "sec-api.io",
+      "url": "https://sec-api.io/insights/who-holds-nvidia-corporation-nvda-top-13f-holders-at-q3-2026-top-10-hold-44-of-13f-shares-sec-filing-analysis",
+      "date": "2026-12-11"
+    },
+    "x33": {
+      "title": "NVIDIA Definitive Proxy Statement (DEF 14A) 2026",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000036/nvda-20260512.htm",
+      "date": "2026-05-12"
+    },
+    "x34": {
+      "title": "XBRL：ResearchAndDevelopmentExpense（CIK 1045810）",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/ResearchAndDevelopmentExpense.json",
+      "date": null
+    },
+    "x35": {
+      "title": "XBRL：PaymentsToAcquireProductiveAssets（CIK 1045810）",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsToAcquireProductiveAssets.json",
+      "date": null
+    },
+    "x36": {
+      "title": "XBRL：PaymentsForRepurchaseOfCommonStock（CIK 1045810）",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+      "date": null
+    },
+    "x37": {
+      "title": "XBRL：PaymentsOfDividends（CIK 1045810）",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/PaymentsOfDividends.json",
+      "date": null
+    },
+    "x38": {
+      "title": "Nvidia invested over $70B in 2026, much of it in AI companies that buy its chips",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/nvidia-invests-70-billion-ai-companies-2026/",
+      "date": "2026-12-23"
+    },
+    "x39": {
+      "title": "Nvidia Licenses Groq AI Inference Technology in $20B Deal",
+      "publisher": "TechRepublic",
+      "url": "https://www.techrepublic.com/article/news-nvidia-licenses-groq-ai-inference-technology-in-20b-deal/",
+      "date": "2025-12-30"
+    },
+    "x40": {
+      "title": "Nvidia’s $13 Billion Hugging Face Deal Faces EU Antitrust Review",
+      "publisher": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/nvidias-13-billion-hugging-face-deal-faces-eu-antitrust-review/",
+      "date": "2026-12-21"
+    },
+    "x41": {
+      "title": "NVIDIA to Acquire Mellanox for $6.9 Billion",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-to-acquire-mellanox-for-6-9-billion",
+      "date": "2019-03-11"
+    },
+    "x42": {
+      "title": "Nvidia finalizes its roughly 4%, $5 billion stake in Intel",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/nvidia-finalizes-roughly-4-5-155937431.html",
+      "date": "2025-12-29"
+    },
+    "x43": {
+      "title": "Nvidia（公司名稱由來、3dfx）",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nvidia",
+      "date": null
+    },
+    "x44": {
+      "title": "Denny’s rehangs Jensen Huang’s plaque, tells him “your booth is waiting”",
+      "publisher": "Newsweek",
+      "url": "https://newsweek.com/dennys-rehangs-jensen-huangs-plaque-tells-him-your-booth-is-waiting-12769719",
+      "date": "2026-11-26"
+    },
+    "x45": {
+      "title": "What concerns are there about an AI bubble?",
+      "publisher": "NPR",
+      "url": "https://npr.org/2025/11/23/nx-s1-5615410/ai-bubble-nvidia-openai-revenue-bust-data-centers",
+      "date": "2025-11-23"
+    },
+    "x46": {
+      "title": "This is the first look at Nvidia’s wild new 750,000 sq ft building",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2018/05/29/this-is-the-first-look-at-nvidias-wild-new-750000-sq-ft-building/",
+      "date": "2018-05-29"
+    },
+    "x47": {
+      "title": "NVIDIA Announces CEO Transition",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+      "date": "2026-11-12"
+    }
+  }
+}

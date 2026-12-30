@@ -1,0 +1,1098 @@
+{
+  "slug": "lilly",
+  "sites": {
+    "intro": "總部從 1881 年起就在印第安納波利斯市區南側。針劑與原料廠分布在印第安納、北卡羅來納、波多黎各和愛爾蘭、法國、西班牙、義大利。2020 年以來宣布在美國新建 10 座廠，兩座 2026 年秋天才動工。",
+    "items": [
+      {
+        "name": "禮來企業中心",
+        "city": "印第安納波利斯",
+        "country": "美國",
+        "lat": 39.755,
+        "lng": -86.155,
+        "kind": "總部",
+        "body": "總部、主要研發與針劑、胰島素生產都在這座城市，超級電腦 LillyPod 也裝在這裡。",
+        "src": [
+          "x1",
+          "x9"
+        ]
+      },
+      {
+        "name": "Lebanon 製造園區",
+        "city": "黎巴嫩（印第安納州）",
+        "country": "美國",
+        "lat": 40.05,
+        "lng": -86.47,
+        "kind": "生產",
+        "body": "規劃投資逾 180 億美元。2026 年 5 月啟用第一座基因藥物廠，原料藥廠預計 2027 年啟用。",
+        "src": [
+          "x3",
+          "x52"
+        ]
+      },
+      {
+        "name": "Seaport 創新中心",
+        "city": "波士頓",
+        "country": "美國",
+        "lat": 42.346,
+        "lng": -71.047,
+        "kind": "研發",
+        "body": "2024 年 8 月啟用，投資 7 億美元，可容納 500 名研究員，專做 RNA 與 DNA 藥物。",
+        "src": [
+          "x4",
+          "x5"
+        ]
+      },
+      {
+        "name": "Research Triangle Park 廠",
+        "city": "達勒姆",
+        "country": "美國",
+        "lat": 35.9,
+        "lng": -78.86,
+        "kind": "生產",
+        "body": "做針劑與給藥裝置。連同 Concord 廠，禮來在北卡羅來納投資近 37 億美元。",
+        "src": [
+          "x2"
+        ]
+      },
+      {
+        "name": "Kenosha 廠",
+        "city": "威斯康辛州基諾沙郡",
+        "country": "美國",
+        "lat": 42.55,
+        "lng": -87.95,
+        "kind": "生產",
+        "body": "2024 年 4 月買下的針劑廠，再加碼 30 億美元擴建，全州投資共 40 億美元。",
+        "src": [
+          "x2"
+        ]
+      },
+      {
+        "name": "休士頓原料藥廠",
+        "city": "休士頓",
+        "country": "美國",
+        "lat": 29.93,
+        "lng": -95.22,
+        "kind": "生產",
+        "body": "65 億美元，2026 年 9 月動工，將生產口服減重藥 Foundayo 等小分子藥。",
+        "src": [
+          "x6",
+          "x2"
+        ]
+      },
+      {
+        "name": "Lilly del Caribe",
+        "city": "卡羅萊納（波多黎各）",
+        "country": "美國",
+        "lat": 18.39,
+        "lng": -65.98,
+        "kind": "生產",
+        "body": "口服藥工廠，台灣賣的乳癌藥、血癌藥有一部分來自這裡，正投資 12 億美元擴建。",
+        "src": [
+          "x2",
+          "x9"
+        ]
+      },
+      {
+        "name": "Kinsale 廠",
+        "city": "金塞爾",
+        "country": "愛爾蘭",
+        "lat": 51.72,
+        "lng": -8.58,
+        "kind": "生產",
+        "body": "用連續製程做複雜胜肽，供應糖尿病與減重藥，2024 年完成 8 億美元擴建。",
+        "src": [
+          "x2"
+        ]
+      },
+      {
+        "name": "Limerick 廠",
+        "city": "利默里克",
+        "country": "愛爾蘭",
+        "lat": 52.62,
+        "lng": -8.67,
+        "kind": "生產",
+        "body": "投資約 20 億美元做生物藥原料，供應阿茲海默藥。員工逾 300 人，目標 2026 年投產。",
+        "src": [
+          "x7",
+          "x2"
+        ]
+      },
+      {
+        "name": "Fegersheim 廠",
+        "city": "費格塞姆",
+        "country": "法國",
+        "lat": 48.49,
+        "lng": 7.68,
+        "kind": "生產",
+        "body": "充填針劑成品，台灣的阿茲海默藥欣智樂有一部分來自這裡。2023 年宣布再投資近 1.6 億歐元。",
+        "src": [
+          "x8",
+          "x9"
+        ]
+      },
+      {
+        "name": "Alcobendas 廠",
+        "city": "阿爾科文達斯",
+        "country": "西班牙",
+        "lat": 40.54,
+        "lng": -3.64,
+        "kind": "生產",
+        "body": "馬德里北郊的工廠，包裝口服藥，也是台灣多劑量猛健樂筆的來源之一。",
+        "src": [
+          "x9",
+          "x1"
+        ]
+      },
+      {
+        "name": "Sesto Fiorentino 廠",
+        "city": "塞斯托菲奧倫蒂諾",
+        "country": "義大利",
+        "lat": 43.84,
+        "lng": 11.19,
+        "kind": "生產",
+        "body": "佛羅倫斯近郊，台灣賣的單劑與多劑量猛健樂筆，許可證上都列有這座廠。",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "name": "Alzey 廠",
+        "city": "阿爾蔡",
+        "country": "德國",
+        "lat": 49.74,
+        "lng": 8.1,
+        "kind": "生產",
+        "body": "原訂 25 億美元。因不滿德國縮減藥費，2026 年把剩餘工程砍半，2027 年第四季啟用。",
+        "src": [
+          "x10",
+          "x49"
+        ]
+      },
+      {
+        "name": "蘇州廠",
+        "city": "蘇州",
+        "country": "中國",
+        "lat": 31.27,
+        "lng": 120.73,
+        "kind": "生產",
+        "body": "供應中國市場的針劑，兩年內投入 2 億美元擴產；2026 年再宣布 30 億美元的在地生產計畫。",
+        "src": [
+          "x11"
+        ]
+      },
+      {
+        "name": "海得拉巴品質中心",
+        "city": "海得拉巴",
+        "country": "印度",
+        "lat": 17.44,
+        "lng": 78.35,
+        "kind": "辦公室",
+        "body": "管理印度的外包廠。2025 年宣布幾年內在印度投入逾 10 億美元委外生產，自己不設廠。",
+        "src": [
+          "x12"
+        ]
+      },
+      {
+        "name": "台灣禮來",
+        "city": "台北",
+        "country": "台灣",
+        "lat": 25.04,
+        "lng": 121.567,
+        "kind": "辦公室",
+        "body": "信義區松高路的辦公室，負責進口與申請許可證，名下有 48 張有效藥品許可證。",
+        "src": [
+          "x9"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "雙受體減重藥（tirzepatide）",
+      "tag": "藥物設計",
+      "lead": "一個分子接上兩種腸道荷爾蒙的受體，讓人比較快飽、吃得比較少",
+      "body": "吃完飯，腸道會放出 GIP 與 GLP-1 兩種荷爾蒙，通知胰臟放胰島素，也通知大腦降低食慾。禮來照 GIP 的序列改造出 tirzepatide，一個分子能啟動兩種受體，對 GIP 受體的作用更強；再接上一條脂肪酸鏈，讓它黏著血液裡的白蛋白，半衰期拉長到約 5 天，一週打一次就夠。它也會讓胃排空變慢。常見副作用是噁心、腹瀉、嘔吐與便祕；大鼠實驗出現甲狀腺腫瘤，對人的風險還不清楚。",
+      "why": "同一個分子做成兩個品牌，2025 年賣了 365 億美元。直接比較的試驗中，減重幅度大於只作用在 GLP-1 的 Wegovy。",
+      "diagram": null,
+      "src": [
+        "x13",
+        "x14",
+        "x1",
+        "x50"
+      ]
+    },
+    {
+      "name": "胜肽的混合式合成",
+      "tag": "原料製造",
+      "lead": "把一條長鏈拆成四段分開做，再一段段接起來，雜質比較好去掉",
+      "body": "tirzepatide 是胜肽，也就是一長串胺基酸。傳統做法是把第一顆胺基酸固定在樹脂上，一顆一顆往上接，每接一次都要反應、清洗，用掉大量溶劑。禮來的做法是先用老方法做出四段高純度的短鏈，再到液體裡接三次。反應液在管子裡連續流動，儀器線上監測，中間用奈米級濾膜去掉雜質，省去難處理的沉澱步驟。論文發表時做到 9 公斤規模。限制是需要專用設備，從蓋廠到量產要好幾年。",
+      "why": "2024 年減重藥曾經供不應求，原料跟得上，後面的充填線才不會空轉。愛爾蘭 Kinsale 廠就用連續製程，供應糖尿病與減重藥。",
+      "diagram": {
+        "type": "compare",
+        "title": "一條胜肽長鏈的兩種做法",
+        "left": {
+          "title": "從頭接到尾",
+          "icon": "flask",
+          "points": [
+            "一顆一顆接在樹脂上",
+            "每接一次都要清洗",
+            "溶劑用量大"
+          ]
+        },
+        "right": {
+          "title": "分四段再接",
+          "icon": "factory",
+          "points": [
+            "四段短鏈分開做好",
+            "液體中連續接合三次",
+            "線上監測、濾膜去雜質"
+          ]
+        }
+      },
+      "src": [
+        "x15",
+        "x16",
+        "x17",
+        "x1",
+        "x2"
+      ]
+    },
+    {
+      "name": "體內鹼基編輯（VERVE-102）",
+      "tag": "基因藥物",
+      "lead": "打一次點滴，把肝細胞裡一個基因字母改掉，壞膽固醇就降下來",
+      "body": "有些人天生帶著壞掉的 PCSK9 基因，壞膽固醇低，心臟病也少。VERVE-102 想用藥做出同樣效果：把編輯工具的指令包進脂質小球，點滴進入血液，由肝細胞吸收，在 PCSK9 基因的一個位置換掉一對鹼基，不把 DNA 整條剪斷。這個基因就此關閉。2026 年 5 月發表的一期試驗有 35 人，最高劑量組壞膽固醇平均降 62%。有人出現輸注反應與肝指數短暫升高。人數少，追蹤滿一年的只有 15 人，長期安全性還要觀察。",
+      "why": "禮來 2025 年買下開發這項技術的 Verve。慢性病藥多半要天天吃或定期打，一次性治療若成功，可以補上未來專利到期的缺口。",
+      "diagram": {
+        "type": "flow",
+        "title": "一次點滴，關掉一個基因",
+        "steps": [
+          {
+            "icon": "drop",
+            "label": "點滴注射",
+            "note": "脂質小球裝著編輯指令"
+          },
+          {
+            "icon": "cell",
+            "label": "進入肝細胞",
+            "note": "表面標記讓肝細胞吸收它"
+          },
+          {
+            "icon": "pen",
+            "label": "改一個字母",
+            "note": "換掉 PCSK9 基因一對鹼基"
+          },
+          {
+            "icon": "lock",
+            "label": "基因關閉",
+            "note": "最高劑量組蛋白平均減 88%"
+          },
+          {
+            "icon": "chart",
+            "label": "膽固醇下降",
+            "note": "最高劑量組平均降 62%"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "x18",
+        "x1"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下是美國員工 2026 年 1 月起適用的方案，取自禮來徵才網站。除了退休帳戶，公司還保留按月領的傳統退休金。其他國家的員工依當地規定，內容不同。",
+    "items": [
+      {
+        "cat": "育兒與家庭",
+        "title": "新手父母育兒假",
+        "value": "12 週",
+        "body": "父母都有 12 週有薪假，另可請 8 週無薪假；親自生產的母親再加 8 週有薪產假。",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "領養與代孕補助",
+        "value": "25,000 美元",
+        "body": "領養或代孕可申請補助。另有每年 40 小時的到府或機構臨時托育補貼。",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "園區托育與科學營",
+        "value": "2 所",
+        "body": "印第安納波利斯園區有兩所托兒中心，暑假還替員工子女辦 10 週科學營。",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "特休加公司停工日",
+        "value": "3–6 週",
+        "body": "特休依年資 3 到 6 週，可以加買；另有最多 19 天國定假日與公司停工日，每滿五年多放一週。",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "傳統退休金",
+        "value": "5 年",
+        "body": "任職滿 5 年，退休後可按月領退休金，領一輩子，跟自己提撥的 401(k) 帳戶分開。",
+        "src": [
+          "x20"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "401(k) 相對提撥",
+        "value": "6%",
+        "body": "退休帳戶公司最多相對提撥 6%。員工拿錢去還學貸，也能換到公司提撥；全體員工都有股票計畫。",
+        "src": [
+          "x20"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "進修學費補助",
+        "value": "10,000 美元",
+        "body": "在職念書可申請學費與進修補助，每年最多 1 萬美元。",
+        "src": [
+          "x20"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "免費心理諮商",
+        "value": "10 次",
+        "body": "諮商或教練課 10 次免費。醫療險也涵蓋不孕症與更年期照護，園區內有診所。",
+        "src": [
+          "x21"
+        ]
+      },
+      {
+        "cat": "員工優惠",
+        "title": "健身房會員",
+        "value": "1 萬家",
+        "body": "可使用逾 1 萬家合作健身房。買票、旅遊、汽車與 3C 產品也有折扣。",
+        "src": [
+          "x21",
+          "x20"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "諾和諾德",
+      "country": "丹麥",
+      "field": "糖尿病與減重藥",
+      "body": "Ozempic 與 Wegovy 的公司。美國肥胖處方約六成是禮來的，口服藥則是諾和諾德領先，累計逾 800 萬張。",
+      "metric": {
+        "label": "Wegovy 藥丸占美國口服新病人（公司自估）",
+        "value": "約 80%"
+      },
+      "src": [
+        "x22",
+        "x23"
+      ]
+    },
+    {
+      "name": "諾華",
+      "country": "瑞士",
+      "field": "乳癌藥",
+      "body": "Kisqali 與 Verzenio 同類，營收已超前。2026 年第三季它成長 37%，Verzenio 只有 3%。",
+      "metric": {
+        "label": "Kisqali 2026 Q3 營收",
+        "value": "18.2 億美元"
+      },
+      "src": [
+        "x24",
+        "x33"
+      ]
+    },
+    {
+      "name": "艾伯維",
+      "country": "美國",
+      "field": "免疫用藥",
+      "body": "Skyrizi 治療乾癬與腸道發炎，直接對上 Taltz 與 Omvoh。它一季的營收是 Taltz 的近七倍。",
+      "metric": {
+        "label": "Skyrizi 2026 Q3 營收",
+        "value": "57.8 億美元"
+      },
+      "src": [
+        "x25",
+        "x33"
+      ]
+    },
+    {
+      "name": "衛采與百健",
+      "country": "日本、美國",
+      "field": "阿茲海默藥",
+      "body": "Leqembi 同樣清除類澱粉蛋白。2026 年第一季賣 1.68 億美元，Kisunla 是 1.24 億。",
+      "metric": {
+        "label": "Leqembi 2026 Q2 全球營收",
+        "value": "1.84 億美元"
+      },
+      "src": [
+        "x26"
+      ]
+    },
+    {
+      "name": "輝瑞",
+      "country": "美國",
+      "field": "減重藥",
+      "body": "自家兩款口服減重藥因安全疑慮停掉，2025 年改買 Metsera，取得可每月打一次的減重針，還在試驗。",
+      "metric": {
+        "label": "併購 Metsera",
+        "value": "約 70 億美元"
+      },
+      "src": [
+        "x27",
+        "x53"
+      ]
+    },
+    {
+      "name": "安進",
+      "country": "美國",
+      "field": "減重藥",
+      "body": "MariTide 主打一個月打一次，二期試驗 52 週平均減重約 20%，正在做三期。",
+      "metric": {
+        "label": "二期試驗減重（52 週）",
+        "value": "約 20%"
+      },
+      "src": [
+        "x28"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "只有一種普通股，沒有人握有特別投票權。最大股東是創辦家族 1937 年成立的禮來基金會（Lilly Endowment），與公司分開運作。改公司章程要流通股 80% 同意；2026 年 5 月取消董事分批改選的提案拿到約七成，沒有過關。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "Lilly Endowment",
+        "type": "機構",
+        "pct": 9.57,
+        "note": "創辦家族設立的慈善基金會"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 7.22,
+        "note": null
+      },
+      {
+        "name": "先鋒 Capital Management",
+        "type": "機構",
+        "pct": 5.73,
+        "note": "先鋒集團旗下，分兩個主體申報"
+      },
+      {
+        "name": "PNC 金融服務",
+        "type": "機構",
+        "pct": 5.45,
+        "note": "多數是員工薪酬信託的受託股份"
+      },
+      {
+        "name": "道富",
+        "type": "機構",
+        "pct": 3.92,
+        "note": null
+      },
+      {
+        "name": "富達（FMR）",
+        "type": "機構",
+        "pct": 3.18,
+        "note": null
+      },
+      {
+        "name": "先鋒 Portfolio Management",
+        "type": "機構",
+        "pct": 2.23,
+        "note": null
+      },
+      {
+        "name": "Geode",
+        "type": "機構",
+        "pct": 2.19,
+        "note": null
+      }
+    ],
+    "src": [
+      "x29",
+      "x31",
+      "x30"
+    ]
+  },
+  "capital": {
+    "intro": "最多的錢花在研發，2025 年 133 億美元，占營收兩成。變化最大的是蓋廠：四年間資本支出增為 6 倍，2026 年前三季就花掉 84.4 億。股票買回直到 2025 年才放大。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": 69.3,
+        "capex": 13.1,
+        "buyback": 12.5,
+        "dividend": 30.9
+      },
+      {
+        "fy": "FY2022",
+        "rnd": 71.9,
+        "capex": 18.5,
+        "buyback": 15,
+        "dividend": 35.4
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 93.1,
+        "capex": 34.5,
+        "buyback": 7.5,
+        "dividend": 40.7
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 109.9,
+        "capex": 50.6,
+        "buyback": 25,
+        "dividend": 46.8
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 133.4,
+        "capex": 78.4,
+        "buyback": 41.1,
+        "dividend": 53.8
+      }
+    ],
+    "note": "研發費用不含買進新藥時一次認列的「取得研發中專案」費用（2025 年 29.1 億美元）。資本支出為現金流量表的購置不動產與設備。",
+    "src": [
+      "x32",
+      "x1",
+      "x33"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2019",
+      "name": "Loxo Oncology",
+      "value": 80,
+      "body": "買下抗癌標靶藥公司，後來的肺癌藥 Retevmo 與血癌藥 Jaypirca 都來自這裡。",
+      "src": [
+        "x34"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Centessa",
+      "value": 65.9,
+      "body": "開發嗜睡症等睡眠疾病新藥。金額是收購日公允價值，達標還要再付。",
+      "src": [
+        "x33"
+      ]
+    },
+    {
+      "year": "2008",
+      "name": "ImClone",
+      "value": 65,
+      "body": "取得抗癌抗體藥 Erbitux 的公司，2014 年再推出胃癌藥 Cyramza。",
+      "src": [
+        "x35",
+        "x1"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Kelonia",
+      "value": 49,
+      "body": "做「體內 CAR-T」：直接在病人體內改造免疫細胞打癌症。含或有付款的公允價值。",
+      "src": [
+        "x33"
+      ]
+    },
+    {
+      "year": "1994",
+      "name": "PCS Health Systems",
+      "value": 40,
+      "body": "藥品給付管理商。媒體另有 44 億美元的說法。1998 年以 15 億美元賣給 Rite Aid。",
+      "src": [
+        "x34",
+        "x36"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "Morphic",
+      "value": 32,
+      "body": "開發治療潰瘍性結腸炎與克隆氏症的口服藥，目前還在二期試驗。",
+      "src": [
+        "x37"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "AtaiBeckley",
+      "value": 28,
+      "body": "用迷幻物質 5-MeO-DMT 的鼻噴劑治療難治型憂鬱症，達標再付最多 10 億美元。",
+      "src": [
+        "x38",
+        "x33"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "Verve Therapeutics",
+      "value": 11.6,
+      "body": "體內基因編輯公司，主攻一次性降膽固醇治療。金額是收購日公允價值。",
+      "src": [
+        "x1"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "產能快速擴張，總用電量與溫室氣體總排放都在增加。禮來的目標是 2030 年採購電力 100% 用再生能源、自有營運碳中和。",
+    "items": [
+      {
+        "label": "2024 年再生電力占比",
+        "value": "58%",
+        "note": "公司永續網站，2025 年再提高",
+        "src": [
+          "x39"
+        ]
+      },
+      {
+        "label": "2024 年範疇一與二排放",
+        "value": "45.0 萬公噸",
+        "note": "市場基準，2023 年 52.7 萬公噸",
+        "src": [
+          "x39"
+        ]
+      },
+      {
+        "label": "2025 年廢棄物",
+        "value": "14.8 萬公噸",
+        "note": "例行營運的 0.7% 進掩埋場",
+        "src": [
+          "x40"
+        ]
+      },
+      {
+        "label": "2025 年塑膠廢棄物再利用",
+        "value": "96%",
+        "note": "含回收、重複使用與焚化發電",
+        "src": [
+          "x40"
+        ]
+      },
+      {
+        "label": "2025 年用水循環率",
+        "value": "96.8%",
+        "note": "工廠回收或重複使用的比例",
+        "src": [
+          "x41"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "猛健樂、Mounjaro、Zepbound 是同一種藥嗎？",
+      "a": "成分都是 tirzepatide，猛健樂是 Mounjaro 的台灣名稱。美國分成兩個品牌：Mounjaro 治第二型糖尿病，Zepbound 治肥胖與睡眠呼吸中止，加拿大與日本也這樣分。台灣只有猛健樂，兩種用途寫在同一張許可證上。",
+      "src": [
+        "x1",
+        "x9",
+        "x13"
+      ]
+    },
+    {
+      "q": "為什麼減重藥多半用打的？藥丸差在哪？",
+      "a": "tirzepatide 是胜肽，吃下去會在胃裡分解，所以用打的。Foundayo 是小分子化合物，不怕胃酸，不必空腹或冷藏，也比較便宜好做。代價是效果較弱：最高劑量 72 週平均減重 12.4%，Zepbound 是 20.9%，兩者出自不同試驗。",
+      "src": [
+        "x42",
+        "x43",
+        "x13"
+      ]
+    },
+    {
+      "q": "禮來為什麼同時蓋這麼多工廠？",
+      "a": "2024 年有一段時間藥不夠賣，缺的是無菌充填和注射筆組裝的產能。這類廠從動工到投產約要五年，得提早蓋。另一個原因是政治：美國把關稅優惠跟在美國設廠綁在一起，禮來多數新廠都放在美國；德國縮減藥費後，它把 Alzey 廠的剩餘工程砍了一半。",
+      "src": [
+        "x1",
+        "x48",
+        "x10"
+      ]
+    },
+    {
+      "q": "同一支藥，各國價錢為什麼差這麼多？",
+      "a": "藥價由各國的保險制度和談判決定。英國原本最高劑量每月約 122 英鎊，2025 年 9 月調到 330 英鎊，禮來說是要跟其他歐洲國家拉齊，公醫系統不受影響。中國進醫保後大幅降價。美國自費小瓶裝每月 299 到 449 美元。台灣沒有健保給付，由診所自行定價。",
+      "src": [
+        "x44",
+        "x45",
+        "x46",
+        "x51"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "曾是世界最大的膠囊工廠",
+      "body": "1917 年《科學美國人》這樣介紹禮來，說它一天能做 250 萬顆膠囊，自己用不完還賣給同業。",
+      "src": [
+        "x34"
+      ]
+    },
+    {
+      "title": "當過伊麗莎白雅頓的老闆",
+      "body": "1971 年用 3,800 萬美元買下這個化妝品牌，頭五年一直虧錢，1987 年以 6.57 億美元賣掉。",
+      "src": [
+        "x34"
+      ]
+    },
+    {
+      "title": "一則假推文宣布胰島素免費",
+      "body": "2022 年 11 月，推特上一個有認證標記的假帳號冒充禮來，發文說胰島素免費。隔年公司真的把 Humalog 定價砍了四分之三。",
+      "src": [
+        "x34"
+      ]
+    },
+    {
+      "title": "減重針的前輩來自毒蜥蜴",
+      "body": "第一種 GLP-1 類藥物 exenatide 仿自吉拉毒蜥毒液裡的物質，2005 年在美國核准，由禮來與 Amylin 合作推出。",
+      "src": [
+        "x34"
+      ]
+    },
+    {
+      "title": "28 萬美元股票長成千億基金會",
+      "body": "1937 年禮來家族捐出價值 28 萬美元的公司股票，成立 Lilly Endowment。2025 年它的總資產是 1,060 億美元。",
+      "src": [
+        "x47"
+      ]
+    }
+  ],
+  "sources": {
+    "x1": {
+      "title": "Eli Lilly and Company Form 10-K for the fiscal year ended December 31, 2025",
+      "publisher": "Eli Lilly（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000013/lly-20251231.htm",
+      "date": "2026-02-12"
+    },
+    "x2": {
+      "title": "Manufacturing & quality",
+      "publisher": "Eli Lilly",
+      "url": "https://www.lilly.com/medicines/safety/manufacturing-quality",
+      "date": null
+    },
+    "x3": {
+      "title": "Governor Braun Strengthens Indiana's Leadership in Advanced Manufacturing and Life Sciences With Lilly Investment",
+      "publisher": "Indiana Economic Development Corporation",
+      "url": "https://iedc.in.gov/events/news/details/2026/05/06/governor-braun-strengthens-indiana-s-leadership-in-advanced-manufacturing-and-life-sciences-with-lilly-investment-in-the-central-indiana-region",
+      "date": "2026-05-06"
+    },
+    "x4": {
+      "title": "Lilly in Boston, Massachusetts",
+      "publisher": "Eli Lilly Careers",
+      "url": "https://careers.lilly.com/us/en/boston-massachusetts",
+      "date": null
+    },
+    "x5": {
+      "title": "Eli Lilly unwraps $700M nucleic acid R&D center in Boston Seaport, opens doors to biotechs",
+      "publisher": "Fierce Biotech",
+      "url": "https://www.fiercebiotech.com/biotech/eli-lilly-unwraps-700m-nucleic-acid-rd-center-boston-seaport-opens-doors-biotechs",
+      "date": "2024-08"
+    },
+    "x6": {
+      "title": "Eli Lilly Starts Building Record $6.5B Houston Manufacturing Facility",
+      "publisher": "Bisnow",
+      "url": "https://bisnow.com/news/houston/construction-development/eli-lilly-breaks-ground-record-breaking-manufacturing-facility-generation-park",
+      "date": "2026-09-21"
+    },
+    "x7": {
+      "title": "About Lilly Limerick",
+      "publisher": "Eli Lilly Ireland",
+      "url": "https://www.lilly.com/ie/who-we-are/about-lilly-limerick",
+      "date": null
+    },
+    "x8": {
+      "title": "PRESS RELEASE Eli Lilly France: NEW INVESTMENT OF NEARLY €160 MILLION",
+      "publisher": "Eli Lilly",
+      "url": "https://www.lilly.com/eu/story/press-release-eli-lilly-france-new-investment-of-nearly-eur160-million",
+      "date": "2023-12-06"
+    },
+    "x9": {
+      "title": "未註銷藥品許可證資料集",
+      "publisher": "衛生福利部食品藥物管理署",
+      "url": "https://data.fda.gov.tw/data/opendata/export/37/json",
+      "date": "2026-12"
+    },
+    "x10": {
+      "title": "1.800 Menschen arbeiten am Bau von Eli-Lilly-Werk in Alzey",
+      "publisher": "dpa-AFX（FinanzNachrichten）",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70463854-1-800-menschen-arbeiten-am-bau-von-eli-lilly-werk-in-alzey-016.htm",
+      "date": "2026-12"
+    },
+    "x11": {
+      "title": "Lilly to spend $3B expanding China manufacturing for orforglipron",
+      "publisher": "BioPharma Dive",
+      "url": "https://biopharmadive.com/news/lilly-china-manufacturing-expand-orforglipron/814413",
+      "date": "2026-03-11"
+    },
+    "x12": {
+      "title": "Eli Lilly to invest over $1 billion in India to expand manufacturing capacity",
+      "publisher": "Reuters（AOL）",
+      "url": "https://www.aol.com/articles/eli-lilly-invest-over-1-071153591.html",
+      "date": "2025-10"
+    },
+    "x13": {
+      "title": "ZEPBOUND (tirzepatide) injection, Prescribing Information",
+      "publisher": "美國食品藥物管理局",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806Orig1s050lbl.pdf",
+      "date": "2026-12"
+    },
+    "x14": {
+      "title": "Tirzepatide is an imbalanced and biased dual GIP and GLP-1 receptor agonist",
+      "publisher": "JCI Insight（PubMed）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32730231/",
+      "date": "2020"
+    },
+    "x15": {
+      "title": "Kilogram-Scale GMP Manufacture of Tirzepatide Using a Hybrid SPPS/LPPS Approach with Continuous Manufacturing",
+      "publisher": "ACS GCI Pharmaceutical Roundtable",
+      "url": "https://reagents.acsgcipr.org/?p=3048",
+      "date": null
+    },
+    "x16": {
+      "title": "Continuous manufacturing of tirzepatide using online UHPLC-based PAT",
+      "publisher": "American Chemical Society",
+      "url": "https://acs.digitellinc.com/p/s/continuous-manufacturing-of-tirzepatide-using-online-uhplc-based-pat-an-enabling-technology-for-commercialization-of-a-synthetic-peptide-565711",
+      "date": null
+    },
+    "x17": {
+      "title": "Greening the synthesis of peptide therapeutics: an industrial perspective",
+      "publisher": "RSC Advances（PMC）",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9057961",
+      "date": "2020"
+    },
+    "x18": {
+      "title": "In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia",
+      "publisher": "New England Journal of Medicine",
+      "url": "https://www.natap.org/2026/HIV/NEJMoa2601283.pdf",
+      "date": "2026-05-25"
+    },
+    "x19": {
+      "title": "Live your best life: life benefits",
+      "publisher": "Eli Lilly Careers",
+      "url": "https://careers.lilly.com/us/en/life",
+      "date": null
+    },
+    "x20": {
+      "title": "Live your best life: money benefits",
+      "publisher": "Eli Lilly Careers",
+      "url": "https://careers.lilly.com/us/en/money",
+      "date": "2026-01-01"
+    },
+    "x21": {
+      "title": "Live your best life: health benefits",
+      "publisher": "Eli Lilly Careers",
+      "url": "https://careers.lilly.com/us/en/health",
+      "date": null
+    },
+    "x22": {
+      "title": "Novo Nordisk Company Announcement, first nine months of 2026 (Form 6-K)",
+      "publisher": "Novo Nordisk（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
+      "date": "2026-11-04"
+    },
+    "x23": {
+      "title": "Eli Lilly (LLY) Q3 2026 Earnings Call Transcript",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/stocks/lly/transcripts/660130-q3-2026/",
+      "date": "2026-10-29"
+    },
+    "x24": {
+      "title": "Novartis delivered sales growth and core margin expansion in Q3; raised FY core operating income guidance",
+      "publisher": "Novartis",
+      "url": "https://www.novartis.com/news/media-releases/novartis-delivered-sales-growth-and-core-margin-expansion-q3-raised-fy-core-operating-income-guidance.md",
+      "date": "2026-10"
+    },
+    "x25": {
+      "title": "AbbVie Reports Third-Quarter 2026 Financial Results",
+      "publisher": "AbbVie",
+      "url": "https://news.abbvie.com/2026-10-30-AbbVie-Reports-Third-Quarter-2026-Financial-Results",
+      "date": "2026-10-30"
+    },
+    "x26": {
+      "title": "Leqembi sales grow again after subcutaneous approvals",
+      "publisher": "pharmaphorum",
+      "url": "https://pharmaphorum.com/news/leqembi-sales-grow-again-after-subcutaneous-approvals",
+      "date": null
+    },
+    "x27": {
+      "title": "Pfizer Completes Acquisition of Metsera",
+      "publisher": "Pfizer",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-acquisition-metsera",
+      "date": null
+    },
+    "x53": {
+      "title": "Pfizer to acquire Metsera, returning to obesity drug race",
+      "publisher": "MedCity News",
+      "url": "https://medcitynews.com/2025/09/pfizer-metsera-acquisition-obesity-drug-weight-loss-metabolic-pfe-mtsr/",
+      "date": "2025-09"
+    },
+    "x28": {
+      "title": "Results from Amgen's Phase 2 obesity study of monthly MariTide",
+      "publisher": "Amgen",
+      "url": "https://www.amgen.com/newsroom/press-releases/2025/06/results-from-amgens-phase-2-obesity-study-of-monthly-maritide-presented-at-the-american-diabetes-association-85th-scientific-sessions",
+      "date": "2025-06-23"
+    },
+    "x29": {
+      "title": "Eli Lilly and Company (LLY) Stock Major Holders",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/LLY/holders/",
+      "date": "2026-09-30"
+    },
+    "x30": {
+      "title": "Eli Lilly and Company Form 8-K (2026 annual meeting voting results)",
+      "publisher": "Eli Lilly（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000048/lly-20260504.htm",
+      "date": "2026-05-07"
+    },
+    "x31": {
+      "title": "Eli Lilly and Company 2026 Proxy Statement (Form DEF 14A)",
+      "publisher": "Eli Lilly（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000029/lly-20260317.htm",
+      "date": "2026-03-20"
+    },
+    "x32": {
+      "title": "Eli Lilly and Company, XBRL company facts (10-K, 2008–2026)",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+      "date": null
+    },
+    "x33": {
+      "title": "Eli Lilly and Company Form 10-Q for the quarter ended September 30, 2026",
+      "publisher": "Eli Lilly（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000108/lly-20260930.htm",
+      "date": "2026-10-29"
+    },
+    "x34": {
+      "title": "Eli Lilly and Company",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eli_Lilly_and_Company",
+      "date": null
+    },
+    "x35": {
+      "title": "ImClone Systems",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ImClone_Systems",
+      "date": null
+    },
+    "x36": {
+      "title": "Rite Aid To Buy Lilly Unit",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/rite-aid-to-buy-lilly-unit/",
+      "date": "1998-11-17"
+    },
+    "x37": {
+      "title": "Lilly Completes $3.2 Billion Acquisition of Morphic, Boosting Its IBD Pipeline",
+      "publisher": "BioPharm International",
+      "url": "https://biopharminternational.com/view/lilly-completes-3-2-billion-acquisition-of-morphic-boosting-its-ibd-pipeline",
+      "date": "2024-08"
+    },
+    "x38": {
+      "title": "Eli Lilly to acquire AtaiBeckley, psychedelics for depression",
+      "publisher": "MedCity News",
+      "url": "https://medcitynews.com/2026/07/el-lilly-ataibeckley-acquisition-psychedelics-depression-5-meo-dmt-trd-lly-atai/",
+      "date": "2026-07"
+    },
+    "x39": {
+      "title": "Climate Change & Emissions Reduction Goals",
+      "publisher": "Eli Lilly Sustainability",
+      "url": "https://sustainability.lilly.com/impactareas/climate",
+      "date": null
+    },
+    "x40": {
+      "title": "Plastic Waste & Packaging Sustainability",
+      "publisher": "Eli Lilly Sustainability",
+      "url": "https://sustainability.lilly.com/impactareas/waste",
+      "date": null
+    },
+    "x41": {
+      "title": "Water stewardship",
+      "publisher": "Eli Lilly Sustainability",
+      "url": "https://sustainability.lilly.com/impactareas/water",
+      "date": null
+    },
+    "x42": {
+      "title": "Another GLP-1 pill gains FDA approval: how Foundayo stacks up against Wegovy",
+      "publisher": "Scientific American",
+      "url": "https://scientificamerican.com/article/how-eli-lillys-new-glp-1-pill-stacks-up-against-wegovy-and-other-weight-loss",
+      "date": "2026-04"
+    },
+    "x43": {
+      "title": "Lilly's oral GLP-1 Foundayo wins FDA approval in obesity",
+      "publisher": "MedCity News",
+      "url": "https://medcitynews.com/2026/04/eli-lilly-oral-glp-1-fda-approval-foundayo-orforglipron-obesity-weight-loss-lly/",
+      "date": "2026-04-01"
+    },
+    "x44": {
+      "title": "Lilly to hike UK price of Mounjaro weight-loss drug by up to 170%",
+      "publisher": "RTÉ",
+      "url": "https://www.rte.ie/news/business/2025/0814/1528531-lilly-to-hike-uk-price-of-mounjaro-weight-loss-drug-by-170",
+      "date": "2025-08-14"
+    },
+    "x45": {
+      "title": "Lilly lowers price of Zepbound (tirzepatide) single-dose vials",
+      "publisher": "Eli Lilly",
+      "url": "https://investor.lilly.com/node/53466",
+      "date": "2025-12-01"
+    },
+    "x46": {
+      "title": "瘦瘦針有健保嗎？猛健樂糖尿病和減重差在哪、哪些腸泌素才有給付",
+      "publisher": "蒼嵐健康美學診所",
+      "url": "https://azurebeauty56.com/doctor-column/check-mounjaro-nhi-coverage/",
+      "date": "2026-11-27"
+    },
+    "x47": {
+      "title": "Lilly Endowment",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lilly_Endowment",
+      "date": null
+    },
+    "x48": {
+      "title": "Eli Lilly breaks ground on $5B Virginia manufacturing site",
+      "publisher": "Virginia Business",
+      "url": "https://virginiabusiness.com/eli-lilly-5b-virginia-manufacturing-site-groundbreaking/",
+      "date": "2026-10-22"
+    },
+    "x49": {
+      "title": "Pharma: Eli Lilly halbiert Milliarden-Investition in Deutschland",
+      "publisher": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/pharma-eli-lilly-halbiert-milliarden-investition-in-deutschland/100229681.html",
+      "date": "2026-06"
+    },
+    "x50": {
+      "title": "SURMOUNT-5: Greater Loss of Weight, Waist Circumference With Tirzepatide Than Semaglutide",
+      "publisher": "American College of Cardiology",
+      "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2025/07/10/09/09/SURMOUNT-5",
+      "date": "2025-07-10"
+    },
+    "x51": {
+      "title": "Lilly reports third-quarter 2026 financial results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Eli Lilly（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
+      "date": "2026-10-29"
+    },
+    "x52": {
+      "title": "Eli Lilly opening — and growing — Lebanon manufacturing site",
+      "publisher": "Indiana Public Media",
+      "url": "https://www.ipm.org/news/2026-05-07/eli-lilly-opening-and-growing-lebanon-manufacturing-site",
+      "date": "2026-05-07"
+    }
+  }
+}

@@ -1,0 +1,1576 @@
+{
+  "slug": "aramco",
+  "nameZh": "沙烏地阿美",
+  "nameEn": "Saudi Aramco",
+  "legal": "Saudi Arabian Oil Company",
+  "ticker": "Tadawul: 2222",
+  "listed": true,
+  "ipo": {
+    "date": "2019-12-11",
+    "note": "每股 32 里亞爾（約 8.53 美元），募得 256 億美元"
+  },
+  "founded": "1933-05-29",
+  "founders": [
+    "加州標準石油公司（Socal，今雪佛龍）",
+    "沙烏地阿拉伯政府（1988 年改組成立現公司）"
+  ],
+  "hq": {
+    "zh": "沙烏地阿拉伯達蘭",
+    "lat": 26.3,
+    "lng": 50.13
+  },
+  "ceo": {
+    "name": "Amin H. Nasser",
+    "since": "2015",
+    "note": "1982 年石油工程系畢業，執行長之前主管上游"
+  },
+  "tagline": "開採沙國油氣，煉成油品與化學品賣到全球",
+  "summary": "沙烏地阿美開採沙烏地阿拉伯的石油與天然氣，也煉油、做石化，是產量最大的石油公司。沙國政府與主權基金合計持股逾 97%。2025 年營收 4,456.5 億美元，淨利 933.9 億美元。2026 年 2 月底美伊戰爭爆發，荷莫茲海峽航運受阻，公司改用橫貫沙國的輸油管從紅海出口。設施多次遭攻擊、產量下滑，但油價上漲，前三季淨利仍增加 34%。",
+  "asOf": "2026-12-30",
+  "facts": [
+    {
+      "label": "2025 年營收",
+      "value": "4,456.5 億美元",
+      "note": "年減 7.2%；淨利 933.9 億美元，年減 12.1%",
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "label": "2025 年油氣日產量",
+      "value": "1,289 萬桶油當量",
+      "note": "年增 3.9%；天然氣折算成等熱量的桶數",
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "label": "可採儲量",
+      "value": "2,472 億桶油當量",
+      "note": "2025 年底，政府特許權範圍內",
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "label": "2026 Q3 調整後淨利",
+      "value": "312 億美元",
+      "note": "年增 9%；帳面淨利 362.5 億含售股利益",
+      "src": [
+        "q3i"
+      ]
+    },
+    {
+      "label": "東西向輸油管最大日輸量",
+      "value": "700 萬桶",
+      "note": "從波斯灣岸通到紅海，2026 年首次用滿",
+      "src": [
+        "q1s"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "1.694 兆美元",
+      "note": "2026-12-30，全球第 11，石油公司第一",
+      "src": [
+        "cmc"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "起點是 1933 年一家美國公司拿到的探油特許權，沙國政府從 1973 年起分階段買回。之後公司往煉油與石化延伸，2019 年才上市。獲利跟著油價與政府訂的產量起伏，出口路線則受波斯灣局勢牽動。",
+    "eras": [
+      {
+        "years": "1933–1949",
+        "title": "美國公司拿到特許權，第七口井才出油",
+        "body": "1933 年 5 月 29 日，沙國把探油權給了加州標準石油。前幾口井都不理想，總地質師 Max Steineke 主張繼續往下鑽，1938 年 3 月達曼 7 號井出油。1944 年公司改名阿拉伯美國石油公司，簡稱 Aramco。1948 年找到加瓦爾油田，同年埃克森與美孚的前身入股四成，出錢也出銷售管道。",
+        "src": [
+          "hist",
+          "pros",
+          "aw7",
+          "shay"
+        ]
+      },
+      {
+        "years": "1950–1988",
+        "title": "利潤對分、總部搬到達蘭，沙國政府分段買回",
+        "body": "1950 年沙國國王以收歸國有施壓，換到利潤對分；同年 1,212 公里的油管通到地中海。1952 年總部從紐約遷到達蘭。政府 1973 年買下 25%，隔年增到 60%，1980 年達到 100%。1984 年 Ali Al-Naimi 成為首位沙國籍總裁，1988 年 Saudi Aramco 成立接手。",
+        "src": [
+          "wiki",
+          "hist",
+          "pros"
+        ]
+      },
+      {
+        "years": "1989–2015",
+        "title": "從賣原油走到煉油廠，沙漠深處開新油田",
+        "body": "波斯灣戰爭期間補上伊拉克與科威特的缺口，日產量在 1990 年下半年從 540 萬桶拉到 850 萬桶。公司接連入股南韓、菲律賓的煉油廠，1993 年併入國營煉油商 Samarec。1998 年沙漠深處的謝巴油田投產。2012 年電腦病毒癱瘓約 3 萬台工作站，花了數月才恢復。",
+        "src": [
+          "wiki",
+          "hist",
+          "pros",
+          "shay"
+        ]
+      },
+      {
+        "years": "2016–2024",
+        "title": "遇襲、上市、獲利創紀錄，然後停下擴產",
+        "body": "2019 年 9 月阿布蓋格與庫賴斯設施遇襲，每天少掉 570 萬桶；12 月仍完成當時史上最大的上市案。2020 年用 691 億美元買下石化公司 SABIC 七成股權。2022 年油價大漲，淨利 1,611 億美元創紀錄。之後沙國減產，油氣日產量從 1,362 萬桶油當量降到 2024 年的 1,240 萬桶。",
+        "src": [
+          "wiki",
+          "ar20",
+          "ar22",
+          "ar23",
+          "ar24"
+        ]
+      },
+      {
+        "years": "2025–2026",
+        "title": "頁岩氣投產，接著遇上荷莫茲受阻與連番攻擊",
+        "body": "2025 年 12 月賈富拉頁岩氣田出氣。2026 年 2 月底美伊戰爭爆發，荷莫茲海峽航運幾乎停擺，公司八天內把東西向輸油管推到每天 700 萬桶，改走紅海出口。煉油廠、油田、輸油管與達蘭總部先後遭飛彈或無人機攻擊。第三季油氣產量比一年前少 17%，調整後淨利卻多 9%。",
+        "src": [
+          "ar25",
+          "q1s",
+          "q3i",
+          "alm",
+          "hq"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1933-05-29",
+        "title": "沙國給加州標準石油探油特許權",
+        "body": "當年稍後成立子公司 CASOC 管理特許權，就是阿美的前身。",
+        "kind": "founding",
+        "src": [
+          "pros"
+        ]
+      },
+      {
+        "date": "1938-03-04",
+        "title": "達曼 7 號井出油",
+        "body": "試產第一天流出 1,585 桶，探油近五年終於成功。",
+        "kind": "product",
+        "src": [
+          "aw7"
+        ]
+      },
+      {
+        "date": "1944-01-31",
+        "title": "改名阿拉伯美國石油公司（Aramco）",
+        "body": "當時由加州標準石油與德士古各持一半。",
+        "kind": "founding",
+        "src": [
+          "wiki",
+          "pros"
+        ]
+      },
+      {
+        "date": "1948",
+        "title": "發現加瓦爾油田",
+        "body": "發現時是全球最大的油田，至今仍是最大的陸上傳統油田。",
+        "kind": "product",
+        "src": [
+          "shay",
+          "ar25"
+        ]
+      },
+      {
+        "date": "1953",
+        "title": "1.3 萬名沙國工人罷工",
+        "body": "沙國第一次大型工業罷工，政府介入威脅遣返後結束。",
+        "kind": "people",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "1973",
+        "title": "沙國政府買下 25% 權益",
+        "body": "同年爆發贖罪日戰爭；隔年政府把權益增到 60%。",
+        "kind": "policy",
+        "src": [
+          "hist",
+          "wiki"
+        ]
+      },
+      {
+        "date": "1980",
+        "title": "政府權益增到 100%",
+        "body": "公司仍叫 Aramco，繼續代政府經營油田，直到 1988 年。",
+        "kind": "policy",
+        "src": [
+          "hist",
+          "wiki"
+        ]
+      },
+      {
+        "date": "1981",
+        "title": "東西向輸油管啟用",
+        "body": "兩伊戰爭期間興建，讓原油不必經過荷莫茲海峽就能出口。",
+        "kind": "infra",
+        "src": [
+          "wikie"
+        ]
+      },
+      {
+        "date": "1984",
+        "title": "Ali Al-Naimi 成為首位沙國籍總裁",
+        "body": "他少年時在公司當辦公室小弟，1988 年再升執行長。",
+        "kind": "people",
+        "src": [
+          "hist",
+          "naimi"
+        ]
+      },
+      {
+        "date": "1988-11-13",
+        "title": "Saudi Aramco 依王室命令成立",
+        "body": "正式公司名是 Saudi Arabian Oil Company，接手原公司的權利。",
+        "kind": "founding",
+        "src": [
+          "pros"
+        ]
+      },
+      {
+        "date": "1998",
+        "title": "沙漠深處的謝巴油田投產",
+        "body": "築 386 公里公路、搬走 1,300 萬立方公尺的沙，日產 50 萬桶起步。",
+        "kind": "product",
+        "src": [
+          "shay"
+        ]
+      },
+      {
+        "date": "2012-08-15",
+        "title": "Shamoon 病毒癱瘓約 3 萬台工作站",
+        "body": "公司說產油網路沒有受影響，辦公系統花了數月復原。",
+        "kind": "infra",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2019-09-14",
+        "title": "阿布蓋格與庫賴斯遭無人機攻擊",
+        "body": "每天少產 570 萬桶，超過全球供應 5%；胡塞武裝聲稱犯案。",
+        "kind": "infra",
+        "src": [
+          "wiki",
+          "wikia"
+        ]
+      },
+      {
+        "date": "2019-12-11",
+        "title": "在沙烏地證交所上市",
+        "body": "政府連同超額配售賣出 34.5 億股，占 1.73%。",
+        "kind": "finance",
+        "src": [
+          "ar19",
+          "cnbc"
+        ]
+      },
+      {
+        "date": "2020-06-16",
+        "title": "買下 SABIC 七成股權",
+        "body": "賣方是沙國主權基金，總價 691 億美元，分多年付款。",
+        "kind": "deal",
+        "src": [
+          "ar20"
+        ]
+      },
+      {
+        "date": "2022-05-11",
+        "title": "市值超過蘋果，重回全球第一",
+        "body": "收盤約 2.42 兆美元，蘋果約 2.37 兆美元。",
+        "kind": "finance",
+        "src": [
+          "hdn"
+        ]
+      },
+      {
+        "date": "2023-03",
+        "title": "公布 2022 年淨利 1,611 億美元",
+        "body": "公司史上最高；當年平均油氣日產量 1,362 萬桶油當量。",
+        "kind": "finance",
+        "src": [
+          "ar22",
+          "ar23"
+        ]
+      },
+      {
+        "date": "2024-01-30",
+        "title": "政府要求停止擴產",
+        "body": "原訂 2027 年拉到每天 1,300 萬桶，改為維持 1,200 萬桶。",
+        "kind": "policy",
+        "src": [
+          "ar23",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2025-12",
+        "title": "賈富拉頁岩氣田投產",
+        "body": "中東最大的富液頁岩氣田，目標 2030 年日產 20 億立方英尺。",
+        "kind": "product",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "date": "2026-03-02",
+        "title": "拉斯坦努拉煉油廠遇襲停工",
+        "body": "荷莫茲航運同時受阻，出口改走紅海；煉油廠當月重啟。",
+        "kind": "infra",
+        "src": [
+          "rt",
+          "q1s"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2019-12-11",
+      "value": 1.88,
+      "note": "上市首日漲停，成為全球市值最高的上市公司",
+      "src": [
+        "cnbc",
+        "wiki"
+      ]
+    },
+    {
+      "date": "2019-12-12",
+      "value": 2.0,
+      "note": "上市第二天盤中約達 2 兆美元，隨即回落",
+      "src": [
+        "cnbc"
+      ]
+    },
+    {
+      "date": "2022-05-11",
+      "value": 2.42,
+      "note": "油價大漲、蘋果下跌，重回全球市值第一",
+      "src": [
+        "hdn"
+      ]
+    },
+    {
+      "date": "2022-12-31",
+      "value": 1.881,
+      "note": "油價回落，當年年底數字",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2023-12-30",
+      "value": 2.133,
+      "note": "一年增加 13%",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2025-09-13",
+      "value": 1.491,
+      "note": "CompaniesMarketCap 週資料的上市以來低點",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "value": 1.694,
+      "note": "全球第 11，比一年前多約 11%",
+      "src": [
+        "cmc"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "會計年度為曆年。營收含政府補給公司的國內售價差額；公司以 3.75 里亞爾兌 1 美元換算，2016 年用同一匯率推算。上市前從未公開財報，最早只追溯到 2016 年。",
+    "rows": [
+      {
+        "fy": "FY2016",
+        "revenue": 1345.6,
+        "netIncome": 132.6
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 2641.8,
+        "netIncome": 759.0
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 3592.0,
+        "netIncome": 1110.7
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 3298.1,
+        "netIncome": 881.9
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 2298.9,
+        "netIncome": 490.0
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 4004.7,
+        "netIncome": 1099.7
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 6043.7,
+        "netIncome": 1610.7
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 4950.3,
+        "netIncome": 1212.7
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 4804.5,
+        "netIncome": 1062.5
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 4456.5,
+        "netIncome": 933.9
+      }
+    ],
+    "src": [
+      "ar20",
+      "ar21",
+      "ar22",
+      "ar23",
+      "ar24",
+      "ar25"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-07 至 09）",
+    "revenue": 1404.9,
+    "yoy": 26.0,
+    "netIncome": 362.5,
+    "grossMargin": null,
+    "opMargin": 42.2,
+    "src": [
+      "q3i"
+    ]
+  },
+  "segments": [
+    {
+      "id": "business",
+      "title": "依業務別",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "下游（煉油、石化、銷售）",
+          "value": 2584.8,
+          "prev": 2737.2,
+          "desc": "煉油、石化、貿易與加油站。2025 年油品與化學品跌價，國內售價補償也變少，營收少了 6%。"
+        },
+        {
+          "name": "上游（探勘與開採）",
+          "value": 1864.7,
+          "prev": 2064.3,
+          "desc": "直接賣給外部客戶的原油與天然氣。產量增加，但平均油價從每桶 80.2 跌到 69.2 美元。"
+        },
+        {
+          "name": "總部",
+          "value": 7.0,
+          "prev": 2.9,
+          "desc": "財務、人資、資訊等支援單位，主要服務公司內部，對外收入只占很小一塊。"
+        }
+      ],
+      "note": "外部營收加上政府補給的國內售價差額，由里亞爾以 3.75 換算。上游另有 891.9 億美元賣給自家下游，不列入。獲利幾乎都在上游：2025 年上游稅前息前利益 1,951.6 億美元，下游虧損 25.5 億。",
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "id": "product",
+      "title": "依產品別",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "油品與化學品",
+          "value": 2072.2,
+          "prev": 2049.2,
+          "desc": "汽油、柴油、航空燃油與 SABIC 的塑膠原料等，含自家煉油廠生產與轉售他廠的產品。"
+        },
+        {
+          "name": "原油",
+          "value": 1882.6,
+          "prev": 2141.7,
+          "desc": "直接賣出的原油，不含送進自家煉油廠的部分。出口量增加，抵不過油價下跌約 14%。"
+        },
+        {
+          "name": "國內售價補償",
+          "value": 298.3,
+          "prev": 438.3,
+          "desc": "國內油品依管制價出售，與國際價的差額由政府補給公司。油價下跌，補償跟著縮小。"
+        },
+        {
+          "name": "天然氣與天然氣液",
+          "value": 173.6,
+          "prev": 142.9,
+          "desc": "供應沙國發電廠與工廠，售價由政府決定；另有乙烷、丙烷等天然氣液。2025 年產氣量增加 5%。"
+        },
+        {
+          "name": "其他",
+          "value": 29.8,
+          "prev": 32.4,
+          "desc": "對外服務、運費與結算價差等收入；2024 年還包含 SABIC 金屬產品，之後已出售。"
+        }
+      ],
+      "note": "由里亞爾以 3.75 換算，合計等於總營收。",
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依銷售公司所在地",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "沙國境內公司",
+          "value": 2383.2,
+          "prev": 2544.4,
+          "desc": "由沙國境內公司賣出的金額，含出口到各國的原油，不等於國內消費。油價下跌，少了 6%。"
+        },
+        {
+          "name": "美國以外的海外公司",
+          "value": 1283.1,
+          "prev": 1315.1,
+          "desc": "南韓 S-Oil、SABIC 海外工廠與各地貿易公司賣出的油品、化學品與原油。"
+        },
+        {
+          "name": "美國公司",
+          "value": 491.9,
+          "prev": 506.7,
+          "desc": "美國子公司的銷售，包含德州亞瑟港煉油廠 Motiva 與潤滑油品牌 Valvoline。"
+        },
+        {
+          "name": "國內售價補償",
+          "value": 298.3,
+          "prev": 438.3,
+          "desc": "沙國政府補給公司的國內售價差額。公司沒有分配到地區，這裡單獨列出。"
+        }
+      ],
+      "note": "公司只依「賣方所在地」分類，沒有公布依買方國家的營收。",
+      "src": [
+        "ar25"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "阿拉伯原油",
+      "tag": "原油",
+      "body": "分超輕、特輕、輕、中、重五級，多數煉油廠都能處理，前三級約占產量七成。2025 年平均每天出口 630 萬桶，出口原油有 82% 賣到亞洲。2026 年第三季平均每桶賣 95.2 美元，一年前是 70.1 美元。",
+      "stat": {
+        "value": "1,068 萬桶",
+        "label": "2025 年液體日產量"
+      },
+      "src": [
+        "ar25",
+        "q3i"
+      ]
+    },
+    {
+      "name": "天然氣與賈富拉",
+      "tag": "天然氣",
+      "body": "阿美是沙國唯一的天然氣供應商，主要供國內發電與工廠。賈富拉是中東最大的富液頁岩氣田，2025 年 12 月投產，目標 2030 年每天產 20 億立方英尺。公司計畫同年把銷售氣產能拉高到 2021 年的約 1.8 倍。",
+      "stat": {
+        "value": "114 億立方英尺",
+        "label": "2025 年天然氣日產量"
+      },
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "name": "煉油廠與油品",
+      "tag": "汽油、柴油、航空燃油",
+      "body": "沙國境內有九座煉油廠，海外據點在美國、南韓、中國、日本與波蘭。2025 年 53% 的原油送進自家或合資的下游設施。2026 年第三季煉油利差大漲，下游調整後稅前息前利益 103 億美元，創新高。",
+      "stat": {
+        "value": "420 萬桶",
+        "label": "依持股計算的日煉油能力，2025 年底"
+      },
+      "src": [
+        "ar25",
+        "q3s"
+      ]
+    },
+    {
+      "name": "SABIC 石化產品",
+      "tag": "化學品",
+      "body": "阿美 2020 年買下七成股權，產品有聚乙烯、甲醇與工程塑膠。石化景氣差，2025 年為歐美業務認列約 36 億美元減損；工程塑膠的歐美事業 2026 年 8 月完成出售，歐洲石化事業也已簽約賣出。",
+      "stat": {
+        "value": "5,930 萬噸",
+        "label": "2025 年底化學品淨年產能"
+      },
+      "src": [
+        "ar25",
+        "q3i"
+      ]
+    },
+    {
+      "name": "Valvoline 與基礎油",
+      "tag": "潤滑油",
+      "body": "基礎油是潤滑油的主要原料，2025 年另賣出 110 萬噸成品潤滑油。2023 年用 27.6 億美元買下美國 Valvoline 的全球產品事業，2026 年 9 月它再簽約收購智利的 Luval。",
+      "stat": {
+        "value": "450 萬噸",
+        "label": "2025 年基礎油銷量"
+      },
+      "src": [
+        "ar25",
+        "ar23",
+        "q3i"
+      ]
+    },
+    {
+      "name": "加油站",
+      "tag": "零售",
+      "body": "多半掛合作夥伴的品牌：日本出光興產約 5,875 座、美國約 4,700 座、南韓約 4,500 座。沙國境內 185 座，與道達爾能源合資。近年買下智利的 Esmax，並入股巴基斯坦與菲律賓的加油站連鎖。",
+      "stat": {
+        "value": "約 18,000 座",
+        "label": "2025 年全球據點"
+      },
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "name": "貿易與液化天然氣",
+      "tag": "貿易",
+      "body": "旗下貿易公司買賣自家與別家的原油、油品和化學品。液化天然氣（冷凍成液體方便船運）剛起步：向美國 Rio Grande 出口廠訂了 20 年、每年 120 萬噸，另向 Commonwealth 案訂每年 100 萬噸。",
+      "stat": {
+        "value": "740 萬桶",
+        "label": "2025 年平均每日交易量"
+      },
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "name": "太陽能與風電",
+      "tag": "再生能源",
+      "body": "與主權基金旗下的 Badeel、沙國電力商 ACWA Power 合作。舒艾巴兩座太陽能電廠已商轉。另有五座太陽能與兩座風電案完成融資，合計最多 15 GW，預計 2027 到 2028 年陸續發電。",
+      "stat": {
+        "value": "2.66 GW",
+        "label": "舒艾巴兩座太陽能電廠容量"
+      },
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "name": "HUMAIN",
+      "tag": "AI 與資料中心",
+      "body": "沙國主權基金 2025 年成立的 AI 公司，做資料中心、雲端與阿拉伯文語言模型。阿美 2026 年 11 月完成入股，投入約 26 億美元現金與自家 AI 資產。目標是 2030 年有 3 GW 資料中心。",
+      "stat": {
+        "value": "49%",
+        "label": "阿美持股，主權基金留 51%"
+      },
+      "src": [
+        "hum",
+        "q3s"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "母公司 2025 年底有 76,664 名員工，58% 在 35 歲以下，沙國人約占九成（2020 年數字）。這不含 SABIC 等子公司。另有逾 20 萬名承包商員工在現場做營建、維修與餐飲。",
+    "headcount": [
+      {
+        "year": "2016",
+        "count": 65282,
+        "src": [
+          "pros"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 66142,
+        "src": [
+          "pros"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 67947,
+        "src": [
+          "pros"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 69867,
+        "src": [
+          "ar20"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 66800,
+        "src": [
+          "ar20"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 68493,
+        "src": [
+          "ar21"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 70496,
+        "src": [
+          "ar22"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 73311,
+        "src": [
+          "ar23"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 75118,
+        "src": [
+          "ar24"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 76664,
+        "src": [
+          "ar25"
+        ]
+      }
+    ],
+    "headcountNote": "母公司 Saudi Arabian Oil Company 各年 12 月 31 日人數，不含 SABIC、Motiva、S-Oil 等子公司與承包商，公司沒有公布集團總人數。",
+    "points": [
+      {
+        "title": "沙國人占比從 85% 升到約 90%",
+        "body": "母公司員工中沙國人 2016 年底占 85%，2018 年底 88%，2020 年底約 90%，之後年報沒再公布。政府的「沙國化」政策要求企業雇用一定比例的本國人，阿美屬高標等級。2025 年底員工來自 95 國。",
+        "src": [
+          "pros",
+          "ar20",
+          "sus25"
+        ]
+      },
+      {
+        "title": "女性占 8.2%，新進員工中占 26%",
+        "body": "2021 年女性只占 5.6%，2025 年底有 6,287 人，占 8.2%。主管職中女性占 6.2%，有 354 人。公司把提高女性與身心障礙者的比例列為人力策略的重點目標。",
+        "src": [
+          "sus25",
+          "ar25"
+        ]
+      },
+      {
+        "title": "應屆與學徒名額兩年減半以上",
+        "body": "2023 年聘用 1,600 多名應屆畢業生，2025 年只有 708 人；新收學徒從 2,200 人減到 843 人，公司說是配合業務需求。在職訓練反而加碼，平均每人從 95 小時增到 167 小時。",
+        "src": [
+          "sus25"
+        ]
+      },
+      {
+        "title": "達蘭營區：公司蓋出來的小鎮",
+        "body": "總部所在的達蘭園區約 58 平方公里，住宅區據報住了約 1.1 萬名員工與家屬。早年為美國員工而建，現在住戶來自各國。阿布蓋格、拉斯坦努拉與烏代利耶也有公司社區，附餐廳、泳池與高爾夫球場。",
+        "src": [
+          "nat",
+          "wikid",
+          "life"
+        ]
+      },
+      {
+        "title": "人權團體記錄 23 起承包商勞工案例",
+        "body": "FairSquare 2026 年 5 月的報告指控承包商讓移工在酷熱中工作、單班最長 19 小時、住處擁擠；六起死傷案只有一起拿到補償。阿美回應說安全與福祉是核心價值，並已推動承包商福祉計畫。",
+        "src": [
+          "fsq"
+        ]
+      },
+      {
+        "title": "2020 年裁約 500 人，2026 年總部遇襲後居家",
+        "body": "路透 2020 年 6 月引述消息人士，疫情期間阿美裁掉約 500 人，多數是外籍。2026 年 10 月 13 日總部辦公大樓遭飛彈擊中起火，沒有人傷亡；路透報導，員工奉命隔天在家工作。",
+        "src": [
+          "cut20",
+          "hq",
+          "roya"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Amin H. Nasser",
+        "role": "總裁暨執行長",
+        "note": "2015 年起任現職，之前當了八年上游資深副總裁",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "Yasir O. Al-Rumayyan",
+        "role": "董事長",
+        "note": "沙國主權基金 PIF 總裁，2019 年 9 月接任阿美董事長",
+        "src": [
+          "ar25",
+          "wiki"
+        ]
+      },
+      {
+        "name": "Ziad T. Al-Murshed",
+        "role": "執行副總裁暨財務長",
+        "note": "2022 年 5 月接任，麻省理工學院企管碩士，化工背景",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "Nasir K. Al-Naimi",
+        "role": "上游總裁",
+        "note": "2023 年 7 月接任，管過油田工程、北區油田與輸油管",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "Mohammed Y. Al Qahtani",
+        "role": "下游總裁",
+        "note": "2023 年 7 月接任，石油工程博士，也是 SABIC 副董事長",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "Ahmad O. Al Khowaiter",
+        "role": "執行副總裁，技術與創新",
+        "note": "2023 年 4 月接任，之前是技術長與總工程師",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "Nabeel A. Al-Jama’",
+        "role": "執行副總裁，人資與總務",
+        "note": "2020 年 7 月接任，兼任阿美醫療事業與基金會董事長",
+        "src": [
+          "ar25"
+        ]
+      }
+    ],
+    "parentOnly": true
+  },
+  "supply": {
+    "labels": {
+      "title": "從油田到加油站",
+      "upstream": "上游：誰幫阿美挖油",
+      "downstream": "下游：原油賣給誰",
+      "customers": "原油與油品買家",
+      "local": "跟台灣的關係"
+    },
+    "intro": "原油在阿美自己的地底，外包的是鑽井、壓裂、蓋廠與鋼管。公司 2025 年有 70% 的採購花在沙國境內，2026 年設施遇襲後，靠本地庫存與廠商搶修。瓶頸在出口端：荷莫茲與紅海兩條水道都不安全。",
+    "upstream": [
+      {
+        "name": "SANAD",
+        "country": "沙烏地阿拉伯",
+        "tier": "鑽井",
+        "body": "阿美與美國 Nabors 各半合資的陸上鑽井公司。2026 年第三季部署第 17 座新造鑽機，同時有五座被暫停。",
+        "src": [
+          "nbr"
+        ]
+      },
+      {
+        "name": "ADES",
+        "country": "沙烏地阿拉伯",
+        "tier": "鑽井",
+        "body": "自升式海上鑽井平台數量全球最多，共 81 座。戰事期間在沙國停工的平台，2026 年 8 月全部復工。",
+        "src": [
+          "ades"
+        ]
+      },
+      {
+        "name": "Arabian Drilling",
+        "country": "沙烏地阿拉伯",
+        "tier": "鑽井",
+        "body": "供應陸上鑽機與整組人員。2025 年 5 月兩座鑽機與阿美續約十年，合約值 10.6 億里亞爾（約 2.8 億美元）。",
+        "src": [
+          "adc"
+        ]
+      },
+      {
+        "name": "哈里伯頓",
+        "country": "美國",
+        "tier": "油田服務",
+        "body": "2026 年 7 月拿到非傳統天然氣的壓裂與完井多年合約，第三季起部署沙國首套整合式智慧壓裂平台。",
+        "src": [
+          "hal"
+        ]
+      },
+      {
+        "name": "SLB",
+        "country": "美國",
+        "tier": "油田服務",
+        "body": "五年合約，替頁岩氣等非傳統氣田做壓裂、井下作業與數位服務，是一份數十億美元大約的一部分。",
+        "src": [
+          "slb"
+        ]
+      },
+      {
+        "name": "三星 E&A",
+        "country": "南韓",
+        "tier": "工程承包",
+        "body": "2024 年拿下法迪利天然氣廠擴建約 60 億美元，占總標案 77 億美元的大宗，2027 年 11 月前完工。",
+        "src": [
+          "sea"
+        ]
+      },
+      {
+        "name": "Saipem",
+        "country": "義大利",
+        "tier": "工程承包",
+        "body": "替貝里、阿布薩法、馬赫詹等海上油田鋪管線與改造平台，2025 年 12 月兩張訂單約 6 億美元。",
+        "src": [
+          "sai"
+        ]
+      },
+      {
+        "name": "貝克休斯",
+        "country": "美國",
+        "tier": "材料與設備",
+        "body": "賈富拉氣田的電動壓縮機組供應商。2025 年 1 月公布第三期訂單後，累計 24 組，另供應 14 台壓縮機。",
+        "src": [
+          "bkr"
+        ]
+      },
+      {
+        "name": "Saudi Steel Pipe",
+        "country": "沙烏地阿拉伯",
+        "tier": "材料與設備",
+        "body": "沙國本地的焊接鋼管廠。2026 年 12 月接到阿美約 4,640 萬美元的油氣鋼管訂單，15 個月內交貨。",
+        "src": [
+          "ssp"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "中國煉油廠",
+        "country": "中國",
+        "body": "最大買家，2025 年每天買 143 萬桶原油與油品。阿美持有榮盛石化一成股權，換到每天供應 48 萬桶的權利。",
+        "src": [
+          "att",
+          "ar23"
+        ]
+      },
+      {
+        "name": "日本煉油商",
+        "country": "日本",
+        "body": "第二大買家，每天 101 萬桶。阿美持有出光興產 9.4%，也把原油存放在沖繩與鹿兒島的儲槽。",
+        "src": [
+          "att",
+          "ar25"
+        ]
+      },
+      {
+        "name": "S-Oil",
+        "country": "南韓",
+        "body": "阿美是最大股東。南韓 2025 年每天買 98 萬桶沙國油；S-Oil 煉好後，又以五年合約把油品賣回給阿美貿易。",
+        "src": [
+          "att",
+          "ar25",
+          "soil"
+        ]
+      },
+      {
+        "name": "印度煉油商",
+        "country": "印度",
+        "body": "第四大買家，2025 年每天 65 萬桶原油與油品，比前一年多 2 萬桶。",
+        "src": [
+          "att"
+        ]
+      },
+      {
+        "name": "Motiva",
+        "country": "美國",
+        "body": "阿美全資的德州亞瑟港煉油廠，每天可煉 65 萬桶。美國 2025 年每天買 32 萬桶沙國油品與原油。",
+        "src": [
+          "att",
+          "ar25"
+        ]
+      },
+      {
+        "name": "台塑化與中油",
+        "country": "台灣",
+        "body": "台灣是第六大買家，2025 年每天 25 萬桶。台塑化的油輪從波斯灣開到麥寮，中油 2026 年改到紅海延布裝船。",
+        "src": [
+          "att",
+          "pts",
+          "udn4"
+        ]
+      },
+      {
+        "name": "沙國國內用戶",
+        "country": "沙烏地阿拉伯",
+        "body": "發電廠與工廠買天然氣，加油站買油品。價格由政府管制，與國際價的差額由政府補給阿美。",
+        "src": [
+          "ar25"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "注水採油",
+        "body": "往油田外圍灌處理過的海水，維持地底壓力，把原油推向水平井。",
+        "place": "加瓦爾油田"
+      },
+      {
+        "title": "油氣水分離",
+        "body": "油氣分離廠先除去天然氣與水，再送到阿布蓋格穩定化，降低揮發性才能裝船。",
+        "place": "阿布蓋格"
+      },
+      {
+        "title": "輸油與裝船",
+        "body": "走東岸從拉斯坦努拉出波斯灣，或經 1,200 公里的輸油管送到紅海岸的延布。",
+        "place": "拉斯坦努拉、延布"
+      },
+      {
+        "title": "海運到煉油廠",
+        "body": "一艘超大型油輪裝約 200 萬桶。公司在日本、南韓、埃及與荷蘭有儲槽，可就近交貨。",
+        "place": "亞洲、歐洲、北美"
+      },
+      {
+        "title": "煉成油品與化學品",
+        "body": "加熱分餾出汽油、柴油、航空燃油與石油腦，石油腦再裂解成塑膠原料。",
+        "place": "麥寮、蔚山、亞瑟港等"
+      },
+      {
+        "title": "到加油站與工廠",
+        "body": "油品進加油站與機場，化學品做成包裝材料、汽車與家電零件。",
+        "place": "全球"
+      }
+    ],
+    "stepsProduct": "一桶原油",
+    "taiwan": {
+      "body": "沙國是台灣最大的原油來源，2025 年占比有兩個版本：美國能源資訊署 33%，法新社引台灣官方資料近 29%。戰事使 2026 年 3 至 5 月降到 21%。中油改從紅海延布裝船，5 月首批 60 萬桶抵台。台橡與阿美子公司 ARLANXEO 各半合資，在中國南通做合成橡膠。",
+      "src": [
+        "eia",
+        "afp",
+        "udn7",
+        "udn4",
+        "pts",
+        "tsrc"
+      ]
+    },
+    "risk": "最脆弱的是出海口。原油 82% 賣到亞洲，從東岸出口要過荷莫茲海峽，從西岸往亞洲要過曼德海峽。東西向輸油管是主要的陸上替代路線，2026 年 9 月有三座加壓站受損而停輸，延布港跟著停止裝船。"
+  },
+  "strengths": [
+    {
+      "title": "開採一桶只要 3.51 美元",
+      "body": "這是 2025 年每桶油當量的平均開採成本，另需約 8 美元的資本支出。公司歸因於油田規模大、岩層條件好，而且每年只抽取可採儲量的一小部分。",
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "title": "三週內可拉到每天 1,200 萬桶",
+      "body": "公司依政府要求維持閒置產能。執行長 2026 年 11 月說，每多產 100 萬桶，一年約可多 120 億到 140 億美元營運現金流。",
+      "src": [
+        "q3s"
+      ]
+    },
+    {
+      "title": "東西兩岸都能出口",
+      "body": "1980 年代蓋的輸油管讓原油能從紅海出口。2026 年第三季營運現金流仍有 387 億美元，公司已著手管線擴建的初步工程。",
+      "src": [
+        "q3s",
+        "q3i"
+      ]
+    },
+    {
+      "title": "淨負債比率只有 5.5%",
+      "body": "這是 2026 年 9 月底的數字。穆迪給 Aa3、惠譽給 A+ 評等。第二季底手上現金逾 600 億美元，用來支應搶修與每季約 219 億美元股利。",
+      "src": [
+        "q3i",
+        "h1s",
+        "ar25"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "兩條出口水道都有戰事",
+      "body": "公司說 2026 年 8 月初荷莫茲的流量只剩戰前一成。改走紅海後，輸油管 9 月遭襲停輸，胡塞武裝 12 月底又警告船隻避開七個沙國紅海港口。",
+      "src": [
+        "h1s",
+        "kt",
+        "tank"
+      ]
+    },
+    {
+      "title": "煉油廠、油田與總部都曾被擊中",
+      "body": "沙國官方 4 月說，攻擊讓全國產能一度少掉每天 60 萬桶。公司在第三季報告說，截至 9 月底對財務沒有重大影響。",
+      "src": [
+        "alm",
+        "q3i"
+      ]
+    },
+    {
+      "title": "收入綁在油價上",
+      "body": "原油占 2025 年營收 44%。當年平均售價從每桶 80.2 美元跌到 69.2 美元，加上 SABIC 減損，淨利少了 12%。",
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "title": "產量由政府決定",
+      "body": "沙國政府訂原油產量上限，也直接持有 81.48% 股權。年報寫明，這些決定不一定對公司獲利最有利，2022 年後的減產就壓低了產量。",
+      "src": [
+        "ar25",
+        "ar23"
+      ]
+    },
+    {
+      "title": "被列為全球最大碳排放來源企業",
+      "body": "智庫 InfluenceMap 把 2025 年 18.6 億噸二氧化碳歸給阿美。公司目標 2050 年自家營運淨零，不涵蓋買家燃燒油氣的排放。",
+      "src": [
+        "infl",
+        "prt",
+        "ar25"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-30",
+      "title": "油輪在吉贊煉油廠遭不明物擊中",
+      "body": "英國海事機構通報船員平安。前一天胡塞武裝聲稱攻擊吉贊、奈季蘭的能源設施與延布以東的阿美加壓站，沙國未證實。",
+      "src": [
+        "tank"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "沙國 11 月原油日產降到 930 萬桶",
+      "body": "沙國向 OPEC 申報，比 10 月的 1,056 萬桶少 12%，報告沒有說明原因。10 月是 2 月以來最高。",
+      "src": [
+        "opec"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "S-Oil 續簽五年油品供應合約",
+      "body": "2027 到 2031 年供應阿美貿易公司汽油、航空燃油與柴油，每天約 14 萬桶，預估 28.5 兆韓元（約 212 億美元）。",
+      "src": [
+        "soil"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "對亞洲售價降到 2003 年以來最低",
+      "body": "1 月輕原油每桶比阿曼、杜拜均價低 8 美元。路透說，航運風險使亞洲買家改在荷莫茲外海轉船接貨。",
+      "src": [
+        "osp"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "title": "吉贊煉油廠遇襲，一名工人死亡",
+      "body": "能源部說一名尼泊爾籍工人死亡、數人受傷，部分作業暫停。前一天胡塞武裝稱攻擊拉斯坦努拉，衛星拍到濃煙。",
+      "src": [
+        "jaz",
+        "cnn"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "第三季調整後淨利 312 億美元",
+      "body": "年增 9%，下游獲利創新高。帳面淨利 362.5 億美元，含出售馬來西亞煉油廠股權的 69 億美元利益。",
+      "src": [
+        "q3i"
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "title": "入股 AI 公司 HUMAIN 49%",
+      "body": "今年投入約 26 億美元現金並移轉 AI 資產，沙國主權基金保留 51%。",
+      "src": [
+        "hum"
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "title": "達蘭總部辦公大樓遭飛彈擊中",
+      "body": "能源部稱火勢有限、無人傷亡。公司消息人士告訴路透，彈道飛彈損壞了大樓最上面三層。",
+      "src": [
+        "hq",
+        "roya"
+      ]
+    }
+  ],
+  "sources": {
+    "ar25": {
+      "title": "Annual Report 2025",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf",
+      "date": "2026-03-10"
+    },
+    "ar24": {
+      "title": "Annual Report 2024",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/annual-reports/saudi-aramco-ara-2024-english.pdf",
+      "date": "2025-03"
+    },
+    "ar23": {
+      "title": "Annual Report 2023",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/annual-reports/saudi-aramco-ara-2023-english.pdf",
+      "date": "2024-03"
+    },
+    "ar22": {
+      "title": "Annual Report 2022",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/annual-reports/saudi-aramco-ara-2022-english.pdf",
+      "date": "2023-03"
+    },
+    "ar21": {
+      "title": "Annual Report 2021",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/annual-reports/saudi-aramco-ara-2021-english.pdf",
+      "date": "2022-03"
+    },
+    "ar20": {
+      "title": "Annual Report 2020",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/annual-reports/saudi-aramco-ara-2020-english.pdf",
+      "date": "2021-03"
+    },
+    "ar19": {
+      "title": "Annual Report 2019",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/annual-reports/saudi-aramco-ara-2019-english.pdf",
+      "date": "2020-03"
+    },
+    "pros": {
+      "title": "Saudi Aramco Prospectus (IPO)",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/images/investors/saudi-aramco-prospectus-en-051219.pdf",
+      "date": "2019-11"
+    },
+    "sus25": {
+      "title": "2025 Sustainability Report",
+      "publisher": "Saudi Aramco",
+      "url": "https://india.aramco.com/-/media/aramcoindia/sustainability/aramco-sustainability-reports/2025-saudi-aramco-sustainability-report-full-en.pdf",
+      "date": "2026"
+    },
+    "q3i": {
+      "title": "Third Quarter and Nine Months Interim Report 2026",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf",
+      "date": "2026-11-03"
+    },
+    "q3s": {
+      "title": "Q3 2026 Results Webcast Presentation Script",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-webcast-presentation-script-english.pdf",
+      "date": "2026-11-03"
+    },
+    "h1s": {
+      "title": "H1 2026 Results Webcast Presentation Script",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/h1/saudi-aramco-h1-2026-webcast-presentation-script-english.pdf",
+      "date": "2026-08-04"
+    },
+    "q1s": {
+      "title": "Q1 2026 Results Webcast Presentation Script",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q1/saudi-aramco-q1-2026-webcast-presentation-script-english.pdf",
+      "date": "2026-05-10"
+    },
+    "hum": {
+      "title": "PIF and Aramco close HUMAIN transaction to accelerate HUMAIN’s global growth",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/news-media/news/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humains-global-growth",
+      "date": "2026-11-01"
+    },
+    "hist": {
+      "title": "Our history",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/who-we-are/overview/our-history",
+      "date": null
+    },
+    "shay": {
+      "title": "Shaybah oil field and recovery plant",
+      "publisher": "Saudi Aramco",
+      "url": "https://aramco.com/en/who-we-are/mega-projects/shaybah",
+      "date": null
+    },
+    "life": {
+      "title": "Life in Saudi Arabia",
+      "publisher": "Saudi Aramco",
+      "url": "https://www.aramco.com/en/careers/for-international-applicants/life-in-saudi-arabia",
+      "date": null
+    },
+    "aw7": {
+      "title": "Well Done, Well Seven",
+      "publisher": "Aramco World",
+      "url": "https://archive.aramcoworld.com/issue/198803/well.done.well.seven.htm",
+      "date": "1988-05"
+    },
+    "wiki": {
+      "title": "Saudi Aramco",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saudi_Aramco",
+      "date": null
+    },
+    "wikie": {
+      "title": "East–West Crude Oil Pipeline",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/East%E2%80%93West_Crude_Oil_Pipeline",
+      "date": null
+    },
+    "wikid": {
+      "title": "Dhahran",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dhahran",
+      "date": null
+    },
+    "wikia": {
+      "title": "Abqaiq–Khurais attack",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Abqaiq%E2%80%93Khurais_attack",
+      "date": null
+    },
+    "naimi": {
+      "title": "Saudi Arabia’s enduring energy minister",
+      "publisher": "Arab News",
+      "url": "https://www.arabnews.com/node/1028491",
+      "date": null
+    },
+    "cmc": {
+      "title": "Saudi Aramco (2222.SR) - Market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/saudi-aramco/marketcap/",
+      "date": "2026-12-30"
+    },
+    "cnbc": {
+      "title": "Saudi Aramco hits $2 trillion market cap on second day of trading",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2019/12/12/saudi-aramco-hits-2-trillion-market-cap-on-second-day-of-trading.html",
+      "date": "2019-12-12"
+    },
+    "hdn": {
+      "title": "Saudi Aramco becomes world’s most valuable company",
+      "publisher": "Hürriyet Daily News（AFP）",
+      "url": "https://www.hurriyetdailynews.com/amp/saudi-aramco-becomes-worlds-most-valuable-company-173725",
+      "date": "2022-05-13"
+    },
+    "rt": {
+      "title": "Aramco brings Ras Tanura refinery back online following Gulf attacks",
+      "publisher": "World Oil",
+      "url": "https://worldoil.com/news/2026/3/18/aramco-brings-ras-tanura-refinery-back-online-following-gulf-attacks/",
+      "date": "2026-03-18"
+    },
+    "alm": {
+      "title": "Attacks cut Saudi oil output and East-West Pipeline flow, state news agency says",
+      "publisher": "Al-Monitor（路透）",
+      "url": "https://www.al-monitor.com/originals/2026/04/attacks-cut-saudi-oil-output-and-east-west-pipeline-flow-state-news-agency-says",
+      "date": "2026-04-09"
+    },
+    "kt": {
+      "title": "Saudi Arabia restarts East-West oil pipeline, sources say",
+      "publisher": "The Korea Times（路透）",
+      "url": "https://www.koreatimes.co.kr/world/20260923/saudi-arabia-restarts-east-west-oil-pipeline-sources-say",
+      "date": "2026-09-23"
+    },
+    "nat": {
+      "title": "Houthi attack hits Aramco’s historic nerve centre in Saudi Arabia",
+      "publisher": "The National",
+      "url": "https://www.thenationalnews.com/business/energy/2026/10/14/houthi-attack-hits-aramcos-historic-nerve-centre-in-saudi-arabia/",
+      "date": "2026-10-14"
+    },
+    "hq": {
+      "title": "Saudi Aramco administrative building attacked, limited fire reported",
+      "publisher": "Zawya（路透）",
+      "url": "https://www.zawya.com/en/world/oil-gas/saudi-aramco-administrative-building-attacked-limited-fire-reported-1639384",
+      "date": "2026-10-14"
+    },
+    "roya": {
+      "title": "Saudi’s Aramco HQ in Dhahran catches fire: Reuters",
+      "publisher": "Roya News",
+      "url": "https://en.royanews.tv/news/74869/Saudi's-Aramco-HQ-in-Dhahran-catches-fire:-Reuters",
+      "date": "2026-10-13"
+    },
+    "cnn": {
+      "title": "Huge plume of black smoke seen from space after Houthis claim strike on Saudi’s biggest oil refinery",
+      "publisher": "CP24（CNN）",
+      "url": "https://www.cp24.com/news/world/2026/11/26/huge-plume-of-black-smoke-seen-from-space-after-houthis-claim-strike-on-saudis-biggest-oil-refinery/",
+      "date": "2026-11-26"
+    },
+    "jaz": {
+      "title": "Attack on Saudi Aramco’s Jazan refinery kills worker, halts some operations",
+      "publisher": "Zawya（路透）",
+      "url": "https://www.zawya.com/en/business/oil-gas/attack-on-saudi-aramcos-jazan-refinery-kills-worker-halts-some-operations-2563428",
+      "date": "2026-11-26"
+    },
+    "osp": {
+      "title": "Saudi Aramco deepens January crude price cuts for Asia to entice buyers",
+      "publisher": "Baird Maritime（路透）",
+      "url": "https://www.bairdmaritime.com/shipping/tankers/saudi-aramco-deepens-january-crude-price-cuts-for-asia-to-entice-buyers",
+      "date": "2026-12-07"
+    },
+    "opec": {
+      "title": "Saudi Arabia cuts oil production in November: OPEC",
+      "publisher": "BNN Bloomberg（路透）",
+      "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/14/saudi-arabia-cuts-oil-production-sharply-in-november/",
+      "date": "2026-12-14"
+    },
+    "tank": {
+      "title": "Tanker hit at Jazan Aramco refinery as Saudi authorities clear threat",
+      "publisher": "Baird Maritime（路透）",
+      "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/tanker-hit-at-jazan-aramco-refinery-as-saudi-authorities-clear-threat",
+      "date": "2026-12-30"
+    },
+    "soil": {
+      "title": "S-Oil signs W28.5tr supply deal with Aramco unit",
+      "publisher": "The Korea Herald",
+      "url": "https://koreaherald.com/article/10966867",
+      "date": "2026-12-11"
+    },
+    "cut20": {
+      "title": "Saudi Aramco cuts hundreds of jobs amid oil market downturn, sources say",
+      "publisher": "Yahoo Finance（路透）",
+      "url": "https://uk.finance.yahoo.com/news/saudi-aramco-cuts-hundreds-jobs-145513632.html",
+      "date": "2020-06-18"
+    },
+    "fsq": {
+      "title": "‘My life has collapsed’: Migrant labour abuses alleged in World Cup sponsor’s supply chain",
+      "publisher": "The Irish Times（衛報）",
+      "url": "https://www.irishtimes.com/world/asia-pacific/2026/05/22/my-life-has-collapsed-migrant-labour-abuses-alleged-in-world-cup-sponsors-supply-chain/",
+      "date": "2026-05-22"
+    },
+    "nbr": {
+      "title": "Nabors Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Nabors Industries（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001163739/000110465926119167/tm2628332d1_ex99-1.htm",
+      "date": "2026-10-27"
+    },
+    "ades": {
+      "title": "ADES resumes all suspended offshore rigs in Saudi Arabia",
+      "publisher": "Drilling Contractor",
+      "url": "https://drillingcontractor.org/ades-resumes-all-suspended-offshore-rigs-in-saudi-arabia-79312",
+      "date": "2026-08"
+    },
+    "adc": {
+      "title": "Arabian Drilling secures SAR 1.1B contract extensions for 2 rigs with Aramco",
+      "publisher": "Argaam",
+      "url": "https://www.argaam.com/en/article/articledetail/id/1810510",
+      "date": "2025-05-05"
+    },
+    "hal": {
+      "title": "Aramco lets stimulation, completion services contract for unconventional gas development",
+      "publisher": "Oil & Gas Journal",
+      "url": "https://www.ogj.com/general-interest/news/55391058/aramco-lets-stimulation-completion-services-contract-for-unconventional-gas-development",
+      "date": "2026-07-15"
+    },
+    "slb": {
+      "title": "SLB awarded Aramco contract for stimulation services",
+      "publisher": "Oil Review Middle East",
+      "url": "https://oilreviewmiddleeast.com/industry/slb-awarded-aramco-contract-for-stimulation-services",
+      "date": "2026-01-02"
+    },
+    "sea": {
+      "title": "Aramco Awards $7.7 Billion in Contracts To Expand Fadhili Gas Processing Plant",
+      "publisher": "JPT（SPE）",
+      "url": "https://jpt.spe.org/aramco-awards-7-7-billion-in-contracts-to-expand-fadhili-gas-processing-plant",
+      "date": "2024-04"
+    },
+    "sai": {
+      "title": "Saipem wins $600 million offshore EPC contracts with Aramco in Saudi Arabia",
+      "publisher": "World Oil",
+      "url": "https://worldoil.com/news/2025/12/30/saipem-wins-600-million-offshore-epc-contracts-with-aramco-in-saudi-arabia/",
+      "date": "2025-12-30"
+    },
+    "bkr": {
+      "title": "Baker Hughes Fourth Quarter and Full-Year 2024 Results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Baker Hughes（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160525000014/earningsreleaseex991123120.htm",
+      "date": "2025-01-30"
+    },
+    "ssp": {
+      "title": "Saudi Steel Pipe Wins $46.4M Aramco Oil and Gas Pipe Order",
+      "publisher": "SaudiGulf Projects",
+      "url": "https://www.saudigulfprojects.com/2026/12/saudi-steel-pipe-aramco-oil-gas-steel-pipes-order-sar-174-million/",
+      "date": "2026-12"
+    },
+    "att": {
+      "title": "أكبر الدول المستوردة للنفط السعودي في 2025（2025 年沙國石油最大進口國）",
+      "publisher": "Attaqa 能源研究組",
+      "url": "https://attaqa.net/?p=569211",
+      "date": "2026-01-14"
+    },
+    "eia": {
+      "title": "Taiwan Analysis Brief",
+      "publisher": "美國能源資訊署（EIA）",
+      "url": "https://www.eia.gov/international/content/analysis/countries_short/Taiwan/Taiwan.pdf",
+      "date": "2026-04"
+    },
+    "afp": {
+      "title": "Taiwan to ship oil from Saudi Red Sea ports",
+      "publisher": "The New Arab（AFP）",
+      "url": "https://www.newarab.com/news/taiwan-ship-oil-saudi-red-sea-ports",
+      "date": "2026-04-06"
+    },
+    "udn7": {
+      "title": "石油進口結構轉向 台灣改買美原油帶來新挑戰",
+      "publisher": "聯合報",
+      "url": "https://udn.com/news/story/7238/9636576",
+      "date": "2026-07-19"
+    },
+    "udn4": {
+      "title": "「沒船敢通行」中油200萬桶原油船仍卡荷莫茲 下周另一船繞道紅海5月抵台",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7238/9435718",
+      "date": "2026-04-11"
+    },
+    "pts": {
+      "title": "君善輪200萬桶原油抵麥寮港 台塑化：預計產出汽柴油",
+      "publisher": "公視新聞網",
+      "url": "https://news.pts.org.tw/article/807278",
+      "date": "2026-05-07"
+    },
+    "tsrc": {
+      "title": "Arlanxeo and TSRC announce the inauguration of new joint venture NBR plant",
+      "publisher": "Rubber World",
+      "url": "https://rubberworld.com/arlanxeo-and-tsrc-announce-the-inauguration-of-new-joint-venture-nbr-plant/",
+      "date": "2025-05-20"
+    },
+    "infl": {
+      "title": "Emissionen fossiler Konzerne: Erdgas treibt den Rekord（引述 InfluenceMap《Carbon Majors 2025》）",
+      "publisher": "CleanThinking.de",
+      "url": "https://www.cleanthinking.de/emissionen-fossiler-konzerne-rekord-2025/",
+      "date": "2026-12-10"
+    },
+    "prt": {
+      "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+      "publisher": "Irish Examiner（衛報）",
+      "url": "https://www.irishexaminer.com/world/arid-41948338.html",
+      "date": "2026-12-09"
+    }
+  }
+}

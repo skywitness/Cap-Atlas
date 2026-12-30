@@ -67,8 +67,8 @@ def anchor(name, p):
 
 def render(name, q=86):
     from PIL import Image
-    sc = bpy.context.scene; os.makedirs(OUT, exist_ok=True)
-    png = os.path.join(os.environ.get("ATLAS_TMP", "/tmp"), name + ".png"); sc.render.filepath = png
+    sc = bpy.context.scene; os.makedirs(os.path.dirname(os.path.join(OUT, name)), exist_ok=True)
+    png = os.path.join(os.environ.get("ATLAS_TMP", "/tmp"), name.replace("/", "-") + ".png"); sc.render.filepath = png
     bpy.context.view_layer.update(); only = os.environ.get("ATLAS_META")   # ATLAS_META=1：不算圖，只更新標籤座標
     if not only: bpy.ops.render.render(write_still=True)
     pts = {}
@@ -366,9 +366,14 @@ def shaped(R, shape, n=240):
         g = lambda t: (lambda c, q: max(abs(c) * .62 + math.sqrt(max(0, .78 ** 2 - (.62 * q) ** 2)), .52))(math.cos(t - math.pi / 4), math.sin(t - math.pi / 4))
     elif shape == "bubble": g = polar(rrect(2.5, 1.9, .5) , 45); tail = polar([(-1.0, -.6), (-.72, -1.62), (-.2, -.6), (-.2, .3), (-1.0, .3)], 45); h = g; g = lambda t: max(h(t), tail(t))
     elif shape == "battery": body = polar(rrect(2.9, 1.75, .3), 45); nub = polar([(-.3, -.42), (1.78, -.42), (1.78, .42), (-.3, .42)], 45); g = lambda t: max(body(t), nub(t))   # 電池，右側是正極
+    elif shape == "drop":   # 油滴，尖端朝畫面後方
+        g = polar([(.98 * math.cos(math.radians(a)), .98 * math.sin(math.radians(a)) - .22) for a in range(-205, 26, 5)] + [(.62, .55), (.3, 1.05), (0, 1.62), (-.3, 1.05), (-.62, .55)], 45)
+    elif shape == "coin": g = lambda t: 1 + .013 * math.cos(48 * t)
+    elif shape == "pill": g = polar(rrect(3.0, 1.62, .8), 45)
+    elif shape == "store": g = polar(rrect(2.5, 1.95, .22), 0)
     elif shape == "taiwan": g = polar([((x - 121.02) * .915, y - 23.72) for x, y in TAIWAN][::-1], 45)
     v = [g(2 * math.pi * i / n) for i in range(n)]
-    if shape in ("twin", "bubble", "taiwan", "battery"):   # 稍微磨圓
+    if shape in ("twin", "bubble", "taiwan", "battery", "drop"):   # 稍微磨圓
         for _ in range(3 if shape not in ("bubble", "battery") else 2): v = [(v[i - 1] + 2 * v[i] + v[(i + 1) % n]) / 4 for i in range(n)]
     ar = sum(x * x for x in v) / n; k = R / math.sqrt(ar) * (.88 if shape == "taiwan" else 1); v = [x * k for x in v]
     return (lambda t: v[round(t / (2 * math.pi) * n) % n]), n

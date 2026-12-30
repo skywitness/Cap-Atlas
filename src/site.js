@@ -11,8 +11,8 @@
     bs.forEach((b, i) => { b.onclick = () => pick(b); b.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { const n = bs[(i + d + bs.length) % bs.length]; n.focus(); pick(n); } }; }); });
   // 拆解圖編號連動
   $('.plist li[data-p]').forEach(li => { const d = document.getElementById(li.dataset.p); if (!d) return; const s = on => () => d.classList.toggle('on', on); li.onpointerenter = s(true); li.onpointerleave = s(false); d.onpointerenter = () => { d.classList.add('on'); }; d.onpointerleave = s(false); });
-  // 章節導覽
-  const links = $('.subnav a'); if (links.length) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => { const on = a.hash === '#' + e.target.id; a.classList.toggle('on', on); if (on) { const p = a.parentElement; p.scrollTo({ left: a.offsetLeft - p.clientWidth / 2 + a.clientWidth / 2, behavior: 'auto' }); } }); }), { rootMargin: '-30% 0px -65% 0px' }); links.forEach(a => { const t = document.querySelector(a.hash); t && io.observe(t); }); }
+  // 分頁列：把目前分頁捲進畫面（手機）
+  { const a = document.querySelector('.subnav a.on'); if (a) { const p = a.parentElement; p.scrollLeft = a.offsetLeft - p.clientWidth / 2 + a.clientWidth / 2; } }
   // 產業篩選（首頁島群、排名、比較頁共用）
   let ind = ''; const setInd = v => { ind = v; $('.chips button').forEach(b => b.setAttribute('aria-pressed', b.dataset.ind === v)); $('[data-i]').forEach(e => { const off = !!v && e.dataset.i !== v; e.classList.toggle('off', off); if (e.classList.contains('isle')) e.toggleAttribute('inert', off); }); dispatchEvent(new CustomEvent('ind')); };
   $('.chips button').forEach(b => b.onclick = () => setInd(b.dataset.ind));

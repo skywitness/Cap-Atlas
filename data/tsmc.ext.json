@@ -1,0 +1,1114 @@
+{
+  "slug": "tsmc",
+  "sites": {
+    "intro": "總部、研發與最先進的製程都在台灣，從新竹、台中、台南到高雄沿西岸排開，先進封裝分布在竹南、嘉義等地。海外投資以美國亞利桑那最多，日本熊本已量產，德國德勒斯登預計 2027 年底投產。正職員工 86% 在台灣廠區與子公司采鈺。",
+    "items": [
+      {
+        "name": "總部與晶圓十二廠",
+        "city": "新竹",
+        "country": "台灣",
+        "lat": 24.7736,
+        "lng": 121.0131,
+        "kind": "總部",
+        "body": "公司登記地址就在晶圓 12A 廠，位於新竹科學園區力行六路；園區內還有 6 吋、8 吋老廠與先進封測一廠。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "全球研發中心與晶圓二十廠",
+        "city": "新竹寶山",
+        "country": "台灣",
+        "lat": 24.764,
+        "lng": 121.0028,
+        "kind": "研發",
+        "body": "兩者同在科環路上。晶圓二十廠是 2 奈米量產基地，2025 年第四季起與高雄分階段放量。",
+        "src": [
+          "x1",
+          "x4"
+        ]
+      },
+      {
+        "name": "先進封測六廠",
+        "city": "苗栗竹南",
+        "country": "台灣",
+        "lat": 24.7069,
+        "lng": 120.9072,
+        "kind": "生產",
+        "body": "2023 年啟用，占地 14.3 公頃，當時是台積電最大的封測廠，每年可處理上百萬片 12 吋晶圓約當量。",
+        "src": [
+          "x7"
+        ]
+      },
+      {
+        "name": "晶圓十五廠與 A14 新廠",
+        "city": "台中",
+        "country": "台灣",
+        "lat": 24.2115,
+        "lng": 120.6173,
+        "kind": "生產",
+        "body": "晶圓十五廠在中科，二期擴建區正蓋 1.4 奈米（A14）基地。《工商時報》報導共四座廠，估 2028 年第二季全數完工。",
+        "src": [
+          "x1",
+          "x2",
+          "x6"
+        ]
+      },
+      {
+        "name": "先進封測七廠",
+        "city": "嘉義太保",
+        "country": "台灣",
+        "lat": 23.4742,
+        "lng": 120.3016,
+        "kind": "生產",
+        "body": "新的先進封裝基地。《工商時報》報導廠內規劃 WMCM、CoWoS、SoIC 三種封裝，先到位的是二廠。",
+        "src": [
+          "x2",
+          "x8"
+        ]
+      },
+      {
+        "name": "晶圓十四、十八廠",
+        "city": "台南",
+        "country": "台灣",
+        "lat": 23.1181,
+        "lng": 120.2625,
+        "kind": "生產",
+        "body": "3 奈米擴產重心：一座新廠 2027 年上半年量產，再加一座 2028 年上半年量產，部分 5 奈米機台也改做 3 奈米。",
+        "src": [
+          "x1",
+          "x4"
+        ]
+      },
+      {
+        "name": "晶圓二十二廠",
+        "city": "高雄楠梓",
+        "country": "台灣",
+        "lat": 22.7097,
+        "lng": 120.3122,
+        "kind": "生產",
+        "body": "另一座 2 奈米基地。全期投資逾 1.5 兆元新台幣（約 482 億美元），預計創造 7,000 多個高科技職缺。",
+        "src": [
+          "x5",
+          "x4"
+        ]
+      },
+      {
+        "name": "亞利桑那廠區",
+        "city": "鳳凰城",
+        "country": "美國",
+        "lat": 33.775,
+        "lng": -112.1583,
+        "kind": "生產",
+        "body": "南北兩個園區共 2,000 英畝。第一廠量產 4 奈米，第二廠 2027 年第三季量產，第五廠 2026 年 12 月動土。",
+        "src": [
+          "x9",
+          "x4",
+          "x56"
+        ]
+      },
+      {
+        "name": "TSMC Washington（晶圓十一廠）",
+        "city": "卡馬斯",
+        "country": "美國",
+        "lat": 45.6188,
+        "lng": -122.4556,
+        "kind": "生產",
+        "body": "1996 年以合資方式成立，是美國第一座純代工晶圓廠，用 8 吋晶圓生產。2000 年底買下合資夥伴的股份。",
+        "src": [
+          "x1",
+          "x44"
+        ]
+      },
+      {
+        "name": "德州新廠（規劃中）",
+        "city": "布拉索斯郡",
+        "country": "美國",
+        "lat": 30.66,
+        "lng": -96.3,
+        "kind": "生產",
+        "body": "2026 年 12 月宣布的 2 奈米廠，資本支出估 226 億美元，直接創造 2,000 多個職缺，已開始購地。",
+        "src": [
+          "x10"
+        ]
+      },
+      {
+        "name": "JASM 熊本廠",
+        "city": "熊本菊陽",
+        "country": "日本",
+        "lat": 32.8856,
+        "lng": 130.8425,
+        "kind": "生產",
+        "body": "一廠做成熟製程，二廠改做 3 奈米、2028 年量產。台積電持股約 86.5%，索尼、電裝、豐田是小股東。",
+        "src": [
+          "x11",
+          "x4"
+        ]
+      },
+      {
+        "name": "日本 3DIC 研發中心",
+        "city": "筑波",
+        "country": "日本",
+        "lat": 36.06,
+        "lng": 140.13,
+        "kind": "研發",
+        "body": "2022 年 6 月在日本產業技術綜合研究所內啟用無塵室，研究立體堆疊與先進封裝要用的材料。",
+        "src": [
+          "x12"
+        ]
+      },
+      {
+        "name": "ESMC 德勒斯登廠",
+        "city": "德勒斯登",
+        "country": "德國",
+        "lat": 51.12,
+        "lng": 13.73,
+        "kind": "生產",
+        "body": "台積電占七成，博世、英飛凌、恩智浦各一成。規劃月產 4 萬片 12 吋晶圓，做車用與工業晶片，約 2,000 個職缺。",
+        "src": [
+          "x13"
+        ]
+      },
+      {
+        "name": "台積電（南京）晶圓十六廠",
+        "city": "南京",
+        "country": "中國",
+        "lat": 31.9758,
+        "lng": 118.5331,
+        "kind": "生產",
+        "body": "《經濟日報》報導月產 16／12 奈米約 2 萬片、28／22 奈米約 4 萬片；經濟部稱約占全公司產能 3%。",
+        "src": [
+          "x1",
+          "x14"
+        ]
+      },
+      {
+        "name": "台積電（中國）晶圓十廠",
+        "city": "上海松江",
+        "country": "中國",
+        "lat": 31.0354,
+        "lng": 121.1592,
+        "kind": "生產",
+        "body": "8 吋晶圓廠，生產 0.13 微米等成熟製程的晶片，是台積電在中國的兩座工廠之一。",
+        "src": [
+          "x1",
+          "x14"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "極紫外光（EUV）曝光",
+      "tag": "曝光技術",
+      "lead": "用波長只有 13.5 奈米的光，把電路圖案縮小印到晶圓上，線條才畫得夠細。",
+      "body": "曝光像用光印照片，波長愈短，能印的線愈細。上一代深紫外光波長 193 奈米，最細印到約 38 奈米；EUV 可以印到 13 奈米。機台每秒用雷射把約 5 萬顆錫滴打成電漿，放出 13.5 奈米的光，經多層鍍膜反射鏡照上光罩，把圖案縮成四分之一投到晶圓。這種光連空氣都會吸收，所以整條光路要抽真空，也不能用透鏡。機台只有艾司摩爾會做，而且很耗電，台積電 2025 年起用動態節能，把尖峰功耗降低 44%。",
+      "why": "台積電 2019 年用 EUV 量產 7 奈米強效版，之後每一代先進製程都靠它。機台只有艾司摩爾會做，價格高、數量有限，誰能把機台用得更順、良率更高，誰就拿得到最先進晶片的訂單。",
+      "diagram": null,
+      "src": [
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x20",
+        "x57"
+      ]
+    },
+    {
+      "name": "奈米片電晶體",
+      "tag": "電晶體結構",
+      "lead": "電晶體是晶片裡的開關。新結構讓閘門從四面包住電流通道，關得更緊、漏電更少。",
+      "body": "電晶體愈做愈小，開關就愈難關緊，沒在工作時也會漏電、發熱。過去十多年的主流是鰭式電晶體（FinFET），矽通道像魚鰭立起來，閘極包住左、右、上三面，底部仍會漏。奈米片把矽切成幾片薄片疊起來，閘極四面全包。片子可以做寬來加大電流，也可以做窄來省電，設計彈性比鰭片大。難處在製造：要先長出矽與矽鍺交錯的疊層，再把矽鍺精準掏空、填進閘極材料。台積電從 2 奈米開始採用。",
+      "why": "與 3 奈米相比，2 奈米同功耗下快 10% 至 15%，同速度下省電 25% 至 30%。手機和 AI 機房都在意耗電，客戶願意為此換到新製程。",
+      "diagram": {
+        "type": "compare",
+        "title": "鰭式電晶體與奈米片的差別",
+        "left": {
+          "title": "鰭式（到 3 奈米為止）",
+          "icon": "chip",
+          "points": [
+            "閘極包住通道三面",
+            "底部仍有漏電路徑",
+            "想加大電流要多放幾根鰭"
+          ]
+        },
+        "right": {
+          "title": "奈米片（2 奈米起）",
+          "icon": "wafer",
+          "points": [
+            "閘極四面包住通道",
+            "關得更緊、漏電更少",
+            "片寬可調，選效能或省電"
+          ]
+        }
+      },
+      "src": [
+        "x21",
+        "x22",
+        "x5"
+      ]
+    },
+    {
+      "name": "全自動晶圓廠",
+      "tag": "智慧製造",
+      "lead": "晶圓在天花板的軌道上自己移動，由 AI 決定下一站去哪台機器，人幾乎不碰晶圓。",
+      "body": "晶圓要在許多台機器間來回加工，靠人搬運又慢又費力。台積電用自動物料搬運系統（AMHS），讓天花板上的運送車載著裝晶圓的盒子走，再由 AI 派工系統排順序，減少昂貴機台空等。每個步驟都有量測與模型，資料回頭修正後面的參數。竹南封測六廠的搬運系統總長逾 32 公里，另外也已串連多座超大晶圓廠，讓晶圓跨廠加工。弱點是地震：震後系統要花時間恢復，公司正在開發自動防震與復歸的技術。",
+      "why": "機台多、產品雜，排程好壞直接影響產能。台積電 2025 年產能逾 1,700 萬片 12 吋約當晶圓，同樣的廠房能多擠出一些產量，就多一分營收。",
+      "diagram": {
+        "type": "flow",
+        "title": "晶圓在廠內怎麼循環",
+        "steps": [
+          {
+            "icon": "wafer",
+            "label": "裝盒",
+            "note": "晶圓放進密封盒，隔絕灰塵"
+          },
+          {
+            "icon": "brain",
+            "label": "AI 派工",
+            "note": "算出下一站該去哪台機器"
+          },
+          {
+            "icon": "train",
+            "label": "天車搬運",
+            "note": "沿天花板軌道自動送到"
+          },
+          {
+            "icon": "factory",
+            "label": "機台加工",
+            "note": "曝光、蝕刻、沉積等步驟"
+          },
+          {
+            "icon": "microscope",
+            "label": "量測回饋",
+            "note": "檢查結果，修正下一片參數"
+          }
+        ],
+        "loop": true
+      },
+      "src": [
+        "x23",
+        "x24",
+        "x7",
+        "x3",
+        "x26",
+        "x58"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下以台灣正職員工為主，部分制度（員工購股、彈性福利點數）適用全球。台幣金額按 2025 年平均匯率 31.11 元換算。特色是獎金與公司獲利連動，育兒假別也比法令多。",
+    "items": [
+      {
+        "cat": "股票與退休",
+        "title": "現金獎金與分紅",
+        "value": "66 億美元",
+        "body": "2025 年台灣廠區核定獎金與酬勞共 2,061 億元新台幣。獎金當年每季發，酬勞隔年才發，用意是鼓勵久任。",
+        "src": [
+          "x15"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "員工購股計畫",
+        "value": "補助 15%",
+        "body": "2022 年開辦，正職員工買自家股票，公司補助 15%。2025 年 7 月擴大到主要海外子公司，超過 85% 的員工參加。",
+        "src": [
+          "x15"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "產假逐胎加長",
+        "value": "12–20 週",
+        "body": "第一胎 12 週、第二胎 16 週、第三胎起 20 週。配偶有 10 個工作天陪產檢與陪產假，生育補助最高 2 萬元新台幣（約 640 美元）。",
+        "src": [
+          "x24",
+          "x27"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "廠區幼兒園",
+        "value": "4 所",
+        "body": "設在新竹、台中、台南廠區，可收 528 名 2 至 6 歲幼兒，早上 7 點開到晚上 8 點，配合輪班與加班。",
+        "src": [
+          "x15"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "有薪幼兒照顧假",
+        "value": "每年 7 天",
+        "body": "家有 6 歲以下孩子就能請，每多一個孩子再加 3 天。另有凍卵假、人工生殖假與 10 天領養假。",
+        "src": [
+          "x28",
+          "x15"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "每年健檢",
+        "value": "67,192 人",
+        "body": "2025 年做過年度健檢的人數。每滿五年年資再送五項進階檢查，各廠有 24 小時健康中心與駐廠門診。",
+        "src": [
+          "x15",
+          "x24",
+          "x30"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "公司付費團體保險",
+        "value": null,
+        "body": "涵蓋壽險、意外、住院、癌症、重大傷病、生育與海外出差，留職停薪期間也有效；眷屬可自費加保。",
+        "src": [
+          "x24"
+        ]
+      },
+      {
+        "cat": "員工優惠",
+        "title": "彈性福利點數",
+        "value": "250 美元",
+        "body": "每人每年約 250 美元點數，台灣是 8,000 元新台幣，可換醫療保險、家庭照顧、健康與進修等項目。",
+        "src": [
+          "x24"
+        ]
+      },
+      {
+        "cat": "飲食與交通",
+        "title": "廠內餐廳與運動館",
+        "value": null,
+        "body": "各廠有員工餐廳、咖啡廳與烘焙坊，運動館含溫水游泳池，眷屬也能用；另提供宿舍與跨廠區接駁車。",
+        "src": [
+          "x29",
+          "x30",
+          "x15"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "三星電子（晶圓代工）",
+      "country": "南韓",
+      "field": "先進製程代工",
+      "body": "營收第二大的代工廠。韓媒報導特斯拉 AI5 晶片由它與台積電分單，德州泰勒廠的 2 奈米預計 2027 年放量。",
+      "metric": {
+        "label": "2026 Q3 代工市占",
+        "value": "5.4%"
+      },
+      "src": [
+        "x31",
+        "x32"
+      ]
+    },
+    {
+      "name": "英特爾（晶圓代工）",
+      "country": "美國",
+      "field": "先進製程代工",
+      "body": "2026 年第三季代工部門營收 67 億美元，多半是做自家產品，營業虧損 18.5 億美元；10 月釋出下一代 14A 的設計套件給客戶。",
+      "metric": {
+        "label": "2026 Q3 代工營業虧損",
+        "value": "18.5 億美元"
+      },
+      "src": [
+        "x33"
+      ]
+    },
+    {
+      "name": "中芯國際",
+      "country": "中國",
+      "field": "成熟製程代工",
+      "body": "中國最大代工廠，2026 年第三季營收 31.9 億美元。靠電源管理、記憶體與漲價成長，搶的是成熟製程訂單。",
+      "metric": {
+        "label": "2026 Q3 代工市占",
+        "value": "5.1%"
+      },
+      "src": [
+        "x31"
+      ]
+    },
+    {
+      "name": "聯電",
+      "country": "台灣",
+      "field": "成熟製程代工",
+      "body": "全球第四大代工廠，2026 年第三季營收 23.2 億美元。AI 周邊晶片與記憶體控制晶片訂單，拉高 8 吋與 12 吋產線稼動率。",
+      "metric": {
+        "label": "2026 Q3 代工市占",
+        "value": "3.7%"
+      },
+      "src": [
+        "x31"
+      ]
+    },
+    {
+      "name": "格芯",
+      "country": "美國",
+      "field": "特殊製程代工",
+      "body": "專做車用、物聯網與矽光子等特殊製程，資料中心光通訊晶片出貨增加，2026 年第三季營收近 19 億美元。",
+      "metric": {
+        "label": "2026 Q3 代工市占",
+        "value": "3%"
+      },
+      "src": [
+        "x31"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "章程規定一股一票，沒有特別投票權。名冊上最大單一股東是行政院國發基金，持股 6.38% 並有一席董事；美國存託憑證的 20.49% 由保管機構掛名，背後是許多投資人。",
+    "asOf": "2025-12-17",
+    "items": [
+      {
+        "name": "美國存託憑證（ADR）保管專戶",
+        "type": "機構",
+        "pct": 20.49,
+        "note": "眾多投資人合計，非單一股東"
+      },
+      {
+        "name": "行政院國家發展基金",
+        "type": "政府",
+        "pct": 6.38,
+        "note": "台灣官方基金，有一席董事"
+      },
+      {
+        "name": "新加坡政府",
+        "type": "政府",
+        "pct": 2.08,
+        "note": null
+      },
+      {
+        "name": "挪威央行",
+        "type": "政府",
+        "pct": 1.81,
+        "note": "管理挪威主權基金"
+      },
+      {
+        "name": "元大台灣卓越 50 ETF",
+        "type": "機構",
+        "pct": 1.61,
+        "note": "股票代號 0050"
+      },
+      {
+        "name": "先鋒全球股票指數基金",
+        "type": "機構",
+        "pct": 1.37,
+        "note": "不含美國的國際股市"
+      },
+      {
+        "name": "先鋒新興市場指數基金",
+        "type": "機構",
+        "pct": 1.27,
+        "note": null
+      },
+      {
+        "name": "新制勞工退休基金",
+        "type": "政府",
+        "pct": 1.2,
+        "note": "台灣勞工的退休金"
+      }
+    ],
+    "src": [
+      "x34",
+      "x59"
+    ]
+  },
+  "capital": {
+    "intro": "錢主要拿去蓋廠買機台。2025 年資本支出 409 億美元，是研發的五倍、股利的 2.7 倍。股利每年都發，2025 年升到 150 億美元；庫藏股只在發行員工限制型股票時小量買回，用來抵銷稀釋。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": 44.6,
+        "capex": 300.4,
+        "buyback": 0,
+        "dividend": 95.1
+      },
+      {
+        "fy": "FY2022",
+        "rnd": 54.7,
+        "capex": 362.9,
+        "buyback": 0.3,
+        "dividend": 95.6
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 58.5,
+        "capex": 304.5,
+        "buyback": 0,
+        "dividend": 93.5
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 63.5,
+        "capex": 297.6,
+        "buyback": 1.0,
+        "dividend": 113.0
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 79.2,
+        "capex": 409.0,
+        "buyback": 0,
+        "dividend": 150.0
+      }
+    ],
+    "note": "會計年度為曆年。資本支出 2022、2024、2025 年是公司公布的美元數；其他項目與年份用公司公布的年平均匯率（27.94、29.84、31.19、32.13、31.11）由新台幣換算。股利為當年實際付現。",
+    "src": [
+      "x35",
+      "x36",
+      "x37",
+      "x38",
+      "x39",
+      "x34"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2024",
+      "name": "增資熊本 JASM",
+      "value": 52.6,
+      "body": "董事會核准上限 52.62 億美元，用來蓋第二座廠，豐田同時入股；台積電持股約 86.5%。",
+      "src": [
+        "x40",
+        "x11"
+      ]
+    },
+    {
+      "year": "2023",
+      "name": "設立德國 ESMC",
+      "value": 38.8,
+      "body": "核准上限約 35 億歐元，在德勒斯登與博世、英飛凌、恩智浦合資，預計 2027 年底投產。",
+      "src": [
+        "x41",
+        "x13"
+      ]
+    },
+    {
+      "year": "2012",
+      "name": "入股艾司摩爾",
+      "value": 14,
+      "body": "8.38 億歐元買 5% 股權，另出 2.76 億歐元研發費，加速 EUV 開發；美元金額為 eWeek 報導的約數。",
+      "src": [
+        "x42",
+        "x43"
+      ]
+    },
+    {
+      "year": "2000",
+      "name": "買下 WaferTech",
+      "value": 5,
+      "body": "以每股 6 美元收購三家合資夥伴的股份，持股升到近 100%，就是現在的華盛頓州廠。",
+      "src": [
+        "x44"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "投資 Anthropic",
+      "value": 5,
+      "body": "以每股 83 美元的上市價認購，持股約 0.03%。董事會也授權最多 5 億美元投資 OpenAI 特別股。",
+      "src": [
+        "x45"
+      ]
+    },
+    {
+      "year": "2023",
+      "name": "入股 IMS Nanofabrication",
+      "value": 4.3,
+      "body": "向英特爾買下 10% 股權。IMS 做電子束光罩寫入機，雙方從 2012 年就合作開發。",
+      "src": [
+        "x46"
+      ]
+    },
+    {
+      "year": "2023",
+      "name": "參與安謀上市認股",
+      "value": 1,
+      "body": "董事會核准最多 1 億美元。許多客戶的處理器都採用安謀的設計架構。",
+      "src": [
+        "x46"
+      ]
+    },
+    {
+      "year": "2000",
+      "name": "合併德碁與世大",
+      "value": null,
+      "body": "兩案都用換股，年中完成。合併後多了 3,000 多名專業人員，補上當時的產能缺口。",
+      "src": [
+        "x47"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "先進製程愈複雜，耗電與用水愈多。公司承諾 2030 年用電六成為再生能源，2025 年做到兩成。海外子公司已全用再生能源，台灣廠區只有 11.5%。",
+    "items": [
+      {
+        "label": "2025 年再生能源占比",
+        "value": "20.1%",
+        "note": "共 57.8 億度；目標 2030 年 60%",
+        "src": [
+          "x15"
+        ]
+      },
+      {
+        "label": "2025 年溫室氣體排放",
+        "value": "4,963 萬公噸",
+        "note": "73% 來自供應鏈等價值鏈環節",
+        "src": [
+          "x15"
+        ]
+      },
+      {
+        "label": "2025 年台灣廠區自來水",
+        "value": "1.089 億立方公尺",
+        "note": "2021 年為 7,610 萬立方公尺",
+        "src": [
+          "x15"
+        ]
+      },
+      {
+        "label": "製程用水回收率",
+        "value": "86.2%",
+        "note": "2023 年為高點 90.3%",
+        "src": [
+          "x15"
+        ]
+      },
+      {
+        "label": "台灣再生水替代率",
+        "value": "18%",
+        "note": "2025 年用掉 2,353 萬立方公尺",
+        "src": [
+          "x15"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "「2 奈米」真的只有 2 奈米嗎？",
+      "a": "沒有。《IEEE Spectrum》指出，製程名稱是早年留下的習慣，現在已沒有明確的物理意義，只反映微縮到哪個世代。看一代製程的好壞，要比速度、耗電與單位面積塞得下多少電晶體。台積電說 2 奈米比 3 奈米同功耗快 10% 至 15%。",
+      "src": [
+        "x21",
+        "x5"
+      ]
+    },
+    {
+      "q": "最先進的技術會不會搬到美國？",
+      "a": "目前最新製程都先在台灣量產。經濟部 2025 年 4 月表示，一定金額以上的海外投資要事先申請，最先進製程一定留在台灣。時程也對得上：2 奈米 2025 年底在新竹、高雄量產，亞利桑那第二廠要到 2027 年才量產 3 奈米。不過美國廠未來也會做 2 奈米與 A14。",
+      "src": [
+        "x48",
+        "x4",
+        "x9"
+      ]
+    },
+    {
+      "q": "為什麼輝達、蘋果不自己蓋廠？",
+      "a": "太貴，也要有足夠訂單填滿。台積電 2025 年光資本支出就花了 409 億美元，靠許多客戶分攤。張忠謀用「經驗曲線」解釋：做得愈多，成本降得愈快。英特爾自己蓋廠也兼做代工，2026 年第三季代工部門單季仍虧 18.5 億美元。",
+      "src": [
+        "x35",
+        "x49",
+        "x33"
+      ]
+    },
+    {
+      "q": "台灣地震多，晶圓廠怎麼辦？",
+      "a": "地震會損壞在製的晶圓、廠房與機台。2024 年 4 月與 2025 年 1 月的地震，扣掉保險後分別損失約 30 億與 53 億元新台幣（約 0.9 億與 1.7 億美元）。公司把機台錨定、隔震寫進新廠設計，定期檢討應變計畫，也在開發震後讓搬運系統自動復歸的技術。",
+      "src": [
+        "x50",
+        "x23"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "商標上的黑格是壞掉的晶片",
+      "body": "1988 年亮相的商標畫的是一片晶圓，黑色格子代表有缺陷的晶片。2001 年改版時，黑格從 15 個以上減為 11 個。",
+      "src": [
+        "x51"
+      ]
+    },
+    {
+      "title": "黃仁勳婉拒過台積電執行長",
+      "body": "張忠謀在自傳寫道，曾徵詢黃仁勳有無意願接任執行長。黃仁勳後來在訪談中證實，說自己受寵若驚，但沒有答應。",
+      "src": [
+        "x52",
+        "x53"
+      ]
+    },
+    {
+      "title": "夜鷹計畫半年就喊停",
+      "body": "公司曾讓研發團隊 24 小時輪班趕進度。共同營運長秦永沛 2026 年說，這做法約六個月就取消，因為研發靠腦力，拉長工時沒用。",
+      "src": [
+        "x54",
+        "x55"
+      ]
+    },
+    {
+      "title": "每 46 個新生兒有 1 個台積寶寶",
+      "body": "2025 年台灣員工（含采鈺）生了 2,331 個孩子，占全台新生兒 2.2%；員工只占同齡人口的 0.54%。",
+      "src": [
+        "x15",
+        "x27"
+      ]
+    },
+    {
+      "title": "一座廠的搬運軌道長 32 公里",
+      "body": "竹南封測六廠的五合一自動搬運系統總長逾 32 公里，每秒處理的資料量是前段晶圓廠的 500 倍。",
+      "src": [
+        "x7"
+      ]
+    }
+  ],
+  "sources": {
+    "x1": {
+      "title": "TSMC Fabs（各廠地址）",
+      "publisher": "台積電",
+      "url": "https://www.tsmc.com/english/aboutTSMC/TSMC_Fabs",
+      "date": null
+    },
+    "x2": {
+      "title": "超大晶圓廠（GIGAFAB Facilities）",
+      "publisher": "台積電",
+      "url": "https://www.tsmc.com/chinese/dedicatedFoundry/manufacturing/gigafab",
+      "date": null
+    },
+    "x3": {
+      "title": "Fab Capacity",
+      "publisher": "台積電",
+      "url": "https://www.tsmc.com/english/dedicatedFoundry/manufacturing/fab_capacity",
+      "date": null
+    },
+    "x4": {
+      "title": "Q3 2026 Earnings Call (transcript)",
+      "publisher": "台積電",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+      "date": "2026-10-15"
+    },
+    "x5": {
+      "title": "台積電：2 奈米預計下半年量產 高雄晶圓 22 廠投資逾 1.5 兆元",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202503310087.aspx",
+      "date": "2025-03-31"
+    },
+    "x6": {
+      "title": "台積電 A14 建廠進度曝光！4 座廠估 2028 年第二季完工",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260919700014-430201",
+      "date": "2026-09-19"
+    },
+    "x7": {
+      "title": "先進封測六廠啟用 締造 3DFabric 系統整合技術擴產里程碑",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/chinese/news/3033",
+      "date": "2023-06-08"
+    },
+    "x8": {
+      "title": "台積電嘉義 AP7 進機！2 座 CoWoS 新廠拚明後年量產",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20251129700046-430501",
+      "date": "2025-11-29"
+    },
+    "x9": {
+      "title": "TSMC Celebrates Continued U.S. Expansion",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/english/news/3358",
+      "date": "2026-12-04"
+    },
+    "x10": {
+      "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/english/news/3364",
+      "date": "2026-12-17"
+    },
+    "x11": {
+      "title": "JASM Set to Expand in Kumamoto Japan",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/english/news/3105",
+      "date": "2024-02-06"
+    },
+    "x12": {
+      "title": "台積公司位於日本產業技術綜合研究所筑波中心之 3DIC 研發中心完成無塵室工程",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/chinese/news/2942",
+      "date": "2022-06-24"
+    },
+    "x13": {
+      "title": "TSMC, Bosch, Infineon, and NXP Establish Joint Venture to Bring Advanced Semiconductor Manufacturing to Europe",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/english/news/3049",
+      "date": "2023-08-08"
+    },
+    "x14": {
+      "title": "US to End TSMC Nanjing Waiver by End-2025: Decoding the Impact on the Foundry and Supply Chain",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/news/?p=44848",
+      "date": "2025-09-03"
+    },
+    "x15": {
+      "title": "台積公司 114 年度永續報告書",
+      "publisher": "台積電",
+      "url": "https://esg.tsmc.com.tw/file/public/2025-TSMC-Sustainability-Report-c.pdf",
+      "date": null
+    },
+    "x16": {
+      "title": "EUV lithography systems",
+      "publisher": "艾司摩爾",
+      "url": "https://www.asml.com/en/products/euv-lithography-systems",
+      "date": null
+    },
+    "x17": {
+      "title": "Light and lasers",
+      "publisher": "艾司摩爾",
+      "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers",
+      "date": null
+    },
+    "x18": {
+      "title": "Lenses and mirrors",
+      "publisher": "艾司摩爾",
+      "url": "https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors",
+      "date": null
+    },
+    "x19": {
+      "title": "台積公司領先業界以 EUV 微影技術之 7 奈米強效版製程協助客戶產品大量進入市場",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/chinese/news/2010",
+      "date": "2019-10-07"
+    },
+    "x20": {
+      "title": "台積電提升 ASML EUV 效率，六年晶圓產量增加 30 倍",
+      "publisher": "科技新報",
+      "url": "https://technews.tw/2025/09/19/how-tsmc-managed-to-increase-efficiency-of-asmls-euv-tools/",
+      "date": "2025-09-19"
+    },
+    "x21": {
+      "title": "The Nanosheet Transistor Is the Next (and Maybe Last) Step in Moore’s Law",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/the-nanosheet-transistor-is-the-next-and-maybe-last-step-in-moores-law",
+      "date": "2019-07-30"
+    },
+    "x22": {
+      "title": "邏輯製程技術",
+      "publisher": "台積電",
+      "url": "https://www.tsmc.com/chinese/dedicatedFoundry/technology/logic",
+      "date": null
+    },
+    "x23": {
+      "title": "靈活智慧的生產作業",
+      "publisher": "台積電",
+      "url": "https://www.tsmc.com/chinese/dedicatedFoundry/manufacturing/intelligent_operations",
+      "date": null
+    },
+    "x24": {
+      "title": "TSMC 2025 Annual Report, Chapter 5: Operational Highlights",
+      "publisher": "台積電",
+      "url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch5.pdf",
+      "date": null
+    },
+    "x26": {
+      "title": "直擊台積電！自動搬晶圓、AI 偵測清潔，護國神山還有哪些創新亮點？",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/72627/tsmc-equipment",
+      "date": "2022-11-15"
+    },
+    "x27": {
+      "title": "企業搶救人口大作戰／台積電好會生！一年生出 2,331 個新生兒",
+      "publisher": "經濟日報",
+      "url": "https://money.udn.com/money/story/5612/9754010",
+      "date": "2026-09-15"
+    },
+    "x28": {
+      "title": "加碼員工福利！台積電元旦起增加七天有薪幼兒照顧假",
+      "publisher": "科技新報",
+      "url": "https://finance.technews.tw/2024/12/26/tsmc-baby-3-0-childcare-policy/",
+      "date": "2024-12-26"
+    },
+    "x29": {
+      "title": "Work @ TSMC（整體獎酬）",
+      "publisher": "台積電",
+      "url": "https://www.tsmc.com/static/chinese/careers/totalRewards/workAtTSMC.html",
+      "date": null
+    },
+    "x30": {
+      "title": "Wellness（整體獎酬）",
+      "publisher": "台積電",
+      "url": "https://www.tsmc.com/static/chinese/careers/totalRewards/wellness.html",
+      "date": null
+    },
+    "x31": {
+      "title": "Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+      "date": "2026-12-10"
+    },
+    "x32": {
+      "title": "Samsung Reportedly Completes Tesla AI5 Tape-out, Paving the Way for 2nm Ramp at Taylor Fab",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/07/13/news-samsung-reportedly-completes-tesla-ai5-tape-out-paving-the-way-for-2nm-ramp-at-taylor-fab/",
+      "date": "2026-07-13"
+    },
+    "x33": {
+      "title": "Intel Reports Third-Quarter 2026 Financial Results",
+      "publisher": "英特爾／Morningstar",
+      "url": "https://www.morningstar.com/news/business-wire/20261029327355/intel-reports-third-quarter-2026-financial-results",
+      "date": "2026-10-29"
+    },
+    "x34": {
+      "title": "TSMC 2025 Annual Report, Chapter 4: Capital and Shares",
+      "publisher": "台積電",
+      "url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch4.pdf",
+      "date": null
+    },
+    "x35": {
+      "title": "4Q25 Quarterly Management Report",
+      "publisher": "台積電",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-01/00fe50f72b38d74e6b9b066398f020f337cd4e9d/4Q25%20Management%20Report.pdf",
+      "date": "2026-01-15"
+    },
+    "x36": {
+      "title": "4Q24 Quarterly Management Report",
+      "publisher": "台積電",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2025-01/2d8b2bb6fc3b5887d24ae0635f639c1cdca834f3/4Q24ManagementReport.pdf",
+      "date": "2025-01-16"
+    },
+    "x37": {
+      "title": "4Q22 Quarterly Management Report",
+      "publisher": "台積電",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2023-01/91107cbb4214c395a1a26e73edb31f5c1813c599/4Q22ManagementReport.pdf",
+      "date": "2023-01-12"
+    },
+    "x38": {
+      "title": "TSMC 2024 Annual Report（庫藏股）",
+      "publisher": "台積電",
+      "url": "https://investor.tsmc.com/sites/ir/annual-report/2024/2024-Annual%20Report-E.pdf",
+      "date": null
+    },
+    "x39": {
+      "title": "TSMC 2022 Annual Report（庫藏股）",
+      "publisher": "台積電",
+      "url": "https://investor.tsmc.com/sites/ir/annual-report/2022/2022%20Annual%20Report-E.pdf",
+      "date": null
+    },
+    "x40": {
+      "title": "TSMC Board of Directors Meeting Resolutions（2024-02-06）",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/english/news/3104",
+      "date": "2024-02-06"
+    },
+    "x41": {
+      "title": "TSMC Board of Directors Meeting Resolutions（2023-08-08）",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/english/news/3047",
+      "date": "2023-08-08"
+    },
+    "x42": {
+      "title": "TSMC and ASML Reach Agreement to Develop Next Generation Lithography Technologies",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/english/news/1734",
+      "date": "2012-08-05"
+    },
+    "x43": {
+      "title": "TSMC, Like Intel, Invests in ASML for Smaller, Energy-Efficient Chips",
+      "publisher": "eWeek",
+      "url": "https://www.eweek.com/networking/tsmc-like-intel-invests-in-asml-for-smaller-energy-efficient-chips/",
+      "date": "2012-08-06"
+    },
+    "x44": {
+      "title": "TSMC Agrees to Buy WaferTech Shares from Altera, ADI and ISSI",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/english/news/2290",
+      "date": "2000-12-14"
+    },
+    "x45": {
+      "title": "TSMC acquires 0.03% stake in Anthropic for US$500 million",
+      "publisher": "Focus Taiwan",
+      "url": "https://focustaiwan.tw/business/202611190023",
+      "date": "2026-11-19"
+    },
+    "x46": {
+      "title": "Intel Sells Minority Stake in IMS Nano to TSMC",
+      "publisher": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/news/intel-sells-minority-stake-in-ims-nano-to-tsmc",
+      "date": "2023-09-12"
+    },
+    "x47": {
+      "title": "TSMC Completes the TASMC and WSMC Mergers",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/english/news/2247",
+      "date": "2000-07-07"
+    },
+    "x48": {
+      "title": "產創三讀強化對外審查 經部：台積電先進技術必留台灣",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202504270181.aspx",
+      "date": "2025-04-27"
+    },
+    "x49": {
+      "title": "英特爾是美國親兒子，張忠謀：台積電競爭者不會少，要把做好的都用出來",
+      "publisher": "商業周刊／數位時代",
+      "url": "https://www.businessweekly.com.tw/business/blog/3013549",
+      "date": "2023-10-16"
+    },
+    "x50": {
+      "title": "TSMC 2025 Annual Report, Chapter 6: Financial Highlights and Analysis",
+      "publisher": "台積電",
+      "url": "https://investor.tsmc.com/static/annualReports/2025/english/pdf/2025_tsmc_ar_e_ch6.pdf",
+      "date": null
+    },
+    "x51": {
+      "title": "台積電 LOGO 為何用有黑點的缺陷晶片？",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/83921/tsmc-logo",
+      "date": "2025-07-18"
+    },
+    "x52": {
+      "title": "張忠謀自傳揭密 曾徵詢黃仁勳是否接台積電執行長",
+      "publisher": "中央社",
+      "url": "https://cna.com.tw/news/afe/202411060242.aspx",
+      "date": "2024-11-06"
+    },
+    "x53": {
+      "title": "自曝張忠謀曾找他當執行長 黃仁勳揭台積電「1 重要無形技術」",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/6811/9400149",
+      "date": "2026-03-24"
+    },
+    "x54": {
+      "title": "研發靠腦力而非爆肝，秦永沛揭密台積電「夜鷹計畫」僅半年就喊停內幕",
+      "publisher": "科技新報",
+      "url": "https://technews.tw/2026/10/30/tsmc-co-coo-y-p-chyn-says-longer-hours-do-not-improve-rd/",
+      "date": "2026-10-30"
+    },
+    "x55": {
+      "title": "衝刺 10 奈米先進製程，台積電啟動「夜鷹計畫」",
+      "publisher": "科技新報",
+      "url": "https://technews.tw/2014/06/25/tsmc-10nm-night-hawk-plan/",
+      "date": "2014-06-25"
+    },
+    "x57": {
+      "title": "台積電啟動 EUV 動態節能計畫，EUV 最大功耗降低 44%",
+      "publisher": "科技新報",
+      "url": "https://technews.tw/2025/10/02/tsmc-launches-euv-dynamic-energy-saving-plan-reducing-euv-maximum-power-consumption-by-44/",
+      "date": "2025-10-02"
+    },
+    "x58": {
+      "title": "2013 年報：卓越製造",
+      "publisher": "台積電",
+      "url": "https://investor.tsmc.com/static/annualReports/2013/chinese/c_5_3.html",
+      "date": null
+    },
+    "x59": {
+      "title": "Articles of Incorporation",
+      "publisher": "台積電",
+      "url": "https://investor.tsmc.com/static/majorInternalPolicies/Article_of_Incorporation_e.pdf",
+      "date": null
+    },
+    "x56": {
+      "title": "兩倍速晶圓廠擴建，台灣 2026 年新建四座晶圓廠及兩座先進封裝廠",
+      "publisher": "科技新報",
+      "url": "https://finance.technews.tw/2026/05/14/taiwan-will-build-four-new-wafer-fabs-and-two-advanced-packaging-plants-by-2026/",
+      "date": "2026-05-14"
+    }
+  }
+}

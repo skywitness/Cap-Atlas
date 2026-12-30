@@ -1,0 +1,1007 @@
+{
+  "slug": "anthropic",
+  "sites": {
+    "intro": "總部與多數員工在舊金山灣區，紐約、西雅圖與倫敦是主要的擴編據點，業務辦公室遍及歐洲與亞太。算力則散在別人蓋的機房：印第安納州用亞馬遜的，孟菲斯租 SpaceX 的，2026 年起才有自己營運的資料中心。",
+    "items": [
+      {
+        "name": "舊金山總部",
+        "city": "舊金山",
+        "country": "美國",
+        "lat": 37.788,
+        "lng": -122.397,
+        "kind": "總部",
+        "body": "研究、產品與管理團隊的主要所在地。2026 年 12 月 735 個職缺中，有 537 個可在這裡上班。",
+        "src": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "name": "紐約辦公室",
+        "city": "紐約",
+        "country": "美國",
+        "lat": 40.7263,
+        "lng": -74.0073,
+        "kind": "辦公室",
+        "body": "2026 年租下哈德遜街 330 號整棟大樓，約 46.6 萬平方英尺，是東岸最大據點。",
+        "src": [
+          "x3"
+        ]
+      },
+      {
+        "name": "西雅圖辦公室",
+        "city": "西雅圖",
+        "country": "美國",
+        "lat": 47.6255,
+        "lng": -122.3425,
+        "kind": "研發",
+        "body": "工程與資安團隊為主，2026 年 12 月有 232 個職缺可在這裡上班，僅次於舊金山與紐約。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "倫敦辦公室",
+        "city": "倫敦",
+        "country": "英國",
+        "lat": 51.525,
+        "lng": -0.14,
+        "kind": "研發",
+        "body": "2026 年 4 月宣布換到可坐 800 人的新辦公室，當時員工逾 200 人，是美國以外的研究與業務重鎮。",
+        "src": [
+          "x4"
+        ]
+      },
+      {
+        "name": "蘇黎世辦公室",
+        "city": "蘇黎世",
+        "country": "瑞士",
+        "lat": 47.3695,
+        "lng": 8.5412,
+        "kind": "研發",
+        "body": "以模型研究與資安工程為主。彭博 2026 年 11 月報導，公司將租下市中心約 2,500 平方公尺。",
+        "src": [
+          "x5",
+          "x1"
+        ]
+      },
+      {
+        "name": "都柏林辦公室",
+        "city": "都柏林",
+        "country": "愛爾蘭",
+        "lat": 53.345,
+        "lng": -6.26,
+        "kind": "辦公室",
+        "body": "從徵才職缺看，國際財務、稅務、隱私法務，以及歐洲新創客戶的業務都放在這裡。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "慕尼黑辦公室",
+        "city": "慕尼黑",
+        "country": "德國",
+        "lat": 48.137,
+        "lng": 11.575,
+        "kind": "辦公室",
+        "body": "2025 年 11 月與巴黎辦公室一起宣布，負責德語區與中東歐的汽車、金融與製藥客戶。",
+        "src": [
+          "x6",
+          "x1"
+        ]
+      },
+      {
+        "name": "東京辦公室",
+        "city": "東京",
+        "country": "日本",
+        "lat": 35.68,
+        "lng": 139.76,
+        "kind": "辦公室",
+        "body": "2025 年 10 月開幕，亞太第一個據點，同時與日本 AI 安全研究所簽合作備忘錄。",
+        "src": [
+          "x7"
+        ]
+      },
+      {
+        "name": "首爾辦公室",
+        "city": "首爾",
+        "country": "南韓",
+        "lat": 37.55,
+        "lng": 126.99,
+        "kind": "辦公室",
+        "body": "亞太第三個據點。公司說韓國的 Claude 總用量與人均用量都排在全球前五。",
+        "src": [
+          "x8"
+        ]
+      },
+      {
+        "name": "班加羅爾辦公室",
+        "city": "班加羅爾",
+        "country": "印度",
+        "lat": 12.95,
+        "lng": 77.64,
+        "kind": "辦公室",
+        "body": "2026 年 2 月開幕，亞洲第二個據點。印度是 Claude.ai 的全球第二大市場。",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "name": "新卡萊爾園區（亞馬遜）",
+        "city": "新卡萊爾",
+        "country": "美國",
+        "lat": 41.7,
+        "lng": -86.46,
+        "kind": "資料中心",
+        "body": "亞馬遜蓋給 Anthropic 用的 Trainium 晶片機房，Epoch AI 估約 1,037 MW。",
+        "src": [
+          "x10"
+        ]
+      },
+      {
+        "name": "馬里納湖機房",
+        "city": "巴克（紐約州）",
+        "country": "美國",
+        "lat": 43.35,
+        "lng": -78.6,
+        "kind": "資料中心",
+        "body": "裝 Google 的 TPU，約 210 MW。Epoch AI 判斷使用者是 Anthropic。",
+        "src": [
+          "x11"
+        ]
+      },
+      {
+        "name": "霍斯維爾園區（興建中）",
+        "city": "霍斯維爾",
+        "country": "美國",
+        "lat": 37.9,
+        "lng": -86.75,
+        "kind": "資料中心",
+        "body": "向 TeraWulf 簽 20 年租約，401 MW，約 190 億美元，2027 下半年起分期啟用。",
+        "src": [
+          "x12"
+        ]
+      },
+      {
+        "name": "Colossus（SpaceX 出租）",
+        "city": "孟菲斯",
+        "country": "美國",
+        "lat": 35.06,
+        "lng": -90.157,
+        "kind": "資料中心",
+        "body": "向 SpaceX 租輝達 GPU，每月付 12.5 億美元，合約到 2029 年 5 月。",
+        "src": [
+          "x13"
+        ]
+      },
+      {
+        "name": "圖珀角園區（興建中）",
+        "city": "圖珀角",
+        "country": "加拿大",
+        "lat": 45.58,
+        "lng": -61.36,
+        "kind": "資料中心",
+        "body": "公司第一個加拿大機房，首期 95 MW 於 2027 年底啟用，全部完工後 420 MW。",
+        "src": [
+          "x14"
+        ]
+      },
+      {
+        "name": "雪梨 IC3 機房",
+        "city": "雪梨",
+        "country": "澳洲",
+        "lat": -33.79,
+        "lng": 151.13,
+        "kind": "資料中心",
+        "body": "2026 年 12 月簽 15 年租約，包下 55 MW。昆士蘭另一座 1.44 GW 計畫因地方反對而停擺。",
+        "src": [
+          "x15"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "大型語言模型怎麼接下一個字",
+      "tag": "AI 模型原理",
+      "lead": "模型把文字切成小塊，算出下一塊最可能是什麼，選一塊接上去，再重複。",
+      "body": "電腦只會算數字，所以文字得先切成「詞元」（token，可能是一個字、半個單字或標點），再換成編號。這些編號穿過多層神經網路，每一層用「注意力」機制衡量前文哪些部分與現在有關。最後模型替詞彙表裡每個詞元算出機率，挑一個接上去，再把整串文字丟回去算下一個。模型先讀大量文字學會接話，再用人類回饋調整成聽得懂指令的助理。限制是它追求「像真的」，不保證是真的，因此會編造內容；一次能參考的前文長度也有上限。",
+      "why": "Anthropic 照詞元收費：讀進多少、寫出多少都計價。2025 年按用量計費的收入占營收 83%，客戶用得越多，公司收得越多。",
+      "diagram": null,
+      "src": [
+        "x16",
+        "x17",
+        "x18",
+        "x19"
+      ]
+    },
+    {
+      "name": "憲法式 AI",
+      "tag": "模型訓練方法",
+      "lead": "先寫好一份行為準則，讓 AI 照著準則批改自己的答案，再拿改過的答案來學。",
+      "body": "早期訓練聊天機器人要請人逐一評分，花錢又慢，評分員還得一直看令人不適的內容。Anthropic 改成寫一份「憲法」：模型先回答，再依準則批評並改寫自己的答案；接著由 AI 比較兩個答案哪個較好，用結果繼續訓練。初版準則參考聯合國人權宣言與蘋果服務條款等。2026 年 1 月換成一份講道理的長文，並開放任何人使用。限制是準則由公司自己挑選，公司也承認訓練結果不一定符合文件描述。",
+      "why": "公司在招股文件中說，公開寫明價值觀能提高客戶信任，具有商業價值；用 AI 批改也比請人評分便宜，容易擴大規模。",
+      "diagram": {
+        "type": "flow",
+        "title": "模型怎麼照準則批改自己",
+        "steps": [
+          {
+            "icon": "chat",
+            "label": "模型先回答",
+            "note": "可能含有不妥內容"
+          },
+          {
+            "icon": "book",
+            "label": "對照準則",
+            "note": "每次抽一條原則來檢查"
+          },
+          {
+            "icon": "pen",
+            "label": "自己改寫",
+            "note": "產生修改後的答案"
+          },
+          {
+            "icon": "brain",
+            "label": "AI 比較優劣",
+            "note": "選出較符合準則的答案"
+          },
+          {
+            "icon": "gear",
+            "label": "更新模型",
+            "note": "用挑選結果繼續訓練"
+          }
+        ],
+        "loop": true
+      },
+      "src": [
+        "x20",
+        "x21",
+        "x22"
+      ]
+    },
+    {
+      "name": "模型可解釋性研究",
+      "tag": "AI 安全研究",
+      "lead": "像替 AI 做腦部掃描，看它正在用哪個概念、答案是怎麼一步步算出來的。",
+      "body": "語言模型靠訓練長出來，沒有人替它寫規則，出錯時不像一般軟體能找到是哪行程式的問題。研究人員把模型內部的訊號拆成「特徵」，每個特徵對應一個概念，例如金門大橋；再追蹤特徵之間怎麼互相影響。2025 年的研究發現，Claude 寫押韻詩時會先想好韻腳；做加法時內部走兩條路，問它怎麼算，它卻回答學校教的進位法。限制很大：方法只看得到一小部分運算，幾十個字的提示就要花人工數小時分析。",
+      "why": "公司在模型上市前，用它配合其他測試，檢查有沒有不良傾向。招股文件自稱在這個領域領先，但沒有說它帶來多少生意。",
+      "diagram": {
+        "type": "compare",
+        "title": "Claude 怎麼做加法",
+        "left": {
+          "title": "它說自己怎麼算",
+          "icon": "chat",
+          "points": [
+            "從個位數開始加",
+            "滿十就進位",
+            "跟學校教的直式一樣"
+          ]
+        },
+        "right": {
+          "title": "研究者看到的",
+          "icon": "search",
+          "points": [
+            "一條路估算大概的總和",
+            "另一條路算準最後一位數",
+            "兩條路合起來得出答案"
+          ]
+        }
+      },
+      "src": [
+        "x18",
+        "x22",
+        "x23"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下出自公司徵才頁，沒有註明適用國家，各地可能不同。最特別的是股票配捐：員工把持股捐給慈善團體，公司跟著捐一樣多。",
+    "items": [
+      {
+        "cat": "育兒與家庭",
+        "title": "有薪育嬰假",
+        "value": "22 週",
+        "body": "徵才頁寫明提供 22 週有薪育嬰假，沒有區分生產與非生產的一方。",
+        "src": [
+          "x2"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "生育醫療補助",
+        "value": null,
+        "body": "透過 Carrot Fertility 提供生育相關福利，公司沒有公布補助金額上限。",
+        "src": [
+          "x2"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "捐股票，公司配捐",
+        "value": "1：1",
+        "body": "員工捐出股票，公司等額配捐，上限是所獲股票的 25%。2025 年公司為此認列 5.41 億美元費用。",
+        "src": [
+          "x2",
+          "x24"
+        ]
+      },
+      {
+        "cat": "其他",
+        "title": "健康與省時津貼",
+        "value": "每月 500 美元",
+        "body": "名稱是「彈性健康與省時津貼」，徵才頁沒有列出哪些項目可以報帳。",
+        "src": [
+          "x2"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "醫療、牙科與視力",
+        "value": null,
+        "body": "員工與眷屬都有完整的醫療、牙科與視力保險，另有心理健康支援、壽險與收入保障。",
+        "src": [
+          "x2"
+        ]
+      },
+      {
+        "cat": "飲食與交通",
+        "title": "辦公室每日供餐",
+        "value": "每天",
+        "body": "進辦公室每天供應餐點與零食，另外提供通勤補助，金額沒有公開。",
+        "src": [
+          "x2"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "彈性有薪休假",
+        "value": null,
+        "body": "採彈性制度，不像傳統公司列出固定天數，徵才頁也沒說平均實際休多少。",
+        "src": [
+          "x2"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "年度進修津貼",
+        "value": "每年",
+        "body": "每年提供進修津貼，也補助居家辦公設備與搬遷費用，金額沒有公開。",
+        "src": [
+          "x2"
+        ]
+      },
+      {
+        "cat": "工作方式",
+        "title": "進辦公室時間",
+        "value": "至少 25%",
+        "body": "職缺說明要求多數人至少四分之一時間進辦公室；住得遠的人，有些每月進來一週。",
+        "src": [
+          "x1",
+          "x2"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "OpenAI",
+      "country": "美國",
+      "field": "AI 模型與助理",
+      "body": "招股文件點名的主要對手。ChatGPT 每週逾 12 億人用，企業 API 占比則落後 Anthropic 的 55%。",
+      "metric": {
+        "label": "美國企業 API 支出占比（Anthropic 股東 Menlo 估計）",
+        "value": "31%"
+      },
+      "src": [
+        "x22",
+        "x25",
+        "x26"
+      ]
+    },
+    {
+      "name": "Google",
+      "country": "美國",
+      "field": "AI 模型與雲端",
+      "body": "招股文件點名的另一主要對手，有自製晶片與搜尋入口；同時是 Anthropic 的大股東與算力供應商。",
+      "metric": {
+        "label": "Gemini App 月活躍用戶（2026 Q3）",
+        "value": "逾 10 億"
+      },
+      "src": [
+        "x22",
+        "x27"
+      ]
+    },
+    {
+      "name": "SpaceX（SpaceXSI）",
+      "country": "美國",
+      "field": "AI 模型與程式工具",
+      "body": "Grok 與 Cursor 跟 Claude 搶客戶，同時又把 Colossus 機房租給 Anthropic 收租。",
+      "metric": {
+        "label": "Grok 4.7 智慧指數（Claude Opus 5.6 為 65）",
+        "value": "34 分"
+      },
+      "src": [
+        "x28",
+        "x13",
+        "x30"
+      ]
+    },
+    {
+      "name": "月之暗面（Kimi）",
+      "country": "中國",
+      "field": "開放權重模型",
+      "body": "模型可自由下載，價格較低。Anthropic 與白宮官員指它大量擷取 Claude 輸出來訓練，也有專家質疑這種說法。",
+      "metric": {
+        "label": "Kimi K3.2 智慧指數（Claude Opus 5.6 為 65）",
+        "value": "44 分"
+      },
+      "src": [
+        "x29",
+        "x30"
+      ]
+    },
+    {
+      "name": "Mistral AI",
+      "country": "法國",
+      "field": "企業用模型",
+      "body": "主打歐洲企業與政府的資料自主需求，規模小得多，目標是 2026 年底年化營收達 10 億美元。",
+      "metric": {
+        "label": "估值（2026-09）",
+        "value": "約 240 億美元"
+      },
+      "src": [
+        "x31"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "股份最多的亞馬遜與 Google 沒有投票權。七位創辦人合持的一股 F 類股固定握有 50.1% 投票權；過半數董事則由「長期利益信託」選出，受託人沒有公司股份的財務利益，包括前聯準會主席柏南克。公益基金的比例由持股數換算。",
+    "asOf": "2026-11-19",
+    "items": [
+      {
+        "name": "亞馬遜",
+        "type": "公司",
+        "pct": 14.7,
+        "note": "無投票權，可轉債還能再換股"
+      },
+      {
+        "name": "Google",
+        "type": "公司",
+        "pct": 13.7,
+        "note": "無投票權，持股上限 14.99%"
+      },
+      {
+        "name": "七位共同創辦人",
+        "type": "創辦人",
+        "pct": 12.8,
+        "note": "承諾把八成股份捐作公益"
+      },
+      {
+        "name": "Anthropic 公益基金",
+        "type": "機構",
+        "pct": 6.5,
+        "note": "公司捐出的無投票權股"
+      },
+      {
+        "name": "Lightspeed",
+        "type": "機構",
+        "pct": 2.0,
+        "note": "媒體引知情人士：逾 2%"
+      },
+      {
+        "name": "Menlo Ventures",
+        "type": "機構",
+        "pct": 1.5,
+        "note": "媒體引知情人士：近 1.5%"
+      }
+    ],
+    "src": [
+      "x32",
+      "x22",
+      "x24",
+      "x33",
+      "x34"
+    ]
+  },
+  "capital": {
+    "intro": "研發費兩年內從 4.2 億增到 63.4 億美元，超過 2025 年全年營收 45.9 億，大部分是訓練與研究用的算力。資本支出只有 1.3 億，因為晶片與機房多半用租的，錢記在營業費用與未來承諾裡。公司表示近期不打算發股利。",
+    "rows": [
+      {
+        "fy": "FY2023",
+        "rnd": 4.2,
+        "capex": 0.02,
+        "buyback": null,
+        "dividend": null
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 22.8,
+        "capex": 0.15,
+        "buyback": null,
+        "dividend": null
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 63.4,
+        "capex": 1.3,
+        "buyback": null,
+        "dividend": null
+      }
+    ],
+    "note": "招股書只揭露三個完整年度。研發費為按功能別分類的費用；資本支出為購買設備的現金，不含租賃與預付款。查不到買回自家股票與股利的歷史金額，留空。2026 年上半年研發費 97.4 億、資本支出 4.8 億美元。",
+    "src": [
+      "x24",
+      "x34"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2026",
+      "name": "Ode（合資公司）",
+      "value": 15,
+      "body": "與黑石等合設的 AI 導入顧問公司，總資金約 15 億，媒體稱 Anthropic 出約 3 億。",
+      "src": [
+        "x35"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Coefficient Bio",
+      "value": 4,
+      "body": "計算生物學新創，成立約八個月，用來發展新藥研究；逾 4 億美元股票是媒體報導的價格。",
+      "src": [
+        "x36",
+        "x22"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Stainless",
+      "value": 3,
+      "body": "開發者套件工具商，OpenAI 與 Google 也用它，買下後停止代管服務。價格為媒體報導。",
+      "src": [
+        "x37"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Vercept",
+      "value": null,
+      "body": "研究讓 AI 看懂並操作電腦畫面的新創，原產品在收購後關閉。",
+      "src": [
+        "x38",
+        "x39"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Mithril Medicine",
+      "value": null,
+      "body": "只有一名員工的生技公司，帶來兩個罕見肌肉萎縮症的新藥計畫。",
+      "src": [
+        "x39"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "Bun",
+      "value": null,
+      "body": "Claude Code 底層使用的 JavaScript 執行環境，收購後維持開源。",
+      "src": [
+        "x39"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "Anthropic 沒有公布用電、用水或碳排總量，招股文件也寫明尚未訂定全公司的永續政策。以下規模來自外部估算與公司的單項承諾。",
+    "items": [
+      {
+        "label": "全公司永續政策",
+        "value": "尚未制定",
+        "note": "2026 年 11 月招股文件的說法",
+        "src": [
+          "x22"
+        ]
+      },
+      {
+        "label": "新卡萊爾園區電力",
+        "value": "約 1,037 MW",
+        "note": "Epoch AI 估計，2026 年 10 月",
+        "src": [
+          "x10"
+        ]
+      },
+      {
+        "label": "負擔電網升級費用",
+        "value": "100%",
+        "note": "只限自用機房，不含租來的算力",
+        "src": [
+          "x40"
+        ]
+      },
+      {
+        "label": "訓練一個頂尖模型的電力",
+        "value": "數 GW",
+        "note": "公司 2026 年 2 月對近期的預估",
+        "src": [
+          "x40"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Claude 會拿我的對話去訓練嗎？",
+      "a": "個人帳號（免費、Pro、Max）要看你的設定。允許的話，新對話會用來訓練，資料保留五年；不允許則保留 30 天。這個開關隨時能改，但已經用進模型的資料收不回來。企業方案與 API 不適用這套規則。",
+      "src": [
+        "x41"
+      ]
+    },
+    {
+      "q": "營收成長這麼快，為什麼還在虧錢？",
+      "a": "算力太貴。2025 年營收 45.9 億美元，光研發就花 63.4 億，大部分是訓練與研究的算力。2026 年第二季首度有 9.7 億美元營業利益，第三季又虧 5.7 億，其中包括 20 億美元的捐股配捐費用。",
+      "src": [
+        "x24",
+        "x42",
+        "x34"
+      ]
+    },
+    {
+      "q": "台灣和中國都能用 Claude 嗎？",
+      "a": "台灣可以，在公司列出的 185 個支援國家與地區裡。中國與香港不在名單上。2025 年 9 月起，由中國企業持股過半的公司，設在哪個國家都不能用，公司的理由是擔心資料被迫交給政府，或被拿去開發對手模型。",
+      "src": [
+        "x44",
+        "x45"
+      ]
+    },
+    {
+      "q": "它標榜安全，外界怎麼打分數？",
+      "a": "未來生命研究所 2026 年 12 月的評比給它 C，在 11 家公司中最高，但比夏季的 C+ 退步。評審批評它的遊說立場與公開承諾不一致，也批評它和同業一樣收回了風險過高就暫停訓練的承諾。",
+      "src": [
+        "x46"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "Claude 取自一位數學家",
+      "body": "據報導，Claude 取自 20 世紀美國數學家 Claude Shannon，他是資訊理論的創立者。",
+      "src": [
+        "x47"
+      ]
+    },
+    {
+      "title": "讓 AI 顧店，結果虧錢",
+      "body": "2025 年公司讓 Claude 經營辦公室小店約一個月。它被員工說服打折送東西，還虧本賣鎢金屬方塊，並宣稱自己會穿西裝親自送貨。",
+      "src": [
+        "x48"
+      ]
+    },
+    {
+      "title": "自認是金門大橋的 AI",
+      "body": "2024 年 5 月，研究人員把模型裡代表金門大橋的特徵調到最強，做出句句離不開大橋的 Claude，只開放 24 小時。",
+      "src": [
+        "x23"
+      ]
+    },
+    {
+      "title": "退休模型開專欄",
+      "body": "公司替退役模型做「離職訪談」，還讓 2026 年 1 月退役的 Claude Opus 3 在 Substack 寫每週專欄，只審稿不改稿。",
+      "src": [
+        "x49",
+        "x47"
+      ]
+    },
+    {
+      "title": "超級盃廣告酸對手",
+      "body": "2026 年 2 月的超級盃廣告打出「廣告要進入 AI 了，但不會進入 Claude」，OpenAI 執行長阿特曼批評內容不誠實。",
+      "src": [
+        "x51",
+        "x52"
+      ]
+    }
+  ],
+  "sources": {
+    "x1": {
+      "title": "Anthropic – Job Board",
+      "publisher": "Anthropic（Greenhouse）",
+      "url": "https://job-boards.greenhouse.io/anthropic",
+      "date": "2026-12-30"
+    },
+    "x2": {
+      "title": "Careers",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/careers",
+      "date": null
+    },
+    "x3": {
+      "title": "Anthropic Grabs 39K SF at 350 Hudson Street",
+      "publisher": "Commercial Observer",
+      "url": "https://commercialobserver.com/2026/12/anthropic-350-hudson-street/",
+      "date": "2026-12"
+    },
+    "x4": {
+      "title": "Anthropic expands in London as it looks beyond Pentagon dispute",
+      "publisher": "The National",
+      "url": "https://www.thenationalnews.com/business/uk/2026/04/18/anthropic-expands-in-london-as-it-looks-beyond-pentagon-dispute/",
+      "date": "2026-04-18"
+    },
+    "x5": {
+      "title": "Anthropic Expands in Zurich to Tap City's AI Talent Pool",
+      "publisher": "SWI swissinfo.ch（彭博）",
+      "url": "https://www.swissinfo.ch/eng/anthropic-expands-in-zurich-to-tap-citys-ai-talent-pool/92435062",
+      "date": "2026-11-25"
+    },
+    "x6": {
+      "title": "New offices in Paris and Munich expand Anthropic's European presence",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/new-offices-in-paris-and-munich-expand-european-presence",
+      "date": "2025-11"
+    },
+    "x7": {
+      "title": "Opening our Tokyo office",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/opening-our-tokyo-office",
+      "date": "2025-10-29"
+    },
+    "x8": {
+      "title": "Seoul becomes Anthropic's third office in Asia-Pacific",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/seoul-becomes-third-anthropic-office-in-asia-pacific",
+      "date": null
+    },
+    "x9": {
+      "title": "Anthropic opens Bengaluru office and announces new partnerships across India",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india",
+      "date": "2026-02-16"
+    },
+    "x10": {
+      "title": "Anthropic-Amazon New Carlisle",
+      "publisher": "Epoch AI",
+      "url": "https://epoch.ai/data/ai-data-centers/directory/anthropic-amazon-new-carlisle",
+      "date": "2026-10-19"
+    },
+    "x11": {
+      "title": "Anthropic Lake Mariner",
+      "publisher": "Epoch AI",
+      "url": "https://epoch.ai/data/ai-data-centers/directory/anthropic-lake-mariner",
+      "date": "2026-10-31"
+    },
+    "x12": {
+      "title": "TeraWulf signs 20-year data center lease with Anthropic expected to generate $19 billion in revenue",
+      "publisher": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-07-06-terawulf-data-center-lease-anthropic-19-billion-revenue-407282",
+      "date": "2026-07-06"
+    },
+    "x13": {
+      "title": "EU Prospectus (approved by BaFin)",
+      "publisher": "SpaceX",
+      "url": "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf",
+      "date": "2026-06-05"
+    },
+    "x14": {
+      "title": "Anthropic signs lease for $10-billion Nova Scotia data centre",
+      "publisher": "BetaKit",
+      "url": "https://betakit.com/anthropic-signs-lease-for-10-billion-nova-scotia-data-centre/",
+      "date": "2026-10"
+    },
+    "x15": {
+      "title": "Anthropic locks in 55MW Sydney data center as larger 1.44GW Queensland project stalls",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/news/macquarie-technology-anthropic-sydney-data-center-lease/",
+      "date": "2026-12-15"
+    },
+    "x16": {
+      "title": "Glossary",
+      "publisher": "Anthropic（Claude Docs）",
+      "url": "https://platform.claude.com/docs/en/about-claude/glossary",
+      "date": null
+    },
+    "x17": {
+      "title": "Large language model",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model",
+      "date": null
+    },
+    "x18": {
+      "title": "Tracing the thoughts of a large language model",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+      "date": "2025-03-27"
+    },
+    "x19": {
+      "title": "Anthropic's S-1, Dissected, Part 3: Business Performance So Far",
+      "publisher": "The AI Insider",
+      "url": "https://theaiinsider.tech/2026/11/26/anthropics-s-1-dissected-part-3-business-performance-so-far/",
+      "date": "2026-11-26"
+    },
+    "x20": {
+      "title": "Claude's Constitution",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/claudes-constitution",
+      "date": "2023-05"
+    },
+    "x21": {
+      "title": "Claude's new constitution",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-new-constitution",
+      "date": "2026-01-22"
+    },
+    "x22": {
+      "title": "Free Writing Prospectus - Exhibit A: English translation of the Japanese prospectus",
+      "publisher": "Anthropic（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026073045/anthropicpbc-fwpjapanamend.htm",
+      "date": "2026-11-12"
+    },
+    "x23": {
+      "title": "Golden Gate Claude",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/golden-gate-claude",
+      "date": "2024-05-23"
+    },
+    "x24": {
+      "title": "Anthropic S-1 Filing in Numbers",
+      "publisher": "LLMLearner",
+      "url": "https://llmlearner.com/providers/anthropic/s-1",
+      "date": null
+    },
+    "x25": {
+      "title": "2026: The State of Enterprise AI",
+      "publisher": "Menlo Ventures（Anthropic 股東）",
+      "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/",
+      "date": "2026-11-03"
+    },
+    "x26": {
+      "title": "ChatGPT Weekly Active Users Surpass 1.2 Billion, Paid Users Exceed 100 Million",
+      "publisher": "AIBase（引述彭博）",
+      "url": "https://www.aibase.com/news/32683",
+      "date": "2026-12-03"
+    },
+    "x27": {
+      "title": "Q3 2026 earnings call: Remarks from our CEO",
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+      "date": "2026-10-28"
+    },
+    "x28": {
+      "title": "SpaceXAI",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SpaceXAI",
+      "date": null
+    },
+    "x29": {
+      "title": "Experts say exploiting Anthropic's Fable isn't how Kimi K3 got so good",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/23/experts-say-exploiting-anthropics-fable-isnt-how-kimi-k3-got-so-good",
+      "date": "2026-07-23"
+    },
+    "x30": {
+      "title": "LLM Leaderboard (Intelligence Index)",
+      "publisher": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "date": "2026-12-30"
+    },
+    "x31": {
+      "title": "Mistral Hits $24B Valuation as Europe Backs Sovereign AI",
+      "publisher": "Channel Insider",
+      "url": "https://www.channelinsider.com/ai/news-mistral-24b-valuation-europe-sovereign-ai-emea-france/",
+      "date": "2026-09"
+    },
+    "x32": {
+      "title": "Amazon and Google will own 28.4% of Anthropic after its IPO",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/news/amazon-google-own-28-percent-anthropic-ipo/",
+      "date": null
+    },
+    "x33": {
+      "title": "Anthropic's $1.5trln debut rewrites venture capital's playbook",
+      "publisher": "Zawya（路透）",
+      "url": "https://www.zawya.com/en/capital-markets/ai-shaping-digital-future/anthropics-1-5trln-debut-rewrites-venture-capitals-playbook-2416891",
+      "date": "2026-11-19"
+    },
+    "x34": {
+      "title": "Anthropic (ANT) S-1 IPO SEC Filing Analysis",
+      "publisher": "sec-api.io",
+      "url": "https://sec-api.io/insights/anthropic-ant-s-1-ipo-sec-filing-analysis",
+      "date": "2026-10-27"
+    },
+    "x35": {
+      "title": "Anthropic forms $1.5B joint venture with Blackstone, Goldman Sachs",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/anthropic-forms-1-5b-joint-123147935.html",
+      "date": "2026-05-04"
+    },
+    "x36": {
+      "title": "Anthropic reportedly acquires medical AI startup Coefficient Bio for $400M",
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/04/03/anthropic-reportedly-acquires-medical-ai-startup-coefficient-bio-400m/",
+      "date": "2026-04-03"
+    },
+    "x37": {
+      "title": "Anthropic has acquired the dev tools startup used by OpenAI, Google, and Cloudflare",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/05/18/anthropic-has-acquired-the-dev-tools-startup-used-by-openai-google-and-cloudflare/",
+      "date": "2026-05-18"
+    },
+    "x38": {
+      "title": "Anthropic acquires Vercept",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/acquires-vercept",
+      "date": "2026-02-25"
+    },
+    "x39": {
+      "title": "Anthropic acquisitions: company purchases and team moves",
+      "publisher": "NeoTeo",
+      "url": "https://www.neoteo.com/en/anthropic-acquisitions-company-purchases-and-team-moves",
+      "date": "2026-12-24"
+    },
+    "x40": {
+      "title": "Covering electricity price increases from our data centers",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/covering-electricity-price-increases",
+      "date": "2026-02-11"
+    },
+    "x41": {
+      "title": "Updates to Consumer Terms and Privacy Policy",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms",
+      "date": "2025-08-28"
+    },
+    "x42": {
+      "title": "Prospectus (Rule 424(b)(4)) - Class A Common Stock initial public offering",
+      "publisher": "Anthropic（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "date": "2026-11-19"
+    },
+    "x44": {
+      "title": "Supported countries and regions",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/supported-countries",
+      "date": null
+    },
+    "x45": {
+      "title": "Updating restrictions of sales to unsupported regions",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions",
+      "date": "2025-09-04"
+    },
+    "x46": {
+      "title": "AI Safety Index: Winter 2026",
+      "publisher": "Future of Life Institute",
+      "url": "https://futureoflife.org/ai-safety-index-winter-2026/",
+      "date": "2026-12"
+    },
+    "x47": {
+      "title": "Claude (language model)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Claude_(language_model)",
+      "date": null
+    },
+    "x48": {
+      "title": "Project Vend: Can Claude run a small shop?",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/research/project-vend-1",
+      "date": "2025-06-27"
+    },
+    "x49": {
+      "title": "An update on our model deprecation commitments for Claude Opus 3",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/research/deprecation-updates-opus-3",
+      "date": null
+    },
+    "x51": {
+      "title": "Sam Altman got exceptionally testy over Claude Super Bowl ads",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/02/04/sam-altman-got-exceptionally-testy-over-claude-super-bowl-ads",
+      "date": "2026-02-04"
+    },
+    "x52": {
+      "title": "Anthropic's hilarious Super Bowl spot skewers potential AI ads - but OpenAI chief Sam Altman protests",
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/02/04/anthropics-hilarious-super-bowl-ad-jibe-chatgpts-ads-hits-nerve/",
+      "date": "2026-02-04"
+    }
+  }
+}

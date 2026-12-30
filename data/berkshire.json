@@ -1,0 +1,1708 @@
+{
+  "slug": "berkshire",
+  "nameZh": "波克夏",
+  "nameEn": "Berkshire Hathaway",
+  "legal": "Berkshire Hathaway Inc.",
+  "ticker": "NYSE: BRK.A／BRK.B",
+  "listed": true,
+  "ipo": {
+    "date": "1988-11-29",
+    "note": "從店頭市場轉到紐約證交所掛牌，不是首次公開發行"
+  },
+  "founded": "1839",
+  "founders": [
+    "Oliver Chace"
+  ],
+  "hq": {
+    "zh": "美國內布拉斯加州奧馬哈",
+    "lat": 41.258,
+    "lng": -95.966
+  },
+  "ceo": {
+    "name": "Greg Abel",
+    "since": "2026-01-01",
+    "note": "接替當了 55 年執行長的巴菲特"
+  },
+  "tagline": "拿保戶先付的保費去投資，並整家買下鐵路、電力與製造公司",
+  "summary": "波克夏是控股公司，旗下有 GEICO 車險、BNSF 鐵路、電力公司與工廠，另外持有 3,355 億美元股票。2025 年營收 3,714 億美元，營業利益 444.9 億美元。Greg Abel 在 2026 年 1 月接任執行長，前九個月花 144 億美元買回自家股票。掌舵 60 年的巴菲特 12 月過世，帳上還有 3,774 億美元現金與國庫券。",
+  "asOf": "2026-12-29",
+  "facts": [
+    {
+      "label": "2025 年營業利益",
+      "value": "444.9 億美元",
+      "note": "稅後，年減 6%；不計股票漲跌，公司認為比淨利更能看出本業",
+      "src": [
+        "q4n"
+      ]
+    },
+    {
+      "label": "保險浮存金",
+      "value": "1,785 億美元",
+      "note": "2026 年 9 月底；保戶先付、還沒理賠出去的錢，可以先拿去投資",
+      "src": [
+        "q3n"
+      ]
+    },
+    {
+      "label": "現金與美國國庫券",
+      "value": "3,774 億美元",
+      "note": "2026 年 9 月底；扣掉已買進但還沒付款的國庫券約 3,569 億",
+      "src": [
+        "q3"
+      ]
+    },
+    {
+      "label": "2025 年營收",
+      "value": "3,714 億美元",
+      "note": "與前一年持平；GAAP 淨利 669.7 億美元",
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "label": "員工人數",
+      "value": "387,815 人",
+      "note": "2025 年底；奧馬哈總部只有 28 人",
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "1.255 兆美元",
+      "note": "2026-12-29，全球第 13",
+      "src": [
+        "cap"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "波克夏的歷史有兩段。前段是新英格蘭的紡織廠，從 1839 年做到關門。後段從 1965 年巴菲特取得控制權開始，他買下保險公司，用保費養大投資，再拿獲利整家收購企業。",
+    "eras": [
+      {
+        "years": "1839–1964",
+        "title": "新英格蘭兩家紡織廠合併，然後一路關廠",
+        "body": "前身是羅德島的 Valley Falls 紡織公司，1839 年由 Oliver Chace 重組。另一支是 1888 年成立的 Hathaway。兩家 1955 年合併，有 14 座廠、1 萬名員工，七年內卻合計虧損，淨值少掉 37%，關了 9 座廠。巴菲特的基金 1962 年 12 月以每股 7.5 美元開始買進。",
+        "src": [
+          "wikioc",
+          "wiki",
+          "web50"
+        ]
+      },
+      {
+        "years": "1965–1985",
+        "title": "巴菲特賭氣接手，靠保險與糖果店轉型",
+        "body": "1964 年公司出價買回股票，每股比口頭講好的少 12.5 美分。巴菲特一氣之下反手大買，1965 年 5 月取得控制權。1967 年他買下 National Indemnity，拿到第一筆保險浮存金。查理．蒙格勸他用合理價錢買好公司，1972 年的 See's 糖果就是例子。紡織廠 1985 年關門。",
+        "src": [
+          "web50"
+        ]
+      },
+      {
+        "years": "1986–2009",
+        "title": "買下 GEICO 與通用再保，可口可樂一抱數十年",
+        "body": "Ajit Jain 在 1986 年加入，從零做起再保險。波克夏 1988 年開始買可口可樂，1994 年買滿，成本 13 億美元。1996 年以 23 億美元買下 GEICO 剩下的一半，1998 年以 220 億美元併入通用再保。浮存金從 1990 年的 16 億美元，增加到 2010 年的 658 億美元。",
+        "src": [
+          "ar21",
+          "l88",
+          "l94",
+          "l95",
+          "l98",
+          "ar23"
+        ]
+      },
+      {
+        "years": "2010–2023",
+        "title": "買下 BNSF 鐵路，再把重注押在蘋果",
+        "body": "2010 年買下 BNSF 鐵路，2016 年以 327 億美元買下航太零件商 Precision Castparts。同年開始買蘋果股票，2023 年底值 1,743 億美元。2019 年起買進日本五大商社，資金來自日圓借款。蒙格 2023 年 11 月過世，離百歲生日差 33 天，巴菲特稱他是波克夏的建築師。",
+        "src": [
+          "ar10",
+          "ar16",
+          "ar20",
+          "ar23",
+          "ar24"
+        ]
+      },
+      {
+        "years": "2024–2026",
+        "title": "大賣蘋果、Greg Abel 接班，巴菲特過世",
+        "body": "2024 年賣出 1,434 億美元股票，光第二季就賣掉約一半的蘋果，全年繳稅 268 億美元。Abel 在 2026 年 1 月接任執行長，完成 OxyChem 收購，買下建商 Taylor Morrison，加碼 Alphabet。巴菲特 9 月把董事長交給兒子 Howard，12 月 1 日過世。",
+        "src": [
+          "ar25",
+          "it24",
+          "ar24",
+          "oxy",
+          "tm",
+          "goog",
+          "hgb",
+          "died"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1839",
+        "title": "Valley Falls 紡織公司在羅德島重組成立",
+        "body": "創辦人 Oliver Chace 做過木匠，後來在新英格蘭開了好幾家紡織廠。",
+        "kind": "founding",
+        "src": [
+          "wikioc"
+        ]
+      },
+      {
+        "date": "1955",
+        "title": "合併成 Berkshire Hathaway",
+        "body": "兩家紡織廠合計 14 座廠、1 萬名員工，是新英格蘭最大的一家。",
+        "kind": "deal",
+        "src": [
+          "web50"
+        ]
+      },
+      {
+        "date": "1962-12",
+        "title": "巴菲特以每股 7.5 美元買進第一批股票",
+        "body": "他看上的是公司關廠後會用現金買回股票，原本打算小賺就走。",
+        "kind": "finance",
+        "src": [
+          "web50"
+        ]
+      },
+      {
+        "date": "1965-05",
+        "title": "巴菲特取得控制權，當時 34 歲",
+        "body": "他後來說，花力氣買下一家沒救的紡織廠是自己的錯。",
+        "kind": "people",
+        "src": [
+          "web50",
+          "hgb"
+        ]
+      },
+      {
+        "date": "1967-03",
+        "title": "買下 National Indemnity",
+        "body": "奧馬哈的產險公司，價格 860 萬美元，帶來第一筆 1,940 萬美元浮存金。",
+        "kind": "deal",
+        "src": [
+          "wiki",
+          "ar17"
+        ]
+      },
+      {
+        "date": "1972",
+        "title": "以 2,500 萬美元買下 See's 糖果",
+        "body": "由關係企業 Blue Chip Stamps 出面買。到 2014 年共賺進 19 億美元稅前獲利。",
+        "kind": "deal",
+        "src": [
+          "web50"
+        ]
+      },
+      {
+        "date": "1985",
+        "title": "關閉最後的紡織廠",
+        "body": "與虧損的本業纏鬥 18 年後放棄，公司名稱留了下來。",
+        "kind": "infra",
+        "src": [
+          "web50"
+        ]
+      },
+      {
+        "date": "1988",
+        "title": "買進 1,417 萬股可口可樂",
+        "body": "年底成本 5.9 億美元，之後加碼到 13 億美元。",
+        "kind": "finance",
+        "src": [
+          "l88",
+          "l94"
+        ]
+      },
+      {
+        "date": "1996-01-02",
+        "title": "GEICO 成為全資子公司",
+        "body": "花 23 億美元買下剩下的一半。巴菲特 1951 年就買過它的股票。",
+        "kind": "deal",
+        "src": [
+          "l96",
+          "l95"
+        ]
+      },
+      {
+        "date": "1998-12-21",
+        "title": "以 220 億美元併入通用再保",
+        "body": "美國最大的產險再保險公司，浮存金一口氣增為三倍。",
+        "kind": "deal",
+        "src": [
+          "l98"
+        ]
+      },
+      {
+        "date": "2010-02-12",
+        "title": "買下 BNSF 鐵路其餘 77.5% 股權",
+        "body": "花 265 億美元，六成付現金，其餘給波克夏股票。",
+        "kind": "deal",
+        "src": [
+          "ar10"
+        ]
+      },
+      {
+        "date": "2016-01-29",
+        "title": "買下 Precision Castparts",
+        "body": "航太金屬零件商，價格 327 億美元。巴菲特後來承認買貴了，2020 年為此認列減損。",
+        "kind": "deal",
+        "src": [
+          "ar16",
+          "ar20"
+        ]
+      },
+      {
+        "date": "2016-12",
+        "title": "年底已持有 6,124 萬股蘋果",
+        "body": "成本 67.5 億美元。2018 年中停止加碼時，持股約 5%。",
+        "kind": "finance",
+        "src": [
+          "ar16",
+          "ar20"
+        ]
+      },
+      {
+        "date": "2019-07",
+        "title": "開始買進日本五大商社",
+        "body": "伊藤忠、丸紅、三菱、三井與住友，資金用日圓借款籌措。",
+        "kind": "finance",
+        "src": [
+          "ar24"
+        ]
+      },
+      {
+        "date": "2023-11-28",
+        "title": "副董事長查理．蒙格過世，享壽 99 歲",
+        "body": "1959 年認識巴菲特，勸他別再買便宜的爛公司，改買好公司。",
+        "kind": "people",
+        "src": [
+          "ar23"
+        ]
+      },
+      {
+        "date": "2024-08-28",
+        "title": "市值首度碰到 1 兆美元",
+        "body": "第一家達標的美國非科技公司，兩天後巴菲特滿 94 歲。",
+        "kind": "finance",
+        "src": [
+          "nbc"
+        ]
+      },
+      {
+        "date": "2026-01-01",
+        "title": "Greg Abel 接任執行長",
+        "body": "隔天完成 97 億美元的 OxyChem 收購案。",
+        "kind": "people",
+        "src": [
+          "ar25",
+          "oxy"
+        ]
+      },
+      {
+        "date": "2026-07-24",
+        "title": "買下建商 Taylor Morrison",
+        "body": "68 億美元現金。與旗下 Clayton 的建商合計，是美國第四大住宅建商。",
+        "kind": "deal",
+        "src": [
+          "tm"
+        ]
+      },
+      {
+        "date": "2026-09-18",
+        "title": "Howard Buffett 接任董事長",
+        "body": "父親轉任榮譽董事長，並在信中說 Abel 的表現超出他原本就很高的期望。",
+        "kind": "people",
+        "src": [
+          "hgb"
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "title": "華倫．巴菲特過世，享壽 96 歲",
+        "body": "他從 1965 年起帶領波克夏，到 2025 年底股價累計漲逾 6 萬倍。",
+        "kind": "people",
+        "src": [
+          "died",
+          "ar25"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "1998-12-01",
+      "value": 0.0841,
+      "note": "併入通用再保的前三週",
+      "src": [
+        "sacap"
+      ]
+    },
+    {
+      "date": "2007-12-31",
+      "value": 0.2204,
+      "note": "金融海嘯前一年，隔年少掉 31%",
+      "src": [
+        "sacap"
+      ]
+    },
+    {
+      "date": "2020-12-31",
+      "value": 0.5426,
+      "note": "買回 247 億美元股票的那一年",
+      "src": [
+        "sacap",
+        "ar20"
+      ]
+    },
+    {
+      "date": "2024-08-28",
+      "value": 1,
+      "note": "盤中首度達標，第一家破 1 兆美元的美國非科技公司",
+      "src": [
+        "nbc"
+      ]
+    },
+    {
+      "date": "2025-12-31",
+      "value": 1.08,
+      "note": "巴菲特擔任執行長的最後一天",
+      "src": [
+        "sacap"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "value": 1.255,
+      "note": "全球第 13，比 2025 年底多 17%",
+      "src": [
+        "cap"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "會計年度為 1 月至 12 月。2018 年起，手上股票的未實現漲跌也要算進淨利，所以淨利大起大落：2022 年股市下跌就變成虧損 227.6 億美元，那年扣除股票漲跌的營業利益其實是 309 億美元。2014 至 2017、2020 至 2022 年採後來年報修正過的數字。",
+    "rows": [
+      {
+        "fy": "FY2010",
+        "revenue": 1361.9,
+        "netIncome": 129.7
+      },
+      {
+        "fy": "FY2011",
+        "revenue": 1436.9,
+        "netIncome": 102.5
+      },
+      {
+        "fy": "FY2012",
+        "revenue": 1624.6,
+        "netIncome": 148.2
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 1821.5,
+        "netIncome": 194.8
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 1904.2,
+        "netIncome": 198.7
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 2004.4,
+        "netIncome": 240.8
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 2151.1,
+        "netIncome": 240.7
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 2399.3,
+        "netIncome": 449.4
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 2478.4,
+        "netIncome": 40.2
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 2546.2,
+        "netIncome": 814.2
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 2455.8,
+        "netIncome": 425.2
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 2761.9,
+        "netIncome": 899.4
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 3020.2,
+        "netIncome": -227.6
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 3644.8,
+        "netIncome": 962.2
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 3714.3,
+        "netIncome": 890.0
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 3714.4,
+        "netIncome": 669.7
+      }
+    ],
+    "src": [
+      "ar14",
+      "ar18",
+      "ar19",
+      "ar22",
+      "ar23",
+      "ar25"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-07 至 09）",
+    "revenue": 1056.5,
+    "yoy": 11.2,
+    "netIncome": 221.1,
+    "grossMargin": null,
+    "opMargin": null,
+    "src": [
+      "q3",
+      "q3n"
+    ]
+  },
+  "segments": [
+    {
+      "id": "business",
+      "title": "依事業別",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "保險",
+          "value": 1042.1,
+          "prev": 1050.7,
+          "desc": "GEICO、商業保險與再保險的保費，加上投資利息與股利。短期利率下降，投資收入少 9%。"
+        },
+        {
+          "name": "製造",
+          "value": 784.9,
+          "prev": 772.3,
+          "desc": "飛機零件、化學品、組合屋、地板、電池等二十多家公司。航太需求回升，工業產品多賣 4%。"
+        },
+        {
+          "name": "McLane 批發",
+          "value": 510.0,
+          "prev": 519.1,
+          "desc": "把食品與日用品送到便利商店、量販店與連鎖餐廳。量大利薄，稅前利潤率只有 1.3%。"
+        },
+        {
+          "name": "服務與零售",
+          "value": 426.5,
+          "prev": 398.7,
+          "desc": "NetJets 私人飛機、TTI 電子零件、汽車經銷與家具店。飛航時數與零件需求增加，營收多 7%。"
+        },
+        {
+          "name": "Pilot 休息站",
+          "value": 422.0,
+          "prev": 468.9,
+          "desc": "北美最大的公路休息站業者，主要賣柴油與汽油。油品批發量大減，油價也低，營收少 10%。"
+        },
+        {
+          "name": "能源",
+          "value": 263.0,
+          "prev": 263.5,
+          "desc": "美國四家公用電力、天然氣管線，加上英國與加拿大的電網，也含房屋仲介，營收持平。"
+        },
+        {
+          "name": "BNSF 鐵路",
+          "value": 235.3,
+          "prev": 235.7,
+          "desc": "貨運量多 0.3%，燃油附加費減少，營收持平；成本下降，讓稅前獲利仍成長 8%。"
+        }
+      ],
+      "note": "採年報附註的部門分類。七項合計 3,683.7 億美元，與合併營收 3,714.4 億的差額，是總部投資收入與內部沖銷。",
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "id": "profit",
+      "title": "營業利益的來源",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "製造、服務與零售",
+          "value": 136.5,
+          "prev": 130.7,
+          "desc": "含 McLane 與 Pilot。工業產品與服務業獲利增加，建材、零售與 Pilot 減少。"
+        },
+        {
+          "name": "保險投資收入",
+          "value": 125.1,
+          "prev": 136.7,
+          "desc": "保險公司手上國庫券的利息與股票的股利，利率走低而減少，不含股價漲跌。"
+        },
+        {
+          "name": "保險承保",
+          "value": 72.6,
+          "prev": 90.2,
+          "desc": "保費扣掉理賠與費用後剩下的錢。車險、商業保險與再保險都比前一年少，合計仍高於 2023 年。"
+        },
+        {
+          "name": "BNSF 鐵路",
+          "value": 54.8,
+          "prev": 50.3,
+          "desc": "營收沒有成長，靠節省人力與燃料成本，營業利益率從 32% 提高到 34.5%。"
+        },
+        {
+          "name": "能源",
+          "value": 39.8,
+          "prev": 37.3,
+          "desc": "野火賠償準備比前一年少，也靠風電的稅額抵減；天然氣管線獲利下滑。"
+        },
+        {
+          "name": "其他",
+          "value": 16.1,
+          "prev": 29.1,
+          "desc": "總部的投資收入、權益法投資與匯兌。日圓等外幣債務的匯率由賺轉虧。"
+        }
+      ],
+      "note": "這一組是稅後利益，不是營收，合計 444.9 億美元。不含股票投資損益，也不含卡夫亨氏與西方石油的 82.6 億美元減損。",
+      "src": [
+        "q4n",
+        "ar25"
+      ]
+    },
+    {
+      "id": "msr",
+      "title": "製造、服務與零售細項",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "工業產品",
+          "value": 373.0,
+          "prev": 358.3,
+          "desc": "航太零件、潤滑油添加劑、切削刀具與電線水管等。航太需求帶動營收成長 4%。"
+        },
+        {
+          "name": "建材與房屋",
+          "value": 267.6,
+          "prev": 265.3,
+          "desc": "Clayton 的房屋與房貸占近一半，其餘是地板、隔熱材、油漆與磚。房市轉淡，獲利少 4%。"
+        },
+        {
+          "name": "服務",
+          "value": 229.8,
+          "prev": 207.0,
+          "desc": "NetJets 私人飛機、飛行訓練、TTI 電子零件與 IPS 工程顧問，2025 年都成長。"
+        },
+        {
+          "name": "零售",
+          "value": 196.7,
+          "prev": 191.8,
+          "desc": "83 家汽車經銷店占大宗，其餘是家具、珠寶與 See's 糖果，消費者買氣偏弱。"
+        },
+        {
+          "name": "消費品",
+          "value": 144.2,
+          "prev": 148.7,
+          "desc": "露營車、Fruit of the Loom 內衣、金頂電池與 Brooks 跑鞋等，營收少 3%。"
+        }
+      ],
+      "note": "不含另外列為部門的 McLane 與 Pilot，合計 1,211.3 億美元。",
+      "src": [
+        "ar25"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "GEICO",
+      "tag": "汽車保險",
+      "body": "主要在網路與電話直接賣車險，省下業務員佣金，2025 年在美國排第三。2022 年底起連續漲價，獲利大增也流失客戶；2026 年加碼廣告與佣金，理賠又變多，第三季承保獲利少 45%。",
+      "stat": {
+        "value": "11.6%",
+        "label": "2025 年美國個人車險市占"
+      },
+      "src": [
+        "ar25",
+        "naic",
+        "q3"
+      ]
+    },
+    {
+      "name": "再保險集團",
+      "tag": "保險公司的保險",
+      "body": "由 National Indemnity、通用再保與 TransRe 組成，替其他保險公司分攤風險，在 23 國營業。2026 年 4 月起，與東京海上簽了十年的分攤合約。市場競爭變激烈時，公司寧可少接生意。",
+      "stat": {
+        "value": "257 億美元",
+        "label": "2025 年已賺保費"
+      },
+      "src": [
+        "ar25",
+        "q3"
+      ]
+    },
+    {
+      "name": "BNSF",
+      "tag": "貨運鐵路",
+      "body": "北美六大貨運鐵路之一，路線遍及美國 28 州與加拿大三省，運貨櫃、穀物、煤與工業原料。2025 年營業利益率 34.5%，仍落後對手聯合太平洋，Abel 說差距還是太大。",
+      "stat": {
+        "value": "3.25 萬英里",
+        "label": "2025 年底營運路線"
+      },
+      "src": [
+        "ar25",
+        "fw"
+      ]
+    },
+    {
+      "name": "波克夏海瑟威能源",
+      "tag": "電力與天然氣",
+      "body": "旗下公用事業供應美國 540 萬戶電力與天然氣，另有管線、英國配電網與加拿大輸電網。已簽下約 11 GW 的資料中心用電合約；子公司 PacifiCorp 還在打 2020 年的野火官司。",
+      "stat": {
+        "value": "36.9 GW",
+        "label": "2025 年底自有發電容量"
+      },
+      "src": [
+        "ar25",
+        "bhe",
+        "q3"
+      ]
+    },
+    {
+      "name": "Precision Castparts",
+      "tag": "航太金屬零件",
+      "body": "鑄造與鍛造飛機引擎、機身與發電渦輪用的金屬零件，也做螺絲等扣件。疫情後訂單回升，2026 年第三季營收成長 19%，稅前獲利成長 30%。員工約 2.5 萬人。",
+      "stat": {
+        "value": "108 億美元",
+        "label": "2025 年營收"
+      },
+      "src": [
+        "ar25",
+        "q3"
+      ]
+    },
+    {
+      "name": "Clayton Homes 與 Taylor Morrison",
+      "tag": "住宅",
+      "body": "Clayton 在工廠蓋好組合屋再運到現場，也放房貸，2025 年出貨約 4.9 萬戶。2026 年 7 月併入建商 Taylor Morrison，兩邊的現場建屋業務合計，在 21 州、52 個市場蓋房子。",
+      "stat": {
+        "value": "307 億美元",
+        "label": "2026 年 9 月底組合屋貸款餘額"
+      },
+      "src": [
+        "ar25",
+        "tm",
+        "q3"
+      ]
+    },
+    {
+      "name": "Pilot",
+      "tag": "公路休息站",
+      "body": "以 Pilot 與 Flying J 為名，在美國與加拿大的公路旁賣油、餐點與日用品，服務卡車司機與旅客。波克夏 2017 年先買 38.6%，2024 年 1 月拿下全部。第三方調查裡，它在職業司機心中排第二。",
+      "stat": {
+        "value": "675 座",
+        "label": "2025 年底休息站"
+      },
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "name": "NetJets",
+      "tag": "私人飛機分時",
+      "body": "讓客戶買一架飛機的一部分，每年用固定時數，也賣預付飛行卡。總部在俄亥俄州哥倫布，歐洲業務設在里斯本。2025 年各方案的飛行時數比前一年多 11.3%。巴菲特自己也付錢買分時。",
+      "stat": {
+        "value": "近 1,100 架",
+        "label": "營運機隊"
+      },
+      "src": [
+        "ar25",
+        "px26"
+      ]
+    },
+    {
+      "name": "股票投資組合",
+      "tag": "長期持股",
+      "body": "前五大是蘋果、美國運通、Alphabet、可口可樂與美國銀行，合計占 65%。Abel 說會繼續集中在少數看得懂的公司。另外持有日本五大商社，2025 年底值 354 億美元。",
+      "stat": {
+        "value": "3,355 億美元",
+        "label": "2026 年 9 月底市值"
+      },
+      "src": [
+        "q3",
+        "f13",
+        "ar25"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "2025 年底有 387,815 名員工，八成在美國，19% 有工會代表。員工分屬數十家子公司，招募、薪資與福利都由各公司自己決定，奧馬哈總部只有 28 人，也沒有集團共用的人事制度。",
+    "headcount": [
+      {
+        "year": "2010",
+        "count": 260519,
+        "src": [
+          "ar10"
+        ]
+      },
+      {
+        "year": "2011",
+        "count": 270858,
+        "src": [
+          "ar11"
+        ]
+      },
+      {
+        "year": "2012",
+        "count": 288462,
+        "src": [
+          "ar12"
+        ]
+      },
+      {
+        "year": "2013",
+        "count": 330745,
+        "src": [
+          "ar13"
+        ]
+      },
+      {
+        "year": "2014",
+        "count": 340499,
+        "src": [
+          "ar14"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 361270,
+        "src": [
+          "ar15"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 367671,
+        "src": [
+          "ar16"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 377291,
+        "src": [
+          "ar17"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 389373,
+        "src": [
+          "ar18"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 391539,
+        "src": [
+          "ar19"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 360174,
+        "src": [
+          "ar20"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 371653,
+        "src": [
+          "ar21"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 382651,
+        "src": [
+          "ar22"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 396440,
+        "src": [
+          "ar23"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 392396,
+        "src": [
+          "ar24"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 387815,
+        "src": [
+          "ar25"
+        ]
+      }
+    ],
+    "headcountNote": "各年底人數，取自歷年年報附錄的子公司名冊，含總部。收購會讓人數跳升，例如 2023 年併入 Pilot、2010 年併入 BNSF。2026 年買下的 OxyChem 與 Taylor Morrison 還沒計入。",
+    "points": [
+      {
+        "title": "員工薪酬中位數 93,709 美元，執行長只有 4 倍",
+        "body": "2025 年巴菲特領 10 萬美元薪水，加上保全費用共 389,488 美元，薪水逾 40 年沒調。Abel 接任後年薪 2,500 萬美元現金，公司不發股票獎酬；他說稅後薪水會全部拿去買波克夏股票。",
+        "src": [
+          "px26",
+          "abel8k",
+          "abelbuy"
+        ]
+      },
+      {
+        "title": "GEICO 四年少掉三分之一員工",
+        "body": "2020 年底 42,156 人，2024 年底剩 28,247 人，其中 2023 年 10 月一次裁掉約 2,000 人。2025 年回升到 29,541 人；2026 年 11 月又通知要裁佛州 114 人。",
+        "src": [
+          "ar20",
+          "ar24",
+          "ar25",
+          "lay",
+          "fl"
+        ]
+      },
+      {
+        "title": "BNSF 逾八成員工有工會，新約五年加薪 18.8%",
+        "body": "BNSF 約 3.5 萬名員工中有 3 萬人加入工會。列車員工會 SMART-TD 在 2025 年 10 月底批准五年新約，逐年加薪，累計 18.77%，第一次的 4% 回溯到 7 月 1 日。",
+        "src": [
+          "ar25",
+          "smart"
+        ]
+      },
+      {
+        "title": "NetJets 飛行員爭取到五年加薪 52.5%",
+        "body": "2024 年 4 月，98% 的合格飛行員參與投票，78% 同意修約。五年內薪資提高 52.5%，公司的人事成本增加逾 16 億美元。",
+        "src": [
+          "nj"
+        ]
+      },
+      {
+        "title": "股東要求揭露人力管理，董事會說交給子公司",
+        "body": "2026 年股東會有提案，要公司說明董事會怎麼監督各子公司的勞動條件與安全。董事會一致反對，理由是人事本來就由各公司負責，總部幾乎不介入日常營運。",
+        "src": [
+          "px26"
+        ]
+      },
+      {
+        "title": "Abel 上任前後，總部補了幾個過去沒有的職位",
+        "body": "2026 年起，波克夏有了第一位法務長，並由 NetJets 執行長兼管 32 家消費、服務與零售公司。替公司管部分投資的 Todd Combs 離開，去了摩根大通。",
+        "src": [
+          "apt",
+          "ar25"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Greg Abel",
+        "role": "執行長",
+        "note": "曾任波克夏能源執行長十年，2018 年起掌管非保險事業，2026 年 1 月接任",
+        "src": [
+          "px26",
+          "ar25"
+        ]
+      },
+      {
+        "name": "Howard G. Buffett",
+        "role": "董事長（非執行）",
+        "note": "巴菲特的兒子，1993 年起任董事，2026 年 9 月接任，負責守住公司文化",
+        "src": [
+          "hgb"
+        ]
+      },
+      {
+        "name": "Ajit Jain",
+        "role": "保險事業副董事長",
+        "note": "1986 年加入時沒有保險經驗，一手建立再保險業務，現在掌管所有保險公司",
+        "src": [
+          "ar21",
+          "px26"
+        ]
+      },
+      {
+        "name": "Charles Chang",
+        "role": "財務長",
+        "note": "2026 年 6 月接任，之前是波克夏能源財務長，更早是會計師事務所 PwC 合夥人",
+        "src": [
+          "apt"
+        ]
+      },
+      {
+        "name": "Adam Johnson",
+        "role": "消費、服務與零售事業總裁",
+        "note": "NetJets 執行長，在該公司近 30 年，2025 年 12 月起兼管 32 家公司",
+        "src": [
+          "apt"
+        ]
+      },
+      {
+        "name": "Katie Farmer",
+        "role": "BNSF 執行長",
+        "note": "1992 年從儲備幹部做起，2021 年接任，是第一位帶領北美一級鐵路的女性",
+        "src": [
+          "kf"
+        ]
+      },
+      {
+        "name": "Nancy Pierce",
+        "role": "GEICO 執行長",
+        "note": "1986 年加入 GEICO，做過理賠、核保與區域營運，2025 年 12 月由營運長升任",
+        "src": [
+          "apt"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "labels": {
+      "title": "資金怎麼流動",
+      "upstream": "錢從哪裡來",
+      "downstream": "錢投到哪裡去",
+      "customers": "主要持股與事業",
+      "local": "跟台灣的關係"
+    },
+    "intro": "保戶先付的保費、子公司賺的現金與低利借款，都匯到奧馬哈，由執行長決定買公司、買股票，還是買回自家股票。2025 年營業活動帶進 460 億美元現金。瓶頸在用錢這一端：到 2026 年 9 月底，還有 3,774 億美元放在現金與國庫券。",
+    "upstream": [
+      {
+        "name": "GEICO",
+        "country": "美國",
+        "tier": "保險浮存金",
+        "body": "2025 年已賺保費 445 億美元，扣掉理賠與費用後，承保先賺 68 億美元，還沒賠出去的錢可以先投資。",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "再保險集團",
+        "country": "美國",
+        "tier": "保險浮存金",
+        "body": "替其他保險公司扛風險。2025 年已賺保費 257 億美元，部分理賠要數十年後才付，浮存金留得特別久。",
+        "src": [
+          "ar25",
+          "ar23"
+        ]
+      },
+      {
+        "name": "東京海上",
+        "country": "日本",
+        "tier": "保險浮存金",
+        "body": "2026 年 4 月起十年，把部分產險保費與風險按比例轉給波克夏，到 9 月底約 7 億美元。",
+        "src": [
+          "q3"
+        ]
+      },
+      {
+        "name": "Insurance Australia Group",
+        "country": "澳洲",
+        "tier": "保險浮存金",
+        "body": "澳洲產險公司，把 20% 的保費與理賠分給 National Indemnity，合約到 2029 年底。",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "BNSF",
+        "country": "美國",
+        "tier": "事業獲利",
+        "body": "2025 年營業現金流 81 億美元，其中 44 億以股利上繳給波克夏。",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "波克夏海瑟威能源",
+        "country": "美國",
+        "tier": "事業獲利",
+        "body": "2025 年營業現金流 84 億美元，不必上繳股利，錢留著蓋電廠與電網，並把稅額抵減讓集團使用。",
+        "src": [
+          "ar25",
+          "bhe"
+        ]
+      },
+      {
+        "name": "Precision Castparts",
+        "country": "美國",
+        "tier": "事業獲利",
+        "body": "2025 年營業現金流 24 億美元，2021 與 2022 年疫情期間平均只有 9 億。",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "Pilot",
+        "country": "美國",
+        "tier": "事業獲利",
+        "body": "2025 年營業現金流 17 億美元。Abel 說門市整修告一段落後，會有更多現金交給波克夏。",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "持股配發的股利",
+        "country": "美國、日本",
+        "tier": "股利與利息",
+        "body": "2025 年四檔核心美股與日本五大商社共配 25 億美元，等於原始成本的 10%。",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "美國國庫券",
+        "country": "美國",
+        "tier": "股利與利息",
+        "body": "2026 年前九個月，保險事業的利息等收入 67 億美元，因短期利率下降，少了 12%。",
+        "src": [
+          "q3"
+        ]
+      },
+      {
+        "name": "日圓債券投資人",
+        "country": "日本",
+        "tier": "借款",
+        "body": "未償日圓債約 153 億美元，平均利率 1.4%，用來買日本商社。2026 年 4 月又發 2,723 億日圓。",
+        "src": [
+          "q3",
+          "ar25",
+          "ar24"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "蘋果",
+        "country": "美國",
+        "body": "2.28 億股，2026 年 9 月底值 759 億美元，約是最高峰持股的四分之一，成本只有 63 億美元。",
+        "src": [
+          "f13",
+          "ar25",
+          "ar20"
+        ]
+      },
+      {
+        "name": "美國運通",
+        "country": "美國",
+        "body": "持有 1.516 億股、22.6% 股權，多年沒動。協議中承諾，多數股份跟著對方董事會的建議投票。",
+        "src": [
+          "q3"
+        ]
+      },
+      {
+        "name": "Alphabet",
+        "country": "美國",
+        "body": "約 1.06 億股，值 364 億美元。2025 年第三季首度買進，2026 年 6 月直接向公司認購 100 億美元。",
+        "src": [
+          "f13",
+          "goog"
+        ]
+      },
+      {
+        "name": "可口可樂",
+        "country": "美國",
+        "body": "4 億股、9.3% 股權，1994 年後沒再增減。成本 13 億美元，2025 年一年就配息 8.2 億。",
+        "src": [
+          "ar25",
+          "ar22"
+        ]
+      },
+      {
+        "name": "美國銀行",
+        "country": "美國",
+        "body": "4.56 億股，值 248 億美元。2024 年起逐步減碼，2026 年第三季又少 5.7%。",
+        "src": [
+          "f13",
+          "it24"
+        ]
+      },
+      {
+        "name": "雪佛龍",
+        "country": "美國",
+        "body": "8,438 萬股，值 172 億美元。能源方面另持有西方石油 26.5% 普通股與優先股。",
+        "src": [
+          "f13",
+          "q3"
+        ]
+      },
+      {
+        "name": "日本五大商社",
+        "country": "日本",
+        "body": "三菱、伊藤忠、三井、丸紅與住友各約一成，2025 年底合計 354 億美元，成本 154 億美元。",
+        "src": [
+          "ar25"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "收到保費",
+        "body": "車主先付半年或一年的保費，車禍理賠要等事情發生才付。",
+        "place": "美國各州"
+      },
+      {
+        "title": "扣掉營業費用",
+        "body": "GEICO 在 2025 年每收 1 美元，約 12 美分花在廣告、佣金與行政。",
+        "place": "馬里蘭州"
+      },
+      {
+        "title": "變成浮存金",
+        "body": "還沒賠出去的錢留在公司。舊保單付出，新保單又進來，總額維持穩定。",
+        "place": "各保險子公司"
+      },
+      {
+        "title": "拿去投資",
+        "body": "買股票與國庫券，利息、股利與價差都歸波克夏，賠錢也自己承擔。",
+        "place": "奧馬哈"
+      },
+      {
+        "title": "支付理賠",
+        "body": "GEICO 每 1 美元保費約賠 72 美分，多半很快結案；有些再保合約會賠上數十年。",
+        "place": "美國各州"
+      },
+      {
+        "title": "剩下的再投入",
+        "body": "承保賺到的約 15 美分，加上投資收益，拿去買公司、買股票或買回自家股票。",
+        "place": "奧馬哈"
+      }
+    ],
+    "stepsProduct": "一塊錢保費",
+    "taiwan": {
+      "body": "2022 年第三季買進約 41 億美元的台積電 ADR，下一季就賣掉 86%，2023 年初出清。巴菲特稱讚台積電，但說錢放在日本比放在台灣安心。旗下公司在台灣有據點：刀具廠 ISCAR 的分公司 2004 年設在台中，服務工具機業；航太零件商 Precision Castparts 也有採購中心。",
+      "src": [
+        "tsm",
+        "isc",
+        "p104"
+      ]
+    },
+    "risk": "最怕一次賠付極大的天災。波克夏很少再向同業買再保險，風險多半自己留著，公司也明說遇到巨災會賠很多。另一個弱點是錢太多：夠大又便宜的收購對象很少，現金只能放在國庫券，收益跟著短期利率往下掉。"
+  },
+  "strengths": [
+    {
+      "title": "保費先收後賠，等於免費借錢來投資",
+      "body": "過去二十年，承保累計賺進 320 億美元稅後利益，浮存金同期從 460 億增加到 1,710 億美元，等於有人付費請它保管資金。",
+      "src": [
+        "ar24"
+      ]
+    },
+    {
+      "title": "出手快，不必等貸款",
+      "body": "帳上 3,774 億美元現金與國庫券，收購案可以很快答覆，也沒有籌不到錢就取消的條款。2026 年已花約 162 億美元買下兩家公司。",
+      "src": [
+        "q3",
+        "ar25"
+      ]
+    },
+    {
+      "title": "事業彼此不相干，壞消息會被抵銷",
+      "body": "2026 年第三季保險承保獲利少 43%，同時鐵路多 19%，製造、服務與零售多 12%，整體營業利益只少 5.8%。",
+      "src": [
+        "q3n",
+        "q3"
+      ]
+    },
+    {
+      "title": "願意賣給它的老闆多",
+      "body": "被收購的公司保留原團隊與品牌，幾乎不會再被轉賣。Bell Laboratories 的執行長就是自己寫信給巴菲特，提議賣公司。",
+      "src": [
+        "ar25",
+        "web50"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "GEICO 理賠變多，廣告費也變多",
+      "body": "2026 年第三季綜合成本率 91.4%，前一年是 84.3%，等於每收 100 美元保費，理賠與費用多花 7 美元。同業也在降價搶客。",
+      "src": [
+        "q3",
+        "ar25"
+      ]
+    },
+    {
+      "title": "巴菲特過世後，控制權會慢慢分散",
+      "body": "遺產目前握有 29.6% 投票權，預計 2034 年底前捐完。有分析師認為，不配息與集團架構都可能被股東重新檢討。",
+      "src": [
+        "est",
+        "gift",
+        "cnbcd"
+      ]
+    },
+    {
+      "title": "PacifiCorp 的野火官司還沒結束",
+      "body": "2020 與 2022 年野火已估列 28.5 億美元損失，付出 23 億。奧勒岡最高法院 11 月開庭審理集體訴訟，還沒判決，公司說可能再增加。",
+      "src": [
+        "q3"
+      ]
+    },
+    {
+      "title": "規模太大，很難再跑贏大盤",
+      "body": "2025 年股價漲 10.9%，含息標普 500 漲 17.9%。巴菲特 2025 年 11 月寫道，一二十年後會有很多公司表現比波克夏好。",
+      "src": [
+        "ar25",
+        "nov25"
+      ]
+    },
+    {
+      "title": "鐵路對手想合併成橫貫東西岸的公司",
+      "body": "聯合太平洋提出 850 億美元併購諾福克南方，主管機關最快 2027 年下半年決定。若通過，BNSF 得設法保住通往東岸的路線。",
+      "src": [
+        "eno",
+        "ar25"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-18",
+      "title": "對達美航空持股升到 10.6%",
+      "body": "三天內花 3.08 億美元再買 382 萬股，總數 6,960 萬股。巴菲特 2020 年曾因疫情把航空股全部賣光。",
+      "src": [
+        "dal"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "法院指派三名子女共同管理巴菲特遺產",
+      "body": "三人必須一起行使投票權。遺產有 182,140 股 A 股，占經濟權益 12.9%、投票權 29.6%。",
+      "src": [
+        "est"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "巴菲特過世，享壽 96 歲",
+      "body": "公司說他當天安詳離世。隔天早盤股價跌 0.8%。Abel 續任執行長，Howard Buffett 續任董事長。",
+      "src": [
+        "died",
+        "cnbcd"
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "title": "第三季營業利益少 5.8%，買回 96 億美元股票",
+      "body": "營業利益 127.1 億美元，主要受車險拖累；鐵路獲利多 19%。買回金額是第二季的兩倍多，前九個月共 144 億。",
+      "src": [
+        "q3n",
+        "q3"
+      ]
+    },
+    {
+      "date": "2026-09-18",
+      "title": "巴菲特卸任董事長，兒子 Howard 接手",
+      "body": "巴菲特改任榮譽董事長並留在董事會。他在信裡說，公司由 Abel 經營，Howard 負責守住文化與價值觀。",
+      "src": [
+        "hgb"
+      ]
+    },
+    {
+      "date": "2026-09-09",
+      "title": "BNSF 向主管機關表明反對鐵路對手合併",
+      "body": "聯合太平洋想併購諾福克南方。BNSF 說合併後一家公司會握有美國約一半的鐵路貨量，附帶條件也補救不了。",
+      "src": [
+        "bn",
+        "eno"
+      ]
+    },
+    {
+      "date": "2026-08-14",
+      "title": "Alphabet 持股一季增加 83%",
+      "body": "持股報告顯示，6 月底約有 1.06 億股，其中 100 億美元是直接向 Alphabet 認購。巴菲特說是他提議，由 Abel 決定。",
+      "src": [
+        "goog"
+      ]
+    },
+    {
+      "date": "2026-07-24",
+      "title": "完成收購建商 Taylor Morrison",
+      "body": "每股 72.5 美元、共約 68 億美元現金。它與 Clayton 旗下 15 家建商合計，2025 年交屋近 2.3 萬戶。",
+      "src": [
+        "tm"
+      ]
+    }
+  ],
+  "sources": {
+    "ar25": {
+      "title": "Berkshire Hathaway Inc. 2025 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "date": "2026-02-28"
+    },
+    "q3": {
+      "title": "Form 10-Q for the quarterly period ended September 30, 2026",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "date": "2026-11-07"
+    },
+    "q3n": {
+      "title": "Third Quarter Earnings 2026",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/news/nov0726.pdf",
+      "date": "2026-11-07"
+    },
+    "q4n": {
+      "title": "Fourth Quarter Earnings 2025",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/news/feb2826.pdf",
+      "date": "2026-02-28"
+    },
+    "died": {
+      "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+      "date": "2026-12-01"
+    },
+    "hgb": {
+      "title": "Warren E. Buffett Becomes Chairman Emeritus, Remains Director; Howard G. Buffett Elected Chairman",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+      "date": "2026-09-18"
+    },
+    "gift": {
+      "title": "News Release: July 14, 2026 share donations",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/news/jul1426.pdf",
+      "date": "2026-07-14"
+    },
+    "tm": {
+      "title": "Berkshire Hathaway Completes Acquisition of Taylor Morrison",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/news/jul2426.pdf",
+      "date": "2026-07-24"
+    },
+    "oxy": {
+      "title": "Berkshire Hathaway Inc. Completes Acquisition of OxyChem",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/news/jan0226.pdf",
+      "date": "2026-01-02"
+    },
+    "apt": {
+      "title": "Berkshire Hathaway Announces Leadership Appointments",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/news/dec0825.pdf",
+      "date": "2025-12-08"
+    },
+    "nov25": {
+      "title": "Thanksgiving Message from Warren Buffett",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/news/nov1025.pdf",
+      "date": "2025-11-10"
+    },
+    "web50": {
+      "title": "Berkshire – Past, Present and Future",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/SpecialLetters/WEB%20past%20present%20future%202014.pdf",
+      "date": "2015-02-27"
+    },
+    "l88": {
+      "title": "Chairman's Letter - 1988",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/letters/1988.html",
+      "date": null
+    },
+    "l94": {
+      "title": "Chairman's Letter - 1994",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/letters/1994.html",
+      "date": null
+    },
+    "l95": {
+      "title": "Chairman's Letter - 1995",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/letters/1995.html",
+      "date": null
+    },
+    "l96": {
+      "title": "Chairman's Letter - 1996",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/letters/1996.html",
+      "date": null
+    },
+    "l98": {
+      "title": "Chairman's Letter - 1998",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/letters/1998pdf.pdf",
+      "date": null
+    },
+    "ar10": {
+      "title": "Berkshire Hathaway Inc. 2010 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2010ar/2010ar.pdf",
+      "date": "2011-02-26"
+    },
+    "ar11": {
+      "title": "Berkshire Hathaway Inc. 2011 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2011ar/2011ar.pdf",
+      "date": "2012-02-25"
+    },
+    "ar12": {
+      "title": "Berkshire Hathaway Inc. 2012 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2012ar/2012ar.pdf",
+      "date": "2013-03-01"
+    },
+    "ar13": {
+      "title": "Berkshire Hathaway Inc. 2013 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2013ar/2013ar.pdf",
+      "date": "2014-02-28"
+    },
+    "ar15": {
+      "title": "Berkshire Hathaway Inc. 2015 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2015ar/2015ar.pdf",
+      "date": "2016-02-27"
+    },
+    "ar14": {
+      "title": "Berkshire Hathaway Inc. 2014 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2014ar/2014ar.pdf",
+      "date": "2015-02-27"
+    },
+    "ar16": {
+      "title": "Berkshire Hathaway Inc. 2016 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2016ar/2016ar.pdf",
+      "date": "2017-02-25"
+    },
+    "ar17": {
+      "title": "Berkshire Hathaway Inc. 2017 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2017ar/2017ar.pdf",
+      "date": "2018-02-24"
+    },
+    "ar18": {
+      "title": "Berkshire Hathaway Inc. 2018 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2018ar/2018ar.pdf",
+      "date": "2019-02-23"
+    },
+    "ar19": {
+      "title": "Berkshire Hathaway Inc. 2019 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2019ar/2019ar.pdf",
+      "date": "2020-02-22"
+    },
+    "ar20": {
+      "title": "Berkshire Hathaway Inc. 2020 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2020ar/2020ar.pdf",
+      "date": "2021-02-27"
+    },
+    "ar21": {
+      "title": "Berkshire Hathaway Inc. 2021 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2021ar/2021ar.pdf",
+      "date": "2022-02-26"
+    },
+    "ar22": {
+      "title": "Berkshire Hathaway Inc. 2022 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2022ar/2022ar.pdf",
+      "date": "2023-02-25"
+    },
+    "ar23": {
+      "title": "Berkshire Hathaway Inc. 2023 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+      "date": "2024-02-24"
+    },
+    "ar24": {
+      "title": "Berkshire Hathaway Inc. 2024 Annual Report",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/2024ar/2024ar.pdf",
+      "date": "2025-02-22"
+    },
+    "px26": {
+      "title": "2026 Proxy Statement",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/meet01/2026proxystatement.pdf",
+      "date": "2026-03-13"
+    },
+    "est": {
+      "title": "Schedule 13D/A: Estate of Warren E. Buffett",
+      "publisher": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001067983/000119312526505717/primary_doc.xml",
+      "date": "2026-12"
+    },
+    "cap": {
+      "title": "Berkshire Hathaway (BRK-B) - Market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/berkshire-hathaway/marketcap/",
+      "date": "2026-12-29"
+    },
+    "sacap": {
+      "title": "Berkshire Hathaway Market Cap",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/stocks/brk.b/market-cap/",
+      "date": "2026-12-30"
+    },
+    "f13": {
+      "title": "Berkshire Hathaway Portfolio: Q3 2026 13F Holdings",
+      "publisher": "WallStPal",
+      "url": "https://wallstpal.com/fund/berkshire-hathaway/",
+      "date": "2026-11-16"
+    },
+    "goog": {
+      "title": "Berkshire Hathaway Boosted Its Alphabet Stake 83%—Buffett Said the Investment Was His Idea",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-boosted-alphabet-stake-174630477.html",
+      "date": "2026-08-17"
+    },
+    "dal": {
+      "title": "New Berkshire buys push its Delta stake above 10%",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+      "date": "2026-12-20"
+    },
+    "cnbcd": {
+      "title": "The 'Buffett premium' is gone: What the legend's passing means for Berkshire's stock",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/warren-buffetts-death-berkshire-stock.html",
+      "date": "2026-12-02"
+    },
+    "nbc": {
+      "title": "Buffett's Berkshire Hathaway hits $1 trillion market value, first U.S. company outside of tech to do so",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/business/business-news/buffetts-berkshire-hathaway-hits-1-trillion-market-value-first-us-comp-rcna168601",
+      "date": "2024-08-28"
+    },
+    "it24": {
+      "title": "Warren Buffett's Berkshire Hathaway halves stake in Apple",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/business/2024/08/04/warren-buffetts-berkshire-hathaway-halves-stake-in-apple",
+      "date": "2024-08-04"
+    },
+    "tsm": {
+      "title": "Warren Buffett's Berkshire Hathaway exits TSMC stake",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2023/05/16/warren-buffett-berkshire-hathaway-exit-tsmc-stake-taiwan-china/",
+      "date": "2023-05-16"
+    },
+    "isc": {
+      "title": "ISCAR Taiwan Ltd.",
+      "publisher": "ISCAR",
+      "url": "https://www.iscar.com/en-hq/contact-iscar/taiwan",
+      "date": null
+    },
+    "p104": {
+      "title": "英商司普斯國際有限公司台灣分公司",
+      "publisher": "104 人力銀行",
+      "url": "https://www.104.com.tw/company/10wkm3hk",
+      "date": null
+    },
+    "wikioc": {
+      "title": "Oliver Chace",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oliver_Chace",
+      "date": null
+    },
+    "wiki": {
+      "title": "Berkshire Hathaway",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Berkshire_Hathaway",
+      "date": null
+    },
+    "naic": {
+      "title": "State Farm, Progressive hold 37% of auto insurance market share, NAIC data shows",
+      "publisher": "Repairer Driven News",
+      "url": "https://www.repairerdrivennews.com/2026/03/31/state-farm-progressive-hold-37-of-auto-insurance-market-share-naic-data-shows/",
+      "date": "2026-03-31"
+    },
+    "fw": {
+      "title": "New Berkshire CEO: BNSF needs to improve its profitability",
+      "publisher": "FreightWaves",
+      "url": "https://www.freightwaves.com/news/new-berkshire-ceo-bnsf-needs-to-improve-its-profitability",
+      "date": "2026-03-02"
+    },
+    "eno": {
+      "title": "The Union Pacific-Norfolk Southern Merger: A 2026 Recap",
+      "publisher": "Eno Center for Transportation",
+      "url": "https://enotrans.org/article/the-union-pacific-norfolk-southern-merger-a-2026-recap/",
+      "date": "2026-12"
+    },
+    "bn": {
+      "title": "Our Latest Filing on the UP-NS Merger - and What It Means",
+      "publisher": "BNSF Railway",
+      "url": "https://bnsf.com/customer-notifications/our-latest-filing-on-the-up-ns-merger-and-what-it-means",
+      "date": "2026-09-10"
+    },
+    "bhe": {
+      "title": "2026 Berkshire Hathaway Energy Investor Presentation",
+      "publisher": "Berkshire Hathaway Energy",
+      "url": "https://www.berkshirehathaway.com/bhenergy/BHE2026InvestPresent.pdf",
+      "date": "2026"
+    },
+    "smart": {
+      "title": "SMART-TD ratifies new five-year national agreement",
+      "publisher": "Trains",
+      "url": "https://www.trains.com/?p=241133",
+      "date": "2025-10-30"
+    },
+    "lay": {
+      "title": "GEICO to lay off 6% of workforce amid inflation and labor shortages",
+      "publisher": "Sinclair / KOMO News",
+      "url": "https://komonews.com/news/nation-world/geico-to-lay-off-6-of-workforce-amid-inflation-and-labor-shortages",
+      "date": "2023-10"
+    },
+    "fl": {
+      "title": "GEICO to cut 114 Florida legal staff",
+      "publisher": "Insurance Journal",
+      "url": "https://www.insurancejournal.com/news/southeast/2026/11/13/892566.htm",
+      "date": "2026-11-13"
+    },
+    "nj": {
+      "title": "NetJets pilots' pay to rival those at major airlines after new terms approved",
+      "publisher": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/netjets-pilots-contract",
+      "date": "2024-04-15"
+    },
+    "abel8k": {
+      "title": "Form 8-K/A: compensation of Gregory E. Abel",
+      "publisher": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526004727/d32284d8ka.htm",
+      "date": "2026-01"
+    },
+    "abelbuy": {
+      "title": "Warren Buffett's successor Greg Abel, CEO compensation and stock buybacks",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2026/03/05/warren-buffett-greg-abel-berkshire-hathaway-ceo-compensation-stock-buybacks-fortune-500-csuite/",
+      "date": "2026-03-05"
+    },
+    "kf": {
+      "title": "Kathryn Farmer",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kathryn_Farmer",
+      "date": null
+    }
+  }
+}

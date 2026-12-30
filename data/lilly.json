@@ -1,0 +1,1680 @@
+{
+  "slug": "lilly",
+  "nameZh": "禮來",
+  "nameEn": "Eli Lilly",
+  "legal": "Eli Lilly and Company",
+  "ticker": "NYSE: LLY",
+  "listed": true,
+  "ipo": {
+    "date": "1952",
+    "note": "首次公開發行股票，在紐約證交所交易"
+  },
+  "founded": "1876-05-10",
+  "founders": [
+    "Eli Lilly"
+  ],
+  "hq": {
+    "zh": "美國印第安納州印第安納波利斯",
+    "lat": 39.755,
+    "lng": -86.155
+  },
+  "ceo": {
+    "name": "David Ricks",
+    "since": "2017",
+    "note": "在禮來任職 29 年，接替 John Lechleiter，兼任董事長"
+  },
+  "tagline": "賣糖尿病、減重、癌症與免疫用藥，一種成分占營收三分之二",
+  "summary": "禮來 1876 年創立於印第安納波利斯，1923 年開始賣美國第一種商業化胰島素。2025 年營收 651.8 億美元，56% 來自同一成分：糖尿病藥 Mounjaro（猛健樂）與減重藥 Zepbound。同年 11 月成為第一家市值破 1 兆美元的藥廠。2026 年銷量大增，單價下降，口服減重藥還落後諾和諾德。",
+  "asOf": "2026-12-29",
+  "facts": [
+    {
+      "label": "2025 年營收",
+      "value": "651.8 億美元",
+      "note": "年增 45%；淨利 206.4 億美元，年增 95%",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "label": "2026 Q3 營收",
+      "value": "244.0 億美元",
+      "note": "年增 39%；銷量增 53%，單價降 15%",
+      "src": [
+        "q3r"
+      ]
+    },
+    {
+      "label": "Mounjaro 與 Zepbound 占比",
+      "value": "66%",
+      "note": "2026 Q3 合計 160.8 億美元，兩者同一成分",
+      "src": [
+        "q3q"
+      ]
+    },
+    {
+      "label": "2026 年營收展望",
+      "value": "910–920 億美元",
+      "note": "2 月時的預估是 800–830 億美元",
+      "src": [
+        "q3r",
+        "q1r"
+      ]
+    },
+    {
+      "label": "美國肥胖症腸泌素處方占比",
+      "value": "約 60%",
+      "note": "2026 Q3，公司在法說會公布；只算針劑逾七成",
+      "src": [
+        "call"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "1.203 兆美元",
+      "note": "2026-12-29，全球第 14，藥廠第一",
+      "src": [
+        "cap"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "禮來每隔二、三十年就換一種藥撐起營收：1923 年的胰島素、1950 年代的抗生素與疫苗、1980 年代的百憂解、2020 年代的減重藥。專利一到期，營收就下滑。最近一次從 2011 年跌到 2014 年，2020 年才回到原本的水準。",
+    "eras": [
+      {
+        "years": "1876–1922",
+        "title": "退役上校開藥廠，靠膠囊與標準化做大",
+        "body": "南北戰爭退役上校 Eli Lilly 不滿當時藥品沒效，帶著 14 歲的兒子和兩名員工開工，第一年賣了 4,470 美元。他替藥丸包上明膠外層，讓藥好吞，1886 年請來第一位專職化學家。1905 年營收達 100 萬美元。1917 年《科學美國人》說它的膠囊工廠是世界最大，一天做 250 萬顆。",
+        "src": [
+          "wiki",
+          "indy"
+        ]
+      },
+      {
+        "years": "1923–1970",
+        "title": "量產胰島素、盤尼西林與沙克疫苗",
+        "body": "1922 年禮來與多倫多大學談妥量產胰島素，隔年以 Iletin 為名上市，在美國獨賣近兩年。二戰期間替政府生產盤尼西林。1952 年公開發行股票，1953 年第一次由非家族成員當總裁。1955 年全美使用的沙克小兒麻痺疫苗，六成由它生產。",
+        "src": [
+          "wiki",
+          "ency"
+        ]
+      },
+      {
+        "years": "1971–2000",
+        "title": "買過化妝品公司，也做出基因工程胰島素與百憂解",
+        "body": "1971 年以 3,800 萬美元買下化妝品牌伊麗莎白雅頓，1987 年以 6.57 億美元賣掉。1982 年推出 Humulin，是第一種用基因重組技術做的藥。抗憂鬱藥百憂解 1987 年底在美國核准，1996 年占營收 34%。1994 年花 40 億美元買藥品給付管理商 PCS，四年後以 15 億賣掉。",
+        "src": [
+          "wiki",
+          "ency",
+          "ozac",
+          "pcs"
+        ]
+      },
+      {
+        "years": "2001–2016",
+        "title": "專利接連到期，營收三年少兩成",
+        "body": "百憂解 2001 年失去美國專利，第四季營收少 14%。抗精神病藥金普薩因違規推廣，2009 年認罪並付 14.15 億美元，2011 年專利到期；抗憂鬱藥千憂解 2013 年跟進。營收從 2011 年的 242.9 億掉到 2014 年的 196.2 億美元。2016 年阿茲海默藥試驗失敗。",
+        "src": [
+          "ency",
+          "doj",
+          "xbrl",
+          "indy",
+          "sol"
+        ]
+      },
+      {
+        "years": "2017–2026",
+        "title": "分拆動物藥、專心做新藥，靠減重針劑破兆",
+        "body": "David Ricks 2017 年接執行長，當年裁 3,500 人，2019 年分拆動物保健公司 Elanco，並以 80 億美元買下 Loxo。Mounjaro 2022 年核准治糖尿病，Zepbound 2023 年核准減重，2025 年 11 月市值破 1 兆美元，2026 年推出口服藥 Foundayo。",
+        "src": [
+          "lay",
+          "wiki",
+          "r1t",
+          "fdy"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1876-05-10",
+        "title": "Eli Lilly 在印第安納波利斯開業",
+        "body": "藥廠在珍珠街 15 號的小樓，連他共四個人。",
+        "kind": "founding",
+        "src": [
+          "indy"
+        ]
+      },
+      {
+        "date": "1923",
+        "title": "推出 Iletin，美國第一種商業化胰島素",
+        "body": "與多倫多大學的研究者合作量產，在美國獨賣近兩年。",
+        "kind": "product",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "1952",
+        "title": "首次公開發行股票",
+        "body": "1953 年由非家族成員 Eugene Beesley 接任總裁。",
+        "kind": "finance",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "1955",
+        "title": "生產全美六成的沙克疫苗",
+        "body": "1954 年起是試驗用疫苗的五家合約廠之一。",
+        "kind": "product",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "1982-10",
+        "title": "人類胰島素 Humulin 獲美國核准",
+        "body": "第一種在美國核准的基因重組藥物，技術授權自基因泰克。",
+        "kind": "product",
+        "src": [
+          "nsf",
+          "ency"
+        ]
+      },
+      {
+        "date": "1987-12-29",
+        "title": "抗憂鬱藥百憂解獲美國核准",
+        "body": "1996 年占公司營收 34%，2000 年降到 24%。",
+        "kind": "product",
+        "src": [
+          "ozac",
+          "ency"
+        ]
+      },
+      {
+        "date": "1994",
+        "title": "以 40 億美元買下藥品給付管理商 PCS",
+        "body": "當時是美國同業最大。1998 年以 15 億美元賣給連鎖藥局 Rite Aid。",
+        "kind": "deal",
+        "src": [
+          "ency",
+          "pcs"
+        ]
+      },
+      {
+        "date": "1996",
+        "title": "抗精神病藥金普薩上市",
+        "body": "2000 年第四季超過百憂解，成為公司最暢銷的藥。",
+        "kind": "product",
+        "src": [
+          "ency"
+        ]
+      },
+      {
+        "date": "2001-08",
+        "title": "百憂解在美國失去專利保護",
+        "body": "第四季百憂解銷售下滑，公司營收因此減少 14%。",
+        "kind": "finance",
+        "src": [
+          "ency"
+        ]
+      },
+      {
+        "date": "2008-11-24",
+        "title": "以 65 億美元併購 ImClone",
+        "body": "取得抗癌抗體藥，胃癌藥 Cyramza 後來也出自這家公司。",
+        "kind": "deal",
+        "src": [
+          "imc"
+        ]
+      },
+      {
+        "date": "2009-01-15",
+        "title": "金普薩違規推廣案認罪，付 14.15 億美元",
+        "body": "向失智長者推廣未核准用途；5.15 億美元罰金當時是單一企業最高。",
+        "kind": "policy",
+        "src": [
+          "doj"
+        ]
+      },
+      {
+        "date": "2011-10-23",
+        "title": "金普薩美國專利到期",
+        "body": "路透報導，主力藥接連失去專利，三年抹去數十億美元營收。",
+        "kind": "finance",
+        "src": [
+          "wiki",
+          "off"
+        ]
+      },
+      {
+        "date": "2016-11-23",
+        "title": "阿茲海默藥 solanezumab 三期失敗",
+        "body": "沒能減緩輕度失智患者的認知退化，股價當天大跌。",
+        "kind": "product",
+        "src": [
+          "sol"
+        ]
+      },
+      {
+        "date": "2019-03",
+        "title": "完成分拆動物保健公司 Elanco",
+        "body": "同年宣布以約 80 億美元買下 Loxo Oncology。",
+        "kind": "deal",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2022-05",
+        "title": "Mounjaro 獲美國核准治療糖尿病",
+        "body": "成分 tirzepatide，同時作用在兩種腸道荷爾蒙受體。",
+        "kind": "product",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2023-11",
+        "title": "Zepbound 獲美國核准用於減重",
+        "body": "與 Mounjaro 同一成分，上市後一度短缺。",
+        "kind": "product",
+        "src": [
+          "wiki",
+          "k25"
+        ]
+      },
+      {
+        "date": "2024-07-02",
+        "title": "阿茲海默藥 Kisunla 獲美國核准",
+        "body": "藥瓶定價不到 700 美元，用滿一年約 3.2 萬美元。",
+        "kind": "product",
+        "src": [
+          "kisf",
+          "kisp"
+        ]
+      },
+      {
+        "date": "2025-11-21",
+        "title": "市值破 1 兆美元，藥廠第一家",
+        "body": "也是科技業以外的第二家美國公司，前一家是波克夏。",
+        "kind": "finance",
+        "src": [
+          "r1t",
+          "bbg"
+        ]
+      },
+      {
+        "date": "2026-04-01",
+        "title": "口服減重藥 Foundayo 獲美國核准",
+        "body": "小分子藥丸，不必空腹；自費起始劑量每月 149 美元。",
+        "kind": "product",
+        "src": [
+          "fdy",
+          "fdp"
+        ]
+      },
+      {
+        "date": "2026-05-06",
+        "title": "第一座基因藥物工廠啟用",
+        "body": "在印第安納州黎巴嫩市；公司 2020 年起在該州承諾投資逾 210 億美元。",
+        "kind": "infra",
+        "src": [
+          "leb"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2000-12-31",
+      "value": 0.105,
+      "note": "百憂解專利到期前一年的年底市值",
+      "src": [
+        "cap"
+      ]
+    },
+    {
+      "date": "2010-12-31",
+      "value": 0.04,
+      "note": "金普薩專利到期前夕，十年縮水六成",
+      "src": [
+        "cap"
+      ]
+    },
+    {
+      "date": "2023-08-08",
+      "value": 0.5,
+      "note": "第二季財報後首度突破 5,000 億美元",
+      "src": [
+        "bd5"
+      ]
+    },
+    {
+      "date": "2025-11-21",
+      "value": 1,
+      "note": "盤中突破，全球第一家市值破兆的藥廠",
+      "src": [
+        "r1t"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "value": 1.203,
+      "note": "全球第 14，比 2025 年底多約四分之一",
+      "src": [
+        "cap"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "會計年度為 1 月至 12 月。FY2017 起的營收不含 2019 年分拆的動物保健事業 Elanco，與之前各年口徑不同；FY2019 淨利含分拆帶來的 36.8 億美元一次性收益。",
+    "rows": [
+      {
+        "fy": "FY2010",
+        "revenue": 230.8,
+        "netIncome": 50.7
+      },
+      {
+        "fy": "FY2011",
+        "revenue": 242.9,
+        "netIncome": 43.5
+      },
+      {
+        "fy": "FY2012",
+        "revenue": 226,
+        "netIncome": 40.9
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 231.1,
+        "netIncome": 46.8
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 196.2,
+        "netIncome": 23.9
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 199.6,
+        "netIncome": 24.1
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 212.2,
+        "netIncome": 27.4
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 199.7,
+        "netIncome": -2
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 214.9,
+        "netIncome": 32.3
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 223.2,
+        "netIncome": 83.2
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 245.4,
+        "netIncome": 61.9
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 283.2,
+        "netIncome": 55.8
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 285.4,
+        "netIncome": 62.4
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 341.2,
+        "netIncome": 52.4
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 450.4,
+        "netIncome": 105.9
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 651.8,
+        "netIncome": 206.4
+      }
+    ],
+    "src": [
+      "xbrl",
+      "k25"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-07 至 09）",
+    "revenue": 244,
+    "yoy": 38.6,
+    "netIncome": 64.5,
+    "grossMargin": 83.9,
+    "opMargin": 35.3,
+    "src": [
+      "q3r"
+    ]
+  },
+  "segments": [
+    {
+      "id": "product",
+      "title": "依藥品別",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "Mounjaro（糖尿病）",
+          "value": 229.7,
+          "prev": 115.4,
+          "desc": "每週一針的第二型糖尿病藥。2025 年在主要國家都上市，美國以外營收增為 3.6 倍。"
+        },
+        {
+          "name": "Zepbound（減重）",
+          "value": 135.4,
+          "prev": 49.3,
+          "desc": "與 Mounjaro 同成分的減重針劑，營收幾乎全在美國；銷量大增，單價下跌。"
+        },
+        {
+          "name": "Verzenio（乳癌）",
+          "value": 57.2,
+          "prev": 53.1,
+          "desc": "口服乳癌藥。美國只成長 1%，美國以外成長 20%。2028 年起適用 Medicare 政府價。"
+        },
+        {
+          "name": "Trulicity（糖尿病）",
+          "value": 42.8,
+          "prev": 52.5,
+          "desc": "上一代每週一針的糖尿病藥，營收連兩年下滑，美國的銷售兩年少了四成六。"
+        },
+        {
+          "name": "Taltz（乾癬）",
+          "value": 35.6,
+          "prev": 32.6,
+          "desc": "治療乾癬與脊椎關節炎的抗體針劑，2025 年成長 9%。"
+        },
+        {
+          "name": "Jardiance（糖尿病與心衰）",
+          "value": 34.3,
+          "prev": 33.4,
+          "desc": "與德國百靈佳殷格翰合作的口服藥，2025 年含 5.7 億美元的一次性與里程碑收入。"
+        },
+        {
+          "name": "其他藥品",
+          "value": 116.8,
+          "prev": 114.2,
+          "desc": "胰島素、其他抗癌藥、偏頭痛藥 Emgality、阿茲海默藥 Kisunla 與權利金等。"
+        }
+      ],
+      "note": "取自 10-K 的產品別營收表；前六項是 2025 年營收超過 30 億美元的藥，合計占 82%。",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依地區",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "美國",
+          "value": 434.8,
+          "prev": 303.8,
+          "desc": "占三分之二。Zepbound 主要在這裡賣，公司也在此直接對病人收現金價。"
+        },
+        {
+          "name": "歐洲",
+          "value": 115.6,
+          "prev": 69.2,
+          "desc": "一年多了三分之二。美國以外的成長主要來自 Mounjaro 在各國上市。"
+        },
+        {
+          "name": "其他地區",
+          "value": 60.6,
+          "prev": 42.7,
+          "desc": "美國、歐洲、日本與中國以外的所有市場，2025 年多了四成二。"
+        },
+        {
+          "name": "日本",
+          "value": 21.3,
+          "prev": 18.2,
+          "desc": "少數也用 Zepbound 這個品牌名賣減重藥的市場，政府每年調降藥價。"
+        },
+        {
+          "name": "中國",
+          "value": 19.5,
+          "prev": 16.6,
+          "desc": "Mounjaro 2026 年進入國家醫保目錄，換得銷量，單價大降。"
+        }
+      ],
+      "note": "依客戶所在地分類。",
+      "src": [
+        "k25",
+        "q3r"
+      ]
+    },
+    {
+      "id": "area",
+      "title": "依治療領域",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "心血管代謝",
+          "value": 482.2,
+          "prev": 295.2,
+          "desc": "糖尿病、減重與心血管用藥，占 74%，前一年是 66%。"
+        },
+        {
+          "name": "腫瘤",
+          "value": 93.8,
+          "prev": 87.5,
+          "desc": "乳癌藥 Verzenio 之外，還有血癌藥 Jaypirca、肺癌藥 Retevmo。"
+        },
+        {
+          "name": "免疫",
+          "value": 52.5,
+          "prev": 43.9,
+          "desc": "乾癬藥 Taltz、異位性皮膚炎藥 Ebglyss、腸道發炎藥 Omvoh。"
+        },
+        {
+          "name": "神經科學",
+          "value": 13.9,
+          "prev": 14.7,
+          "desc": "偏頭痛藥 Emgality 與阿茲海默藥 Kisunla；舊藥金普薩的權利已出售。"
+        },
+        {
+          "name": "其他",
+          "value": 9.4,
+          "prev": 9,
+          "desc": "不屬於上述四個領域的產品，加上部分合作收入，占營收 1.4%。"
+        }
+      ],
+      "note": null,
+      "src": [
+        "k25"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Mounjaro（猛健樂）",
+      "tag": "糖尿病針劑",
+      "body": "每週自己打一次的第二型糖尿病藥，成分 tirzepatide。在台灣，同一品牌也核准用於減重。2026 年第三季營收 107.2 億美元，年增 65%，美國以外已超過美國。常見副作用是噁心、腹瀉與嘔吐。",
+      "stat": {
+        "value": "293.3 億美元",
+        "label": "2026 年前三季營收"
+      },
+      "src": [
+        "q3q",
+        "label",
+        "tfda"
+      ]
+    },
+    {
+      "name": "Zepbound",
+      "tag": "減重針劑",
+      "body": "與 Mounjaro 同成分，也核准用於肥胖者的睡眠呼吸中止。試驗中最高劑量組 72 週平均減重 20.9%，安慰劑 3.1%。仿單有甲狀腺腫瘤的加框警語。美國自費小瓶裝 2025 年底起每月 299 到 449 美元。",
+      "stat": {
+        "value": "144.4 億美元",
+        "label": "2026 年前三季營收"
+      },
+      "src": [
+        "label",
+        "q3q",
+        "zpr"
+      ]
+    },
+    {
+      "name": "Foundayo",
+      "tag": "口服減重藥",
+      "body": "每天一顆的藥丸，成分 orforglipron，由日本中外製藥授權。它是小分子化合物，不怕胃酸，不必空腹吃。撐完 72 週的人平均減 12.4% 體重，比針劑少。美國 4 月核准減重，12 月再核准治糖尿病。",
+      "stat": {
+        "value": "1.84 億美元",
+        "label": "2026 Q3 營收"
+      },
+      "src": [
+        "fdy",
+        "q3r",
+        "k25",
+        "ft2"
+      ]
+    },
+    {
+      "name": "Verzenio（捷癌寧）",
+      "tag": "乳癌藥",
+      "body": "每天口服的標靶藥，擋住癌細胞分裂所需的蛋白質，用於荷爾蒙受體陽性的乳癌。美國成長停滯，2026 年第三季營收 15.1 億美元，年增 3%。2028 年起，美國 Medicare 會套用政府訂的價格。",
+      "stat": {
+        "value": "57.2 億美元",
+        "label": "2025 年營收"
+      },
+      "src": [
+        "k25",
+        "q3q"
+      ]
+    },
+    {
+      "name": "Trulicity（易週糖）",
+      "tag": "糖尿病針劑",
+      "body": "Mounjaro 之前的主力，每週一針，只作用在 GLP-1 一種受體。美國營收兩年從 54.3 億掉到 29.1 億美元。美國專利 2027 年到期，2028 年起 Medicare 也會套用政府訂價。",
+      "stat": {
+        "value": "42.8 億美元",
+        "label": "2025 年營收"
+      },
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "name": "Taltz（達癬治）",
+      "tag": "免疫用藥",
+      "body": "抗體針劑，擋住引發發炎的蛋白質，治療乾癬、乾癬性關節炎與脊椎關節炎。2026 年前三季營收 24.4 億美元，年減 3%。公司做了與 Zepbound 併用的三期試驗，對象是同時有乾癬與肥胖的人。",
+      "stat": {
+        "value": "35.6 億美元",
+        "label": "2025 年營收"
+      },
+      "src": [
+        "k25",
+        "q3q",
+        "q1r"
+      ]
+    },
+    {
+      "name": "Jardiance（恩排糖）",
+      "tag": "糖尿病與心衰藥",
+      "body": "百靈佳殷格翰開發的口服藥，讓多餘的糖從尿液排出，也用於心臟衰竭與慢性腎臟病。禮來依銷售表現分收入，合作到 2028 年底。它是美國 Medicare 第一批議價藥，2026 年起價格比定價低 66%。",
+      "stat": {
+        "value": "34.3 億美元",
+        "label": "2025 年營收"
+      },
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "name": "Kisunla（欣智樂）",
+      "tag": "阿茲海默藥",
+      "body": "每月點滴一次的抗體，清除早期患者腦中的類澱粉蛋白斑塊。仿單有加框警語：可能引起腦水腫或微出血，嚴重時危及生命，帶兩份 ApoE4 基因的人風險較高。台灣 2025 年 4 月核准。",
+      "stat": {
+        "value": "1.93 億美元",
+        "label": "2026 Q3 營收"
+      },
+      "src": [
+        "kisf",
+        "q3r",
+        "tfda"
+      ]
+    },
+    {
+      "name": "胰島素：Humalog 與 Onswik",
+      "tag": "糖尿病",
+      "body": "百年老本行。2023 年把 Humalog 的定價從 275 美元降到 66 美元，病人每月自付上限 35 美元；多州仍控告藥廠過去抬價。每週打一次的 Onswik 2026 年 9 月在美國核准，用於第二型糖尿病。",
+      "stat": {
+        "value": "35 美元",
+        "label": "美國每月自付上限"
+      },
+      "src": [
+        "wiki",
+        "k25",
+        "ons"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "2025 年底約 5 萬名員工，其中 2.7 萬在美國以外，1.2 萬做研發。人數從 2021 年的 3.5 萬人一路增加，2026 年 9 月到 51,388 人；2025 年大型藥廠合計少了逾 2.2 萬人，禮來是少數年年增員的一家。",
+    "headcount": [
+      {
+        "year": "2010",
+        "count": 38350,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2011",
+        "count": 38080,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2012",
+        "count": 38350,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2013",
+        "count": 37925,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2014",
+        "count": 39135,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 41275,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 41975,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 40655,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 38680,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 33625,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 35000,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 35000,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 39000,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 43000,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 47000,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 50000,
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "year": "2026",
+        "count": 51388,
+        "src": [
+          "keyf"
+        ]
+      }
+    ],
+    "headcountNote": "各年 12 月 31 日；2020 年起公司只公布約數。2026 年是 9 月 30 日官網數字。2019 年完成分拆 Elanco。",
+    "points": [
+      {
+        "title": "五年加聘 1.5 萬人",
+        "body": "員工從 2021 年的約 3.5 萬人增到 2025 年的約 5 萬人。公司說，美國各地的新廠會再帶來逾 3,000 個製造職缺。",
+        "src": [
+          "emp",
+          "k25",
+          "mfg",
+          "cuts"
+        ]
+      },
+      {
+        "title": "2017 年裁掉 3,500 人，關掉兩處研發據點",
+        "body": "Ricks 上任第一年宣布裁員約 8.5%，關閉紐澤西與上海的研發辦公室和愛荷華一座廠，目標每年省 5 億美元。前一年阿茲海默藥試驗失敗，當年類風濕藥又被美國退件。",
+        "src": [
+          "lay"
+        ]
+      },
+      {
+        "title": "薪酬中位數 125,100 美元，執行長是 293 倍",
+        "body": "2025 年 Ricks 總薪酬 3,669.8 萬美元，其中 2,332.5 萬是股票。委託書規定執行長要持有底薪 12 倍的股票，他的持股是 412 倍。",
+        "src": [
+          "pay",
+          "px26"
+        ]
+      },
+      {
+        "title": "偏好年輕業務員，和解付 240 萬美元",
+        "body": "美國平等就業機會委員會控告，2017 到 2021 年的「早期職涯」招募計畫設目標多請千禧世代，40 歲以上的應徵者被刷掉。公司 2023 年和解，計畫在提告前已停止。",
+        "src": [
+          "eeoc"
+        ]
+      },
+      {
+        "title": "公開批評家鄉的墮胎禁令",
+        "body": "2022 年 8 月印第安納州通過近乎全面禁止墮胎的法律，禮來說這會讓它更難吸引人才，不得不到州外找成長空間。",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "title": "大蕭條期間沒有裁掉任何人",
+        "body": "靠胰島素等產品的利潤撐過 1930 年代。員工歷史上多從內部升遷，1993 年才第一次從外面找執行長，是 AT&T 出身的 Randall Tobias。",
+        "src": [
+          "indy",
+          "wiki"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "David Ricks",
+        "role": "董事長兼執行長",
+        "note": "2017 年上任，在公司 29 年，曾主管生物藥事業",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Lucas Montarce",
+        "role": "財務長",
+        "note": "2024 年接任，之前管西班牙、葡萄牙與希臘業務",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Daniel Skovronsky",
+        "role": "科學長暨產品長，研究實驗室總裁",
+        "note": "醫師與科學家，主管全公司研發，在公司 15 年",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Kenneth Custer",
+        "role": "心血管代謝事業總裁",
+        "note": "2025 年接手最大事業群，之前是加拿大總經理",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Edgardo Hernandez",
+        "role": "製造營運總裁",
+        "note": "2021 年上任，主管全球擴廠，曾管法國 Fegersheim 廠",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Jacob Van Naarden",
+        "role": "腫瘤事業總裁，兼管併購",
+        "note": "2019 年隨 Loxo 併購加入，2025 年起負責找併購標的",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Ilya Yuffa",
+        "role": "美國事業總裁",
+        "note": "2027 年起升任全球市場總裁，接手退休的 Patrik Jonsson",
+        "src": [
+          "k25",
+          "lead"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "intro": "藥的原料與針劑多半自己做，工廠集中在印第安納、北卡羅來納、波多黎各與歐洲。最缺過的是無菌充填與注射筆組裝，所以把部分工作外包，2020 年以來並宣布在美國新建 10 座廠。公司不公布外包廠名單，下列充填與包裝廠來自台灣許可證、合作廠公告與媒體報導。",
+    "upstream": [
+      {
+        "name": "Celltrion",
+        "country": "南韓",
+        "tier": "原料藥",
+        "body": "2025 年底以 3.3 億美元接手禮來紐澤西廠，同時簽下 4.73 億美元合約，繼續替禮來做生物藥原料。",
+        "src": [
+          "cell"
+        ]
+      },
+      {
+        "name": "BSP Pharmaceuticals",
+        "country": "義大利",
+        "tier": "充填與注射筆",
+        "body": "台灣許可證列名的猛健樂小瓶裝製造廠。媒體 2024 年報導它替禮來充填，禮來當時不願證實。",
+        "src": [
+          "tfda",
+          "bsp"
+        ]
+      },
+      {
+        "name": "Resilience",
+        "country": "美國",
+        "tier": "充填與注射筆",
+        "body": "2023 年起合作，已產出逾 1.5 億劑。2026 年 7 月雙方宣布投資 7.5 億美元，在俄亥俄州做注射筆。",
+        "src": [
+          "res"
+        ]
+      },
+      {
+        "name": "Vetter",
+        "country": "德國",
+        "tier": "充填與注射筆",
+        "body": "台灣許可證列名的易週糖製造廠之一，廠址在德國拉芬斯堡。",
+        "src": [
+          "tfda"
+        ]
+      },
+      {
+        "name": "AndersonBrecon",
+        "country": "美國",
+        "tier": "充填與注射筆",
+        "body": "台灣許可證上猛健樂小瓶裝的另一家外部製造廠，位在伊利諾州羅克福德，負責包裝。",
+        "src": [
+          "tfda"
+        ]
+      },
+      {
+        "name": "Hovione",
+        "country": "葡萄牙",
+        "tier": "口服製劑",
+        "body": "台灣許可證列名的血癌藥 Jaypirca（杰百康）製造廠之一，與禮來自家的波多黎各、西班牙廠並列。",
+        "src": [
+          "tfda"
+        ]
+      },
+      {
+        "name": "康龍化成",
+        "country": "中國",
+        "tier": "口服製劑",
+        "body": "2026 年 3 月簽下 2 億美元合作，替中國市場準備口服減重藥 orforglipron 的產能。",
+        "src": [
+          "phar"
+        ]
+      },
+      {
+        "name": "輝達",
+        "country": "美國",
+        "tier": "設備",
+        "body": "超級電腦 LillyPod 用了 1,016 顆它的 GPU，2026 年 2 月在總部啟用，用來找新藥。",
+        "src": [
+          "nv"
+        ]
+      },
+      {
+        "name": "中外製藥",
+        "country": "日本",
+        "tier": "研發授權",
+        "body": "口服減重藥 orforglipron 的原發明公司，把全球權利授權給禮來，按淨銷售額收個位數到一成多的權利金。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "百靈佳殷格翰",
+        "country": "德國",
+        "tier": "研發授權",
+        "body": "Jardiance 的開發者。禮來依銷售表現分得收入，2025 年為 34.3 億美元，合作到 2028 年底。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "台大醫院",
+        "country": "台灣",
+        "tier": "臨床試驗",
+        "body": "禮來主導、在台灣進行中的 59 項試驗，有 44 項在台大醫院設點，是台灣參與最多的醫院。",
+        "src": [
+          "ct"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "McKesson",
+        "country": "美國",
+        "body": "美國三大藥品批發商之一。三家各占禮來 2025 年營收的 16% 到 24%，再把藥送到藥局、醫院和診所。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Cencora",
+        "country": "美國",
+        "body": "三大批發商之二。除了這三家，沒有任何客戶占禮來營收超過 10%。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Cardinal Health",
+        "country": "美國",
+        "body": "三大批發商之三。2025 年底，三家各占禮來應收帳款的 20% 到 29%。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "LillyDirect",
+        "country": "美國",
+        "body": "禮來自營的直售平台，自費病人憑處方買 Zepbound，宅配到家，或到近 4,600 家沃爾瑪藥局取貨。",
+        "src": [
+          "wal"
+        ]
+      },
+      {
+        "name": "CVS Caremark",
+        "country": "美國",
+        "body": "替雇主管理藥品給付的業者（PBM）。2025 年 7 月剔除 Zepbound，2026 年 10 月起重新列入。",
+        "src": [
+          "cvs"
+        ]
+      },
+      {
+        "name": "美國 Medicare",
+        "country": "美國",
+        "body": "2026 年 7 月起試辦給付減重藥，符合條件的長者每月自付 50 美元，計畫到 2027 年底。",
+        "src": [
+          "med"
+        ]
+      },
+      {
+        "name": "中國國家醫保",
+        "country": "中國",
+        "body": "2026 年初把 Mounjaro 納入給付目錄。中國第三季營收年增 69%，但美國以外的平均單價因此大降。",
+        "src": [
+          "q3q",
+          "q3r",
+          "k25"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "合成胜肽原料",
+        "body": "先做出四段短胜肽，再於連續流動的反應器裡一段段接起來，做成 tirzepatide。",
+        "place": "愛爾蘭 Kinsale"
+      },
+      {
+        "title": "配製與無菌充填",
+        "body": "原料溶成藥水，在無菌環境裝進注射器或小瓶。這一步的產能曾經最缺。",
+        "place": "印第安納、北卡羅來納"
+      },
+      {
+        "title": "組裝注射筆",
+        "body": "裝好藥的針筒與筆身組成一次用的自動注射筆。多劑量筆 KwikPen 也外包給 Resilience。",
+        "place": "北卡羅來納、俄亥俄"
+      },
+      {
+        "title": "冷藏配送",
+        "body": "未拆封要放 2 到 8°C。批發商送到藥局，自費單則由 LillyDirect 寄出。",
+        "place": "美國各地"
+      },
+      {
+        "title": "憑處方領藥",
+        "body": "醫師開處方，藥局、沃爾瑪或宅配交到病人手上；保險給不給付，價差很大。",
+        "place": "藥局"
+      },
+      {
+        "title": "每週打一次",
+        "body": "病人自己打在腹部、大腿或上臂。藥在體內的半衰期約 5 天，所以一週一針。",
+        "place": "家中"
+      }
+    ],
+    "stepsProduct": "一支 Zepbound 注射筆",
+    "taiwan": {
+      "body": "台灣叫猛健樂，2023 年 7 月取得許可證，2025 年新增減重適應症，藥從美國、義大利與西班牙進口。2025 年 9 月部分劑型控貨，10 月恢復。診所查詢健保署資料指出，到 2026 年 11 月健保仍未給付，要自費。許可證的製造廠沒有台灣廠商；關係最深的是臨床試驗，進行中的有 59 項。",
+      "src": [
+        "tfda",
+        "tvbs",
+        "nhi",
+        "ct",
+        "opop",
+        "dnews"
+      ]
+    },
+    "risk": "最脆弱的是單一成分。2026 年第三季有 66% 營收靠 tirzepatide，它的原料、充填與注射筆都要專用產線，新廠從動工到投產約要五年。年報說部分原料只有一家供應商，化學合成、試劑等也依賴中國廠商；中美關稅或法規變動會直接影響供貨。"
+  },
+  "strengths": [
+    {
+      "title": "一種成分一年賣 365 億美元",
+      "body": "2025 年兩個品牌占營收 56%。由禮來出資的直接比較試驗中，72 週減重 20.2%，對手 Wegovy 是 13.7%。",
+      "src": [
+        "k25",
+        "s5"
+      ]
+    },
+    {
+      "title": "主力藥專利到 2036 年",
+      "body": "tirzepatide 的化合物專利在美國到 2036 年、歐洲 2037 年、日本 2040 年，對手 semaglutide 在部分市場的專利已經到期。",
+      "src": [
+        "k25",
+        "opop"
+      ]
+    },
+    {
+      "title": "砸錢擴產，2026 年前三季 84.4 億美元",
+      "body": "資本支出比前一年同期多 59%。休士頓與維吉尼亞兩座廠 2026 年秋天動工，愛爾蘭與印第安納也在擴建。",
+      "src": [
+        "q3q",
+        "hou",
+        "vir",
+        "mfg"
+      ]
+    },
+    {
+      "title": "下一代減重藥已打贏自家產品",
+      "body": "三重受體藥 retatrutide 在 2026 年 12 月公布的試驗中，80 週平均減重 25.7%，Zepbound 是 20.3%，但停藥率也較高。",
+      "src": [
+        "ret"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "賣得多，單價一直跌",
+      "body": "2026 年第三季整體單價年減 15%，美國以外跌 29%。中國醫保、美國自費降價與政府協議價都在往下拉。",
+      "src": [
+        "q3r",
+        "q3q"
+      ]
+    },
+    {
+      "title": "口服市場落後諾和諾德",
+      "body": "諾和諾德的 Wegovy 藥丸早三個月上市，2026 年累計處方逾 800 萬張，自估占美國口服新病人約八成。Foundayo 減重效果也比針劑弱。",
+      "src": [
+        "novo",
+        "fdy"
+      ]
+    },
+    {
+      "title": "副作用訴訟累積",
+      "body": "2023 年 8 月起，用藥者控告 Mounjaro 等藥造成胃腸傷害或視神經病變，美國合併成兩件跨區訴訟，以色列與加拿大也有。",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "title": "政府訂價與舊帳",
+      "body": "Trulicity 與 Verzenio 2028 年起套用 Medicare 政府價。各州與民眾 2017 年起控告藥廠抬高胰島素價格，案子還在打。",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "title": "營收集中，舊藥專利將到期",
+      "body": "六種藥占 2025 年營收 82%。美國專利到期年：Trulicity 2027、Jardiance 2029、Taltz 2030。",
+      "src": [
+        "k25"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-27",
+      "title": "台灣食藥署說明欣智樂 2 件死亡通報",
+      "body": "上市後累計 49 件疑似不良反應，含 2 件死亡。食藥署說，一件無法判定與用藥的關聯，另一件調查中；通報不等於有因果關係。",
+      "src": [
+        "kist"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "歐盟核准口服藥 Foundayo",
+      "body": "用於成人減重與第二型糖尿病，是歐盟第一種同時有這兩項用途的小分子 GLP-1 藥。各國藥價仍要分別談。",
+      "src": [
+        "eu"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "美國核准 Foundayo 治療糖尿病",
+      "body": "4 月已核准減重，這次加上第二型糖尿病。仿單和其他同類藥一樣，有甲狀腺腫瘤的加框警語。",
+      "src": [
+        "ft2"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "新藥 retatrutide 減重效果勝過 Zepbound",
+      "body": "863 人試驗，80 週平均減重 25.7% 對 20.3%。因副作用停藥的比率是 7.9% 對 3.9%。預定 2027 年第一季送審。",
+      "src": [
+        "ret"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "股息調高 15%，再授權買回 300 億美元股票",
+      "body": "每季股息從 1.73 美元升到 1.99 美元，2027 年 3 月發放。舊的買回計畫還剩約 60 億美元額度。",
+      "src": [
+        "d8k"
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "title": "第三季營收增 39%，上修全年展望",
+      "body": "營收 244.0 億美元，淨利 64.5 億美元。併購新藥公司的費用讓每股少賺 4.57 美元，全年每股盈餘目標反而下修。",
+      "src": [
+        "q3r"
+      ]
+    },
+    {
+      "date": "2026-10-22",
+      "title": "維吉尼亞 50 億美元新廠動工",
+      "body": "生產抗癌抗體藥的原料與成品，預計 2030 年投產。一個月前，65 億美元的休士頓廠剛動工，會做 Foundayo。",
+      "src": [
+        "vir",
+        "hou"
+      ]
+    },
+    {
+      "date": "2026-09-24",
+      "title": "每週一次的胰島素 Onswik 獲美國核准",
+      "body": "只用於第二型糖尿病成人。公司說第一型患者用了嚴重低血糖的風險較高，所以不適用。",
+      "src": [
+        "ons"
+      ]
+    }
+  ],
+  "sources": {
+    "k25": {
+      "title": "Eli Lilly and Company Form 10-K for the fiscal year ended December 31, 2025",
+      "publisher": "Eli Lilly（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000013/lly-20251231.htm",
+      "date": "2026-02-12"
+    },
+    "xbrl": {
+      "title": "Eli Lilly and Company, XBRL company facts (10-K, 2008–2026)",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json",
+      "date": null
+    },
+    "q3r": {
+      "title": "Lilly reports third-quarter 2026 financial results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Eli Lilly（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
+      "date": "2026-10-29"
+    },
+    "q3q": {
+      "title": "Eli Lilly and Company Form 10-Q for the quarter ended September 30, 2026",
+      "publisher": "Eli Lilly（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000108/lly-20260930.htm",
+      "date": "2026-10-29"
+    },
+    "q1r": {
+      "title": "Lilly reports first-quarter 2026 financial results (Form 8-K, Exhibit 99.1)",
+      "publisher": "Eli Lilly（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000043/q126lillysalesandearningsp.htm",
+      "date": "2026-04-30"
+    },
+    "pcs": {
+      "title": "Rite Aid To Buy Lilly Unit",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/rite-aid-to-buy-lilly-unit/",
+      "date": "1998-11-17"
+    },
+    "bbg": {
+      "title": "Lilly Joins $1 Trillion Club in Weight-Loss Drug Fueled Climb",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2025-11-21/lilly-joins-1-trillion-club-in-weight-loss-drug-fueled-climb",
+      "date": "2025-11-21"
+    },
+    "cuts": {
+      "title": "Large pharma companies reduced headcounts by more than 22K in 2025 as $300B patent cliff looms",
+      "publisher": "Fierce Pharma",
+      "url": "https://www.fiercepharma.com/pharma/large-pharma-companies-reduced-headcount-over-22000-2025-300b-patent-cliff-looms",
+      "date": null
+    },
+    "dnews": {
+      "title": "Mounjaro / Zepbound 猛健樂是什麼？價格、台灣上市狀態與對手",
+      "publisher": "藥時事",
+      "url": "https://drugnews.com.tw/drugs/mounjaro.html",
+      "date": "2026-10-17"
+    },
+    "call": {
+      "title": "Eli Lilly (LLY) Q3 2026 Earnings Call Transcript",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/stocks/lly/transcripts/660130-q3-2026/",
+      "date": "2026-10-29"
+    },
+    "d8k": {
+      "title": "Eli Lilly and Company Form 8-K (dividend increase and $30 billion share repurchase program)",
+      "publisher": "Eli Lilly（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000127/lly-20261207.htm",
+      "date": "2026-12-07"
+    },
+    "cap": {
+      "title": "Eli Lilly (LLY) - Market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/eli-lilly/marketcap/",
+      "date": "2026-12-29"
+    },
+    "wiki": {
+      "title": "Eli Lilly and Company",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eli_Lilly_and_Company",
+      "date": null
+    },
+    "ency": {
+      "title": "Eli Lilly and Company (International Directory of Company Histories)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/eli-lilly-and-company",
+      "date": null
+    },
+    "indy": {
+      "title": "Eli Lilly and Company",
+      "publisher": "Encyclopedia of Indianapolis",
+      "url": "https://indyencyclopedia.org/eli-lilly-and-company/",
+      "date": "2021-06"
+    },
+    "doj": {
+      "title": "Eli Lilly and Company Agrees to Pay $1.415 Billion to Resolve Allegations of Off-Label Promotion of Zyprexa",
+      "publisher": "美國司法部",
+      "url": "https://www.justice.gov/opa/pr/eli-lilly-and-company-agrees-pay-1415-billion-resolve-allegations-label-promotion-zyprexa",
+      "date": "2009-01-15"
+    },
+    "keyf": {
+      "title": "Key facts",
+      "publisher": "Eli Lilly",
+      "url": "https://www.lilly.com/about/key-facts",
+      "date": "2026-09-30"
+    },
+    "emp": {
+      "title": "Eli Lilly and Company (LLY) Number of Employees 1989-2025",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/stocks/lly/employees/",
+      "date": null
+    },
+    "mfg": {
+      "title": "Manufacturing & quality",
+      "publisher": "Eli Lilly",
+      "url": "https://www.lilly.com/medicines/safety/manufacturing-quality",
+      "date": null
+    },
+    "tfda": {
+      "title": "未註銷藥品許可證資料集",
+      "publisher": "衛生福利部食品藥物管理署",
+      "url": "https://data.fda.gov.tw/data/opendata/export/37/json",
+      "date": "2026-12"
+    },
+    "px26": {
+      "title": "Eli Lilly and Company 2026 Proxy Statement (Form DEF 14A)",
+      "publisher": "Eli Lilly（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000029/lly-20260317.htm",
+      "date": "2026-03-20"
+    },
+    "pay": {
+      "title": "Eli Lilly and Co executive salaries and CEO pay ratio",
+      "publisher": "Salary.com",
+      "url": "https://www.salary.com/research/executive-compensation/lilly-eli-and-co-executive-salary",
+      "date": null
+    },
+    "lead": {
+      "title": "Lilly announces leadership changes: Patrik Jonsson to retire, Ilya Yuffa named president, Lilly Global Markets",
+      "publisher": "Eli Lilly",
+      "url": "https://investor.lilly.com/node/55181",
+      "date": "2026-10-27"
+    },
+    "r1t": {
+      "title": "Lilly becomes first drugmaker to hit $1 trillion valuation on weight-loss demand",
+      "publisher": "Reuters（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/news/lilly-becomes-first-drugmaker-join-145237391.html",
+      "date": "2025-11-21"
+    },
+    "bd5": {
+      "title": "Lilly shares soar on Mounjaro sales, pushing market value above $500 billion",
+      "publisher": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/lilly-mounjaro-obesity-second-quarter-stock-value/690224/",
+      "date": "2023-08-08"
+    },
+    "fdy": {
+      "title": "Lilly's oral GLP-1 Foundayo wins FDA approval in obesity",
+      "publisher": "MedCity News",
+      "url": "https://medcitynews.com/2026/04/eli-lilly-oral-glp-1-fda-approval-foundayo-orforglipron-obesity-weight-loss-lly/",
+      "date": "2026-04-01"
+    },
+    "fdp": {
+      "title": "Lilly answers Novo's GLP-1 pill with highly anticipated FDA nod for Foundayo",
+      "publisher": "Fierce Pharma",
+      "url": "https://www.fiercepharma.com/pharma/lilly-answers-novos-glp-1-pill-highly-anticipated-fda-nod-foundayo",
+      "date": "2026-04-01"
+    },
+    "ft2": {
+      "title": "Foundayo approved for treatment of type 2 diabetes",
+      "publisher": "Healio",
+      "url": "https://www.healio.com/news/endocrinology/20261211/foundayo-approved-for-treatment-of-type-2-diabetes",
+      "date": "2026-12-11"
+    },
+    "eu": {
+      "title": "European Commission approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for weight management and type 2 diabetes in adults",
+      "publisher": "Eli Lilly（PR Newswire）",
+      "url": "https://www.prnewswire.com/news-releases/european-commission-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-weight-management-and-type-2-diabetes-in-adults-302969356.html",
+      "date": "2026-12-16"
+    },
+    "ret": {
+      "title": "Lilly's retatrutide beats Zepbound for the obesity efficacy crown",
+      "publisher": "Drug Discovery & Development",
+      "url": "https://www.drugdiscoverytrends.com/lillys-retatrutide-beats-zepbound-for-the-obesity-efficacy-crown/",
+      "date": "2026-12-07"
+    },
+    "label": {
+      "title": "ZEPBOUND (tirzepatide) injection, Prescribing Information",
+      "publisher": "美國食品藥物管理局",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217806Orig1s050lbl.pdf",
+      "date": "2026-12"
+    },
+    "kisf": {
+      "title": "FDA approves treatment for adults with Alzheimer's disease",
+      "publisher": "美國食品藥物管理局",
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-adults-alzheimers-disease",
+      "date": "2024-07-02"
+    },
+    "kisp": {
+      "title": "FDA approves Lilly's Alzheimer's drug Kisunla",
+      "publisher": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/lilly-alzheimers-drug-fda-approval-kisunla-donanemab/720497/",
+      "date": "2024-07-02"
+    },
+    "kist": {
+      "title": "失智新藥2件死亡通報 食藥署：尚無法判定用藥關聯性",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/ahel/202612270049.aspx",
+      "date": "2026-12-27"
+    },
+    "cvs": {
+      "title": "CVS Caremark delivers affordability and access to GLP-1 weight management medications with expanded coverage options",
+      "publisher": "CVS Health",
+      "url": "https://www.cvshealth.com/news/company-news/cvs-caremark-delivers-affordability-and-access-to-glp-1-weight-management-medications-with-expanded-coverage-options.html",
+      "date": "2026-05-28"
+    },
+    "med": {
+      "title": "Medicare GLP-1 Bridge: GLP-1 drugs for $50 a month",
+      "publisher": "美國 Medicare",
+      "url": "https://www.medicare.gov/publications/12234-medicare-glp-1-bridge-glp-1-drugs-for-50-a-month.pdf",
+      "date": null
+    },
+    "bsp": {
+      "title": "With Catalent sale concerns, Lilly allegedly adds GLP-1 CDMOs",
+      "publisher": "BioProcess International",
+      "url": "https://bioprocessintl.com/facilities-capacity/with-catalent-sale-concerns-lilly-allegedly-adds-glp-1-cdmos",
+      "date": null
+    },
+    "res": {
+      "title": "Resilience, Lilly to invest $750M to scale Cincinnati production of injectable",
+      "publisher": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/resilience-lilly-invest-750m-scale-cincinnati-production-injectable/826729/",
+      "date": "2026-07-30"
+    },
+    "cell": {
+      "title": "Celltrion opens production site in New Jersey",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20260106/celltrion-opens-production-site-in-new-jersey",
+      "date": "2026-01-06"
+    },
+    "phar": {
+      "title": "Lilly to spend $3B expanding China manufacturing for orforglipron",
+      "publisher": "BioPharma Dive",
+      "url": "https://biopharmadive.com/news/lilly-china-manufacturing-expand-orforglipron/814413",
+      "date": "2026-03-11"
+    },
+    "nv": {
+      "title": "Lilly's AI factory goes live",
+      "publisher": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/lilly-ai-factory-live/",
+      "date": "2026-02-26"
+    },
+    "sol": {
+      "title": "Lilly Alzheimer's Drug Fails to Slow Memory Loss, Shares Plunge",
+      "publisher": "Reuters（Fox Business）",
+      "url": "https://www.foxbusiness.com/markets/lilly-alzheimers-drug-fails-to-slow-memory-loss-shares-plunge",
+      "date": "2016-11-23"
+    },
+    "lay": {
+      "title": "Eli Lilly to lay off 8.5 percent of employees in bid to cut costs",
+      "publisher": "News-Medical",
+      "url": "https://www.news-medical.net/news/20170907/Eli-Lilly-to-lay-off-85-percent-of-employees-in-bid-to-cut-costs.aspx",
+      "date": "2017-09-07"
+    },
+    "eeoc": {
+      "title": "Lilly to Pay $2.4 Million to Settle Nationwide EEOC Age Discrimination Lawsuit",
+      "publisher": "美國平等就業機會委員會",
+      "url": "https://www.eeoc.gov/newsroom/lilly-pay-24-million-settle-nationwide-eeoc-age-discrimination-lawsuit",
+      "date": "2023-10-11"
+    },
+    "ozac": {
+      "title": "FDA Approves Prozac as an Antidepressant",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/health-and-medicine/fda-approves-prozac-antidepressant",
+      "date": null
+    },
+    "off": {
+      "title": "Lilly CEO: 'It's time to go back on offense'",
+      "publisher": "Reuters（Yahoo News）",
+      "url": "https://news.yahoo.com/lilly-ceo-39-39-time-back-offense-39-205429350--finance.html",
+      "date": null
+    },
+    "imc": {
+      "title": "ImClone Systems",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ImClone_Systems",
+      "date": null
+    },
+    "nsf": {
+      "title": "rDNA insulin",
+      "publisher": "美國國家科學基金會",
+      "url": "https://www.nsf.gov/impacts/biotechnology/rdna-insulin",
+      "date": null
+    },
+    "ons": {
+      "title": "U.S. FDA approves Lilly's Onswik (insulin efsitora alfa-gobe), once-weekly basal insulin",
+      "publisher": "Eli Lilly",
+      "url": "https://investor.lilly.com/node/54946",
+      "date": "2026-09-24"
+    },
+    "nhi": {
+      "title": "瘦瘦針有健保嗎？猛健樂糖尿病和減重差在哪、哪些腸泌素才有給付",
+      "publisher": "蒼嵐健康美學診所",
+      "url": "https://azurebeauty56.com/doctor-column/check-mounjaro-nhi-coverage/",
+      "date": "2026-11-27"
+    },
+    "tvbs": {
+      "title": "減重、降血脂「神藥」缺貨？食藥署揭最新狀況",
+      "publisher": "TVBS 健康 2.0",
+      "url": "https://health.tvbs.com.tw/nutrition/358898",
+      "date": "2025-11-10"
+    },
+    "opop": {
+      "title": "減肥藥 GLP-1 在賺什麼？猛健樂、週纖達、口服減肥藥是誰的藥，台股公司做到哪一段",
+      "publisher": "OP 投資理財學院",
+      "url": "https://opop.tw/glp-1-weight-loss-drug-taiwan-stocks-supply-chain/",
+      "date": "2026-12-15"
+    },
+    "ct": {
+      "title": "ClinicalTrials.gov API: studies led by Eli Lilly and Company with sites in Taiwan",
+      "publisher": "ClinicalTrials.gov",
+      "url": "https://clinicaltrials.gov/search?lead=Eli%20Lilly%20and%20Company&locn=Taiwan&aggFilters=status:rec%20act",
+      "date": "2026-12-30"
+    },
+    "leb": {
+      "title": "Governor Braun Strengthens Indiana's Leadership in Advanced Manufacturing and Life Sciences With Lilly Investment",
+      "publisher": "Indiana Economic Development Corporation",
+      "url": "https://iedc.in.gov/events/news/details/2026/05/06/governor-braun-strengthens-indiana-s-leadership-in-advanced-manufacturing-and-life-sciences-with-lilly-investment-in-the-central-indiana-region",
+      "date": "2026-05-06"
+    },
+    "hou": {
+      "title": "Eli Lilly Starts Building Record $6.5B Houston Manufacturing Facility",
+      "publisher": "Bisnow",
+      "url": "https://bisnow.com/news/houston/construction-development/eli-lilly-breaks-ground-record-breaking-manufacturing-facility-generation-park",
+      "date": "2026-09-21"
+    },
+    "vir": {
+      "title": "Eli Lilly breaks ground on $5B Virginia manufacturing site",
+      "publisher": "Virginia Business",
+      "url": "https://virginiabusiness.com/eli-lilly-5b-virginia-manufacturing-site-groundbreaking/",
+      "date": "2026-10-22"
+    },
+    "wal": {
+      "title": "LillyDirect and Walmart Pharmacy launch first retail pick-up option with direct-to-consumer pricing for Zepbound",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2025/10/29/lillydirect-and-walmart-pharmacy-launch-first-retail-pick-up-option-with-direct-to-consumer-pricing-for-zepbound",
+      "date": "2025-10-29"
+    },
+    "zpr": {
+      "title": "Lilly lowers price of Zepbound (tirzepatide) single-dose vials",
+      "publisher": "Eli Lilly",
+      "url": "https://investor.lilly.com/node/53466",
+      "date": "2025-12-01"
+    },
+    "novo": {
+      "title": "Novo Nordisk Company Announcement, first nine months of 2026 (Form 6-K)",
+      "publisher": "Novo Nordisk（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000353278/000162828026069805/caq32026.htm",
+      "date": "2026-11-04"
+    },
+    "s5": {
+      "title": "SURMOUNT-5: Greater Loss of Weight, Waist Circumference With Tirzepatide Than Semaglutide",
+      "publisher": "American College of Cardiology",
+      "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2025/07/10/09/09/SURMOUNT-5",
+      "date": "2025-07-10"
+    }
+  }
+}

@@ -1,0 +1,1177 @@
+{
+  "slug": "walmart",
+  "sites": {
+    "intro": "總部在阿肯色州小鎮本頓維爾，科技團隊分在加州與印度。員工有四分之三在美國，9% 在墨西哥。貨物靠美國 192 座、海外 179 座配送設施流動，近年也自己蓋牛奶廠與牛肉分切廠。",
+    "items": [
+      {
+        "name": "沃爾瑪總部園區",
+        "city": "本頓維爾",
+        "country": "美國",
+        "lat": 36.366,
+        "lng": -94.2,
+        "kind": "總部",
+        "body": "2025 年啟用，350 英畝，12 棟木構造辦公樓，約 1.5 萬人上班，托育中心可收 500 多名幼兒。",
+        "src": [
+          "xho",
+          "xtim",
+          "xwiki",
+          "xkid"
+        ]
+      },
+      {
+        "name": "Walton's 5&10 與沃爾瑪博物館",
+        "city": "本頓維爾",
+        "country": "美國",
+        "lat": 36.372,
+        "lng": -94.209,
+        "kind": "門市",
+        "body": "創辦人 1950 年開的五分錢店舊址，現在是免費參觀的博物館，仍賣懷舊小物。",
+        "src": [
+          "xmus",
+          "xsam"
+        ]
+      },
+      {
+        "name": "Sunnyvale 科技園區",
+        "city": "桑尼維爾",
+        "country": "美國",
+        "lat": 37.405,
+        "lng": -122.01,
+        "kind": "研發",
+        "body": "2025 年 4 月啟用，向 Meta 轉租，可容納約 2,000 名科技人員；2026 年裁員 306 人。",
+        "src": [
+          "xibt"
+        ]
+      },
+      {
+        "name": "Brooksville 區域配送中心",
+        "city": "布魯克斯維爾",
+        "country": "美國",
+        "lat": 28.555,
+        "lng": -82.388,
+        "kind": "物流",
+        "body": "2017 年起在這裡測試 Symbotic 倉儲機器人，後來決定推到全部 42 座區域配送中心。",
+        "src": [
+          "xsy21"
+        ]
+      },
+      {
+        "name": "Baytown 進口配送中心",
+        "city": "貝敦",
+        "country": "美國",
+        "lat": 29.735,
+        "lng": -94.977,
+        "kind": "物流",
+        "body": "靠近港口，約 460 萬平方英尺，先收下進口貨存放，再補給各區域配送中心。",
+        "src": [
+          "xseam"
+        ]
+      },
+      {
+        "name": "Stockton 電商出貨中心",
+        "city": "史塔克頓",
+        "country": "美國",
+        "lat": 37.958,
+        "lng": -121.291,
+        "kind": "物流",
+        "body": "2026 年 10 月啟用，逾 90 萬平方英尺，自動倉把出貨步驟從 12 個減到 5 個。",
+        "src": [
+          "xsto"
+        ]
+      },
+      {
+        "name": "Robinson 牛奶廠",
+        "city": "羅賓森",
+        "country": "美國",
+        "lat": 31.468,
+        "lng": -97.115,
+        "kind": "生產",
+        "body": "2026 年 4 月啟用的第三座自營牛奶廠，投資逾 3.5 億美元，供應 650 多家店。",
+        "src": [
+          "xmilk"
+        ]
+      },
+      {
+        "name": "Olathe 牛肉分切廠",
+        "city": "奧拉西",
+        "country": "美國",
+        "lat": 38.881,
+        "lng": -94.819,
+        "kind": "生產",
+        "body": "2025 年 6 月啟用，第一座完全自營的牛肉分切包裝廠，創造逾 600 個職缺。",
+        "src": [
+          "xbeef"
+        ]
+      },
+      {
+        "name": "墨西哥與中美洲事業",
+        "city": "墨西哥城",
+        "country": "墨西哥",
+        "lat": 19.433,
+        "lng": -99.133,
+        "kind": "辦公室",
+        "body": "最大的海外市場，墨西哥有 3,389 家店。子公司 Walmex 在當地股市單獨上市。",
+        "src": [
+          "xmx",
+          "xih"
+        ]
+      },
+      {
+        "name": "沃爾瑪加拿大總部",
+        "city": "密西沙加",
+        "country": "加拿大",
+        "lat": 43.62,
+        "lng": -79.67,
+        "kind": "辦公室",
+        "body": "1994 年買下 Woolco 進入加拿大，現有 401 家店，合作的本地供應商近 2,000 家。",
+        "src": [
+          "xca",
+          "xih"
+        ]
+      },
+      {
+        "name": "沃爾瑪中國",
+        "city": "深圳",
+        "country": "中國",
+        "lat": 22.543,
+        "lng": 114.058,
+        "kind": "門市",
+        "body": "1996 年在這裡開出中國第一家購物廣場與山姆會員店，如今全中國有 340 家店。",
+        "src": [
+          "xcn"
+        ]
+      },
+      {
+        "name": "Flipkart 與沃爾瑪科技團隊",
+        "city": "班加羅爾",
+        "country": "印度",
+        "lat": 12.972,
+        "lng": 77.594,
+        "kind": "研發",
+        "body": "印度電商 Flipkart 2007 年在這裡創立。沃爾瑪全球科技團隊也在當地、清奈與古爾岡設點。",
+        "src": [
+          "xin",
+          "xfk"
+        ]
+      },
+      {
+        "name": "沃爾瑪智利總部",
+        "city": "聖地牙哥",
+        "country": "智利",
+        "lat": -33.449,
+        "lng": -70.669,
+        "kind": "辦公室",
+        "body": "2009 年買下當地龍頭 D&S，以 Lider 等品牌經營 402 家店。",
+        "src": [
+          "xcl"
+        ]
+      },
+      {
+        "name": "非洲第一家沃爾瑪",
+        "city": "約翰尼斯堡",
+        "country": "南非",
+        "lat": -26.204,
+        "lng": 28.047,
+        "kind": "門市",
+        "body": "2025 年 11 月開幕。2011 年就入主當地的 Massmart，14 年後才掛上自己的招牌。",
+        "src": [
+          "xaf",
+          "xih"
+        ]
+      },
+      {
+        "name": "中美洲總部",
+        "city": "聖荷西",
+        "country": "哥斯大黎加",
+        "lat": 9.928,
+        "lng": -84.091,
+        "kind": "辦公室",
+        "body": "管理五國 957 家店，品牌以平價店 Palí 與 Despensa Familiar 為主。",
+        "src": [
+          "xcam"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "越庫配送",
+      "tag": "物流",
+      "lead": "貨車開進倉庫，貨不上架，直接換到另一台車送去門市。",
+      "body": "傳統倉庫收到貨要先上架，門市要貨時再撿出來，同一箱貨搬兩次，還占空間與資金。越庫把倉庫當成轉運站：供應商的卡車停在一側月台，貨箱卸下後上輸送帶，依門市分流，直接裝進另一側等著的出貨卡車。一座區域配送中心的輸送帶最長 12 英里，平均服務 90 到 100 家店。這套做法要靠準確的銷售預測，事先算好每家店要幾箱。季節性或提早進口的貨，還是得先入庫存放。沃爾瑪的配送中心多半兩種做法並行。",
+      "why": "貨停在倉庫的時間短，省下大筆倉儲費用。省下的成本反映在售價上，就能長期維持天天低價，不必靠促銷拉客。",
+      "diagram": null,
+      "src": [
+        "xbeh",
+        "xsy21",
+        "xseam",
+        "xcd",
+        "xmr",
+        "xum"
+      ]
+    },
+    {
+      "name": "Retail Link",
+      "tag": "銷售資料共享",
+      "lead": "每刷一次條碼，總部和供應商都看得到，哪家店的貨快賣完了。",
+      "body": "零售商過去把銷售數字當機密，供應商只能猜該做多少貨。沃爾瑪 1983 年起用條碼收銀，1987 年用衛星把各店資料傳回總部，1992 年推出 Retail Link，讓供應商直接查自家商品賣得多快、還剩多少，1996 年改成上網就能用。台灣的特力集團就靠讀取各店庫存，自動替沃爾瑪補貨出船。代價是主導權跟著資料移到零售商手上，製造商得照它的節奏生產。",
+      "why": "顧問公司 AMR Research 當年估計，沃爾瑪的進貨成本比多數對手低 5% 到 10%。補貨抓得準，倉庫堆的貨就少。",
+      "diagram": {
+        "type": "flow",
+        "title": "一次結帳怎麼變成下一次補貨",
+        "steps": [
+          {
+            "icon": "checkout",
+            "label": "結帳刷條碼",
+            "note": "賣掉什麼，當下就記錄"
+          },
+          {
+            "icon": "satellite",
+            "label": "傳回總部",
+            "note": "1987 年起用自有衛星網"
+          },
+          {
+            "icon": "database",
+            "label": "彙整資料",
+            "note": "算出各店銷售與庫存"
+          },
+          {
+            "icon": "factory",
+            "label": "供應商備貨",
+            "note": "看自家商品賣多快"
+          },
+          {
+            "icon": "truck",
+            "label": "配送中心出車",
+            "note": "依各店要的量配貨"
+          },
+          {
+            "icon": "shelf",
+            "label": "補上貨架",
+            "note": "客人再買，循環重來"
+          }
+        ],
+        "loop": true
+      },
+      "src": [
+        "xcio",
+        "xcw",
+        "xith",
+        "xseam"
+      ]
+    },
+    {
+      "name": "電子貨架標籤",
+      "tag": "門市科技",
+      "lead": "把貨架上的紙價標換成小螢幕，改價錢和找貨都能用手機遙控。",
+      "body": "一家沃爾瑪賣逾 12 萬項商品，每週有幾千筆價格要更新，以前店員得一張張換紙標。電子標籤由中央系統定價、店員核准後一次更新，原本兩天的工作縮短成幾分鐘。標籤上的 LED 燈還能閃光，指引店員補貨、撿線上訂單，2026 年 10 月起客人也能用 App 讓它發亮。外界擔心它方便隨時調價，公司的說法是多半在非購物時段更新，標籤沒有鏡頭，也不認得客人。",
+      "why": "省下的工時可以拿去撿線上訂單和服務客人。標價和收銀機一致，也減少客人發現價格不符的情況。",
+      "diagram": {
+        "type": "compare",
+        "title": "換價標這件事，前後差在哪",
+        "left": {
+          "title": "紙標籤",
+          "icon": "tag",
+          "points": [
+            "店員走遍貨架逐張更換",
+            "一輪改價要花兩天",
+            "找商品只能靠眼睛"
+          ]
+        },
+        "right": {
+          "title": "電子標籤",
+          "icon": "phone",
+          "points": [
+            "手機操作，一次更新",
+            "幾分鐘就改完",
+            "閃燈指出商品位置",
+            "標價和結帳價一致"
+          ]
+        }
+      },
+      "src": [
+        "xdsl",
+        "xsh",
+        "xli",
+        "xlet"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下適用美國員工，全職與兼職的資格略有不同。時薪員工第一天就開始累積有薪假，把病假、事假與特休合併計算。",
+    "items": [
+      {
+        "cat": "醫療與保險",
+        "title": "低保費醫療險",
+        "value": "38.30 美元",
+        "body": "2026 年每兩週保費的最低價，全職與符合資格的兼職都能投保，多數方案含免費線上看診。",
+        "src": [
+          "xben",
+          "xesg"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "免費心理諮商",
+        "value": "20 次",
+        "body": "到職第一天起，本人與每位同住家人每年各有 20 次免費諮商，不必先參加公司的醫療險。",
+        "src": [
+          "xben"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "產假加育嬰假",
+        "value": "16 週",
+        "body": "全職時薪媽媽有 10 週產假加 6 週育嬰假，都支薪；官網寫最長可到 22 週。2026 財年有 32,500 人請過。",
+        "src": [
+          "xesg",
+          "xwork"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "生育與收養補助",
+        "value": "2 萬美元",
+        "body": "不孕治療最高補助 2 萬美元；代理孕母或收養另補助最多 2 萬美元，全職時薪員工要先做滿一年。",
+        "src": [
+          "xesg"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "學費課本公司付",
+        "value": "73,400 人",
+        "body": "2026 財年的 Live Better U 註冊人數。課程從高中學歷、英語、AI 證照，到供應鏈與電腦科學學士。",
+        "src": [
+          "xesg",
+          "xlbu"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "退休金對等提撥",
+        "value": "6%",
+        "body": "做滿一年後，員工存 1 美元，公司就配 1 美元，上限是薪資的 6%。2026 財年在美國共提撥 18.9 億美元。",
+        "src": [
+          "xben",
+          "xesg",
+          "xk26"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "買自家股票有加碼",
+        "value": "15%",
+        "body": "每年前 1,800 美元，公司加碼 15%，最多 270 美元。參加的人有 83.7% 是時薪員工。",
+        "src": [
+          "xben",
+          "xesg"
+        ]
+      },
+      {
+        "cat": "員工優惠",
+        "title": "購物九折",
+        "value": "10%",
+        "body": "幾乎所有食品與正價日用品都打九折，門市員工另外免費拿到 Walmart+ 與山姆 Plus 會員。",
+        "src": [
+          "xesg",
+          "xbun"
+        ]
+      },
+      {
+        "cat": "工作方式",
+        "title": "班表提早公布",
+        "value": "2 週",
+        "body": "門市員工兩週前就知道班表，可用 App 換班或加班。全職可申請固定班，每週最多 40 小時。",
+        "src": [
+          "xwork",
+          "xesg"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "亞馬遜",
+      "country": "美國",
+      "field": "電商與日用品",
+      "body": "2025 年營收首度超過沃爾瑪，差距來自雲端事業。沃爾瑪用門市就近送貨反擊，美國電商一季成長 23%。",
+      "metric": {
+        "label": "2025 年營收",
+        "value": "7,169 億美元"
+      },
+      "src": [
+        "xnpr",
+        "xq3p"
+      ]
+    },
+    {
+      "name": "好市多",
+      "country": "美國",
+      "field": "付費會員賣場",
+      "body": "山姆會員店最直接的對手，全球有 939 家賣場、8,410 萬名付費會員。2026 年食品市占超越克羅格。",
+      "metric": {
+        "label": "2026 財年營收",
+        "value": "3,032 億美元"
+      },
+      "src": [
+        "xcost",
+        "xsmn"
+      ]
+    },
+    {
+      "name": "克羅格",
+      "country": "美國",
+      "field": "傳統超市",
+      "body": "在 35 州經營 2,697 家超市。食品市占被好市多擠到第三，宣布投入 50 億美元降價搶客。",
+      "metric": {
+        "label": "美國食品市占（Numerator）",
+        "value": "8.2%"
+      },
+      "src": [
+        "xkr",
+        "xsmn"
+      ]
+    },
+    {
+      "name": "Target",
+      "country": "美國",
+      "field": "百貨型量販店",
+      "body": "主打有設計感、價格不高的商品，門市也兼做出貨倉。有 1,995 家店，營收已連兩年下滑。",
+      "metric": {
+        "label": "2025 財年營收",
+        "value": "1,048 億美元"
+      },
+      "src": [
+        "xtgt"
+      ]
+    },
+    {
+      "name": "Dollar General",
+      "country": "美國",
+      "field": "平價折扣店",
+      "body": "美國店數最多的折扣零售商，有 20,893 家，集中在南部與中西部，是沃爾瑪美國店數的四倍多。",
+      "metric": {
+        "label": "2025 財年營收",
+        "value": "427 億美元"
+      },
+      "src": [
+        "xdg",
+        "xfact"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "創辦人 Sam Walton 的後代透過家族公司持有約 44% 股份。沃爾瑪每股一票，沒有特別投票權，但這個比例對表決結果影響極大。2026 年股東會選出的 11 席董事，只有兩席是家族成員。家族信託從 2025 年底到 2026 年 6 月賣出約 2,000 萬股。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "沃爾頓家族（Walton Enterprises）",
+        "type": "創辦人",
+        "pct": 44.11,
+        "note": "2026-04-10，含家族信託的 6.44%"
+      },
+      {
+        "name": "先鋒集團",
+        "type": "機構",
+        "pct": 5.41,
+        "note": "旗下五個申報單位合計"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 4.47,
+        "note": "依 13F 股數自行換算"
+      },
+      {
+        "name": "道富",
+        "type": "機構",
+        "pct": 2.4,
+        "note": null
+      },
+      {
+        "name": "景順",
+        "type": "機構",
+        "pct": 1.88,
+        "note": "一年內增為 5.5 倍"
+      },
+      {
+        "name": "Geode Capital",
+        "type": "機構",
+        "pct": 1.38,
+        "note": null
+      }
+    ],
+    "src": [
+      "xpx",
+      "x13f",
+      "xblk"
+    ]
+  },
+  "capital": {
+    "intro": "資本支出四年內加倍，2026 財年花了 266.4 億美元，六成多投在美國的供應鏈、技術與電商服務，美國新開門市只占 5%。股票買回隨股價與現金彈性調整，股利已連續 53 年調高。公司沒有單獨揭露研發費用。",
+    "rows": [
+      {
+        "fy": "FY2022",
+        "rnd": null,
+        "capex": 131.1,
+        "buyback": 97.9,
+        "dividend": 61.5
+      },
+      {
+        "fy": "FY2023",
+        "rnd": null,
+        "capex": 168.6,
+        "buyback": 99.2,
+        "dividend": 61.1
+      },
+      {
+        "fy": "FY2024",
+        "rnd": null,
+        "capex": 206.1,
+        "buyback": 27.8,
+        "dividend": 61.4
+      },
+      {
+        "fy": "FY2025",
+        "rnd": null,
+        "capex": 237.8,
+        "buyback": 44.9,
+        "dividend": 66.9
+      },
+      {
+        "fy": "FY2026",
+        "rnd": null,
+        "capex": 266.4,
+        "buyback": 80.9,
+        "dividend": 75.1
+      }
+    ],
+    "note": "財年結束於 1 月 31 日。資本支出是購置不動產與設備的現金支出，不含融資租賃。FY2027 的資本支出，公司預計約占淨銷售額 4%。",
+    "src": [
+      "xx",
+      "xk26",
+      "xdiv",
+      "xq3r"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2018",
+      "name": "Flipkart",
+      "value": 160,
+      "body": "印度電商約 77% 股權。後來再向少數股東加碼，2024 年初持股約 85%。",
+      "src": [
+        "xk19",
+        "xk26"
+      ]
+    },
+    {
+      "year": "1999",
+      "name": "Asda",
+      "value": 110,
+      "body": "當時英國第三大零售商，有 229 家店。2021 年賣掉，淨收回 96 億美元。",
+      "src": [
+        "xk00",
+        "xk22"
+      ]
+    },
+    {
+      "year": "2016",
+      "name": "Jet.com",
+      "value": 33,
+      "body": "電商新創，創辦人接管美國電商。2020 年關站，訪客導到 Walmart.com。",
+      "src": [
+        "xjet",
+        "xjw"
+      ]
+    },
+    {
+      "year": "2011",
+      "name": "Massmart",
+      "value": 25,
+      "body": "南非零售商 51% 股權，約 290 家店。2022 年 11 月把其餘股份也買下。",
+      "src": [
+        "xq12",
+        "xk25"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "Vizio",
+      "value": 23,
+      "body": "智慧電視品牌，用來賣廣告。Omdia 指出，現在只在沃爾瑪與山姆會員店販售。",
+      "src": [
+        "xviz",
+        "xomd"
+      ]
+    },
+    {
+      "year": "2009",
+      "name": "D&S（智利）",
+      "value": 15.5,
+      "body": "智利最大食品零售商約 58% 股權，當時有 197 家店，現在超過 400 家。",
+      "src": [
+        "xds",
+        "xcl"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Vibe.co",
+      "value": 10,
+      "body": "自助式串流電視廣告平台，8 月完成，併入廣告事業 Walmart Connect。",
+      "src": [
+        "xq3q",
+        "xvib"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "沃爾瑪自己的排放多來自用電、冷藏櫃冷媒與車隊，2026 財年降了 7.5%，但沒達到原訂十年減 35% 的目標。供應商生產與顧客使用的排放是自身的 44 倍，還在增加。",
+    "items": [
+      {
+        "label": "2026 財年自身排放（範疇一加二）",
+        "value": "1,440 萬公噸",
+        "note": "年減 7.5%，比 2016 財年少 24.6%",
+        "src": [
+          "xesg"
+        ]
+      },
+      {
+        "label": "2026 財年供應鏈排放（範疇三）",
+        "value": "6.35 億公噸",
+        "note": "公司估算值，前一年是 6.18 億",
+        "src": [
+          "xesg"
+        ]
+      },
+      {
+        "label": "再生能源占用電比例",
+        "value": "53.3%",
+        "note": "含各地電網裡的再生電力",
+        "src": [
+          "xesg",
+          "xcli"
+        ]
+      },
+      {
+        "label": "2025 年營運廢棄物回收再利用率",
+        "value": "84.0%",
+        "note": "全球不含印度，目標是 90%",
+        "src": [
+          "xesg"
+        ]
+      },
+      {
+        "label": "美國門市的電動車快充站",
+        "value": "逾 1,300 座",
+        "note": "2026 財年底，分布 280 多處",
+        "src": [
+          "xcli"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "沃爾瑪為什麼能賣得那麼便宜？",
+      "a": "它用龐大的採購量壓低進價，貨由自己的配送設施轉運，減少中間成本。定價採「天天低價」，少辦短期促銷，銷量好預測，庫存也少。公司還有「天天低成本」原則，2026 財年營業費用占淨銷售額 20.9%，省下的錢再拿去降價。",
+      "src": [
+        "xk26",
+        "xedl",
+        "xum"
+      ]
+    },
+    {
+      "q": "營收 7,000 多億美元，為什麼只賺 200 多億？",
+      "a": "零售業進貨就花掉大半。2026 財年每收 100 美元，約 75 美元是商品成本，21 美元是薪資、租金與折舊等費用，營業利益約 4 美元，扣掉利息與稅，剩 3 美元出頭。所以廣告與會員費這類進貨成本低的收入，對獲利特別重要。",
+      "src": [
+        "xk26"
+      ]
+    },
+    {
+      "q": "沃爾瑪為什麼在德國和南韓失敗？",
+      "a": "德國已有 Aldi、Lidl 等低價超市，沃爾瑪買來的兩家連鎖地點又差，價格壓不過對手，要求店員微笑、喊口號也讓當地人不習慣。南韓的店多在市區外，偏重電器與衣服，對手則主打生鮮食品。兩地都在 2006 年撤出。",
+      "src": [
+        "xcbs",
+        "xreg"
+      ]
+    },
+    {
+      "q": "山姆會員店和好市多差在哪裡？",
+      "a": "兩家都收年費、賣大包裝。山姆是沃爾瑪的事業，美國有 603 家，年費 50 或 110 美元；好市多全球 939 家，美國年費 65 美元起。好市多大得多，2026 財年營收 3,032 億美元，山姆美國事業是 955 億。台灣只有好市多，共 14 家。",
+      "src": [
+        "xk26",
+        "xfact",
+        "xcost"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "一年賣 44.6 億根香蕉",
+      "body": "重量是 17 億磅。公司算過，把香蕉頭尾相接約有 52.8 萬英里，夠從地球到月球來回一趟。",
+      "src": [
+        "xban"
+      ]
+    },
+    {
+      "title": "歡呼口號來自網球工廠",
+      "body": "員工開會時會喊「給我一個 W」。創辦人妻子 Helen 回憶，靈感來自參觀首爾東邊一家網球工廠，工人一起喊口號、做體操。",
+      "src": [
+        "xche"
+      ]
+    },
+    {
+      "title": "創辦人在華爾街跳呼拉舞",
+      "body": "Sam Walton 答應員工，公司稅前利潤率若達到 8%，他就到華爾街跳呼拉舞。1984 年他真的去跳了。",
+      "src": [
+        "xhis"
+      ]
+    },
+    {
+      "title": "配送網從租來的車庫開始",
+      "body": "1960 年代的第一個倉儲點，是一間租來的車庫。到 2016 年，自家卡車司機一年合計要開 7 億英里。",
+      "src": [
+        "xbeh"
+      ]
+    },
+    {
+      "title": "博物館展出五美元理髮椅",
+      "body": "本頓維爾的沃爾瑪博物館收藏了 Sam 與弟弟 Bud 剪 5 美元頭髮時坐的椅子，附設冰淇淋店還賣 Sam 最愛的奶油胡桃口味。",
+      "src": [
+        "xmus"
+      ]
+    }
+  ],
+  "sources": {
+    "xk26": {
+      "title": "Walmart 2026 Annual Report (Form 10-K for the fiscal year ended January 31, 2026)",
+      "publisher": "Walmart 投資人關係",
+      "url": "https://stock.walmart.com/_assets/_5bb4b0137bcb7c329b4b74e982c643dd/walmart/db/950/9988/annual_report/Walmart+2026+Annual+Report.pdf",
+      "date": "2026-03-13"
+    },
+    "xfact": {
+      "title": "Location Facts",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/location-facts",
+      "date": "2026-10-31"
+    },
+    "xesg": {
+      "title": "Walmart FY2026 ESG Report",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2026/FY2026-Walmart-ESG-Report.pdf",
+      "date": "2026-07-29"
+    },
+    "xho": {
+      "title": "Frequently Asked Questions: Home Office",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/newhomeoffice/faq-new-home-office",
+      "date": null
+    },
+    "xtim": {
+      "title": "Mass Timber Construction",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/newhomeoffice/our-approach/mass-timber",
+      "date": null
+    },
+    "xwiki": {
+      "title": "Walmart",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Walmart",
+      "date": null
+    },
+    "xmus": {
+      "title": "The Walmart Museum",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/walmart-museum",
+      "date": null
+    },
+    "xsam": {
+      "title": "Sam Walton",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sam_Walton",
+      "date": null
+    },
+    "xibt": {
+      "title": "Walmart Is Cutting 300+ More Tech Jobs as WARN Notices Reveal Fresh Layoffs",
+      "publisher": "International Business Times UK",
+      "url": "https://www.ibtimes.co.uk/walmart-job-cuts-sunnyvale-tech-campus-1805005",
+      "date": "2026-06-25"
+    },
+    "xsy21": {
+      "title": "Chain Reaction: We're Partnering with Symbotic to Bring High-Tech Automation to Our Supply Chain",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2021/07/14/chain-reaction-were-partnering-with-symbotic-to-bring-high-tech-automation-to-our-supply-chain",
+      "date": "2021-07-14"
+    },
+    "xseam": {
+      "title": "A Brief Primer on Walmart's Distribution Network",
+      "publisher": "On the Seams",
+      "url": "https://ontheseams.substack.com/p/a-brief-primer-on-walmarts-distribution",
+      "date": "2024-12-04"
+    },
+    "xsto": {
+      "title": "Walmart Opens Next-Generation Fulfillment Center in Stockton",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/10/stockton-next-generation-fulfillment-center",
+      "date": "2026-10-08"
+    },
+    "xmilk": {
+      "title": "Walmart Opens Third Owned and Operated Milk Processing Facility in Robinson, Texas",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/04/29/walmart-opens-third-owned-and-operated-milk-processing-facility-in-robinson-texas-creating-more-than-400-new-jobs",
+      "date": "2026-04-29"
+    },
+    "xbeef": {
+      "title": "Walmart Opens First Owned and Operated Case-Ready Beef Facility in Olathe, Kansas",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2025/06/27/walmart-opens-first-owned-and-operated-case-ready-beef-facility-in-olathe-kansas",
+      "date": "2025-06-27"
+    },
+    "xmx": {
+      "title": "Walmart in Mexico",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/markets/mexico",
+      "date": "2026-10-31"
+    },
+    "xcn": {
+      "title": "Walmart China",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/markets/china",
+      "date": "2026-10-31"
+    },
+    "xin": {
+      "title": "Walmart in India",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/markets/india",
+      "date": "2026-10-31"
+    },
+    "xca": {
+      "title": "Walmart Canada",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/markets/canada",
+      "date": "2026-10-31"
+    },
+    "xcl": {
+      "title": "Walmart Chile",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/markets/chile",
+      "date": "2026-10-31"
+    },
+    "xaf": {
+      "title": "Walmart in Africa",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/markets/africa",
+      "date": "2026-10-31"
+    },
+    "xih": {
+      "title": "History of Walmart International",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/about/history",
+      "date": null
+    },
+    "xcam": {
+      "title": "Walmart in Central America",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/markets/central-america",
+      "date": "2026-10-31"
+    },
+    "xbeh": {
+      "title": "A Behind-the-Scenes Look at How Walmart Delivers",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2016/06/02/a-behind-the-scenes-look-at-how-walmart-delivers",
+      "date": "2016-06-02"
+    },
+    "xmr": {
+      "title": "Managing Walmart's Supply Chain – Cross-Docking and Other Tools",
+      "publisher": "Market Realist",
+      "url": "https://marketrealist.com/2015/02/managing-walmarts-supply-chain-cross-docking-tools",
+      "date": "2015-02-18"
+    },
+    "xcd": {
+      "title": "Cross-docking",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cross-docking",
+      "date": null
+    },
+    "xcio": {
+      "title": "45 Years of Wal-Mart History: A Technology Time Line",
+      "publisher": "CIO",
+      "url": "https://www.cio.com/article/274537/infrastructure-45-years-of-wal-mart-history-a-technology-time-line.html",
+      "date": "2007-10-17"
+    },
+    "xcw": {
+      "title": "A New Supply Chain Forged",
+      "publisher": "Computerworld",
+      "url": "https://www.computerworld.com/article/1337937/a-new-supply-chain-forged.html",
+      "date": "2002-09-30"
+    },
+    "xith": {
+      "title": "特力集團如何以 IT 驅動轉型，帶領貿易與零售兩大核心向前衝",
+      "publisher": "iThome",
+      "url": "https://www.ithome.com.tw/people/148129",
+      "date": "2021-12-09"
+    },
+    "xdsl": {
+      "title": "New Tech, Better Outcomes: Digital Shelf Labels Are a Win for Customers and Associates",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2024/06/06/new-tech-better-outcomes-digital-shelf-labels-are-a-win-for-customers-and-associates",
+      "date": "2024-06-06"
+    },
+    "xsh": {
+      "title": "How the Shelf Got Smarter and Our Jobs Got Easier",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/03/02/how-the-shelf-got-smarter-and-our-jobs-got-easier",
+      "date": "2026-03-02"
+    },
+    "xli": {
+      "title": "Can't Find It? Walmart Can Light the Way",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/10/cant-find-it-walmart-can-light-the-way",
+      "date": "2026-10-01"
+    },
+    "xlet": {
+      "title": "A Letter from Our CEO",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/09/a-letter-from-our-ceo",
+      "date": "2026-09-25"
+    },
+    "xben": {
+      "title": "Our Benefits",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/working-at-walmart/benefits",
+      "date": "2026"
+    },
+    "xwork": {
+      "title": "Life at Walmart: Careers, Culture & Growth",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/working-at-walmart",
+      "date": null
+    },
+    "xlbu": {
+      "title": "Live Better U",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/working-at-walmart/live-better-u",
+      "date": null
+    },
+    "xkid": {
+      "title": "Little Squiggles Children's Enrichment Center",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/newhomeoffice/explore-the-new-campus/childcare-center",
+      "date": null
+    },
+    "xnpr": {
+      "title": "Amazon dethrones Walmart as the world's biggest company by sales",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2026/02/19/nx-s1-5719173",
+      "date": "2026-02-19"
+    },
+    "xq3p": {
+      "title": "Walmart Q3 FY27 Financial Presentation (Form 8-K, Exhibit 99.2)",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningspresentationfy27.htm",
+      "date": "2026-11-19"
+    },
+    "xcost": {
+      "title": "Costco Wholesale Corporation Form 10-K for the fiscal year ended August 30, 2026",
+      "publisher": "Costco（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+      "date": "2026-10-07"
+    },
+    "xsmn": {
+      "title": "Kroger receives more bad news with market share",
+      "publisher": "Supermarket News",
+      "url": "https://www.supermarketnews.com/grocery-trends-data/kroger-receives-more-bad-news-with-market-share",
+      "date": "2026-10-28"
+    },
+    "xkr": {
+      "title": "The Kroger Co. Form 10-K for the fiscal year ended January 31, 2026",
+      "publisher": "Kroger（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926037723/kr-20260131x10k.htm",
+      "date": "2026-03-31"
+    },
+    "xtgt": {
+      "title": "Target Corporation Form 10-K for the fiscal year ended January 31, 2026",
+      "publisher": "Target（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000016/tgt-20260131.htm",
+      "date": "2026-03-11"
+    },
+    "xdg": {
+      "title": "Dollar General Corporation Form 10-K for the fiscal year ended January 30, 2026",
+      "publisher": "Dollar General（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926032325/dg-20260130x10k.htm",
+      "date": "2026-03-20"
+    },
+    "xpx": {
+      "title": "Walmart Inc. 2026 Proxy Statement (Schedule 14A)",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm",
+      "date": "2026-04-23"
+    },
+    "x13f": {
+      "title": "Who Holds Walmart Inc. (WMT)? Top 13F Holders at Q3 2026",
+      "publisher": "sec-api.io",
+      "url": "https://sec-api.io/insights/who-holds-walmart-inc-wmt-top-13f-holders-at-q3-2026-walton-enterprises-44-1-vanguard-5-4-sec-filing-analysis",
+      "date": "2026-12-14"
+    },
+    "xblk": {
+      "title": "BlackRock, Inc. Form 13F-HR for the quarter ended September 30, 2026",
+      "publisher": "BlackRock（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/2012383/000201238326003985/",
+      "date": "2026-11-13"
+    },
+    "xx": {
+      "title": "Walmart Inc. XBRL company facts（資本支出、股票回購、股利）",
+      "publisher": "U.S. SEC（EDGAR XBRL API）",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "date": null
+    },
+    "xdiv": {
+      "title": "Walmart Raises Annual Dividend to $0.99 Per Share, Marking 53rd Consecutive Year of Dividend Increases",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/02/19/walmart-raises-annual-dividend-to-0-99-per-share-marking-53rd-consecutive-year-of-dividend-increases",
+      "date": "2026-02-19"
+    },
+    "xq3r": {
+      "title": "Walmart Q3 FY27 Earnings Release (Form 8-K, Exhibit 99.1)",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningsreleasefy27q3.htm",
+      "date": "2026-11-19"
+    },
+    "xk19": {
+      "title": "Walmart Form 10-K for fiscal year 2019",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416919000016/wmtform10-kx1312019.htm",
+      "date": "2019-03-28"
+    },
+    "xk00": {
+      "title": "Wal-Mart Stores, Inc. Form 10-K for the fiscal year ended January 31, 2000",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/0000104169-00-000002.txt",
+      "date": "2000-04-17"
+    },
+    "xk22": {
+      "title": "Walmart Form 10-K for fiscal year 2022",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416922000012/wmt-20220131.htm",
+      "date": "2022-03-18"
+    },
+    "xk25": {
+      "title": "Walmart Form 10-K for fiscal year 2025",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm",
+      "date": "2025-03-14"
+    },
+    "xjet": {
+      "title": "Walmart Agrees to Acquire Jet.com, One of the Fastest Growing e-Commerce Companies in the U.S.",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2016/08/08/walmart-agrees-to-acquire-jet-com-one-of-the-fastest-growing-e-commerce-companies-in-the-u-s",
+      "date": "2016-08-08"
+    },
+    "xjw": {
+      "title": "Jet.com",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jet.com",
+      "date": null
+    },
+    "xq12": {
+      "title": "Wal-Mart Stores, Inc. Form 10-Q for the quarter ended April 30, 2012",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000144530512001926/wmt430201210-q.htm",
+      "date": "2012"
+    },
+    "xviz": {
+      "title": "Walmart Completes Acquisition of VIZIO",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2024/12/03/walmart-completes-acquisition-of-vizio",
+      "date": "2024-12-03"
+    },
+    "xomd": {
+      "title": "The Smart TV Data and Platform War Reshaping the TV OS Market",
+      "publisher": "Omdia",
+      "url": "https://omdia.tech.informa.com/blogs/2026/july/the-smart-tv-data-and-platform-war-reshaping-the-tv-os-market",
+      "date": "2026-07"
+    },
+    "xds": {
+      "title": "Wal-Mart Stores, Inc. Prospectus Supplement (Form 424B2)",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312509061626/d424b2.htm",
+      "date": "2009-03"
+    },
+    "xq3q": {
+      "title": "Walmart Inc. Form 10-Q for the quarter ended October 31, 2026",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm",
+      "date": "2026-11-30"
+    },
+    "xvib": {
+      "title": "Walmart Completes Acquisition of Vibe.co",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/08/04/walmart-completes-acquisition-of-vibe-co",
+      "date": "2026-08-04"
+    },
+    "xcli": {
+      "title": "Climate Resilience, Energy, and Emissions",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/purpose/esgreport/climate-resilience-energy-and-emissions",
+      "date": "2026-07-29"
+    },
+    "xedl": {
+      "title": "Every Day Low Prices",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/everyday-affordability/every-day-low-prices",
+      "date": null
+    },
+    "xcbs": {
+      "title": "Wal-Mart's German Flop",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/wal-marts-german-flop",
+      "date": "2006-08-02"
+    },
+    "xreg": {
+      "title": "Why Walmart Did Not Succeed in South Korea",
+      "publisher": "Regent Global Business Review",
+      "url": "https://regent.edu/journal/regent-global-business-review/why-walmart-did-not-succeed-in-south-korea",
+      "date": "2008-04"
+    },
+    "xban": {
+      "title": "It's Bananas",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2025/10/02/its-bananas",
+      "date": "2025-10-02"
+    },
+    "xche": {
+      "title": "50 Years of Cheer",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/walmart-museum/50-year-cheer",
+      "date": "2026"
+    },
+    "xhis": {
+      "title": "Walmart History",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/history",
+      "date": null
+    },
+    "xum": {
+      "title": "Benefits of Wal-Mart's Cross Docking Network",
+      "publisher": "University of Massachusetts Amherst（Isenberg School of Management）",
+      "url": "https://supernet.isenberg.umass.edu/visuals/crossdock/tsld019.htm",
+      "date": null
+    },
+    "xfk": {
+      "title": "Flipkart",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Flipkart",
+      "date": null
+    },
+    "xbun": {
+      "title": "Meet Your $120 Life Hack: Walmart+ and Sam's Club Plus, Together",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/10/meet-your-120-life-hack",
+      "date": "2026-10-20"
+    }
+  }
+}

@@ -1,0 +1,1889 @@
+{
+  "slug": "walmart",
+  "nameZh": "沃爾瑪",
+  "nameEn": "Walmart",
+  "legal": "Walmart Inc.",
+  "ticker": "NASDAQ: WMT",
+  "listed": true,
+  "ipo": {
+    "date": "1970-10-01",
+    "note": "每股 16.5 美元；1972 年在紐約證交所掛牌，2025-12-09 改到那斯達克"
+  },
+  "founded": "1962-07-02",
+  "founders": [
+    "Sam Walton",
+    "James \"Bud\" Walton"
+  ],
+  "hq": {
+    "zh": "美國阿肯色州本頓維爾",
+    "lat": 36.366,
+    "lng": -94.2
+  },
+  "ceo": {
+    "name": "John Furner",
+    "since": "2026-02",
+    "note": "1993 年從時薪店員做起，接替 Doug McMillon"
+  },
+  "tagline": "大量進貨、天天低價，門市兼做電商倉庫，賺取薄利",
+  "summary": "沃爾瑪靠低價與巨量進貨賺薄利，全球有 11,019 家店、約 210 萬名員工。2026 財年營收 7,131.6 億美元，淨利率約 3%，年營收首度被亞馬遜超過。近年的成長多半來自電商，門市兼當出貨倉，廣告與會員費也跟著變大。2026 年 2 月 John Furner 接任執行長，同一週市值首次突破 1 兆美元，年底回到 0.987 兆美元。",
+  "asOf": "2026-12-29",
+  "facts": [
+    {
+      "label": "FY2026 營收",
+      "value": "7,131.6 億美元",
+      "note": "年增 4.7%；財年結束於 2026-01-31",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "label": "FY2026 淨利",
+      "value": "218.9 億美元",
+      "note": "每收 100 美元，約賺 3.1 美元",
+      "src": [
+        "k26",
+        "xbrl"
+      ]
+    },
+    {
+      "label": "FY2026 電商銷售",
+      "value": "1,504 億美元",
+      "note": "年增 24%，占商品銷售額 21%",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "label": "全球門市",
+      "value": "11,019 家",
+      "note": "2026-10-31；分布 19 國，美國占 5,211 家",
+      "src": [
+        "fact"
+      ]
+    },
+    {
+      "label": "員工",
+      "value": "約 210 萬人",
+      "note": "2026 年 1 月底；美國約 160 萬人",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "0.987 兆美元",
+      "note": "2026-12-29，全球第 15；2 月首次破 1 兆",
+      "src": [
+        "cmc",
+        "bbg"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "沃爾瑪從阿肯色州小鎮的廉價雜貨店起家，靠自建倉庫、衛星網路與壓低開銷，一州一州往外鋪店，1990 年成為美國最大零售商。之後的海外擴張有成有敗。2016 年起它買下電商公司，並把 4,600 家美國門市改造成出貨據點。",
+    "eras": [
+      {
+        "years": "1945–1969",
+        "title": "從加盟五分錢店，到第一家沃爾瑪",
+        "body": "Sam Walton 退伍後借來 2 萬美元，1945 年頂下阿肯色州 Newport 的 Ben Franklin 加盟雜貨店。房東不肯續租，他 1950 年搬到本頓維爾重開。1962 年他在 Rogers 開出第一家沃爾瑪折扣店，專挑小鎮、用低毛利衝量。1967 年有 24 家店，年銷售 1,270 萬美元。",
+        "src": [
+          "wsam",
+          "hist"
+        ]
+      },
+      {
+        "years": "1970–1987",
+        "title": "上市籌錢，先蓋倉庫再鋪店",
+        "body": "1970 年以每股 16.5 美元上市，隔年啟用第一座配送中心。門市開在離倉庫一天車程內，由自家車隊送貨。1980 年年銷售破 10 億美元，1983 年開出第一家山姆會員店，並把收銀機電腦化。1987 年建成當時美國最大的民營衛星通訊網，總部能即時掌握各店狀況。",
+        "src": [
+          "hist",
+          "wsam",
+          "cio"
+        ]
+      },
+      {
+        "years": "1988–2004",
+        "title": "購物廣場賣起生鮮，並走出美國",
+        "body": "1988 年第一家購物廣場開幕，把超市和日用百貨放進同一家店，同年 David Glass 接執行長。1991 年在墨西哥城開出第一家海外店，1994 年買下加拿大 122 家 Woolco，1996 年進中國，1999 年以約 110 億美元買下英國 Asda。2002 年首度登上《財星》美國五百大第一名。",
+        "src": [
+          "hist",
+          "k00"
+        ]
+      },
+      {
+        "years": "2005–2015",
+        "title": "卡崔娜救災出名，德國與南韓退場",
+        "body": "2005 年卡崔娜颶風後，沃爾瑪派出 2,450 車次，許多貨車比聯邦救災單位早到。隔年賣掉南韓 16 家、德國 85 家店，德國一處就損失 10 億美元。它轉往新興市場，2009 年取得智利 D&S，2011 年買下南非 Massmart 51% 股權。2015 年宣布兩年投入 27 億美元，替美國員工加薪。",
+        "src": [
+          "kat",
+          "fork",
+          "cbsde",
+          "wiki",
+          "hist"
+        ]
+      },
+      {
+        "years": "2016–2026",
+        "title": "買電商、把門市變倉庫，市值破兆",
+        "body": "2016 年花 33 億美元買 Jet.com，四年後關站；2018 年入主印度 Flipkart。2021 年賣掉 Asda 與日本西友多數股權。2024 年股票 1 拆 3，並買下電視品牌 Vizio。2025 年 12 月改掛那斯達克，隔年 2 月 John Furner 接執行長，市值破 1 兆美元。",
+        "src": [
+          "jet",
+          "jetw",
+          "fk",
+          "hist",
+          "viz",
+          "nas",
+          "bbg"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1945",
+        "title": "Sam Walton 頂下第一家雜貨店",
+        "body": "Newport 的 Ben Franklin 加盟店，三年內年銷售從 8 萬衝到 22.5 萬美元。",
+        "kind": "founding",
+        "src": [
+          "wsam"
+        ]
+      },
+      {
+        "date": "1962-07-02",
+        "title": "第一家沃爾瑪在 Rogers 開幕",
+        "body": "位在阿肯色州西北部，店名叫 Wal-Mart Discount City。",
+        "kind": "founding",
+        "src": [
+          "hist",
+          "wsam"
+        ]
+      },
+      {
+        "date": "1970-10-01",
+        "title": "股票公開上市",
+        "body": "每股 16.5 美元，用籌到的資金蓋倉庫與新店。",
+        "kind": "finance",
+        "src": [
+          "hist",
+          "wiki"
+        ]
+      },
+      {
+        "date": "1972",
+        "title": "在紐約證券交易所掛牌",
+        "body": "當時有 51 家店，年銷售 7,800 萬美元。",
+        "kind": "finance",
+        "src": [
+          "hist"
+        ]
+      },
+      {
+        "date": "1983-04",
+        "title": "第一家山姆會員店開幕",
+        "body": "在奧克拉荷馬州 Midwest City，是繳年費才能進場的倉儲賣場。",
+        "kind": "product",
+        "src": [
+          "hist",
+          "wikih"
+        ]
+      },
+      {
+        "date": "1987",
+        "title": "衛星通訊網完工",
+        "body": "花費約 2,400 萬美元，把所有門市的語音、資料與影像接回總部。",
+        "kind": "infra",
+        "src": [
+          "hist",
+          "cio",
+          "sncut"
+        ]
+      },
+      {
+        "date": "1988",
+        "title": "第一家購物廣場開幕",
+        "body": "在密蘇里州 Washington，生鮮超市與日用百貨一次買齊。",
+        "kind": "product",
+        "src": [
+          "hist"
+        ]
+      },
+      {
+        "date": "1991",
+        "title": "在墨西哥城開出第一家海外店",
+        "body": "與當地零售商 Cifra 合資，開的是山姆會員店。",
+        "kind": "deal",
+        "src": [
+          "hist"
+        ]
+      },
+      {
+        "date": "1992-04-05",
+        "title": "創辦人 Sam Walton 過世，享年 74 歲",
+        "body": "當時有 1,928 家店、37.1 萬名員工；長子 Rob Walton 接任董事長。",
+        "kind": "people",
+        "src": [
+          "hist",
+          "wsam"
+        ]
+      },
+      {
+        "date": "1999-07",
+        "title": "買下英國第三大零售商 Asda",
+        "body": "收購價約 110 億美元，取得 229 家店。",
+        "kind": "deal",
+        "src": [
+          "k00"
+        ]
+      },
+      {
+        "date": "2005-09",
+        "title": "卡崔娜風災派出 2,450 車次",
+        "body": "多次比聯邦緊急事務管理署更早抵達災區，並捐出 1,700 萬美元現金。",
+        "kind": "infra",
+        "src": [
+          "kat",
+          "fork"
+        ]
+      },
+      {
+        "date": "2006-07-28",
+        "title": "宣布退出德國",
+        "body": "85 家店賣給 Metro，損失 10 億美元；5 月才以 8.82 億美元賣掉南韓 16 家店。",
+        "kind": "deal",
+        "src": [
+          "cbsde",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2016-08-08",
+        "title": "宣布以 33 億美元買 Jet.com",
+        "body": "創辦人 Marc Lore 接管美國電商；Jet 網站在 2020 年 6 月關閉。",
+        "kind": "deal",
+        "src": [
+          "jet",
+          "jetw"
+        ]
+      },
+      {
+        "date": "2018-08-18",
+        "title": "完成入股印度電商 Flipkart",
+        "body": "花 160 億美元取得約 77% 股權，2024 年初持股升到約 85%。",
+        "kind": "deal",
+        "src": [
+          "fk",
+          "k19",
+          "k26"
+        ]
+      },
+      {
+        "date": "2020",
+        "title": "推出 Walmart+ 付費會員",
+        "body": "付費後享有門市外送、免運與加油折扣等福利。",
+        "kind": "product",
+        "src": [
+          "hist",
+          "k26"
+        ]
+      },
+      {
+        "date": "2024-02-26",
+        "title": "股票 1 拆 3 後開始交易",
+        "body": "總股數從約 27 億股變 81 億股，公司說是為了讓員工買得起整股。",
+        "kind": "finance",
+        "src": [
+          "spl"
+        ]
+      },
+      {
+        "date": "2024-12-03",
+        "title": "以 23 億美元買下電視品牌 Vizio",
+        "body": "看中它的電視作業系統，用來賣廣告；Vizio 有逾 1,900 萬個活躍帳號。",
+        "kind": "deal",
+        "src": [
+          "viz"
+        ]
+      },
+      {
+        "date": "2025-12-09",
+        "title": "從紐約證交所改到那斯達克掛牌",
+        "body": "股票代號仍是 WMT，隔年 1 月納入那斯達克 100 指數。",
+        "kind": "finance",
+        "src": [
+          "nas",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2026-02-01",
+        "title": "John Furner 接任執行長",
+        "body": "接替做了 12 年的 Doug McMillon，三大事業部主管同時換人。",
+        "kind": "people",
+        "src": [
+          "fur",
+          "lead"
+        ]
+      },
+      {
+        "date": "2026-02-03",
+        "title": "市值首次突破 1 兆美元",
+        "body": "收盤價 127.71 美元；零售業裡在它之前只有亞馬遜做到。",
+        "kind": "finance",
+        "src": [
+          "bbg",
+          "alj"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "1996-12-31",
+      "value": 0.0522,
+      "note": "營收正要突破 1,000 億美元",
+      "src": [
+        "cmc",
+        "hist"
+      ]
+    },
+    {
+      "date": "1999-12-31",
+      "value": 0.308,
+      "note": "一年增加 70%，年底市值到 2019 年才再超過這個數字",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2015-12-31",
+      "value": 0.196,
+      "note": "一年少掉 29%，比 1999 年底還低",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2024-12-31",
+      "value": 0.736,
+      "note": "一年增加 73%",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2026-02-03",
+      "value": 1,
+      "note": "首次突破 1 兆美元",
+      "src": [
+        "bbg"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "value": 0.987,
+      "note": "全球第 15，比一年前約多一成",
+      "src": [
+        "cmc"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "財年結束於 1 月 31 日，FY2026 是 2025 年 2 月到 2026 年 1 月。營收含會員費等收入；淨利是歸屬沃爾瑪股東的 GAAP 淨利。",
+    "rows": [
+      {
+        "fy": "FY2010",
+        "revenue": 4080.8,
+        "netIncome": 143.7
+      },
+      {
+        "fy": "FY2011",
+        "revenue": 4218.5,
+        "netIncome": 163.9
+      },
+      {
+        "fy": "FY2012",
+        "revenue": 4465.1,
+        "netIncome": 157.0
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 4686.5,
+        "netIncome": 170.0
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 4762.9,
+        "netIncome": 160.2
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 4856.5,
+        "netIncome": 163.6
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 4821.3,
+        "netIncome": 146.9
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 4858.7,
+        "netIncome": 136.4
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 5003.4,
+        "netIncome": 98.6
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 5144.1,
+        "netIncome": 66.7
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 5239.6,
+        "netIncome": 148.8
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 5591.5,
+        "netIncome": 135.1
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 5727.5,
+        "netIncome": 136.7
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 6112.9,
+        "netIncome": 116.8
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 6481.2,
+        "netIncome": 155.1
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 6809.9,
+        "netIncome": 194.4
+      },
+      {
+        "fy": "FY2026",
+        "revenue": 7131.6,
+        "netIncome": 218.9
+      }
+    ],
+    "src": [
+      "xbrl",
+      "k26"
+    ]
+  },
+  "latestQuarter": {
+    "label": "FY2027 Q3（2026-08 至 10）",
+    "revenue": 1888.4,
+    "yoy": 5.2,
+    "netIncome": 49.5,
+    "grossMargin": 24.5,
+    "opMargin": 4.2,
+    "src": [
+      "q3r",
+      "q3p"
+    ]
+  },
+  "segments": [
+    {
+      "id": "business",
+      "title": "依事業部",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "美國沃爾瑪",
+          "value": 4829.8,
+          "prev": 4624.2,
+          "desc": "全美 4,600 多家店加上官網與 App。同店銷售增加 4.3%，幾乎全由電商貢獻。"
+        },
+        {
+          "name": "國際",
+          "value": 1304.2,
+          "prev": 1218.9,
+          "desc": "墨西哥與中美洲、加拿大、中國、印度等 18 國。中國成長最快，增加 23%。"
+        },
+        {
+          "name": "山姆會員店（美國）",
+          "value": 930.2,
+          "prev": 902.4,
+          "desc": "要繳年費才能進場的大包裝賣場。油價下跌，讓成長率少了約 2 個百分點。"
+        },
+        {
+          "name": "會員費與其他收入",
+          "value": 67.5,
+          "prev": 64.5,
+          "desc": "會員費占 44 億美元，其餘是租金、紙箱回收與禮物卡逾期未用等收入。"
+        }
+      ],
+      "note": "前三項是商品淨銷售額，加上會員費與其他收入，合計為總營收 7,131.6 億美元。國際事業的山姆會員店算在「國際」。",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "id": "category",
+      "title": "美國沃爾瑪依商品類別",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "生鮮雜貨與日用品",
+          "value": 2854.8,
+          "prev": 2760.0,
+          "desc": "食品、飲料、清潔與美妝用品，占近六成。客人每週都要買，是帶動來客的主力。"
+        },
+        {
+          "name": "一般商品",
+          "value": 1150.6,
+          "prev": 1139.2,
+          "desc": "電子、玩具、服飾、家居與五金。前一年微幅下滑，2026 財年回到成長 1%。"
+        },
+        {
+          "name": "藥局與保健",
+          "value": 695.5,
+          "prev": 620.9,
+          "desc": "處方藥、成藥與配鏡，增加 12%。GLP-1 減重藥是推力之一，貢獻約 1 個百分點的同店成長。"
+        },
+        {
+          "name": "其他",
+          "value": 128.9,
+          "prev": 104.0,
+          "desc": "公司沒有逐項說明。年報列出的附加業務有加油、金融服務與廣告等，一年增加 24%。"
+        }
+      ],
+      "note": "只含美國沃爾瑪事業部，合計 4,829.8 億美元，因此比全公司營收少。山姆會員店另計，它的生鮮雜貨是 647.1 億美元。",
+      "src": [
+        "k26",
+        "q3p"
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "title": "電商銷售依事業部",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "美國沃爾瑪電商",
+          "value": 996,
+          "prev": 793,
+          "desc": "含門市取貨與外送、官網宅配，以及賣給品牌與賣家的廣告、倉儲服務。"
+        },
+        {
+          "name": "國際電商",
+          "value": 358,
+          "prev": 295,
+          "desc": "包含印度的 Flipkart，以及中國、墨西哥等地的線上訂單。中國業績約一半來自線上。"
+        },
+        {
+          "name": "山姆會員店電商",
+          "value": 150,
+          "prev": 121,
+          "desc": "會員線上下單、到店取貨或外送，占不含油品銷售的比重持續升高。"
+        }
+      ],
+      "note": "電商已包含在前兩組數字裡，合計 1,504 億美元，不可相加。只要是線上下單，由門市出貨也算。另外，全球廣告收入約 64 億美元，會員費 44 億美元。",
+      "src": [
+        "k26",
+        "q4r",
+        "cn"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "沃爾瑪購物廣場",
+      "tag": "量販店",
+      "body": "美國有 3,571 家，平均每家約 5,000 坪，生鮮、衣服、家電到藥局都有，單店商品逾 12 萬項。約九成美國人住在離沃爾瑪 10 英里內的地方。它主打「天天低價」，少做短期促銷。",
+      "stat": {
+        "value": "4,829.8 億美元",
+        "label": "美國沃爾瑪 FY2026 銷售"
+      },
+      "src": [
+        "fact",
+        "k26",
+        "work",
+        "shelf"
+      ]
+    },
+    {
+      "name": "山姆會員店",
+      "tag": "付費會員賣場",
+      "body": "美國 603 家、中國 69 家。美國年費分 50 與 110 美元兩級，自有品牌是 Member's Mark。App 可以邊逛邊掃條碼結帳，不用排隊。中國的山姆也提供 1 小時送到家的服務。",
+      "stat": {
+        "value": "930.2 億美元",
+        "label": "美國山姆 FY2026 銷售"
+      },
+      "src": [
+        "fact",
+        "k26",
+        "cn",
+        "q3p"
+      ]
+    },
+    {
+      "name": "電商、外送與市集",
+      "tag": "線上購物",
+      "body": "成長主要靠門市撿貨外送，2026 年第三季這類訂單有逾 37% 在 3 小時內送到。市集開放外部賣家上架，同季銷售增加 49%。美國電商已連續 11 季成長逾兩成。",
+      "stat": {
+        "value": "1,504 億美元",
+        "label": "全球電商 FY2026"
+      },
+      "src": [
+        "q3p",
+        "q3r",
+        "k26"
+      ]
+    },
+    {
+      "name": "Walmart+",
+      "tag": "付費會員",
+      "body": "2020 年推出，提供門市外送、免運、加油折扣與影音服務。2026 年延伸到加拿大與墨西哥；10 月起美國新客花 120 美元，就能同時擁有 Walmart+ 與山姆 Plus 會員。財報沒有列出會員人數。",
+      "stat": {
+        "value": "44 億美元",
+        "label": "全公司會員費 FY2026"
+      },
+      "src": [
+        "k26",
+        "bun",
+        "mxp"
+      ]
+    },
+    {
+      "name": "Walmart Connect 與 Vizio",
+      "tag": "廣告",
+      "body": "品牌付錢在沃爾瑪的網站、App、店內螢幕和 Vizio 電視上打廣告，再對照客人有沒有真的買。2026 年 8 月又花約 10 億美元買下 Vibe.co，讓小商家也能自助投放串流電視廣告。",
+      "stat": {
+        "value": "約 64 億美元",
+        "label": "全球廣告 FY2026，年增 46%"
+      },
+      "src": [
+        "q4r",
+        "viz",
+        "vibe",
+        "q3q"
+      ]
+    },
+    {
+      "name": "Great Value 等自有品牌",
+      "tag": "自有品牌",
+      "body": "年報列出 23 個品牌。旗艦 Great Value 於 1993 年推出，美國九成家庭裡都有。採購團隊派駐 22 國，向 4,000 多家供應商下單。沃爾瑪也自己蓋廠，在美國有三座牛奶廠。",
+      "stat": {
+        "value": "逾 40 萬項",
+        "label": "自有品牌採購品項"
+      },
+      "src": [
+        "src",
+        "k26",
+        "beh2",
+        "gv"
+      ]
+    },
+    {
+      "name": "沃爾瑪藥局",
+      "tag": "藥局與保健",
+      "body": "2006 年推出部分學名藥 30 天份只要 4 美元的方案，已滿 20 年。全美近 4,600 家藥局，保健類占美國沃爾瑪銷售 14%。2026 年起聯邦限定部分藥品最高價，第三季處方張數增加，金額反而減少。",
+      "stat": {
+        "value": "695.5 億美元",
+        "label": "美國沃爾瑪 FY2026"
+      },
+      "src": [
+        "four",
+        "k26",
+        "q3p"
+      ]
+    },
+    {
+      "name": "Flipkart 與 PhonePe",
+      "tag": "印度電商與支付",
+      "body": "Flipkart 有逾 5 億註冊用戶，旗下還有時尚電商 Myntra。PhonePe 是印度最大的手機支付，10 月處理了 114 億筆轉帳，約占全國的 45%。路透報導，PhonePe 計畫 2027 年第一季上市。",
+      "stat": {
+        "value": "約 85%",
+        "label": "Flipkart 持股（2024 年初）"
+      },
+      "src": [
+        "ind",
+        "k26",
+        "ppe"
+      ]
+    },
+    {
+      "name": "Sparky",
+      "tag": "AI 購物助理",
+      "body": "住在沃爾瑪 App 裡的聊天助理，能看手寫清單加進購物車、推薦食譜，也能讓貨架標籤閃燈幫人找貨。2026 年起，它也出現在 ChatGPT 裡，由沃爾瑪自己的系統結帳。",
+      "stat": {
+        "value": "+129%",
+        "label": "美國使用量，FY2027 Q3 年增"
+      },
+      "src": [
+        "spk",
+        "oai",
+        "q3w"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "沃爾瑪是美國員工最多的民營企業，約 210 萬人裡有 160 萬在美國，其中 92% 領時薪、68% 是全職。墨西哥、加拿大與中國是美國以外人數最多的三個市場。人數十年來從 230 萬降到 210 萬，營收同期增加 48%。",
+    "headcount": [
+      {
+        "year": "1985",
+        "count": 81000,
+        "src": [
+          "k95"
+        ]
+      },
+      {
+        "year": "1990",
+        "count": 271000,
+        "src": [
+          "k95"
+        ]
+      },
+      {
+        "year": "1995",
+        "count": 622000,
+        "src": [
+          "k95"
+        ]
+      },
+      {
+        "year": "2005",
+        "count": 1700000,
+        "src": [
+          "k05"
+        ]
+      },
+      {
+        "year": "2010",
+        "count": 2100000,
+        "src": [
+          "k10"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 2200000,
+        "src": [
+          "k15"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 2300000,
+        "src": [
+          "k16"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 2300000,
+        "src": [
+          "k17"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 2300000,
+        "src": [
+          "k18"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 2200000,
+        "src": [
+          "k19"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 2200000,
+        "src": [
+          "k20"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 2300000,
+        "src": [
+          "k21"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 2300000,
+        "src": [
+          "k22"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 2100000,
+        "src": [
+          "k23"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 2100000,
+        "src": [
+          "k24"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 2100000,
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "year": "2026",
+        "count": 2100000,
+        "src": [
+          "k26"
+        ]
+      }
+    ],
+    "headcountNote": "各財年底（1 月 31 日），含兼職，取自歷年 10-K。2005 年起公司只揭露到十萬位的約數。2015 年以前只列部分年份。",
+    "points": [
+      {
+        "title": "美國平均時薪 18 美元，最低起薪 2015 年來漲 93%",
+        "body": "2026 年 1 月底，美國時薪員工平均 18 美元，新人平均起薪 16 美元，倉儲人員 27.5 美元。全球員工年薪中位數 30,520 美元，前執行長當年的薪酬是它的 958 倍。",
+        "src": [
+          "esg",
+          "px26"
+        ]
+      },
+      {
+        "title": "購物廣場店長總薪酬可達 53 萬美元",
+        "body": "公司列出的購物廣場店長總薪酬是 21.8 萬到 53 萬美元，含獎金與股票。管理多家店的區域經理約 440 人，2025 年 2 月起可領 42 萬到 62 萬美元。約 75% 的領月薪主管從時薪做起。",
+        "src": [
+          "work",
+          "f620"
+        ]
+      },
+      {
+        "title": "到職第一天就能申請免費念大學",
+        "body": "Live Better U 計畫讓全職與兼職員工修指定學位或證照，學費與課本由公司負擔，念完也沒有綁約。已有逾 12.6 萬人參加，省下 8.12 億美元學費。已有學士學位者不能申請。",
+        "src": [
+          "lbu"
+        ]
+      },
+      {
+        "title": "魁北克店組工會後關店，2026 年北美才有第一份合約",
+        "body": "加拿大 Jonquière 店 2004 年成立工會，隔年被關，最高法院 2014 年判公司違反勞動法。2026 年 5 月，密西沙加倉庫約 800 人以 93% 贊成通過北美第一份工會合約，第一年時薪最多加 5 加元。",
+        "src": [
+          "jonq",
+          "mon",
+          "unif",
+          "jac"
+        ]
+      },
+      {
+        "title": "兩年裁減或調動約 2,500 個辦公室職缺",
+        "body": "2025 年 5 月裁掉約 1,500 個總部職位，2026 年 5 月再裁減或調動約 1,000 個科技與產品職位，6 月通報加州再裁 306 人。公司說原因是三套技術團隊合併，與 AI 取代人力無關。",
+        "src": [
+          "lay",
+          "ibt"
+        ]
+      },
+      {
+        "title": "外送司機薪資不實，付 1 億美元和解",
+        "body": "聯邦貿易委員會與 11 州指控，沃爾瑪在 Spark 外送平台上誇大底薪、獎金與小費，讓司機少拿數千萬美元。2026 年 2 月雙方和解。司機是承攬關係，不算公司員工，這種身分認定的訴訟還在進行。",
+        "src": [
+          "spark",
+          "q3q"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "John Furner",
+        "role": "總裁暨執行長",
+        "note": "1993 年在本頓維爾 100 號店當時薪店員，曾管山姆會員店與美國沃爾瑪",
+        "src": [
+          "gfur",
+          "px26"
+        ]
+      },
+      {
+        "name": "Greg Penner",
+        "role": "董事長",
+        "note": "2015 年接任，是 Rob Walton 的女婿，也是美式足球丹佛野馬隊的老闆之一",
+        "src": [
+          "gpen"
+        ]
+      },
+      {
+        "name": "John David Rainey",
+        "role": "財務長",
+        "note": "2022 年 6 月上任，之前在 PayPal 當了近七年財務長",
+        "src": [
+          "k26"
+        ]
+      },
+      {
+        "name": "David Guggina",
+        "role": "美國沃爾瑪執行長",
+        "note": "40 歲，2026 年 2 月接任，之前負責供應鏈自動化與美國電商",
+        "src": [
+          "k26",
+          "lead"
+        ]
+      },
+      {
+        "name": "Chris Nicholas",
+        "role": "國際事業執行長",
+        "note": "2026 年 2 月從山姆會員店調任，曾在十多個國家生活與工作",
+        "src": [
+          "k26",
+          "lead"
+        ]
+      },
+      {
+        "name": "Latriece Watkins",
+        "role": "山姆會員店執行長",
+        "note": "1997 年以實習生身分進公司，之前是美國沃爾瑪的商品長",
+        "src": [
+          "k26",
+          "lead"
+        ]
+      },
+      {
+        "name": "Suresh Kumar",
+        "role": "全球技術長",
+        "note": "2019 年 7 月從 Google 加入，主導把三套技術平台併成一套",
+        "src": [
+          "k26",
+          "lay"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "intro": "品牌商與農產商把貨送進沃爾瑪的 371 座配送設施，再由自家車隊與貨運公司分送門市。它是許多大品牌最大的客戶，議價力強。弱點是進口商品的關稅，以及倉庫自動化仰賴單一設備商。",
+    "upstream": [
+      {
+        "name": "寶僑",
+        "country": "美國",
+        "tier": "品牌商",
+        "body": "供應汰漬（Tide）、幫寶適等日用品。沃爾瑪占它 2026 財年銷售額約 16%，是唯一超過一成的客戶。",
+        "src": [
+          "pg"
+        ]
+      },
+      {
+        "name": "百事",
+        "country": "美國",
+        "tier": "品牌商",
+        "body": "供應百事可樂、多力多滋等飲料零食。2025 年約 14% 營收來自沃爾瑪與山姆會員店。",
+        "src": [
+          "pep"
+        ]
+      },
+      {
+        "name": "可口可樂聯合裝瓶",
+        "country": "美國",
+        "tier": "品牌商",
+        "body": "美國的可口可樂獨立裝瓶商。2025 年瓶罐飲料銷量有 21% 賣進沃爾瑪，占營收 17%。",
+        "src": [
+          "coke"
+        ]
+      },
+      {
+        "name": "泰森食品",
+        "country": "美國",
+        "tier": "生鮮農產",
+        "body": "供應雞肉、牛肉與豬肉。2026 財年約 19% 營收來自沃爾瑪，各事業部都有出貨給它。",
+        "src": [
+          "tsn"
+        ]
+      },
+      {
+        "name": "都樂（Dole）",
+        "country": "愛爾蘭",
+        "tier": "生鮮農產",
+        "body": "從哥斯大黎加等六個產區供應香蕉，用自家 13 艘船運送。香蕉常是沃爾瑪賣得最好的食品。",
+        "src": [
+          "ban"
+        ]
+      },
+      {
+        "name": "特力集團",
+        "country": "台灣",
+        "tier": "貿易與代工",
+        "body": "貿易商，供貨給沃爾瑪等歐美零售商。它的系統讀取沃爾瑪各店庫存，低於安全量就自動補貨出船。",
+        "src": [
+          "ith"
+        ]
+      },
+      {
+        "name": "群創",
+        "country": "台灣",
+        "tier": "貿易與代工",
+        "body": "集邦 2024 年分析，它是 Vizio 電視的主要代工廠之一；Vizio 現在是沃爾瑪旗下品牌。",
+        "src": [
+          "tf"
+        ]
+      },
+      {
+        "name": "Symbotic",
+        "country": "美國",
+        "tier": "物流設備與自動化",
+        "body": "替 42 座區域配送中心安裝倉儲機器人，2026 年 10 月又簽約 60 億美元。沃爾瑪占它營收 87%。",
+        "src": [
+          "sym"
+        ]
+      },
+      {
+        "name": "VusionGroup",
+        "country": "法國",
+        "tier": "物流設備與自動化",
+        "body": "供應電子貨架標籤，2026 年 3 月已裝在約 2,300 家美國門市，計畫一年內鋪滿全部門市。",
+        "src": [
+          "dsl",
+          "shelf"
+        ]
+      },
+      {
+        "name": "Alphabet",
+        "country": "美國",
+        "tier": "科技與雲端",
+        "body": "2026 年 1 月宣布合作，讓客人在 Gemini 聊天時直接看到沃爾瑪商品並下單。",
+        "src": [
+          "ggl"
+        ]
+      },
+      {
+        "name": "OpenAI",
+        "country": "美國",
+        "tier": "科技與雲端",
+        "body": "提供員工用的 ChatGPT 企業版。聊天中直接結帳的試驗成效不佳，2026 年 3 月停掉。",
+        "src": [
+          "oaw",
+          "oai"
+        ]
+      },
+      {
+        "name": "星座能源",
+        "country": "美國",
+        "tier": "能源",
+        "body": "簽下約 176 MW 核電，來自伊利諾州 Dresden 電廠，2029 與 2030 年起各供應 15 年。",
+        "src": [
+          "ceg"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "一般消費者",
+        "country": "全球",
+        "body": "每週約 2.8 億名顧客在門市或線上購物。公司說美國市占仍在增加，以高收入家庭最明顯。",
+        "src": [
+          "q3r",
+          "q3p"
+        ]
+      },
+      {
+        "name": "付費會員",
+        "country": "美國、墨西哥、中國等",
+        "body": "Walmart+ 與山姆會員店的會員，2026 財年繳了 44 億美元會員費，比前一年多約 15%。",
+        "src": [
+          "k26"
+        ]
+      },
+      {
+        "name": "市集賣家",
+        "country": "全球",
+        "body": "在沃爾瑪網站上架賣貨，也可以用它的倉儲與配送。2026 年第三季美國市集銷售增加 49%。",
+        "src": [
+          "q3p",
+          "k26"
+        ]
+      },
+      {
+        "name": "廣告主",
+        "country": "美國、印度等",
+        "body": "供貨的品牌與市集賣家，付錢買網站、店內與電視版位。FY2026 約 64 億美元，下一年第三季再增 25%。",
+        "src": [
+          "q4r",
+          "q3r",
+          "viz"
+        ]
+      },
+      {
+        "name": "墨西哥與中美洲家庭",
+        "country": "墨西哥等 6 國",
+        "body": "有 4,300 多家店，以平價的 Bodega Aurrera 為主，2026 財年銷售 524.9 億美元，海外最多。",
+        "src": [
+          "mx",
+          "k26",
+          "cam"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "種植與採收",
+        "body": "哥斯大黎加的農園用塑膠袋套住果串防蟲，九個月採收一輪，再用纜索運到包裝廠。",
+        "place": "哥斯大黎加"
+      },
+      {
+        "title": "清洗與裝箱",
+        "body": "香蕉切成小把，先洗掉田間泥土與蟲，再依外觀與目的地分級、貼標、裝箱。",
+        "place": "哥斯大黎加"
+      },
+      {
+        "title": "海運到美國",
+        "body": "供應商都樂用自己的 13 艘船隊出貨，可以停靠多個港口，調度比較有彈性。",
+        "place": "海上"
+      },
+      {
+        "title": "進生鮮配送中心",
+        "body": "生鮮配送中心一次最多能放 400 萬根香蕉，再依各門市需要的量配貨。",
+        "place": "美國各州"
+      },
+      {
+        "title": "卡車送到門市",
+        "body": "一座配送中心平均服務 90 到 100 家店，多半在 200 英里內，由自家車隊運送。",
+        "place": "美國各州"
+      },
+      {
+        "title": "上架或外送到家",
+        "body": "店員補上貨架；若是線上訂單，就由店內人員挑好，最快 30 分鐘送到客人家。",
+        "place": "各地門市"
+      }
+    ],
+    "stepsProduct": "一箱香蕉",
+    "taiwan": {
+      "body": "沃爾瑪在台灣沒有門市。2026 年 5 月網傳它要來開店，三立新聞查證後，其實是電商平台招募台灣賣家。查得到可靠來源的台灣供應商有兩家：特力集團供貨並自動補貨，群創代工沃爾瑪旗下的 Vizio 電視。",
+      "src": [
+        "k26",
+        "twn",
+        "ith",
+        "tf"
+      ]
+    },
+    "risk": "進口商品最怕關稅。沃爾瑪說，在美國賣的東西不到三分之一是進口，主要來自中國、越南、墨西哥、印度與加拿大。2026 年 2 到 10 月，它光是關稅退款就拿回約 30 億美元。另外，42 座區域配送中心的自動化都交給 Symbotic 一家。"
+  },
+  "strengths": [
+    {
+      "title": "九成美國人 10 英里內有一家店",
+      "body": "門市就是最靠近客人的倉庫。2026 年第三季，門市出貨的訂單有逾 37% 在 3 小時內送達，美國電商已連續 11 季成長逾兩成。",
+      "src": [
+        "work",
+        "q3p"
+      ]
+    },
+    {
+      "title": "美國食品市占 20.3%，比第二名多一倍",
+      "body": "市調公司 Numerator 2026 年 10 月公布近 12 個月數據，好市多是 8.4%，克羅格 8.2%。規模讓它能壓低進價。",
+      "src": [
+        "smn"
+      ]
+    },
+    {
+      "title": "大品牌離不開它",
+      "body": "寶僑約 16%、泰森 19%、通用磨坊 22%、雞蛋商 Cal-Maine 30% 的銷售額來自沃爾瑪，談價格時它的籌碼大。",
+      "src": [
+        "pg",
+        "tsn",
+        "gis",
+        "calm"
+      ]
+    },
+    {
+      "title": "廣告與會員費長得比賣貨快",
+      "body": "2026 財年廣告增加 46%，會員費增加約 15%，商品銷售只增加 4.7%。公司說，這些高毛利生意推升了毛利率。",
+      "src": [
+        "q4r",
+        "k26"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "淨利率只有 3%，費用卻漲得更快",
+      "body": "2026 年第三季調整後費用率升到 21.5%，高了 0.34 個百分點，主因是投資帶來的折舊，以及一般責任險的理賠變貴。",
+      "src": [
+        "q3p"
+      ]
+    },
+    {
+      "title": "藥價管制讓藥局少收錢",
+      "body": "聯邦最高公平價格 2026 年 1 月上路，第三季讓保健類少約 8 個百分點，也拖累美國同店銷售約 0.7 個百分點。",
+      "src": [
+        "q3p",
+        "q2r",
+        "q3r"
+      ]
+    },
+    {
+      "title": "亞馬遜營收超車，也在搶日用品",
+      "body": "亞馬遜 2025 年營收 7,169 億美元，首度超過沃爾瑪。它的日用品市占一年增加 0.7 個百分點，是大型零售商裡最多的。",
+      "src": [
+        "npr",
+        "smn"
+      ]
+    },
+    {
+      "title": "電子貨架標籤引來哄抬價格的疑慮",
+      "body": "批評者擔心它方便隨時調價。執行長 2026 年 9 月公開承諾，不依客人身分或時段定價；10 月公司又發信要求一名批評者更正說法。",
+      "src": [
+        "let",
+        "rec"
+      ]
+    },
+    {
+      "title": "舊案還沒了結",
+      "body": "美國鴉片類藥物聯邦訴訟仍有約 100 案。已賣掉的英國 Asda 有約 7.7 萬名員工求償同工同酬，沃爾瑪答應在一定額度內負擔部分賠償。",
+      "src": [
+        "q3q"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-03",
+      "title": "Flipkart 任命新執行長 Rohit Bhagat",
+      "body": "他曾任貝萊德亞太區主席，當了近六年 PhonePe 董事長，2027 年 2 月底上任。前任 Krishnamurthy 任職逾 11 年。",
+      "src": [
+        "fkc"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "title": "路透：PhonePe 重啟上市，估值上看 150 億美元",
+      "body": "知情人士說，目標是 2027 年第一季掛牌。沃爾瑪原先的計畫是減碼約 12% 持股。3 月曾因市場動盪暫停。",
+      "src": [
+        "ppe"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "title": "第三季營收 1,888 億美元，調高全年預測",
+      "body": "營收增加 5.2%，營業利益增加 16%。淨利因股票投資評價損失少了 19.5%。全年淨銷售額成長預測調高到 4.9%–5.2%。",
+      "src": [
+        "q3r"
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "title": "新增 300 個 Zipline 無人機送貨點",
+      "body": "累計已完成逾 200 萬趟無人機配送，最快 30 分鐘送到，無人機停在約 100 公尺高，用繩索把貨垂降到院子。",
+      "src": [
+        "zip"
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "title": "再向 Symbotic 買 60 億美元倉儲機器人",
+      "body": "新合約涵蓋美國與美洲部分市場的配送與出貨中心，並另出 1.25 億美元資助研發。沃爾瑪同時持有 Symbotic 股份。",
+      "src": [
+        "sym"
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "title": "兩種會員合購，一年 120 美元",
+      "body": "Walmart+ 與山姆 Plus 會員綁在一起賣，美國門市員工免費。公司說，這會壓低山姆會員店的獲利成長，直到 2027 年秋天。",
+      "src": [
+        "bun",
+        "q3r"
+      ]
+    },
+    {
+      "date": "2026-09-25",
+      "title": "執行長公開信：為商品定價，不看人定價",
+      "body": "Furner 承諾不依收入、購物紀錄或時段調整價格，AI 助理 Sparky 也適用，回應外界對電子貨架標籤的疑慮。",
+      "src": [
+        "let"
+      ]
+    },
+    {
+      "date": "2026-08-20",
+      "title": "第二季獲利大增，關稅退款有貢獻",
+      "body": "營業利益增加 28.8%，部分來自政府退回的進口關稅，公司把其中相當一部分拿來降價。電商增加 23%。",
+      "src": [
+        "q2r",
+        "q3q"
+      ]
+    }
+  ],
+  "sources": {
+    "k26": {
+      "title": "Walmart 2026 Annual Report (Form 10-K for the fiscal year ended January 31, 2026)",
+      "publisher": "Walmart 投資人關係",
+      "url": "https://stock.walmart.com/_assets/_5bb4b0137bcb7c329b4b74e982c643dd/walmart/db/950/9988/annual_report/Walmart+2026+Annual+Report.pdf",
+      "date": "2026-03-13"
+    },
+    "xbrl": {
+      "title": "Walmart Inc. XBRL company facts（Revenues、NetIncomeLoss）",
+      "publisher": "U.S. SEC（EDGAR XBRL API）",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json",
+      "date": null
+    },
+    "q3r": {
+      "title": "Walmart Q3 FY27 Earnings Release (Form 8-K, Exhibit 99.1)",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningsreleasefy27q3.htm",
+      "date": "2026-11-19"
+    },
+    "q3p": {
+      "title": "Walmart Q3 FY27 Financial Presentation (Form 8-K, Exhibit 99.2)",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningspresentationfy27.htm",
+      "date": "2026-11-19"
+    },
+    "q3q": {
+      "title": "Walmart Inc. Form 10-Q for the quarter ended October 31, 2026",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm",
+      "date": "2026-11-30"
+    },
+    "q2r": {
+      "title": "Walmart Q2 FY27 Earnings Release (Form 8-K, Exhibit 99.1)",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000145/earningsreleasefy27q2.htm",
+      "date": "2026-08-20"
+    },
+    "q4r": {
+      "title": "Walmart Q4 FY26 Earnings Release (Form 8-K, Exhibit 99.1)",
+      "publisher": "Walmart 投資人關係",
+      "url": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000032/earningsreleasefy26q4.htm",
+      "date": "2026-02-19"
+    },
+    "px26": {
+      "title": "Walmart Inc. 2026 Proxy Statement (Schedule 14A)",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm",
+      "date": "2026-04-23"
+    },
+    "fact": {
+      "title": "Location Facts",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/location-facts",
+      "date": "2026-10-31"
+    },
+    "hist": {
+      "title": "Walmart History",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/history",
+      "date": null
+    },
+    "cmc": {
+      "title": "Walmart (WMT) - Market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/walmart/marketcap/",
+      "date": "2026-12-29"
+    },
+    "wsam": {
+      "title": "Sam Walton",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sam_Walton",
+      "date": null
+    },
+    "wikih": {
+      "title": "History of Walmart",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Walmart",
+      "date": null
+    },
+    "wiki": {
+      "title": "Walmart",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Walmart",
+      "date": null
+    },
+    "cio": {
+      "title": "45 Years of Wal-Mart History: A Technology Time Line",
+      "publisher": "CIO",
+      "url": "https://www.cio.com/article/274537/infrastructure-45-years-of-wal-mart-history-a-technology-time-line.html",
+      "date": "2007-10-17"
+    },
+    "sncut": {
+      "title": "Wal-Mart at Technology's Cutting Edge",
+      "publisher": "Supermarket News",
+      "url": "https://www.supermarketnews.com/grocery-technology/wal-mart-at-technology-s-cutting-edge",
+      "date": "2000-08-21"
+    },
+    "k00": {
+      "title": "Wal-Mart Stores, Inc. Form 10-K for the fiscal year ended January 31, 2000",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/0000104169-00-000002.txt",
+      "date": "2000-04-17"
+    },
+    "kat": {
+      "title": "Media Information: Wal-Mart's Response to Hurricane Katrina",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2005/09/03/media-information-wal-marts-response-to-hurricane-katrina",
+      "date": "2005-09-03"
+    },
+    "fork": {
+      "title": "The Only Lifeline Was the Wal-Mart",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/article/only-lifeline-walmart-hurricane-katrina",
+      "date": "2005-10-03"
+    },
+    "cbsde": {
+      "title": "Wal-Mart's German Flop",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/wal-marts-german-flop",
+      "date": "2006-08-02"
+    },
+    "jet": {
+      "title": "Walmart Agrees to Acquire Jet.com, One of the Fastest Growing e-Commerce Companies in the U.S.",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2016/08/08/walmart-agrees-to-acquire-jet-com-one-of-the-fastest-growing-e-commerce-companies-in-the-u-s",
+      "date": "2016-08-08"
+    },
+    "jetw": {
+      "title": "Jet.com",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jet.com",
+      "date": null
+    },
+    "fk": {
+      "title": "Walmart and Flipkart Announce Completion of Walmart Investment in Flipkart",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2018/08/18/walmart-and-flipkart-announce-completion-of-walmart-investment-in-flipkart-indias-leading-marketplace-ecommerce-platform",
+      "date": "2018-08-18"
+    },
+    "spl": {
+      "title": "Walmart Announces 3-for-1 Stock Split",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2024/01/30/walmart-announces-3-for-1-stock-split",
+      "date": "2024-01-30"
+    },
+    "viz": {
+      "title": "Walmart Completes Acquisition of VIZIO",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2024/12/03/walmart-completes-acquisition-of-vizio",
+      "date": "2024-12-03"
+    },
+    "nas": {
+      "title": "Walmart Debuts on Nasdaq, Marking Its First Day of Trading",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2025/12/09/walmart-debuts-on-nasdaq-marking-Its-1st-day-of-trading",
+      "date": "2025-12-09"
+    },
+    "fur": {
+      "title": "Walmart Announces John Furner as President and Chief Executive Officer",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2025/11/14/walmart-announces-john-furner-as-president-and-chief-executive-o",
+      "date": "2025-11-14"
+    },
+    "bbg": {
+      "title": "Walmart Tops $1 Trillion as Tech, Frugal Shoppers Fuel Gains",
+      "publisher": "Bloomberg",
+      "url": "https://news.bloomberglaw.com/us-law-week/walmart-joins-1-trillion-club-as-tech-frugal-buyers-fuel-gains",
+      "date": "2026-02-03"
+    },
+    "npr": {
+      "title": "Amazon dethrones Walmart as the world's biggest company by sales",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2026/02/19/nx-s1-5719173",
+      "date": "2026-02-19"
+    },
+    "work": {
+      "title": "Life at Walmart: Careers, Culture & Growth",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/working-at-walmart",
+      "date": null
+    },
+    "esg": {
+      "title": "Walmart FY2026 ESG Report",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2026/FY2026-Walmart-ESG-Report.pdf",
+      "date": "2026-07-29"
+    },
+    "f620": {
+      "title": "Walmart bets on the stressed-out, fading middle manager's future, bumping pay to $620,000",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2025/01/24/walmart-bets-on-the-stressed-out-fading-middle-managers-future-bumping-pay-to-620000/",
+      "date": "2025-01-24"
+    },
+    "lbu": {
+      "title": "Live Better U",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/working-at-walmart/live-better-u",
+      "date": null
+    },
+    "jonq": {
+      "title": "Supreme Court rules Walmart broke Quebec labour code by closing store",
+      "publisher": "Global News",
+      "url": "https://globalnews.ca/news/1420291/supreme-court-rules-walmart-broke-quebec-labour-code-by-closing-store",
+      "date": "2014-06-27"
+    },
+    "unif": {
+      "title": "Unifor members at Walmart see huge gains in historic first contract",
+      "publisher": "Unifor",
+      "url": "https://www.unifor.org/news/all-news/unifor-members-walmart-see-huge-gains-historic-first-contract",
+      "date": "2026-05-08"
+    },
+    "mon": {
+      "title": "The Judicial Saga Surrounding the Closing of the Wal-Mart Store in Jonquière Has Come to a Close, in Part, Before the Supreme Court",
+      "publisher": "Mondaq",
+      "url": "https://www.mondaq.com/canada/employee-rights-labour-relations/323968/the-judicial-saga-surrounding-the-closing-of-the-wal-mart-store-in-jonquire-has-come-to-a-close-in-part-before-the-supreme-court",
+      "date": "2014-06-30"
+    },
+    "jac": {
+      "title": "How a Canadian Union Finally Bested Walmart",
+      "publisher": "Jacobin",
+      "url": "https://jacobin.com/2026/10/canada-logistics-walmart-union-contract",
+      "date": "2026-10-20"
+    },
+    "lay": {
+      "title": "Walmart cuts 1,000 tech and product jobs in AI push",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/walmart-cuts-1-000-tech-112131944.html",
+      "date": "2026-05-13"
+    },
+    "ibt": {
+      "title": "Walmart Is Cutting 300+ More Tech Jobs as WARN Notices Reveal Fresh Layoffs",
+      "publisher": "International Business Times UK",
+      "url": "https://www.ibtimes.co.uk/walmart-job-cuts-sunnyvale-tech-campus-1805005",
+      "date": "2026-06-25"
+    },
+    "spark": {
+      "title": "Walmart to pay $100 million to settle allegations that it deceived delivery drivers about pay",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/walmart-100-million-settlement-spark-delivery-drivers-ftc/",
+      "date": "2026-02-26"
+    },
+    "lead": {
+      "title": "Walmart Announces Leadership Changes",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/01/16/walmart-announces-leadership-changes",
+      "date": "2026-01-16"
+    },
+    "gfur": {
+      "title": "John Furner",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/leadership/john-furner",
+      "date": null
+    },
+    "gpen": {
+      "title": "Gregory Penner",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/board-of-directors/gregory-penner",
+      "date": null
+    },
+    "pg": {
+      "title": "The Procter & Gamble Company Form 10-K for the fiscal year ended June 30, 2026",
+      "publisher": "P&G（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm",
+      "date": "2026-08-04"
+    },
+    "pep": {
+      "title": "PepsiCo, Inc. Form 10-K for the fiscal year ended December 27, 2025",
+      "publisher": "PepsiCo（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm",
+      "date": "2026-02-03"
+    },
+    "coke": {
+      "title": "Coca-Cola Consolidated, Inc. Form 10-K for the fiscal year ended December 31, 2025",
+      "publisher": "Coca-Cola Consolidated（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026009057/coke-20251231.htm",
+      "date": "2026-02-18"
+    },
+    "tsn": {
+      "title": "Tyson Foods, Inc. Form 10-K for the fiscal year ended October 3, 2026",
+      "publisher": "Tyson Foods（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/100493/000010049326000079/tsn-20261003.htm",
+      "date": "2026-11-16"
+    },
+    "gis": {
+      "title": "General Mills, Inc. Form 10-K for the fiscal year ended May 31, 2026",
+      "publisher": "General Mills（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/40704/000162828026046466/gis-20260531.htm",
+      "date": "2026-07-01"
+    },
+    "calm": {
+      "title": "Cal-Maine Foods, Inc. Form 10-K for the fiscal year ended May 30, 2026",
+      "publisher": "Cal-Maine Foods（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/16160/000156276226000080/calm2026053010K.htm",
+      "date": "2026-07-22"
+    },
+    "sym": {
+      "title": "Symbotic Inc. Form 10-K for the fiscal year ended September 26, 2026",
+      "publisher": "Symbotic（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724026000049/sym-20260926.htm",
+      "date": "2026-11-23"
+    },
+    "dsl": {
+      "title": "New Tech, Better Outcomes: Digital Shelf Labels Are a Win for Customers and Associates",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2024/06/06/new-tech-better-outcomes-digital-shelf-labels-are-a-win-for-customers-and-associates",
+      "date": "2024-06-06"
+    },
+    "shelf": {
+      "title": "How the Shelf Got Smarter and Our Jobs Got Easier",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/03/02/how-the-shelf-got-smarter-and-our-jobs-got-easier",
+      "date": "2026-03-02"
+    },
+    "ban": {
+      "title": "It's Bananas",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2025/10/02/its-bananas",
+      "date": "2025-10-02"
+    },
+    "src": {
+      "title": "Walmart Sourcing",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/about/sourcing",
+      "date": null
+    },
+    "tf": {
+      "title": "Walmart Acquires Vizio, Set to Overtake Samsung as the Largest TV Brand in the US, Says TrendForce",
+      "publisher": "TrendForce 集邦科技",
+      "url": "https://www.trendforce.com/presscenter/news/20240221-12036.html",
+      "date": "2024-02-21"
+    },
+    "ith": {
+      "title": "特力集團如何以 IT 驅動轉型，帶領貿易與零售兩大核心向前衝",
+      "publisher": "iThome",
+      "url": "https://www.ithome.com.tw/people/148129",
+      "date": "2021-12-09"
+    },
+    "twn": {
+      "title": "沃爾瑪來台開店？社群網路傳出消息 實情卻是「這件事」",
+      "publisher": "Yahoo 奇摩新聞（三立新聞網）",
+      "url": "https://tw.news.yahoo.com/%E6%B2%83%E7%88%BE%E7%91%AA%E4%BE%86%E5%8F%B0%E9%96%8B%E5%BA%97-%E7%A4%BE%E7%BE%A4%E7%B6%B2%E8%B7%AF%E5%82%B3%E5%87%BA%E6%B6%88%E6%81%AF-%E5%AF%A6%E6%83%85%E5%8D%BB%E6%98%AF-%E9%80%99%E4%BB%B6%E4%BA%8B-030800648.html",
+      "date": "2026-05-12"
+    },
+    "ggl": {
+      "title": "Walmart and Google Turn AI Discovery Into Effortless Shopping Experiences",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/01/11/walmart-and-google-turn-ai-discovery-into-effortless-shopping-experiences",
+      "date": "2026-01-11"
+    },
+    "oai": {
+      "title": "Walmart drops OpenAI checkout and deploys Sparky on AI platforms",
+      "publisher": "The Paypers",
+      "url": "https://thepaypers.com/payments/news/walmart-drops-openai-checkout-and-deploys-sparky-on-ai-platforms",
+      "date": "2026-03-24"
+    },
+    "oaw": {
+      "title": "Walmart Partners with OpenAI to Create AI-First Shopping Experiences",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2025/10/14/walmart-partners-with-openai-to-create-ai-first-shopping-experiences",
+      "date": "2025-10-14"
+    },
+    "ceg": {
+      "title": "Constellation and Walmart Announce Long-Term Agreement to Support Reliable, Emissions-Free Nuclear Energy in Illinois",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/06/23/constellation-and-walmart-announce-longterm-agreement-to-support-reliable-emissionsfree-nuclear-energy-in-illinois",
+      "date": "2026-06-23"
+    },
+    "smn": {
+      "title": "Kroger receives more bad news with market share",
+      "publisher": "Supermarket News",
+      "url": "https://www.supermarketnews.com/grocery-trends-data/kroger-receives-more-bad-news-with-market-share",
+      "date": "2026-10-28"
+    },
+    "cn": {
+      "title": "Walmart China",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/markets/china",
+      "date": "2026-10-31"
+    },
+    "ind": {
+      "title": "Walmart in India",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/markets/india",
+      "date": "2026-10-31"
+    },
+    "mx": {
+      "title": "Walmart in Mexico",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/markets/mexico",
+      "date": "2026-10-31"
+    },
+    "bun": {
+      "title": "Meet Your $120 Life Hack: Walmart+ and Sam's Club Plus, Together",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/10/meet-your-120-life-hack",
+      "date": "2026-10-20"
+    },
+    "mxp": {
+      "title": "Walmart+ launches in Mexico",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/10/walmart-plus-launches-in-mexico",
+      "date": "2026-10-29"
+    },
+    "fkc": {
+      "title": "Rohit Bhagat Named Executive Chair and CEO of Flipkart Group",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/12/rohit-bhagat-named-ceo-of-flipkart-group",
+      "date": "2026-12-03"
+    },
+    "ppe": {
+      "title": "Walmart-backed PhonePe restarts IPO process, eyes up to $15 billion valuation in market debut, source says",
+      "publisher": "The Star（Reuters）",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/25/walmart-backed-phonepe-restarts-ipo-process-eyes-up-to-15-billion-valuation-in-market-debut-source-says",
+      "date": "2026-11-25"
+    },
+    "zip": {
+      "title": "Walmart Expands Nation's Largest Retail Drone Delivery Operation with 300 New Zipline Sites",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/11/walmart-expands-drone-delivery-network-with-zipline",
+      "date": "2026-11-05"
+    },
+    "let": {
+      "title": "A Letter from Our CEO",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/09/a-letter-from-our-ceo",
+      "date": "2026-09-25"
+    },
+    "four": {
+      "title": "Twenty Years Ago, Walmart Changed the Price of a Prescription",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/09/20-Years-of-Walmarts-4-Dollar-Prescriptions",
+      "date": "2026-09-21"
+    },
+    "vibe": {
+      "title": "Walmart Completes Acquisition of Vibe.co",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/08/04/walmart-completes-acquisition-of-vibe-co",
+      "date": "2026-08-04"
+    },
+    "k95": {
+      "title": "Wal-Mart Stores, Inc. Form 10-K for the fiscal year ended January 31, 1995",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/0000104169-95-000004.txt",
+      "date": "1995-04-27"
+    },
+    "k05": {
+      "title": "Walmart Form 10-K for fiscal year 2005",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312505066992/d10k.htm",
+      "date": "2005-03-31"
+    },
+    "k10": {
+      "title": "Walmart Form 10-K for fiscal year 2010",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312510071652/d10k.htm",
+      "date": "2010-03-30"
+    },
+    "k15": {
+      "title": "Walmart Form 10-K for fiscal year 2015",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416915000011/wmtform10-kx13115.htm",
+      "date": "2015-04-01"
+    },
+    "k16": {
+      "title": "Walmart Form 10-K for fiscal year 2016",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416916000079/wmtform10-kx1312016.htm",
+      "date": "2016-03-30"
+    },
+    "k17": {
+      "title": "Walmart Form 10-K for fiscal year 2017",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416917000021/wmtform10-kx1312017.htm",
+      "date": "2017-03-31"
+    },
+    "k18": {
+      "title": "Walmart Form 10-K for fiscal year 2018",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416918000028/wmtform10-kx1312018.htm",
+      "date": "2018-03-30"
+    },
+    "k19": {
+      "title": "Walmart Form 10-K for fiscal year 2019",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416919000016/wmtform10-kx1312019.htm",
+      "date": "2019-03-28"
+    },
+    "k20": {
+      "title": "Walmart Form 10-K for fiscal year 2020",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416920000011/wmtform10-kx1312020.htm",
+      "date": "2020-03-20"
+    },
+    "k21": {
+      "title": "Walmart Form 10-K for fiscal year 2021",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416921000033/wmt-20210131.htm",
+      "date": "2021-03-19"
+    },
+    "k22": {
+      "title": "Walmart Form 10-K for fiscal year 2022",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416922000012/wmt-20220131.htm",
+      "date": "2022-03-18"
+    },
+    "k23": {
+      "title": "Walmart Form 10-K for fiscal year 2023",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000020/wmt-20230131.htm",
+      "date": "2023-03-17"
+    },
+    "k24": {
+      "title": "Walmart Form 10-K for fiscal year 2024",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/wmt-20240131.htm",
+      "date": "2024-03-15"
+    },
+    "k25": {
+      "title": "Walmart Form 10-K for fiscal year 2025",
+      "publisher": "Walmart（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm",
+      "date": "2025-03-14"
+    },
+    "alj": {
+      "title": "Walmart hits trillion dollar market cap for the first time",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/2/3/walmart-hits-trillion-dollar-market-cap-for-the-first-time",
+      "date": "2026-02-03"
+    },
+    "gv": {
+      "title": "Walmart Unveils Modern Redesign of Great Value, Its Flagship Private Brand",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/04/15/walmart-unveils-modern-redesign-of-great-value-its-flagship-private-brand",
+      "date": "2026-04-15"
+    },
+    "rec": {
+      "title": "Correcting the Record: We Price Products, Not People",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/10/correcting-the-record",
+      "date": "2026-10-05"
+    },
+    "beh2": {
+      "title": "Walmart Opens Third Owned and Operated Milk Processing Facility in Robinson, Texas",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/04/29/walmart-opens-third-owned-and-operated-milk-processing-facility-in-robinson-texas-creating-more-than-400-new-jobs",
+      "date": "2026-04-29"
+    },
+    "spk": {
+      "title": "Sparky Makes Holiday Magic Real",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/10/sparky-shopping-assistant-expansion",
+      "date": "2026-10-30"
+    },
+    "q3w": {
+      "title": "Walmart Releases Q3 FY27 Earnings",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings",
+      "date": "2026-11-19"
+    },
+    "cam": {
+      "title": "Walmart in Central America",
+      "publisher": "Walmart",
+      "url": "https://corporate.walmart.com/about/international/markets/central-america",
+      "date": "2026-10-31"
+    }
+  }
+}
