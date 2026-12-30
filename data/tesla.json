@@ -1,0 +1,1698 @@
+{
+  "slug": "tesla",
+  "nameZh": "特斯拉",
+  "nameEn": "Tesla",
+  "legal": "Tesla, Inc.",
+  "ticker": "NASDAQ: TSLA",
+  "listed": true,
+  "ipo": {
+    "date": "2010-06-29",
+    "note": "每股 17 美元，募得 2.26 億美元"
+  },
+  "founded": "2003-07-01",
+  "founders": [
+    "Martin Eberhard",
+    "Marc Tarpenning"
+  ],
+  "hq": {
+    "zh": "美國德州奧斯汀",
+    "lat": 30.22,
+    "lng": -97.62
+  },
+  "ceo": {
+    "name": "Elon Musk",
+    "since": "2008-10",
+    "note": "2004 年領投首輪募資後任董事長，2008 年接執行長；同時經營 SpaceX"
+  },
+  "tagline": "賣電動車與大型儲能電池，開始經營無人計程車",
+  "summary": "特斯拉七成營收來自電動車，其餘是儲能電池與充電、維修等服務。2025 年營收 948.3 億美元，年減 2.9%，純電車銷量被比亞迪超過。2026 年第三季營收 280.5 億美元，與前一年持平；自駕、人形機器人與晶片的投資推高費用，淨利少了 43%。董事會評估與 SpaceX 合併，12 月因估值談不攏而破局。",
+  "asOf": "2026-12-29",
+  "facts": [
+    {
+      "label": "2025 年營收",
+      "value": "948.3 億美元",
+      "note": "年減 2.9%；淨利 37.9 億美元，年減 46%",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "label": "2025 年交車量",
+      "value": "163.6 萬輛",
+      "note": "年減 8.6%；比亞迪賣出 225.7 萬輛純電車",
+      "src": [
+        "u425",
+        "wiki"
+      ]
+    },
+    {
+      "label": "2026 Q3 營業利益率",
+      "value": "2.6%",
+      "note": "前一年同季 5.8%；毛利率 19.6%",
+      "src": [
+        "q3u"
+      ]
+    },
+    {
+      "label": "FSD 有效訂閱",
+      "value": "174 萬",
+      "note": "2026 年第三季底，含一次買斷，年增 67%",
+      "src": [
+        "q3u"
+      ]
+    },
+    {
+      "label": "2025 年儲能部署量",
+      "value": "46.7 GWh",
+      "note": "年增 49%；能源部門毛利率 29.8%",
+      "src": [
+        "u425",
+        "k25"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "1.519 兆美元",
+      "note": "2026-12-29，全球第 12，車廠第一",
+      "src": [
+        "cap",
+        "wiki"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "特斯拉先做少量高價跑車，再往便宜的量產車走，2008 年與量產 Model 3 期間兩度瀕臨缺錢倒閉。2020 年才首次全年獲利。2023 年起車價與銷量承壓，公司把資金轉向自駕、機器人與儲能。",
+    "eras": [
+      {
+        "years": "2003–2009",
+        "title": "兩名工程師創業，馬斯克入股後接手執行長",
+        "body": "Martin Eberhard 與 Marc Tarpenning 成立 Tesla Motors。2004 年馬斯克在 750 萬美元的首輪募資中出 650 萬，成為董事長。Roadster 跑車 2008 年投產，公司卻快沒錢，10 月馬斯克接執行長並裁員 25%。他說募資趕在聖誕夜完成時，離破產只剩三天。",
+        "src": [
+          "wikih",
+          "wiki",
+          "brk"
+        ]
+      },
+      {
+        "years": "2010–2016",
+        "title": "上市籌錢，做出 Model S、Model X 與充電網",
+        "body": "2010 年上市募得 2.26 億美元，並用 4,200 萬美元買下豐田的加州工廠。2012 年 Model S 交車，充電站啟用。2013 年首度單季獲利，提前還清 4.65 億美元的能源部貸款。2015 年推出 Model X 與家用電池，2016 年用 26 億美元股票買下太陽能公司 SolarCity。",
+        "src": [
+          "wiki",
+          "wikih"
+        ]
+      },
+      {
+        "years": "2017–2019",
+        "title": "Model 3 量產地獄，上海廠一年內出車",
+        "body": "Model 3 亮相一週就收到 32.5 萬張預訂單，2017 年 7 月開始交車。產線過度自動化反而卡住，2017 年虧損 19.6 億美元；馬斯克後來說，最接近破產時只剩約一個月。2018 年他發文說考慮把公司私有化，被證管會控告後和解，辭去董事長。上海廠 2019 年 1 月動工，12 月就有車下線。",
+        "src": [
+          "wiki",
+          "wikih",
+          "brk",
+          "xbrl"
+        ]
+      },
+      {
+        "years": "2020–2023",
+        "title": "首次全年獲利、納入標普 500，然後打價格戰",
+        "body": "2020 年首次全年獲利，12 月納入標普 500 指數，隔年市值破 1 兆美元。柏林與德州廠 2022 年投產。2023 年 1 月起在各國降價，美國的 Model 3 與 Model Y 便宜 6% 到 20%。全年交車 180.9 萬輛創新高，汽車毛利率卻從 28.5% 掉到 19.4%。",
+        "src": [
+          "wiki",
+          "xbrl",
+          "u425",
+          "cut23",
+          "k23"
+        ]
+      },
+      {
+        "years": "2024–2026",
+        "title": "車賣得慢了，資金轉向自駕、機器人與儲能",
+        "body": "2024 年 4 月裁員逾一成，交車量連兩年下滑，儲能部署量兩年增為 3.2 倍。Robotaxi 2025 年在奧斯汀上路。2026 年 Model S 與 Model X 停產，廠區改做人形機器人 Optimus；特斯拉以 20 億美元入股 SpaceX，兩家公司談合併，12 月破局。",
+        "src": [
+          "lay",
+          "u425",
+          "q3u",
+          "q3q",
+          "m8k"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "2003-07-01",
+        "title": "Tesla Motors 在加州成立",
+        "body": "創辦人 Eberhard 任執行長，Tarpenning 任財務長。",
+        "kind": "founding",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2004-02",
+        "title": "馬斯克領投首輪募資，出任董事長",
+        "body": "750 萬美元裡他出 650 萬。2009 年和解後，他也能自稱共同創辦人。",
+        "kind": "finance",
+        "src": [
+          "wikih"
+        ]
+      },
+      {
+        "date": "2008",
+        "title": "Roadster 跑車投產",
+        "body": "用蓮花 Elise 底盤改裝，到 2009 年 1 月只交出 147 輛。",
+        "kind": "product",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2008-10",
+        "title": "馬斯克接任執行長",
+        "body": "同月裁員 25%；12 月完成 4,000 萬美元募資，避開破產。",
+        "kind": "people",
+        "src": [
+          "wikih",
+          "px26"
+        ]
+      },
+      {
+        "date": "2010-06-29",
+        "title": "在那斯達克上市",
+        "body": "1956 年福特之後，第一家上市的美國車廠。",
+        "kind": "finance",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2012-06",
+        "title": "Model S 開始交車",
+        "body": "9 月第一批 Supercharger 充電站在加州與內華達啟用。",
+        "kind": "product",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2016-11-21",
+        "title": "併購太陽能公司 SolarCity",
+        "body": "約 26 億美元，全部以股票支付；馬斯克當時也是 SolarCity 董事長。",
+        "kind": "deal",
+        "src": [
+          "wikih",
+          "px26"
+        ]
+      },
+      {
+        "date": "2017-07-28",
+        "title": "Model 3 開始交車",
+        "body": "第一款平價量產車，10 月時只交出 220 輛。",
+        "kind": "product",
+        "src": [
+          "wikih"
+        ]
+      },
+      {
+        "date": "2018-09",
+        "title": "與證管會和解，馬斯克辭去董事長",
+        "body": "起因是「資金已到位」的私有化貼文，他與公司各罰 2,000 萬美元。",
+        "kind": "policy",
+        "src": [
+          "wikih"
+        ]
+      },
+      {
+        "date": "2019-12",
+        "title": "上海廠第一批 Model 3 下線",
+        "body": "動工不到一年，是中國第一座外商獨資車廠。",
+        "kind": "infra",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2020-12-21",
+        "title": "納入標普 500 指數",
+        "body": "加入時的市值是該指數史上最大。",
+        "kind": "finance",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2021-10-25",
+        "title": "市值首度突破 1 兆美元",
+        "body": "租車公司 Hertz 宣布訂 10 萬輛 Model 3，股價單日漲 12.7%。",
+        "kind": "finance",
+        "src": [
+          "iev"
+        ]
+      },
+      {
+        "date": "2022-03",
+        "title": "德國柏林廠投產",
+        "body": "生產 Model Y；德州奧斯汀廠 4 月跟上。",
+        "kind": "infra",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2023-01-13",
+        "title": "歐美同步降價，最多砍 20%",
+        "body": "美國 Model Y 基本款從 65,990 美元降到 52,990 美元。",
+        "kind": "finance",
+        "src": [
+          "cut23"
+        ]
+      },
+      {
+        "date": "2024-04-15",
+        "title": "宣布全球裁員逾 10%",
+        "body": "馬斯克在信中說，擴張太快造成職務重疊。",
+        "kind": "people",
+        "src": [
+          "lay"
+        ]
+      },
+      {
+        "date": "2025-06-22",
+        "title": "Robotaxi 在奧斯汀上路",
+        "body": "約 10 輛 Model Y，副駕駛座有特斯拉的安全員。",
+        "kind": "product",
+        "src": [
+          "wikir"
+        ]
+      },
+      {
+        "date": "2025-11-06",
+        "title": "股東通過馬斯克新薪酬案",
+        "body": "逾 75% 贊成，全部達標可拿到最多約 1 兆美元股票。",
+        "kind": "people",
+        "src": [
+          "pay"
+        ]
+      },
+      {
+        "date": "2026-01-28",
+        "title": "宣布停產 Model S 與 Model X",
+        "body": "Fremont 廠騰出的空間改做 Optimus 機器人。",
+        "kind": "product",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2026-09-03",
+        "title": "Cybercab 開始載客",
+        "body": "沒有方向盤與踏板的雙人座車，先在奧斯汀營運。",
+        "kind": "product",
+        "src": [
+          "q3u",
+          "wikir"
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "title": "與 SpaceX 的合併談判破局",
+        "body": "雙方特別委員會談不攏估值等條件，特斯拉的委員會解散。",
+        "kind": "deal",
+        "src": [
+          "m8k"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2010-12-31",
+      "value": 0.00252,
+      "note": "上市當年年底，約 25 億美元",
+      "src": [
+        "cap"
+      ]
+    },
+    {
+      "date": "2020-07-01",
+      "value": 0.206,
+      "note": "超過豐田，成為市值最高的車廠",
+      "src": [
+        "wikih"
+      ]
+    },
+    {
+      "date": "2021-10-25",
+      "value": 1.03,
+      "note": "首度突破並收在 1 兆美元以上",
+      "src": [
+        "iev"
+      ]
+    },
+    {
+      "date": "2022-12-31",
+      "value": 0.389,
+      "note": "一年內少掉 63%",
+      "src": [
+        "cap"
+      ]
+    },
+    {
+      "date": "2024-11-08",
+      "value": 1.03,
+      "note": "川普勝選後重回 1 兆美元",
+      "src": [
+        "f24"
+      ]
+    },
+    {
+      "date": "2025-12-16",
+      "value": 1.63,
+      "note": "證實測試車內無人的 Robotaxi 後，股價創新高",
+      "src": [
+        "ath"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "value": 1.519,
+      "note": "全球第 12，比一年前的高點少約 7%",
+      "src": [
+        "cap"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "會計年度為 1 月至 12 月。淨利是歸屬普通股股東的 GAAP 淨利；2023 年含 59.3 億美元一次性稅務利益。",
+    "rows": [
+      {
+        "fy": "FY2010",
+        "revenue": 1.2,
+        "netIncome": -1.5
+      },
+      {
+        "fy": "FY2011",
+        "revenue": 2.0,
+        "netIncome": -2.5
+      },
+      {
+        "fy": "FY2012",
+        "revenue": 4.1,
+        "netIncome": -4.0
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 20.1,
+        "netIncome": -0.7
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 32.0,
+        "netIncome": -2.9
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 40.5,
+        "netIncome": -8.9
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 70.0,
+        "netIncome": -6.7
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 117.6,
+        "netIncome": -19.6
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 214.6,
+        "netIncome": -9.8
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 245.8,
+        "netIncome": -8.6
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 315.4,
+        "netIncome": 7.2
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 538.2,
+        "netIncome": 55.2
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 814.6,
+        "netIncome": 125.6
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 967.7,
+        "netIncome": 150.0
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 976.9,
+        "netIncome": 70.9
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 948.3,
+        "netIncome": 37.9
+      }
+    ],
+    "src": [
+      "xbrl",
+      "k23"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-07 至 09）",
+    "revenue": 280.5,
+    "yoy": -0.2,
+    "netIncome": 7.9,
+    "grossMargin": 19.6,
+    "opMargin": 2.6,
+    "src": [
+      "q3u",
+      "q3q"
+    ]
+  },
+  "segments": [
+    {
+      "id": "business",
+      "title": "依業務別",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "汽車銷售",
+          "value": 658.2,
+          "prev": 724.8,
+          "desc": "買斷與貸款交付的新車，含車上付費軟體。2025 年這類交車約少 8%，平均售價也下滑。"
+        },
+        {
+          "name": "能源發電與儲存",
+          "value": 127.7,
+          "prev": 100.9,
+          "desc": "大型儲能 Megapack、家用電池與太陽能。部署量大增，但大型儲能平均售價下跌。"
+        },
+        {
+          "name": "服務與其他",
+          "value": 125.3,
+          "prev": 105.3,
+          "desc": "付費充電、保固外維修、中古車與車險。這四項在 2025 年都成長。"
+        },
+        {
+          "name": "監管積分",
+          "value": 19.9,
+          "prev": 27.6,
+          "desc": "把零排放積分賣給其他車廠。美國縮減積分制度後，2025 年少了 28%。"
+        },
+        {
+          "name": "汽車租賃",
+          "value": 17.1,
+          "prev": 18.3,
+          "desc": "車輛租約的分期收入，加上租約到期後的買斷款，2025 年少了 6%。"
+        }
+      ],
+      "note": "採 10-K 損益表的分類。汽車銷售、監管積分與租賃合計為汽車營收 695.3 億美元，占 73%。FSD 訂閱計入汽車銷售，Robotaxi 車資計入服務與其他。",
+      "src": [
+        "k25",
+        "call"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依地區",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "美國",
+          "value": 476.3,
+          "prev": 477.3,
+          "desc": "最大市場，占一半。營收與前一年幾乎相同，聯邦購車抵稅在 2025 年 9 月底結束。"
+        },
+        {
+          "name": "其他國際市場",
+          "value": 262.4,
+          "prev": 290.2,
+          "desc": "美國與中國以外的所有市場，含歐洲、加拿大、日本與台灣，2025 年少了 10%。"
+        },
+        {
+          "name": "中國",
+          "value": 209.6,
+          "prev": 209.4,
+          "desc": "由上海廠供應，營收與前一年相當，占 22%。上海廠也出口到其他市場。"
+        }
+      ],
+      "note": "依產品銷售地點分類。公司只揭露美國、中國與其他三類。",
+      "src": [
+        "k25",
+        "mor",
+        "mw"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Model Y 與 Model 3",
+      "tag": "電動車",
+      "body": "休旅車與轎車各一款，占 2025 年交車量的 97%。加州、上海、柏林、德州四廠年產能逾 225 萬輛。2025 年 10 月推出起價 36,990 美元的降價版，2026 年第三季交車 47.8 萬輛。",
+      "stat": {
+        "value": "158.5 萬輛",
+        "label": "2025 年交車量"
+      },
+      "src": [
+        "u425",
+        "q3u",
+        "wiki"
+      ]
+    },
+    {
+      "name": "FSD（監督版）",
+      "tag": "輔助駕駛軟體",
+      "body": "用攝影機影像和神經網路控制轉向與加減速，駕駛仍要隨時監督。2026 年 2 月起只賣月訂閱；第三季北美新車逾 75% 在交車時就付費訂用。歐盟會員國 12 月投票支持全境核准，還要等執委會正式通過。",
+      "stat": {
+        "value": "174 萬",
+        "label": "2026 Q3 有效訂閱"
+      },
+      "src": [
+        "q3u",
+        "wiki",
+        "call",
+        "eufsd"
+      ]
+    },
+    {
+      "name": "Robotaxi 與 Cybercab",
+      "tag": "無人計程車",
+      "body": "2025 年 6 月在奧斯汀開始載客，2026 年 11 月擴到德州與佛州 8 個城市，舊金山灣區仍由真人駕駛。Cybercab 是沒有方向盤的雙人座車，12 月以 29,990 美元交付第一位私人買家。",
+      "stat": {
+        "value": "近 200 萬英里",
+        "label": "截至 2026 Q3 的無人監督里程"
+      },
+      "src": [
+        "q3u",
+        "wikir",
+        "cc1"
+      ]
+    },
+    {
+      "name": "Megapack 與 Powerwall",
+      "tag": "儲能電池",
+      "body": "Megapack 是貨櫃大小的電池，賣給電力公司與資料中心；Powerwall 裝在住家。加州、上海、德州三廠年產能合計 110 GWh。馬斯克 10 月說，2027 年的量幾乎賣完了。",
+      "stat": {
+        "value": "13.7 GWh",
+        "label": "2026 Q3 部署量"
+      },
+      "src": [
+        "q3u",
+        "call",
+        "k25"
+      ]
+    },
+    {
+      "name": "Supercharger",
+      "tag": "快速充電站",
+      "body": "特斯拉自營的直流快充網路，2012 年啟用，也開放其他品牌的電動車付費使用；主要車廠都宣布在部分市場改用它的充電規格。2026 年第三季全球有 8,904 站，充電收入算在「服務與其他」。",
+      "stat": {
+        "value": "84,465 支",
+        "label": "2026 Q3 充電接頭"
+      },
+      "src": [
+        "q3u",
+        "k25",
+        "wiki"
+      ]
+    },
+    {
+      "name": "Optimus",
+      "tag": "人形機器人",
+      "body": "2026 年第三季在 Fremont 廠開始早期生產，德州另建產線。馬斯克在 10 月法說會說，設計還在改，AI 也還有很多工作，預計 2027 年底左右才交給外部公司，屆時目標每週生產 2 萬台。這些都是他的預估。",
+      "stat": {
+        "value": "100 萬台",
+        "label": "Fremont 產線規劃年產能"
+      },
+      "src": [
+        "q3u",
+        "call",
+        "u425"
+      ]
+    },
+    {
+      "name": "Semi 與 Cybertruck",
+      "tag": "卡車",
+      "body": "Semi 是重型電動卡車，2026 年 9 月在內華達量產，長程版滿載可跑 500 英里。Cybertruck 是不鏽鋼皮卡，銷量遠低於原訂每年 25 萬輛，馬斯克宣布 2027 年年中停產。",
+      "stat": {
+        "value": "25,000 輛",
+        "label": "Semi 年產能（2026 Q3）"
+      },
+      "src": [
+        "semi",
+        "q3u",
+        "ct"
+      ]
+    },
+    {
+      "name": "自研 AI 晶片與 Cortex",
+      "tag": "AI 運算",
+      "body": "車上的自駕電腦用自家設計、三星代工的 AI4。下一代 AI5 在 2026 年 4 月設計定案，馬斯克說先裝進 Optimus。訓練模型靠德州的 Cortex 叢集，計畫 2026 年底擴到 400 MW。",
+      "stat": {
+        "value": "逾 225 MW",
+        "label": "Cortex 1 與 2 合計，2026 Q3"
+      },
+      "src": [
+        "q3u",
+        "sams",
+        "ai5t"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "2025 年底有 134,785 名員工，比 2023 年底的高點少約 5,700 人，2025 年重新增加了 9,120 人。美國以外約占 43%，產線作業員約占三分之一。瑞典與德國的工會都沒能讓公司簽團體協約。",
+    "headcount": [
+      {
+        "year": "2011",
+        "count": 1417,
+        "src": [
+          "k11"
+        ]
+      },
+      {
+        "year": "2012",
+        "count": 2964,
+        "src": [
+          "k12"
+        ]
+      },
+      {
+        "year": "2013",
+        "count": 5859,
+        "src": [
+          "k13"
+        ]
+      },
+      {
+        "year": "2014",
+        "count": 10161,
+        "src": [
+          "k14"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 13058,
+        "src": [
+          "k15"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 30025,
+        "src": [
+          "k16"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 37543,
+        "src": [
+          "k17"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 48817,
+        "src": [
+          "k18"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 48016,
+        "src": [
+          "k19"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 70757,
+        "src": [
+          "k20"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 99290,
+        "src": [
+          "k21"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 127855,
+        "src": [
+          "k22"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 140473,
+        "src": [
+          "k23"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 125665,
+        "src": [
+          "k24"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 134785,
+        "src": [
+          "k25"
+        ]
+      }
+    ],
+    "headcountNote": "各年 12 月 31 日，取自歷年 10-K。2022 年以前是全職員工，2023 年起是總人數。2016 年含剛併入的 SolarCity 12,243 人。",
+    "points": [
+      {
+        "title": "2024 年裁員逾一成，充電團隊整組裁掉又找回部分人",
+        "body": "2024 年 4 月馬斯克發信裁員逾 10%，彭博推算超過 14,000 人。月底又解散近 500 人的充電團隊，5 月彭博報導部分人員被找回。2024 年底員工比前一年少 14,808 人。",
+        "src": [
+          "lay",
+          "sup",
+          "k23",
+          "k24"
+        ]
+      },
+      {
+        "title": "薪酬中位數 62,786 美元，辦公室職每週到班 40 小時",
+        "body": "2025 年員工總薪酬中位數 62,786 美元，2023 年是 45,811 美元，母體含兼職與臨時工。2022 年 6 月馬斯克發信，要求每週至少進辦公室 40 小時，不然就離職。",
+        "src": [
+          "px26",
+          "rto"
+        ]
+      },
+      {
+        "title": "馬斯克薪酬案：新方案過關，舊方案由法院恢復",
+        "body": "2025 年 11 月股東通過最多 4.24 億股的獎勵，市值至少到 2 兆美元、營運也達標才分批取得。被撤銷的 2018 年方案，12 月由州最高法院恢復。他 2025 年帳面薪酬 1,584 億美元，實得為零。",
+        "src": [
+          "q3q",
+          "pay",
+          "del",
+          "px26"
+        ]
+      },
+      {
+        "title": "瑞典罷工 1,021 天，特斯拉逐一買斷罷工者後落幕",
+        "body": "IF Metall 工會 2023 年 10 月起罷工，約 120 名技師要求簽團體協約。特斯拉付錢請罷工者離職，最後約 80 人也走了，工會在 2026 年 8 月 19 日停止行動。工會主席公開承認失敗。",
+        "src": [
+          "swe"
+        ]
+      },
+      {
+        "title": "柏林廠員工代表會改選，IG Metall 得票降到 31%",
+        "body": "2026 年 3 月改選，無工會背景的名單拿下近 41%，IG Metall 從近 40% 掉到 31%。馬斯克選前暗示，擴廠要看選舉結果。6 月公司宣布再招 1,000 人，產線人力將達約 12,700 人。",
+        "src": [
+          "ber",
+          "ber2"
+        ]
+      },
+      {
+        "title": "加州法官初步認定 Fremont 廠歧視黑人員工",
+        "body": "加州民權部 2022 年提告。2026 年 12 月初，法官在初步裁定中說，歧視黑人員工是「標準作業程序」，涉及薪資、升遷與解雇。裁定尚未定案，特斯拉否認指控。若成立，下一步會開庭決定賠償金額。",
+        "src": [
+          "crd",
+          "q3q"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Elon Musk",
+        "role": "執行長（職稱 Technoking）",
+        "note": "2004 年入股，2008 年 10 月起任執行長，也是 SpaceX 執行長",
+        "src": [
+          "px26"
+        ]
+      },
+      {
+        "name": "Robyn Denholm",
+        "role": "董事長",
+        "note": "2018 年 11 月接任，曾任澳洲電信與 Juniper Networks 財務長",
+        "src": [
+          "px26"
+        ]
+      },
+      {
+        "name": "Vaibhav Taneja",
+        "role": "財務長",
+        "note": "2016 年加入 SolarCity，隔年轉入特斯拉，2023 年 8 月任財務長",
+        "src": [
+          "px26"
+        ]
+      },
+      {
+        "name": "朱曉彤（Tom Zhu）",
+        "role": "資深副總裁，亞太與全球汽車製造",
+        "note": "2014 年加入，主持上海超級工廠的興建與營運",
+        "src": [
+          "px26"
+        ]
+      },
+      {
+        "name": "Ashok Elluswamy",
+        "role": "AI 軟體副總裁",
+        "note": "2014 年加入，Autopilot 首位軟體工程師，2025 年接手 Optimus",
+        "src": [
+          "ash",
+          "tcq3"
+        ]
+      },
+      {
+        "name": "Lars Moravy",
+        "role": "車輛工程副總裁",
+        "note": "2010 年從本田加入，參與過每一款特斯拉車的工程開發",
+        "src": [
+          "mor",
+          "call"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "intro": "車輛在加州、德州、上海與柏林組裝，零件來自數千家供應商，電池包、馬達與部分電池芯自己做。最缺的是電池：公司說 2026 年第三季電池供應仍限制車輛產量。自駕晶片同時交給三星與台積電代工。",
+    "upstream": [
+      {
+        "name": "松下能源",
+        "country": "日本",
+        "tier": "電池",
+        "body": "在特斯拉內華達廠區內生產圓柱電池芯，2025 年又開了堪薩斯廠；特斯拉是它最大的客戶。",
+        "src": [
+          "pan",
+          "k25"
+        ]
+      },
+      {
+        "name": "寧德時代",
+        "country": "中國",
+        "tier": "電池",
+        "body": "年報點名的電池芯供應商，供應上海廠磷酸鋰鐵（LFP）電池芯與模組。",
+        "src": [
+          "k25",
+          "sun"
+        ]
+      },
+      {
+        "name": "LG 新能源",
+        "country": "南韓",
+        "tier": "電池",
+        "body": "43 億美元合約，2027 年 8 月起三年，從美國密西根廠供應 Megapack 3 用的 LFP 電池芯。",
+        "src": [
+          "lg"
+        ]
+      },
+      {
+        "name": "三星電子",
+        "country": "南韓",
+        "tier": "晶片",
+        "body": "代工現役的 AI4。2025 年簽下 165 億美元的 AI6 合約，德州泰勒廠也準備用 2 奈米生產 AI5。",
+        "src": [
+          "sams",
+          "ai5s"
+        ]
+      },
+      {
+        "name": "台積電",
+        "country": "台灣",
+        "tier": "晶片",
+        "body": "代工另一個版本的 AI5。《工商時報》引述供應鏈說法，3 奈米配額有限，2027 年不夠供應整個車隊。",
+        "src": [
+          "sams",
+          "ai5t"
+        ]
+      },
+      {
+        "name": "輝達",
+        "country": "美國",
+        "tier": "晶片",
+        "body": "供應訓練自駕模型的 GPU。德州 Cortex 叢集 2024 年底建成時，約有 5 萬顆 H100。",
+        "src": [
+          "u424"
+        ]
+      },
+      {
+        "name": "和大",
+        "country": "台灣",
+        "tier": "零組件",
+        "body": "中央社 2020 年報導，它供應減速齒輪箱零件。公司 2026 年 12 月說正驗證機器人關節零件，未點名客戶。",
+        "src": [
+          "cna",
+          "hota"
+        ]
+      },
+      {
+        "name": "貿聯",
+        "country": "台灣",
+        "tier": "零組件",
+        "body": "《台北時報》2019 年報導，它是 Model 3 電池管理系統線束的獨家供應商；也供應充電裝置。",
+        "src": [
+          "biz",
+          "cna"
+        ]
+      },
+      {
+        "name": "廣達",
+        "country": "台灣",
+        "tier": "零組件",
+        "body": "DIGITIMES 2017 年報導它供應車用電腦主機板，2025 年仍說特斯拉靠它代工。廣達當年拒絕評論。",
+        "src": [
+          "peg",
+          "dgt"
+        ]
+      },
+      {
+        "name": "和碩",
+        "country": "台灣",
+        "tier": "零組件",
+        "body": "DIGITIMES 引述供應鏈，稱它代工 Model 3 的控制電腦，2025 年仍列為代工夥伴。和碩當年拒絕評論。",
+        "src": [
+          "peg",
+          "dgt"
+        ]
+      },
+      {
+        "name": "Idra",
+        "country": "義大利",
+        "tier": "設備與組裝",
+        "body": "製造巨型壓鑄機 Giga Press，把 Model Y 的車身後段壓成一整塊鋁件，每台重逾 400 噸。",
+        "src": [
+          "wikig"
+        ]
+      },
+      {
+        "name": "Liontown",
+        "country": "澳洲",
+        "tier": "材料",
+        "body": "從澳洲 Kathleen Valley 礦場供應鋰輝石精礦，送到特斯拉 2026 年 1 月啟用的德州煉鋰廠。",
+        "src": [
+          "argus",
+          "k25"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "個人車主",
+        "country": "全球",
+        "body": "不透過經銷商，直接在官網與直營店買車。2025 年美國占總營收 50%，中國占 22%。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "SpaceX",
+        "country": "美國",
+        "body": "買 Megapack 儲能，2026 年前九個月貢獻 6.26 億美元營收；2025 年買家是 xAI，4.3 億（SpaceX 招股書寫 5.1 億）。",
+        "src": [
+          "q3q",
+          "px26"
+        ]
+      },
+      {
+        "name": "其他車廠",
+        "country": "多國",
+        "body": "買特斯拉的零排放積分來符合法規。2025 年共 19.9 億美元，2026 年第三季只剩 1.13 億。",
+        "src": [
+          "k25",
+          "q3q"
+        ]
+      },
+      {
+        "name": "阿波羅電力",
+        "country": "台灣",
+        "body": "2026 年 10 月簽約買 260 台 Megapack，約 1 GWh，供製造業、醫療機構與 AI 資料中心使用。",
+        "src": [
+          "apo"
+        ]
+      },
+      {
+        "name": "PepsiCo",
+        "country": "美國",
+        "body": "2022 年 12 月收到第一批 Semi 電動卡車，是這款車最早的客戶。",
+        "src": [
+          "wiki",
+          "semi"
+        ]
+      },
+      {
+        "name": "Robotaxi 乘客",
+        "country": "美國",
+        "body": "在德州與佛州 8 個城市用 App 叫無人車；舊金山灣區的車上仍有真人駕駛。",
+        "src": [
+          "wikir"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "煉鋰",
+        "body": "澳洲與加拿大的鋰輝石運到德州，煉成電池用的氫氧化鋰。這座廠還在產能爬坡。",
+        "place": "德州 Robstown"
+      },
+      {
+        "title": "做電池",
+        "body": "松下在內華達生產圓柱電池芯，特斯拉在德州自製較大的 4680 電池芯，再組成電池包。",
+        "place": "內華達、奧斯汀"
+      },
+      {
+        "title": "壓鑄與焊接車身",
+        "body": "巨型壓鑄機把鋁液壓成整塊底盤件，再和沖壓好的鈑件由機器人焊成車身。",
+        "place": "奧斯汀"
+      },
+      {
+        "title": "塗裝與總裝",
+        "body": "車身上漆，裝進電池包、馬達、座椅與內含 AI4 晶片的自駕電腦。",
+        "place": "奧斯汀"
+      },
+      {
+        "title": "交車",
+        "body": "買家在官網下單，不經經銷商，由直營據點交車，有些直接送到家裡或公司。",
+        "place": "各地直營據點"
+      },
+      {
+        "title": "上路後收費",
+        "body": "車主可月訂 FSD、付費充電與維修，新功能透過網路更新到車上。",
+        "place": "全球"
+      }
+    ],
+    "stepsProduct": "Model Y（德州廠）",
+    "taiwan": {
+      "body": "中央社列出的台灣供應商有和大、貿聯、台達電、乙盛、和勤等，多做齒輪、線束、電源與機構件；聯合新聞網報導，市場點名亞光供應自駕鏡頭。這些是媒體與法人說法。台灣也是市場：2026 年前 11 月領牌 19,331 輛，年增 75%。",
+      "src": [
+        "cna",
+        "udn",
+        "king"
+      ]
+    },
+    "risk": "電池芯最脆弱。年報說，合格的電池芯供應商很少，也不容易更換；2026 年第三季仍因電池不足限制了車輛產量。儲能用的 LFP 電池芯過去幾乎全靠中國，美國加徵關稅後改找南韓廠與自製，LG 的美國產能要到 2027 年 8 月才開始供貨。"
+  },
+  "strengths": [
+    {
+      "title": "兩款車撐起 225 萬輛年產能",
+      "body": "Model Y 與 Model 3 約 75% 的內容共通，四座工廠分布在北美、歐洲與中國。2026 年第三季交車 48.7 萬輛，季底積壓訂單是四年來最多。",
+      "src": [
+        "wiki",
+        "q3u"
+      ]
+    },
+    {
+      "title": "上千萬輛車回傳駕駛資料",
+      "body": "累計交車逾 1,000 萬輛，FSD 有效訂閱 174 萬。主管說，靠既有車款的資料，Cybercab 不必先造大量車就能上路。",
+      "src": [
+        "q3u",
+        "call"
+      ]
+    },
+    {
+      "title": "儲能毛利率 29.8%，訂單排到 2027 年",
+      "body": "2025 年能源營收 127.7 億美元，年增 27%，毛利率比車輛與服務部門的 16.2% 高。2026 年 9 月底還有 107.3 億美元訂單未交付。",
+      "src": [
+        "k25",
+        "q3q"
+      ]
+    },
+    {
+      "title": "手上現金與短期投資 454 億美元",
+      "body": "2026 年第三季自由現金流 15.3 億美元，9 月又簽下 300 億美元信用額度。全年資本支出預計約 200 億美元。",
+      "src": [
+        "q3u",
+        "cr8k",
+        "call"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "營業利益率只剩 2.6%",
+      "body": "2026 年第三季營業費用年增 39%，監管積分營收從 4.17 億掉到 1.13 億美元。財務長說，新產品賣錢之前，費用還會繼續增加。",
+      "src": [
+        "q3u",
+        "call"
+      ]
+    },
+    {
+      "title": "自駕仍在接受安全調查",
+      "body": "美國公路安全局 2026 年 3 月升級 FSD 調查，這常是召回前的步驟；9 月又查 Cybercab。12 月一輛 Cybercab 在德州撞上護欄。",
+      "src": [
+        "nhtsa",
+        "cc1",
+        "crash"
+      ]
+    },
+    {
+      "title": "比亞迪領先，中國內銷下滑",
+      "body": "比亞迪 2026 年前九個月賣出 163 萬輛純電車，比特斯拉多約 23%。特斯拉同年前十個月的中國零售量年減 15%，上海廠過半產量改為出口。",
+      "src": [
+        "byd",
+        "mw"
+      ]
+    },
+    {
+      "title": "馬斯克身兼兩家公司，交易互相牽連",
+      "body": "特斯拉持有不到 1% 的 SpaceX 股權，也賣儲能設備給它。2026 年 12 月合併破局，特斯拉股價當天跌 10.4%。",
+      "src": [
+        "q3q",
+        "mrg"
+      ]
+    },
+    {
+      "title": "馬斯克的政治活動影響買氣",
+      "body": "2025 年初歐洲銷量大跌，《紐約時報》報導，馬斯克支持當地極右翼政黨可能讓買家卻步。特斯拉則說，當季產量少是因為四座工廠同時改裝 Model Y 產線。",
+      "src": [
+        "wiki"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-29",
+      "title": "分析師預估第四季交車 48.2 萬輛",
+      "body": "特斯拉彙整 28 位分析師的預估，全年約 180.6 萬輛，略低於 2023 年的 180.9 萬輛紀錄。實際數字預定 1 月 2 日公布。",
+      "src": [
+        "cons",
+        "u425"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "第一輛 Cybercab 交給私人買家",
+      "body": "售價 29,990 美元，自駕功能每月另收 299 美元。同日德國核准特斯拉收購工具機廠 EMAG 的部分資產，相關設備可做機器人零件。",
+      "src": [
+        "cc1",
+        "emag"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "歐盟會員國投票支持特斯拉輔助駕駛",
+      "body": "投票結果讓系統可望在 27 國使用，仍待執委會正式通過。荷蘭主管機關強調，駕駛隨時都要負法律責任。",
+      "src": [
+        "eufsd"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "與 SpaceX 的合併談判破局",
+      "body": "兩家公司的特別委員會對估值等條件沒有共識，特斯拉委員會解散。股價當天下跌 10.4%。",
+      "src": [
+        "m8k",
+        "mrg"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "title": "馬斯克宣布 Cybertruck 2027 年停產",
+      "body": "約在 2027 年年中收掉德州產線，讓給 Cybercab。Electrek 估計這款皮卡一年約賣 3 萬輛，原訂目標是 25 萬輛。",
+      "src": [
+        "ct"
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "title": "第三季營收持平，淨利少 43%",
+      "body": "營收 280.5 億美元，淨利 7.87 億美元。Optimus 與 Semi 開始生產，車輛積壓訂單是四年來最多。",
+      "src": [
+        "q3u"
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "title": "Cybercab 在奧斯汀開始載客",
+      "body": "當天德州登記的 Cybercab 有 45 輛。美國公路安全局同日展開查核，看公司自行認證的安全標準是否成立。",
+      "src": [
+        "wikir",
+        "q3u"
+      ]
+    },
+    {
+      "date": "2026-08-06",
+      "title": "Terafab 晶圓廠選址德州 Grimes 郡",
+      "body": "與 SpaceX 共同推動，初期約 168 億美元，要做邏輯晶片、記憶體與封裝。SpaceX 上市文件說這只是框架，雙方沒有約束力承諾。",
+      "src": [
+        "tera"
+      ]
+    }
+  ],
+  "sources": {
+    "q3u": {
+      "title": "Tesla Q3 2026 Update (Exhibit 99.1)",
+      "publisher": "Tesla（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm",
+      "date": "2026-10-21"
+    },
+    "q3q": {
+      "title": "Tesla, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "publisher": "Tesla（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+      "date": "2026-10-22"
+    },
+    "k25": {
+      "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2025",
+      "publisher": "Tesla（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+      "date": "2026-01-29"
+    },
+    "u425": {
+      "title": "Tesla Q4 and FY 2025 Update (Exhibit 99.1)",
+      "publisher": "Tesla（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+      "date": "2026-01-28"
+    },
+    "u424": {
+      "title": "Tesla Q4 and FY 2024 Update (Form 8-K, Exhibit 99.1)",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828025002993/tsla-20250129-gen.pdf",
+      "date": "2025-01-29"
+    },
+    "px26": {
+      "title": "Tesla, Inc. 2026 Proxy Statement (Schedule 14A)",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000110465926116700/tm267596-1_def14a-gen.pdf",
+      "date": "2026-10-19"
+    },
+    "m8k": {
+      "title": "Tesla, Inc. Form 8-K (Item 8.01, termination of business combination discussions with SpaceX)",
+      "publisher": "Tesla（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+      "date": "2026-12-07"
+    },
+    "cr8k": {
+      "title": "Tesla, Inc. Form 8-K (Item 1.01, credit agreements)",
+      "publisher": "Tesla（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026063820/tsla-20260929.htm",
+      "date": "2026-09-29"
+    },
+    "xbrl": {
+      "title": "Tesla, Inc. XBRL company facts（Revenues、NetIncomeLoss）",
+      "publisher": "U.S. SEC（EDGAR XBRL API）",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "date": null
+    },
+    "k24": {
+      "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2024",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828025003063/tsla-20241231-gen.pdf",
+      "date": "2025-01-30"
+    },
+    "k23": {
+      "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2023",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828024002390/tsla-20231231-gen.pdf",
+      "date": "2024-01-29"
+    },
+    "k22": {
+      "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2022",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000095017023001409/tsla-20221231-gen.pdf",
+      "date": "2023-01-31"
+    },
+    "k21": {
+      "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2021",
+      "publisher": "Tesla（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/tsla-20211231.htm",
+      "date": "2022-02-07"
+    },
+    "k20": {
+      "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2020",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459021004599/tsla-10k_20201231-gen.pdf",
+      "date": "2021-02-08"
+    },
+    "k19": {
+      "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2019",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459020004475/tsla-10k_20191231-gen.pdf",
+      "date": "2020-02-13"
+    },
+    "k18": {
+      "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2018",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459019003165/tsla-10k_20181231-gen.pdf",
+      "date": "2019-02-19"
+    },
+    "k17": {
+      "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2017",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459018002956/tsla-10k_20171231-gen.pdf",
+      "date": "2018-02-23"
+    },
+    "k16": {
+      "title": "Tesla, Inc. Form 10-K for the fiscal year ended December 31, 2016",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459017003118/tsla-10k_20161231-gen.pdf",
+      "date": "2017-03-01"
+    },
+    "k15": {
+      "title": "Tesla Motors, Inc. Form 10-K for the fiscal year ended December 31, 2015",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459016013195/tsla-10k_20151231-gen.pdf",
+      "date": "2016-02-24"
+    },
+    "k14": {
+      "title": "Tesla Motors, Inc. Form 10-K for the fiscal year ended December 31, 2014",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459015001031/tsla-10k_20141231-gen.pdf",
+      "date": "2015-02-26"
+    },
+    "k13": {
+      "title": "Tesla Motors, Inc. Form 10-K for the fiscal year ended December 31, 2013",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000119312514069681/d668062d10k-gen.pdf",
+      "date": "2014-02-26"
+    },
+    "k12": {
+      "title": "Tesla Motors, Inc. Form 10-K for the fiscal year ended December 31, 2012",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000119312513096241/d452995d10k-gen.pdf",
+      "date": "2013-03-07"
+    },
+    "k11": {
+      "title": "Tesla Motors, Inc. Form 10-K for the fiscal year ended December 31, 2011",
+      "publisher": "Tesla 投資人關係",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000119312512081990/d279413d10k-gen.pdf",
+      "date": "2012-02-27"
+    },
+    "cap": {
+      "title": "Tesla (TSLA) - Market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/tesla/marketcap/",
+      "date": "2026-12-29"
+    },
+    "wiki": {
+      "title": "Tesla, Inc.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+      "date": null
+    },
+    "wikih": {
+      "title": "History of Tesla, Inc.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Tesla,_Inc.",
+      "date": null
+    },
+    "wikir": {
+      "title": "Tesla Robotaxi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tesla_Robotaxi",
+      "date": null
+    },
+    "wikig": {
+      "title": "Giga Press",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Giga_Press",
+      "date": null
+    },
+    "brk": {
+      "title": "Tesla was within one month of bankruptcy during Model 3 production ramp",
+      "publisher": "Drive Tesla",
+      "url": "https://driveteslacanada.ca/model-3/tesla-was-within-one-month-of-bankruptcy-during-model-3-production-ramp/",
+      "date": "2020-11-03"
+    },
+    "iev": {
+      "title": "Tesla Market Cap Tops $1 Trillion After Hertz Model 3 Order",
+      "publisher": "InsideEVs",
+      "url": "https://insideevs.com/news/543261/tesla-market-cap-1trillion-dollars/",
+      "date": "2021-10-26"
+    },
+    "f24": {
+      "title": "Tesla shares roar back to trillion-dollar value on Trump's win",
+      "publisher": "Fortune（Bloomberg）",
+      "url": "https://fortune.com/2024/11/09/tesla-stock-1-trillion-market-cap-elon-musk-donald-trump-election/",
+      "date": "2024-11-09"
+    },
+    "ath": {
+      "title": "Tesla hits record high as robotaxi optimism outweighs EV sales headwinds",
+      "publisher": "investingLive",
+      "url": "https://investinglive.com/stocks/tesla-hits-record-high-as-robotaxi-optimism-outweighs-ev-sales-headwinds-20251216/",
+      "date": "2025-12-16"
+    },
+    "cut23": {
+      "title": "Tesla slashes prices globally by as much as 20 percent",
+      "publisher": "Al Jazeera（Reuters）",
+      "url": "https://www.aljazeera.com/economy/2023/1/13/tesla-slashes-prices-globally-by-as-much-as-20",
+      "date": "2023-01-13"
+    },
+    "lay": {
+      "title": "Tesla will cut over 10% of its global workforce—some 14,000 employees—in face of slowing EV demand",
+      "publisher": "Fortune（Bloomberg）",
+      "url": "https://fortune.com/2024/04/15/elon-musk-tesla-cut-10-percent-global-workforce-14000-employees-slowing-ev-demand/",
+      "date": "2024-04-15"
+    },
+    "sup": {
+      "title": "Tesla hires back some Supercharger workers, including top North America exec, just a few weeks after Elon Musk sacked the entire team",
+      "publisher": "Fortune（Bloomberg）",
+      "url": "https://fortune.com/2024/05/13/tesla-supercharger-workers-rehired-elon-musk-layoff-entire-team-max-dezegher/",
+      "date": "2024-05-13"
+    },
+    "rto": {
+      "title": "‘Pretend to work somewhere else’: Elon Musk's leaked email ends remote work privileges for Tesla staff",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2022/06/01/tesla-elon-musk-work-from-home-remote-office-hybrid/",
+      "date": "2022-06-01"
+    },
+    "pay": {
+      "title": "Tesla shareholders approve Elon Musk's $1T pay package",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2025/11/06/tesla-shareholders-approve-elon-musks-1t-pay-package",
+      "date": "2025-11-06"
+    },
+    "del": {
+      "title": "Musk wins US appeal to restore 2018 Tesla pay package",
+      "publisher": "Al Jazeera（Reuters）",
+      "url": "https://www.aljazeera.com/economy/2025/12/19/musk-wins-us-appeal-to-restore-2018-tesla-pay-package",
+      "date": "2025-12-19"
+    },
+    "swe": {
+      "title": "Tesla ends the Sweden strike by buying out every striker",
+      "publisher": "TNW",
+      "url": "https://thenextweb.com/news/tesla-sweden-strike-ends-if-metall-buyouts",
+      "date": "2026-08-14"
+    },
+    "ber": {
+      "title": "Tesla Grünheide: Giga United list prevails in works council election",
+      "publisher": "electrive",
+      "url": "https://www.electrive.com/2026/03/05/tesla-grunheide-giga-united-list-prevails-in-works-council-election/",
+      "date": "2026-03-05"
+    },
+    "ber2": {
+      "title": "Tesla plans another 1,000 hires in Grünheide",
+      "publisher": "electrive",
+      "url": "https://electrive.com/2026/06/26/tesla-plans-another-1000-hires-in-grunheide",
+      "date": "2026-06-26"
+    },
+    "crd": {
+      "title": "Tesla is losing its Fremont racism trial, and damages are uncapped",
+      "publisher": "Electrek",
+      "url": "https://electrek.co/2026/12/03/tesla-fremont-racism-trial-tentative-ruling-standard-operating-procedure/",
+      "date": "2026-12-03"
+    },
+    "ash": {
+      "title": "Ashok Elluswamy: From Chennai boy to Tesla robotics chief",
+      "publisher": "Gulf News",
+      "url": "https://gulfnews.com/technology/ashok-elluswamy-from-chennai-boy-to-tesla-robotics-chief-1.500156499",
+      "date": "2025-06-09"
+    },
+    "mor": {
+      "title": "Tesla engineering VP Moravy says company in 'big swing moment'",
+      "publisher": "Fortune（Bloomberg）",
+      "url": "https://fortune.com/2025/07/27/tesla-engineering-vp-lars-moravy-big-swing-moment-musk-robotaxi-optimus-semi/",
+      "date": "2025-07-27"
+    },
+    "call": {
+      "title": "FULL TRANSCRIPT: Tesla (TSLA) Q3 2026 earnings call",
+      "publisher": "EVwire",
+      "url": "https://evwire.com/p/tesla-tsla-q3-2026-earnings-call-full-transcript",
+      "date": "2026-10-22"
+    },
+    "tcq3": {
+      "title": "Tesla starts Optimus robot production in California as profit falls 43%",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
+      "date": "2026-10-21"
+    },
+    "semi": {
+      "title": "Tesla Semi finally enters volume production, 7 years behind schedule",
+      "publisher": "Electrek",
+      "url": "https://electrek.co/2026/09/25/tesla-semi-volume-production-launch-nevada-factory/",
+      "date": "2026-09-25"
+    },
+    "ct": {
+      "title": "Tesla to end Cybertruck production as sales stall at ~10% of plan",
+      "publisher": "Electrek",
+      "url": "https://electrek.co/2026/11/06/tesla-ending-cybertruck-production-sales-10-percent-plan/",
+      "date": "2026-11-06"
+    },
+    "eufsd": {
+      "title": "EU countries vote to approve Tesla's assisted driving across the bloc",
+      "publisher": "TNW",
+      "url": "https://thenextweb.com/news/eu-vote-approves-tesla-assisted-driving",
+      "date": "2026-12-15"
+    },
+    "cc1": {
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "date": "2026-12-23"
+    },
+    "emag": {
+      "title": "Tesla receives approval to buy parts of machine-tool maker EMAG",
+      "publisher": "Drive Tesla",
+      "url": "https://driveteslacanada.ca/news/germany-clears-tesla-emag-acquisition-optimus/",
+      "date": "2026-12-23"
+    },
+    "cons": {
+      "title": "Tesla analysts expect 482,000 Q4 deliveries, 1.8 million in 2026",
+      "publisher": "Drive Tesla",
+      "url": "https://driveteslacanada.ca/news/tesla-q4-2026-delivery-consensus/",
+      "date": "2026-12-29"
+    },
+    "mrg": {
+      "title": "Tesla SpaceX Merger Talks End Over Valuation: Tesla Stock Falls 10.4% as Takeover Premium Vanishes",
+      "publisher": "Tech Times",
+      "url": "https://www.techtimes.com/articles/332334/20261208/tesla-spacex-merger-talks-end-over-valuation-tesla-stock-falls-104-takeover-premium-vanishes.htm",
+      "date": "2026-12-08"
+    },
+    "tera": {
+      "title": "Tesla, SpaceX confirm 'Terafab' chip fab site — $16.8B first phase",
+      "publisher": "Electrek",
+      "url": "https://electrek.co/2026/08/06/tesla-spacex-terafab-grimes-county-16-8-billion/",
+      "date": "2026-08-06"
+    },
+    "nhtsa": {
+      "title": "Feds intensify investigation into Tesla's Full Self-Driving (Supervised) software",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/03/19/feds-intensify-investigation-into-teslas-full-self-driving-supervised-software/",
+      "date": "2026-03-19"
+    },
+    "crash": {
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "date": "2026-12-17"
+    },
+    "byd": {
+      "title": "BYD's November sales rise to 500,170, the most since December 2024, as exports climb 31%",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/news/byd-november-2026-sales-two-year-high/",
+      "date": "2026-12-01"
+    },
+    "mw": {
+      "title": "特斯拉中國 10 月銷量暴跌 66%，上海廠出口卻狂飆創高！",
+      "publisher": "理財周刊",
+      "url": "https://www.moneyweekly.com.tw/_Article?AID=261458",
+      "date": "2026-11-11"
+    },
+    "pan": {
+      "title": "Panasonic Opens World's Largest EV Battery Plant In Kansas",
+      "publisher": "InsideEVs",
+      "url": "https://insideevs.com/news/765796/panasonic-worlds-largest-battery-plant-tesla-kansas/",
+      "date": "2025-07-14"
+    },
+    "sun": {
+      "title": "Tesla adds China's Sunwoda as fifth global EV battery supplier amid margin pressure",
+      "publisher": "Electrek",
+      "url": "https://electrek.co/2026/04/10/tesla-adds-sunwoda-fifth-global-battery-supplier-cost-pressure/",
+      "date": "2026-04-10"
+    },
+    "lg": {
+      "title": "US confirms Tesla (TSLA) is buyer in LG's $4.3B LFP battery deal for Megapack 3",
+      "publisher": "Electrek",
+      "url": "https://electrek.co/2026/03/17/tesla-lg-energy-solution-4-3-billion-lfp-battery-deal-megapack-confirmed/",
+      "date": "2026-03-17"
+    },
+    "sams": {
+      "title": "Tesla signs $16.5B deal with Samsung to make AI chips",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2025/07/28/tesla-signs-16-5b-deal-with-samsung-to-make-ai-chips",
+      "date": "2025-07-28"
+    },
+    "ai5s": {
+      "title": "Samsung's Texas fab enters production for Tesla's AI5 chip on 2nm",
+      "publisher": "Electrek",
+      "url": "https://electrek.co/2026/07/13/samsung-taylor-fab-tesla-ai5-chip-2nm/",
+      "date": "2026-07-13"
+    },
+    "ai5t": {
+      "title": "This might be the real reason Elon Musk says Tesla's AI5 chip is going to Optimus",
+      "publisher": "Electrek（引述《工商時報》）",
+      "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
+      "date": "2026-11-27"
+    },
+    "hota": {
+      "title": "和大拚明年上半年機器人零件通過驗證　下半年可望放量",
+      "publisher": "財報狗",
+      "url": "https://statementdog.com/news/18411",
+      "date": "2026-12-21"
+    },
+    "cna": {
+      "title": "特斯拉股價重挫 21% 概念股早盤下跌",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202009090030.aspx",
+      "date": "2020-09-09"
+    },
+    "biz": {
+      "title": "Revenues rise at Tesla suppliers",
+      "publisher": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2019/11/06/2003725313",
+      "date": "2019-11-06"
+    },
+    "peg": {
+      "title": "Tesla Model 3 control computers will reportedly be built by Pegatron Technology, says report",
+      "publisher": "Electrek（引述 DIGITIMES）",
+      "url": "https://electrek.co/2017/03/24/tesla-model-3-control-computer-pegatron-technology/",
+      "date": "2017-03-24"
+    },
+    "dgt": {
+      "title": "Tesla's centralized 'vehicle brain' strategy loses traction as rivals embrace domain-zonal architectures",
+      "publisher": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20250516PD202.html",
+      "date": "2025-05-16"
+    },
+    "udn": {
+      "title": "特斯拉兩面進擊… 台鏈進補 亞光、盟立等將受惠",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7240/9461007",
+      "date": "2026-04-24"
+    },
+    "king": {
+      "title": "2026 年 11 月《豪華進口車》銷售排行：賓士最賣車款換人當！CLA 擠下 GLC Lexus ES 稱霸轎車",
+      "publisher": "KingAutos 車業",
+      "url": "https://www.kingautos.net/371641",
+      "date": "2026-12-01"
+    },
+    "argus": {
+      "title": "Tesla begins ops at Texas lithium refinery",
+      "publisher": "Argus Media",
+      "url": "https://www.argusmedia.com/zh/news-and-insights/latest-market-news/2776390-tesla-begins-ops-at-texas-lithium-refinery",
+      "date": "2026-01-15"
+    },
+    "apo": {
+      "title": "AI 軍備競賽關鍵是電力！阿波羅電力採購特斯拉 1GWh 大型儲能設備",
+      "publisher": "科技新報",
+      "url": "https://finance.technews.tw/2026/10/10/1gwh/",
+      "date": "2026-10-10"
+    }
+  }
+}
