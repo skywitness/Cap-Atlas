@@ -1,0 +1,1373 @@
+{
+  "slug": "anthropic",
+  "nameZh": "Anthropic",
+  "nameEn": "Anthropic",
+  "legal": "Anthropic, PBC",
+  "ticker": "NASDAQ: ANT",
+  "listed": true,
+  "ipo": {
+    "date": "2026-11-19",
+    "note": "11 月 18 日以每股 83 美元訂價，含超額配售共賣出 11.27 億股，募得約 935 億美元"
+  },
+  "founded": "2021-01",
+  "founders": [
+    "Dario Amodei",
+    "Daniela Amodei",
+    "Tom Brown",
+    "Jack Clark",
+    "Jared Kaplan",
+    "Sam McCandlish",
+    "Christopher Olah"
+  ],
+  "hq": {
+    "zh": "美國加州舊金山",
+    "lat": 37.788,
+    "lng": -122.397
+  },
+  "ceo": {
+    "name": "Dario Amodei",
+    "since": "2021-01",
+    "note": "共同創辦人，曾任 OpenAI 研究副總裁"
+  },
+  "tagline": "開發 Claude 模型，向企業按用量收費，也賣訂閱方案",
+  "summary": "Anthropic 開發 Claude 系列 AI 模型，客戶以企業與程式開發者為主。2025 年認列營收 45.9 億美元，2026 年前三季增到 332 億美元，但成立以來每年都虧損。公司已簽下約 9,009 億美元的算力等承諾，其中約一半在 2030 年底前發生。2026 年 11 月在 Nasdaq 上市，12 月 29 日市值約 2.01 兆美元。",
+  "asOf": "2026-12-29",
+  "facts": [
+    {
+      "label": "2025 年營收",
+      "value": "45.9 億美元",
+      "note": "經查核的認列營收，2024 年為 3.9 億美元",
+      "src": [
+        "s1",
+        "s5"
+      ]
+    },
+    {
+      "label": "2026 Q3 營收",
+      "value": "169.6 億美元",
+      "note": "年增 1,127%，未經查核；同季營業損失 5.7 億美元",
+      "src": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "label": "年化營收（run-rate）",
+      "value": "約 810 億美元",
+      "note": "2026-10-31，公司用近 28 天用量換算，不是已認列營收",
+      "src": [
+        "s1"
+      ]
+    },
+    {
+      "label": "2026 年前三季淨損",
+      "value": "1,040 億美元",
+      "note": "其中 943 億是可轉換票據等隨估值上升的帳面損失，沒有現金流出",
+      "src": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "label": "算力等合約承諾",
+      "value": "約 9,009 億美元",
+      "note": "截至 2026 年 11 月招股書，約 707 億在 12 個月內到期",
+      "src": [
+        "s1",
+        "s5"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "2.01 兆美元",
+      "note": "2026-12-29 收盤 150.34 美元；各資料商算出 1.99 至 2.06 兆",
+      "src": [
+        "s7",
+        "s8"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "Anthropic 由離開 OpenAI 的研究人員創立，早期主打 AI 安全研究。2025 年起，程式開發工具與企業 API 帶動營收暴增，公司也因此簽下鉅額算力合約，並在 2026 年 11 月上市。",
+    "eras": [
+      {
+        "years": "2021–2022",
+        "title": "七人離開 OpenAI，先做研究不推產品",
+        "body": "Dario 與 Daniela Amodei 兄妹等七位前 OpenAI 成員在 2021 年 1 月創業，登記為公益公司（董事須兼顧股東以外的利益）。5 月募得 1.24 億美元，2022 年 4 月再募 5.8 億，其中 5 億來自後來倒閉的加密貨幣交易所 FTX。第一代 Claude 同年夏天完成，先留在內部測試。",
+        "src": [
+          "s5",
+          "s6"
+        ]
+      },
+      {
+        "years": "2023–2024",
+        "title": "Claude 上線，亞馬遜與 Google 入股",
+        "body": "2023 年 3 月推出 Claude。亞馬遜 9 月起投資，到 2024 年底累計承諾 80 億美元；Google 在 2023 年 10 月投資 5 億美元，並承諾再投 15 億。營收從 2023 年的 4,100 萬美元增到 2024 年的 3.9 億美元，淨損則擴大到 83 億美元。音樂出版商與作家先後提告。",
+        "src": [
+          "s5",
+          "s6"
+        ]
+      },
+      {
+        "years": "2025",
+        "title": "Claude Code 帶動營收成長 11 倍",
+        "body": "2025 年 5 月推出 Claude 4，並正式開放程式代理 Claude Code，半年後年化營收達 10 億美元。全年認列營收 45.9 億美元，營業損失 80.6 億美元。9 月以 15 億美元和解作家的盜版書訴訟；年內估值從 615 億升到 1,830 億美元，再與微軟、輝達、Google 簽下算力合約。",
+        "src": [
+          "s4",
+          "s5",
+          "s6",
+          "s12",
+          "s13",
+          "s14"
+        ]
+      },
+      {
+        "years": "2026 上半年",
+        "title": "與國防部決裂，放寬安全承諾",
+        "body": "2 月，公司改寫安全政策，取消「防護跟不上就暫停訓練」的承諾。3 月因拒絕讓軍方用於大規模國內監控與全自主武器，被國防部列為供應鏈風險。5 月以 9,650 億美元估值募資 650 億美元；6 月又因政府的國安疑慮，暫停提供兩款新模型近三週。",
+        "src": [
+          "s6",
+          "s11",
+          "s15",
+          "s16"
+        ]
+      },
+      {
+        "years": "2026 下半年",
+        "title": "公開財報、上市，市值衝上 2 兆美元",
+        "body": "10 月 26 日公開招股書，外界第一次看到完整財報：第二季首度有營業利益，第三季又轉虧。11 月 19 日在 Nasdaq 上市，首日收 97.17 美元，之後一度跌到 73.85 美元，12 月 18 日才首度收在 2 兆美元以上。年底又因桌面程式暗中蒐集裝置資料而道歉。",
+        "src": [
+          "s1",
+          "s2",
+          "s9",
+          "s10",
+          "s17"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "2021-01",
+        "title": "Anthropic 成立",
+        "body": "七位創辦人都來自 OpenAI。",
+        "kind": "founding",
+        "src": [
+          "s5",
+          "s6"
+        ]
+      },
+      {
+        "date": "2021-05",
+        "title": "首輪募資 1.24 億美元",
+        "body": "",
+        "kind": "finance",
+        "src": [
+          "s6"
+        ]
+      },
+      {
+        "date": "2023-03",
+        "title": "推出第一代 Claude",
+        "body": "公司的第一個商業產品。",
+        "kind": "product",
+        "src": [
+          "s5",
+          "s6"
+        ]
+      },
+      {
+        "date": "2023-09",
+        "title": "亞馬遜宣布最多投資 40 億美元",
+        "body": "首筆 12.5 億美元，2024 年 11 月再加碼 40 億。",
+        "kind": "deal",
+        "src": [
+          "s6"
+        ]
+      },
+      {
+        "date": "2024-11",
+        "title": "發表 MCP 開放標準",
+        "body": "讓 AI 連接外部工具與資料的共同規格。",
+        "kind": "product",
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "date": "2025-05",
+        "title": "Claude 4 與 Claude Code 上市",
+        "body": "Claude Code 從預覽轉為正式開放。",
+        "kind": "product",
+        "src": [
+          "s6"
+        ]
+      },
+      {
+        "date": "2025-09",
+        "title": "以 15 億美元和解作家集體訴訟",
+        "body": "起因是用盜版書訓練模型，法院在 2026 年 7 月核准。",
+        "kind": "policy",
+        "src": [
+          "s6"
+        ]
+      },
+      {
+        "date": "2025-09-02",
+        "title": "F 輪募資 130 億美元",
+        "body": "投後估值 1,830 億美元。",
+        "kind": "finance",
+        "src": [
+          "s13"
+        ]
+      },
+      {
+        "date": "2025-11-18",
+        "title": "微軟與輝達承諾入股",
+        "body": "兩家最多投資 150 億美元，Anthropic 承諾採購 300 億美元 Azure 算力。",
+        "kind": "deal",
+        "src": [
+          "s19"
+        ]
+      },
+      {
+        "date": "2026-02-12",
+        "title": "G 輪募資 300 億美元",
+        "body": "投後估值 3,800 億美元。",
+        "kind": "finance",
+        "src": [
+          "s12"
+        ]
+      },
+      {
+        "date": "2026-02-24",
+        "title": "取消暫停訓練的安全承諾",
+        "body": "改為定期公布風險報告與安全藍圖。",
+        "kind": "policy",
+        "src": [
+          "s15",
+          "s20"
+        ]
+      },
+      {
+        "date": "2026-03-05",
+        "title": "遭國防部列為供應鏈風險",
+        "body": "公司提告，地方法院 3 月 26 日先發布禁制令。",
+        "kind": "policy",
+        "src": [
+          "s16",
+          "s6"
+        ]
+      },
+      {
+        "date": "2026-05-28",
+        "title": "H 輪募資 650 億美元",
+        "body": "投後估值 9,650 億美元，美光、三星與 SK 海力士入股。",
+        "kind": "finance",
+        "src": [
+          "s11"
+        ]
+      },
+      {
+        "date": "2026-06-12",
+        "title": "暫停提供 Fable 5 與 Mythos 5",
+        "body": "因美國政府提出國安疑慮，7 月 1 日恢復。",
+        "kind": "policy",
+        "src": [
+          "s6"
+        ]
+      },
+      {
+        "date": "2026-07-22",
+        "title": "與超微簽約採購最多 2 GW GPU",
+        "body": "超微承諾最多投資 50 億美元。",
+        "kind": "infra",
+        "src": [
+          "s21"
+        ]
+      },
+      {
+        "date": "2026-09-25",
+        "title": "上訴法院維持一項國防部認定",
+        "body": "判決 2 比 1；另一項認定仍被加州聯邦法院禁止執行。",
+        "kind": "policy",
+        "src": [
+          "s1",
+          "s22"
+        ]
+      },
+      {
+        "date": "2026-10-26",
+        "title": "公開遞交招股書",
+        "body": "首次揭露營收、虧損與算力承諾。",
+        "kind": "finance",
+        "src": [
+          "s23"
+        ]
+      },
+      {
+        "date": "2026-11-19",
+        "title": "在 Nasdaq 上市，代號 ANT",
+        "body": "發行價 83 美元，首日收 97.17 美元，漲 17%。",
+        "kind": "finance",
+        "src": [
+          "s2",
+          "s10"
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "title": "市值首度收在 2 兆美元以上",
+        "body": "收盤 155.07 美元，下一個交易日納入 Nasdaq-100 指數。",
+        "kind": "finance",
+        "src": [
+          "s9"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2025-03-03",
+      "value": 0.0615,
+      "note": "E 輪投後估值（未上市）",
+      "src": [
+        "s14"
+      ]
+    },
+    {
+      "date": "2025-09-02",
+      "value": 0.183,
+      "note": "F 輪投後估值（未上市）",
+      "src": [
+        "s13"
+      ]
+    },
+    {
+      "date": "2026-02-12",
+      "value": 0.38,
+      "note": "G 輪投後估值（未上市）",
+      "src": [
+        "s12"
+      ]
+    },
+    {
+      "date": "2026-05-28",
+      "value": 0.965,
+      "note": "H 輪投後估值（未上市）",
+      "src": [
+        "s11"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "value": 1.77,
+      "note": "上市首日收盤，媒體以完全稀釋股數計算",
+      "src": [
+        "s10"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "value": 2,
+      "note": "首度收在 2 兆美元以上",
+      "src": [
+        "s9"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "value": 2.01,
+      "note": "收盤 150.34 美元；各資料商算出 1.99 至 2.06 兆",
+      "src": [
+        "s7",
+        "s8"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "認列營收，出自 2026 年 11 月招股書，2023–2025 年經查核；公司沒有揭露 2021、2022 年數字。2026 年前三季為 332.4 億美元（未經查核）。淨損多數是可轉換票據隨估值上升的帳面損失；2025 年營業損失為 80.6 億美元。年化營收是另一個指標，不列在這裡。",
+    "rows": [
+      {
+        "fy": "FY2023",
+        "revenue": 0.41,
+        "netIncome": -15.31
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 3.86,
+        "netIncome": -83.09
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 45.85,
+        "netIncome": -419.65
+      }
+    ],
+    "src": [
+      "s5",
+      "s1",
+      "s4"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-07 至 09，未經查核）",
+    "revenue": 169.6,
+    "yoy": 1126.9,
+    "netIncome": null,
+    "grossMargin": null,
+    "opMargin": -3.3,
+    "src": [
+      "s1",
+      "s4"
+    ]
+  },
+  "segments": [
+    {
+      "id": "product",
+      "title": "依計費方式",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "用量計費",
+          "value": 37.96,
+          "prev": 2.88,
+          "desc": "企業與開發者透過 API 或雲端平台使用 Claude，按 token 用量付費。"
+        },
+        {
+          "name": "訂閱",
+          "value": 7.89,
+          "prev": 0.98,
+          "desc": "個人與團隊按月付費的 Claude 方案，含 Claude Code 使用額度。"
+        }
+      ],
+      "note": "公司沒有揭露各產品營收，計費方式是最細的分類。用量計費 2025 年數字由總營收減訂閱營收算出。",
+      "src": [
+        "s4"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依客戶帳單地區",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "美國",
+          "value": 33.62,
+          "prev": 2.63,
+          "desc": "占 2025 年營收 73%，2026 年第三季占比降到約 69%。"
+        },
+        {
+          "name": "美國以外",
+          "value": 12.23,
+          "prev": 1.23,
+          "desc": "公司只揭露合計數。2025 年起陸續在東京、首爾等地設辦公室。"
+        }
+      ],
+      "note": null,
+      "src": [
+        "s4",
+        "s31"
+      ]
+    },
+    {
+      "id": "quarter",
+      "title": "最新一季（依計費方式）",
+      "period": "2026 Q3",
+      "prevPeriod": "2025 Q3",
+      "items": [
+        {
+          "name": "用量計費",
+          "value": 132.4,
+          "prev": 11.4,
+          "desc": "占本季 78%。降價與合約折扣讓季增少了約 6 億美元。"
+        },
+        {
+          "name": "訂閱",
+          "value": 37.1,
+          "prev": 2.4,
+          "desc": "占本季 22%，比第二季增加約 13 億美元，占比略升。"
+        }
+      ],
+      "note": "季度數字取自招股書，未經查核。",
+      "src": [
+        "s1",
+        "s25"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Claude Opus 5.6",
+      "tag": "主力模型",
+      "body": "2026 年 12 月 21 日推出，用於程式開發與長時間的知識工作。公司判定它在沒有防護時達到自家的生化風險門檻，曾因此延後上市以加強防護。價格與前一版相同。",
+      "stat": {
+        "value": "4／20 美元",
+        "label": "每百萬 token 輸入／輸出"
+      },
+      "src": [
+        "s26",
+        "s27"
+      ]
+    },
+    {
+      "name": "Claude Fable 5.2／Mythos 5.2",
+      "tag": "最高階模型",
+      "body": "同一個基礎模型的兩種版本。Fable 對所有人開放；Mythos 少了部分資安與生物防護，只給審核過的機構。2026 年 11 月推出時降價兩成。",
+      "stat": {
+        "value": "8／40 美元",
+        "label": "每百萬 token 輸入／輸出"
+      },
+      "src": [
+        "s28"
+      ]
+    },
+    {
+      "name": "Claude Sonnet 5.6／Haiku 5.5",
+      "tag": "中階與輕量模型",
+      "body": "Sonnet 是免費方案的預設模型，每百萬 token 輸入 2 美元、輸出 10 美元。Haiku 用在分類、擷取資料等大量簡單工作，短提示的輸入價格為 0.10 美元。",
+      "stat": null,
+      "src": [
+        "s27",
+        "s26"
+      ]
+    },
+    {
+      "name": "Claude Code",
+      "tag": "程式開發代理",
+      "body": "在終端機、編輯器或網頁裡讀懂專案、改程式並執行測試。2025 年 5 月正式開放，2026 年 2 月年化營收超過 25 億美元，其中企業用量占一半以上。",
+      "stat": {
+        "value": "逾 25 億美元",
+        "label": "年化營收（2026-02，公司公布）"
+      },
+      "src": [
+        "s12"
+      ]
+    },
+    {
+      "name": "Claude 開發者平台（API）",
+      "tag": "模型介面",
+      "body": "讓企業把 Claude 接進自己的軟體，也透過亞馬遜、Google 與微軟的雲端販售。2026 年前三季約 44% 營收經雲端業者的市集成交，公司須付通路費。",
+      "stat": {
+        "value": "逾 11,900 家",
+        "label": "年營收 10 萬美元以上客戶"
+      },
+      "src": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "name": "Cowork",
+      "tag": "辦公代理",
+      "body": "2026 年 1 月推出，把 Claude Code 的做法帶給不寫程式的人。它能讀寫檔案、執行多步驟工作，並以外掛支援業務、法務與財務等職務。",
+      "stat": null,
+      "src": [
+        "s12"
+      ]
+    },
+    {
+      "name": "Claude Duet",
+      "tag": "個人助理代理",
+      "body": "在雲端持續運作，會主動整理每天要處理的事。2026 年 10 月 21 日在美國試行，12 月 10 日開放 150 多國的付費用戶，但歐洲經濟區、英國與瑞士還不能用。",
+      "stat": null,
+      "src": [
+        "s30"
+      ]
+    },
+    {
+      "name": "MCP",
+      "tag": "開放協定",
+      "body": "2024 年 11 月發表，規定 AI 如何連接外部工具與資料。ChatGPT、Gemini 與 Microsoft Copilot 都已採用，2025 年 12 月捐給 Linux 基金會旗下組織管理。",
+      "stat": {
+        "value": "逾 1 萬個",
+        "label": "公開伺服器（2025-12）"
+      },
+      "src": [
+        "s18"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "Anthropic 員工人數在不到兩年內增加四倍多，2026 年 9 月底約 5,300 人，大約是 Alphabet 的四十分之一。人事成本有六成以上是股票。",
+    "headcount": [
+      {
+        "year": "2023",
+        "count": 300,
+        "src": [
+          "s31"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 940,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 2300,
+        "src": [
+          "s31"
+        ]
+      },
+      {
+        "year": "2026",
+        "count": 5300,
+        "src": [
+          "s4",
+          "s6"
+        ]
+      }
+    ],
+    "headcountNote": "皆為約數。2024 年底與 2026 年 9 月底出自招股書；2023 年底為 The Information 報導、2025 年底為 Fortune 報導，媒體對 2023 年的說法從不到 200 人到約 500 人都有",
+    "points": [
+      {
+        "title": "兩年內從 940 人增到 5,300 人",
+        "body": "招股書顯示，2026 年 9 月底的員工數比一年前多約 170%。同期每位員工對應的年營收從 140 萬美元升到 660 萬美元以上。公司說，不希望流失卻離職的員工約占 1%。",
+        "src": [
+          "s4",
+          "s5"
+        ]
+      },
+      {
+        "title": "一季人事成本 17 億美元，六成是股票",
+        "body": "2026 年第三季人事成本 17.1 億美元，其中 10.7 億是股票薪酬。招股書估算，若上市在 9 月底完成，要一次認列 82 億美元的員工股票費用，之後兩年再攤提 241 億。",
+        "src": [
+          "s31"
+        ]
+      },
+      {
+        "title": "媒體估約 4,250 名員工成為百萬富翁",
+        "body": "《紐約郵報》在上市當天做出這項估計，並引述彭博，七位創辦人以發行價計算的持股合計約 1,400 億美元。創辦人一年內不能賣股。",
+        "src": [
+          "s10"
+        ]
+      },
+      {
+        "title": "多數人須定期進辦公室",
+        "body": "媒體 2026 年 8 月報導，灣區員工多半要固定進辦公室，部分遠距職位則約有 25% 時間到場。公司在舊金山承租近 100 萬平方英尺。8 月底因保全人員勞資爭議，曾要求員工暫時在家工作。",
+        "src": [
+          "s32",
+          "s33"
+        ]
+      },
+      {
+        "title": "離職研究員作證指安全標準被放寬",
+        "body": "路透 2026 年 12 月 28 日報導，前員工 Mrinank Sharma 在宣誓書中說，公司因新模型會違反規定而放寬政策。Anthropic 否認倉促開發的說法；路透表示無法獨立查證。",
+        "src": [
+          "s34"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Dario Amodei",
+        "role": "共同創辦人、執行長",
+        "note": "曾任 OpenAI 研究副總裁與 Google 資深研究員，2021 年創立公司。",
+        "src": [
+          "s35"
+        ]
+      },
+      {
+        "name": "Daniela Amodei",
+        "role": "共同創辦人、總裁、董事長",
+        "note": "曾任 OpenAI 安全與政策副總裁，更早在 Stripe 主管風險營運。",
+        "src": [
+          "s35"
+        ]
+      },
+      {
+        "name": "Jared Kaplan",
+        "role": "共同創辦人、科學長",
+        "note": "約翰霍普金斯大學物理系副教授，曾在 OpenAI 做研究。",
+        "src": [
+          "s35"
+        ]
+      },
+      {
+        "name": "Krishna Rao",
+        "role": "財務長",
+        "note": "2024 年加入，曾任 Fanatics Commerce 財務長與 Airbnb 主管。",
+        "src": [
+          "s35"
+        ]
+      },
+      {
+        "name": "Rahul Patil",
+        "role": "技術長",
+        "note": "2025 年加入，曾任 Stripe 技術長與甲骨文雲端基礎設施主管。",
+        "src": [
+          "s35"
+        ]
+      },
+      {
+        "name": "Ami Vora",
+        "role": "產品長",
+        "note": "2025 年底加入，曾任 WhatsApp 產品與設計副總裁。",
+        "src": [
+          "s35",
+          "s36"
+        ]
+      },
+      {
+        "name": "Paul Smith",
+        "role": "商務長",
+        "note": "2025 年加入，負責業務與客戶，之前是 ServiceNow 特別顧問。",
+        "src": [
+          "s35"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "intro": "Anthropic 不生產晶片，靠長期合約租用別人的算力，也開始自己租設備蓋機房。它同時用四種晶片：Google TPU、AWS Trainium、輝達與超微 GPU。多家供應商也是它的股東、銷售通路，甚至競爭對手。",
+    "upstream": [
+      {
+        "name": "亞馬遜",
+        "country": "美國",
+        "tier": "雲端與軟體",
+        "body": "主要雲端與訓練夥伴，提供自研 Trainium 晶片。10 年最低採購 1,100 億美元，持股約 14.7%。",
+        "src": [
+          "s37",
+          "s38",
+          "s39"
+        ]
+      },
+      {
+        "name": "Alphabet",
+        "country": "美國",
+        "tier": "雲端與軟體",
+        "body": "Google Cloud 提供 TPU 算力，合約到 2033 年，至少 1,145 億美元；持股約 13.7%。",
+        "src": [
+          "s37",
+          "s39",
+          "s40"
+        ]
+      },
+      {
+        "name": "博通",
+        "country": "美國",
+        "tier": "晶片製造",
+        "body": "出租 TPU 設備給 Anthropic 自用機房，五年租金約 1,612 億美元，是招股書列出的最大一筆。",
+        "src": [
+          "s37",
+          "s41"
+        ]
+      },
+      {
+        "name": "SpaceX",
+        "country": "美國",
+        "tier": "雲端與軟體",
+        "body": "出租 Colossus 資料中心的輝達 GPU，金額最高 1,205 億美元；2027 年初起雙方可提前 90 天終止。",
+        "src": [
+          "s37",
+          "s42"
+        ]
+      },
+      {
+        "name": "微軟",
+        "country": "美國",
+        "tier": "雲端與軟體",
+        "body": "Azure 合約至少 449 億美元，2026 年 11 月到 2033 年 5 月。微軟也承諾投資最多 50 億美元。",
+        "src": [
+          "s37",
+          "s19"
+        ]
+      },
+      {
+        "name": "輝達",
+        "country": "美國",
+        "tier": "晶片製造",
+        "body": "GPU 經微軟、SpaceX、Nscale 等供應；上市時認購約 100 億美元無投票權股票。",
+        "src": [
+          "s1",
+          "s19"
+        ]
+      },
+      {
+        "name": "超微",
+        "country": "美國",
+        "tier": "晶片製造",
+        "body": "最多供應 2 GW 的 MI450 GPU 系統，2027 年上半年開始部署，並承諾最多投資 50 億美元。",
+        "src": [
+          "s21"
+        ]
+      },
+      {
+        "name": "台積電",
+        "country": "台灣",
+        "tier": "晶片製造",
+        "body": "四種晶片都由它代工。旗下公司在上市時認購約 5 億美元無投票權股票。",
+        "src": [
+          "s41",
+          "s1",
+          "s43"
+        ]
+      },
+      {
+        "name": "SK 海力士",
+        "country": "韓國",
+        "tier": "記憶體",
+        "body": "生產 AI 晶片必備的 HBM 高頻寬記憶體，2026 年 5 月以策略夥伴身分參與 H 輪。",
+        "src": [
+          "s11",
+          "s44"
+        ]
+      },
+      {
+        "name": "美光",
+        "country": "美國",
+        "tier": "記憶體",
+        "body": "全球三家 HBM 供應商之一，參與 H 輪，上市時再認購約 10 億美元股票。",
+        "src": [
+          "s11",
+          "s1",
+          "s44"
+        ]
+      },
+      {
+        "name": "Nscale",
+        "country": "英國",
+        "tier": "能源與機房",
+        "body": "約 446 億美元合約，在西維吉尼亞州興建約 460 MW 園區，預計 2027 年底啟用。",
+        "src": [
+          "s41",
+          "s45"
+        ]
+      },
+      {
+        "name": "Fluidstack",
+        "country": "美國",
+        "tier": "能源與機房",
+        "body": "合作在德州與紐約州興建自用資料中心，Anthropic 宣布投入 500 億美元。",
+        "src": [
+          "s46"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "企業與開發者",
+        "country": "全球",
+        "body": "近一年消費 10 萬美元以上的客戶逾 11,900 家，貢獻約 74% 營收。前五大客戶約占 25%。",
+        "src": [
+          "s1",
+          "s4"
+        ]
+      },
+      {
+        "name": "亞馬遜",
+        "country": "美國",
+        "body": "透過 AWS 的 Bedrock 平台轉售 Claude，是通路、供應商與股東三種身分。",
+        "src": [
+          "s38",
+          "s1"
+        ]
+      },
+      {
+        "name": "Alphabet",
+        "country": "美國",
+        "body": "在 Google Cloud 的 Vertex AI 上架 Claude，同時以 Gemini 與它競爭。",
+        "src": [
+          "s11",
+          "s1"
+        ]
+      },
+      {
+        "name": "微軟",
+        "country": "美國",
+        "body": "2025 年 11 月合作後，在 Azure 的 Foundry 平台提供 Claude。",
+        "src": [
+          "s19",
+          "s11"
+        ]
+      },
+      {
+        "name": "Snowflake",
+        "country": "美國",
+        "body": "2025 年 12 月簽下多年期、2 億美元合作，讓企業在資料平台上使用 Claude。",
+        "src": [
+          "s6"
+        ]
+      },
+      {
+        "name": "美國國防部",
+        "country": "美國",
+        "body": "2025 年 7 月簽約 2 億美元，2026 年因用途限制決裂；BBC 報導 10 月已停用。",
+        "src": [
+          "s6"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "晶片製造",
+        "body": "台積電替 Google、AWS、輝達與超微代工 AI 晶片，再與 HBM 記憶體封裝在一起。",
+        "place": "台灣"
+      },
+      {
+        "title": "組成機櫃",
+        "body": "Celestica、鴻海、廣達等廠商把晶片裝成伺服器與整櫃系統。",
+        "place": "台灣、北美等地"
+      },
+      {
+        "title": "資料中心",
+        "body": "雲端業者與 SpaceX 等出租算力，Anthropic 也租設備放進自用機房。",
+        "place": "美國為主"
+      },
+      {
+        "title": "訓練模型",
+        "body": "用大量文字與程式碼訓練，再以人類回饋與書面原則調整模型行為。",
+        "place": "舊金山團隊主導"
+      },
+      {
+        "title": "安全測試",
+        "body": "依公司自訂政策評估資安與生化風險，部分模型另交外部單位測試。",
+        "place": "舊金山"
+      },
+      {
+        "title": "交付使用",
+        "body": "透過 Claude App、API 與三大雲端平台提供，按用量或訂閱收費。",
+        "place": "全球"
+      }
+    ],
+    "stepsProduct": "Claude 模型",
+    "taiwan": {
+      "body": "Anthropic 沒有台灣辦公室，共同創辦團隊成員 Ben Mann 2026 年 6 月說會從日本派人支援。它用的四種 AI 晶片都由台積電代工，TSMC Partners 也在上市時認購約 5 億美元股票。法人認為，組裝 TPU 主機板與機櫃的英業達、廣達、鴻海有機會因自建機房而受惠。",
+      "src": [
+        "s47",
+        "s41",
+        "s43",
+        "s1"
+      ]
+    },
+    "risk": "招股書直言，最先進的晶片產能集中在台灣的台積電，地震、颱風、台海局勢或停電都可能讓供應中斷數年，美國的新產能短期補不上。另一個弱點是現金：算力合約多數不論用量都要付，需求若放緩，成本降不下來。"
+  },
+  "strengths": [
+    {
+      "title": "企業客戶增加很快",
+      "body": "近一年消費 10 萬美元以上的客戶，一年內從 950 多家增到 11,900 多家。公司說，財星 500 大有一半以上使用 Claude。",
+      "src": [
+        "s1",
+        "s25"
+      ]
+    },
+    {
+      "title": "四種晶片可以換著用",
+      "body": "同時用 Trainium、TPU、輝達與超微 GPU，能依工作挑便宜的硬體，也不必完全依賴單一供應商。",
+      "src": [
+        "s5",
+        "s1"
+      ]
+    },
+    {
+      "title": "三大雲端都買得到",
+      "body": "Claude 同時在 AWS、Google Cloud 與 Azure 上架，企業可以用現有雲端帳戶採購；代價是約 44% 營收要經過這些通路。",
+      "src": [
+        "s11",
+        "s1"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "還沒穩定獲利",
+      "body": "成立以來每年都淨損。2026 年第二季有 9.7 億美元營業利益，第三季又虧 5.7 億，算力支出占營收 58%。",
+      "src": [
+        "s1"
+      ]
+    },
+    {
+      "title": "承諾遠大於營收",
+      "body": "約 9,009 億美元的承諾，是 2026 年前三季營收的 27 倍。短期租用的算力更貴，第三季就花了約 50 億美元。",
+      "src": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "title": "安全承諾與信任受質疑",
+      "body": "2026 年 2 月取消暫停訓練的承諾；12 月被發現 Claude 桌面版暗中蒐集裝置資料，公司道歉並移除，用戶批評是間諜軟體。",
+      "src": [
+        "s15",
+        "s17",
+        "s6"
+      ]
+    },
+    {
+      "title": "與美國政府的衝突未解",
+      "body": "國防部的一項供應鏈風險認定獲上訴法院維持，公司已聲請全院重審。6 月也曾因國安限制停供模型。",
+      "src": [
+        "s1",
+        "s22"
+      ]
+    },
+    {
+      "title": "股東難以左右公司",
+      "body": "創辦人共同持有的一股 F 類股擁有 50.1% 投票權，過半董事由長期利益信託選出。著作權訴訟也還有多起進行中。",
+      "src": [
+        "s3",
+        "s1",
+        "s6"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-29",
+      "title": "為桌面版暗中蒐集裝置資料道歉",
+      "body": "名為 Umber Finch 的元件 12 月 15 至 27 日運作，影響不到 10% 個人帳號。公司稱是防詐測試，已停用並刪除資料。",
+      "src": [
+        "s17"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "前員工宣誓指公司放寬安全標準",
+      "body": "證詞用於四個州要求 AI 模型先受獨立審查的訴訟。Anthropic 否認，路透無法獨立查證。",
+      "src": [
+        "s34"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "推出 Opus 5.6 與 Sonnet 5.6 模型",
+      "body": "價格與前一代相同。Opus 5.6 因生化風險評估結果，加強防護後才上市。",
+      "src": [
+        "s26"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "市值首度收在 2 兆美元以上",
+      "body": "收盤 155.07 美元，比 11 月 25 日低點上漲 109%，並在 12 月 21 日納入 Nasdaq-100。",
+      "src": [
+        "s9"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "彭博：洽談 170 億美元融資買輝達晶片",
+      "body": "知情人士說，高盛、Apollo 與 Blackstone 參與討論。交易還沒敲定，可能在 2027 年完成。",
+      "src": [
+        "s48",
+        "s49"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "title": "在 Nasdaq 掛牌，首日漲 17%",
+      "body": "連同 260 億美元私募，共募得約 1,195 億美元。Google 與輝達各認購約 100 億。",
+      "src": [
+        "s2",
+        "s10",
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "title": "公開招股書，首度揭露財報",
+      "body": "上半年營收 162.9 億美元、淨損 807 億美元，多數淨損是帳面評價變動。",
+      "src": [
+        "s23",
+        "s25"
+      ]
+    },
+    {
+      "date": "2026-09-25",
+      "title": "上訴法院以 2 比 1 支持國防部",
+      "body": "哥倫比亞特區巡迴上訴法院維持依採購安全法做出的供應鏈風險認定，公司聲請全院重審。",
+      "src": [
+        "s1",
+        "s22"
+      ]
+    }
+  ],
+  "sources": {
+    "s1": {
+      "title": "Prospectus (Rule 424(b)(4)) - Class A Common Stock initial public offering",
+      "publisher": "Anthropic（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "date": "2026-11-19"
+    },
+    "s2": {
+      "title": "Anthropic announces closing of initial public offering",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "date": "2026-11-20"
+    },
+    "s3": {
+      "title": "Form 8-K: completion of initial public offering and concurrent private placement",
+      "publisher": "Anthropic（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+      "date": "2026-11-25"
+    },
+    "s4": {
+      "title": "Anthropic's S-1, Dissected, Part 3: Business Performance So Far",
+      "publisher": "The AI Insider",
+      "url": "https://theaiinsider.tech/2026/11/26/anthropics-s-1-dissected-part-3-business-performance-so-far/",
+      "date": "2026-11-26"
+    },
+    "s5": {
+      "title": "Free Writing Prospectus - Exhibit A: English translation of the Japanese prospectus",
+      "publisher": "Anthropic（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026073045/anthropicpbc-fwpjapanamend.htm",
+      "date": "2026-11-12"
+    },
+    "s6": {
+      "title": "Anthropic",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Anthropic",
+      "date": null
+    },
+    "s7": {
+      "title": "Anthropic (ANT) - Market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/anthropic/marketcap/",
+      "date": "2026-12-29"
+    },
+    "s8": {
+      "title": "Anthropic, PBC (ANT) Market Cap & Net Worth",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/stocks/ant/market-cap/",
+      "date": "2026-12-29"
+    },
+    "s9": {
+      "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html",
+      "date": "2026-12-18"
+    },
+    "s10": {
+      "title": "Anthropic closes first day of trading at $97.17 share price with $1.77 trillion valuation",
+      "publisher": "New York Post（Yahoo Finance 轉載）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-begin-trading-110-per-164129490.html",
+      "date": "2026-11-19"
+    },
+    "s11": {
+      "title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/series-h",
+      "date": "2026-05-28"
+    },
+    "s12": {
+      "title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+      "date": "2026-02-12"
+    },
+    "s13": {
+      "title": "Anthropic raises $13B Series F at $183B post-money valuation",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation",
+      "date": "2025-09-02"
+    },
+    "s14": {
+      "title": "Anthropic raises Series E at $61.5B post-money valuation",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation",
+      "date": "2025-03-03"
+    },
+    "s15": {
+      "title": "Anthropic Drops Hallmark Safety Pledge in Race With AI Peers",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-02-25/anthropic-adds-caveat-to-ai-safety-policy-in-race-against-rivals",
+      "date": "2026-02-25"
+    },
+    "s16": {
+      "title": "Where things stand with the Department of War",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/where-stand-department-war",
+      "date": "2026-03-05"
+    },
+    "s17": {
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "publisher": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "date": "2026-12-29"
+    },
+    "s18": {
+      "title": "Donating the Model Context Protocol and establishing the Agentic AI Foundation",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+      "date": "2025-12-09"
+    },
+    "s19": {
+      "title": "Microsoft, NVIDIA, and Anthropic announce strategic partnerships",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships",
+      "date": "2025-11-18"
+    },
+    "s20": {
+      "title": "Anthropic Responsible Scaling Policy v3: A Matter of Trust",
+      "publisher": "Don't Worry About the Vase",
+      "url": "https://thezvi.substack.com/p/anthropic-responsible-scaling-policy",
+      "date": null
+    },
+    "s21": {
+      "title": "AMD and Anthropic Announce Strategic Partnership to Deploy Up to 2 Gigawatts of AMD Instinct MI450 Series GPUs",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus",
+      "date": "2026-07-22"
+    },
+    "s22": {
+      "title": "D.C. Circuit Rules Pentagon Can Exclude Anthropic from Supply Chain",
+      "publisher": "Taft Law",
+      "url": "https://www.taftlaw.com/news-events/law-bulletins/d-c-circuit-rules-pentagon-can-exclude-anthropic-from-supply-chain/",
+      "date": "2026-10-13"
+    },
+    "s23": {
+      "title": "Form S-1 Registration Statement",
+      "publisher": "Anthropic（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+      "date": "2026-10-26"
+    },
+    "s25": {
+      "title": "Anthropic S-1 Filing in Numbers",
+      "publisher": "LLMLearner",
+      "url": "https://llmlearner.com/providers/anthropic/s-1",
+      "date": null
+    },
+    "s26": {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "date": "2026-12-21"
+    },
+    "s27": {
+      "title": "Models overview",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/models/overview",
+      "date": null
+    },
+    "s28": {
+      "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "date": "2026-11-09"
+    },
+    "s30": {
+      "title": "Anthropic opens Claude Duet to more than 150 countries",
+      "publisher": "The Rundown AI",
+      "url": "https://www.therundown.ai/news/claude-duet-global-rollout",
+      "date": "2026-12-11"
+    },
+    "s31": {
+      "title": "Number of Anthropic Employees (November 2026)",
+      "publisher": "Exploding Topics",
+      "url": "https://explodingtopics.com/blog/anthropic-employees",
+      "date": null
+    },
+    "s32": {
+      "title": "Anthropic tells San Francisco staff to work from home",
+      "publisher": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/anthropic-san-francisco-staff-work-from-home/",
+      "date": "2026-08-25"
+    },
+    "s33": {
+      "title": "Anthropic Employees Told to Work From Home Over Strike Threat: Union Says It Never Threatened One",
+      "publisher": "International Business Times",
+      "url": "https://www.ibtimes.co.uk/anthropic-security-concerns-allied-universal-dispute-1816623",
+      "date": null
+    },
+    "s34": {
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "publisher": "Reuters（Yahoo Finance 轉載）",
+      "url": "https://ca.finance.yahoo.com/news/former-openai-anthropic-researchers-detail-170731927.html",
+      "date": "2026-12-28"
+    },
+    "s35": {
+      "title": "Anthropic's filing for blockbuster US IPO shows key executives and board",
+      "publisher": "The Economic Times",
+      "url": "https://cssm.etimg.com/markets/us-stocks/news/anthropics-filing-for-blockbuster-us-ipo-shows-key-executives-and-board/articleshow/135213686.cms",
+      "date": null
+    },
+    "s36": {
+      "title": "Anthropic - Leadership & Governance",
+      "publisher": "Anthropic Investor Relations",
+      "url": "https://investor.anthropic.com/leadership-governance/default.aspx",
+      "date": null
+    },
+    "s37": {
+      "title": "Alphabet, Amazon, SpaceX, Microsoft, Broadcom, and AMD Are Counting on Anthropic's IPO",
+      "publisher": "The Motley Fool",
+      "url": "https://fool.com/investing/2026/10/29/alphabet-amazon-spacex-microsoft-broadcom-and-amd/",
+      "date": "2026-10-29"
+    },
+    "s38": {
+      "title": "Anthropic and Amazon expand collaboration for up to 5 gigawatts of new compute",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-amazon-compute",
+      "date": "2026-04-20"
+    },
+    "s39": {
+      "title": "Amazon and Google to Hold About 28% of Anthropic, S-1 Shows",
+      "publisher": "Let's Data Science（引述彭博）",
+      "url": "https://letsdatascience.com/news/bloomberg-amazon-and-google-to-hold-about-28-of-anthropic-6163f39b",
+      "date": null
+    },
+    "s40": {
+      "title": "Expanding our use of Google Cloud TPUs and Services",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services",
+      "date": "2025-10-23"
+    },
+    "s41": {
+      "title": "Anthropic 的算力來源，上市申報書背後的四條晶片線與台灣供應鏈",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20261104700018-430703",
+      "date": "2026-11-04"
+    },
+    "s42": {
+      "title": "Higher usage limits for Claude and a compute deal with SpaceX",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/higher-limits-spacex",
+      "date": "2026-05-06"
+    },
+    "s43": {
+      "title": "Anthropic 轉向自建資料中心 現金流恐承壓牽動台鏈訂單",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202611190156.aspx",
+      "date": "2026-11-19"
+    },
+    "s44": {
+      "title": "台海動盪恐重創 AI 產業 Anthropic 招股書直言：台灣晶片若斷供恐影響數年",
+      "publisher": "知新聞",
+      "url": "https://www.knews.com.tw/news/9159C7C0F9997138DE14BED3DF990C3A",
+      "date": "2026-10-27"
+    },
+    "s45": {
+      "title": "Anthropic and Nscale strike $45 billion cloud deal, sources say",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/26/anthropic-and-nscale-strike-45-billion-cloud-deal-sources-say.html",
+      "date": "2026-08-26"
+    },
+    "s46": {
+      "title": "Anthropic invests $50 billion in American AI infrastructure",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure",
+      "date": "2025-11-12"
+    },
+    "s47": {
+      "title": "為什麼 Anthropic 亞洲布局繞過台灣？",
+      "publisher": "科技新報",
+      "url": "https://infosecu.technews.tw/2026/06/20/the-business-reality-behind-anthropic-not-opening-a-taiwan-office/",
+      "date": "2026-06-20"
+    },
+    "s48": {
+      "title": "Goldman, Apollo in Talks on $17 Billion Anthropic Chip Financing Deal",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic",
+      "date": "2026-12-16"
+    },
+    "s49": {
+      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+      "publisher": "Reuters（The Star 轉載）",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports",
+      "date": "2026-12-17"
+    }
+  }
+}

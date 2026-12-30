@@ -1,0 +1,16 @@
+{
+  "capDate": "2026-12-29",
+  "companies": {
+    "apple": {"label": "Apple", "cap": 4.99, "industry": "消費電子", "seed": 11, "zoom": 1.12, "shape": "round", "lo": "#F1EEE8", "hi": "#D8D3CA", "mark": "#8A8275", "wash": "#F6F4F0"},
+    "alphabet": {"label": "Alphabet", "cap": 3.47, "industry": "網路與軟體", "seed": 24, "zoom": 1.14, "shape": null, "lo": "#FBE08A", "hi": "#F3BE3E", "mark": "#D99A14", "wash": "#FFF8E1", "bands": ["#8DB4F2", "#F0938A", "#FBDB83", "#8FD0A2"]},
+    "microsoft": {"label": "Microsoft", "cap": 3.43, "industry": "網路與軟體", "seed": 35, "zoom": 1.02, "shape": "window", "lo": "#A9CDF5", "hi": "#6EA5E8", "mark": "#3F7FD0", "wash": "#EDF4FD"},
+    "nvidia": {"label": "NVIDIA", "cap": 3.36, "industry": "半導體", "seed": 48, "zoom": 1.28, "shape": "chip", "lo": "#C4E07F", "hi": "#86BC3A", "mark": "#669C24", "wash": "#F3F9E4"},
+    "amazon": {"label": "Amazon", "cap": 2.96, "industry": "零售與電商", "seed": 53, "zoom": 1.14, "shape": null, "lo": "#FBC98C", "hi": "#F0983F", "mark": "#DB7B1C", "wash": "#FFF4E6"},
+    "spacex": {"label": "SpaceX", "cap": 2.1, "industry": "航太與通訊", "seed": 61, "zoom": 1.2, "shape": null, "lo": "#E9DDC6", "hi": "#C6B492", "mark": "#9C865A", "wash": "#F9F5EC"},
+    "anthropic": {"label": "Anthropic", "cap": 2.01, "industry": "網路與軟體", "seed": 72, "zoom": 1.16, "shape": "bubble", "lo": "#FCEBDD", "hi": "#F0C6A8", "mark": "#C77B52", "wash": "#FDF5EE"},
+    "broadcom": {"label": "Broadcom", "cap": 1.9, "industry": "半導體", "seed": 85, "zoom": 1.32, "shape": "hex", "lo": "#EE8093", "hi": "#BF2F4C", "mark": "#B52A47", "wash": "#FCEEF1"},
+    "meta": {"label": "Meta", "cap": 1.85, "industry": "網路與軟體", "seed": 97, "zoom": 1.36, "shape": "twin", "lo": "#C6C1F7", "hi": "#8F88E8", "mark": "#6E65D6", "wash": "#F2F1FE"},
+    "tsmc": {"label": "TSMC", "cap": 1.78, "industry": "半導體", "seed": 104, "zoom": 1.1, "shape": "taiwan", "lo": "#B9EAE2", "hi": "#5CC4B6", "mark": "#2A9D8E", "wash": "#EAF8F5"},
+    "tesla": {"label": "Tesla", "cap": 1.52, "industry": "汽車與能源", "seed": 117, "zoom": 1.12, "shape": "battery", "lo": "#E2EBF2", "hi": "#9DB2C7", "mark": "#5D7085", "wash": "#F1F4F7"}
+  }
+}

@@ -1,0 +1,1600 @@
+{
+ "slug": "microsoft",
+ "nameZh": "微軟",
+ "nameEn": "Microsoft",
+ "legal": "Microsoft Corporation",
+ "ticker": "NASDAQ: MSFT",
+ "listed": true,
+ "ipo": {
+  "date": "1986-03-13",
+  "note": "每股 21 美元"
+ },
+ "founded": "1975-04-04",
+ "founders": [
+  "Bill Gates",
+  "Paul Allen"
+ ],
+ "hq": {
+  "zh": "美國華盛頓州雷德蒙德",
+  "lat": 47.64,
+  "lng": -122.13
+ },
+ "ceo": {
+  "name": "Satya Nadella",
+  "since": "2014-02",
+  "note": "接替 Steve Ballmer，2021 年 6 月起兼任董事長"
+ },
+ "tagline": "向企業賣 Azure 雲端算力與 Microsoft 365 訂閱",
+ "summary": "微軟靠 Windows 與 Office 起家，現在最大的收入來源是雲端平台 Azure。FY2026 營收 3,318 億美元，Azure 占 1,019 億美元，首度超過 Microsoft 365 訂閱。它持有 OpenAI 約四分之一股權，也賣算力給對方；最近一季花 452 億美元蓋資料中心、買晶片，同一年裁員 4,800 人並兩度推優離方案。",
+ "asOf": "2026-12-08",
+ "facts": [
+  {
+   "label": "FY2026 營收",
+   "value": "3,318 億美元",
+   "note": "年增 18%；財年到 2026 年 6 月",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "label": "FY2026 淨利",
+   "value": "1,337 億美元",
+   "note": "年增 31%，含 OpenAI 投資利益約 50 億美元",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "label": "Azure 年營收",
+   "value": "1,019 億美元",
+   "note": "FY2026，年增 40%；最新一季增速 48%",
+   "src": [
+    "s2",
+    "s3"
+   ]
+  },
+  {
+   "label": "已簽約未認列訂單",
+   "value": "6,770 億美元",
+   "note": "商業剩餘履約義務，2026 年 9 月底，年增 73%",
+   "src": [
+    "s2"
+   ]
+  },
+  {
+   "label": "單季資本支出",
+   "value": "452 億美元",
+   "note": "2026 年 7–9 月，含融資租賃，約四分之三買 CPU、GPU 等短年限設備",
+   "src": [
+    "s4"
+   ]
+  },
+  {
+   "label": "Microsoft 365 Copilot",
+   "value": "逾 3,000 萬席",
+   "note": "付費席位，2026 年 6 月；之後一季未更新",
+   "src": [
+    "s5"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "微軟先靠授權作業系統賺到每一台 PC 的錢，再用 Office 綁住企業。手機時代它輸給蘋果與 Google，2014 年換執行長後把重心搬到雲端，2019 年起押注 OpenAI，營收在 12 年內從 868 億美元長到 3,318 億美元。",
+  "eras": [
+   {
+    "years": "1975–1985",
+    "title": "從 BASIC 直譯器到 IBM PC 的作業系統",
+    "body": "Bill Gates 與 Paul Allen 為 Altair 8800 微電腦寫出 BASIC 程式語言，1975 年 4 月在新墨西哥州阿布奎基成立公司。1980 年 11 月 IBM 找上門，微軟買下 86-DOS 改成 MS-DOS，自己留住版權。之後各家相容機廠商都得向微軟買授權，這成了它第一門大生意。",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "years": "1986–1999",
+    "title": "Windows 與 Office 成為 PC 標準配備",
+    "body": "1986 年上市後，Windows 3.0、Windows 95 與 Office 陸續推出，微軟幾乎在每台 PC 上都收得到授權費。營收從 1994 年 6 月結束的財年 46.5 億美元，增至 1999 財年的 197.5 億美元。同一時期，美國司法部在 1998 年控告它把 IE 瀏覽器綁進 Windows，違反反壟斷法。",
+    "src": [
+     "s6",
+     "s9",
+     "s11"
+    ]
+   },
+   {
+    "years": "2000–2013",
+    "title": "Ballmer 任內營收成長到 778 億，手機業務落後",
+    "body": "Steve Ballmer 2000 年接任執行長，推出 Xbox、Windows XP、Azure 與 Office 365。營收從 230 億美元增加到 778 億美元，手機作業系統卻落後給 iPhone 與 Android。2013 年 9 月微軟同意收購 Nokia 手機部門，兩年後認列 75 億美元減損。",
+    "src": [
+     "s6",
+     "s9"
+    ]
+   },
+   {
+    "years": "2014–2022",
+    "title": "Nadella 把資源搬到雲端，接連收購 LinkedIn 與 GitHub",
+    "body": "Satya Nadella 2014 年 2 月接任執行長。他收掉大部分手機業務，把重心移到 Azure 與訂閱服務，並以 270 億美元買下 LinkedIn、75 億美元買下 GitHub。2019 年投資 OpenAI 10 億美元，同年市值首度超過 1 兆美元。到 FY2022，營收已達 1,983 億美元，員工增加到 22.1 萬人。",
+    "src": [
+     "s6",
+     "s9",
+     "s12",
+     "s15"
+    ]
+   },
+   {
+    "years": "2023–2026",
+    "title": "OpenAI 帶來訂單，資料中心支出跟著衝高",
+    "body": "2023 年微軟加碼投資 OpenAI，並把 Copilot 助理放進 Office 與 Windows。2025 年 10 月 OpenAI 改制，微軟拿到約 27% 權益與 2,500 億美元 Azure 新訂單。FY2026 Azure 營收突破 1,000 億美元，同時資本支出、裁員與優離方案接連出現。",
+    "src": [
+     "s1",
+     "s3",
+     "s13",
+     "s19"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "1975-04-04",
+    "title": "Gates 與 Allen 成立微軟",
+    "body": "第一個產品是 Altair 8800 用的 BASIC 程式語言。",
+    "kind": "founding",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "1980-11",
+    "title": "拿下 IBM PC 作業系統合約",
+    "body": "微軟買下 86-DOS 改名 MS-DOS，並保留版權賣給其他電腦廠。",
+    "kind": "deal",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "1985-11-20",
+    "title": "Windows 1.0 上市",
+    "body": "最初只是 MS-DOS 上的圖形介面。",
+    "kind": "product",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "1986-03-13",
+    "title": "在 Nasdaq 上市，每股 21 美元",
+    "body": "股價上漲後，估計有 1.2 萬名員工成為百萬富翁。",
+    "kind": "finance",
+    "src": [
+     "s9",
+     "s10"
+    ]
+   },
+   {
+    "date": "1990-05-22",
+    "title": "Windows 3.0 與 Office 同年推出",
+    "body": "Office 把 Word、Excel 等軟體包成一套販售。",
+    "kind": "product",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "1995-08-24",
+    "title": "Windows 95 上市",
+    "body": "首次出現開始按鈕，並綁上 MSN 線上服務。",
+    "kind": "product",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "1998-05-18",
+    "title": "美國司法部與 20 州提告壟斷",
+    "body": "爭點是把 IE 綁進 Windows；政府一度要求拆分，2001 年 11 月和解。",
+    "kind": "policy",
+    "src": [
+     "s11"
+    ]
+   },
+   {
+    "date": "2000-01-13",
+    "title": "Steve Ballmer 接任執行長",
+    "body": "Gates 轉任首席軟體架構師，2008 年卸下這個職務。",
+    "kind": "people",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "2001-10-25",
+    "title": "Windows XP 與 Xbox 同年上市",
+    "body": "微軟首次進入電視遊戲機市場，對手是索尼與任天堂。",
+    "kind": "product",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "2010-02",
+    "title": "雲端平台 Windows Azure 正式上線",
+    "body": "2014 年改名 Microsoft Azure。",
+    "kind": "infra",
+    "src": [
+     "s42"
+    ]
+   },
+   {
+    "date": "2011-06",
+    "title": "Office 365 上線，辦公軟體改走訂閱",
+    "body": "把 Office、Exchange、SharePoint 與 Lync 放到雲端，按月收費。",
+    "kind": "product",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "date": "2014-02-04",
+    "title": "Satya Nadella 接任執行長",
+    "body": "他原本負責雲端與企業部門，1992 年進入微軟。",
+    "kind": "people",
+    "src": [
+     "s1",
+     "s9"
+    ]
+   },
+   {
+    "date": "2016-12-08",
+    "title": "以 270 億美元買下 LinkedIn",
+    "body": "當時微軟史上最大收購案。",
+    "kind": "deal",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "date": "2018-10-25",
+    "title": "以 75 億美元買下 GitHub",
+    "body": "取得全球開發者常用的程式碼託管平台。",
+    "kind": "deal",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "date": "2019",
+    "title": "投資 OpenAI 10 億美元",
+    "body": "雙方建立長期合作，OpenAI 的工作在 Azure 上執行。",
+    "kind": "deal",
+    "src": [
+     "s1",
+     "s12"
+    ]
+   },
+   {
+    "date": "2023-01-23",
+    "title": "宣布對 OpenAI 追加多年期投資",
+    "body": "官方只說「數十億美元」；10-K 載明累計承諾 130 億美元。",
+    "kind": "deal",
+    "src": [
+     "s1",
+     "s12"
+    ]
+   },
+   {
+    "date": "2023-10-13",
+    "title": "完成收購動視暴雪",
+    "body": "總價 754 億美元，取得《決勝時刻》與 Candy Crush。",
+    "kind": "deal",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "date": "2025-10-28",
+    "title": "OpenAI 改制，微軟持股約 27%",
+    "body": "OpenAI 另承諾採購 2,500 億美元 Azure 服務，微軟放棄算力優先承接權。",
+    "kind": "deal",
+    "src": [
+     "s13"
+    ]
+   },
+   {
+    "date": "2026-07-29",
+    "title": "Azure 年營收首度破 1,000 億美元",
+    "body": "全年營收 3,318 億美元，淨利 1,337 億美元。",
+    "kind": "finance",
+    "src": [
+     "s1",
+     "s3"
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "title": "台灣北部資料中心區域正式開放",
+    "body": "從 2020 年宣布投資到全面開放，花了 6 年。",
+    "kind": "infra",
+    "src": [
+     "s28",
+     "s29"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2019-04-25",
+   "value": 1,
+   "note": "財報後盤中首度突破，繼蘋果、亞馬遜之後第三家",
+   "src": [
+    "s15"
+   ]
+  },
+  {
+   "date": "2021-06-22",
+   "value": 2,
+   "note": "美國第二家，僅次於蘋果",
+   "src": [
+    "s16"
+   ]
+  },
+  {
+   "date": "2024-01-24",
+   "value": 3,
+   "note": "盤中觸及，全球第二家",
+   "src": [
+    "s17"
+   ]
+  },
+  {
+   "date": "2025-07-31",
+   "value": 4,
+   "note": "財報隔天盤中突破，晚於輝達",
+   "src": [
+    "s18"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "財年結束於每年 6 月 30 日，例如 FY2026 是 2025 年 7 月到 2026 年 6 月。FY2016 與 FY2017 為改用新收入認列準則後的重編數字（原申報營收為 853.2 億與 899.5 億美元）。",
+  "rows": [
+   {
+    "fy": "FY2000",
+    "revenue": 229.6,
+    "netIncome": 94.2
+   },
+   {
+    "fy": "FY2001",
+    "revenue": 253.0,
+    "netIncome": 73.5
+   },
+   {
+    "fy": "FY2002",
+    "revenue": 283.7,
+    "netIncome": 53.6
+   },
+   {
+    "fy": "FY2003",
+    "revenue": 321.9,
+    "netIncome": 75.3
+   },
+   {
+    "fy": "FY2004",
+    "revenue": 368.4,
+    "netIncome": 81.7
+   },
+   {
+    "fy": "FY2005",
+    "revenue": 397.9,
+    "netIncome": 122.5
+   },
+   {
+    "fy": "FY2006",
+    "revenue": 442.8,
+    "netIncome": 126.0
+   },
+   {
+    "fy": "FY2007",
+    "revenue": 511.2,
+    "netIncome": 140.7
+   },
+   {
+    "fy": "FY2008",
+    "revenue": 604.2,
+    "netIncome": 176.8
+   },
+   {
+    "fy": "FY2009",
+    "revenue": 584.4,
+    "netIncome": 145.7
+   },
+   {
+    "fy": "FY2010",
+    "revenue": 624.8,
+    "netIncome": 187.6
+   },
+   {
+    "fy": "FY2011",
+    "revenue": 699.4,
+    "netIncome": 231.5
+   },
+   {
+    "fy": "FY2012",
+    "revenue": 737.2,
+    "netIncome": 169.8
+   },
+   {
+    "fy": "FY2013",
+    "revenue": 778.5,
+    "netIncome": 218.6
+   },
+   {
+    "fy": "FY2014",
+    "revenue": 868.3,
+    "netIncome": 220.7
+   },
+   {
+    "fy": "FY2015",
+    "revenue": 935.8,
+    "netIncome": 121.9
+   },
+   {
+    "fy": "FY2016",
+    "revenue": 911.5,
+    "netIncome": 205.4
+   },
+   {
+    "fy": "FY2017",
+    "revenue": 965.7,
+    "netIncome": 254.9
+   },
+   {
+    "fy": "FY2018",
+    "revenue": 1103.6,
+    "netIncome": 165.7
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 1258.4,
+    "netIncome": 392.4
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 1430.2,
+    "netIncome": 442.8
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 1680.9,
+    "netIncome": 612.7
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 1982.7,
+    "netIncome": 727.4
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 2119.2,
+    "netIncome": 723.6
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 2451.2,
+    "netIncome": 881.4
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 2817.2,
+    "netIncome": 1018.3
+   },
+   {
+    "fy": "FY2026",
+    "revenue": 3318.4,
+    "netIncome": 1337.49
+   }
+  ],
+  "src": [
+   "s1",
+   "s6"
+  ]
+ },
+ "latestQuarter": {
+  "label": "FY2027 Q1（2026-07 至 09）",
+  "revenue": 922.8,
+  "yoy": 18.8,
+  "netIncome": 366.3,
+  "grossMargin": 67.8,
+  "opMargin": 49.8,
+  "src": [
+   "s2"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依產品與服務",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "Azure",
+     "value": 1019.4,
+     "prev": 726.1,
+     "desc": "按用量計費的雲端運算、儲存與 AI 算力。企業導入 AI 帶動成長 40%，需求仍超過可用產能。"
+    },
+    {
+     "name": "Microsoft 365 雲端",
+     "value": 1003.0,
+     "prev": 846.1,
+     "desc": "Office、Teams、資安與 GitHub 的訂閱費，加上 Copilot 助理。席位與單價都在增加。"
+    },
+    {
+     "name": "授權軟體與企業服務",
+     "value": 455.5,
+     "prev": 431.5,
+     "desc": "裝在客戶自家機房的 Windows Server、SQL Server、Office 授權，以及顧問與技術支援。"
+    },
+    {
+     "name": "搜尋與廣告",
+     "value": 248.4,
+     "prev": 221.7,
+     "desc": "Bing、Edge 與 MSN 廣告，加上 LinkedIn 的行銷廣告與付費會員。"
+    },
+    {
+     "name": "XBOX",
+     "value": 217.9,
+     "prev": 234.6,
+     "desc": "遊戲、Game Pass 訂閱與主機。內容服務營收下滑 5%，公司認列減損並重組。"
+    },
+    {
+     "name": "產業解決方案",
+     "value": 203.5,
+     "prev": 184.2,
+     "desc": "Dynamics 365 企業管理軟體、LinkedIn 徵才與銷售工具、醫療業雲端。"
+    },
+    {
+     "name": "Windows OEM 與裝置",
+     "value": 170.9,
+     "prev": 173.2,
+     "desc": "電腦廠預裝 Windows 的授權費與 Surface 裝置。PC 需求轉弱，營收小幅減少。"
+    }
+   ],
+   "note": "採 2026 年 9 月公布的新口徑，FY2025 與 FY2026 皆為公司重編數字。「授權軟體與企業服務」由公司揭露的「生產力與伺服器授權」（372.9 億）與「前沿與支援服務」（82.6 億）相加。",
+   "src": [
+    "s3",
+    "s1"
+   ]
+  },
+  {
+   "id": "segment",
+   "title": "依營運部門（FY2027 新架構）",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "Agents and Infra",
+     "value": 2681.3,
+     "prev": 2187.8,
+     "desc": "Azure、Microsoft 365、授權軟體與企業服務，占營收 81%，營業利益 1,364 億美元。"
+    },
+    {
+     "name": "Devices and Consumer",
+     "value": 637.1,
+     "prev": 629.4,
+     "desc": "Windows、XBOX 與廣告，占營收 19%，營業利益 189 億美元。"
+    }
+   ],
+   "note": "FY2027 起由三部門改為兩部門，此處為公司回溯重編的數字。",
+   "src": [
+    "s3"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依地區",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "美國",
+     "value": 1707.9,
+     "prev": 1445.5,
+     "desc": "占營收 51%。含向電腦廠與部分跨國企業開立的帳單，實際使用地可能在海外。"
+    },
+    {
+     "name": "其他國家",
+     "value": 1610.5,
+     "prev": 1371.8,
+     "desc": "占營收 49%。公司表示沒有任何單一海外國家超過營收的 10%。"
+    }
+   ],
+   "note": null,
+   "src": [
+    "s1"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "Azure",
+   "tag": "雲端平台",
+   "body": "出租運算、儲存、資料庫與 AI 算力的公有雲，2010 年上線。2026 年 7–9 月營收 332 億美元、年增 48%，公司預估下一季仍成長 49% 至 50%。FY2026 一年新增 88 座資料中心，供給仍跟不上需求。",
+   "stat": {
+    "value": "1,019 億美元",
+    "label": "FY2026 營收"
+   },
+   "src": [
+    "s2",
+    "s3",
+    "s4",
+    "s5"
+   ]
+  },
+  {
+   "name": "Microsoft 365",
+   "tag": "辦公軟體訂閱",
+   "body": "Word、Excel、Outlook、Teams 加上資安工具的訂閱服務，是企業最常續約的一塊。公司把用戶往 E5、E7 等高價方案推，E7 把 Copilot 與管理 AI 代理人的 Agent 365 包在一起。",
+   "stat": {
+    "value": "逾 4.5 億",
+    "label": "付費商用席位"
+   },
+   "src": [
+    "s4",
+    "s5",
+    "s7"
+   ]
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "tag": "AI 辦公助理",
+   "body": "放在 Office 與 Teams 裡的 AI 助理，企業版每人每月 30 美元。原本必須先有 Microsoft 365 方案才能買，2026 年 12 月 1 日起推出可單獨購買的版本，跟 ChatGPT、Claude 的企業方案直接比價。",
+   "stat": {
+    "value": "逾 3,000 萬席",
+    "label": "付費席位，2026 年 6 月"
+   },
+   "src": [
+    "s5",
+    "s36"
+   ]
+  },
+  {
+   "name": "GitHub 與 GitHub Copilot",
+   "tag": "開發者平台",
+   "body": "全球最大的程式碼託管平台，有 2.25 億使用者。寫程式助理 GitHub Copilot 有 5,000 萬使用者，可切換 OpenAI、Anthropic 與微軟自家模型，2026 年 6 月起改依用量收費，公司說毛利因此改善。",
+   "stat": {
+    "value": "5,000 萬",
+    "label": "Copilot 使用者，2026 年 7 月"
+   },
+   "src": [
+    "s5",
+    "s7"
+   ]
+  },
+  {
+   "name": "Microsoft Foundry",
+   "tag": "AI 模型平台",
+   "body": "讓企業在 Azure 上挑選模型、打造 AI 代理人的平台，目錄有超過 11,000 個模型，包含 OpenAI、Anthropic、Mistral 與微軟自家的 MAI。2026 年 7–9 月營收是前一年同期的三倍以上。",
+   "stat": {
+    "value": "逾 12 萬家",
+    "label": "客戶數，2026 年 10 月"
+   },
+   "src": [
+    "s4",
+    "s7"
+   ]
+  },
+  {
+   "name": "Maia 與 Cobalt",
+   "tag": "自研晶片",
+   "body": "Maia 專做 AI 推論，也就是讓模型回答問題的階段；Cobalt 是伺服器 CPU。Maia 200 採台積電 3 奈米，已用來跑 Copilot。下一代 Maia 300 改用台積電 N2P 製程與 HBM4 記憶體，2027 年開始量產部署。",
+   "stat": {
+    "value": "多 40%",
+    "label": "Maia 300 每 MW 產出 Token，公司預估較領先 GPU 系統"
+   },
+   "src": [
+    "s22",
+    "s23"
+   ]
+  },
+  {
+   "name": "Windows",
+   "tag": "作業系統",
+   "body": "主要收入來自電腦廠每出貨一台就付的授權費。前一年 Windows 10 終止支援帶來換機潮，基期墊高，加上零組件漲價壓抑買氣，2026 年 7–9 月 Windows OEM 營收年減 27%。",
+   "stat": {
+    "value": "逾 16 億台",
+    "label": "活躍裝置"
+   },
+   "src": [
+    "s4",
+    "s7"
+   ]
+  },
+  {
+   "name": "XBOX",
+   "tag": "遊戲",
+   "body": "包含主機、Game Pass 訂閱與動視暴雪等工作室。執行長 Asha Sharma 在 2026 年 7 月信中說這門生意「目前並不健康」，利潤率比同業低 3 到 10 倍，計畫裁減 3,200 人並讓四家工作室離開。",
+   "stat": {
+    "value": "218 億美元",
+    "label": "FY2026 營收，年減 7%"
+   },
+   "src": [
+    "s3",
+    "s20"
+   ]
+  },
+  {
+   "name": "LinkedIn",
+   "tag": "職場社群",
+   "body": "2016 年以 270 億美元買下的職場社群，會員超過 14 億人。收入來自企業徵才工具、廣告與付費會員。FY2027 起不再單獨揭露，營收拆進「產業解決方案」與「搜尋與廣告」兩塊。",
+   "stat": {
+    "value": "198 億美元",
+    "label": "FY2026 營收，年增 11%"
+   },
+   "src": [
+    "s1",
+    "s3",
+    "s4"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "2026 年 6 月底微軟有約 22.3 萬名全職員工，比一年前少 5,000 人，營收卻多了 18%。54% 的人在美國，人數最多的是客服、顧問與資料中心等營運職。這個數字早於 7 月的裁員與年底的優離方案。",
+  "headcount": [
+   {
+    "year": "2006",
+    "count": 71000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2007",
+    "count": 79000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2008",
+    "count": 91000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2009",
+    "count": 93000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2010",
+    "count": 89000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2011",
+    "count": 90000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2012",
+    "count": 94000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2013",
+    "count": 99000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2014",
+    "count": 128000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2015",
+    "count": 118000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2016",
+    "count": 114000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2017",
+    "count": 124000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2018",
+    "count": 131000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 144000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2020",
+    "count": 163000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 181000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 221000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 221000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 228000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 228000,
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "year": "2026",
+    "count": 223000,
+    "src": [
+     "s6"
+    ]
+   }
+  ],
+  "headcountNote": "全職員工約數，每年 6 月 30 日（財年底）。2014 年含收購 Nokia 手機部門移入的約 2.5 萬人。",
+  "points": [
+   {
+    "title": "營運 8.9 萬人、研發 7.7 萬人",
+    "body": "2026 年 6 月底的 22.3 萬人中，營運（客服、顧問、資料中心、製造）8.9 萬人，產品研發 7.7 萬人，業務行銷 4.3 萬人，行政管理 1.4 萬人。美國 12.1 萬人，海外 10.2 萬人。研發人數一年少了 3,000 人。",
+    "src": [
+     "s1",
+     "s6"
+    ]
+   },
+   {
+    "title": "2025 年裁超過 1.5 萬人，2026 年 7 月再裁 4,800 人",
+    "body": "2026 年 7 月 6 日的裁員占全球人力約 2.1%，集中在 Xbox 與商務業務，其中 Xbox 當天 1,600 人，到 FY2027 結束共 3,200 人。人資長 Amy Coleman 說這些職位並非被 AI 取代。GeekWire 報導 9 月又裁了數百人。",
+    "src": [
+     "s19",
+     "s20"
+    ]
+   },
+   {
+    "title": "一年兩次優離方案，第二次開放給 6 萬人",
+    "body": "2026 年春天首次推出自願退休方案，約 8,750 名符合資格的美國員工有三成接受，公司認列 9 億美元費用。10 月 26 日再推「自願離職方案」，美、加、英、印約 6 萬人可申請，不限年齡與年資，12 月初前決定。",
+    "src": [
+     "s19"
+    ]
+   },
+   {
+    "title": "員工薪酬中位數 21.5 萬美元，執行長是 421 倍",
+    "body": "FY2026 委託書揭露，員工年度總薪酬中位數為 215,057 美元，Nadella 為 9,062.9 萬美元，比例 421 比 1。執行長薪酬中 7,757 萬美元是股票獎酬。",
+    "src": [
+     "s7"
+    ]
+   },
+   {
+    "title": "2026 年 2 月底起，總部一帶每週進辦公室三天",
+    "body": "住在微軟據點 50 英里內的普吉特灣員工先適用，之後擴大到美國其他地點，再到海外。公司表示這項改變與縮減人力無關；個別部門可以訂出不同做法。",
+    "src": [
+     "s21"
+    ]
+   },
+   {
+    "title": "2014 年收購 Nokia 後裁 1.8 萬人，至今仍是最大一次",
+    "body": "併入 Nokia 手機部門後，員工數從 9.9 萬人跳到 12.8 萬人。Nadella 上任五個月就宣布裁員 1.8 萬人，其中 1.25 萬人是工廠與專業職，2015 年再砍最多 7,800 個職位。",
+    "src": [
+     "s6",
+     "s9"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Satya Nadella",
+    "role": "董事長兼執行長",
+    "note": "1992 年加入微軟，曾管伺服器工具與雲端部門，2014 年接任執行長。",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "name": "Amy Hood",
+    "role": "執行副總裁暨財務長",
+    "note": "2002 年加入，2013 年起任財務長，負責資本支出與財測說明。",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "name": "Brad Smith",
+    "role": "副董事長暨總裁",
+    "note": "1993 年加入，長年主管法務，現在處理各國監管與政府關係。",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "name": "Judson Althoff",
+    "role": "商務事業執行長",
+    "note": "2013 年加入，2025 年 10 月升任，統管全球企業銷售。",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "name": "Amy Coleman",
+    "role": "執行副總裁暨人資長",
+    "note": "2025 年 3 月上任，主導到班政策、裁員與優離方案。",
+    "src": [
+     "s1",
+     "s19"
+    ]
+   },
+   {
+    "name": "Scott Guthrie",
+    "role": "執行副總裁，雲端與 AI",
+    "note": "負責 Azure、資料平台與資安，也是自研晶片 Maia 的對外發言人。",
+    "src": [
+     "s22"
+    ]
+   },
+   {
+    "name": "Asha Sharma",
+    "role": "Xbox 執行長",
+    "note": "2026 年 2 月接替 Phil Spencer，先前主管 AI 平台產品。",
+    "src": [
+     "s39",
+     "s20"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "intro": "微軟的供應鏈重心已從 Surface 與 Xbox 移到資料中心：GPU 向輝達、超微買，自研晶片交給台積電，機櫃由台灣代工廠組裝，來不及自己蓋的算力再向新雲業者租。目前卡住的是電力、記憶體與第三方機房的完工進度。",
+  "upstream": [
+   {
+    "name": "台積電",
+    "country": "台灣",
+    "tier": "晶片製造",
+    "body": "代工自研 AI 晶片，Maia 200 用 3 奈米，Maia 300 的運算小晶片改用 N2P。",
+    "src": [
+     "s22",
+     "s23"
+    ]
+   },
+   {
+    "name": "輝達",
+    "country": "美國",
+    "tier": "零組件",
+    "body": "Azure 主要的 GPU 來源。威斯康辛的 Fairwater 資料中心把數十萬顆 GB200 連成一台超級電腦。",
+    "src": [
+     "s38",
+     "s4"
+    ]
+   },
+   {
+    "name": "超微",
+    "country": "美國",
+    "tier": "零組件",
+    "body": "第二家 GPU 供應商，微軟表示會是首批部署 Helios 機櫃級系統的雲端業者之一。",
+    "src": [
+     "s5"
+    ]
+   },
+   {
+    "name": "SK 海力士",
+    "country": "韓國",
+    "tier": "記憶體",
+    "body": "韓國媒體報導它是 Maia 200 所用 216GB HBM3E 高頻寬記憶體的獨家供應商，微軟未證實。",
+    "src": [
+     "s24"
+    ]
+   },
+   {
+    "name": "創意電子",
+    "country": "台灣",
+    "tier": "零組件",
+    "body": "法國巴黎銀行分析師認為 Maia 200 的晶片設計服務訂單應由它承接，屬分析師推估。",
+    "src": [
+     "s25"
+    ]
+   },
+   {
+    "name": "鴻海",
+    "country": "台灣",
+    "tier": "設備與組裝",
+    "body": "法人看好它承接微軟 AI 機櫃組裝。路透報導旗下 Fushan Technology 在越南申請年產 480 萬台 Xbox 裝置。",
+    "src": [
+     "s26",
+     "s31"
+    ]
+   },
+   {
+    "name": "緯穎",
+    "country": "台灣",
+    "tier": "設備與組裝",
+    "body": "雲端伺服器與機櫃代工廠，微軟與 Meta、亞馬遜、甲骨文並列它的四大客戶。",
+    "src": [
+     "s27"
+    ]
+   },
+   {
+    "name": "立訊精密",
+    "country": "中國",
+    "tier": "設備與組裝",
+    "body": "路透報導它在越南提出擴產計畫，年增 450 萬台遊戲主機產能。",
+    "src": [
+     "s31"
+    ]
+   },
+   {
+    "name": "康寧",
+    "country": "美國",
+    "tier": "材料",
+    "body": "代工微軟自有設計的空心光纖，用在 Azure 網路，延遲比一般單模光纖低約 33%。",
+    "src": [
+     "s33"
+    ]
+   },
+   {
+    "name": "星座能源",
+    "country": "美國",
+    "tier": "能源與機房",
+    "body": "簽有 20 年購電合約，讓賓州三哩島 1 號機（835 MW）重啟，公司目標 2027 年發電。",
+    "src": [
+     "s32"
+    ]
+   },
+   {
+    "name": "Nebius",
+    "country": "荷蘭",
+    "tier": "雲端與軟體",
+    "body": "出租 GPU 算力的新雲業者，合約到 2031 年、上限約 174 億美元，紐澤西機房進度落後。",
+    "src": [
+     "s34"
+    ]
+   },
+   {
+    "name": "Nscale",
+    "country": "英國",
+    "tier": "雲端與軟體",
+    "body": "IPO 文件揭露與微軟的合約上限約 438 億美元，到 2033 年。微軟已退出英國 Loughton 案。",
+    "src": [
+     "s34"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "OpenAI",
+    "country": "美國",
+    "body": "FY2026 帶來 241 億美元營收；2026 年 7–9 月單季就有 100 億美元，約占微軟營收 11%。",
+    "src": [
+     "s1",
+     "s8"
+    ]
+   },
+   {
+    "name": "Anthropic",
+    "country": "美國",
+    "body": "2025 年 11 月承諾採購 300 億美元 Azure 算力；微軟最多投資它 50 億美元，並在 Copilot 提供 Claude 模型。",
+    "src": [
+     "s37"
+    ]
+   },
+   {
+    "name": "大型企業",
+    "country": "全球",
+    "body": "凱捷、HCLTech、日立集團、Truist 等客戶的 Copilot 席位都超過 5 萬個。商業訂單加權平均期間 2.3 年。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "name": "電腦品牌廠",
+    "country": "全球",
+    "body": "在出廠電腦預裝 Windows 並支付授權費。2026 年下半通路庫存偏高，拉貨轉弱。",
+    "src": [
+     "s1",
+     "s4"
+    ]
+   },
+   {
+    "name": "經銷與系統整合夥伴",
+    "country": "全球",
+    "body": "中小企業多半透過授權經銷商與雲端方案供應商購買，微軟稱為間接通路。",
+    "src": [
+     "s1",
+     "s36"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "設計晶片",
+    "body": "微軟在內部設計 Maia 推論晶片，讓硬體配合 Copilot 與 OpenAI 模型的實際用量。",
+    "place": "雷德蒙德"
+   },
+   {
+    "title": "晶圓代工",
+    "body": "台積電以 3 奈米製造 Maia 200，每顆超過 1,400 億個電晶體。",
+    "place": "台灣"
+   },
+   {
+    "title": "加上記憶體",
+    "body": "每顆晶片搭配 216GB HBM3E；韓媒報導由 SK 海力士供應。",
+    "place": "韓國"
+   },
+   {
+    "title": "組成伺服器與機櫃",
+    "body": "每個托盤放四顆晶片，以乙太網路相連，最多串成 6,144 顆的叢集。",
+    "place": "代工廠未公布"
+   },
+   {
+    "title": "進駐資料中心",
+    "body": "首批部署在愛荷華州德梅因附近的資料中心，接著是亞利桑那州鳳凰城。",
+    "place": "愛荷華州"
+   },
+   {
+    "title": "賣給客戶",
+    "body": "算力變成 Copilot 的回答與 Foundry 的 API，以席位或用量計費。",
+    "place": "全球 Azure 區域"
+   }
+  ],
+  "stepsProduct": "Maia 200 與 Azure AI 推論服務",
+  "taiwan": {
+   "body": "微軟的自研 AI 晶片由台積電製造，緯穎的四大雲端客戶也包含微軟。日經報導微軟要求伺服器材料八成以上來自中國以外，緯穎的德州廠也在 2025 年底投產。微軟 2020 年宣布在台蓋資料中心，2024 年先開放給少數客戶，2026 年 12 月 8 日全面開放。",
+   "src": [
+    "s22",
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ]
+  },
+  "risk": "最脆弱的是算力到位的時間。微軟向新雲業者租的機房因電力、許可與零組件延誤，迫使它在 10 月把 2026 曆年資本支出預估下修到約 1,700 億美元。記憶體與儲存漲價也墊高每座機房的成本，自研晶片則只有台積電一家代工。"
+ },
+ "strengths": [
+  {
+   "title": "4.5 億個付費商用席位，是現成的銷售管道",
+   "body": "企業本來就用 Microsoft 365，要加購 Copilot 或改用 Azure，多半在同一份合約裡談，不必另找新客戶。",
+   "src": [
+    "s7",
+    "s1"
+   ]
+  },
+  {
+   "title": "已簽約訂單是年營收的兩倍",
+   "body": "2026 年 9 月底商業剩餘履約義務 6,770 億美元，約三成會在 12 個月內認列，未來營收的能見度高。",
+   "src": [
+    "s2",
+    "s4"
+   ]
+  },
+  {
+   "title": "模型不押單一供應商",
+   "body": "Copilot 與 Foundry 可在 OpenAI、Anthropic 與自家 MAI 模型之間切換，用較便宜的模型處理日常工作。",
+   "src": [
+    "s5",
+    "s7"
+   ]
+  },
+  {
+   "title": "大舉投資下，營業利益率仍接近 50%",
+   "body": "2026 年 7–9 月營業利益 459 億美元，利益率 49.8%，比前一年高約 0.9 個百分點，營業費用只增加 6%。",
+   "src": [
+    "s2",
+    "s4"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "OpenAI 一家占單季營收約 11%",
+   "body": "2026 年 7–9 月來自 OpenAI 的營收 100 億美元。2026 年 4 月修約後，OpenAI 的產品可在任何雲端販售，微軟的授權也不再獨家。",
+   "src": [
+    "s8",
+    "s14"
+   ]
+  },
+  {
+   "title": "資本支出吃掉現金",
+   "body": "2026 年 7–9 月自由現金流 186 億美元，同期資本支出 452 億美元。GPU 等設備年限短，需求若放緩，折舊會先壓低毛利。",
+   "src": [
+    "s4"
+   ]
+  },
+  {
+   "title": "租來的算力可能交不出來",
+   "body": "彭博報導微軟主管對新雲合約有所後悔；Nscale、Nebius 與 IREN 三家揭露的合約上限合計約 709 億美元。",
+   "src": [
+    "s34"
+   ]
+  },
+  {
+   "title": "歐盟把 Azure 列為守門人",
+   "body": "2026 年 12 月 8 日依《數位市場法》指定，六個月內要符合規範，降低客戶轉換雲端的障礙。微軟不滿 Google Cloud 未被列入。",
+   "src": [
+    "s35"
+   ]
+  },
+  {
+   "title": "PC 與遊戲兩塊同時下滑",
+   "body": "2026 年 7–9 月 Windows OEM 與裝置營收年減 22%，公司預估下一季減幅擴大到三成五左右；Xbox 還在裁員重組。",
+   "src": [
+    "s2",
+    "s4",
+    "s20"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-08",
+   "title": "歐盟指定 Azure 與 AWS 為雲端守門人",
+   "body": "兩者是首批受《數位市場法》規範的雲端服務，有六個月時間調整。微軟批評漏掉 Google Cloud 會扭曲競爭。",
+   "src": [
+    "s35"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Azure 台灣北部區域對所有客戶開放",
+   "body": "企業可直接在 Azure 入口網站選 Taiwan North，資料留在台灣境內。2027 年 1 月 20 日將在台北辦啟用活動。",
+   "src": [
+    "s28"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "股價單週跌 8.7%，2020 年 3 月以來最差",
+   "body": "收在 450 美元，比 11 月 4 日創下的 555.8 美元高點低 19%。市場在意 AI 投資多久能回本。",
+   "src": [
+    "s40"
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "title": "Ignite 大會發表七款自家 AI 模型",
+   "body": "包含程式模型 MAI Code 2。另從 12 月 1 日起，Copilot 可不搭 Microsoft 365 單獨購買，企業版每人每月 30 美元。",
+   "src": [
+    "s41",
+    "s36"
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "title": "彭博：微軟縮手新雲租約",
+   "body": "報導指微軟放棄擴大 Nscale 德州合約的選擇權，並加強監督 Nebius 與 IREN 工程，IREN 股價當天跌 18%。",
+   "src": [
+    "s34"
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "title": "Azure 單季成長 48%",
+   "body": "2026 年 7–9 月營收 923 億美元、年增 19%，淨利 366 億美元、年增 32%。首次以兩大部門的新架構公布。",
+   "src": [
+    "s2"
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "title": "約 6 萬名員工可申請自願離職",
+   "body": "涵蓋美、加、英、印部分團隊，含總經理與部分副總職級。公司表示這不會取代裁員。",
+   "src": [
+    "s19"
+   ]
+  },
+  {
+   "date": "2026-07-06",
+   "title": "裁員 4,800 人，Xbox 重組",
+   "body": "約占全球人力 2.1%。Compulsion Games、Double Fine 等四家遊戲工作室將離開微軟。",
+   "src": [
+    "s20"
+   ]
+  }
+ ],
+ "sources": {
+  "s1": {
+   "title": "Form 10-K for the fiscal year ended June 30, 2026",
+   "publisher": "Microsoft（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+   "date": "2026-07-29"
+  },
+  "s2": {
+   "title": "Microsoft Announces First Quarter Results（FY2027 Q1，Form 8-K Exhibit 99.1）",
+   "publisher": "Microsoft（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-ex99_1.htm",
+   "date": "2026-10-28"
+  },
+  "s3": {
+   "title": "FY27 Segments and Investor Metrics（Form 8-K Exhibit 99.1）",
+   "publisher": "Microsoft（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm",
+   "date": "2026-09-02"
+  },
+  "s4": {
+   "title": "Microsoft FY27 Q1 Earnings Call Transcript",
+   "publisher": "Microsoft",
+   "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/TranscriptQandAFY27Q1.docx",
+   "date": "2026-10-28"
+  },
+  "s5": {
+   "title": "Microsoft FY26 Q4 Earnings Call Transcript",
+   "publisher": "Microsoft",
+   "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/TranscriptFY26Q4.docx",
+   "date": "2026-07-29"
+  },
+  "s6": {
+   "title": "Microsoft 歷年 Form 10-K（FY1994–FY2026，營收、淨利與員工數逐年核對）",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=10-K&dateb=&owner=include&count=40",
+   "date": null
+  },
+  "s7": {
+   "title": "2026 Proxy Statement（DEF 14A）",
+   "publisher": "Microsoft（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm",
+   "date": "2026-10-21"
+  },
+  "s8": {
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "publisher": "Microsoft（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+   "date": "2026-10-28"
+  },
+  "s9": {
+   "title": "Microsoft",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Microsoft",
+   "date": null
+  },
+  "s10": {
+   "title": "Investor FAQ",
+   "publisher": "Microsoft Investor Relations",
+   "url": "https://www.microsoft.com/en-us/investor/faq",
+   "date": null
+  },
+  "s11": {
+   "title": "United States v. Microsoft Corp.",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/United_States_v._Microsoft_Corp.",
+   "date": null
+  },
+  "s12": {
+   "title": "Microsoft announces major investment in artificial intelligence startup OpenAI",
+   "publisher": "PBS NewsHour／AP",
+   "url": "https://www.pbs.org/newshour/science/microsoft-announces-major-investment-in-artificial-intelligence-startup-openai",
+   "date": "2023-01-23"
+  },
+  "s13": {
+   "title": "The next chapter of the Microsoft–OpenAI partnership",
+   "publisher": "Microsoft",
+   "url": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/",
+   "date": "2025-10-28"
+  },
+  "s14": {
+   "title": "The next phase of the Microsoft OpenAI partnership",
+   "publisher": "OpenAI",
+   "url": "https://openai.com/index/next-phase-of-microsoft-partnership/",
+   "date": "2026-04-27"
+  },
+  "s15": {
+   "title": "Microsoft tops trillion-dollar mark for first time",
+   "publisher": "Inquirer／AFP",
+   "url": "https://technology.inquirer.net/86037/microsoft-tops-trillion-dollar-mark-for-first-time",
+   "date": "2019-04-25"
+  },
+  "s16": {
+   "title": "Microsoft hits $2 trillion market cap for first time",
+   "publisher": "GeekWire",
+   "url": "https://www.geekwire.com/2021/microsoft-hits-2-trillion-market-cap-first-time-ever/",
+   "date": "2021-06-22"
+  },
+  "s17": {
+   "title": "Microsoft market capitalization hits $3 trillion as CEO Satya Nadella crowns tenure",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2024/01/24/microsoft-3-trillion-market-capitalization-ceo-satya-nadella-apple-rivalry/",
+   "date": "2024-01-24"
+  },
+  "s18": {
+   "title": "Microsoft becomes second company to surpass $4 trillion in market value",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2025/7/31/microsoft-becomes-second-company-to-surpass-4-trillion-in-market-value",
+   "date": "2025-07-31"
+  },
+  "s19": {
+   "title": "Microsoft makes new ‘voluntary exit’ offer to about a quarter of its workforce, including some execs",
+   "publisher": "GeekWire",
+   "url": "https://www.geekwire.com/2026/microsoft-makes-new-voluntary-exit-offer-to-more-than-a-quarter-of-its-workforce-including-some-execs/",
+   "date": "2026-10-26"
+  },
+  "s20": {
+   "title": "Microsoft lays off nearly 5,000 employees across Xbox, commercial sales",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/07/06/microsoft-lays-off-nearly-5000-employees-across-xbox-commercial-sales/",
+   "date": "2026-07-06"
+  },
+  "s21": {
+   "title": "Flexible work update",
+   "publisher": "Microsoft",
+   "url": "https://blogs.microsoft.com/blog/2025/09/09/flexible-work-update/",
+   "date": "2025-09-09"
+  },
+  "s22": {
+   "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments",
+   "publisher": "Microsoft",
+   "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+   "date": "2026-10-12"
+  },
+  "s23": {
+   "title": "Maia 200: The AI accelerator built for inference",
+   "publisher": "Microsoft",
+   "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/",
+   "date": "2026-01-26"
+  },
+  "s24": {
+   "title": "Microsoft Unveils Maia 200 AI Chip on TSMC 3nm; SK hynix Reportedly Sole HBM3E Supplier",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/01/27/news-microsoft-unveils-maia-200-ai-chip-on-tsmc-3nm-sk-hynix-reportedly-sole-hbm3e-supplier",
+   "date": "2026-01-27"
+  },
+  "s25": {
+   "title": "微軟推 Maia 200 誰受惠？創意、ALAB、APH 獲點名",
+   "publisher": "科技新報",
+   "url": "https://technews.tw/2026/01/28/microsofts-maia-200-server-rack-boosts-these-vendors/",
+   "date": "2026-01-28"
+  },
+  "s26": {
+   "title": "微軟ASIC新晶片問世 法人：台鏈商機再等等",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260201700403-430201",
+   "date": "2026-02-01"
+  },
+  "s27": {
+   "title": "看好資料中心長期強勁 緯穎與夥伴投入CPO、HVDC與散熱",
+   "publisher": "時報資訊／旺得富理財網",
+   "url": "https://wantrich.chinatimes.com/news/20260525900448-420101",
+   "date": "2026-05-25"
+  },
+  "s28": {
+   "title": "微軟台灣北部資料中心區域正式開放使用",
+   "publisher": "Microsoft Source Asia",
+   "url": "https://news.microsoft.com/source/asia/2026/12/08/general-availability-of-taiwan-north-cloud-region/?lang=zh-hant",
+   "date": "2026-12-08"
+  },
+  "s29": {
+   "title": "Microsoft working on making Taiwan Azure region widely available: Executive",
+   "publisher": "Focus Taiwan（中央社）",
+   "url": "https://focustaiwan.tw/business/202609010030",
+   "date": "2026-09-01"
+  },
+  "s30": {
+   "title": "Microsoft reportedly moving most laptop and server production outside China as early as 2026",
+   "publisher": "TrendForce（引述日經）",
+   "url": "https://www.trendforce.com/news/2025/10/17/news-microsoft-reportedly-moving-most-laptop-and-server-production-outside-china-as-early-as-2026/",
+   "date": "2025-10-17"
+  },
+  "s31": {
+   "title": "Xbox, Foxconn seek huge hardware production boost in Vietnam",
+   "publisher": "Windows Central（引述路透）",
+   "url": "https://www.windowscentral.com/gaming/xbox/microsoft-is-reportedly-partnering-with-foxconn-to-expand-xbox-manufacturing-by-4-8-million-devices-per-year-as-grand-theft-auto-6-looms",
+   "date": "2025-12-04"
+  },
+  "s32": {
+   "title": "Constellation seeks regulator's help for 2027 plant restart",
+   "publisher": "World Nuclear News",
+   "url": "https://world-nuclear-news.org/articles/constellation-seeks-regulators-help-for-2027-plant-restart",
+   "date": null
+  },
+  "s33": {
+   "title": "Microsoft Azure scales Hollow Core Fiber (HCF) production through outsourced manufacturing",
+   "publisher": "Microsoft",
+   "url": "https://techcommunity.microsoft.com/blog/azurenetworkingblog/microsoft-azure-scales-hollow-core-fiber-hcf-production-through-outsourced-manuf/4455953",
+   "date": "2025-09-23"
+  },
+  "s34": {
+   "title": "Microsoft Pulls Back From Neocloud Bets With Nscale, Nebius, IREN",
+   "publisher": "AI Weekly（引述彭博）",
+   "url": "https://aiweekly.co/alerts/microsoft-pulls-back-from-neocloud-bets-with-nscale-nebius-iren",
+   "date": "2026-11-05"
+  },
+  "s35": {
+   "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+   "date": "2026-12-08"
+  },
+  "s36": {
+   "title": "Copilot without M365, and more news you didn’t hear at Microsoft Ignite",
+   "publisher": "GeekWire",
+   "url": "https://www.geekwire.com/2026/copilot-without-m365-and-more-news-you-didnt-hear-but-maybe-should-have-at-microsoft-ignite/",
+   "date": null
+  },
+  "s37": {
+   "title": "Microsoft, NVIDIA and Anthropic announce strategic partnerships",
+   "publisher": "Microsoft",
+   "url": "https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/",
+   "date": "2025-11-18"
+  },
+  "s38": {
+   "title": "Inside the world’s most powerful AI datacenter",
+   "publisher": "Microsoft",
+   "url": "https://blogs.microsoft.com/blog/2025/09/18/inside-the-worlds-most-powerful-ai-datacenter/",
+   "date": "2025-09-18"
+  },
+  "s39": {
+   "title": "Asha Sharma",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Asha_Sharma",
+   "date": null
+  },
+  "s40": {
+   "title": "Microsoft Stock Just Had Its Worst Week Since 2020 as Nadella Posts AI Essay",
+   "publisher": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/07/microsoft-stock-just-had-its-worst-week-since-2020-as-nadella-posts-ai-essay/",
+   "date": "2026-12-07"
+  },
+  "s41": {
+   "title": "Seven new world-class models at scalable price-performance",
+   "publisher": "Microsoft AI",
+   "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+   "date": "2026-11-17"
+  },
+  "s42": {
+   "title": "Microsoft Azure",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Microsoft_Azure",
+   "date": null
+  }
+ }
+}

@@ -1,0 +1,1528 @@
+{
+ "slug": "spacex",
+ "nameZh": "SpaceX",
+ "nameEn": "SpaceX",
+ "legal": "Space Exploration Technologies Corp.",
+ "ticker": "NASDAQ: SPCX",
+ "listed": true,
+ "ipo": {
+  "date": "2026-06-12",
+  "note": "每股 135 美元，在那斯達克掛牌，連同超額配售共賣出約 6.39 億股"
+ },
+ "founded": "2002-03-14",
+ "founders": [
+  "Elon Musk"
+ ],
+ "hq": {
+  "zh": "美國德州星際基地（Starbase）",
+  "lat": 25.997,
+  "lng": -97.157
+ },
+ "ceo": {
+  "name": "Elon Musk",
+  "since": "2002-05",
+  "note": "創辦人，兼技術長與董事長，同時是特斯拉執行長"
+ },
+ "tagline": "靠衛星上網月費、出租 AI 算力與火箭發射賺錢",
+ "summary": "SpaceX 用可回收火箭把衛星送上軌道，再靠 Starlink 衛星網路收月費。2026 年 2 月併入 xAI，多了 Grok 模型、X 平台與 Colossus 資料中心。2026 年第三季營收 145.8 億美元，年增 161%，其中 52% 來自 AI 部門，成長主要靠出租算力。6 月上市；前三季資本支出 480.7 億美元，是營業現金流的 3.7 倍。",
+ "asOf": "2026-12-29",
+ "facts": [
+  {
+   "label": "2026 年第三季營收",
+   "value": "145.8 億美元",
+   "note": "年增 161%，單季淨利 44.0 億美元",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "label": "2025 年營收",
+   "value": "186.7 億美元",
+   "note": "年增 33.2%，全年淨損 49.4 億美元",
+   "src": [
+    "s4"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "約 2.10 兆美元",
+   "note": "2026-12-29 收盤 154.50 美元；發行價 135 美元",
+   "src": [
+    "s14",
+    "s15"
+   ]
+  },
+  {
+   "label": "Starlink 消費者用戶",
+   "value": "1,360 萬",
+   "note": "2026-09-30，一年前為 720 萬",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "label": "AI 資料中心額定算力",
+   "value": "1.7 GW",
+   "note": "2026-09-30，三個月前為 1.4 GW",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "label": "全職員工",
+   "value": "22,621 人",
+   "note": "2026-04-30，含併入的 xAI",
+   "src": [
+    "s4"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "SpaceX 的成長分成三段：先用 NASA 合約把火箭做出來，再用自己的火箭鋪出 Starlink 衛星網路，2026 年又併入 xAI，把上市募到的錢投進 AI 資料中心。2025 年 165 次獵鷹發射中，有 122 次是替自家 Starlink 送衛星。",
+  "eras": [
+   {
+    "years": "2002–2008",
+    "title": "三次發射失敗後，第四枚獵鷹 1 號進入軌道",
+    "body": "馬斯克 2002 年 3 月在加州成立 SpaceX，想造出便宜到能去火星的火箭。首款火箭「獵鷹 1 號」在 2006 至 2008 年連續三次失敗，公司幾乎破產。2008 年 9 月 28 日第四次發射成功，成為第一枚由民間公司開發並進入軌道的液體燃料火箭。同年 12 月，NASA 給了 16 億美元的太空站運補合約。",
+    "src": [
+     "s9",
+     "s4"
+    ]
+   },
+   {
+    "years": "2009–2014",
+    "title": "NASA 合約養出獵鷹 9 號與天龍號",
+    "body": "獵鷹 9 號在 2010 年 6 月首飛。2012 年 5 月，天龍號成為第一艘停靠國際太空站的民間太空船。2014 年，SpaceX 拿下全球公開競標的 20 件商業發射中的 9 件，9 月又贏得 NASA 載人運輸合約。人力從 2010 年的約 1,100 人，增加到 2013 年 10 月的約 3,800 人（含約聘）。",
+    "src": [
+     "s9",
+     "s10"
+    ]
+   },
+   {
+    "years": "2015–2019",
+    "title": "火箭學會降落再飛，Starlink 開始佈網",
+    "body": "2015 年 1 月，Google 與富達投資 10 億美元，公司估值約 120 億美元。12 月，獵鷹 9 號第一節首次垂直降落；2017 年 3 月，回收的火箭第一次再飛。招股書說，重複使用讓入軌成本比歷史平均低約 85%。2019 年 5 月，首批 60 顆 Starlink 衛星升空。",
+    "src": [
+     "s9",
+     "s4"
+    ]
+   },
+   {
+    "years": "2020–2025",
+    "title": "載太空人上太空，Starlink 變成最大收入",
+    "body": "2020 年 5 月，天龍號把兩名 NASA 太空人送上國際太空站。Starlink 用戶在 2022 年 12 月破百萬。2025 年獵鷹火箭飛了 165 次，占全球軌道發射一半以上；連網部門營收 113.9 億美元，占全公司 61%。估值從 2020 年的 460 億美元升到 2025 年底的約 8,000 億美元。",
+    "src": [
+     "s4",
+     "s9",
+     "s17"
+    ]
+   },
+   {
+    "years": "2026",
+    "title": "併入 xAI 後上市，AI 半年內成為最大部門",
+    "body": "2 月 2 日，SpaceX 以全股票併購 xAI，後者作價 2,500 億美元。6 月 12 日在那斯達克掛牌，淨募資約 857 億美元。8 月再用約 3.9 億股買下程式工具 Cursor。AI 部門營收從第一季的 8.2 億美元跳到第三季的 75.6 億美元，超過 Starlink。Starship 也在 9 月首次入軌。",
+    "src": [
+     "s9",
+     "s5",
+     "s6",
+     "s1",
+     "s4"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2002-03-14",
+    "title": "馬斯克在加州創立 SpaceX",
+    "body": "最早的總部是洛杉磯旁埃爾塞貢多的一間倉庫。",
+    "kind": "founding",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "2008-09-28",
+    "title": "獵鷹 1 號第四次發射，成功進入軌道",
+    "body": "前三次都失敗。這是首枚民間開發並入軌的液體燃料火箭。",
+    "kind": "product",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "2010-06-04",
+    "title": "獵鷹 9 號首飛成功",
+    "body": "到 2026 年 3 月底，這款火箭已完成約 620 次軌道發射。",
+    "kind": "product",
+    "src": [
+     "s9",
+     "s4"
+    ]
+   },
+   {
+    "date": "2012-05",
+    "title": "天龍號停靠國際太空站",
+    "body": "第一艘做到這件事的民間太空船。",
+    "kind": "product",
+    "src": [
+     "s9",
+     "s4"
+    ]
+   },
+   {
+    "date": "2015-01",
+    "title": "Google 與富達投資 10 億美元",
+    "body": "取得 8.33% 股權，公司估值約 120 億美元。",
+    "kind": "finance",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "2015-12",
+    "title": "獵鷹 9 號第一節首次垂直降落",
+    "body": "軌道級火箭的第一節第一次飛完後站著回來。",
+    "kind": "product",
+    "src": [
+     "s9",
+     "s4"
+    ]
+   },
+   {
+    "date": "2017-03-30",
+    "title": "回收過的火箭首次再飛",
+    "body": "替 SES 發射 SES-10 通訊衛星，第一節再次成功回收。",
+    "kind": "product",
+    "src": [
+     "s10",
+     "s9"
+    ]
+   },
+   {
+    "date": "2018-02-06",
+    "title": "獵鷹重型首飛，載一輛特斯拉跑車",
+    "body": "三枚獵鷹 9 號助推器並聯，共 27 具引擎。",
+    "kind": "product",
+    "src": [
+     "s9",
+     "s4"
+    ]
+   },
+   {
+    "date": "2019-05-23",
+    "title": "首批 60 顆 Starlink 衛星升空",
+    "body": "隔年底開始試營運，2021 年初接受訂購。",
+    "kind": "product",
+    "src": [
+     "s10",
+     "s9"
+    ]
+   },
+   {
+    "date": "2020-05-30",
+    "title": "天龍號首次載人飛往太空站",
+    "body": "美國本土睽違 9 年再次發射載人太空船。",
+    "kind": "product",
+    "src": [
+     "s10",
+     "s9"
+    ]
+   },
+   {
+    "date": "2021-04-16",
+    "title": "NASA 選 Starship 當登月艇",
+    "body": "合約屬於重返月球的阿提米絲計畫。",
+    "kind": "deal",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "2022-12",
+    "title": "Starlink 用戶突破 100 萬",
+    "body": "當月 FCC 也核准最多 7,500 顆第二代衛星。",
+    "kind": "product",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "2023-04-20",
+    "title": "Starship 首次整合試飛，升空四分鐘後自毀",
+    "body": "多具引擎失效，火箭在分節前失控。",
+    "kind": "product",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "2024-10-13",
+    "title": "發射塔第一次用機械臂接住助推器",
+    "body": "Starship 第五次試飛，超重型助推器飛回發射台。",
+    "kind": "product",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "2025-09-07",
+    "title": "約定向 EchoStar 購買無線頻譜",
+    "body": "用來發展手機直連衛星，總價後來調高到 196 億美元。",
+    "kind": "deal",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "date": "2026-02-02",
+    "title": "以全股票併購 xAI",
+    "body": "SpaceX 作價 1 兆美元、xAI 2,500 億美元，合計 1.25 兆美元。",
+    "kind": "deal",
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "date": "2026-06-12",
+    "title": "在那斯達克掛牌，首日上漲 19%",
+    "body": "發行價 135 美元，收在約 161 美元，市值約 2.1 兆美元。",
+    "kind": "finance",
+    "src": [
+     "s11",
+     "s5"
+    ]
+   },
+   {
+    "date": "2026-08-14",
+    "title": "完成收購 AI 程式工具 Cursor",
+    "body": "以 600 億美元股權價值計算，發行約 3.9 億股。",
+    "kind": "deal",
+    "src": [
+     "s6"
+    ]
+   },
+   {
+    "date": "2026-09-28",
+    "title": "Starship 首次進入軌道",
+    "body": "第 14 次飛行，放出 26 顆 Starlink V3 衛星。",
+    "kind": "product",
+    "src": [
+     "s9",
+     "s3"
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "title": "同一次飛行的兩節 Starship 都被接住",
+    "body": "助推器與飛船相隔約 22 小時返回同一座發射塔。",
+    "kind": "product",
+    "src": [
+     "s36"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2015-01",
+   "value": 0.012,
+   "note": "未上市估值：Google 與富達入股",
+   "src": [
+    "s9"
+   ]
+  },
+  {
+   "date": "2020-08",
+   "value": 0.046,
+   "note": "未上市估值：募資 19 億美元後",
+   "src": [
+    "s9"
+   ]
+  },
+  {
+   "date": "2021-10",
+   "value": 0.1,
+   "note": "未上市估值首次達到 1,000 億美元",
+   "src": [
+    "s9"
+   ]
+  },
+  {
+   "date": "2024-12",
+   "value": 0.35,
+   "note": "未上市估值：內部股份交易",
+   "src": [
+    "s9"
+   ]
+  },
+  {
+   "date": "2025-07",
+   "value": 0.4,
+   "note": "未上市估值：每股 212 美元（分割前）",
+   "src": [
+    "s17"
+   ]
+  },
+  {
+   "date": "2025-12",
+   "value": 0.8,
+   "note": "未上市估值：每股 421 美元（分割前）",
+   "src": [
+    "s17"
+   ]
+  },
+  {
+   "date": "2026-02-02",
+   "value": 1.25,
+   "note": "併購 xAI 後的合併估值，SpaceX 本身作價 1 兆美元",
+   "src": [
+    "s9"
+   ]
+  },
+  {
+   "date": "2026-06-11",
+   "value": 1.77,
+   "note": "上市定價，每股 135 美元",
+   "src": [
+    "s11"
+   ]
+  },
+  {
+   "date": "2026-06-12",
+   "value": 2.1,
+   "note": "掛牌首日收盤，市值破 2 兆美元",
+   "src": [
+    "s11"
+   ]
+  },
+  {
+   "date": "2026-06-16",
+   "value": 2.64,
+   "note": "掛牌後第三個交易日，收盤 201.80 美元",
+   "src": [
+    "s16"
+   ]
+  },
+  {
+   "date": "2026-08-01",
+   "value": 1.43,
+   "note": "CompaniesMarketCap 每週資料中上市後的低點",
+   "src": [
+    "s15"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "value": 2.1,
+   "note": "收盤 154.50 美元，全球第 6 大",
+   "src": [
+    "s14",
+    "s15"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "會計年度與曆年相同。xAI 與 SpaceX 同受馬斯克控制，財報把 xAI 與 X（原 Twitter）的歷史數字追溯併入。上市前不公開財報，經查核的年度數字只有這三年；媒體曾報導 2021 年營收 23 億、2022 年 46 億美元，不含 xAI 與 X，口徑不同所以未列。2023 年淨損包含 Twitter 改名時的品牌減損，全年減損共 37.8 億美元。2026 年前三季營收 270.8 億美元、淨損 4.1 億美元。",
+  "rows": [
+   {
+    "fy": "FY2023",
+    "revenue": 103.9,
+    "netIncome": -46.3
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 140.2,
+    "netIncome": 7.9
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 186.7,
+    "netIncome": -49.4
+   }
+  ],
+  "src": [
+   "s4",
+   "s1",
+   "s9"
+  ]
+ },
+ "latestQuarter": {
+  "label": "2026 年第三季（2026-07 至 09）",
+  "revenue": 145.8,
+  "yoy": 161.4,
+  "netIncome": 44.0,
+  "grossMargin": 62.4,
+  "opMargin": 19.1,
+  "src": [
+   "s1"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依產品與服務別（全年）",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "Starlink 消費者",
+     "value": 72.1,
+     "prev": 48.3,
+     "desc": "家庭與個人的衛星上網月費，加上接收設備銷售；用戶數翻倍，但低價方案拉低每戶月費。"
+    },
+    {
+     "name": "Starlink 企業與政府",
+     "value": 41.8,
+     "prev": 27.7,
+     "desc": "航空、海運、企業據點與政府專線，也包含手機直連與軍用的 Starshield。"
+    },
+    {
+     "name": "發射服務",
+     "value": 25.8,
+     "prev": 25.8,
+     "desc": "替外部客戶發射衛星，2025 年 43 次、2024 年 45 次，價格也大致持平。"
+    },
+    {
+     "name": "X 廣告",
+     "value": 18.4,
+     "prev": 17.3,
+     "desc": "社群平台 X 的廣告收入，2023 年為 23.2 億美元，2024 年下滑後小幅回升。"
+    },
+    {
+     "name": "發射與開發合約",
+     "value": 15.1,
+     "prev": 12.1,
+     "desc": "替 NASA 與美國國防部門開發太空船、執行任務，成長來自太空站運補加單。"
+    },
+    {
+     "name": "AI 解決方案與基礎設施",
+     "value": 13.6,
+     "prev": 8.9,
+     "desc": "X 與 Grok 的付費訂閱、資料授權；2025 年還沒有大型算力出租收入。"
+    }
+   ],
+   "note": "採招股書揭露的最細分類，SpaceX 自家 Starlink 衛星的發射不計入營收。",
+   "src": [
+    "s4"
+   ]
+  },
+  {
+   "id": "quarter",
+   "title": "依產品與服務別（最新一季）",
+   "period": "2026 Q3",
+   "prevPeriod": "2025 Q3",
+   "items": [
+    {
+     "name": "SI 解決方案與基礎設施",
+     "value": 70.2,
+     "prev": 3.6,
+     "desc": "新的算力出租合約開始收費，另含 8 月中併入的 Cursor 6.1 億美元。"
+    },
+    {
+     "name": "Starlink 消費者",
+     "value": 31.2,
+     "prev": 19.9,
+     "desc": "用戶一年內從 720 萬增到 1,360 萬，每戶月均營收從 83 美元降到 69 美元。"
+    },
+    {
+     "name": "Starlink 企業與政府",
+     "value": 21.3,
+     "prev": 11.1,
+     "desc": "年增 91%，公司說主要靠美國政府的 Starshield 計畫與航空業客戶。"
+    },
+    {
+     "name": "發射服務",
+     "value": 11.3,
+     "prev": 10.0,
+     "desc": "當季 35 次發射中有 12 次是客戶任務，包括 NASA 的羅曼太空望遠鏡。"
+    },
+    {
+     "name": "發射與開發合約",
+     "value": 6.4,
+     "prev": 6.7,
+     "desc": "政府太空任務與太空船開發，依工作進度認列，所以各季會有起伏。"
+    },
+    {
+     "name": "X 廣告",
+     "value": 5.4,
+     "prev": 4.5,
+     "desc": "年增 19%，公司 4 月起分批換上重寫的廣告系統。"
+    }
+   ],
+   "note": "AI 部門自本季起改稱 SI（Super Intelligence）部門，範圍不變。",
+   "src": [
+    "s1",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依地區",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "美國",
+     "value": 129.7,
+     "prev": 100.1,
+     "desc": "占全年營收 69%，火箭發射與政府合約大多在這裡。"
+    },
+    {
+     "name": "其他地區",
+     "value": 31.2,
+     "prev": 20.5,
+     "desc": "Starlink 擴展到更多國家，2025 年增幅 52%，是成長最快的一塊。"
+    },
+    {
+     "name": "愛爾蘭",
+     "value": 18.3,
+     "prev": 13.7,
+     "desc": "以交易發生的註冊地計算，不代表愛爾蘭當地用戶的消費。"
+    },
+    {
+     "name": "加拿大",
+     "value": 7.6,
+     "prev": 5.8,
+     "desc": "除美國與愛爾蘭外，招股書唯一單獨列出的國家，年增 31%。"
+    }
+   ],
+   "note": "依交易發生的國家歸類。",
+   "src": [
+    "s4"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "Starlink 寬頻",
+   "tag": "衛星上網",
+   "body": "用約 550 公里高的低軌衛星提供寬頻上網，用戶裝一面平板天線就能連線。2026 年 9 月底在 174 個市場有 1,360 萬消費者用戶，軌道上約 1.1 萬顆衛星。航空業已簽約裝在約 1.2 萬架飛機上。",
+   "stat": {
+    "value": "1,360 萬",
+    "label": "消費者用戶（2026-09）"
+   },
+   "src": [
+    "s1",
+    "s3",
+    "s9"
+   ]
+  },
+  {
+   "name": "Starlink Mobile",
+   "tag": "手機直連衛星",
+   "body": "讓一般手機在沒有基地台的地方直接連上衛星，現在支援簡訊、少量數據與通訊軟體語音。由 T-Mobile 等約 30 家電信商轉售。公司已約定購買 EchoStar 頻譜（尚未交割），計畫 2028 年初用第二代衛星開通服務。",
+   "stat": {
+    "value": "逾 2,200 萬",
+    "label": "月使用人數（2026-09）"
+   },
+   "src": [
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "name": "獵鷹 9 號與獵鷹重型",
+   "tag": "可回收火箭",
+   "body": "獵鷹 9 號一次可送約 23 公噸到低軌道，第一節會自己降落，最多設計飛 40 次。2025 年共發射 165 次，載運全球八成以上的入軌重量。公司預期 Starship 上場後，獵鷹 9 號的發射次數會逐年減少。",
+   "stat": {
+    "value": "165 次",
+    "label": "2025 年發射次數"
+   },
+   "src": [
+    "s4"
+   ]
+  },
+  {
+   "name": "Starship",
+   "tag": "下一代重型火箭",
+   "body": "兩節都要回收的巨型火箭，V3 版目標是每次送 100 公噸到軌道。2026 年 9 月首次入軌，12 月第 16 次飛行時兩節都被發射塔接住。NASA 要用它送太空人登月，SpaceX 要用它放更大的 V3 衛星。",
+   "stat": {
+    "value": "16 次",
+    "label": "累計飛行（2026-12-22）"
+   },
+   "src": [
+    "s4",
+    "s36",
+    "s9"
+   ]
+  },
+  {
+   "name": "天龍號（Dragon）",
+   "tag": "載人與貨運太空船",
+   "body": "往返國際太空站的可重複使用太空船，最多載 7 人，貨運版可帶回 3 公噸物品。招股書說，獵鷹 9 號搭配天龍號是唯一通過 NASA 商業載人計畫認證的美國發射系統。新合約把載人任務排到 2028 年。",
+   "stat": {
+    "value": "逾 50 次",
+    "label": "造訪太空站"
+   },
+   "src": [
+    "s4",
+    "s3"
+   ]
+  },
+  {
+   "name": "Colossus 算力出租",
+   "tag": "AI 資料中心",
+   "body": "位於田納西州孟菲斯一帶的 GPU 機房，除訓練 Grok 外也租給別家公司。Anthropic 承租約 32.5 萬顆輝達 GPU，每月 12.5 億美元；Google 每月 9.2 億美元。合約過了最初三個月，雙方都能提前 90 天終止。",
+   "stat": {
+    "value": "1.7 GW",
+    "label": "額定算力（2026-09）"
+   },
+   "src": [
+    "s4",
+    "s11",
+    "s1"
+   ]
+  },
+  {
+   "name": "Grok",
+   "tag": "AI 模型與助理",
+   "body": "xAI 自 2023 年 11 月推出的語言模型，目前最新文字模型是 9 月發布的 Grok 4.7，可讀約 50 萬個 token（文字單位）。8 月推出的代理助理 Grok Bot，10 月初有 80 萬名每週付費用戶。",
+   "stat": {
+    "value": "約 1.17 億",
+    "label": "Grok 功能月活躍用戶（2026-03）"
+   },
+   "src": [
+    "s38",
+    "s3",
+    "s4"
+   ]
+  },
+  {
+   "name": "X",
+   "tag": "社群平台",
+   "body": "原名 Twitter，2025 年 3 月併入 xAI，再隨 xAI 進入 SpaceX。收入來自廣告與 Premium 訂閱，每天約 3.5 億則貼文也供 Grok 取用。X 付費訂閱者約 440 萬，2025 年廣告營收 18.4 億美元。",
+   "stat": {
+    "value": "約 5.5 億",
+    "label": "X 與 Grok 月活躍用戶（2026-03）"
+   },
+   "src": [
+    "s4",
+    "s12"
+   ]
+  },
+  {
+   "name": "Cursor（Grok Build）",
+   "tag": "AI 程式開發工具",
+   "body": "內建 AI 代理的程式編輯器，2026 年 8 月 14 日以 600 億美元股權價值收購。併入後到 9 月底貢獻營收 6.1 億美元。11 月底公司宣布把 Cursor 併進 Grok Build，成為桌面版。",
+   "stat": {
+    "value": "6.1 億美元",
+    "label": "2026 Q3 併入後營收"
+   },
+   "src": [
+    "s6",
+    "s1",
+    "s40"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "SpaceX 到 2026 年 4 月底有 22,621 名全職員工，97% 在美國，沒有人受團體協約（工會與公司簽的勞動契約）保障。過半數做火箭與太空船，2 月併入的 AI 部門有 3,173 人。",
+  "headcount": [
+   {
+    "year": "2005",
+    "count": 160,
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "year": "2008",
+    "count": 600,
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "year": "2010",
+    "count": 1100,
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "year": "2012",
+    "count": 1800,
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "year": "2013",
+    "count": 3800,
+    "src": [
+     "s10"
+    ]
+   },
+   {
+    "year": "2016",
+    "count": 5000,
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "year": "2017",
+    "count": 7000,
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 6000,
+    "src": [
+     "s9",
+     "s22"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 9500,
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 12000,
+    "src": [
+     "s9"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 13744,
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 15717,
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 18087,
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "year": "2026",
+    "count": 22621,
+    "src": [
+     "s4"
+    ]
+   }
+  ],
+  "headcountNote": "2023–2025 年為招股書的年底全職員工數，不含 xAI；2026 年為 4 月 30 日，含 xAI。2022 年以前為媒體或公司主管說法的約數，月份不一，2013 年含約聘人員。",
+  "points": [
+   {
+    "title": "過半員工做火箭，AI 部門約 3,200 人",
+    "body": "2026 年 4 月底，太空部門 11,665 人、連網部門 5,551 人、AI 部門 3,173 人，另有 2,232 人屬共用職能。海外員工有 725 人；2025 年底、xAI 還沒併入時只有 59 人。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "title": "上市估計讓逾 4,400 名現任與前任員工成為百萬富翁",
+    "body": "這是 Hill.com 的估算，由《財星》引述，其中約 400 人持股超過 1 億美元。《華爾街日報》舉的例子是一名 2015 年以時薪 28 美元進公司的焊工，持股以發行價計約值 88 萬美元。",
+    "src": [
+     "s18"
+    ]
+   },
+   {
+    "title": "星際基地 2024 年工傷率約為同業平均的 6 倍",
+    "body": "TechCrunch 分析主管機關資料，星際基地每百名員工有 4.27 件工傷，太空載具製造業平均為 0.7 件。2026 年 5 月 15 日又有一名工人在基地死亡，美國職業安全衛生署已立案調查。",
+    "src": [
+     "s19",
+     "s20"
+    ]
+   },
+   {
+    "title": "八名員工因批評馬斯克被解僱，勞工機關撤案",
+    "body": "八人在 2022 年寫公開信批評馬斯克後被解僱。美國國家勞資關係委員會 2024 年 1 月提出控訴，2026 年 2 月以沒有管轄權撤案，理由是太空運輸應適用鐵路與航空業的勞動法。",
+    "src": [
+     "s21"
+    ]
+   },
+   {
+    "title": "2019 年裁員約一成，xAI 創始團隊已全數離開",
+    "body": "2019 年 1 月，SpaceX 從約 6,000 人中裁掉一成，替 Starship 與 Starlink 省錢。xAI 在 2025 年 9 月裁掉 500 名資料標註員，11 名創始研究員到 2026 年 3 月底也全數離職。",
+    "src": [
+     "s22",
+     "s9",
+     "s12"
+    ]
+   },
+   {
+    "title": "馬斯克年薪 54,080 美元，另有 10 億股火星獎勵",
+    "body": "馬斯克 2025 年只領底薪。2026 年 1 月董事會給他 10 億股限制型股票，條件包括市值達標，以及在火星建立至少 100 萬人的永久聚落。總裁 Shotwell 2025 年總薪酬約 8,580 萬美元，多為股票選擇權。",
+    "src": [
+     "s4"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Elon Musk",
+    "role": "執行長、技術長兼董事長",
+    "note": "2002 年創辦人，也是特斯拉執行長；上市後握有約 82% 投票權。",
+    "src": [
+     "s4",
+     "s9"
+    ]
+   },
+   {
+    "name": "Gwynne Shotwell",
+    "role": "總裁兼營運長",
+    "note": "2002 年加入負責業務開發，2008 年起任現職，2009 年進入董事會。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "name": "Bret Johnsen",
+    "role": "財務長",
+    "note": "2011 年到任，之前在晶片公司 Mindspeed 任財務長，更早在博通近十年。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "name": "Michael Nicolls",
+    "role": "SpaceXSI（原 xAI）總裁",
+    "note": "原為 Starlink 資深副總裁，2026 年 4 月調任 AI 子公司。",
+    "src": [
+     "s12"
+    ]
+   },
+   {
+    "name": "Michael Truell",
+    "role": "SpaceXSI 產品長",
+    "note": "來自 2026 年 8 月併入的 Cursor，負責 AI 子公司的產品。",
+    "src": [
+     "s12"
+    ]
+   },
+   {
+    "name": "Kiko Dontchev",
+    "role": "發射業務副總裁",
+    "note": "2026 年 12 月第 16 次飛行後，他說 Starship 已進入營運階段。",
+    "src": [
+     "s37"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "intro": "火箭、引擎、衛星與用戶終端多半自己做，招股書說 Starship 約 80% 在公司內製造。AI 部門正好相反，GPU、伺服器與燃氣渦輪都得向外買，而且晶片沒有長期合約，全部逐筆下單。",
+  "upstream": [
+   {
+    "name": "輝達",
+    "country": "美國",
+    "tier": "晶片製造",
+    "body": "供應 Colossus 的 H100、GB200 與 GB300 GPU，2026 年 8 月再宣布導入 Vera CPU。",
+    "src": [
+     "s4",
+     "s31",
+     "s32"
+    ]
+   },
+   {
+    "name": "台積電",
+    "country": "台灣",
+    "tier": "晶片製造",
+    "body": "招股書只說晶片供應商依賴少數先進晶圓廠；《數位時代》分析，自建晶圓廠量產前，馬斯克旗下公司仍會維持向台積電採購。",
+    "src": [
+     "s4",
+     "s24"
+    ]
+   },
+   {
+    "name": "英特爾",
+    "country": "美國",
+    "tier": "晶片製造",
+    "body": "2026 年 4 月加入 SpaceX 與特斯拉的 Terafab 晶圓廠計畫，提供設計、製造與封裝經驗，沒有義務留到最後。",
+    "src": [
+     "s4",
+     "s13"
+    ]
+   },
+   {
+    "name": "艾司摩爾",
+    "country": "荷蘭",
+    "tier": "設備與組裝",
+    "body": "半導體曝光機廠。馬斯克在 10 月法說會感謝它提前交付 Terafab 所需設備，但沒有透露訂單內容。",
+    "src": [
+     "s3"
+    ]
+   },
+   {
+    "name": "意法半導體",
+    "country": "瑞士",
+    "tier": "零組件",
+    "body": "供應 Starlink 用戶天線的射頻晶片，合作約十年累計出貨逾 50 億顆，也將供應衛星間雷射通訊元件。",
+    "src": [
+     "s29"
+    ]
+   },
+   {
+    "name": "戴爾",
+    "country": "美國",
+    "tier": "設備與組裝",
+    "body": "承做 Colossus 第一期約一半的 AI 伺服器，另一半由美超微負責（《華爾街日報》記者說法）。",
+    "src": [
+     "s27"
+    ]
+   },
+   {
+    "name": "美超微",
+    "country": "美國",
+    "tier": "設備與組裝",
+    "body": "供應 Colossus 第一期液冷機櫃。Raymond James 研判，占其 9 月季營收 44% 的客戶就是 SpaceX。",
+    "src": [
+     "s28",
+     "s27"
+    ]
+   },
+   {
+    "name": "特斯拉",
+    "country": "美國",
+    "tier": "能源與機房",
+    "body": "供應資料中心的 Megapack 大型電池。xAI 2025 年向特斯拉採購 5.1 億美元商品與服務。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "name": "Solaris Energy Infrastructure",
+    "country": "美國",
+    "tier": "能源與機房",
+    "body": "供應燃氣渦輪發電機，並與 xAI 合資設廠供電給 Colossus II。SemiAnalysis 估 xAI 占其訂單 67%。",
+    "src": [
+     "s30",
+     "s4"
+    ]
+   },
+   {
+    "name": "啟碁",
+    "country": "台灣",
+    "tier": "設備與組裝",
+    "body": "在越南河南省的工廠生產 Starlink 路由器與網路設備，廠內約 3,000 人。路透報導擴廠主要因為 SpaceX 訂單。",
+    "src": [
+     "s23",
+     "s24"
+    ]
+   },
+   {
+    "name": "華通",
+    "country": "台灣",
+    "tier": "零組件",
+    "body": "生產衛星用的高密度電路板。《數位時代》說它在這類板子的全球市占逾九成，同時出貨給 SpaceX 與亞馬遜。",
+    "src": [
+     "s24"
+    ]
+   },
+   {
+    "name": "昇達科",
+    "country": "台灣",
+    "tier": "零組件",
+    "body": "供應衛星用濾波器與波導管（引導無線電波的金屬管），2026 年第一季約八成營收來自衛星業務。",
+    "src": [
+     "s24"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "Anthropic",
+    "country": "美國",
+    "body": "2026 年 5 月簽約租用約 32.5 萬顆 GPU，每月付 12.5 億美元，合約到 2029 年 5 月。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "name": "Alphabet",
+    "country": "美國",
+    "body": "2026 年 10 月起每月付 9.2 億美元，租用約 11 萬顆 GPU；同時持有約 7.2% 的 A 類股。",
+    "src": [
+     "s11",
+     "s9"
+    ]
+   },
+   {
+    "name": "美國聯邦政府",
+    "country": "美國",
+    "body": "NASA、太空軍與國家偵察局等，買發射、載人任務與 Starshield 衛星服務，占 2025 年營收約五分之一。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "name": "Reflection AI",
+    "country": "美國",
+    "body": "AI 新創，2026 年 7 月起每月付 1.5 億美元租用 GB300，到 2029 年約 63 億美元。",
+    "src": [
+     "s33"
+    ]
+   },
+   {
+    "name": "T-Mobile 等電信商",
+    "country": "美國等",
+    "body": "約 30 家電信商把手機直連衛星當成加值服務賣給用戶，依固定費用或使用人數付費給 SpaceX。",
+    "src": [
+     "s4"
+    ]
+   },
+   {
+    "name": "聯合航空等航空公司",
+    "country": "美國等",
+    "body": "在客機上裝 Starlink 提供機上網路。到 2026 年第三季，簽約飛機約 1.2 萬架，約占可裝機數的四分之一。",
+    "src": [
+     "s3",
+     "s4"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "製造衛星",
+    "body": "華盛頓州雷德蒙德工廠每週約做 70 顆衛星，天線、推進器與雷射通訊都在廠內完成。",
+    "place": "雷德蒙德"
+   },
+   {
+    "title": "製造用戶終端",
+    "body": "天線晶片來自意法半導體，德州巴斯特羅普工廠每天組裝數萬套 Starlink 套件。",
+    "place": "巴斯特羅普"
+   },
+   {
+    "title": "製造路由器",
+    "body": "啟碁等台灣供應商在越南生產 Starlink 用的路由器與網路設備。",
+    "place": "越南河南省"
+   },
+   {
+    "title": "發射入軌",
+    "body": "獵鷹 9 號一次送約 27 顆，Starship 已能一次放 24 至 26 顆 V3 衛星。",
+    "place": "佛州、加州與德州"
+   },
+   {
+    "title": "組成太空網路",
+    "body": "衛星之間用逾 2.3 萬具雷射互傳資料，再由地面站接上網際網路。",
+    "place": "約 550 公里低軌道"
+   },
+   {
+    "title": "送到用戶",
+    "body": "用戶自行安裝天線並付月費，2026 年第三季平均每戶每月 69 美元。",
+    "place": "174 個市場"
+   }
+  ],
+  "stepsProduct": "Starlink 衛星上網",
+  "taiwan": {
+   "body": "路透 2024 年 11 月報導，SpaceX 在台灣約有 12 家直接供應商，並以地緣政治為由要求部分廠商外移：敬鵬被要求把新訂單轉到泰國，啟碁與昇達科在越南設廠。華通做衛星電路板，昇達科做濾波器。2026 年 7 月，《經濟日報》報導鴻海拿下 GB300 伺服器大單，馬斯克隨後否認。",
+   "src": [
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ]
+  },
+  "risk": "最脆弱的是 GPU。招股書承認沒有長期供應合約，晶片供應商又依賴少數先進晶圓廠。公司目標是 2027 年新增 10 GW 算力，一旦晶片、渦輪或變電設備晚到，已簽約的算力就無法準時交付，營收也跟著延後。"
+ },
+ "strengths": [
+  {
+   "title": "發射量占全球一半以上",
+   "body": "2025 年獵鷹火箭飛了 165 次，占全球軌道發射一半以上，載運八成以上的入軌重量。自家衛星不必排隊等別人的火箭。",
+   "src": [
+    "s4"
+   ]
+  },
+  {
+   "title": "Starlink 已穩定獲利",
+   "body": "連網部門 2026 年第三季營收 52.5 億美元、年增 69%，營業利益 23.7 億美元，是三個部門中最賺錢的。",
+   "src": [
+    "s1"
+   ]
+  },
+  {
+   "title": "蓋資料中心的速度快",
+   "body": "Colossus 首個叢集 122 天上線，Colossus II 首個叢集 91 天；招股書引用的業界基準是 100 百萬瓦約需兩年。",
+   "src": [
+    "s4"
+   ]
+  },
+  {
+   "title": "手上現金多，還能低利發債",
+   "body": "2026 年 9 月底有約 899 億美元現金與有價證券。6 月發行 250 億美元投資等級債券，加權平均利率 5.855%。",
+   "src": [
+    "s1",
+    "s5"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "單一客戶占第三季營收 34.5%",
+   "body": "這家客戶來自 AI 部門，公司沒有具名。算力合約過了最初三個月，任一方都可以提前 90 天通知終止。",
+   "src": [
+    "s2",
+    "s4"
+   ]
+  },
+  {
+   "title": "花錢速度遠超過現金流入",
+   "body": "2026 年前三季資本支出 480.7 億美元，營業現金流 131.0 億美元。財務長預估第四季單季再花 350 至 400 億美元。",
+   "src": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "title": "馬斯克握有約 82% 投票權",
+   "body": "B 類股每股 10 票，其他股東很難影響決策。他同時經營特斯拉，兩家公司在 2026 年曾評估合併，12 月破局。",
+   "src": [
+    "s9",
+    "s11",
+    "s8"
+   ]
+  },
+  {
+   "title": "Grok 評測落後，又面臨版權官司",
+   "body": "Grok 4.7 在 Artificial Analysis 智慧指數得 34 分，榜首 65 分。《紐約時報》12 月提告，要求銷毀用到其文章的模型。",
+   "src": [
+    "s39",
+    "s34"
+   ]
+  },
+  {
+   "title": "燃氣發電惹出空汙訴訟",
+   "body": "民權團體 NAACP 等在 2026 年 4 月提告，指 Colossus II 的燃氣渦輪沒有取得聯邦空汙許可。公司說已取得許可，將積極抗辯。",
+   "src": [
+    "s12",
+    "s4"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-26",
+   "title": "獵鷹 9 號相隔 57 天再發射 Starlink",
+   "body": "從加州范登堡送出 27 顆衛星。空窗期間，兩次 Starship 飛行共放出 50 顆 V3 衛星，Starlink 發射開始轉向新火箭。",
+   "src": [
+    "s35"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "title": "紐時：2027 年可能買 2,500 億美元輝達晶片",
+   "body": "《紐約時報》引述匿名消息人士，金額約占輝達 2027 年預估銷售的三分之一以上。報導未提到兩家公司證實。",
+   "src": [
+    "s32"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Starship 兩節首次在同一趟飛行全部接回",
+   "body": "助推器 12 月 21 日先被發射塔接住，飛船繞行約 22 小時後也返回同一座塔，途中放出 24 顆 V3 衛星。",
+   "src": [
+    "s36",
+    "s37"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "title": "送出 920 萬股給美國兒童投資帳戶",
+   "body": "公司替每個已認領的「川普帳戶」存入一股 A 類股，馬斯克再加碼一股，共 920 萬個帳戶。",
+   "src": [
+    "s41"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "title": "與特斯拉的合併評估破局",
+   "body": "SpaceX 公告，雙方談不攏價格與其他條件，董事會解散負責評估的特別委員會，公司維持獨立經營。",
+   "src": [
+    "s8"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "title": "簽下最高 513 億美元的 GPU 租賃",
+   "body": "出租人由阿波羅關係企業管理，買下 GPU 後分批租給 SpaceX，每批約五年，先付 15%，利率加權平均約 8.28%。",
+   "src": [
+    "s7"
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "title": "第三季轉虧為盈，淨利 44.0 億美元",
+   "body": "營收 145.8 億美元、年增 161%。財務長預估 2027 年第一季營收 330 至 370 億美元。",
+   "src": [
+    "s1",
+    "s3"
+   ]
+  },
+  {
+   "date": "2026-08-14",
+   "title": "完成收購 Cursor，發行約 3.9 億股",
+   "body": "收購價以 600 億美元股權價值計算，其中 230 億美元用於留才與替換員工股權，將分約三年認列費用。",
+   "src": [
+    "s6",
+    "s3"
+   ]
+  }
+ ],
+ "sources": {
+  "s1": {
+   "title": "SpaceX Third Quarter 2026 Results (Exhibit 99.1 to Form 8-K)",
+   "publisher": "SpaceX（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+   "date": "2026-10-20"
+  },
+  "s2": {
+   "title": "Form 10-Q for the quarterly period ended September 30, 2026",
+   "publisher": "SpaceX（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+   "date": "2026-10-22"
+  },
+  "s3": {
+   "title": "SpaceX Third Quarter 2026 Webcast – Edited Transcript",
+   "publisher": "SpaceX（投資人關係）",
+   "url": "https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Third-Quarter-2026-Webcast-Transcript.pdf",
+   "date": "2026-10-20"
+  },
+  "s4": {
+   "title": "EU Prospectus (approved by BaFin)",
+   "publisher": "SpaceX",
+   "url": "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf",
+   "date": "2026-06-05"
+  },
+  "s5": {
+   "title": "SpaceX Reports Second Quarter 2026 Results (Exhibit 99.1 to Form 8-K)",
+   "publisher": "SpaceX（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/earningsreleaseq22608042.htm",
+   "date": "2026-08-04"
+  },
+  "s6": {
+   "title": "Form 8-K – Completion of Acquisition of Anysphere, Inc. (Cursor)",
+   "publisher": "SpaceX（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm",
+   "date": "2026-08-14"
+  },
+  "s7": {
+   "title": "Form 8-K – Master Equipment Lease Agreement for GPU equipment",
+   "publisher": "SpaceX（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+   "date": "2026-12-04"
+  },
+  "s8": {
+   "title": "Form 8-K – Discontinuation of evaluation of a potential combination with Tesla",
+   "publisher": "SpaceX（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+   "date": "2026-12-07"
+  },
+  "s9": {
+   "title": "SpaceX",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SpaceX",
+   "date": null
+  },
+  "s10": {
+   "title": "History of SpaceX",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_SpaceX",
+   "date": null
+  },
+  "s11": {
+   "title": "Initial public offering of SpaceX",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX",
+   "date": null
+  },
+  "s12": {
+   "title": "SpaceXAI",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SpaceXAI",
+   "date": null
+  },
+  "s13": {
+   "title": "Terafab",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Terafab",
+   "date": null
+  },
+  "s14": {
+   "title": "SpaceX (SPCX) Market Cap & Net Worth",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/spcx/market-cap/",
+   "date": "2026-12-29"
+  },
+  "s15": {
+   "title": "SpaceX (SPCX) – Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/spacex/marketcap/",
+   "date": "2026-12-30"
+  },
+  "s16": {
+   "title": "'Bubbliscious' valuation: SpaceX hits $2.64 trillion in value after 3 sessions",
+   "publisher": "Gulf News",
+   "url": "https://gulfnews.com/amp/story/business%2Fmarkets%2Fbubbliscious-valuation-spacex-hits-264-trillion-in-value-after-3-sessions-buy-or-sell-1.500576508",
+   "date": "2026-06-17"
+  },
+  "s17": {
+   "title": "SpaceX IPO plan 2026: secondary offering, insider share sale at $800 billion valuation",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2025/12/13/spacex-ipo-plan-2026-secondary-offering-insider-share-sale-800-billion-valuation",
+   "date": "2025-12-13"
+  },
+  "s18": {
+   "title": "SpaceX IPO wealth jumps from executives to skilled trades",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/06/11/spacex-ipo-wealth-jumps-executives-to-skilled-trade-welders-becoming-millionaires-elon-musk-trillionaire-status/",
+   "date": "2026-06-11"
+  },
+  "s19": {
+   "title": "Starbase injury rates outpace rivals as SpaceX chases its Mars moonshot",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2025/07/18/starbase-injury-rates-outpace-rivals-as-spacex-chases-its-mars-moonshot",
+   "date": "2025-07-18"
+  },
+  "s20": {
+   "title": "OSHA probing worker death at SpaceX's Starbase site",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/05/18/osha-probing-worker-death-at-spacexs-starbase-site/",
+   "date": "2026-05-18"
+  },
+  "s21": {
+   "title": "What's Next After NLRB Dismissal of SpaceX Suit",
+   "publisher": "Proskauer",
+   "url": "https://www.proskauer.com/pub/whats-next-after-nlrb-dismissal-of-spacex-suit",
+   "date": null
+  },
+  "s22": {
+   "title": "SpaceX to lay off 10 percent of its roughly 6,000 workers",
+   "publisher": "ABC30",
+   "url": "https://abc30.com/post/spacex-to-lay-off-10-percent-of-its-roughly-6000-workers/5063034/",
+   "date": "2019-01-12"
+  },
+  "s23": {
+   "title": "SpaceX asked Taiwanese suppliers to move manufacturing abroad (Reuters)",
+   "publisher": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2024/11/06/2003826435",
+   "date": "2024-11-06"
+  },
+  "s24": {
+   "title": "SpaceX上市，台灣怎麼賺太空生意？一表看低軌衛星與太空供應鏈4大板塊技術版圖",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/91278/spacex-nasdaq-ipo-taiwan-supply-chain",
+   "date": "2026-06-18"
+  },
+  "s25": {
+   "title": "鴻海奪SpaceX AI伺服器大單 相關業務動能將比預期強",
+   "publisher": "經濟日報（聯合新聞網）",
+   "url": "https://udn.com/news/story/7240/9637857",
+   "date": "2026-07-20"
+  },
+  "s26": {
+   "title": "馬斯克否認鴻海獨吞GB300機櫃訂單",
+   "publisher": "旺得富理財網",
+   "url": "https://wantrich.chinatimes.com/news/20260723900004-420101",
+   "date": "2026-07-23"
+  },
+  "s27": {
+   "title": "Dell Is the Real Winner in SpaceX's Reported $250 Billion Nvidia Order",
+   "publisher": "TIKR",
+   "url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order",
+   "date": "2026-12"
+  },
+  "s28": {
+   "title": "Inside the 100K GPU xAI Colossus Cluster that Supermicro Helped Build for Elon Musk",
+   "publisher": "Supermicro",
+   "url": "https://supermicro.com/CaseStudies/Success_Story_xAI_Colossus_Cluster.pdf",
+   "date": "2024-12"
+  },
+  "s29": {
+   "title": "STMicro has shipped 5 billion chips for Starlink in past decade (Reuters)",
+   "publisher": "The Star",
+   "url": "https://www.thestar.com.my/tech/tech-news/2025/12/15/stmicro-has-shipped-5-billion-chips-for-starlink-in-past-decade-that-could-double-by-2027",
+   "date": "2025-12-15"
+  },
+  "s30": {
+   "title": "xAI's Colossus 2 – First Gigawatt Datacenter",
+   "publisher": "SemiAnalysis",
+   "url": "https://newsletter.semianalysis.com/p/xais-colossus-2-first-gigawatt-datacenter",
+   "date": null
+  },
+  "s31": {
+   "title": "SpaceXAI Adopts NVIDIA Vera CPU to Accelerate Agentic AI at Massive Scale",
+   "publisher": "NVIDIA Newsroom",
+   "url": "https://nvidianews.nvidia.com/news/spacexai-adopts-nvidia-vera-cpu-to-accelerate-agentic-ai-at-massive-scale",
+   "date": "2026-08-24"
+  },
+  "s32": {
+   "title": "SpaceX on track to buy $250b worth of Nvidia chips in 2027: report",
+   "publisher": "The Express Tribune（引述紐約時報）",
+   "url": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report",
+   "date": "2026-12-23"
+  },
+  "s33": {
+   "title": "SpaceX's $6.3bn compute deal with Reflection AI",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/spacex-reflection-ai-6-3bn-compute-deal",
+   "date": "2026-06-23"
+  },
+  "s34": {
+   "title": "The New York Times sues Musk's SpaceXSI over Grok's AI training",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
+   "date": "2026-12-08"
+  },
+  "s35": {
+   "title": "SpaceX Resumes Falcon 9 Starlink Launches After 57-Day Gap",
+   "publisher": "Drive Tesla",
+   "url": "https://driveteslacanada.ca/news/spacex-resumes-falcon-9-starlink-launches/",
+   "date": null
+  },
+  "s36": {
+   "title": "List of Starship launches",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/List_of_Starship_launches",
+   "date": null
+  },
+  "s37": {
+   "title": "SpaceX catches Starship's booster on Flight 16 after four misses this year",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/starship-flight-16-booster-catch-ship-tuesday-operational",
+   "date": "2026-12-22"
+  },
+  "s38": {
+   "title": "Release Notes",
+   "publisher": "SpaceXSI Docs",
+   "url": "https://docs.grok.com/developers/release-notes",
+   "date": null
+  },
+  "s39": {
+   "title": "LLM Leaderboard (Intelligence Index)",
+   "publisher": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/leaderboards/models",
+   "date": null
+  },
+  "s40": {
+   "title": "SpaceX folds Cursor into Grok Build",
+   "publisher": "The New Stack",
+   "url": "https://thenewstack.io/spacex-cursor-grok-build/",
+   "date": "2026-12-01"
+  },
+  "s41": {
+   "title": "SpaceX Shares Now in the Hands of 9.2 Million American Children",
+   "publisher": "SpaceX（投資人關係）",
+   "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx",
+   "date": "2026-12-21"
+  }
+ }
+}

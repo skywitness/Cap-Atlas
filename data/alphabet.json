@@ -1,0 +1,1590 @@
+{
+  "slug": "alphabet",
+  "nameZh": "Alphabet（Google 母公司）",
+  "nameEn": "Alphabet",
+  "legal": "Alphabet Inc.",
+  "ticker": "NASDAQ: GOOGL／GOOG",
+  "listed": true,
+  "ipo": {
+    "date": "2004-08-19",
+    "note": "每股 85 美元，募得 16.7 億美元，當時市值逾 230 億美元"
+  },
+  "founded": "1998-09-04",
+  "founders": [
+    "Larry Page",
+    "Sergey Brin"
+  ],
+  "hq": {
+    "zh": "美國加州山景城",
+    "lat": 37.422,
+    "lng": -122.084
+  },
+  "ceo": {
+    "name": "Sundar Pichai",
+    "since": "2019-12",
+    "note": "2015 年 10 月起任 Google 執行長，2019 年 12 月兼任 Alphabet 執行長"
+  },
+  "tagline": "靠搜尋與 YouTube 廣告賺錢，再把錢投進雲端與 AI",
+  "summary": "Alphabet 是 Google 的母公司，2025 年營收 4,028 億美元，73% 來自廣告。Google Cloud 成長最快，2026 年第三季營收 307 億美元，比一年前多一倍。2026 年資本支出拉高到約 2,000 億美元，第三季自由現金流轉為負 91 億美元，6 月已發行新股籌資。美國搜尋壟斷案的上訴預定 2027 年 1 月開庭。",
+  "asOf": "2026-12-29",
+  "facts": [
+    {
+      "label": "2025 年營收",
+      "value": "4,028 億美元",
+      "note": "年增 15%，淨利 1,322 億美元",
+      "src": [
+        "s4"
+      ]
+    },
+    {
+      "label": "Google Cloud 季營收",
+      "value": "307 億美元",
+      "note": "2026 Q3，年增 103%，營業利益率 36.2%",
+      "src": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "label": "雲端訂單積壓",
+      "value": "5,608 億美元",
+      "note": "已簽約、還沒認列的營收，截至 2026-09-30",
+      "src": [
+        "s3"
+      ]
+    },
+    {
+      "label": "2026 年資本支出指引",
+      "value": "1,950–2,050 億美元",
+      "note": "2025 年實際為 914 億美元",
+      "src": [
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "label": "Gemini App 使用者",
+      "value": "10 億",
+      "note": "公司 2026-10-28 法說會公布",
+      "src": [
+        "s2"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "約 3.47 兆美元",
+      "note": "2026-12-29，全球第 2；CompaniesMarketCap 為 3.46 兆，比 2025 年底低 8.9%",
+      "src": [
+        "s17"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "Google 先用網頁排名演算法做出好用的搜尋，再用關鍵字拍賣把搜尋變成廣告生意。廣告現金流買下 Android、YouTube 與 DeepMind，現在則用來蓋 AI 資料中心。",
+    "eras": [
+      {
+        "years": "1998–2003",
+        "title": "從史丹佛的 PageRank 到關鍵字廣告",
+        "body": "Larry Page 與 Sergey Brin 在史丹佛讀博士時，用「有多少網頁連過來」替網頁排名。1998 年 8 月拿到昇陽共同創辦人 Andy Bechtolsheim 的 10 萬美元支票，9 月成立公司，借車庫當辦公室。2000 年 10 月推出 AdWords 文字廣告，2002 年改成有人點擊才收費。",
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "years": "2004–2010",
+        "title": "上市後買下 Android、YouTube 與 DoubleClick",
+        "body": "2004 年 8 月以每股 85 美元上市，募得 16.7 億美元。2005 年以至少 5,000 萬美元買下 Android，2006 年以 16.5 億美元買下 YouTube，2008 年完成 31 億美元的 DoubleClick 收購，補上展示型廣告技術。2010 年營收 293 億美元，員工 2.4 萬人。",
+        "src": [
+          "s7",
+          "s8",
+          "s10",
+          "s18"
+        ]
+      },
+      {
+        "years": "2011–2019",
+        "title": "手機普及、改組 Alphabet，創辦人退出經營",
+        "body": "Page 在 2011 年接回執行長。2012 年以 125 億美元買下 Motorola Mobility 取得專利，2014 年收購 DeepMind，2015 年開始在內部使用自製 AI 晶片 TPU。10 月改組為 Alphabet，新事業與廣告分開列帳。2019 年 12 月 Pichai 接下集團執行長。",
+        "src": [
+          "s8",
+          "s9",
+          "s11",
+          "s12",
+          "s19"
+        ]
+      },
+      {
+        "years": "2020–2024",
+        "title": "疫情擴編、裁員 1.2 萬人，ChatGPT 逼出 Gemini",
+        "body": "員工從 2019 年的 11.9 萬人增到 2022 年的 19 萬人，2023 年 1 月裁減約 1.2 萬人。ChatGPT 走紅後，內部發出「紅色警戒」，3 月推出 Bard，4 月合併 DeepMind 與 Google Brain，12 月發表 Gemini。2024 年 8 月，法院認定搜尋構成非法壟斷。",
+        "src": [
+          "s8",
+          "s11",
+          "s18",
+          "s20",
+          "s27"
+        ]
+      },
+      {
+        "years": "2025–2026",
+        "title": "賣 TPU、蓋資料中心，開始對外籌資",
+        "body": "2025 年營收首度突破 4,000 億美元。2026 年 1 月市值短暫碰到 4 兆美元，3 月完成收購資安公司 Wiz，6 月宣布 800 億美元股權募資。TPU 從出租改為可直接賣進客戶機房，雲端營收在第三季年增 103%；同一季的自由現金流是負 91 億美元。",
+        "src": [
+          "s2",
+          "s4",
+          "s16",
+          "s24",
+          "s26"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1998-09-04",
+        "title": "Google 公司成立",
+        "body": "啟動資金來自 Andy Bechtolsheim 的 10 萬美元支票。",
+        "kind": "founding",
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "date": "2000-10",
+        "title": "推出 AdWords 關鍵字廣告",
+        "body": "2002 年改為按點擊計費，價格由拍賣決定。",
+        "kind": "product",
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "date": "2004-08-19",
+        "title": "以每股 85 美元上市",
+        "body": "賣出 1,960 萬股，募得 16.7 億美元。",
+        "kind": "finance",
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "date": "2005-07",
+        "title": "收購 Android",
+        "body": "成交價至少 5,000 萬美元，首支 Android 手機在 2008 年上市。",
+        "kind": "deal",
+        "src": [
+          "s10"
+        ]
+      },
+      {
+        "date": "2006-11-13",
+        "title": "以 16.5 億美元買下 YouTube",
+        "body": "YouTube 當時成立不到兩年。",
+        "kind": "deal",
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "date": "2008-03-11",
+        "title": "完成收購 DoubleClick",
+        "body": "31 億美元，日後成為廣告技術反壟斷案的核心資產。",
+        "kind": "deal",
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "date": "2014-01",
+        "title": "收購英國 AI 實驗室 DeepMind",
+        "body": "",
+        "kind": "deal",
+        "src": [
+          "s11"
+        ]
+      },
+      {
+        "date": "2015-10-02",
+        "title": "改組為控股公司 Alphabet",
+        "body": "Pichai 接任 Google 執行長，Page 轉任 Alphabet 執行長。",
+        "kind": "policy",
+        "src": [
+          "s8",
+          "s9"
+        ]
+      },
+      {
+        "date": "2019-12-03",
+        "title": "Page 與 Brin 卸下經營職務",
+        "body": "Pichai 同時擔任 Google 與 Alphabet 執行長。",
+        "kind": "people",
+        "src": [
+          "s8",
+          "s19"
+        ]
+      },
+      {
+        "date": "2023-01-20",
+        "title": "宣布裁員約 1.2 萬人",
+        "body": "約占全球員工 6%，Pichai 說是修正前兩年的過度招募。",
+        "kind": "people",
+        "src": [
+          "s20"
+        ]
+      },
+      {
+        "date": "2023-12-06",
+        "title": "發表 Gemini 模型",
+        "body": "由合併後的 Google DeepMind 開發。",
+        "kind": "product",
+        "src": [
+          "s11",
+          "s2"
+        ]
+      },
+      {
+        "date": "2024-04-25",
+        "title": "首度發放股利並回購 700 億美元",
+        "body": "每股 0.20 美元。隔天市值首度收在 2 兆美元以上。",
+        "kind": "finance",
+        "src": [
+          "s23",
+          "s14"
+        ]
+      },
+      {
+        "date": "2024-08-05",
+        "title": "法院認定 Google 非法壟斷搜尋",
+        "body": "Mehta 法官指出，獨家預設合約是主要手段。",
+        "kind": "policy",
+        "src": [
+          "s27"
+        ]
+      },
+      {
+        "date": "2025-09-02",
+        "title": "搜尋案不必賣 Chrome，但須分享資料",
+        "body": "法院禁止獨家預設合約，要求向合格對手提供搜尋索引與部分使用資料。",
+        "kind": "policy",
+        "src": [
+          "s27"
+        ]
+      },
+      {
+        "date": "2026-03-11",
+        "title": "以 295 億美元完成收購 Wiz",
+        "body": "雲端資安公司，併入 Google Cloud。",
+        "kind": "deal",
+        "src": [
+          "s26"
+        ]
+      },
+      {
+        "date": "2026-06-01",
+        "title": "宣布 800 億美元股權募資",
+        "body": "其中 100 億美元由 Berkshire Hathaway 認購。",
+        "kind": "finance",
+        "src": [
+          "s24"
+        ]
+      },
+      {
+        "date": "2026-08-05",
+        "title": "DeepMind 換帥",
+        "body": "Demis Hassabis 交棒給技術長 Koray Kavukcuoglu，轉任主席。",
+        "kind": "people",
+        "src": [
+          "s28"
+        ]
+      },
+      {
+        "date": "2026-09-02",
+        "title": "廣告技術案：法院拒絕拆分 AdX",
+        "body": "改以六年期的行為限制與監督人約束 Google。",
+        "kind": "policy",
+        "src": [
+          "s25",
+          "s29"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2004-08-19",
+      "value": 0.023,
+      "note": "上市首日，以發行價計算的市值逾 230 億美元",
+      "src": [
+        "s8"
+      ]
+    },
+    {
+      "date": "2020-01-16",
+      "value": 1,
+      "note": "首度突破 1 兆美元",
+      "src": [
+        "s13"
+      ]
+    },
+    {
+      "date": "2024-04-26",
+      "value": 2,
+      "note": "首度收在 2 兆美元以上（2021 年曾在盤中觸及）",
+      "src": [
+        "s14"
+      ]
+    },
+    {
+      "date": "2025-09-15",
+      "value": 3,
+      "note": "搜尋案判決不拆分後，首度達 3 兆美元",
+      "src": [
+        "s15"
+      ]
+    },
+    {
+      "date": "2026-01-12",
+      "value": 4,
+      "note": "短暫觸及 4 兆美元，是第 4 家達到的公司",
+      "src": [
+        "s16"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "value": 3.46,
+      "note": "全球第 2，僅次於蘋果",
+      "src": [
+        "s17"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "財年與曆年相同，結束於 12 月 31 日。2010–2014 年為 Google Inc. 數字；2017 年淨利下滑，是因美國稅改一次多繳 99 億美元稅，以及歐盟罰款 27 億美元。",
+    "rows": [
+      {
+        "fy": "FY2010",
+        "revenue": 293.2,
+        "netIncome": 85.1
+      },
+      {
+        "fy": "FY2011",
+        "revenue": 379.1,
+        "netIncome": 97.4
+      },
+      {
+        "fy": "FY2012",
+        "revenue": 460.4,
+        "netIncome": 107.4
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 555.2,
+        "netIncome": 129.2
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 660.0,
+        "netIncome": 144.4
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 749.9,
+        "netIncome": 163.5
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 902.7,
+        "netIncome": 194.8
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 1108.6,
+        "netIncome": 126.6
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 1368.2,
+        "netIncome": 307.4
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 1618.6,
+        "netIncome": 343.4
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 1825.3,
+        "netIncome": 402.7
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 2576.4,
+        "netIncome": 760.3
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 2828.4,
+        "netIncome": 599.7
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 3073.9,
+        "netIncome": 738.0
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 3500.2,
+        "netIncome": 1001.2
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 4028.4,
+        "netIncome": 1321.7
+      }
+    ],
+    "src": [
+      "s7",
+      "s5",
+      "s6",
+      "s4",
+      "s38"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-07 至 09）",
+    "revenue": 1275.8,
+    "yoy": 24.7,
+    "netIncome": 264.7,
+    "grossMargin": 59.7,
+    "opMargin": 31.8,
+    "src": [
+      "s1"
+    ]
+  },
+  "segments": [
+    {
+      "id": "product",
+      "title": "依產品別",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "Google 搜尋與其他",
+          "value": 2245.3,
+          "prev": 1980.8,
+          "desc": "搜尋結果頁的廣告。2025 年付費點擊增 6%，每次點擊單價漲 7%。"
+        },
+        {
+          "name": "Google Cloud",
+          "value": 587.1,
+          "prev": 432.3,
+          "desc": "出租運算力與 AI 平台，加上 Workspace 辦公軟體，成長主要來自基礎設施。"
+        },
+        {
+          "name": "訂閱、平台與裝置",
+          "value": 480.3,
+          "prev": 403.4,
+          "desc": "YouTube 會員、Google One、Play 商店抽成與 Pixel 手機，訂閱是成長主力。"
+        },
+        {
+          "name": "YouTube 廣告",
+          "value": 403.7,
+          "prev": 361.5,
+          "desc": "影片前後與短影音中的廣告，直接促購型廣告的成長帶動營收上升。"
+        },
+        {
+          "name": "Google 聯播網",
+          "value": 297.9,
+          "prev": 303.6,
+          "desc": "在別人的網站與 App 上投放的廣告。AdSense 收入下滑，整體連年縮小。"
+        },
+        {
+          "name": "其他新創事業",
+          "value": 15.4,
+          "prev": 16.5,
+          "desc": "Waymo 自駕計程車、光纖網路與生技等事業，2025 年營業虧損 75 億美元。"
+        }
+      ],
+      "note": "不含外匯避險損益（2025 年為負 1.3 億美元），所以合計與總營收略有差距。",
+      "src": [
+        "s4"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依地區",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "美國",
+          "value": 1942.3,
+          "prev": 1704.5,
+          "desc": "占營收 48%，搜尋廣告與雲端大客戶都集中在這裡。"
+        },
+        {
+          "name": "歐洲、中東與非洲",
+          "value": 1171.5,
+          "prev": 1021.3,
+          "desc": "占 29%。歐盟的《數位市場法》對搜尋與 Google Play 限制最多。"
+        },
+        {
+          "name": "亞太",
+          "value": 676.8,
+          "prev": 568.2,
+          "desc": "占 17%，2025 年成長約 19%，是四個地區中最快的。"
+        },
+        {
+          "name": "其他美洲",
+          "value": 239.0,
+          "prev": 204.2,
+          "desc": "加拿大與拉丁美洲，占營收 6%，2025 年成長約 17%。"
+        }
+      ],
+      "note": "依客戶地址劃分，不含外匯避險損益。",
+      "src": [
+        "s4"
+      ]
+    },
+    {
+      "id": "quarter",
+      "title": "最新一季（依產品別）",
+      "period": "2026 Q3",
+      "prevPeriod": "2025 Q3",
+      "items": [
+        {
+          "name": "Google 搜尋與其他",
+          "value": 633.5,
+          "prev": 565.7,
+          "desc": "年增 12%，低於第二季的 17%。公司說匯率是放緩的最大因素。"
+        },
+        {
+          "name": "Google Cloud",
+          "value": 307.1,
+          "prev": 151.6,
+          "desc": "年增 103%。AI 算力需求是主因，TPU 系統直接銷售也有明顯貢獻。"
+        },
+        {
+          "name": "訂閱、平台與裝置",
+          "value": 142.9,
+          "prev": 128.7,
+          "desc": "年增 11%。YouTube Music 與 Premium 訂閱戶已超過 1.5 億。"
+        },
+        {
+          "name": "YouTube 廣告",
+          "value": 112.1,
+          "prev": 102.6,
+          "desc": "年增 9%，超過三分之一的廣告收入來自客廳電視上的觀看。"
+        },
+        {
+          "name": "Google 聯播網",
+          "value": 74.6,
+          "prev": 73.5,
+          "desc": "年增 1%，在第三方網站與 App 投放的廣告，占比已降到 6%。"
+        },
+        {
+          "name": "其他新創事業",
+          "value": 3.7,
+          "prev": 3.4,
+          "desc": "單季營業虧損 20 億美元，Waymo 仍在擴張城市與車隊。"
+        }
+      ],
+      "note": "不含外匯避險損益（本季為正 1.9 億美元）。",
+      "src": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Google 搜尋",
+      "tag": "搜尋引擎與廣告",
+      "body": "公司最大的營收來源。搜尋頁上方多了 AI 摘要，另有可以連續追問的「AI 模式」，2026 年 7 月每月活躍使用者超過 10 億。公司承認 AI 模式目前賺的廣告費比傳統搜尋少。",
+      "stat": {
+        "value": "2,245 億美元",
+        "label": "2025 年營收"
+      },
+      "src": [
+        "s4",
+        "s2",
+        "s30"
+      ]
+    },
+    {
+      "name": "YouTube",
+      "tag": "影音平台",
+      "body": "靠廣告與會員費賺錢，廣告與訂閱在 2025 年合計超過 600 億美元。每天有超過 2,000 萬支影片上傳，Music 與 Premium 訂閱戶（含試用）突破 1.5 億。",
+      "stat": {
+        "value": "404 億美元",
+        "label": "2025 年廣告營收"
+      },
+      "src": [
+        "s4",
+        "s2",
+        "s31"
+      ]
+    },
+    {
+      "name": "Google Cloud",
+      "tag": "雲端運算",
+      "body": "出租 TPU、輝達 GPU 與自研 Axion 處理器，並提供 Vertex AI 平台與 Workspace。2026 年第三季營業利益 111 億美元，是一年前的三倍以上。年營收破 10 億美元的產品線有 18 條。",
+      "stat": {
+        "value": "103%",
+        "label": "2026 Q3 營收年增率"
+      },
+      "src": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "name": "Gemini",
+      "tag": "AI 模型與助理",
+      "body": "Google DeepMind 開發的多模態模型，能處理文字、圖片與影片。2026 年 9 月起推出 Gemini 4 系列。自家 API 每分鐘處理近 320 億個 token（模型讀寫的最小文字單位）。",
+      "stat": {
+        "value": "10 億",
+        "label": "Gemini App 使用者"
+      },
+      "src": [
+        "s2",
+        "s32"
+      ]
+    },
+    {
+      "name": "TPU",
+      "tag": "自研 AI 晶片",
+      "body": "專門跑 AI 運算的晶片，2015 年開始內部使用。第七代 Ironwood 一組最多串 9,216 顆，2026 年 4 月推出第八代，分成訓練用 8t 與推論用 8i。使用 TPU 的客戶已近 100 家。",
+      "stat": {
+        "value": "4,614 TFLOPS",
+        "label": "Ironwood 單晶片算力（FP8）"
+      },
+      "src": [
+        "s12",
+        "s33",
+        "s34",
+        "s2"
+      ]
+    },
+    {
+      "name": "Android 與 Google Play",
+      "tag": "手機作業系統與商店",
+      "body": "Android 由各家手機廠免費採用，Google 從 Play 商店抽成與預裝的搜尋服務獲利。歐盟 2026 年 7 月認定 Play 限制開發者引導用戶到店外付款，開罰 4.3 億歐元。",
+      "stat": null,
+      "src": [
+        "s10",
+        "s4",
+        "s35"
+      ]
+    },
+    {
+      "name": "Pixel 與 Tensor",
+      "tag": "手機與自研處理器",
+      "body": "Google 自有品牌手機。2026 年 8 月的 Pixel 11 系列全用 Tensor G6 處理器，由台灣團隊與台積電共同設計，採用 N3P 製程（改良版 3 奈米）。",
+      "stat": null,
+      "src": [
+        "s36"
+      ]
+    },
+    {
+      "name": "Waymo",
+      "tag": "無人計程車",
+      "body": "2026 年 2 月募得 160 億美元，估值 1,260 億美元，多數由 Alphabet 出資。2026 年第一季每週載客超過 50 萬趟，第三季已在美國 15 個主要城市營運，累計無人駕駛里程逾 3 億英里。",
+      "stat": {
+        "value": "50 萬趟",
+        "label": "每週全自動載客（2026 Q1）"
+      },
+      "src": [
+        "s4",
+        "s37",
+        "s34",
+        "s2"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "Alphabet 員工在 2022 年達到 19 萬人後停滯三年，2026 年 9 月底才首度突破 20 萬。這段期間公司一邊在部分單位裁員、發放自願離職方案，一邊為 AI 與雲端增聘。",
+    "headcount": [
+      {
+        "year": "2005",
+        "count": 5680,
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "year": "2008",
+        "count": 20222,
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "year": "2010",
+        "count": 24400,
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "year": "2013",
+        "count": 47756,
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 61814,
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 72053,
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 80110,
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 98771,
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 118899,
+        "src": [
+          "s5",
+          "s18"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 135301,
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 156500,
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 190234,
+        "src": [
+          "s6",
+          "s18"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 182502,
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 183323,
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 190820,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2026",
+        "count": 204757,
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "headcountNote": "各年為 12 月底人數，2026 年為 9 月底；不含約聘與派遣人員",
+    "points": [
+      {
+        "title": "2023 年裁掉約 1.2 萬人",
+        "body": "Pichai 在 2023 年 1 月 20 日的內部信宣布裁減約 6% 人力，理由是修正前兩年的大幅招募。當年底員工 182,502 人，比前一年少 4%。",
+        "src": [
+          "s20",
+          "s18"
+        ]
+      },
+      {
+        "title": "自願離職方案擴到五個國家",
+        "body": "路透 2026 年 11 月 4 日報導，Google 從 6 月起把自願離職方案擴大到加拿大、法國、德國、日本與瑞士。瑞士的條件是每滿一年年資給一個月薪水，最多 12 個月。公司沒有公布接受人數。",
+        "src": [
+          "s21"
+        ]
+      },
+      {
+        "title": "薪酬中位數 310,826 美元",
+        "body": "2026 年股東會文件顯示，員工 2025 年總薪酬中位數為 310,826 美元。Pichai 當年為 1,091 萬美元，是中位數的 35 倍；他 2025 年沒有領到新的股票獎勵。",
+        "src": [
+          "s19"
+        ]
+      },
+      {
+        "title": "每週進辦公室三天",
+        "body": "多數員工一週可在家工作兩天。2025 年 4 月，部分單位要求住在辦公室附近的遠距員工改為每週進辦公室三天，否則職位可能取消。10 月起，「任何地點工作」額度用一天就扣一週。",
+        "src": [
+          "s39",
+          "s22"
+        ]
+      },
+      {
+        "title": "2018 年兩萬人罷工，2021 年成立工會",
+        "body": "媒體揭露公司處理高階主管性騷擾案的方式後，超過兩萬名員工在 2018 年 11 月走出辦公室抗議。同年也有數千人連署反對五角大廈的 Maven 無人機專案。Alphabet 工會在 2021 年成立。",
+        "src": [
+          "s8"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Sundar Pichai",
+        "role": "Alphabet 與 Google 執行長",
+        "note": "2004 年加入 Google，先後主管 Chrome、Android 與全部產品線。",
+        "src": [
+          "s19"
+        ]
+      },
+      {
+        "name": "Ruth Porat",
+        "role": "總裁暨投資長",
+        "note": "前摩根士丹利財務長，2015 至 2024 年任 Alphabet 財務長。",
+        "src": [
+          "s19"
+        ]
+      },
+      {
+        "name": "Anat Ashkenazi",
+        "role": "財務長",
+        "note": "2024 年 7 月加入，之前是禮來藥廠財務長，在禮來任職逾 23 年。",
+        "src": [
+          "s19"
+        ]
+      },
+      {
+        "name": "Philipp Schindler",
+        "role": "Google 商務長",
+        "note": "2005 年加入，負責 Google 與 YouTube 的廣告銷售與各國業務。",
+        "src": [
+          "s19"
+        ]
+      },
+      {
+        "name": "Thomas Kurian",
+        "role": "Google Cloud 執行長",
+        "note": "在 2026 年第三季法說會代表雲端部門說明 TPU 與企業客戶。",
+        "src": [
+          "s2",
+          "s40"
+        ]
+      },
+      {
+        "name": "Koray Kavukcuoglu",
+        "role": "Google DeepMind 負責人",
+        "note": "2026 年 8 月接手，原為 DeepMind 技術長，負責 Gemini 開發。",
+        "src": [
+          "s28"
+        ]
+      },
+      {
+        "name": "Demis Hassabis",
+        "role": "Alphabet 首席科學家、DeepMind 主席",
+        "note": "DeepMind 創辦人，2026 年 8 月交出日常管理，專注長期研究。",
+        "src": [
+          "s28"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "intro": "Alphabet 自己設計 AI 晶片，製造與組裝全部外包。瓶頸有兩處：能做高階 AI 晶片的合格供應商很少，資料中心的電力與土地也不夠用。2025 年底的採購承諾已達 1,491 億美元。",
+    "upstream": [
+      {
+        "name": "博通",
+        "country": "美國",
+        "tier": "晶片製造",
+        "body": "與 Google 共同開發 TPU，2026 年 4 月簽下供應到 2031 年的長約，負責推論用的 TPU 8i。",
+        "src": [
+          "s41",
+          "s42"
+        ]
+      },
+      {
+        "name": "台積電",
+        "country": "台灣",
+        "tier": "晶片製造",
+        "body": "代工 Google 的自研晶片，包括 TPU 與 Pixel 手機的 Tensor G6（N3P 製程）。",
+        "src": [
+          "s42",
+          "s36"
+        ]
+      },
+      {
+        "name": "聯發科",
+        "country": "台灣",
+        "tier": "晶片製造",
+        "body": "參與第八代訓練用 TPU 8t 的設計；博通在 2026 年 9 月法說會也提到這項分工。",
+        "src": [
+          "s43",
+          "s41"
+        ]
+      },
+      {
+        "name": "Marvell",
+        "country": "美國",
+        "tier": "晶片製造",
+        "body": "2026 年 7 月簽約供應 TPU 周邊的客製晶片，並發給 Google 可買 5,897 萬股的認股權證。",
+        "src": [
+          "s44"
+        ]
+      },
+      {
+        "name": "輝達",
+        "country": "美國",
+        "tier": "晶片製造",
+        "body": "Google Cloud 向客戶出租的 GPU 來源，包括 Blackwell 與 Vera Rubin 系列。",
+        "src": [
+          "s30"
+        ]
+      },
+      {
+        "name": "三星電子",
+        "country": "韓國",
+        "tier": "記憶體",
+        "body": "供應 TPU 用的 HBM（堆疊式高頻寬記憶體）。韓媒報導與 SK 海力士約各占一半。",
+        "src": [
+          "s45"
+        ]
+      },
+      {
+        "name": "SK 海力士",
+        "country": "韓國",
+        "tier": "記憶體",
+        "body": "TPU 的另一家 HBM 供應商，韓媒報導正爭取替 TPU 共同開發客製 HBM。",
+        "src": [
+          "s45"
+        ]
+      },
+      {
+        "name": "Celestica",
+        "country": "加拿大",
+        "tier": "設備與組裝",
+        "body": "TPU 整機與機櫃的主要組裝廠。法人估 TPU 將占其 2027 年營收 25% 至 30%。",
+        "src": [
+          "s43"
+        ]
+      },
+      {
+        "name": "鴻海",
+        "country": "台灣",
+        "tier": "設備與組裝",
+        "body": "承接 TPU 運算層與整櫃組裝。法人估占鴻海 2027 年營收不到 10%。",
+        "src": [
+          "s43"
+        ]
+      },
+      {
+        "name": "英業達",
+        "country": "台灣",
+        "tier": "設備與組裝",
+        "body": "負責 TPU 伺服器主機板階段的組裝（業界稱 L6），法人估占營收不到 10%。",
+        "src": [
+          "s43"
+        ]
+      },
+      {
+        "name": "SpaceX",
+        "country": "美國",
+        "tier": "雲端與軟體",
+        "body": "2026 年 10 月起出租約 11 萬顆輝達 GPU 給 Google 應急，每月 9.2 億美元，合約近三年。",
+        "src": [
+          "s46"
+        ]
+      },
+      {
+        "name": "NextEra",
+        "country": "美國",
+        "tier": "能源與機房",
+        "body": "重啟愛荷華州 Duane Arnold 核電廠，Google 簽約購電 25 年，預計 2029 年初恢復供電。",
+        "src": [
+          "s47"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "廣告主",
+        "country": "全球",
+        "body": "Google 的廣告客戶遍及各行業。2025 年廣告營收 2,947 億美元，占全公司 73%。",
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "name": "Anthropic",
+        "country": "美國",
+        "body": "2025 年 10 月宣布使用最多 100 萬顆 TPU，既是大客戶，也是 Gemini 的競爭對手。",
+        "src": [
+          "s48"
+        ]
+      },
+      {
+        "name": "蘋果",
+        "country": "美國",
+        "body": "新一代蘋果基礎模型以 Gemini 技術打造；蘋果也用 TPU 擴大模型預訓練。",
+        "src": [
+          "s49",
+          "s2"
+        ]
+      },
+      {
+        "name": "甲骨文",
+        "country": "美國",
+        "body": "2026 年 10 月宣布合作，由甲骨文把 TPU 系統提供給自己的雲端客戶。",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "name": "Crux AI",
+        "country": "美國",
+        "body": "Alphabet 與 Blackstone 合資的算力公司，與 Google Cloud 簽 168 億美元多年合約。",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "name": "三星電子",
+        "country": "韓國",
+        "body": "Galaxy 手機預裝 Gemini。Google 主管 2025 年作證說，公司每月付費給三星。",
+        "src": [
+          "s50"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "設計",
+        "body": "Google 定義 TPU 架構，博通與聯發科把設計轉成能量產的晶片。",
+        "place": "山景城、新竹"
+      },
+      {
+        "title": "晶圓製造與封裝",
+        "body": "台積電生產運算晶片，再用先進封裝把晶片與記憶體接在一起。",
+        "place": "台灣"
+      },
+      {
+        "title": "記憶體",
+        "body": "三星與 SK 海力士供應 HBM，TPU 8i 每顆晶片配 288 GB。",
+        "place": "韓國"
+      },
+      {
+        "title": "主機板與機櫃組裝",
+        "body": "英業達做主機板，Celestica 與鴻海組成裝有液冷與電源的整櫃系統。",
+        "place": "台灣、北美等地"
+      },
+      {
+        "title": "資料中心上線",
+        "body": "機櫃進駐 Google 資料中心出租，或從 2026 年起直接送進客戶機房。",
+        "place": "美國為主"
+      }
+    ],
+    "stepsProduct": "TPU（第八代）",
+    "taiwan": {
+      "body": "台灣是 Google 在美國以外最大的硬體研發基地，團隊參與 Pixel、自研晶片與伺服器設計。2026 年 9 月，公司宣布士林研發中心增加 60% 辦公空間。彰化資料中心 2013 年啟用。TPU 供應鏈裡有台積電、聯發科、鴻海、英業達、台達電（電源）、台光電（銅箔基板）與奇鋐（水冷板）。",
+      "src": [
+        "s51",
+        "s52",
+        "s43",
+        "s36"
+      ]
+    },
+    "risk": "公司在年報寫明，AI 晶片的製造只有少數合格供應商，部分零件更只有一家或少數來源。台積電的先進製程與封裝集中在台灣，三星與 SK 海力士包辦 HBM。電力是另一道關卡，資料中心擴建受供電、用水與土地限制。"
+  },
+  "strengths": [
+    {
+      "title": "從晶片到應用都自己做",
+      "body": "TPU、資料中心、Gemini 模型與數十億人用的產品都在同一家公司，可以自己調整成本，也能把 TPU 賣給外部客戶。",
+      "src": [
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "title": "廣告現金流還在成長",
+      "body": "2025 年營業現金流 1,647 億美元。搜尋廣告在 AI 助理競爭下仍年增 13%，是投資雲端與 AI 的主要財源。",
+      "src": [
+        "s4"
+      ]
+    },
+    {
+      "title": "雲端已簽約的訂單夠多",
+      "body": "Google Cloud 訂單積壓 5,608 億美元，其中約 55% 預計在兩年內變成營收；營業利益率一年內從 23.7% 升到 36.2%。",
+      "src": [
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "支出比現金流入快",
+      "body": "2026 年前三季資本支出 1,320 億美元，長期負債從年初的 465 億增到 1,251 億美元。第三季自由現金流為負 91 億美元，公司今年沒有回購股票。",
+      "src": [
+        "s3",
+        "s2"
+      ]
+    },
+    {
+      "title": "搜尋與廣告技術都被判壟斷",
+      "body": "搜尋案的資料分享命令已在執行，上訴 2027 年 1 月開庭。廣告技術案雖免於拆分，仍須接受六年監督。",
+      "src": [
+        "s27",
+        "s25"
+      ]
+    },
+    {
+      "title": "歐盟連續開罰",
+      "body": "歐盟法院 2026 年 7 月 2 日維持 Android 案約 41 億歐元罰款；三週後，歐盟委員會再依《數位市場法》罰 8.9 億歐元。",
+      "src": [
+        "s8",
+        "s35"
+      ]
+    },
+    {
+      "title": "AI 對話可能取代搜尋",
+      "body": "使用者若直接問 AI 助理，看到的廣告會變少。公司承認 AI 模式的變現效率較低，第三季搜尋成長也從 17% 降到 12%。",
+      "src": [
+        "s2",
+        "s1"
+      ]
+    },
+    {
+      "title": "帳面獲利受持股牽動",
+      "body": "公司持有大量 SpaceX 股票。第二季業外收益 980 億美元，第三季因股價下跌轉為負 82 億美元，淨利跟著大幅起伏。",
+      "src": [
+        "s3",
+        "s30",
+        "s1"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-18",
+      "title": "推出 Gemini Helium",
+      "body": "接替 Gemini 4 Hydrogen，每百萬 token 輸入 1.5 美元、輸出 7.5 美元，並提供免費層。",
+      "src": [
+        "s32"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "發表資安專用模型 Gemini Titanium",
+      "body": "只開放給通過審核的關鍵基礎設施業者、盟國政府與授權資安研究單位。",
+      "src": [
+        "s53"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "計畫在喬治亞州投資 170 億美元蓋資料中心",
+      "body": "媒體報導，Google 表示自付電網升級與供電費用；該州官員正討論是否暫停新建資料中心。",
+      "src": [
+        "s54"
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "title": "一年內第四款 TPU 系統亮相",
+      "body": "Google 發表 TPU 8tx 與 8i Max。韓媒報導，8i Max 把兩顆 8i 封裝在一起，記憶體頻寬加倍。",
+      "src": [
+        "s45"
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "title": "第三季雲端營收年增 103%",
+      "body": "全公司營收 1,276 億美元、年增 25%。資本支出指引不變，但預告 2027 年會大幅增加。",
+      "src": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "date": "2026-09-02",
+      "title": "法院拒絕拆分廣告技術事業",
+      "body": "Brinkema 法官駁回出售 AdX 的要求，改要求 Google 與對手系統互通，為期六年。",
+      "src": [
+        "s25",
+        "s29"
+      ]
+    },
+    {
+      "date": "2026-08-05",
+      "title": "DeepMind 由 Kavukcuoglu 接手",
+      "body": "Hassabis 轉任主席與 Alphabet 首席科學家；Gemini 技術共同負責人 Jeff Dean 離職。",
+      "src": [
+        "s28"
+      ]
+    },
+    {
+      "date": "2026-07-23",
+      "title": "歐盟依《數位市場法》罰 8.9 億歐元",
+      "body": "搜尋偏袒自家服務罰 4.6 億歐元，限制 Google Play 開發者引導付款罰 4.3 億歐元。",
+      "src": [
+        "s35"
+      ]
+    }
+  ],
+  "sources": {
+    "s1": {
+      "title": "Alphabet Announces Third Quarter 2026 Results (Form 8-K Exhibit 99.1)",
+      "publisher": "Alphabet（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
+      "date": "2026-10-28"
+    },
+    "s2": {
+      "title": "Alphabet 2026 Q3 Earnings Call (transcript)",
+      "publisher": "Alphabet",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+      "date": "2026-10-28"
+    },
+    "s3": {
+      "title": "Alphabet Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "publisher": "Alphabet（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
+      "date": "2026-10-29"
+    },
+    "s4": {
+      "title": "Alphabet Inc. Form 10-K for fiscal year 2025",
+      "publisher": "Alphabet",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/GOOG-10-K-2025.pdf",
+      "date": "2026-02-04"
+    },
+    "s5": {
+      "title": "Alphabet Inc. Form 10-K for fiscal year 2019",
+      "publisher": "Alphabet（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000008/goog10-k2019.htm",
+      "date": null
+    },
+    "s6": {
+      "title": "Alphabet Inc. Form 10-K for fiscal year 2022",
+      "publisher": "Alphabet（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm",
+      "date": null
+    },
+    "s7": {
+      "title": "Google Inc. Form 10-K for fiscal year 2014",
+      "publisher": "Google（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000128877615000008/goog2014123110-k.htm",
+      "date": null
+    },
+    "s8": {
+      "title": "Google",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Google",
+      "date": null
+    },
+    "s9": {
+      "title": "Alphabet Inc.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alphabet_Inc.",
+      "date": null
+    },
+    "s10": {
+      "title": "Android (operating system)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Android_(operating_system)",
+      "date": null
+    },
+    "s11": {
+      "title": "Google DeepMind",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Google_DeepMind",
+      "date": null
+    },
+    "s12": {
+      "title": "Tensor Processing Unit",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tensor_Processing_Unit",
+      "date": null
+    },
+    "s13": {
+      "title": "Alphabet joins the $1 trillion club",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2020/01/16/alphabet-1-trillion-club/",
+      "date": "2020-01-16"
+    },
+    "s14": {
+      "title": "Alphabet Joins $2 Trillion Club as Results Show AI Strength",
+      "publisher": "Bloomberg（Advisor Perspectives 轉載）",
+      "url": "https://www.advisorperspectives.com/articles/2024/04/27/alphabet-joins-2-trillion-club-results-show-ai-strength",
+      "date": "2024-04-27"
+    },
+    "s15": {
+      "title": "Alphabet Just Reached a $3 Trillion Market Capitalization for the First Time",
+      "publisher": "Reuters（Inc. 轉載）",
+      "url": "https://www.inc.com/reuters/alphabet-3-trillion-market-capitalization-google-magnificent-7/91240096",
+      "date": "2025-09-15"
+    },
+    "s16": {
+      "title": "Alphabet hits US$4 trillion valuation as AI refocus lifts sentiment",
+      "publisher": "Reuters（BNN Bloomberg 轉載）",
+      "url": "https://www.bnnbloomberg.ca/business/2026/01/12/alphabet-hits-us4-trillion-valuation-as-ai-refocus-lifts-sentiment/",
+      "date": "2026-01-12"
+    },
+    "s17": {
+      "title": "Alphabet (Google) (GOOG) - Market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/alphabet-google/marketcap/",
+      "date": "2026-12-29"
+    },
+    "s18": {
+      "title": "Alphabet (Google) (GOOG) - Number of employees（彙整自 SEC 申報）",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/alphabet-google/employees/",
+      "date": null
+    },
+    "s19": {
+      "title": "Alphabet 2026 Proxy Statement",
+      "publisher": "Alphabet",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_downloads/2026/GOOG_PXY_2026_WO27_WKV_WR-IR.pdf",
+      "date": "2026-04-24"
+    },
+    "s20": {
+      "title": "Google to lay off 12,000 people, memo from CEO Sundar Pichai says",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/amp/2023/01/20/google-to-lay-off-12000-people-memo-from-ceo-sundar-pichai-says.html",
+      "date": "2023-01-20"
+    },
+    "s21": {
+      "title": "Google offers exit packages in 5 more countries as AI costs mount",
+      "publisher": "PPC Land（引述路透）",
+      "url": "https://ppc.land/google-offers-exit-packages-in-5-more-countries-as-ai-costs-mount/",
+      "date": "2026-11-04"
+    },
+    "s22": {
+      "title": "Google is tightening its 'Work from Anywhere' policy",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2025/10/09/google-is-tightening-its-work-from-anywhere-policy-now-a-single-day-will-count-as-a-full-week/",
+      "date": "2025-10-09"
+    },
+    "s23": {
+      "title": "Alphabet issues first-ever dividend, $70 billion buyback",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/amp/2024/04/25/alphabet-issues-first-ever-dividend-70-billion-buyback.html",
+      "date": "2024-04-25"
+    },
+    "s24": {
+      "title": "Alphabet Announces Proposed $80 Billion Equity Capital Raise (Form 8-K Exhibit 99.1)",
+      "publisher": "Alphabet（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526257724/d83560dex991.htm",
+      "date": "2026-06-01"
+    },
+    "s25": {
+      "title": "A Deep Dive into the Antitrust Remedies that Spared Google's Ad Tech Business",
+      "publisher": "Tech Policy Press",
+      "url": "https://www.techpolicy.press/a-deep-dive-into-the-antitrust-remedies-that-spared-googles-ad-tech-business/",
+      "date": "2026-09-20"
+    },
+    "s26": {
+      "title": "Alphabet Inc. Form 10-Q for the quarter ended June 30, 2026",
+      "publisher": "Alphabet（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+      "date": "2026-07-23"
+    },
+    "s27": {
+      "title": "U.S. v. Google (Search) case: status and timeline",
+      "publisher": "TopDisputes",
+      "url": "https://topdisputes.com/disputes/us-v-google-search",
+      "date": null
+    },
+    "s28": {
+      "title": "Exclusive: Inside the Google executive moves that led to its big AI reshuffle",
+      "publisher": "Reuters（Yahoo Finance 轉載）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-inside-google-executive-moves-173536807.html",
+      "date": "2026-08-12"
+    },
+    "s29": {
+      "title": "Google Avoids Breakup of Ad-Tech Business in Antitrust Case",
+      "publisher": "The AI Innovator",
+      "url": "https://theaiinnovator.com/google-avoids-breakup-of-ad-tech-business-in-antitrust-case/",
+      "date": "2026-09-02"
+    },
+    "s30": {
+      "title": "Alphabet 2026 Q2 Earnings Call (transcript)",
+      "publisher": "Alphabet",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q2-Earnings-Call-2026-GgTAq7Is0z/default.aspx",
+      "date": "2026-07-22"
+    },
+    "s31": {
+      "title": "2025 Q4 Earnings Call (transcript)",
+      "publisher": "Alphabet",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2025-Q4-Earnings-Call-2026-Dr_C033hS6/",
+      "date": "2026-02-04"
+    },
+    "s32": {
+      "title": "Introducing Gemini Helium",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "date": "2026-12-18"
+    },
+    "s33": {
+      "title": "Ironwood: The first Google TPU for the age of inference",
+      "publisher": "Google",
+      "url": "https://blog.google/products/google-cloud/ironwood-tpu-age-of-inference/",
+      "date": "2025-04-09"
+    },
+    "s34": {
+      "title": "Alphabet 2026 Q1 Earnings Call (transcript)",
+      "publisher": "Alphabet",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q1-Earnings-Call-2026-nW8kCrBAKS/default.aspx",
+      "date": "2026-04-29"
+    },
+    "s35": {
+      "title": "Commission fines Google €890 million for breaches of the Digital Markets Act",
+      "publisher": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1670/IP_26_1670_EN.pdf",
+      "date": "2026-07-23"
+    },
+    "s36": {
+      "title": "The 2nm Tensor G6 rumor was wrong all along",
+      "publisher": "Notebookcheck（引述中央社）",
+      "url": "https://www.notebookcheck.net/The-2nm-Tensor-G6-rumor-was-wrong-all-along.1367729.0.html",
+      "date": "2026-08-14"
+    },
+    "s37": {
+      "title": "Waymo raises $16B in major funding round",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/waymo-raises-16b-major-funding-125300844.html",
+      "date": "2026-02-03"
+    },
+    "s39": {
+      "title": "Google forcing some remote workers to come back 3 days a week or lose their jobs",
+      "publisher": "CNBC（NBC News 轉載）",
+      "url": "https://www.nbcnews.com/business/business-news/google-forcing-remote-workers-come-back-3-days-week-lose-jobs-rcna202664",
+      "date": "2025-04-23"
+    },
+    "s40": {
+      "title": "Thomas Kurian",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Kurian",
+      "date": null
+    },
+    "s41": {
+      "title": "Broadcom (AVGO) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/09/09/broadcom-avgo-q3-2026-earnings-call-transcript/",
+      "date": "2026-09-09"
+    },
+    "s42": {
+      "title": "Google is building a four-partner chip supply chain to challenge Nvidia in AI inference",
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/google-inference-chips-nvidia-challenge-supply-chain",
+      "date": "2026-04-20"
+    },
+    "s43": {
+      "title": "Google TPU v8 放量倒數！台廠供應鏈迎新一波 AI 商機",
+      "publisher": "經濟日報",
+      "url": "https://money.udn.com/money/story/5612/9800231",
+      "date": "2026-10-07"
+    },
+    "s44": {
+      "title": "Marvell Attaches Across Google's TPU Stack With a Warrant Vesting Toward $120B",
+      "publisher": "Futurum Group",
+      "url": "https://futurumgroup.com/insights/marvell-attaches-across-googles-tpu-stack-with-a-warrant-vesting-toward-120b/",
+      "date": null
+    },
+    "s45": {
+      "title": "Google Marks First-Ever 4-TPU Year with 8tx and 8i Max",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/11/10/news-google-marks-first-ever-4-tpu-year-with-8tx-and-8i-max-as-8i-max-doubles-hbm-bandwidth-to-tackle-memory-wall/",
+      "date": "2026-11-10"
+    },
+    "s46": {
+      "title": "Google will pay SpaceX $920M per month for compute",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/06/05/google-will-pay-spacex-920m-per-month-for-compute/",
+      "date": "2026-06-05"
+    },
+    "s47": {
+      "title": "Duane Arnold restart underpins NextEra Energy and Google collaboration",
+      "publisher": "World Nuclear News",
+      "url": "https://world-nuclear-news.org/articles/duane-arnold-restart-underpins-nextera-energy-and-google-collaboration",
+      "date": null
+    },
+    "s48": {
+      "title": "Expanding our use of Google Cloud TPUs and Services",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services",
+      "date": "2025-10-23"
+    },
+    "s49": {
+      "title": "Joint statement from Google and Apple",
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/",
+      "date": "2026-01-12"
+    },
+    "s50": {
+      "title": "Google is paying Samsung to preinstall Gemini",
+      "publisher": "Android Authority",
+      "url": "https://www.androidauthority.com/google-paying-samsung-preinstall-gemini-3546719",
+      "date": null
+    },
+    "s51": {
+      "title": "深耕台灣二十載：擴展在地佈局，迎向智慧時代",
+      "publisher": "Google 台灣",
+      "url": "https://blog.google/intl/zh-tw/company-news/inside-google/age-of-intelligence/",
+      "date": "2026-09-02"
+    },
+    "s52": {
+      "title": "Google to expand Taiwan office space by 60%",
+      "publisher": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/09/03/2003863595",
+      "date": "2026-09-03"
+    },
+    "s53": {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "date": "2026-12-16"
+    },
+    "s54": {
+      "title": "Why Is Alphabet (GOOGL) Spending $17 Billion On A Georgia Data Center?",
+      "publisher": "Yahoo Finance（Simply Wall St）",
+      "url": "https://finance.yahoo.com/technology/articles/why-alphabet-googl-spending-17-201439570.html",
+      "date": "2026-12-03"
+    },
+    "s38": {
+      "title": "Alphabet Inc. Form 10-K for fiscal year 2017",
+      "publisher": "Alphabet（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/goog10-kq42017.htm",
+      "date": "2018-02-06"
+    }
+  }
+}

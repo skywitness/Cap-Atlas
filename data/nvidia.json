@@ -1,0 +1,1702 @@
+{
+  "slug": "nvidia",
+  "nameZh": "輝達",
+  "nameEn": "NVIDIA",
+  "legal": "NVIDIA Corporation",
+  "ticker": "NASDAQ: NVDA",
+  "listed": true,
+  "ipo": {
+    "date": "1999-01-22",
+    "note": "每股 12 美元，含超額配售共募得 4,830 萬美元"
+  },
+  "founded": "1993-04-05",
+  "founders": [
+    "Jensen Huang（黃仁勳）",
+    "Chris Malachowsky",
+    "Curtis Priem"
+  ],
+  "hq": {
+    "zh": "美國加州聖塔克拉拉",
+    "lat": 37.3707,
+    "lng": -121.9636
+  },
+  "ceo": {
+    "name": "Jensen Huang（黃仁勳）",
+    "since": "1993-04",
+    "note": "共同創辦人；2026-11-11 辭職，11-22 由董事會復職"
+  },
+  "tagline": "賣資料中心的 GPU、網路設備與整櫃 AI 系統",
+  "summary": "輝達設計 GPU（圖形處理器）與整套資料中心系統，晶片交給台積電等代工，再由鴻海、緯創等組成機櫃。FY2026 營收 2,159 億美元，三年前是 270 億美元；資料中心約占九成。2026 年 11 月執行長黃仁勳因違反公司行為準則辭職，11 天後復職，董事會調查仍在進行。股價從 10 月高點回落約四成，市值約 3.4 兆美元。",
+  "asOf": "2026-12-29",
+  "facts": [
+    {
+      "label": "FY2026 營收",
+      "value": "2,159 億美元",
+      "note": "年增 65%，淨利 1,201 億美元（財年結束於 2026-01-25）",
+      "src": [
+        "s15",
+        "s5"
+      ]
+    },
+    {
+      "label": "最新一季營收",
+      "value": "1,158 億美元",
+      "note": "FY2027 Q3（2026-08 至 10），年增 103%",
+      "src": [
+        "s1"
+      ]
+    },
+    {
+      "label": "資料中心占營收",
+      "value": "92.9%",
+      "note": "FY2027 Q3 為 1,076 億美元，年增 110%",
+      "src": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "label": "員工",
+      "value": "約 42,000 人",
+      "note": "2026-01；其中約 31,000 人做研發",
+      "src": [
+        "s3"
+      ]
+    },
+    {
+      "label": "供應與產能承諾",
+      "value": "3,900 億美元",
+      "note": "截至 2026-10-25，前一季為 2,790 億美元",
+      "src": [
+        "s2",
+        "s6"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "約 3.36 兆美元",
+      "note": "2026-12-29；10 月 6 日曾達 5.78 兆美元",
+      "src": [
+        "s11",
+        "s12"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "輝達靠電玩顯示卡活下來，2006 年用 CUDA 把同一種晶片開放給科學計算，2012 年後被深度學習研究者拿去訓練模型。FY2023 資料中心營收第一次以全年計超過遊戲，三年後放大到 13 倍。",
+    "eras": [
+      {
+        "years": "1993–1998",
+        "title": "三位工程師創業，NV1 失敗後靠 RIVA 128 活下來",
+        "body": "黃仁勳、Chris Malachowsky 與 Curtis Priem 在 Denny's 餐廳談定創業，1993 年 4 月成立公司。首顆晶片 NV1 押錯規格，靠 Sega 投資 500 萬美元撐住。1996 年裁掉一半以上員工，1997 年推出 RIVA 128 時只剩一個月薪水；四個月內賣出約 100 萬顆。",
+        "src": [
+          "s12"
+        ]
+      },
+      {
+        "years": "1999–2005",
+        "title": "上市、推出 GeForce 256，拿下 Xbox 繪圖晶片",
+        "body": "1999 年 1 月以每股 12 美元在 Nasdaq 上市，同年 10 月推出 GeForce 256，第一次用「GPU」這個名稱賣顯示晶片。之後取得微軟 Xbox 的繪圖晶片合約，預付款 2 億美元；2000 年底買下對手 3dfx 的智慧財產。2001 年取代安隆，成為 S&P 500 成分股。",
+        "src": [
+          "s12",
+          "s13",
+          "s14"
+        ]
+      },
+      {
+        "years": "2006–2015",
+        "title": "推出 CUDA，六年後等到深度學習",
+        "body": "2006 年發表 CUDA，讓開發者直接用 GPU 做平行運算，公司為此投入超過 10 億美元。金融海嘯後 FY2009、FY2010 連兩年虧損。2012 年多倫多大學研究者用兩張 GTX 580 顯示卡訓練出影像辨識模型 AlexNet，深度學習開始大量使用輝達 GPU。",
+        "src": [
+          "s12",
+          "s55",
+          "s45"
+        ]
+      },
+      {
+        "years": "2016–2022",
+        "title": "把 GPU 做成伺服器，再買下 Mellanox 補上網路",
+        "body": "2016 年推出內建 8 顆 GPU 的 DGX-1 伺服器，把一台送到 OpenAI。2020 年 4 月以約 69 億美元買下以色列網通公司 Mellanox，補上 GPU 之間的高速連線。同年提議以 400 億美元收購安謀，遭監管反對，2022 年放棄。2022 年 10 月，美國開始管制高階 AI 晶片出口中國。",
+        "src": [
+          "s12",
+          "s16",
+          "s17",
+          "s18",
+          "s46"
+        ]
+      },
+      {
+        "years": "2023–2026",
+        "title": "營收三年增為八倍，接著遇上治理風波",
+        "body": "生成式 AI 帶動 GPU 供不應求，營收從 FY2023 的 270 億美元增到 FY2026 的 2,159 億美元，2025 年成為第一家市值 5 兆美元的公司。2026 年 11 月董事會調查黃仁勳與一家客戶前主管的關係，他辭職 11 天後復職；公司也承認內部控制有重大缺失。",
+        "src": [
+          "s10",
+          "s2",
+          "s21",
+          "s22",
+          "s24"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1993-04-05",
+        "title": "三人在加州創立輝達",
+        "body": "創辦人來自 LSI Logic 與昇陽（Sun），帳上只有 4 萬美元。",
+        "kind": "founding",
+        "src": [
+          "s12"
+        ]
+      },
+      {
+        "date": "1996",
+        "title": "裁員過半，員工從約 100 人減到 40 人",
+        "body": "第一代產品 NV1 失敗，剩餘資源全押在 RIVA 128。",
+        "kind": "people",
+        "src": [
+          "s12"
+        ]
+      },
+      {
+        "date": "1997-08",
+        "title": "RIVA 128 上市，四個月賣約 100 萬顆",
+        "body": "推出時公司現金只夠再發一個月薪水。",
+        "kind": "product",
+        "src": [
+          "s12"
+        ]
+      },
+      {
+        "date": "1999-01-22",
+        "title": "以每股 12 美元在 Nasdaq 上市",
+        "body": "含超額配售共募得 4,830 萬美元。",
+        "kind": "finance",
+        "src": [
+          "s14"
+        ]
+      },
+      {
+        "date": "1999-10-11",
+        "title": "GeForce 256 上市，打出「GPU」名稱",
+        "body": "把 3D 座標轉換與打光運算從 CPU 移到顯示晶片上。",
+        "kind": "product",
+        "src": [
+          "s13"
+        ]
+      },
+      {
+        "date": "2006",
+        "title": "發表 CUDA 平行運算平台",
+        "body": "科學家與工程師可以直接用 GPU 跑一般計算。",
+        "kind": "product",
+        "src": [
+          "s9"
+        ]
+      },
+      {
+        "date": "2012",
+        "title": "AlexNet 用兩張 GTX 580 訓練完成",
+        "body": "多倫多大學團隊的影像辨識模型，讓深度學習轉向 GPU。",
+        "kind": "product",
+        "src": [
+          "s45",
+          "s9"
+        ]
+      },
+      {
+        "date": "2016-08",
+        "title": "黃仁勳把 DGX-1 送到 OpenAI",
+        "body": "內含 8 顆 P100 GPU 的 AI 伺服器，定價 12.9 萬美元。",
+        "kind": "product",
+        "src": [
+          "s16"
+        ]
+      },
+      {
+        "date": "2020-04-27",
+        "title": "完成收購 Mellanox，取得高速網路技術",
+        "body": "2019 年 3 月宣布，金額 69 億美元。",
+        "kind": "deal",
+        "src": [
+          "s17",
+          "s12"
+        ]
+      },
+      {
+        "date": "2022-02-07",
+        "title": "放棄收購安謀（Arm）",
+        "body": "軟銀保留 12.5 億美元預付款，輝達保留 20 年安謀授權。",
+        "kind": "deal",
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "date": "2022-10-07",
+        "title": "美國開始管制高階 AI 晶片出口中國",
+        "body": "輝達隔月改推符合規定的 A800，之後又有 H20 等版本。",
+        "kind": "policy",
+        "src": [
+          "s46",
+          "s12"
+        ]
+      },
+      {
+        "date": "2024-03-18",
+        "title": "發表 Blackwell 架構",
+        "body": "後來以 72 顆 GPU 的整櫃系統銷售，成為 FY2026 主力。",
+        "kind": "product",
+        "src": [
+          "s12"
+        ]
+      },
+      {
+        "date": "2024-11-08",
+        "title": "取代英特爾，納入道瓊工業指數",
+        "body": "英特爾自 1999 年起是成分股。",
+        "kind": "finance",
+        "src": [
+          "s47"
+        ]
+      },
+      {
+        "date": "2025-04",
+        "title": "H20 出口中國須許可，提列 45 億美元費用",
+        "body": "費用來自賣不出去的存貨與已下的採購單。",
+        "kind": "policy",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "date": "2025-10-17",
+        "title": "第一片美國製 Blackwell 晶圓下線",
+        "body": "由台積電亞利桑那鳳凰城廠生產。",
+        "kind": "infra",
+        "src": [
+          "s37"
+        ]
+      },
+      {
+        "date": "2025-10-29",
+        "title": "市值破 5 兆美元，全球首家",
+        "body": "離首次突破 4 兆美元只隔三個多月。",
+        "kind": "finance",
+        "src": [
+          "s36"
+        ]
+      },
+      {
+        "date": "2026-01-05",
+        "title": "CES 發表 Vera Rubin 平台",
+        "body": "六顆新晶片一起設計，8 至 10 月這季開始量產出貨。",
+        "kind": "product",
+        "src": [
+          "s7",
+          "s1"
+        ]
+      },
+      {
+        "date": "2026-09-03",
+        "title": "宣布收購 Hugging Face",
+        "body": "全球最大的開放模型平台，總額約 129 億美元，待監管核准。",
+        "kind": "deal",
+        "src": [
+          "s31",
+          "s32"
+        ]
+      },
+      {
+        "date": "2026-11-11",
+        "title": "黃仁勳因違反行為準則辭職",
+        "body": "沒收約 1.89 億美元未既得股權，財務長 Kress 代理執行長。",
+        "kind": "people",
+        "src": [
+          "s22",
+          "s23"
+        ]
+      },
+      {
+        "date": "2026-11-22",
+        "title": "董事會恢復黃仁勳職務",
+        "body": "年薪降為 1 美元；獨立調查會進行到結束。",
+        "kind": "people",
+        "src": [
+          "s21",
+          "s23"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2023-05-30",
+      "value": 1,
+      "note": "盤中首次突破，第一家市值達 1 兆美元的晶片公司",
+      "src": [
+        "s35"
+      ]
+    },
+    {
+      "date": "2024-03-01",
+      "value": 2,
+      "note": "首次收在 2 兆美元以上，距離 1 兆美元 180 個交易日",
+      "src": [
+        "s12"
+      ]
+    },
+    {
+      "date": "2024-06-05",
+      "value": 3,
+      "note": "超越蘋果；當時尚未進行 1 拆 10 的股票分割",
+      "src": [
+        "s48"
+      ]
+    },
+    {
+      "date": "2025-07-10",
+      "value": 4,
+      "note": "全球第一家收盤市值超過 4 兆美元的公司；前一天盤中已觸及",
+      "src": [
+        "s12"
+      ]
+    },
+    {
+      "date": "2025-10-29",
+      "value": 5,
+      "note": "全球第一家 5 兆美元公司",
+      "src": [
+        "s36",
+        "s12"
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "value": 5.78,
+      "note": "歷史高點 5.777 兆美元；到 12 月 29 日降至約 3.36 兆美元",
+      "src": [
+        "s12",
+        "s11"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "財年結束於每年 1 月最後一個星期日，以結束年份命名；FY2026 為 2025-01-27 至 2026-01-25。",
+    "rows": [
+      {
+        "fy": "FY2008",
+        "revenue": 41.0,
+        "netIncome": 8.0
+      },
+      {
+        "fy": "FY2009",
+        "revenue": 34.2,
+        "netIncome": -0.3
+      },
+      {
+        "fy": "FY2010",
+        "revenue": 33.3,
+        "netIncome": -0.7
+      },
+      {
+        "fy": "FY2011",
+        "revenue": 35.4,
+        "netIncome": 2.5
+      },
+      {
+        "fy": "FY2012",
+        "revenue": 40.0,
+        "netIncome": 5.8
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 42.8,
+        "netIncome": 5.6
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 41.3,
+        "netIncome": 4.4
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 46.8,
+        "netIncome": 6.3
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 50.1,
+        "netIncome": 6.1
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 69.1,
+        "netIncome": 16.7
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 97.1,
+        "netIncome": 30.5
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 117.2,
+        "netIncome": 41.4
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 109.2,
+        "netIncome": 28.0
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 166.8,
+        "netIncome": 43.3
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 269.1,
+        "netIncome": 97.5
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 269.7,
+        "netIncome": 43.7
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 609.2,
+        "netIncome": 297.6
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 1305.0,
+        "netIncome": 728.8
+      },
+      {
+        "fy": "FY2026",
+        "revenue": 2159.4,
+        "netIncome": 1200.7
+      }
+    ],
+    "src": [
+      "s10",
+      "s55",
+      "s5",
+      "s56"
+    ]
+  },
+  "latestQuarter": {
+    "label": "FY2027 Q3（2026-07-27 至 10-25）",
+    "revenue": 1158.4,
+    "yoy": 103.2,
+    "netIncome": 652.9,
+    "grossMargin": 74.8,
+    "opMargin": 66.9,
+    "src": [
+      "s1",
+      "s2"
+    ]
+  },
+  "segments": [
+    {
+      "id": "product",
+      "title": "依產品市場",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "資料中心：運算",
+          "value": 1623.6,
+          "prev": 1022.0,
+          "desc": "Blackwell 等 AI GPU 與整櫃系統；雲端業者擴建 AI 機房，年增 59%"
+        },
+        {
+          "name": "資料中心：網路",
+          "value": 313.8,
+          "prev": 129.9,
+          "desc": "NVLink、InfiniBand 與乙太網路設備，隨整櫃系統一起賣，年增 142%"
+        },
+        {
+          "name": "遊戲",
+          "value": 160.4,
+          "prev": 113.5,
+          "desc": "GeForce 顯示卡與筆電 GPU；Blackwell 世代新卡帶動，年增 41%"
+        },
+        {
+          "name": "專業視覺化",
+          "value": 31.9,
+          "prev": 18.8,
+          "desc": "設計、影視與工程用的工作站 GPU，含桌上型 AI 電腦，年增 70%"
+        },
+        {
+          "name": "車用與機器人",
+          "value": 23.5,
+          "prev": 16.9,
+          "desc": "自駕車電腦與相關平台，車廠採用自駕方案帶動，年增 39%"
+        },
+        {
+          "name": "OEM 與其他",
+          "value": 6.2,
+          "prev": 3.9,
+          "desc": "賣給電腦品牌廠的入門晶片與其他零星收入，占比不到 1%"
+        }
+      ],
+      "note": "FY2027 起公司改用新分類，不再單獨公布遊戲、專業視覺化與車用營收。",
+      "src": [
+        "s4a",
+        "s15"
+      ]
+    },
+    {
+      "id": "platform",
+      "title": "新分類（最新一季）",
+      "period": "FY2027 Q3",
+      "prevPeriod": "FY2026 Q3",
+      "items": [
+        {
+          "name": "資料中心：超大規模業者",
+          "value": 601.4,
+          "prev": 351.4,
+          "desc": "微軟、Google 等公有雲與大型網路公司，年增 71%，占營收 52%"
+        },
+        {
+          "name": "資料中心：AI 雲、產業與企業",
+          "value": 474.7,
+          "prev": 160.8,
+          "desc": "CoreWeave 等新興 AI 雲、各國政府與企業自建，年增 195%"
+        },
+        {
+          "name": "邊緣運算",
+          "value": 82.3,
+          "prev": 57.9,
+          "desc": "遊戲、工作站、汽車與機器人合併計算；記憶體漲價壓抑消費型電腦買氣"
+        }
+      ],
+      "note": "期間為單季（2026-07-27 至 10-25）。",
+      "src": [
+        "s4",
+        "s2"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依直接客戶總部所在地",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "美國",
+          "value": 1496.2,
+          "prev": 774.8,
+          "desc": "大型雲端業者集中在此，占 FY2026 營收 69%，一年增加近一倍"
+        },
+        {
+          "name": "台灣",
+          "value": 423.5,
+          "prev": 236.0,
+          "desc": "多為鴻海、廣達這類伺服器代工廠，公司估 76% 的終端客戶在美歐"
+        },
+        {
+          "name": "中國（含香港）",
+          "value": 196.8,
+          "prev": 250.5,
+          "desc": "受美國出口管制與中方限制影響，是唯一明顯衰退的地區"
+        },
+        {
+          "name": "其他",
+          "value": 43.0,
+          "prev": 43.7,
+          "desc": "上述三地以外的直接客戶，包括歐洲與日本等地，金額兩年幾乎持平"
+        }
+      ],
+      "note": "看的是付款客戶總部在哪裡，不等於晶片最後用在哪裡。",
+      "src": [
+        "s5"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Vera Rubin NVL72",
+      "tag": "整櫃 AI 系統",
+      "body": "液冷機櫃裝 72 顆 Rubin GPU 與 36 顆 Vera CPU，連成一台電腦。2026 年 8 至 10 月開始出貨，公司稱是史上放量最快的產品，CoreWeave、微軟、Google 與甲骨文都已有機櫃運轉。",
+      "stat": {
+        "value": "50 PFLOPS",
+        "label": "單顆 Rubin GPU 推論算力（NVFP4）"
+      },
+      "src": [
+        "s1",
+        "s7"
+      ]
+    },
+    {
+      "name": "Blackwell／GB300 NVL72",
+      "tag": "上一代主力系統",
+      "body": "72 顆 Blackwell Ultra GPU 加 36 顆 Grace CPU 的整櫃系統，2025 年中開始量產，是 FY2026 與 FY2027 上半年資料中心營收的主要來源，目前與 Rubin 同時出貨。",
+      "stat": {
+        "value": "1,937 億美元",
+        "label": "FY2026 資料中心營收"
+      },
+      "src": [
+        "s38",
+        "s15"
+      ]
+    },
+    {
+      "name": "NVLink、InfiniBand 與 Spectrum-X",
+      "tag": "資料中心網路",
+      "body": "NVLink 連接機櫃內的 GPU，InfiniBand 與 Spectrum-X 乙太網路連接機櫃之間，技術底子來自 2020 年買下的 Mellanox。新一代交換器把光學元件封裝在晶片旁，已進入量產。",
+      "stat": {
+        "value": "314 億美元",
+        "label": "FY2026 網路營收，年增 142%"
+      },
+      "src": [
+        "s4a",
+        "s19",
+        "s17"
+      ]
+    },
+    {
+      "name": "Vera CPU",
+      "tag": "伺服器處理器",
+      "body": "輝達自己設計的 Arm 架構 CPU。除了搭配 Rubin GPU，也以 256 顆一櫃單獨賣，負責 AI 代理人（會自己操作工具的 AI）需要的一般運算，OpenAI、Meta 與 AWS 都在採用。",
+      "stat": {
+        "value": "88 核",
+        "label": "每顆 Vera CPU"
+      },
+      "src": [
+        "s39",
+        "s1"
+      ]
+    },
+    {
+      "name": "Groq 3 LPX",
+      "tag": "推論加速機櫃",
+      "body": "專門加速 AI 逐字產生答案的機櫃，每櫃 256 顆 LPU 晶片，技術來自 2025 年底向新創 Groq 取得的授權，媒體報導約 200 億美元。2026 年 8 月全面量產，Nebius 最先採用。",
+      "stat": {
+        "value": "每秒 3,400 個 token",
+        "label": "Gemma 4 31B 實測輸出"
+      },
+      "src": [
+        "s40",
+        "s12"
+      ]
+    },
+    {
+      "name": "GeForce RTX 與 RTX Spark",
+      "tag": "遊戲與個人電腦",
+      "body": "公司起家的產品線。GeForce RTX 50 系列顯示卡主攻遊戲與創作；RTX Spark 是與聯發科合作的筆電晶片，2026 年下半年由華碩、戴爾、惠普、聯想、微軟與微星等品牌出貨。",
+      "stat": {
+        "value": "160 億美元",
+        "label": "FY2026 遊戲營收"
+      },
+      "src": [
+        "s1",
+        "s15",
+        "s42"
+      ]
+    },
+    {
+      "name": "CUDA 與開發軟體",
+      "tag": "軟體平台",
+      "body": "2006 年推出的 GPU 程式平台，上面有數百套針對 AI、資料分析與模擬的函式庫。軟體大多免費，靠它讓開發者留在輝達硬體上。CUDA 開發者人數 2018 年為 100 萬，2024 年達 500 萬。",
+      "stat": {
+        "value": "500 萬人",
+        "label": "2024 年 CUDA 開發者"
+      },
+      "src": [
+        "s12",
+        "s3"
+      ]
+    },
+    {
+      "name": "DRIVE、Jetson 與機器人平台",
+      "tag": "車用與機器人",
+      "body": "DRIVE 是自駕車的車載電腦與軟體，賓士與富豪汽車都是客戶；Jetson 是放進機器人與無人機的小型模組。2026 年起公司把這塊與遊戲、工作站併成「邊緣運算」公布。",
+      "stat": {
+        "value": "23.5 億美元",
+        "label": "FY2026 車用營收，年增 39%"
+      },
+      "src": [
+        "s4a",
+        "s1"
+      ]
+    },
+    {
+      "name": "Nemotron 開放模型",
+      "tag": "AI 模型",
+      "body": "輝達自己訓練、開放免費下載的模型，用來帶動企業採用自家硬體。2026 年 10 月釋出的 Nemotron 3.5 Super VL 有 1,200 億個參數；下一代 Nemotron 4 預計 2027 年初推出。",
+      "stat": null,
+      "src": [
+        "s43",
+        "s44"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "FY2026 底約 42,000 人，分布在 38 國，四分之三做研發。十年間人數成長到 4.6 倍，營收則是 43 倍。離職率 3.7%，遠低於科技業平均；2026 年 11 月經營層風波與股價下跌後，公司改用提前加薪與短期股票留人。",
+    "headcount": [
+      {
+        "year": "1999",
+        "count": 248,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2005",
+        "count": 2101,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2009",
+        "count": 5420,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2012",
+        "count": 7133,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 9228,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 10299,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 11528,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 13277,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 13775,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 18975,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 22473,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 26196,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 29600,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 36000,
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "year": "2026",
+        "count": 42000,
+        "src": [
+          "s8",
+          "s3"
+        ]
+      }
+    ],
+    "headcountNote": "各財年底（1 月底）人數；2021 年增加的部分含 Mellanox 併入。",
+    "points": [
+      {
+        "title": "離職率 3.7%，科技業平均是 21.9%",
+        "body": "FY2025 更低，只有 2.5%。FY2026 新進員工有四成以上來自內部推薦，80% 以上擔任技術職。離職率回升的這一年，公司仍淨增約 6,000 人。",
+        "src": [
+          "s25",
+          "s3"
+        ]
+      },
+      {
+        "title": "員工年薪中位數 28.2 萬美元",
+        "body": "FY2026 全球員工總薪酬中位數為 282,050 美元，含薪資與股票，比 FY2025 的 301,233 美元略低。執行長黃仁勳同年總薪酬約 3,634 萬美元，是中位數的 129 倍。",
+        "src": [
+          "s26"
+        ]
+      },
+      {
+        "title": "可遠距工作，每年另有 8 天全公司休假",
+        "body": "公司採彈性辦公，招募時不限制員工住在哪裡。每年另給 8 天「free days」，全員同時休息。員工 50.5% 在美洲、20.5% 在歐洲中東非洲、16.4% 在亞太、12.6% 在印度。",
+        "src": [
+          "s25"
+        ]
+      },
+      {
+        "title": "女性占 21.6%，技術職為 17.4%",
+        "body": "FY2024 女性占比 19.7%，兩年增加約 2 個百分點。主管職女性占 19.4%，更高階的領導職占 14.8%。以全球同職級比較，女性薪酬約為男性的 99.5%。",
+        "src": [
+          "s25"
+        ]
+      },
+      {
+        "title": "執行長直接管約 60 人，不開一對一會議",
+        "body": "《財星》2024 年報導，黃仁勳有約 60 位直屬部屬，問題都在群組會議當場討論，連批評也公開講。報導也提到，這種扁平結構讓輝達成為不輕鬆的工作環境。",
+        "src": [
+          "s27"
+        ]
+      },
+      {
+        "title": "股價大跌後提前加薪、加發兩年期股票",
+        "body": "《金融時報》報導，代理執行長 Kress 在 2026 年 11 月 18 日員工大會宣布，年度調薪與配股提前到 12 月，涵蓋約 49,000 名員工。彭博 12 月報導，部分員工另獲兩年期限制型股票。",
+        "src": [
+          "s28",
+          "s49"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Jensen Huang（黃仁勳）",
+        "role": "總裁暨執行長",
+        "note": "台裔美籍工程師，曾任職超微與 LSI Logic，1993 年共同創辦輝達",
+        "src": [
+          "s34",
+          "s12"
+        ]
+      },
+      {
+        "name": "Colette Kress",
+        "role": "執行副總裁暨財務長",
+        "note": "2013 年加入，曾在思科與微軟任財務主管，2026 年 11 月代理執行長",
+        "src": [
+          "s34b",
+          "s22"
+        ]
+      },
+      {
+        "name": "Debora Shoquist",
+        "role": "營運執行副總裁",
+        "note": "2007 年加入，管理晶圓、封裝到組裝的整條供應鏈，曾任職 HP 與昆騰",
+        "src": [
+          "s34c",
+          "s20"
+        ]
+      },
+      {
+        "name": "Nick Parker",
+        "role": "商務長",
+        "note": "2026 年 8 月從微軟加入，接替服務 21 年的業務主管 Jay Puri",
+        "src": [
+          "s34d",
+          "s50"
+        ]
+      },
+      {
+        "name": "Tim Teter",
+        "role": "執行副總裁暨法務長",
+        "note": "2017 年加入，之前在 Cooley 律師事務所處理專利訴訟二十多年",
+        "src": [
+          "s34e"
+        ]
+      },
+      {
+        "name": "Harvey C. Jones",
+        "role": "董事長",
+        "note": "2026 年 11 月成為公司首位董事長，曾任新思科技執行長",
+        "src": [
+          "s22"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "intro": "輝達沒有工廠，從晶圓、記憶體、封裝、測試到組裝全部外包。Vera Rubin 平台動用 30 國、350 多座工廠，台灣就有 150 家夥伴。最緊的是先進製程晶圓、高頻寬記憶體與封裝載板，公司用預付款與長約先把產能訂下來。",
+    "upstream": [
+      {
+        "name": "台積電",
+        "country": "台灣",
+        "tier": "晶片製造",
+        "body": "主要晶圓代工廠，1998 年起合作；生產 GPU 晶圓並用 CoWoS 技術把 GPU 與記憶體封在一起",
+        "src": [
+          "s3",
+          "s20"
+        ]
+      },
+      {
+        "name": "三星電子",
+        "country": "南韓",
+        "tier": "晶片製造",
+        "body": "10-K 列名的另一家晶圓代工廠，同時供應記憶體，HBM4 已通過 Vera Rubin 驗證",
+        "src": [
+          "s3",
+          "s29"
+        ]
+      },
+      {
+        "name": "SK 海力士",
+        "country": "南韓",
+        "tier": "記憶體",
+        "body": "高頻寬記憶體（HBM）供應商，分析師估計占 Vera Rubin 用量六至七成，輝達未證實",
+        "src": [
+          "s3",
+          "s29"
+        ]
+      },
+      {
+        "name": "美光",
+        "country": "美國",
+        "tier": "記憶體",
+        "body": "供應 HBM 等記憶體，2026 年 6 月與另外兩家同時通過 HBM4 驗證",
+        "src": [
+          "s3",
+          "s29"
+        ]
+      },
+      {
+        "name": "日月光",
+        "country": "台灣",
+        "tier": "設備與組裝",
+        "body": "旗下矽品在台灣擴產共同封裝光學用的光學引擎，目標 2027 年中達 15 倍",
+        "src": [
+          "s18a"
+        ]
+      },
+      {
+        "name": "京元電子",
+        "country": "台灣",
+        "tier": "設備與組裝",
+        "body": "晶片測試廠，合作超過 20 年；輝達預付 11 億美元，支援它在美國設測試廠",
+        "src": [
+          "s18a",
+          "s20"
+        ]
+      },
+      {
+        "name": "艾克爾",
+        "country": "美國",
+        "tier": "設備與組裝",
+        "body": "在南韓擴充先進封裝，目標 2028 年底中介層晶圓產能增加超過 300%",
+        "src": [
+          "s18a"
+        ]
+      },
+      {
+        "name": "鴻海",
+        "country": "台灣",
+        "tier": "設備與組裝",
+        "body": "運算板與整櫃系統的組裝、測試與製造，2027 年初起在休士頓生產貨櫃式機房",
+        "src": [
+          "s3",
+          "s19a"
+        ]
+      },
+      {
+        "name": "緯創",
+        "country": "台灣",
+        "tier": "設備與組裝",
+        "body": "組裝運算板與系統，德州沃斯堡廠生產輝達系統，已僱用 500 多人",
+        "src": [
+          "s3",
+          "s19a"
+        ]
+      },
+      {
+        "name": "欣興電子",
+        "country": "台灣",
+        "tier": "零組件",
+        "body": "供應 GPU 封裝用的載板，新產能從 2027 年第二季起陸續投產，2028 年中滿載",
+        "src": [
+          "s18a"
+        ]
+      },
+      {
+        "name": "揖斐電（Ibiden）",
+        "country": "日本",
+        "tier": "零組件",
+        "body": "封裝載板大廠，輝達支付數十億美元預付款，支援日本大野廠把產能擴到三倍",
+        "src": [
+          "s18a"
+        ]
+      },
+      {
+        "name": "Lumentum 與 Coherent",
+        "country": "美國",
+        "tier": "零組件",
+        "body": "供應光通訊雷射與元件；輝達營運主管說，兩家規模還不夠，因此由輝達出資協助擴產",
+        "src": [
+          "s20"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "微軟",
+        "country": "美國",
+        "body": "Azure 已啟用 Vera Rubin 機櫃，新一代 Fairwater 機房規劃裝到數十萬顆晶片",
+        "src": [
+          "s1",
+          "s7"
+        ]
+      },
+      {
+        "name": "Alphabet",
+        "country": "美國",
+        "body": "Google Cloud 開放租用 Vera Rubin，同時自己設計 TPU 晶片，既是客戶也是對手",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "Meta",
+        "country": "美國",
+        "body": "2026 年擴大合作，計畫部署 Vera Rubin、Vera CPU 與 Spectrum-X 網路",
+        "src": [
+          "s1",
+          "s15"
+        ]
+      },
+      {
+        "name": "甲骨文",
+        "country": "美國",
+        "body": "Oracle Cloud 已開放客戶租用 Vera Rubin NVL72 與 Vera CPU",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "CoreWeave",
+        "country": "美國",
+        "body": "專做 GPU 出租的新興雲端業者，第一批啟用 Vera Rubin 機櫃的客戶之一",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "OpenAI",
+        "country": "美國",
+        "body": "採用 Vera CPU；俄亥俄州 SB Energy 園區由輝達供應全部算力，承租方是 OpenAI",
+        "src": [
+          "s1",
+          "s33"
+        ]
+      },
+      {
+        "name": "伺服器代工與品牌廠",
+        "country": "台灣、美國",
+        "body": "廣達、緯穎、英業達、和碩、戴爾、美超微等買進 GPU 與網路晶片，組成整機後轉賣",
+        "src": [
+          "s19",
+          "s2"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "設計",
+        "body": "GPU、CPU、網路晶片與機櫃一起設計，約 31,000 名研發人員分布在美國、以色列、印度等地",
+        "place": "聖塔克拉拉"
+      },
+      {
+        "title": "晶圓製造",
+        "body": "台積電以 3 奈米級製程生產 Rubin GPU，單顆 3,360 億個電晶體",
+        "place": "台灣"
+      },
+      {
+        "title": "記憶體",
+        "body": "SK 海力士、三星與美光供應 HBM4，每顆 GPU 最多配 288 GB",
+        "place": "南韓、美國"
+      },
+      {
+        "title": "封裝與測試",
+        "body": "用 CoWoS 把運算晶片與 HBM 並排封在載板上，再送矽品、京元電子等廠測試",
+        "place": "台灣"
+      },
+      {
+        "title": "組裝成機櫃",
+        "body": "鴻海、緯創等把運算板、交換器、電源與液冷管線裝進機櫃，趕工時從晶片到系統約兩週",
+        "place": "台灣、美國"
+      },
+      {
+        "title": "進駐機房",
+        "body": "雲端業者或 AI 公司接上電力與冷卻水後上線，客戶按時數或 token 付費",
+        "place": "美國等地"
+      }
+    ],
+    "stepsProduct": "Vera Rubin NVL72",
+    "taiwan": {
+      "body": "台灣是輝達的生產基地，也是第二大營收來源：FY2026 有 423 億美元來自總部在台灣的客戶，多為伺服器代工廠。黃仁勳 2026 年 5 月說，公司每年在台支出約 1,000 億美元；在台員工約 1,000 人，北士科新總部可容納 4,000 人，預計 2030 年啟用。",
+      "src": [
+        "s5",
+        "s51"
+      ]
+    },
+    "risk": "先進製程晶圓與 CoWoS 封裝集中在台灣，任何一次地震、停電或地緣衝突都會直接影響出貨。公司另簽下 3,900 億美元的供應承諾，其中 2,030 億要在 FY2028 付出；需求若轉弱，這些訂單會變成存貨與虧損。"
+  },
+  "strengths": [
+    {
+      "title": "軟體讓客戶難以換平台",
+      "body": "CUDA 累積近 20 年，主流 AI 框架都先支援它。客戶換用別家晶片時，要重寫與重新調校大量程式，時間成本很高。",
+      "src": [
+        "s3",
+        "s12"
+      ]
+    },
+    {
+      "title": "整櫃一起設計，一年更新一代",
+      "body": "GPU、CPU、交換器、網卡與 DPU 都自己做，能把 72 顆 GPU 當成一台電腦來最佳化。網路產品 FY2026 營收因此年增 142%。",
+      "src": [
+        "s4a",
+        "s7"
+      ]
+    },
+    {
+      "title": "先付錢鎖住產能",
+      "body": "截至 2026 年 10 月有 3,900 億美元供應承諾與 80 億美元預付款，對手較難搶到同等數量的晶圓、記憶體與載板。",
+      "src": [
+        "s2"
+      ]
+    },
+    {
+      "title": "獲利率高，現金多",
+      "body": "最新一季毛利率 74.8%、營業利益率 66.9%。9 月董事會再加碼 1,500 億美元庫藏股，剩餘授權當時達 2,350 億美元。",
+      "src": [
+        "s1",
+        "s30"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "營收集中在少數客戶",
+      "body": "FY2026 有兩家直接客戶分別占營收 22% 與 14%；最新一季前三大占 14%、11%、11%。雲端業者一旦縮減投資，影響立刻出現。",
+      "src": [
+        "s3",
+        "s2a"
+      ]
+    },
+    {
+      "title": "治理調查與內控缺失",
+      "body": "公司 12 月承認高階主管未申報利益衝突關係，內部控制有重大缺失，但未造成財報錯誤。SEC、司法部與商務部都在調查相關事項。",
+      "src": [
+        "s24",
+        "s2",
+        "s12"
+      ]
+    },
+    {
+      "title": "中國銷售受美中兩邊限制",
+      "body": "美國要許可，中方也限制採購。輝達 2026 年 11 月宣布不再向中國出貨 H200，財測不計入中國資料中心運算營收；國會 12 月又通過更嚴的出口法案。",
+      "src": [
+        "s2",
+        "s1",
+        "s52"
+      ]
+    },
+    {
+      "title": "客戶自己做晶片",
+      "body": "Google 有 TPU、亞馬遜有 Trainium，博通與 Marvell 幫雲端業者設計專用晶片，超微也推出整櫃系統，價格與市占都可能受壓。",
+      "src": [
+        "s3"
+      ]
+    },
+    {
+      "title": "投資客戶再賣晶片給客戶",
+      "body": "2026 年 10 月底持有 1,140 億美元股權投資，另為 SB Energy 園區擔保最高 1,050 億美元。AI 需求反轉時，投資與營收會一起受傷。",
+      "src": [
+        "s2",
+        "s33"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-27",
+      "title": "川普不簽晶片出口法案，但會讓它生效",
+      "body": "國會 12 月 20、21 日通過《出口管制現代化法》，收緊對中 AI 晶片出口並要求防轉運機制。川普說不簽字也不擋。",
+      "src": [
+        "s52",
+        "s53"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "歐盟接手審查 Hugging Face 收購案",
+      "body": "德國、愛爾蘭與義大利同意移交。輝達仍須正式申報，預計 2027 年上半年完成；美國司法部也在審查。",
+      "src": [
+        "s32"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "停止單獨賣 GPU 給區域雲端業者",
+      "body": "黃仁勳向眾院情報委員會說，Vera Rubin 只以整套系統提供，所有權留在輝達，並定期實地查核，以防轉運到中國。",
+      "src": [
+        "s54"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "遲交的季報送出，未重編財報",
+      "body": "公司 12 月 4 日先申報延後，揭露內部控制重大缺失；季報顯示獨立調查與政府調查都還在進行。",
+      "src": [
+        "s24",
+        "s2"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "與 SpaceX 發表太空版機櫃 Kyber Galaxy",
+      "body": "把 Vera Rubin NVL72 改成耐輻射、體積三分之一的版本，由 SpaceX 衛星送上近地軌道，2027 年推出。",
+      "src": [
+        "s41"
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "title": "黃仁勳辭職 11 天後復職",
+      "body": "董事會說對他的坦誠與領導能力感到滿意，同時成立出口管制監督委員會，並開始找法遵長。",
+      "src": [
+        "s21"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "title": "第三季營收 1,158 億美元，年增 103%",
+      "body": "Vera Rubin 開始出貨。第四季財測 1,300 億美元，上下 3%，毛利率預估降到 71% 至 72%。",
+      "src": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "title": "與六家供應商擴產載板、封裝與測試",
+      "body": "輝達要在三年內把載板產能提高到 2.5 倍，合作對象含欣興、京元電子、矽品、艾克爾、揖斐電與三星電機。",
+      "src": [
+        "s18a"
+      ]
+    }
+  ],
+  "sources": {
+    "s1": {
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "date": "2026-11-17"
+    },
+    "s2": {
+      "title": "NVIDIA Form 10-Q for the quarter ended October 25, 2026",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "date": "2026-12-09"
+    },
+    "s2a": {
+      "title": "Form 10-Q：Segment Information - Concentration Risk",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R68.htm",
+      "date": "2026-12-09"
+    },
+    "s3": {
+      "title": "NVIDIA Form 10-K for fiscal year ended January 25, 2026",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "date": "2026-02-25"
+    },
+    "s4": {
+      "title": "Form 10-Q：Revenue by Market Platform",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R69.htm",
+      "date": "2026-12-09"
+    },
+    "s4a": {
+      "title": "Form 10-K FY2026：Schedule of Revenue by Market",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R85.htm",
+      "date": "2026-02-25"
+    },
+    "s5": {
+      "title": "Form 10-K FY2026：Revenue and Long-lived Assets by Region",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R84.htm",
+      "date": "2026-02-25"
+    },
+    "s6": {
+      "title": "CFO Commentary on Third Quarter Fiscal 2027 Results",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+      "date": "2026-11-17"
+    },
+    "s7": {
+      "title": "NVIDIA Kicks Off the Next Generation of AI With Rubin",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer",
+      "date": "2026-01-05"
+    },
+    "s8": {
+      "title": "NVIDIA Number of Employees（1996–2026）",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/stocks/nvda/employees/",
+      "date": null
+    },
+    "s9": {
+      "title": "Our History: Innovations Over the Years",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+      "date": null
+    },
+    "s10": {
+      "title": "XBRL company concept：Revenues（CIK 1045810）",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+      "date": null
+    },
+    "s11": {
+      "title": "NVIDIA Market Cap",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/stocks/nvda/market-cap/",
+      "date": "2026-12-29"
+    },
+    "s12": {
+      "title": "Nvidia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nvidia",
+      "date": null
+    },
+    "s13": {
+      "title": "GeForce 256",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/GeForce_256",
+      "date": null
+    },
+    "s14": {
+      "title": "NVIDIA Form 10-Q FY1999（IPO 募資金額）",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000089843099003541/0000898430-99-003541.txt",
+      "date": "1999"
+    },
+    "s15": {
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+      "date": "2026-02-25"
+    },
+    "s16": {
+      "title": "NVIDIA Delivers DGX-1 Supercomputer-in-a-Box to OpenAI",
+      "publisher": "TOP500",
+      "url": "https://top500.org/news/nvidia-delivers-dgx-1-supercomputer-in-a-box-to-openai/",
+      "date": "2016-08"
+    },
+    "s17": {
+      "title": "NVIDIA Completes Acquisition of Mellanox",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-completes-acquisition-of-mellanox-creating-major-force-driving-next-gen-data-centers",
+      "date": "2020-04-27"
+    },
+    "s18": {
+      "title": "NVIDIA and SoftBank Group Announce Termination of NVIDIA’s Acquisition of Arm Limited",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-termination-of-nvidias-acquisition-of-arm-limited",
+      "date": "2022-02-07"
+    },
+    "s18a": {
+      "title": "NVIDIA and Supply Chain Partners Expand Capacity to Accelerate AI Infrastructure Buildout",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+      "date": "2026-10-21"
+    },
+    "s19": {
+      "title": "NVIDIA Vera Rubin Ramps Into Full Production to Power Agentic AI Factories Worldwide",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory",
+      "date": "2026-05-31"
+    },
+    "s19a": {
+      "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+      "date": "2026-12-01"
+    },
+    "s20": {
+      "title": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
+      "publisher": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/",
+      "date": "2026-11-16"
+    },
+    "s21": {
+      "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+      "date": "2026-11-23"
+    },
+    "s22": {
+      "title": "NVIDIA Announces CEO Transition",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+      "date": "2026-11-12"
+    },
+    "s23": {
+      "title": "NVIDIA Form 8-K (Item 5.02) dated December 7, 2026",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+      "date": "2026-12-09"
+    },
+    "s24": {
+      "title": "NVIDIA Form 12b-25 (NT 10-Q)",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "date": "2026-12-04"
+    },
+    "s25": {
+      "title": "NVIDIA Sustainability Report Fiscal Year 2026",
+      "publisher": "NVIDIA",
+      "url": "https://images.nvidia.com/aem-dam/Solutions/documents/NVIDIA-Sustainability-Report-Fiscal-Year-2026.pdf",
+      "date": "2026"
+    },
+    "s26": {
+      "title": "NVIDIA Definitive Proxy Statement (DEF 14A) 2026",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000036/nvda-20260512.htm",
+      "date": "2026-05-12"
+    },
+    "s27": {
+      "title": "60 direct reports, but no 1-on-1 meetings: Jensen Huang’s unconventional leadership style",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2024/11/12/jensen-huang-nvidia-ceo-leadership-mpp",
+      "date": "2024-11-12"
+    },
+    "s28": {
+      "title": "Nvidia Pulls Forward Pay Raises to Stem Staff Departures",
+      "publisher": "Seoul Economic Daily（引述《金融時報》）",
+      "url": "https://en.sedaily.com/world/2026/11/19/nvidia-pulls-forward-pay-raises-to-stem-staff-departures",
+      "date": "2026-11-19"
+    },
+    "s29": {
+      "title": "Nvidia certifies Samsung, SK Hynix and Micron for Vera Rubin HBM4 supply",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/nvidia-certifies-samsung-sk-hynix-133001560.html",
+      "date": "2026-06-05"
+    },
+    "s30": {
+      "title": "NVIDIA Announces a $150 Billion Share Repurchase Authorization Increase",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-a-150-billion-share-repurchase-authorization-increase",
+      "date": "2026-09-28"
+    },
+    "s31": {
+      "title": "NVIDIA to Acquire Hugging Face",
+      "publisher": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
+      "date": "2026-09-03"
+    },
+    "s32": {
+      "title": "Nvidia’s $13 Billion Hugging Face Deal Faces EU Antitrust Review",
+      "publisher": "PYMNTS",
+      "url": "https://www.pymnts.com/cpi-posts/nvidias-13-billion-hugging-face-deal-faces-eu-antitrust-review/",
+      "date": "2026-12-21"
+    },
+    "s33": {
+      "title": "NVIDIA Guarantees SB Energy’s PORTS-Pike Technology Campus in Ohio",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-guarantees-sb-energy-s-ports-pike-technology-campus-in-ohio-to-exclusively-host-nvidia-ai-compute",
+      "date": "2026-08-17"
+    },
+    "s34": {
+      "title": "Jensen Huang（主管簡歷）",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/bios/jensen-huang",
+      "date": null
+    },
+    "s34b": {
+      "title": "Colette Kress（主管簡歷）",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/bios/colette-kress",
+      "date": null
+    },
+    "s34c": {
+      "title": "Debora Shoquist（主管簡歷）",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/bios/debora-shoquist",
+      "date": null
+    },
+    "s34d": {
+      "title": "Nick Parker（主管簡歷）",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/bios/nick-parker",
+      "date": null
+    },
+    "s34e": {
+      "title": "Tim Teter（主管簡歷）",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/bios/tim-teter",
+      "date": null
+    },
+    "s35": {
+      "title": "Nvidia’s market cap tops $1 trillion",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2023/05/30/nvidia-hits-trillion-dollar-mark/",
+      "date": "2023-05-30"
+    },
+    "s36": {
+      "title": "Nvidia Becomes the First Company to Reach a $5 Trillion Market Value",
+      "publisher": "Entrepreneur",
+      "url": "https://www.entrepreneur.com/business-news/nvidia-becomes-the-first-to-pass-5-trillion-in-market-value",
+      "date": "2025-10-29"
+    },
+    "s37": {
+      "title": "NVIDIA and TSMC Celebrate First NVIDIA Blackwell Wafer Produced in the US",
+      "publisher": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/tsmc-blackwell-manufacturing/",
+      "date": "2025-10-17"
+    },
+    "s38": {
+      "title": "NVIDIA GB300 NVL72",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/data-center/gb300-nvl72/",
+      "date": null
+    },
+    "s39": {
+      "title": "NVIDIA Vera Rubin Opens Agentic AI Frontier",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-vera-rubin-platform",
+      "date": "2026-03-16"
+    },
+    "s40": {
+      "title": "NVIDIA Groq 3 LPX Now in Full Production",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-groq-3-lpx-now-in-full-production-with-world-class-speed-for-agentic-ai",
+      "date": "2026-08-24"
+    },
+    "s41": {
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "date": "2026-12-01"
+    },
+    "s42": {
+      "title": "NVIDIA and MediaTek Deepen Long-Standing Partnership",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms",
+      "date": "2026-08-31"
+    },
+    "s43": {
+      "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "date": "2026-12-01"
+    },
+    "s44": {
+      "title": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "publisher": "Hugging Face",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "date": "2026-10-15"
+    },
+    "s45": {
+      "title": "Two GTX 580s in SLI are responsible for the AI we have today",
+      "publisher": "Tom’s Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/two-gtx-580s-in-sli-are-responsible-for-the-ai-we-have-today-nvidias-huang-revealed-that-the-invention-of-deep-learning-began-with-two-flagship-fermi-gpus-in-2012",
+      "date": "2025-12"
+    },
+    "s46": {
+      "title": "United States New Export Controls on Advanced Computing and Semiconductors to China",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/United_States_New_Export_Controls_on_Advanced_Computing_and_Semiconductors_to_China",
+      "date": null
+    },
+    "s47": {
+      "title": "Nvidia to join Dow Jones Industrial Average, replacing rival chipmaker Intel",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/business/nvidia-replaces-intel-dow-jones-rcna178524",
+      "date": "2024-11-01"
+    },
+    "s48": {
+      "title": "Nvidia Hits a $3 Trillion Market Cap Ahead of Its 10-for-1 Stock Split",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2024/06/05/nvidia-generative-ai-stock-split",
+      "date": "2024-06-05"
+    },
+    "s49": {
+      "title": "Nvidia issues fast-vesting stock grants to retain staff after rout, Bloomberg says",
+      "publisher": "Investing.com（引述彭博）",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-issues-fastvesting-stock-grants-to-retain-staff-after-rout-bloomberg-says-5065733",
+      "date": "2026-12-03"
+    },
+    "s50": {
+      "title": "Nvidia recruits longtime Microsoft sales leader Nick Parker with $40M pay package",
+      "publisher": "GeekWire",
+      "url": "https://www.geekwire.com/2026/nvidia-recruits-longtime-microsoft-sales-leader-nick-parker-with-40m-pay-package/",
+      "date": "2026"
+    },
+    "s51": {
+      "title": "直擊輝達員工大會！黃仁勳揭新總部「星群」預計 2030 進駐",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/91057/nvidia-taiwan-constellation",
+      "date": "2026-05-27"
+    },
+    "s52": {
+      "title": "Chips export package cleared for Trump’s signature",
+      "publisher": "Roll Call",
+      "url": "https://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature",
+      "date": "2026-12-21"
+    },
+    "s53": {
+      "title": "Trump refuses to sign Export Controls Modernization Act of 2026",
+      "publisher": "Fox Business",
+      "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
+      "date": "2026-12-27"
+    },
+    "s54": {
+      "title": "Nvidia stops selling GPUs to regional cloud providers",
+      "publisher": "ITdaily",
+      "url": "https://itdaily.com/news/cloud/nvidia-owned-systems-regional-cloud-providers/",
+      "date": "2026-12-11"
+    },
+    "s55": {
+      "title": "XBRL company concept：NetIncomeLoss（CIK 1045810）",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+      "date": null
+    },
+    "s56": {
+      "title": "NVIDIA Form 10-K FY2021（FY2019 營收）",
+      "publisher": "NVIDIA（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581021000010/nvda-20210131.htm",
+      "date": null
+    }
+  }
+}

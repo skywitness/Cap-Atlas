@@ -1,0 +1,1561 @@
+{
+  "slug": "broadcom",
+  "nameZh": "博通",
+  "nameEn": "Broadcom",
+  "legal": "Broadcom Inc.",
+  "ticker": "NASDAQ: AVGO",
+  "listed": true,
+  "ipo": {
+    "date": "2009-08-06",
+    "note": "以 Avago Technologies 之名上市，每股 15 美元；原 Broadcom Corp. 另於 1998 年上市"
+  },
+  "founded": "1961",
+  "founders": [
+    "惠普 HP Associates（1961 年前身）",
+    "Henry Samueli（原 Broadcom Corp.，1991 年）",
+    "Henry Nicholas（原 Broadcom Corp.，1991 年）"
+  ],
+  "hq": {
+    "zh": "美國加州帕羅奧圖",
+    "lat": 37.4025,
+    "lng": -122.1445
+  },
+  "ceo": {
+    "name": "Hock Tan（陳福陽）",
+    "since": "2006-03",
+    "note": "生於馬來西亞檳城；主導公司 20 年來的併購"
+  },
+  "tagline": "替大型 AI 公司設計客製晶片，另賣網路晶片與 VMware",
+  "summary": "博通有兩門生意：為 Google、Anthropic、OpenAI 與 Meta 設計客製 AI 晶片並供應網路晶片，以及販售 VMware 等企業軟體。FY2026 營收 1,065 億美元，年增 67%，其中 AI 半導體 580 億，增加近兩倍。公司由惠普半導體部門與 1991 年創立的原 Broadcom 合併而成。前五大終端客戶占營收一半。",
+  "asOf": "2026-12-30",
+  "facts": [
+    {
+      "label": "FY2026 營收",
+      "value": "1,065 億美元",
+      "note": "年增 67%，淨利 455 億美元（財年結束於 2026-11-01）",
+      "src": [
+        "s1"
+      ]
+    },
+    {
+      "label": "FY2026 AI 半導體營收",
+      "value": "580 億美元",
+      "note": "年增 188%，占總營收約 54%",
+      "src": [
+        "s2"
+      ]
+    },
+    {
+      "label": "最新一季營收",
+      "value": "354 億美元",
+      "note": "FY2026 Q4，年增 97%；AI 半導體 223 億美元",
+      "src": [
+        "s1"
+      ]
+    },
+    {
+      "label": "員工",
+      "value": "約 31,000 人",
+      "note": "2026-11-01；約 58% 做研發，一年減少約 2,000 人",
+      "src": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "label": "已簽約、尚未認列的營收",
+      "value": "1,860 億美元",
+      "note": "截至 2026-11-01，約 35% 預計 12 個月內認列",
+      "src": [
+        "s5"
+      ]
+    },
+    {
+      "label": "前五大終端客戶",
+      "value": "約占營收 50%",
+      "note": "FY2026，前一年約 40%",
+      "src": [
+        "s3"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "今天的博通有兩條血脈。一條從惠普 1961 年的半導體部門開始，經安捷倫、Avago 一路併購長大；另一條是兩位加州大學洛杉磯分校（UCLA）師生 1991 年創立的 Broadcom Corp.。2016 年 Avago 買下 Broadcom，改用對方的名字，再把同一套併購手法用到企業軟體上。",
+    "eras": [
+      {
+        "years": "1961–1998",
+        "title": "惠普做 LED 與光通訊，UCLA 師生另創 Broadcom",
+        "body": "惠普 1961 年成立半導體部門 HP Associates，後來推出 LED 點矩陣顯示器與光纖收發器。另一條線在南加州：1991 年 UCLA 教授 Henry Samueli 與學生 Henry Nicholas 創立 Broadcom Corp.，做有線電視數據機等寬頻晶片，1998 年在 Nasdaq 上市。",
+        "src": [
+          "s6",
+          "s7",
+          "s8"
+        ]
+      },
+      {
+        "years": "1999–2008",
+        "title": "惠普分拆安捷倫，私募基金買下晶片部門成立 Avago",
+        "body": "1999 年惠普把儀器與半導體事業分拆為安捷倫。2005 年安捷倫以 26.6 億美元把晶片部門賣給 KKR 與 Silver Lake，新公司取名 Avago，隔年由陳福陽接任執行長。原 Broadcom 則靠寬頻、Wi-Fi、藍牙與交換器晶片壯大，並控告高通侵權，2009 年和解取得 8.91 億美元。",
+        "src": [
+          "s9",
+          "s6",
+          "s8",
+          "s3"
+        ]
+      },
+      {
+        "years": "2009–2016",
+        "title": "Avago 上市後連續併購，買下比自己大的 Broadcom",
+        "body": "2009 年 Avago 以每股 15 美元上市。2014 年以 66 億美元買下做客製晶片起家的 LSI，連帶取得源自貝爾實驗室與朗訊的 Agere。2015 年宣布以 370 億美元收購 Broadcom Corp.，2016 年 2 月完成。公司沿用 Broadcom 的名字，股票代號留用 AVGO。",
+        "src": [
+          "s10",
+          "s11",
+          "s7",
+          "s8",
+          "s3"
+        ]
+      },
+      {
+        "years": "2017–2022",
+        "title": "併高通被川普擋下，轉買大型主機與資安軟體",
+        "body": "2017 年博通出價逾千億美元要買高通，隔年 3 月川普以國安為由下令禁止。公司把註冊地從新加坡遷回美國，改買企業軟體：2018 年以 189 億美元買下大型主機軟體商 CA，2019 年以 107 億美元買下賽門鐵克的企業資安部門。2022 年 5 月再宣布收購 VMware。",
+        "src": [
+          "s7",
+          "s12"
+        ]
+      },
+      {
+        "years": "2023–2026",
+        "title": "買下 VMware，客製 AI 晶片一年營收破 500 億",
+        "body": "2023 年 11 月以 690 億美元買下 VMware，軟體一度占營收四成。生成式 AI 興起後，Google、Anthropic、OpenAI 與 Meta 都找博通設計專用晶片，AI 半導體營收從 FY2025 的 200 億美元增到 FY2026 的 580 億，市值在 2026 年 4 月突破 2 兆美元。",
+        "src": [
+          "s7",
+          "s2",
+          "s31",
+          "s14"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1961",
+        "title": "惠普成立半導體部門 HP Associates",
+        "body": "博通這條線的起點，早期做 LED 與光電元件。",
+        "kind": "founding",
+        "src": [
+          "s7",
+          "s6"
+        ]
+      },
+      {
+        "date": "1991",
+        "title": "UCLA 師生創立 Broadcom Corp.",
+        "body": "教授 Henry Samueli 與學生 Henry Nicholas，1995 年搬到爾灣。",
+        "kind": "founding",
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "date": "1998",
+        "title": "原 Broadcom 在 Nasdaq 上市",
+        "body": "股票代號 BRCM，2016 年併入 Avago 後停用。",
+        "kind": "finance",
+        "src": [
+          "s8",
+          "s7"
+        ]
+      },
+      {
+        "date": "1999",
+        "title": "惠普分拆安捷倫，半導體部門一併劃出",
+        "body": "安捷倫上市時是矽谷當時規模最大的 IPO。",
+        "kind": "deal",
+        "src": [
+          "s9"
+        ]
+      },
+      {
+        "date": "2005-12-01",
+        "title": "KKR 等私募基金成立 Avago",
+        "body": "與 Silver Lake 以 26.6 億美元買下安捷倫的半導體部門。",
+        "kind": "deal",
+        "src": [
+          "s9",
+          "s7"
+        ]
+      },
+      {
+        "date": "2006-03",
+        "title": "陳福陽接任 Avago 執行長",
+        "body": "之前是 Integrated Circuit Systems 執行長，至今仍在任。",
+        "kind": "people",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "date": "2009-08-06",
+        "title": "Avago 上市，每股 15 美元",
+        "body": "連同老股東釋股共 6.48 億美元，當時是全年第二大 IPO。",
+        "kind": "finance",
+        "src": [
+          "s10"
+        ]
+      },
+      {
+        "date": "2014-05-06",
+        "title": "以 66 億美元買下 LSI",
+        "body": "取得儲存晶片與客製晶片業務，員工從 4,800 人增到 8,400 人。",
+        "kind": "deal",
+        "src": [
+          "s11",
+          "s4"
+        ]
+      },
+      {
+        "date": "2016-02-01",
+        "title": "Avago 完成收購 Broadcom Corp.",
+        "body": "交易額 370 億美元，公司改名 Broadcom Limited。",
+        "kind": "deal",
+        "src": [
+          "s8",
+          "s7"
+        ]
+      },
+      {
+        "date": "2017-11-02",
+        "title": "宣布把註冊地從新加坡遷回美國",
+        "body": "同年完成收購儲存網路商 Brocade，並更名 Broadcom Inc.。",
+        "kind": "policy",
+        "src": [
+          "s7",
+          "s6"
+        ]
+      },
+      {
+        "date": "2018-03-12",
+        "title": "川普下令禁止博通收購高通",
+        "body": "出價約 1,170 億美元，理由是國家安全。",
+        "kind": "policy",
+        "src": [
+          "s7",
+          "s12"
+        ]
+      },
+      {
+        "date": "2018-11-05",
+        "title": "189 億美元買下軟體商 CA",
+        "body": "第一次大舉進入企業軟體，主力是大型主機工具。",
+        "kind": "deal",
+        "src": [
+          "s7"
+        ]
+      },
+      {
+        "date": "2019-11-04",
+        "title": "以 107 億美元買下賽門鐵克企業資安部門",
+        "body": "消費者防毒業務留在原公司。",
+        "kind": "deal",
+        "src": [
+          "s7"
+        ]
+      },
+      {
+        "date": "2023-11-22",
+        "title": "以 690 億美元完成收購 VMware",
+        "body": "審查費時 18 個月，中國是最後一個放行的國家。",
+        "kind": "deal",
+        "src": [
+          "s7",
+          "s13"
+        ]
+      },
+      {
+        "date": "2024-12-13",
+        "title": "市值首次突破 1 兆美元",
+        "body": "財報公布後股價單日漲約 24%，是上市以來最大漲幅。",
+        "kind": "finance",
+        "src": [
+          "s13"
+        ]
+      },
+      {
+        "date": "2025-06-03",
+        "title": "交換晶片 Tomahawk 6 開始出貨",
+        "body": "首顆 102.4 Tbps 乙太網路晶片，頻寬是前一代兩倍，2026 年 3 月量產。",
+        "kind": "product",
+        "src": [
+          "s16",
+          "s17"
+        ]
+      },
+      {
+        "date": "2025-10-13",
+        "title": "與 OpenAI 宣布部署 10 GW 自研加速器",
+        "body": "10 GW 指機房用電規模，預計 2029 年底前完成。",
+        "kind": "deal",
+        "src": [
+          "s18"
+        ]
+      },
+      {
+        "date": "2026-04-06",
+        "title": "與 Google 簽下未來世代 TPU 長約",
+        "body": "機櫃網路元件供應到 2031 年；Anthropic 2027 年起再取得約 3.5 GW。",
+        "kind": "deal",
+        "src": [
+          "s19"
+        ]
+      },
+      {
+        "date": "2026-06-24",
+        "title": "發表 OpenAI 晶片 Jalapeño",
+        "body": "OpenAI 首款自研晶片，從設計到送交製造約 9 個月。",
+        "kind": "product",
+        "src": [
+          "s20"
+        ]
+      },
+      {
+        "date": "2026-10-26",
+        "title": "為 Anthropic 融資案提供擔保",
+        "body": "630 億美元用來買博通晶片再出租，博通最高責任約 430 億美元。",
+        "kind": "finance",
+        "src": [
+          "s21",
+          "s22"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2024-12-13",
+      "value": 1,
+      "note": "第八家市值破 1 兆美元的美國科技公司",
+      "src": [
+        "s13"
+      ]
+    },
+    {
+      "date": "2026-04-22",
+      "value": 2,
+      "note": "Google 發表第八代 TPU 當天，美國第六家；12 月 29 日約 1.90 兆美元",
+      "src": [
+        "s14",
+        "s15"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "財年結束於最接近 10 月 31 日的星期日。FY2015 以前是 Avago 的數字，不含原 Broadcom Corp.；FY2013、FY2018、FY2024 為 53 週。",
+    "rows": [
+      {
+        "fy": "FY2009",
+        "revenue": 14.8,
+        "netIncome": -0.4
+      },
+      {
+        "fy": "FY2010",
+        "revenue": 20.9,
+        "netIncome": 4.2
+      },
+      {
+        "fy": "FY2011",
+        "revenue": 23.4,
+        "netIncome": 5.5
+      },
+      {
+        "fy": "FY2012",
+        "revenue": 23.6,
+        "netIncome": 5.6
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 25.2,
+        "netIncome": 5.5
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 42.7,
+        "netIncome": 2.6
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 68.2,
+        "netIncome": 13.6
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 132.4,
+        "netIncome": -17.4
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 176.4,
+        "netIncome": 16.9
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 208.5,
+        "netIncome": 122.6
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 226.0,
+        "netIncome": 27.2
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 238.9,
+        "netIncome": 29.6
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 274.5,
+        "netIncome": 67.4
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 332.0,
+        "netIncome": 115.0
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 358.2,
+        "netIncome": 140.8
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 515.7,
+        "netIncome": 59.0
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 638.9,
+        "netIncome": 231.3
+      },
+      {
+        "fy": "FY2026",
+        "revenue": 1065.3,
+        "netIncome": 454.7
+      }
+    ],
+    "src": [
+      "s23",
+      "s24",
+      "s25",
+      "s26",
+      "s27",
+      "s28",
+      "s29",
+      "s1"
+    ]
+  },
+  "latestQuarter": {
+    "label": "FY2026 Q4（2026-08-03 至 11-01）",
+    "revenue": 354.4,
+    "yoy": 96.7,
+    "netIncome": 157.2,
+    "grossMargin": 67.7,
+    "opMargin": 54.8,
+    "src": [
+      "s1"
+    ]
+  },
+  "segments": [
+    {
+      "id": "product",
+      "title": "依業務別",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "AI 半導體",
+          "value": 580.0,
+          "prev": 200.0,
+          "desc": "客製 AI 加速器與 AI 網路晶片；Google 與 Anthropic 大量拉貨，年增 188%"
+        },
+        {
+          "name": "基礎架構軟體",
+          "value": 316.3,
+          "prev": 270.3,
+          "desc": "VMware、大型主機與資安軟體；VMware 私有雲合約帶動，年增 17%"
+        },
+        {
+          "name": "其他半導體",
+          "value": 169.0,
+          "prev": 168.6,
+          "desc": "手機無線、寬頻、伺服器儲存與工業晶片，兩年營收幾乎持平"
+        }
+      ],
+      "note": "財報只分半導體（FY2026 為 749.0 億美元）與軟體兩個部門。AI 半導體是公司法說會公布的整數，「其他半導體」是半導體部門減去 AI 的差額，為約略值。",
+      "src": [
+        "s30",
+        "s2",
+        "s31",
+        "s33"
+      ]
+    },
+    {
+      "id": "type",
+      "title": "依收入型態",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "產品",
+          "value": 854.8,
+          "prev": 448.5,
+          "desc": "晶片、機櫃元件與部分軟體授權，一次交貨一次認列，年增 91%"
+        },
+        {
+          "name": "訂閱與服務",
+          "value": 210.5,
+          "prev": 190.4,
+          "desc": "VMware 訂閱、軟體維護與技術支援，按合約期間認列，年增 11%"
+        }
+      ],
+      "note": null,
+      "src": [
+        "s32"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依出貨地",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "台灣",
+          "value": 257.9,
+          "prev": 64.5,
+          "desc": "晶片送到台灣裝進伺服器等設備再出口，一年增為四倍，成為最大交貨地"
+        },
+        {
+          "name": "新加坡",
+          "value": 219.0,
+          "prev": 108.0,
+          "desc": "交貨地點，貨物多數再裝進美國與歐洲客戶的設備，年增一倍"
+        },
+        {
+          "name": "美國",
+          "value": 184.5,
+          "prev": 165.1,
+          "desc": "美洲營收過半是軟體訂閱與服務，硬體多在亞洲交貨，年增 12%"
+        },
+        {
+          "name": "中國（含香港）",
+          "value": 144.7,
+          "prev": 111.6,
+          "desc": "電子產品組裝集中地，占營收比重從 17% 降到 14%"
+        },
+        {
+          "name": "其他地區",
+          "value": 259.2,
+          "prev": 189.8,
+          "desc": "歐洲、中東、非洲與其餘亞太、美洲國家合計，年增 37%"
+        }
+      ],
+      "note": "以貨物送達或交付地計算。公司說，送到台灣、新加坡與中國的產品，多數裝進美歐客戶的設備。",
+      "src": [
+        "s30",
+        "s3",
+        "s32"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "客製 AI 加速器（XPU）",
+      "tag": "AI 晶片",
+      "body": "客戶決定架構，博通把設計變成能量產的晶片。最大宗是 Google TPU，歷代都由博通參與開發；第七代 Ironwood 供應 Google 與 Anthropic，推論用的 TPU v8i 在 2026 年中開始出貨。",
+      "stat": {
+        "value": "約 75%",
+        "label": "占 FY2026 Q4 AI 半導體營收"
+      },
+      "src": [
+        "s2",
+        "s33",
+        "s7"
+      ]
+    },
+    {
+      "name": "Jalapeño",
+      "tag": "OpenAI 自研晶片",
+      "body": "OpenAI 的第一款晶片，專門執行大型語言模型。博通負責晶片實作與網路，Celestica 負責板卡與機櫃。博通說 2027 年預計部署 1.3 GW（十億瓦，衡量機房用電規模）。",
+      "stat": {
+        "value": "9 個月",
+        "label": "從設計到送交製造"
+      },
+      "src": [
+        "s20",
+        "s33"
+      ]
+    },
+    {
+      "name": "Tomahawk 與 Jericho",
+      "tag": "乙太網路晶片",
+      "body": "資料中心交換器與路由器的核心晶片。Tomahawk 6 每秒可傳 102.4 Tb，2026 年 3 月量產；Jericho4 能把相距 100 公里以上的機房連成同一個 AI 叢集。Tomahawk 7 已完成設計。",
+      "stat": {
+        "value": "102.4 Tbps",
+        "label": "Tomahawk 6 交換容量"
+      },
+      "src": [
+        "s17",
+        "s34",
+        "s33"
+      ]
+    },
+    {
+      "name": "共同封裝光學與光元件",
+      "tag": "光通訊",
+      "body": "把光學引擎和交換晶片封裝在一起，省下插拔式光模組的耗電。第三代產品 Davisson 採用台積電的光學引擎技術，公司稱光互連功耗比傳統模組低約 70%。博通也賣雷射與光感測元件。",
+      "stat": {
+        "value": "約 70%",
+        "label": "光互連功耗降幅"
+      },
+      "src": [
+        "s35",
+        "s3"
+      ]
+    },
+    {
+      "name": "手機無線晶片",
+      "tag": "無線通訊",
+      "body": "Wi-Fi、藍牙晶片與 FBAR 射頻濾波器（過濾手機訊號的元件），主要客戶是蘋果。濾波器在科羅拉多州柯林斯堡等自家工廠生產。2026 年 7 月雙方把合作延長到 2031 年。",
+      "stat": {
+        "value": "至 2031 年",
+        "label": "與蘋果的供應合約"
+      },
+      "src": [
+        "s36",
+        "s37",
+        "s3"
+      ]
+    },
+    {
+      "name": "VMware Cloud Foundation",
+      "tag": "私有雲軟體",
+      "body": "讓企業在自己的機房建立類似公有雲的環境，把運算、儲存與網路打包成一套訂閱。博通收購後停賣永久授權。2026 年 5 月推出 9.1 版，加入執行 AI 推論的功能。",
+      "stat": {
+        "value": "316 億美元",
+        "label": "FY2026 基礎架構軟體營收"
+      },
+      "src": [
+        "s1",
+        "s38",
+        "s39"
+      ]
+    },
+    {
+      "name": "大型主機、資安與儲存網路軟體",
+      "tag": "企業軟體",
+      "body": "來自 CA、賽門鐵克與 Brocade 三筆收購。客戶以銀行、政府機構、電信與零售業的大型企業為主，產品包括大型主機管理工具、端點防護與光纖通道交換器。",
+      "stat": {
+        "value": "94%",
+        "label": "軟體毛利率（FY2026 Q4，非 GAAP）"
+      },
+      "src": [
+        "s3",
+        "s2"
+      ]
+    },
+    {
+      "name": "伺服器儲存、寬頻與工業晶片",
+      "tag": "其他半導體",
+      "body": "包括伺服器內部的 PCIe 交換晶片、硬碟控制晶片、有線電視機上盒與光纖上網晶片，以及工廠用的感測與隔離元件。成長平緩，FY2026 第四季非 AI 半導體合計 43 億美元。",
+      "stat": {
+        "value": "43 億美元",
+        "label": "FY2026 Q4 非 AI 半導體營收"
+      },
+      "src": [
+        "s3",
+        "s2"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "博通的員工數主要隨併購跳動。買下 VMware 後從 2 萬人增到 3.7 萬人，之後兩年裁掉與流失約 6,000 人，FY2026 底剩約 3.1 萬人，營收同期翻倍。北美占 48%、亞洲 37%、歐洲中東非洲 15%。",
+    "headcount": [
+      {
+        "year": "2009",
+        "count": 3200,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2012",
+        "count": 3600,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2013",
+        "count": 4800,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2014",
+        "count": 8400,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 8200,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 15700,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 14000,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 15000,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 19000,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 21000,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 20000,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 20000,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 20000,
+        "src": [
+          "s4",
+          "s40"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 37000,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 33000,
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "year": "2026",
+        "count": 31000,
+        "src": [
+          "s4",
+          "s3"
+        ]
+      }
+    ],
+    "headcountNote": "各財年底（10 月底至 11 月初）約略人數；2015 年以前為 Avago。",
+    "points": [
+      {
+        "title": "兩年少了 6,000 人，三年重組費用逾 27 億美元",
+        "body": "員工數從 FY2024 底的 37,000 人降到 FY2026 底的 31,000 人。重組費用三個財年分別是 17.9 億、6.0 億與 3.8 億美元，大部分是資遣費。",
+        "src": [
+          "s4",
+          "s41"
+        ]
+      },
+      {
+        "title": "VMware 原有 38,000 人，兩年後剩約 16,000 人",
+        "body": "《商業內幕》2025 年 3 月估算，人數比 2023 年初少了一半以上，原因包括裁員、出售終端運算部門、強制回辦公室與自然離職。博通沒有公布這個數字。",
+        "src": [
+          "s42"
+        ]
+      },
+      {
+        "title": "收購後要求住在辦公室 50 哩內的人進辦公室",
+        "body": "《財星》報導，陳福陽在 2023 年 11 月收購完成後的員工會議宣布，只有常跑客戶的業務等少數人能遠距。VMware 原本允許長期在家工作。",
+        "src": [
+          "s43"
+        ]
+      },
+      {
+        "title": "自願離職率 2.9%，低於科技業水準",
+        "body": "FY2026 全球自願離職率約 2.9%，FY2025 為 4.1%；公司引用怡安（Aon）調查，科技業中位數為 10.1%。這項數字不含裁員。",
+        "src": [
+          "s3",
+          "s44"
+        ]
+      },
+      {
+        "title": "員工年薪中位數 37.8 萬美元，執行長是 543 倍",
+        "body": "FY2025 員工總薪酬中位數 378,281 美元，含股票。陳福陽同年總薪酬 2.05 億美元，大部分是涵蓋 FY2028 至 FY2030 的一次性股票獎勵。",
+        "src": [
+          "s44"
+        ]
+      },
+      {
+        "title": "2026 年 12 月再裁總部 122 人",
+        "body": "公司向加州申報，帕羅奧圖總部的裁員 2027 年 2 月 12 日生效。申報前不久，VMware 旗下開源軟體團隊 Bitnami 的工程師也遭裁撤；公司未回應媒體。",
+        "src": [
+          "s45"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Hock Tan（陳福陽）",
+        "role": "總裁暨執行長",
+        "note": "2006 年 3 月上任，生於檳城，麻省理工機械系與哈佛 MBA 畢業",
+        "src": [
+          "s3",
+          "s12"
+        ]
+      },
+      {
+        "name": "Charlie Kawwas",
+        "role": "半導體解決方案事業群總裁",
+        "note": "原 LSI 全球業務主管，2014 年隨收購加入，2022 年 7 月接任現職",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "name": "Ram Velaga",
+        "role": "基礎架構軟體事業群總裁",
+        "note": "帶領核心交換晶片部門近 10 年，2026 年 1 月轉任軟體事業群主管",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "name": "Amie Thuener",
+        "role": "財務長",
+        "note": "2026 年 6 月上任，之前在 Alphabet 擔任會計長約 8 年",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "name": "Mark Brazeal",
+        "role": "法務暨企業事務長",
+        "note": "2021 年 12 月起任現職，曾任記憶體廠 SanDisk 法務長",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "name": "Henry Samueli",
+        "role": "董事長",
+        "note": "1991 年共同創辦原 Broadcom Corp.，2018 年起擔任合併後公司的董事長",
+        "src": [
+          "s44",
+          "s8"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "intro": "博通自己設計晶片，製造多半外包，FY2026 絕大部分晶圓出自台積電；只有射頻濾波器與雷射等特殊元件在美國與新加坡自製。五家材料供應商占採購額四分之三以上，記憶體、載板與先進封裝是眼前最緊的環節。",
+    "upstream": [
+      {
+        "name": "台積電",
+        "country": "台灣",
+        "tier": "晶片製造",
+        "body": "FY2025 生產博通約 95% 的委外晶圓，FY2026 年報改稱絕大多數；也做封裝與測試",
+        "src": [
+          "s3",
+          "s47"
+        ]
+      },
+      {
+        "name": "三星電子",
+        "country": "南韓",
+        "tier": "記憶體",
+        "body": "供應 AI 加速器用的 HBM；2026 年 7 月簽備忘錄，記憶體與晶圓代工合作估逾 2,000 億美元",
+        "src": [
+          "s48",
+          "s49"
+        ]
+      },
+      {
+        "name": "SK 海力士",
+        "country": "南韓",
+        "tier": "記憶體",
+        "body": "韓國媒體報導，2025 年上半年供應 Google TPU 所需 HBM 的最大宗，下半年被三星超過",
+        "src": [
+          "s49"
+        ]
+      },
+      {
+        "name": "日月光",
+        "country": "台灣",
+        "tier": "設備與組裝",
+        "body": "年報列名的封裝測試夥伴，旗下矽品（SPIL）也在名單上",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "name": "艾克爾",
+        "country": "美國",
+        "tier": "設備與組裝",
+        "body": "年報列名的封裝與測試代工廠，把台積電做好的晶圓封裝成可出貨的晶片",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "name": "鴻海",
+        "country": "台灣",
+        "tier": "設備與組裝",
+        "body": "年報列名的組裝與測試代工廠，協助把晶片做成板卡與模組",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "name": "Celestica",
+        "country": "加拿大",
+        "tier": "設備與組裝",
+        "body": "負責 OpenAI 晶片 Jalapeño 的板卡、機櫃與系統整合，博通則負責晶片與網路",
+        "src": [
+          "s20"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "Alphabet",
+        "country": "美國",
+        "body": "Google TPU 的長期合作對象，2026 年 4 月簽下未來世代 TPU 與供應到 2031 年的網路元件合約",
+        "src": [
+          "s19"
+        ]
+      },
+      {
+        "name": "Anthropic",
+        "country": "美國",
+        "body": "2026 年部署約 1 GW 的 Ironwood；博通預期 2027 年成為最大的 XPU 客戶",
+        "src": [
+          "s33",
+          "s19"
+        ]
+      },
+      {
+        "name": "OpenAI",
+        "country": "美國",
+        "body": "委託開發 Jalapeño，2027 年計畫部署 1.3 GW，兩家公司的長期目標是 10 GW",
+        "src": [
+          "s33",
+          "s18"
+        ]
+      },
+      {
+        "name": "Meta",
+        "country": "美國",
+        "body": "2026 年 4 月擴大合作開發 MTIA 晶片，第一階段承諾超過 1 GW",
+        "src": [
+          "s50"
+        ]
+      },
+      {
+        "name": "蘋果",
+        "country": "美國",
+        "body": "採用 Wi-Fi、藍牙與射頻元件，FY2023 占博通營收約 20%，之後年報不再單獨揭露",
+        "src": [
+          "s36",
+          "s40"
+        ]
+      },
+      {
+        "name": "文曄科技",
+        "country": "台灣",
+        "body": "晶片經銷商，FY2023 占營收 21%；FY2026 年報說有一家經銷商占 49%，未公布名稱",
+        "src": [
+          "s40",
+          "s30"
+        ]
+      },
+      {
+        "name": "智邦",
+        "country": "台灣",
+        "body": "網通設備代工廠，旗下鈺登（Edgecore）2026 年 2 月推出採用 Tomahawk 6 的交換器",
+        "src": [
+          "s51"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "客戶定架構",
+        "body": "Google 決定 TPU 要跑哪些模型、需要多少運算單元與記憶體，交出規格",
+        "place": "美國加州"
+      },
+      {
+        "title": "博通實體設計",
+        "body": "博通加上高速傳輸介面與記憶體介面等自有技術，把架構畫成可以製造的電路圖",
+        "place": "美國加州"
+      },
+      {
+        "title": "晶圓製造",
+        "body": "由台積電生產；博通先付款預訂 2027 與 2028 年的晶圓和記憶體",
+        "place": "台灣"
+      },
+      {
+        "title": "封裝與測試",
+        "body": "把運算晶片與三星、SK 海力士的 HBM 封在同一塊載板上，再逐顆測試",
+        "place": "台灣、南韓"
+      },
+      {
+        "title": "組裝成機櫃",
+        "body": "代工廠把 TPU 裝上板卡，接好博通的交換晶片、銅纜與液冷管線，做成整櫃",
+        "place": "台灣等亞洲工廠"
+      },
+      {
+        "title": "進駐機房",
+        "body": "裝進 Google 機房自用或出租，或由融資公司買下後租給 Anthropic",
+        "place": "美國"
+      }
+    ],
+    "stepsProduct": "Google TPU",
+    "taiwan": {
+      "body": "博通 FY2026 有 258 億美元的貨送到台灣，占營收 24%，前一年只有 65 億；同期 AI 半導體營收增加近兩倍。上游靠台積電、日月光、矽品與鴻海，下游有智邦做交換器、文曄做經銷。聯發科則是對手，替 Google 開發同一代的訓練用 TPU。",
+      "src": [
+        "s30",
+        "s3",
+        "s33",
+        "s51",
+        "s40"
+      ]
+    },
+    "risk": "絕大多數晶圓來自台積電一家，記憶體與載板又供不應求。博通因此簽下 1,305 億美元採購承諾，其中 965 億落在 FY2028；若 AI 客戶延後建機房，這些晶圓與記憶體會變成庫存。公司計畫 2027 年在新加坡自製載板，降低缺料風險。"
+  },
+  "strengths": [
+    {
+      "title": "客製晶片的量產經驗最久",
+      "body": "參與 Google TPU 歷代開發，FY2026 同時為三家客戶大量出貨三款加速器，FY2027 預計增為四款。美國五大前沿模型公司都與它往來。",
+      "src": [
+        "s2",
+        "s7"
+      ]
+    },
+    {
+      "title": "晶片與網路一起賣",
+      "body": "同時供應加速器與連接它們的交換晶片。Tomahawk 6 是第一顆 102.4 Tbps 乙太網路晶片，Meta 與 OpenAI 的機房都採用博通網路方案。",
+      "src": [
+        "s17",
+        "s50",
+        "s20"
+      ]
+    },
+    {
+      "title": "軟體帶來穩定現金",
+      "body": "基礎架構軟體 FY2026 營收 316 億美元，營業利益 257 億。全公司自由現金流 453 億美元，足以支付研發、還債與股利。",
+      "src": [
+        "s30",
+        "s1"
+      ]
+    },
+    {
+      "title": "未來營收已簽下不少合約",
+      "body": "2026 年 11 月初手上有 1,860 億美元尚未認列的合約。管理層把 FY2027 AI 營收目標從 1,150 億提高到 1,250 億美元。",
+      "src": [
+        "s5",
+        "s2"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "五個客戶占一半營收",
+      "body": "前五大終端客戶約占 FY2026 營收 50%，前一年約 40%。AI 半導體已占營收過半，AI 公司若融資不順或放慢建機房，博通會直接受影響。",
+      "src": [
+        "s3",
+        "s2"
+      ]
+    },
+    {
+      "title": "替客戶的租約作保",
+      "body": "兩筆 AI 機櫃租賃擔保全部部署後，最高責任分別約 430 億與 290 億美元。公司認為動用機率很低，2026 年 11 月初實際曝險 15 億美元。",
+      "src": [
+        "s22",
+        "s52",
+        "s2"
+      ]
+    },
+    {
+      "title": "客戶改用自己的團隊或別家設計",
+      "body": "年報把客戶自行完成後段設計列為風險。Google 第八代 TPU 已分兩款，訓練用的 v8t 交給聯發科。",
+      "src": [
+        "s3",
+        "s33"
+      ]
+    },
+    {
+      "title": "VMware 漲價惹怒客戶",
+      "body": "歐洲雲端業者組織指會員續約漲價 800% 至 1,500%，2026 年 3 月由協會 CISPE 向歐盟執委會申訴。博通否認，稱對方由大型雲端業者資助。",
+      "src": [
+        "s53",
+        "s7"
+      ]
+    },
+    {
+      "title": "晶圓幾乎全靠台積電",
+      "body": "絕大多數晶圓由台積電生產，另有五家供應商占材料採購四分之三以上，部分是單一來源。任何中斷都難以在短期內替換。",
+      "src": [
+        "s3"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-29",
+      "title": "媒體報導：博通借甲骨文 157 億美元買晶片",
+      "body": "The Information 報導，甲骨文買下 Jalapeño 晶片再租給 OpenAI。兩家公司的申報文件條件相同，但未寫出對方名稱。",
+      "src": [
+        "s54",
+        "s52"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "公布 FY2026 年報，員工減至 31,000 人",
+      "body": "採購承諾達 1,305 億美元。單一經銷商占營收 49%，前一年為 32%。",
+      "src": [
+        "s3",
+        "s52a",
+        "s30"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "第四季營收 354 億美元，年增 97%",
+      "body": "AI 半導體 223 億美元，年增 245%。下一季財測 387 億美元，季股利提高 11% 到 0.72 美元。",
+      "src": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "向加州申報裁減總部 122 人",
+      "body": "裁員 2027 年 2 月 12 日生效，地點是前 VMware 園區，也是現在的博通總部。",
+      "src": [
+        "s45"
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "title": "630 億美元融資案，買晶片租給 Anthropic",
+      "body": "美國銀行、花旗、摩根士丹利與 Blackstone 安排資金，2027 年起交貨，博通為設備殘值提供支撐。",
+      "src": [
+        "s21",
+        "s22"
+      ]
+    },
+    {
+      "date": "2026-09-02",
+      "title": "第三季 AI 營收 167 億美元，年增 221%",
+      "body": "開始出貨 Google TPU v8i。管理層說 FY2027 所需的晶圓、記憶體與載板已備妥。",
+      "src": [
+        "s55",
+        "s33"
+      ]
+    },
+    {
+      "date": "2026-07-25",
+      "title": "與三星簽備忘錄，合作 HBM 與 2 奈米代工",
+      "body": "三星估合作規模到 2030 年超過 2,000 億美元。備忘錄不等於確定訂單。",
+      "src": [
+        "s48"
+      ]
+    },
+    {
+      "date": "2026-07-06",
+      "title": "與蘋果的客製晶片合作延長到 2031 年",
+      "body": "範圍涵蓋多代蘋果產品，金額未公布。市場原本擔心蘋果改用自製無線晶片。",
+      "src": [
+        "s36",
+        "s56"
+      ]
+    }
+  ],
+  "sources": {
+    "s1": {
+      "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
+      "date": "2026-12-09"
+    },
+    "s2": {
+      "title": "Broadcom (AVGO) Q4 2026 Earnings Call Transcript",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-q4-2026-earnings-153026247.html",
+      "date": "2026-12"
+    },
+    "s3": {
+      "title": "Broadcom Inc. Form 10-K for fiscal year ended November 1, 2026",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/avgo-20261101.htm",
+      "date": "2026-12-16"
+    },
+    "s4": {
+      "title": "Broadcom Number of Employees（2006–2026）",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/stocks/avgo/employees/",
+      "date": null
+    },
+    "s5": {
+      "title": "Form 10-K FY2026：Remaining Performance Obligations",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/R49.htm",
+      "date": "2026-12-16"
+    },
+    "s6": {
+      "title": "Company History",
+      "publisher": "Broadcom",
+      "url": "https://www.broadcom.com/company/about-us/company-history",
+      "date": null
+    },
+    "s7": {
+      "title": "Broadcom",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Broadcom",
+      "date": null
+    },
+    "s8": {
+      "title": "Broadcom Corporation",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Broadcom_Corporation",
+      "date": null
+    },
+    "s9": {
+      "title": "Agilent Technologies",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Agilent_Technologies",
+      "date": null
+    },
+    "s10": {
+      "title": "Analog chip supplier Avago Technologies prices IPO at $15.00, at high end of the range",
+      "publisher": "Renaissance Capital",
+      "url": "https://www.renaissancecapital.com/IPO-Center/News/7201/analog-chip-supplier-avago-technologies-prices-ipo-at-15.00-at-high-end",
+      "date": "2009-08-06"
+    },
+    "s11": {
+      "title": "LSI Corporation",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LSI_Corporation",
+      "date": null
+    },
+    "s12": {
+      "title": "Hock Tan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hock_Tan",
+      "date": null
+    },
+    "s13": {
+      "title": "Broadcom’s long and winding path to the trillion-dollar club, and how Trump played a role",
+      "publisher": "CNBC／NBC Washington",
+      "url": "https://www.nbcwashington.com/news/business/money-report/broadcoms-long-and-winding-path-to-the-trillion-dollar-club-and-how-trump-played-a-role/3792221/",
+      "date": "2024-12-14"
+    },
+    "s14": {
+      "title": "Broadcom just became the sixth company in U.S. history to achieve this feat",
+      "publisher": "Dow Jones（Tiger Brokers 轉載）",
+      "url": "https://www.itiger.com/news/2629075591",
+      "date": "2026-04-22"
+    },
+    "s15": {
+      "title": "Broadcom Market Cap",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/stocks/avgo/market-cap/",
+      "date": "2026-12-29"
+    },
+    "s16": {
+      "title": "Broadcom Ships Tomahawk 6: World’s First 102.4 Tbps Switch",
+      "publisher": "Broadcom（Nasdaq）",
+      "url": "https://www.nasdaq.com/press-release/broadcom-ships-tomahawk-6-worlds-first-1024-tbps-switch-2025-06-03",
+      "date": "2025-06-03"
+    },
+    "s17": {
+      "title": "Broadcom Now Shipping World’s First 102.4 Tbps Switch in Production Volume",
+      "publisher": "Broadcom（Nasdaq）",
+      "url": "https://www.nasdaq.com/press-release/broadcom-now-shipping-worlds-first-1024-tbps-switch-production-volume-2026-03-12",
+      "date": "2026-03-12"
+    },
+    "s18": {
+      "title": "OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration/",
+      "date": "2025-10-13"
+    },
+    "s19": {
+      "title": "Broadcom Form 8-K（Google 長約與 Anthropic 擴大合作）",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526144028/d87999d8k.htm",
+      "date": "2026-04-06"
+    },
+    "s20": {
+      "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/",
+      "date": "2026-06-24"
+    },
+    "s21": {
+      "title": "Landmark $63 Billion Financing Structure to Enable AI Compute Capacity in Partnership with Broadcom",
+      "publisher": "Bank of America、Blackstone、Citi、Morgan Stanley（Nasdaq）",
+      "url": "https://www.nasdaq.com/press-release/bank-america-blackstone-citi-and-morgan-stanley-announce-landmark-63-billion",
+      "date": "2026-10-26"
+    },
+    "s22": {
+      "title": "Broadcom Form 8-K (Item 2.03)：residual value support",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm",
+      "date": "2026-10-27"
+    },
+    "s23": {
+      "title": "XBRL company concept：SalesRevenueNet（Avago，CIK 1441634）",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001441634/us-gaap/SalesRevenueNet.json",
+      "date": null
+    },
+    "s24": {
+      "title": "XBRL company concept：NetIncomeLoss（Avago，CIK 1441634）",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001441634/us-gaap/NetIncomeLoss.json",
+      "date": null
+    },
+    "s25": {
+      "title": "XBRL company concept：Revenues（Broadcom，CIK 1730168）",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/Revenues.json",
+      "date": null
+    },
+    "s26": {
+      "title": "XBRL company concept：NetIncomeLoss（Broadcom，CIK 1730168）",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001730168/us-gaap/NetIncomeLoss.json",
+      "date": null
+    },
+    "s27": {
+      "title": "Broadcom Fourth Quarter and Fiscal Year 2020 Financial Results",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016820000201/avgo-11012020x8kxex99.htm",
+      "date": "2020-12-10"
+    },
+    "s28": {
+      "title": "Broadcom Fourth Quarter and Fiscal Year 2021 Financial Results",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016821000148/avgo-10312021x8kxex99.htm",
+      "date": "2021-12-09"
+    },
+    "s29": {
+      "title": "Broadcom annual income statement",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/stocks/avgo/financials/",
+      "date": null
+    },
+    "s30": {
+      "title": "Form 10-K FY2026：Segment Information",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/R97.htm",
+      "date": "2026-12-16"
+    },
+    "s31": {
+      "title": "Broadcom (AVGO) Q4 2025 Earnings Call Transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2025/12/12/broadcom-avgo-q4-2025-earnings-call-transcript/",
+      "date": "2025-12-12"
+    },
+    "s32": {
+      "title": "Form 10-K FY2026：Revenue Disaggregation",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/R47.htm",
+      "date": "2026-12-16"
+    },
+    "s33": {
+      "title": "Broadcom (AVGO) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/09/09/broadcom-avgo-q3-2026-earnings-call-transcript/",
+      "date": "2026-09"
+    },
+    "s34": {
+      "title": "Broadcom Ships Jericho4, Enabling Distributed AI Computing Across Data Centers",
+      "publisher": "Broadcom（Nasdaq）",
+      "url": "https://www.nasdaq.com/press-release/broadcom-ships-jericho4-enabling-distributed-ai-computing-across-data-centers-2025-08",
+      "date": "2025-08-04"
+    },
+    "s35": {
+      "title": "Broadcom Announces Tomahawk 6 – Davisson, the Industry’s First 102.4-Tbps Ethernet Switch with Co-Packaged Optics",
+      "publisher": "Broadcom（Nasdaq）",
+      "url": "https://www.nasdaq.com/press-release/broadcom-announces-tomahawkr-6-davisson-industrys-first-1024-tbps-ethernet-switch-co",
+      "date": "2025-10-08"
+    },
+    "s36": {
+      "title": "Apple and Broadcom Extend Deal",
+      "publisher": "MacRumors",
+      "url": "https://www.macrumors.com/2026/07/06/apple-and-broadcom-extend-deal/",
+      "date": "2026-07-06"
+    },
+    "s37": {
+      "title": "Apple announces multibillion-dollar deal with Broadcom",
+      "publisher": "Apple",
+      "url": "https://www.apple.com/newsroom/2023/05/apple-announces-multibillion-dollar-deal-with-broadcom/",
+      "date": "2023-05-23"
+    },
+    "s38": {
+      "title": "Broadcom Announces VMware Cloud Foundation 9.1",
+      "publisher": "Broadcom（Nasdaq）",
+      "url": "https://www.nasdaq.com/press-release/broadcom-announces-vmware-cloud-foundation-91-enabling-secure-and-cost-effective",
+      "date": "2026-05-05"
+    },
+    "s39": {
+      "title": "VMware’s first contentious year under Broadcom drives customers to weigh other options",
+      "publisher": "CIO Dive（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/news/vmware-first-contentious-under-broadcom-070000463.html",
+      "date": "2024"
+    },
+    "s40": {
+      "title": "Broadcom Inc. Form 10-K for fiscal year ended October 29, 2023",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016823000096/avgo-20231029.htm",
+      "date": "2023-12-14"
+    },
+    "s41": {
+      "title": "Form 10-K FY2026：Restructuring Charges",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/R100.htm",
+      "date": "2026-12-16"
+    },
+    "s42": {
+      "title": "Workforce halved: Broadcom laid off 19,000 VMware employees since acquisition",
+      "publisher": "heise online（引述 Business Insider）",
+      "url": "https://heise.de/-10312114",
+      "date": "2025-03-11"
+    },
+    "s43": {
+      "title": "Broadcom CEO tells VMWare workers to return to the office after completing a $69 billion merger",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2023/12/02/broadcom-ceo-orders-employees-get-butt-back-office-vmware-remote-work/",
+      "date": "2023-12-02"
+    },
+    "s44": {
+      "title": "Broadcom Inc. Definitive Proxy Statement (DEF 14A) 2026",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm",
+      "date": "2026-03-02"
+    },
+    "s45": {
+      "title": "Broadcom cuts 122 jobs at Palo Alto headquarters, state filing shows",
+      "publisher": "Investing.com（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-cuts-122-jobs-palo-165719228.html",
+      "date": "2026-12-17"
+    },
+    "s47": {
+      "title": "Broadcom Inc. Form 10-K for fiscal year ended November 2, 2025",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+      "date": "2025-12-18"
+    },
+    "s48": {
+      "title": "Samsung Electronics and Broadcom Expand Strategic Collaboration Across Memory and Foundry Technologies",
+      "publisher": "Samsung Semiconductor",
+      "url": "https://news.samsungsemiconductor.com/global/samsung-electronics-and-broadcom-expand-strategic-collaboration-across-memory-and-foundry-technologies/",
+      "date": "2026-07-25"
+    },
+    "s49": {
+      "title": "Samsung Reportedly Supplies 60%+ of Google TPU HBM3E, Set to Remain Primary Supplier in 2026",
+      "publisher": "TrendForce（引述《韓國經濟新聞》）",
+      "url": "https://www.trendforce.com/news/2025/12/01/news-samsung-reportedly-supplies-60-of-google-tpu-hbm3e-set-to-remain-primary-supplier-in-2026/",
+      "date": "2025-12-01"
+    },
+    "s50": {
+      "title": "Meta Partners With Broadcom to Co-Develop Custom AI Silicon",
+      "publisher": "Meta",
+      "url": "https://about.fb.com/news/2026/04/meta-partners-with-broadcom-to-co-develop-custom-ai-silicon/",
+      "date": "2026-04-14"
+    },
+    "s51": {
+      "title": "Edgecore Networks Sets New Benchmark for AI Infrastructure with World’s First 102.4T Open Networking Switches",
+      "publisher": "Edgecore（Business Wire）",
+      "url": "https://www.businesswire.com/news/home/20260223803928/en/Edgecore-Networks-Sets-New-Benchmark-for-AI-Infrastructure-with-Worlds-First-102.4T-Open-Networking-Switches",
+      "date": "2026-02-23"
+    },
+    "s52": {
+      "title": "Form 10-K FY2026：Financial Guarantees",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/R99.htm",
+      "date": "2026-12-16"
+    },
+    "s52a": {
+      "title": "Form 10-K FY2026：Commitments and Contingencies",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000094/R98.htm",
+      "date": "2026-12-16"
+    },
+    "s53": {
+      "title": "VMware price hikes? 800-1,500%, claim Euro customers",
+      "publisher": "The Register",
+      "url": "https://www.theregister.com/2025/05/22/euro_cloud_body_ecco_says_broadcom_licensing_unfair",
+      "date": "2025-05-22"
+    },
+    "s54": {
+      "title": "Oracle borrows 15.7 billion from Broadcom for OpenAI chip",
+      "publisher": "Techzine（引述 The Information）",
+      "url": "https://www.techzine.com/news/infrastructure/146878/oracle-borrows-15-7-billion-from-broadcom-for-openai-chip/",
+      "date": "2026-12-30"
+    },
+    "s55": {
+      "title": "Broadcom Inc. Announces Third Quarter Fiscal Year 2026 Financial Results and Quarterly Dividend",
+      "publisher": "Broadcom（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm",
+      "date": "2026-09-02"
+    },
+    "s56": {
+      "title": "Broadcom and Apple extend custom silicon pact to 2031",
+      "publisher": "The Register",
+      "url": "https://theregister.com/personal-tech/2026/07/07/broadcom-and-apple-extend-custom-silicon-pact-to-2031/5267491",
+      "date": "2026-07-07"
+    }
+  }
+}

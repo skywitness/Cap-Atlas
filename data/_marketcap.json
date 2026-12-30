@@ -1,0 +1,159 @@
+{
+ "checkedOn": "2026-12-30",
+ "userListMatches": "最接近 CompaniesMarketCap 首頁在 2026-12-29 美股收盤後的數字。9 家中有 8 家四捨五入到小數兩位後完全相同；只有 Alphabet 差 0.01 兆（網站為 3.463–3.464 兆，名單寫 3.47 兆）。網站同一份歷史資料在 12-19 與 12-26 的數字都對不上，由單日漲跌幅回推，前一個交易日 12-28 的輝達、Anthropic、博通、Meta 也都偏高，因此判定為 12-29。",
+ "latest": [
+  {
+   "rank": 1,
+   "slug": "apple",
+   "nameZh": "蘋果",
+   "value": 4.99,
+   "asOf": "2026-12-29",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/apple/marketcap/"
+  },
+  {
+   "rank": 2,
+   "slug": "alphabet",
+   "nameZh": "Alphabet",
+   "value": 3.464,
+   "asOf": "2026-12-29",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/alphabet-google/marketcap/"
+  },
+  {
+   "rank": 3,
+   "slug": "microsoft",
+   "nameZh": "微軟",
+   "value": 3.43,
+   "asOf": "2026-12-29",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/microsoft/marketcap/"
+  },
+  {
+   "rank": 4,
+   "slug": "nvidia",
+   "nameZh": "輝達",
+   "value": 3.363,
+   "asOf": "2026-12-29",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/nvidia/marketcap/"
+  },
+  {
+   "rank": 5,
+   "slug": "amazon",
+   "nameZh": "亞馬遜",
+   "value": 2.963,
+   "asOf": "2026-12-29",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/amazon/marketcap/"
+  },
+  {
+   "rank": 6,
+   "slug": "spacex",
+   "nameZh": "SpaceX",
+   "value": 2.098,
+   "asOf": "2026-12-29",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/spacex/marketcap/"
+  },
+  {
+   "rank": 7,
+   "slug": "anthropic",
+   "nameZh": "Anthropic",
+   "value": 2.01,
+   "asOf": "2026-12-29",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/anthropic/marketcap/"
+  },
+  {
+   "rank": 8,
+   "slug": "broadcom",
+   "nameZh": "博通",
+   "value": 1.904,
+   "asOf": "2026-12-29",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/broadcom/marketcap/"
+  },
+  {
+   "rank": 9,
+   "slug": "meta",
+   "nameZh": "Meta",
+   "value": 1.846,
+   "asOf": "2026-12-29",
+   "source": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/meta-platforms/marketcap/"
+  }
+ ],
+ "neighbors": [
+  {
+   "rank": 10,
+   "nameZh": "台積電",
+   "country": "台灣",
+   "value": 1.777,
+   "asOf": "2026-12-29",
+   "url": "https://companiesmarketcap.com/tsmc/marketcap/"
+  },
+  {
+   "rank": 11,
+   "nameZh": "沙烏地阿美",
+   "country": "沙烏地阿拉伯",
+   "value": 1.694,
+   "asOf": "2026-12-30",
+   "url": "https://companiesmarketcap.com/saudi-aramco/marketcap/"
+  },
+  {
+   "rank": 12,
+   "nameZh": "特斯拉",
+   "country": "美國",
+   "value": 1.519,
+   "asOf": "2026-12-29",
+   "url": "https://companiesmarketcap.com/tesla/marketcap/"
+  },
+  {
+   "rank": 13,
+   "nameZh": "波克夏海瑟威",
+   "country": "美國",
+   "value": 1.255,
+   "asOf": "2026-12-29",
+   "url": "https://companiesmarketcap.com/berkshire-hathaway/marketcap/"
+  },
+  {
+   "rank": 14,
+   "nameZh": "禮來",
+   "country": "美國",
+   "value": 1.203,
+   "asOf": "2026-12-29",
+   "url": "https://companiesmarketcap.com/eli-lilly/marketcap/"
+  },
+  {
+   "rank": 15,
+   "nameZh": "沃爾瑪",
+   "country": "美國",
+   "value": 0.987,
+   "asOf": "2026-12-29",
+   "url": "https://companiesmarketcap.com/walmart/marketcap/"
+  }
+ ],
+ "notes": [
+  "單位為兆美元。查核時間是 2026-12-30 13:36 UTC，美股當天尚未開盤，所以最新值就是 12-29 收盤值。",
+  "沒有非美國公司落在這 9 家之間。台積電緊跟在 Meta 之後排第 10，差距約 0.07 兆美元；沙烏地阿美第 11。前 15 名其餘不在名單上的都是美國公司。",
+  "這個順序很新。依 CompaniesMarketCap 每週資料，台積電在 2026-12-05 為 1.859 兆美元，高於當時的 SpaceX（1.793）、Anthropic（1.684）、Meta（1.599）與博通（1.514），排第 6；12-19 為 1.842 兆，仍高於 Meta（1.821）；到 12-26 才降到第 10。",
+  "台積電市值有兩種算法：CompaniesMarketCap 用美國存託憑證（ADR）股價，得 1.777 兆美元；StockAnalysis 用台股股價，得 1.71 兆美元。兩種算法都排第 10。",
+  "Anthropic 因股數口徑不同，各站數字不一：CompaniesMarketCap 2.010 兆、StockAnalysis 2.06 兆、那斯達克 1.987 兆美元。三個數字都排在 SpaceX 之後、博通之前，排名不變。",
+  "StockAnalysis 的「全球最大公司」表排名與本表前 15 名相同，Alphabet 列 3.51 兆美元（用 GOOGL 股價計算，CompaniesMarketCap 用 GOOG）。",
+  "三星電子排第 16 或 17：CompaniesMarketCap 為 0.861 兆、StockAnalysis 為 0.842 兆美元，沒有進前 15。",
+  "沙烏地阿美的數字為 2026-12-30 讀取網頁時的值，沙國股市當天已收盤；網頁沒有標示確切報價時間。"
+ ],
+ "sources": [
+  {
+   "title": "Largest Companies by Marketcap",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/"
+  },
+  {
+   "title": "Largest Companies by Market Cap",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/list/biggest-companies/"
+  }
+ ]
+}
