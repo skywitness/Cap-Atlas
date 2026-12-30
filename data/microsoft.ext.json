@@ -1,179 +1,1019 @@
 {
- "slug": "microsoft",
- "sites": {
-  "intro": "總部與研發重心在華盛頓州雷德蒙德，最大的海外研發據點在印度海德拉巴與中國北京。資料中心散布全球，自有機房裡用電最多的幾座在美國東岸、中西部與愛爾蘭、荷蘭。以下資料中心用電都是 2025 財年（到 2025 年 6 月）的公司揭露值，不含向別人租的機房。",
-  "items": [
-   {"name":"雷德蒙德總部","city":"雷德蒙德","country":"美國","lat":47.644,"lng":-122.127,"kind":"總部","body":"占地約 500 英畝，2017 年起動工改建。GeekWire 2025 年報導，計畫中 72 英畝、17 棟新樓的完工時間未定。","src":["x1","x2"]},
-   {"name":"Fairwater 資料中心","city":"芒特普萊森特","country":"美國","lat":42.70,"lng":-87.88,"kind":"資料中心","body":"2026 年 6 月宣布完工啟用，為訓練 AI 模型設計，可容納數十萬顆輝達 GPU。目前約 550 名全職員工，隔壁第二座預定 2028 年完成。","src":["x3","x4"]},
-   {"name":"博伊頓資料中心","city":"博伊頓","country":"美國","lat":36.67,"lng":-78.39,"kind":"資料中心","body":"位於維吉尼亞州，2025 財年用電 31.1 億度，是微軟自有機房中用電最多的地點。","src":["x5"]},
-   {"name":"德梅因資料中心群","city":"德梅因","country":"美國","lat":41.59,"lng":-93.62,"kind":"資料中心","body":"位於愛荷華州，用電 21.5 億度，排第二。自研 AI 晶片 Maia 200 最先部署在這一帶。","src":["x5","x6"]},
-   {"name":"昆西資料中心群","city":"昆西","country":"美國","lat":47.23,"lng":-119.85,"kind":"資料中心","body":"位於華盛頓州中部，用電 13.8 億度。取水 12.9 億公升，是揭露地點中最多，其中 74% 用回收水或非飲用水。","src":["x5"]},
-   {"name":"都柏林園區與資料中心","city":"都柏林","country":"愛爾蘭","lat":53.27,"lng":-6.20,"kind":"辦公室","body":"1985 年以不到 100 人的小工廠起步，現在全愛爾蘭員工逾 6,400 人，負責歐洲、中東與非洲業務和研發。當地資料中心用電 13.1 億度。","src":["x7","x5"]},
-   {"name":"荷蘭北部資料中心","city":"Hollands Kroon","country":"荷蘭","lat":52.79,"lng":4.98,"kind":"資料中心","body":"用電 12.9 億度，與都柏林同為微軟在歐洲最大的兩處機房，一年取水 4,600 萬公升。","src":["x5"]},
-   {"name":"耶夫勒資料中心","city":"耶夫勒","country":"瑞典","lat":60.67,"lng":17.14,"kind":"資料中心","body":"與鄰近的桑德維肯合計用電 7.0 億度，全年取水只有 1,400 萬公升。","src":["x5"]},
-   {"name":"劍橋研究院","city":"劍橋","country":"英國","lat":52.19,"lng":0.135,"kind":"研發","body":"1997 年成立，研究給雲端與 AI 資料中心用的新型儲存、網路與運算硬體，也做機器學習。","src":["x8","x9"]},
-   {"name":"印度研發中心","city":"海德拉巴","country":"印度","lat":17.43,"lng":78.34,"kind":"研發","body":"《德干先驅報》稱它是總部以外最大研發據點。2025 年啟用新大樓時，印度員工逾 2 萬人，一半以上在海德拉巴。","src":["x10"]},
-   {"name":"北京研發中心","city":"北京","country":"中國","lat":39.98,"lng":116.31,"kind":"研發","body":"1998 年成立的亞洲研究院所在地。路透 2026 年 8 月報導，微軟五年來在中國關掉至少 15 處分支機構。","src":["x8","x11"]},
-   {"name":"新加坡資料中心","city":"新加坡","country":"新加坡","lat":1.35,"lng":103.82,"kind":"資料中心","body":"用電 3.4 億度，是微軟在亞太揭露用電最多的機房。取水 99% 來自回收水或非飲用水。","src":["x5"]},
-   {"name":"台灣北部資料中心","city":"台北","country":"台灣","lat":25.05,"lng":121.53,"kind":"資料中心","body":"2025 財年只開放給少數客戶時已用電 8,167 萬度，2026 年 12 月 8 日對所有客戶開放。","src":["x5","x12"]}
-  ]
- },
- "tech": [
-  {"name":"雲端虛擬化","tag":"雲端基礎建設","lead":"把一台大電腦切成很多台小電腦，分租給不同的人，彼此看不到對方。",
-   "body":"公司若自己買伺服器，得照尖峰用量採購。虛擬化靠一層叫 Hypervisor 的軟體，把一台實體伺服器的處理器、記憶體與網路分成很多份，每份都像一台獨立電腦，可以裝自己的作業系統，互相隔離。Azure 的機房裡有數百萬台這種虛擬機。系統預測到硬體快壞時，會先把虛擬機搬到另一台機器，客戶只感覺停頓幾秒。管理這些虛擬機本身也耗算力，微軟因此設計 Azure Boost 專用硬體，接手網路與儲存的雜務，把主處理器留給客戶。",
-   "why":"一批硬體可以同時租給很多客戶，按用量收費。Azure 靠這個模式在 FY2026 帶進 1,019 億美元，成為微軟最大的收入來源。",
-   "diagram":null,"src":["x13","x14","x15","x16","x17"]},
-  {"name":"空心光纖","tag":"資料中心網路","lead":"把光纖的玻璃芯掏空，讓光在空氣裡跑，資料比以前快將近一半送到。",
-   "body":"一般光纖的芯是實心玻璃，光在玻璃裡走得比在空氣裡慢。空心光纖把芯換成空氣，外圍一圈細玻璃管負責把光關在裡面。微軟說傳輸速度快 47%，延遲約少三分之一；反過來，延遲不變時，兩座機房可以離得更遠，最多 1.5 倍。2023 年起，微軟在多個 Azure 區域用它載運客戶流量，其中一組都會路線每條超過 20 公里。限制在產能與施工：微軟 2025 年 9 月才找康寧與賀利氏代工，接續和檢測也得用專門開發的設備。",
-   "why":"機房之間可以隔得更遠，選址不必擠在同一個地區，找地與找電都更有彈性。需要即時回應的 AI 服務，延遲也跟著降低。",
-   "diagram":{"type":"compare","title":"光在哪裡跑","left":{"title":"一般光纖","icon":"fiber","points":["光走在實心玻璃裡","玻璃讓光慢下來","機房之間距離受限"]},"right":{"title":"空心光纖","icon":"bulb","points":["光走在中空的空氣芯","速度快 47%","延遲約少三分之一","同樣延遲可拉遠 1.5 倍"]}},
-   "src":["x18","x19","x20"]},
-  {"name":"封閉式液體冷卻","tag":"機房散熱","lead":"像汽車水箱一樣，灌一次水就一直循環，帶走 AI 晶片的熱，不必一直補水。",
-   "body":"很多資料中心靠蒸發水來降溫，水蒸發後就得再補。微軟 2024 年 8 月起，新設計的資料中心改把冷卻液直接送到晶片旁邊，吸熱後流到冰水機降溫，再送回去。管路在施工時灌滿一次，之後封閉循環，每座每年可少用 1.25 億公升以上的水。威斯康辛的 Fairwater 有九成以上設施用這套系統，公司說全年用水約等於一家餐廳。代價是冰水機要用電，微軟承認整體用電會略增。既有機房仍混用氣冷與水冷，沒有全部改裝。",
-   "why":"少用水，在缺水地區蓋機房的阻力就小一點。微軟把它定為 2024 年 8 月後新機房的標準設計，先在鳳凰城與威斯康辛試行。",
-   "diagram":{"type":"flow","title":"一滴水的循環","steps":[
-     {"icon":"chip","label":"晶片發熱","note":"GPU 全速運算時溫度升高"},
-     {"icon":"drop","label":"冷水帶走熱","note":"冷卻液直接流過晶片旁邊"},
-     {"icon":"tank","label":"送到冰水機","note":"熱排到室外，水再變涼"},
-     {"icon":"datacenter","label":"流回機櫃","note":"施工時灌滿一次，重複使用"}],"loop":true},
-   "src":["x21","x4"]}
- ],
- "benefits": {
-  "intro":"以下是美國員工的制度，取自微軟公開的福利網站。正職與每週排班 20 小時以上的兼職多半適用，實習生只有一部分，其他國家另有規定。",
-  "items":[
-   {"cat":"股票與退休","title":"退休金存一補半","value":"12,250 美元","body":"員工每存 1 美元到 401(k)，公司補 0.5 美元。2026 年存滿 24,500 美元，公司補 12,250 美元，一到職就全數歸員工所有。","src":["x22"]},
-   {"cat":"股票與退休","title":"打折買自家股票","value":"9 折","body":"可從薪水提撥 1% 到 15%，每三個月一期，期末用九折買進微軟股票。另外每年 8 月底按考績發放限制型股票。","src":["x23"]},
-   {"cat":"育兒與家庭","title":"育兒假","value":"20 週","body":"新手父母都有 12 週，生產的媽媽再加 8 週產假，合計 20 週。","src":["x24"]},
-   {"cat":"育兒與家庭","title":"照顧重病家人","value":"4 週全薪","body":"家人有嚴重健康問題時，最多可請 12 週照顧假，前 4 週領全薪，後 8 週無薪。","src":["x24"]},
-   {"cat":"休假","title":"自行決定休假天數","value":"不限天數","body":"領月薪的員工不計算特休天數，全年視需要請假；時薪制員工依年資每年 15 到 25 天。全職員工另有 80 小時照護病假。","src":["x25","x26"]},
-   {"cat":"員工優惠","title":"Perks+ 生活補助","value":"1,500 美元","body":"每年可報銷運動、學貸、寵物照顧等開銷。門市全職員工是 500 美元，全職實習生是 400 美元。","src":["x27"]},
-   {"cat":"醫療與保險","title":"免費心理諮商","value":"24 次","body":"每人每年最多 24 次短期諮商，配偶與 6 到 26 歲子女也能用，另有 24 小時危機專線。","src":["x28"]},
-   {"cat":"學習成長","title":"念書補助","value":"1 萬美元","body":"念研究所課程每年最多補助 1 萬美元，大學部課程 5,250 美元，需先取得主管同意。","src":["x29"]},
-   {"cat":"其他","title":"捐款一比一配捐","value":"1.5 萬美元","body":"每人每年上限 1.5 萬美元，當志工每小時折算 25 美元。2025 年員工連同公司配捐共捐出 2.556 億美元。","src":["x30"]}
-  ]
- },
- "competitors":[
-  {"name":"亞馬遜 AWS","country":"美國","field":"雲端運算","body":"雲端市場第一，微軟以 19% 居次。第三季 AWS 營收約 460 億美元、年增 39%，成長速度比 Azure 的 48% 慢。","metric":{"label":"2026 Q3 全球雲端基礎服務市占（Synergy）","value":"26%"},"src":["x31","x32"]},
-  {"name":"Google","country":"美國","field":"雲端運算與辦公軟體","body":"Google Cloud 緊追在後，第三季營收 307 億美元、年增 103%。Workspace 也和 Microsoft 365 搶企業客戶。","metric":{"label":"2026 Q3 全球雲端基礎服務市占（Synergy）","value":"16%"},"src":["x31","x32"]},
-  {"name":"OpenAI","country":"美國","field":"企業 AI 助理","body":"既是微軟持股的夥伴與雲端大客戶，也直接向企業賣 ChatGPT，和 Copilot 搶同一筆預算。活躍使用者超過 10 億。","metric":{"label":"2026 年 7 月企業客戶數","value":"逾 200 萬家"},"src":["x33","x34"]},
-  {"name":"索尼","country":"日本","field":"遊戲主機","body":"PS5 在 2026 年 11 月累計出貨破 1 億台。微軟 2014 年起不再定期公布 Xbox 主機銷量，近年還把部分遊戲搬上 PS5。","metric":{"label":"PS5 累計出貨（2026-11-10）","value":"逾 1 億台"},"src":["x35","x36","x37"]},
-  {"name":"蘋果","country":"美國","field":"個人電腦","body":"Mac 用自家作業系統，不裝 Windows。第三季全球 PC 出貨大減 20%，Mac 只減 11%，市占從 8.5% 升到 9.5%。","metric":{"label":"2026 Q3 全球 PC 出貨市占（IDC）","value":"9.5%"},"src":["x38"]}
- ],
- "owners": {
-  "intro":"微軟只有一種普通股，一股一票。前幾大股東都是管理大眾基金的資產管理公司，18 位董事與高階主管合計只持有 0.03%。兩位前執行長 Bill Gates 與 Steve Ballmer 都不在委託書的大股東名單上。",
-  "asOf":"2026-09-30",
-  "items":[
-   {"name":"先鋒集團","type":"機構","pct":9.37,"note":"三個申報主體合計"},
-   {"name":"貝萊德","type":"機構","pct":8.17,"note":null},
-   {"name":"道富集團","type":"機構","pct":4.32,"note":null},
-   {"name":"富達（FMR）","type":"機構","pct":2.74,"note":"第三季加碼 1,782 萬股"},
-   {"name":"Geode 資本管理","type":"機構","pct":2.59,"note":null},
-   {"name":"摩根大通","type":"機構","pct":2.13,"note":"第三季加碼 2,280 萬股"},
-   {"name":"摩根士丹利","type":"機構","pct":1.71,"note":"含代客戶持有"},
-   {"name":"挪威央行","type":"政府","pct":1.38,"note":"主權基金，6 月底持股"}
+  "slug": "microsoft",
+  "sites": {
+    "intro": "總部與研發重心在華盛頓州雷德蒙德，最大的海外研發據點在印度海德拉巴與中國北京。資料中心散布全球，自有機房裡用電最多的幾座在美國東岸、中西部與愛爾蘭、荷蘭。以下資料中心用電都是 2025 財年（到 2025 年 6 月）的公司揭露值，不含向別人租的機房。",
+    "items": [
+      {
+        "name": "雷德蒙德總部",
+        "city": "雷德蒙德",
+        "country": "美國",
+        "lat": 47.644,
+        "lng": -122.127,
+        "kind": "總部",
+        "body": "占地約 500 英畝，2017 年起動工改建。GeekWire 2025 年報導，計畫中 72 英畝、17 棟新樓的完工時間未定。",
+        "src": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "name": "Fairwater 資料中心",
+        "city": "芒特普萊森特",
+        "country": "美國",
+        "lat": 42.7,
+        "lng": -87.88,
+        "kind": "資料中心",
+        "body": "2026 年 6 月宣布完工啟用，為訓練 AI 模型設計，可容納數十萬顆輝達 GPU。目前約 550 名全職員工，隔壁第二座預定 2028 年完成。",
+        "src": [
+          "x3",
+          "x4"
+        ]
+      },
+      {
+        "name": "博伊頓資料中心",
+        "city": "博伊頓",
+        "country": "美國",
+        "lat": 36.67,
+        "lng": -78.39,
+        "kind": "資料中心",
+        "body": "位於維吉尼亞州，2025 財年用電 31.1 億度，是微軟自有機房中用電最多的地點。",
+        "src": [
+          "x5"
+        ]
+      },
+      {
+        "name": "德梅因資料中心群",
+        "city": "德梅因",
+        "country": "美國",
+        "lat": 41.59,
+        "lng": -93.62,
+        "kind": "資料中心",
+        "body": "位於愛荷華州，用電 21.5 億度，排第二。自研 AI 晶片 Maia 200 最先部署在這一帶。",
+        "src": [
+          "x5",
+          "x6"
+        ]
+      },
+      {
+        "name": "昆西資料中心群",
+        "city": "昆西",
+        "country": "美國",
+        "lat": 47.23,
+        "lng": -119.85,
+        "kind": "資料中心",
+        "body": "位於華盛頓州中部，用電 13.8 億度。取水 12.9 億公升，是揭露地點中最多，其中 74% 用回收水或非飲用水。",
+        "src": [
+          "x5"
+        ]
+      },
+      {
+        "name": "都柏林園區與資料中心",
+        "city": "都柏林",
+        "country": "愛爾蘭",
+        "lat": 53.27,
+        "lng": -6.2,
+        "kind": "辦公室",
+        "body": "1985 年以不到 100 人的小工廠起步，現在全愛爾蘭員工逾 6,400 人，負責歐洲、中東與非洲業務和研發。當地資料中心用電 13.1 億度。",
+        "src": [
+          "x7",
+          "x5"
+        ]
+      },
+      {
+        "name": "荷蘭北部資料中心",
+        "city": "Hollands Kroon",
+        "country": "荷蘭",
+        "lat": 52.79,
+        "lng": 4.98,
+        "kind": "資料中心",
+        "body": "用電 12.9 億度，與都柏林同為微軟在歐洲最大的兩處機房，一年取水 4,600 萬公升。",
+        "src": [
+          "x5"
+        ]
+      },
+      {
+        "name": "耶夫勒資料中心",
+        "city": "耶夫勒",
+        "country": "瑞典",
+        "lat": 60.67,
+        "lng": 17.14,
+        "kind": "資料中心",
+        "body": "與鄰近的桑德維肯合計用電 7.0 億度，全年取水只有 1,400 萬公升。",
+        "src": [
+          "x5"
+        ]
+      },
+      {
+        "name": "劍橋研究院",
+        "city": "劍橋",
+        "country": "英國",
+        "lat": 52.19,
+        "lng": 0.135,
+        "kind": "研發",
+        "body": "1997 年成立，研究給雲端與 AI 資料中心用的新型儲存、網路與運算硬體，也做機器學習。",
+        "src": [
+          "x8",
+          "x9"
+        ]
+      },
+      {
+        "name": "印度研發中心",
+        "city": "海德拉巴",
+        "country": "印度",
+        "lat": 17.43,
+        "lng": 78.34,
+        "kind": "研發",
+        "body": "《德干先驅報》稱它是總部以外最大研發據點。2025 年啟用新大樓時，印度員工逾 2 萬人，一半以上在海德拉巴。",
+        "src": [
+          "x10"
+        ]
+      },
+      {
+        "name": "北京研發中心",
+        "city": "北京",
+        "country": "中國",
+        "lat": 39.98,
+        "lng": 116.31,
+        "kind": "研發",
+        "body": "1998 年成立的亞洲研究院所在地。路透 2026 年 8 月報導，微軟五年來在中國關掉至少 15 處分支機構。",
+        "src": [
+          "x8",
+          "x11"
+        ]
+      },
+      {
+        "name": "新加坡資料中心",
+        "city": "新加坡",
+        "country": "新加坡",
+        "lat": 1.35,
+        "lng": 103.82,
+        "kind": "資料中心",
+        "body": "用電 3.4 億度，是微軟在亞太揭露用電最多的機房。取水 99% 來自回收水或非飲用水。",
+        "src": [
+          "x5"
+        ]
+      },
+      {
+        "name": "台灣北部資料中心",
+        "city": "台北",
+        "country": "台灣",
+        "lat": 25.05,
+        "lng": 121.53,
+        "kind": "資料中心",
+        "body": "2025 財年只開放給少數客戶時已用電 8,167 萬度，2026 年 12 月 8 日對所有客戶開放。",
+        "src": [
+          "x5",
+          "x12"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "雲端虛擬化",
+      "tag": "雲端基礎建設",
+      "lead": "把一台大電腦切成很多台小電腦，分租給不同的人，彼此看不到對方。",
+      "body": "公司若自己買伺服器，得照尖峰用量採購。虛擬化靠一層叫 Hypervisor 的軟體，把一台實體伺服器的處理器、記憶體與網路分成很多份，每份都像一台獨立電腦，可以裝自己的作業系統，互相隔離。Azure 的機房裡有數百萬台這種虛擬機。系統預測到硬體快壞時，會先把虛擬機搬到另一台機器，客戶只感覺停頓幾秒。管理這些虛擬機本身也耗算力，微軟因此設計 Azure Boost 專用硬體，接手網路與儲存的雜務，把主處理器留給客戶。",
+      "why": "一批硬體可以同時租給很多客戶，按用量收費。Azure 靠這個模式在 FY2026 帶進 1,019 億美元，成為微軟最大的收入來源。",
+      "diagram": null,
+      "src": [
+        "x13",
+        "x14",
+        "x15",
+        "x16",
+        "x17"
+      ]
+    },
+    {
+      "name": "空心光纖",
+      "tag": "資料中心網路",
+      "lead": "把光纖的玻璃芯掏空，讓光在空氣裡跑，資料比以前快將近一半送到。",
+      "body": "一般光纖的芯是實心玻璃，光在玻璃裡走得比在空氣裡慢。空心光纖把芯換成空氣，外圍一圈細玻璃管負責把光關在裡面。微軟說傳輸速度快 47%，延遲約少三分之一；反過來，延遲不變時，兩座機房可以離得更遠，最多 1.5 倍。2023 年起，微軟在多個 Azure 區域用它載運客戶流量，其中一組都會路線每條超過 20 公里。限制在產能與施工：微軟 2025 年 9 月才找康寧與賀利氏代工，接續和檢測也得用專門開發的設備。",
+      "why": "機房之間可以隔得更遠，選址不必擠在同一個地區，找地與找電都更有彈性。需要即時回應的 AI 服務，延遲也跟著降低。",
+      "diagram": {
+        "type": "compare",
+        "title": "光在哪裡跑",
+        "left": {
+          "title": "一般光纖",
+          "icon": "fiber",
+          "points": [
+            "光走在實心玻璃裡",
+            "玻璃讓光慢下來",
+            "機房之間距離受限"
+          ]
+        },
+        "right": {
+          "title": "空心光纖",
+          "icon": "bulb",
+          "points": [
+            "光走在中空的空氣芯",
+            "速度快 47%",
+            "延遲約少三分之一",
+            "同樣延遲可拉遠 1.5 倍"
+          ]
+        }
+      },
+      "src": [
+        "x18",
+        "x19",
+        "x20"
+      ]
+    },
+    {
+      "name": "封閉式液體冷卻",
+      "tag": "機房散熱",
+      "lead": "像汽車水箱一樣，灌一次水就一直循環，帶走 AI 晶片的熱，不必一直補水。",
+      "body": "很多資料中心靠蒸發水來降溫，水蒸發後就得再補。微軟 2024 年 8 月起，新設計的資料中心改把冷卻液直接送到晶片旁邊，吸熱後流到冰水機降溫，再送回去。管路在施工時灌滿一次，之後封閉循環，每座每年可少用 1.25 億公升以上的水。威斯康辛的 Fairwater 有九成以上設施用這套系統，公司說全年用水約等於一家餐廳。代價是冰水機要用電，微軟承認整體用電會略增。既有機房仍混用氣冷與水冷，沒有全部改裝。",
+      "why": "少用水，在缺水地區蓋機房的阻力就小一點。微軟把它定為 2024 年 8 月後新機房的標準設計，先在鳳凰城與威斯康辛試行。",
+      "diagram": {
+        "type": "flow",
+        "title": "一滴水的循環",
+        "steps": [
+          {
+            "icon": "chip",
+            "label": "晶片發熱",
+            "note": "GPU 全速運算時溫度升高"
+          },
+          {
+            "icon": "drop",
+            "label": "冷水帶走熱",
+            "note": "冷卻液直接流過晶片旁邊"
+          },
+          {
+            "icon": "tank",
+            "label": "送到冰水機",
+            "note": "熱排到室外，水再變涼"
+          },
+          {
+            "icon": "datacenter",
+            "label": "流回機櫃",
+            "note": "施工時灌滿一次，重複使用"
+          }
+        ],
+        "loop": true
+      },
+      "src": [
+        "x21",
+        "x4"
+      ]
+    }
   ],
-  "src":["x56","x57"]
- },
- "capital": {
-  "intro":"資本支出四年變成近五倍，2023 財年起超過研發費用，2026 財年達到 1,159 億美元，主要用來蓋資料中心、買伺服器。回購從 2022 財年的 327 億美元降到 223 億美元，股利則年年增加。",
-  "rows":[
-   {"fy":"FY2022","rnd":245.1,"capex":238.9,"buyback":327.0,"dividend":181.4},
-   {"fy":"FY2023","rnd":272.0,"capex":281.1,"buyback":222.5,"dividend":198.0},
-   {"fy":"FY2024","rnd":295.1,"capex":444.8,"buyback":172.5,"dividend":217.7},
-   {"fy":"FY2025","rnd":324.9,"capex":645.5,"buyback":184.2,"dividend":240.8},
-   {"fy":"FY2026","rnd":355.6,"capex":1159.5,"buyback":222.7,"dividend":264.5}
+  "benefits": {
+    "intro": "以下是美國員工的制度，整理自年報、徵才網站、媒體報導與員工在 Levels.fyi 的回報。微軟的公開徵才網站只列項目，不寫金額與天數；其他國家另有規定。",
+    "items": [
+      {
+        "cat": "股票與退休",
+        "title": "退休金存一補半",
+        "value": "11,750 美元",
+        "body": "員工每存 1 美元到 401(k)，公司補 0.5 美元，2025 年最多補 11,750 美元，一到職就全數歸員工所有。",
+        "src": [
+          "x22"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "打折買自家股票",
+        "value": "9 折",
+        "body": "最多可提撥薪酬的 15%，每三個月買一次，價格是期末最後一個交易日股價的九折。",
+        "src": [
+          "x23"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "育兒假",
+        "value": "20 週",
+        "body": "員工回報生產的媽媽有 20 週，爸爸 12 週。公司徵才網站只寫提供新手父母假，沒列週數。",
+        "src": [
+          "x24",
+          "x25"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "照顧重病家人",
+        "value": "4 週全薪",
+        "body": "員工回報，家人患重病時可請 4 週有薪照顧假。",
+        "src": [
+          "x24",
+          "x25"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "自行決定休假天數",
+        "value": "不限天數",
+        "body": "員工回報有薪休假不設天數上限，另有每年 10 天病假。",
+        "src": [
+          "x24"
+        ]
+      },
+      {
+        "cat": "員工優惠",
+        "title": "Perks+ 生活補助",
+        "value": "1,500 美元",
+        "body": "每年可報銷運動、照顧家人、學習技能等開銷。門市全職員工是 500 美元，全職實習生是 400 美元。",
+        "src": [
+          "x22"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "念書補助",
+        "value": "1 萬美元",
+        "body": "念研究所課程每年最多補助 1 萬美元，只念大學部課程最多 5,250 美元。",
+        "src": [
+          "x22"
+        ]
+      },
+      {
+        "cat": "其他",
+        "title": "捐款公司加碼",
+        "value": "15,000 美元",
+        "body": "員工捐款，公司一比一加碼，當志工每小時折算 25 美元，兩者合計每年最多 15,000 美元。",
+        "src": [
+          "x22"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "亞馬遜 AWS",
+      "country": "美國",
+      "field": "雲端運算",
+      "body": "雲端市場第一，微軟以 19% 居次。第三季 AWS 營收約 460 億美元、年增 39%，成長速度比 Azure 的 48% 慢。",
+      "metric": {
+        "label": "2026 Q3 全球雲端基礎服務市占（Synergy）",
+        "value": "26%"
+      },
+      "src": [
+        "x31",
+        "x32"
+      ]
+    },
+    {
+      "name": "Google",
+      "country": "美國",
+      "field": "雲端運算與辦公軟體",
+      "body": "Google Cloud 緊追在後，第三季營收 307 億美元、年增 103%。Workspace 也和 Microsoft 365 搶企業客戶。",
+      "metric": {
+        "label": "2026 Q3 全球雲端基礎服務市占（Synergy）",
+        "value": "16%"
+      },
+      "src": [
+        "x31",
+        "x32"
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "country": "美國",
+      "field": "企業 AI 助理",
+      "body": "既是微軟持股的夥伴與雲端大客戶，也直接向企業賣 ChatGPT，和 Copilot 搶同一筆預算。活躍使用者超過 10 億。",
+      "metric": {
+        "label": "2026 年 7 月企業客戶數",
+        "value": "逾 200 萬家"
+      },
+      "src": [
+        "x33",
+        "x34"
+      ]
+    },
+    {
+      "name": "索尼",
+      "country": "日本",
+      "field": "遊戲主機",
+      "body": "PS5 在 2026 年 11 月累計出貨破 1 億台。微軟 2014 年起不再定期公布 Xbox 主機銷量，近年還把部分遊戲搬上 PS5。",
+      "metric": {
+        "label": "PS5 累計出貨（2026-11-10）",
+        "value": "逾 1 億台"
+      },
+      "src": [
+        "x35",
+        "x36",
+        "x37"
+      ]
+    },
+    {
+      "name": "蘋果",
+      "country": "美國",
+      "field": "個人電腦",
+      "body": "Mac 用自家作業系統，不裝 Windows。第三季全球 PC 出貨大減 20%，Mac 只減 11%，市占從 8.5% 升到 9.5%。",
+      "metric": {
+        "label": "2026 Q3 全球 PC 出貨市占（IDC）",
+        "value": "9.5%"
+      },
+      "src": [
+        "x38"
+      ]
+    }
   ],
-  "note":"財年到 6 月底，取自現金流量表。資本支出只算現金購置的不動產與設備，不含融資租賃，所以比法說會公布的數字小。","src":["x39"]
- },
- "deals":[
-  {"year":"2023","name":"動視暴雪","value":754,"body":"遊戲公司，旗下有《決勝時刻》與 Candy Crush。2022 年 1 月宣布，歷經各國審查，隔年 10 月才完成。","src":["x40"]},
-  {"year":"2016","name":"LinkedIn","value":270,"body":"職場社群，買下時是微軟史上最大收購，品牌與團隊維持獨立運作。","src":["x40","x41"]},
-  {"year":"2022","name":"Nuance","value":197,"body":"語音辨識公司，Dragon 聽寫軟體的東家，價格含負債，買來做醫療語音紀錄。","src":["x42"]},
-  {"year":"2019","name":"OpenAI 投資","value":130,"body":"分多次投入，累計承諾逾 130 億美元。持股比例從 2025 年 10 月改制時的 27% 稀釋到 2026 年 9 月的 24%。","src":["x43","x34"]},
-  {"year":"2011","name":"Skype","value":85,"body":"網路通話軟體，當時是微軟最大收購。2025 年 5 月停止服務，用戶轉到 Teams。","src":["x40","x45"]},
-  {"year":"2021","name":"ZeniMax Media","value":75,"body":"Bethesda 的母公司，帶來《上古卷軸》與《異塵餘生》系列遊戲。","src":["x40"]},
-  {"year":"2018","name":"GitHub","value":75,"body":"用微軟股票支付的程式碼託管平台，後來長出寫程式助理 GitHub Copilot。","src":["x40"]},
-  {"year":"2007","name":"aQuantive","value":63.3,"body":"網路廣告公司，旗下有數位廣告代理商 Avenue A/Razorfish 與廣告投放平台。","src":["x40"]}
- ],
- "footprint": {
-  "intro":"微軟承諾 2030 年做到負碳排，但為了 AI 大蓋資料中心，2025 財年排放比 2020 年多了 62%。公司說若沒有減碳措施，排放量會更高。",
-  "items":[
-   {"label":"2025 財年用電量","value":"370 億度","note":"年增 24%，五年變 3.4 倍","src":["x5"]},
-   {"label":"2025 財年溫室氣體排放","value":"2,112 萬公噸","note":"範疇一至三，年增 27%","src":["x5"]},
-   {"label":"2025 財年取水量","value":"132.7 億公升","note":"一半來自缺水壓力地區","src":["x5"]},
-   {"label":"補回水量","value":"1,420 萬立方公尺","note":"首次超過全球取水量","src":["x46"]},
-   {"label":"雲端硬體再利用與回收率","value":"92%","note":"伺服器與零組件","src":["x46"]}
-  ]
- },
- "faq":[
-  {"q":"微軟是 OpenAI 的老闆嗎？","a":"不是。微軟 2026 年 9 月持股約 24%，控制權在非營利的 OpenAI 基金會手上。微軟靠合約拿好處：模型技術可用到 2032 年，營收分潤領到 2030 年，OpenAI 還承諾採購 2,500 億美元 Azure 服務。2026 年 4 月修約後，OpenAI 的產品也能放在別家雲端上賣。","src":["x43","x34","x54","x55"]},
-  {"q":"微軟的資料中心很耗水嗎？","a":"看地點與設計。2025 財年全公司取水 132.7 億公升，揭露地點中昆西最多，將近 13 億公升。用電最多的博伊頓只取水 3.6 億公升；微軟說，許多地點一年大半時間直接用外面的空氣降溫。2024 年 8 月後的新設計改用封閉循環，散熱幾乎不必補水。不過全球取水的一半，仍來自水資源吃緊的地區。","src":["x5","x21","x47"]},
-  {"q":"比爾蓋茲現在還有多少微軟股票？","a":"外界看不到精確數字。微軟 2026 年委託書的大股東名單沒有他，近一年也沒有他申報持股的文件。看得到的是蓋茲基金會信託：2022 年還有 3,926 萬股，之後逐步賣出，2026 年第一季把最後約 770 萬股賣光，當時約值 32 億美元。","src":["x56","x48"]},
-  {"q":"Xbox 的遊戲為什麼也在 PS5 上賣？","a":"PS5 的用戶多，賣過去能多收一筆。Xbox 遊戲工作室主管 Craig Duncan 說，目標是讓最多玩家玩到。《極限競速：地平線 5》在 PS5 熱賣後，連招牌《最後一戰》也跟進。2026 年新團隊上任後收回一些：多人連線遊戲繼續跨平台，單機大作逐款決定，《戰爭機器：E-Day》只在 Xbox 主機上推出。","src":["x36","x49"]}
- ],
- "trivia":[
-  {"title":"全世界最安靜的房間","body":"總部 87 號大樓有一間金氏世界紀錄認證的無響室，背景噪音約負 20 分貝，低於人耳極限。待久了會聽見自己的心跳，還會站不穩。","src":["x50"]},
-  {"title":"把資料中心沉到海底","body":"2018 年微軟把一座裝了 864 台伺服器的鋼筒沉到蘇格蘭外海 35 公尺深，灌滿氮氣，兩年後撈起。故障率只有陸上的八分之一。","src":["x51","x52"]},
-  {"title":"Xbox 本來是陪榜的名字","body":"微軟行銷團隊做命名調查時，把 Xbox 當成預期最不受歡迎的對照組放進去，結果它得票最高，就這樣成了主機名稱。","src":["x37"]},
-  {"title":"XP 桌布不是合成的","body":"Windows XP 的綠色山丘是真實照片。攝影師 Charles O'Rear 1996 年 1 月去找女友途中，在加州納帕與索諾馬交界停車拍下，只按了四次快門。","src":["x53"]},
-  {"title":"改成 XBOX 是網友投的","body":"2026 年 5 月，Xbox 執行長 Asha Sharma 在 X 上開投票，問品牌該寫 Xbox 還是 XBOX。全大寫大勝，兩天後官方帳號就改名。","src":["x37"]}
- ],
- "sources": {
-  "x1":{"title":"Investing to grow right here at home","publisher":"Microsoft","url":"https://blogs.microsoft.com/blog/2017/11/28/investing-grow-right-home/","date":"2017-11-28"},
-  "x2":{"title":"Rebooting Redmond: Microsoft's new campus reflects ongoing transformation, uncertain future","publisher":"GeekWire","url":"https://www.geekwire.com/2025/rebooting-redmond-microsofts-new-campus-reflects-ongoing-transformation-uncertain-future/","date":"2025"},
-  "x3":{"title":"Microsoft completes construction on first datacenter facility in Mount Pleasant, Wisconsin","publisher":"Microsoft","url":"https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/","date":"2026-06-23"},
-  "x4":{"title":"Made in Wisconsin: The world's most powerful AI datacenter","publisher":"Microsoft","url":"https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/","date":"2025-09-18"},
-  "x5":{"title":"2026 Environmental Data Fact Sheet（涵蓋 2025 財年）","publisher":"Microsoft","url":"https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf","date":"2026-07"},
-  "x6":{"title":"Maia 200: The AI accelerator built for inference","publisher":"Microsoft","url":"https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/","date":"2026-01-26"},
-  "x7":{"title":"Taoiseach joins Microsoft as company celebrates 40 years investing in Ireland","publisher":"Microsoft","url":"https://news.microsoft.com/europe/2025/11/27/taoiseach-joins-microsoft-as-company-celebrates-40-years-investing-in-ireland/","date":"2025-11-27"},
-  "x8":{"title":"Microsoft Research","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Microsoft_Research","date":null},
-  "x9":{"title":"Microsoft Research Lab – Cambridge","publisher":"Microsoft","url":"https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/","date":null},
-  "x10":{"title":"Microsoft inaugurates new campus in Hyderabad, inks pact with Telangana govt for AI push","publisher":"Deccan Herald","url":"https://www.deccanherald.com/amp/story/business/companies/microsoft-inaugurates-new-campus-in-hyderabad-inks-pact-with-telangana-govt-for-ai-push-3404086","date":"2025-02"},
-  "x11":{"title":"Microsoft Walks Away From China","publisher":"24/7 Wall St.（引述路透）","url":"https://247wallst.com/investing/2026/08/14/microsoft-walks-away-from-china/","date":"2026-08-14"},
-  "x12":{"title":"微軟台灣北部資料中心區域正式開放使用","publisher":"Microsoft","url":"https://news.microsoft.com/source/asia/2026/12/08/general-availability-of-taiwan-north-cloud-region/?lang=zh-hant","date":"2026-12-08"},
-  "x13":{"title":"Overview of Azure Boost","publisher":"Microsoft Learn","url":"https://learn.microsoft.com/en-us/azure/azure-boost/overview","date":null},
-  "x14":{"title":"OpenHCL: Evolving Azure's virtualization model","publisher":"Microsoft Tech Community","url":"https://techcommunity.microsoft.com/blog/windowsosplatform/openhcl-evolving-azure%e2%80%99s-virtualization-model/4248345","date":null},
-  "x15":{"title":"Azure Host OS Update with Hypervisor Hot Restart","publisher":"Microsoft Tech Community","url":"https://techcommunity.microsoft.com/blog/windowsosplatform/azure-host-os-update-with-hypervisor-hot-restart/3918850","date":null},
-  "x16":{"title":"Improving Azure Virtual Machine resiliency with predictive ML and live migration","publisher":"Microsoft Azure Blog","url":"https://azure.microsoft.com/en-us/blog/improving-azure-virtual-machine-resiliency-with-predictive-ml-and-live-migration/","date":null},
-  "x17":{"title":"FY27 Segments and Investor Metrics（Form 8-K Exhibit 99.1）","publisher":"Microsoft／SEC","url":"https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm","date":"2026-09-02"},
-  "x18":{"title":"How hollow core fiber is accelerating AI","publisher":"Microsoft Azure Blog","url":"https://azure.microsoft.com/en-us/blog/how-hollow-core-fiber-is-accelerating-ai/","date":null},
-  "x19":{"title":"The Deployment of Hollow Core Fiber (HCF) in Azure's Network","publisher":"Microsoft Tech Community","url":"https://techcommunity.microsoft.com/blog/azurenetworkingblog/the-deployment-of-hollow-core-fiber-hcf-in-azures-network/4395340","date":"2025-03"},
-  "x20":{"title":"Microsoft Azure scales Hollow Core Fiber (HCF) production through outsourced manufacturing","publisher":"Microsoft Tech Community","url":"https://techcommunity.microsoft.com/blog/azurenetworkingblog/microsoft-azure-scales-hollow-core-fiber-hcf-production-through-outsourced-manuf/4455953","date":"2025-09-23"},
-  "x21":{"title":"Sustainable by design: Next-generation datacenters consume zero water for cooling","publisher":"Microsoft","url":"https://www.microsoft.com/en-us/microsoft-cloud/blog/2024/12/09/sustainable-by-design-next-generation-datacenters-consume-zero-water-for-cooling/","date":"2024-12-09"},
-  "x22":{"title":"401(k) Plan","publisher":"Microsoft Benefits","url":"https://usbenefits.microsoft.com/us/en/401k-plan.html","date":null},
-  "x23":{"title":"Stock Awards & ESPP","publisher":"Microsoft Benefits","url":"https://usbenefits.microsoft.com/us/en/stock-awards-espp.html","date":null},
-  "x24":{"title":"Leave of Absence","publisher":"Microsoft Benefits","url":"https://usbenefits.microsoft.com/us/en/leave-of-absence.html","date":null},
-  "x25":{"title":"Vacation & DTO","publisher":"Microsoft Benefits","url":"https://usbenefits.microsoft.com/us/en/vacation-dto.html","date":null},
-  "x26":{"title":"Holistic Health Time Off","publisher":"Microsoft Benefits","url":"https://usbenefits.microsoft.com/us/en/sick-hhto.html","date":null},
-  "x27":{"title":"Perks+","publisher":"Microsoft Benefits","url":"https://usbenefits.microsoft.com/us/en/perks-plus.html","date":null},
-  "x28":{"title":"Microsoft Cares","publisher":"Microsoft Benefits","url":"https://usbenefits.microsoft.com/us/en/microsoft-cares.html","date":null},
-  "x29":{"title":"Tuition Assistance","publisher":"Microsoft Benefits","url":"https://usbenefits.microsoft.com/us/en/tuition-assistance.html","date":null},
-  "x30":{"title":"CY26 Max the Match","publisher":"Microsoft","url":"https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/CY26-Max-the-Match.pdf","date":"2026"},
-  "x31":{"title":"Global Cloud Market Reaches $167.7 Billion in Q3 2026 as Growth Hits 55%","publisher":"TechInsights／Synergy Research Group","url":"https://techinsights.com/blog/global-cloud-market-q3-2026-growth","date":"2026-10"},
-  "x32":{"title":"AI drives cloud services sector growth to 55% in Q3","publisher":"TelecomTV","url":"https://www.telecomtv.com/content/digital-platforms-services/ai-drives-cloud-services-sector-growth-to-55-in-q3-56566/amp/","date":"2026-10"},
-  "x33":{"title":"OpenAI Has More Than 1 Billion Users, 2 Million Businesses","publisher":"Bloomberg Law","url":"https://news.bloomberglaw.com/artificial-intelligence/openai-has-more-than-1-billion-users-2-million-businesses","date":"2026-07-31"},
-  "x34":{"title":"Microsoft recorded $10 billion in revenue from OpenAI","publisher":"TechCrunch","url":"https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/","date":"2026-10-28"},
-  "x35":{"title":"Sony PlayStation 5 has sold over 100 million console units as of November 10, 2026","publisher":"Shacknews","url":"https://www.shacknews.com/article/151326/sony-ps5-has-sold-100-million-units-since-launch","date":"2026-11"},
-  "x36":{"title":"Xbox Game Studios head says \"we want our games to reach the most players that we can\"","publisher":"Windows Central","url":"https://www.windowscentral.com/gaming/xbox/xbox-game-studios-head-says-we-want-our-games-to-reach-the-most-players-that-we-can-signaling-more-ps5-releases","date":"2026-01"},
-  "x56":{"title":"Who Holds Microsoft Corporation (MSFT)? Top 13F Holders at Q3 2026","publisher":"sec-api.io","url":"https://sec-api.io/insights/who-holds-microsoft-corporation-msft-top-13f-holders-at-q3-2026-top-10-at-33-2-index-managers-16-3-sec-filing-analysis","date":"2026-12-11"},
-  "x57":{"title":"Microsoft (MSFT) Institutional Ownership","publisher":"Business Quant","url":"https://businessquant.com/stocks/msft/institutional-ownership/","date":null},
-  "x37":{"title":"Xbox","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Xbox","date":null},
-  "x38":{"title":"IDC: Mac shipments drop 11% in Q3 as global PC market slides 20%","publisher":"9to5Mac","url":"https://9to5mac.com/2026/10/08/idc-mac-shipments-drop-11-in-q3-as-global-pc-market-slides-20/","date":"2026-10-08"},
-  "x39":{"title":"Microsoft 歷年 10-K 財務數據（XBRL company facts）","publisher":"SEC","url":"https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json","date":null},
-  "x40":{"title":"List of mergers and acquisitions by Microsoft","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Microsoft","date":null},
-  "x41":{"title":"Microsoft Paid $27B for LinkedIn; in MSFT Stock, $195B Now","publisher":"FourWeekMBA","url":"https://fourweekmba.com/ai-microsoft-paid-27b-for-linkedin-in-msft-stock-195b-now/","date":null},
-  "x42":{"title":"Nuance Communications","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Nuance_Communications","date":null},
-  "x43":{"title":"The next chapter of the Microsoft–OpenAI partnership","publisher":"Microsoft","url":"https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/","date":"2025-10-28"},
-  "x54":{"title":"The next phase of the Microsoft OpenAI partnership","publisher":"OpenAI","url":"https://openai.com/index/next-phase-of-microsoft-partnership/","date":"2026-04-27"},
-  "x55":{"title":"OpenAI completes for-profit restructuring, Microsoft stake","publisher":"Fortune","url":"https://fortune.com/2025/10/28/openai-for-profit-restructuring-microsoft-stake/","date":"2025-10-28"},
-  "x45":{"title":"Skype","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Skype","date":null},
-  "x46":{"title":"Sustainability at Microsoft","publisher":"Microsoft","url":"https://www.microsoft.com/en-us/corporate-responsibility/sustainability","date":null},
-  "x47":{"title":"Understanding water use at Microsoft datacenters","publisher":"Microsoft Local","url":"https://local.microsoft.com/blog/understanding-water-use-at-microsoft-datacenters/","date":null},
-  "x48":{"title":"Gates' foundation sold all of its Microsoft shares. Bill Ackman is loading up on the stock.","publisher":"Yahoo Finance","url":"https://finance.yahoo.com/markets/stocks/articles/gates-foundation-sold-microsoft-shares-121500412.html","date":"2026-05"},
-  "x49":{"title":"Xbox Outlines New Exclusivity Plan: Case-by-Case for Single Player Games, While Multiplayer Games Stay Multiplatform","publisher":"Wccftech","url":"https://wccftech.com/xbox-exclusivity-plan-single-player-multiplatform/","date":"2026-06"},
-  "x50":{"title":"Inside the world's quietest room","publisher":"CNN","url":"https://edition.cnn.com/style/article/anechoic-chamber-worlds-quietest-room","date":null},
-  "x51":{"title":"Microsoft finds underwater datacenters are reliable, practical and use energy sustainably","publisher":"Microsoft","url":"https://news.microsoft.com/source/features/sustainability/project-natick-underwater-datacenter/","date":"2020-09"},
-  "x52":{"title":"Project Natick","publisher":"Microsoft Research","url":"https://natick.research.microsoft.com/","date":null},
-  "x53":{"title":"Bliss (photograph)","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Bliss_(photograph)","date":null}
- }
+  "owners": {
+    "intro": "微軟只有一種普通股，一股一票。前幾大股東都是管理大眾基金的資產管理公司，18 位董事與高階主管合計只持有 0.03%。兩位前執行長 Bill Gates 與 Steve Ballmer 都不在委託書的大股東名單上。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "先鋒集團",
+        "type": "機構",
+        "pct": 9.37,
+        "note": "三個申報主體合計"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 8.17,
+        "note": null
+      },
+      {
+        "name": "道富集團",
+        "type": "機構",
+        "pct": 4.32,
+        "note": null
+      },
+      {
+        "name": "富達（FMR）",
+        "type": "機構",
+        "pct": 2.74,
+        "note": "第三季加碼 1,782 萬股"
+      },
+      {
+        "name": "Geode 資本管理",
+        "type": "機構",
+        "pct": 2.59,
+        "note": null
+      },
+      {
+        "name": "摩根大通",
+        "type": "機構",
+        "pct": 2.13,
+        "note": "第三季加碼 2,280 萬股"
+      },
+      {
+        "name": "摩根士丹利",
+        "type": "機構",
+        "pct": 1.71,
+        "note": "含代客戶持有"
+      },
+      {
+        "name": "挪威央行",
+        "type": "政府",
+        "pct": 1.38,
+        "note": "主權基金，6 月底持股"
+      }
+    ],
+    "src": [
+      "x56",
+      "x57"
+    ]
+  },
+  "capital": {
+    "intro": "資本支出四年變成近五倍，2023 財年起超過研發費用，2026 財年達到 1,159 億美元，主要用來蓋資料中心、買伺服器。回購從 2022 財年的 327 億美元降到 223 億美元，股利則年年增加。",
+    "rows": [
+      {
+        "fy": "FY2022",
+        "rnd": 245.1,
+        "capex": 238.9,
+        "buyback": 327.0,
+        "dividend": 181.4
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 272.0,
+        "capex": 281.1,
+        "buyback": 222.5,
+        "dividend": 198.0
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 295.1,
+        "capex": 444.8,
+        "buyback": 172.5,
+        "dividend": 217.7
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 324.9,
+        "capex": 645.5,
+        "buyback": 184.2,
+        "dividend": 240.8
+      },
+      {
+        "fy": "FY2026",
+        "rnd": 355.6,
+        "capex": 1159.5,
+        "buyback": 222.7,
+        "dividend": 264.5
+      }
+    ],
+    "note": "財年到 6 月底，取自現金流量表。資本支出只算現金購置的不動產與設備，不含融資租賃，所以比法說會公布的數字小。",
+    "src": [
+      "x39"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2023",
+      "name": "動視暴雪",
+      "value": 754,
+      "body": "遊戲公司，旗下有《決勝時刻》與 Candy Crush。2022 年 1 月宣布，歷經各國審查，隔年 10 月才完成。",
+      "src": [
+        "x40"
+      ]
+    },
+    {
+      "year": "2016",
+      "name": "LinkedIn",
+      "value": 270,
+      "body": "職場社群，買下時是微軟史上最大收購，品牌與團隊維持獨立運作。",
+      "src": [
+        "x40",
+        "x41"
+      ]
+    },
+    {
+      "year": "2022",
+      "name": "Nuance",
+      "value": 197,
+      "body": "語音辨識公司，Dragon 聽寫軟體的東家，價格含負債，買來做醫療語音紀錄。",
+      "src": [
+        "x42"
+      ]
+    },
+    {
+      "year": "2019",
+      "name": "OpenAI 投資",
+      "value": 130,
+      "body": "分多次投入，累計承諾逾 130 億美元。持股比例從 2025 年 10 月改制時的 27% 稀釋到 2026 年 9 月的 24%。",
+      "src": [
+        "x43",
+        "x34"
+      ]
+    },
+    {
+      "year": "2011",
+      "name": "Skype",
+      "value": 85,
+      "body": "網路通話軟體，當時是微軟最大收購。2025 年 5 月停止服務，用戶轉到 Teams。",
+      "src": [
+        "x40",
+        "x45"
+      ]
+    },
+    {
+      "year": "2021",
+      "name": "ZeniMax Media",
+      "value": 75,
+      "body": "Bethesda 的母公司，帶來《上古卷軸》與《異塵餘生》系列遊戲。",
+      "src": [
+        "x40"
+      ]
+    },
+    {
+      "year": "2018",
+      "name": "GitHub",
+      "value": 75,
+      "body": "用微軟股票支付的程式碼託管平台，後來長出寫程式助理 GitHub Copilot。",
+      "src": [
+        "x40"
+      ]
+    },
+    {
+      "year": "2007",
+      "name": "aQuantive",
+      "value": 63.3,
+      "body": "網路廣告公司，旗下有數位廣告代理商 Avenue A/Razorfish 與廣告投放平台。",
+      "src": [
+        "x40"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "微軟承諾 2030 年做到負碳排，但為了 AI 大蓋資料中心，2025 財年排放比 2020 年多了 62%。公司說若沒有減碳措施，排放量會更高。",
+    "items": [
+      {
+        "label": "2025 財年用電量",
+        "value": "370 億度",
+        "note": "年增 24%，五年變 3.4 倍",
+        "src": [
+          "x5"
+        ]
+      },
+      {
+        "label": "2025 財年溫室氣體排放",
+        "value": "2,112 萬公噸",
+        "note": "範疇一至三，年增 27%",
+        "src": [
+          "x5"
+        ]
+      },
+      {
+        "label": "2025 財年取水量",
+        "value": "132.7 億公升",
+        "note": "一半來自缺水壓力地區",
+        "src": [
+          "x5"
+        ]
+      },
+      {
+        "label": "補回水量",
+        "value": "1,420 萬立方公尺",
+        "note": "首次超過全球取水量",
+        "src": [
+          "x46"
+        ]
+      },
+      {
+        "label": "雲端硬體再利用與回收率",
+        "value": "92%",
+        "note": "伺服器與零組件",
+        "src": [
+          "x46"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "微軟是 OpenAI 的老闆嗎？",
+      "a": "不是。微軟 2026 年 9 月持股約 24%，控制權在非營利的 OpenAI 基金會手上。微軟靠合約拿好處：模型技術可用到 2032 年，營收分潤領到 2030 年，OpenAI 還承諾採購 2,500 億美元 Azure 服務。2026 年 4 月修約後，OpenAI 的產品也能放在別家雲端上賣。",
+      "src": [
+        "x43",
+        "x34",
+        "x54",
+        "x55"
+      ]
+    },
+    {
+      "q": "微軟的資料中心很耗水嗎？",
+      "a": "看地點與設計。2025 財年全公司取水 132.7 億公升，揭露地點中昆西最多，將近 13 億公升。用電最多的博伊頓只取水 3.6 億公升；微軟說，許多地點一年大半時間直接用外面的空氣降溫。2024 年 8 月後的新設計改用封閉循環，散熱幾乎不必補水。不過全球取水的一半，仍來自水資源吃緊的地區。",
+      "src": [
+        "x5",
+        "x21",
+        "x47"
+      ]
+    },
+    {
+      "q": "比爾蓋茲現在還有多少微軟股票？",
+      "a": "外界看不到精確數字。微軟 2026 年委託書的大股東名單沒有他，近一年也沒有他申報持股的文件。看得到的是蓋茲基金會信託：2022 年還有 3,926 萬股，之後逐步賣出，2026 年第一季把最後約 770 萬股賣光，當時約值 32 億美元。",
+      "src": [
+        "x56",
+        "x48"
+      ]
+    },
+    {
+      "q": "Xbox 的遊戲為什麼也在 PS5 上賣？",
+      "a": "PS5 的用戶多，賣過去能多收一筆。Xbox 遊戲工作室主管 Craig Duncan 說，目標是讓最多玩家玩到。《極限競速：地平線 5》在 PS5 熱賣後，連招牌《最後一戰》也跟進。2026 年新團隊上任後收回一些：多人連線遊戲繼續跨平台，單機大作逐款決定，《戰爭機器：E-Day》只在 Xbox 主機上推出。",
+      "src": [
+        "x36",
+        "x49"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "全世界最安靜的房間",
+      "body": "總部 87 號大樓有一間金氏世界紀錄認證的無響室，背景噪音約負 20 分貝，低於人耳極限。待久了會聽見自己的心跳，還會站不穩。",
+      "src": [
+        "x50"
+      ]
+    },
+    {
+      "title": "把資料中心沉到海底",
+      "body": "2018 年微軟把一座裝了 864 台伺服器的鋼筒沉到蘇格蘭外海 35 公尺深，灌滿氮氣，兩年後撈起。故障率只有陸上的八分之一。",
+      "src": [
+        "x51",
+        "x52"
+      ]
+    },
+    {
+      "title": "Xbox 本來是陪榜的名字",
+      "body": "微軟行銷團隊做命名調查時，把 Xbox 當成預期最不受歡迎的對照組放進去，結果它得票最高，就這樣成了主機名稱。",
+      "src": [
+        "x37"
+      ]
+    },
+    {
+      "title": "XP 桌布不是合成的",
+      "body": "Windows XP 的綠色山丘是真實照片。攝影師 Charles O'Rear 1996 年 1 月去找女友途中，在加州納帕與索諾馬交界停車拍下，只按了四次快門。",
+      "src": [
+        "x53"
+      ]
+    },
+    {
+      "title": "改成 XBOX 是網友投的",
+      "body": "2026 年 5 月，Xbox 執行長 Asha Sharma 在 X 上開投票，問品牌該寫 Xbox 還是 XBOX。全大寫大勝，兩天後官方帳號就改名。",
+      "src": [
+        "x37"
+      ]
+    }
+  ],
+  "sources": {
+    "x1": {
+      "title": "Investing to grow right here at home",
+      "publisher": "Microsoft",
+      "url": "https://blogs.microsoft.com/blog/2017/11/28/investing-grow-right-home/",
+      "date": "2017-11-28"
+    },
+    "x2": {
+      "title": "Rebooting Redmond: Microsoft's new campus reflects ongoing transformation, uncertain future",
+      "publisher": "GeekWire",
+      "url": "https://www.geekwire.com/2025/rebooting-redmond-microsofts-new-campus-reflects-ongoing-transformation-uncertain-future/",
+      "date": "2025"
+    },
+    "x3": {
+      "title": "Microsoft completes construction on first datacenter facility in Mount Pleasant, Wisconsin",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/",
+      "date": "2026-06-23"
+    },
+    "x4": {
+      "title": "Made in Wisconsin: The world's most powerful AI datacenter",
+      "publisher": "Microsoft",
+      "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
+      "date": "2025-09-18"
+    },
+    "x5": {
+      "title": "2026 Environmental Data Fact Sheet（涵蓋 2025 財年）",
+      "publisher": "Microsoft",
+      "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Data-Fact-Sheet-PDF.pdf",
+      "date": "2026-07"
+    },
+    "x6": {
+      "title": "Maia 200: The AI accelerator built for inference",
+      "publisher": "Microsoft",
+      "url": "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/",
+      "date": "2026-01-26"
+    },
+    "x7": {
+      "title": "Taoiseach joins Microsoft as company celebrates 40 years investing in Ireland",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/europe/2025/11/27/taoiseach-joins-microsoft-as-company-celebrates-40-years-investing-in-ireland/",
+      "date": "2025-11-27"
+    },
+    "x8": {
+      "title": "Microsoft Research",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Research",
+      "date": null
+    },
+    "x9": {
+      "title": "Microsoft Research Lab – Cambridge",
+      "publisher": "Microsoft",
+      "url": "https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/",
+      "date": null
+    },
+    "x10": {
+      "title": "Microsoft inaugurates new campus in Hyderabad, inks pact with Telangana govt for AI push",
+      "publisher": "Deccan Herald",
+      "url": "https://www.deccanherald.com/amp/story/business/companies/microsoft-inaugurates-new-campus-in-hyderabad-inks-pact-with-telangana-govt-for-ai-push-3404086",
+      "date": "2025-02"
+    },
+    "x11": {
+      "title": "Microsoft Walks Away From China",
+      "publisher": "24/7 Wall St.（引述路透）",
+      "url": "https://247wallst.com/investing/2026/08/14/microsoft-walks-away-from-china/",
+      "date": "2026-08-14"
+    },
+    "x12": {
+      "title": "微軟台灣北部資料中心區域正式開放使用",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/source/asia/2026/12/08/general-availability-of-taiwan-north-cloud-region/?lang=zh-hant",
+      "date": "2026-12-08"
+    },
+    "x13": {
+      "title": "Overview of Azure Boost",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/azure/azure-boost/overview",
+      "date": null
+    },
+    "x14": {
+      "title": "OpenHCL: Evolving Azure's virtualization model",
+      "publisher": "Microsoft Tech Community",
+      "url": "https://techcommunity.microsoft.com/blog/windowsosplatform/openhcl-evolving-azure%e2%80%99s-virtualization-model/4248345",
+      "date": null
+    },
+    "x15": {
+      "title": "Azure Host OS Update with Hypervisor Hot Restart",
+      "publisher": "Microsoft Tech Community",
+      "url": "https://techcommunity.microsoft.com/blog/windowsosplatform/azure-host-os-update-with-hypervisor-hot-restart/3918850",
+      "date": null
+    },
+    "x16": {
+      "title": "Improving Azure Virtual Machine resiliency with predictive ML and live migration",
+      "publisher": "Microsoft Azure Blog",
+      "url": "https://azure.microsoft.com/en-us/blog/improving-azure-virtual-machine-resiliency-with-predictive-ml-and-live-migration/",
+      "date": null
+    },
+    "x17": {
+      "title": "FY27 Segments and Investor Metrics（Form 8-K Exhibit 99.1）",
+      "publisher": "Microsoft／SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526380280/d291965dex991.htm",
+      "date": "2026-09-02"
+    },
+    "x18": {
+      "title": "How hollow core fiber is accelerating AI",
+      "publisher": "Microsoft Azure Blog",
+      "url": "https://azure.microsoft.com/en-us/blog/how-hollow-core-fiber-is-accelerating-ai/",
+      "date": null
+    },
+    "x19": {
+      "title": "The Deployment of Hollow Core Fiber (HCF) in Azure's Network",
+      "publisher": "Microsoft Tech Community",
+      "url": "https://techcommunity.microsoft.com/blog/azurenetworkingblog/the-deployment-of-hollow-core-fiber-hcf-in-azures-network/4395340",
+      "date": "2025-03"
+    },
+    "x20": {
+      "title": "Microsoft Azure scales Hollow Core Fiber (HCF) production through outsourced manufacturing",
+      "publisher": "Microsoft Tech Community",
+      "url": "https://techcommunity.microsoft.com/blog/azurenetworkingblog/microsoft-azure-scales-hollow-core-fiber-hcf-production-through-outsourced-manuf/4455953",
+      "date": "2025-09-23"
+    },
+    "x21": {
+      "title": "Sustainable by design: Next-generation datacenters consume zero water for cooling",
+      "publisher": "Microsoft",
+      "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/2024/12/09/sustainable-by-design-next-generation-datacenters-consume-zero-water-for-cooling/",
+      "date": "2024-12-09"
+    },
+    "x22": {
+      "title": "7 Incredible Perks of Being a Microsoft Employee",
+      "publisher": "GOBankingRates",
+      "url": "https://www.gobankingrates.com/money/jobs/incredible-perks-of-being-a-microsoft-employee/",
+      "date": "2025-12-19"
+    },
+    "x23": {
+      "title": "Form 10-K for the fiscal year ended June 30, 2026",
+      "publisher": "Microsoft／SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000789019/000119312526323660/msft-20260630.htm",
+      "date": "2026-07-29"
+    },
+    "x31": {
+      "title": "Global Cloud Market Reaches $167.7 Billion in Q3 2026 as Growth Hits 55%",
+      "publisher": "TechInsights／Synergy Research Group",
+      "url": "https://techinsights.com/blog/global-cloud-market-q3-2026-growth",
+      "date": "2026-10"
+    },
+    "x32": {
+      "title": "AI drives cloud services sector growth to 55% in Q3",
+      "publisher": "TelecomTV",
+      "url": "https://www.telecomtv.com/content/digital-platforms-services/ai-drives-cloud-services-sector-growth-to-55-in-q3-56566/amp/",
+      "date": "2026-10"
+    },
+    "x33": {
+      "title": "OpenAI Has More Than 1 Billion Users, 2 Million Businesses",
+      "publisher": "Bloomberg Law",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/openai-has-more-than-1-billion-users-2-million-businesses",
+      "date": "2026-07-31"
+    },
+    "x34": {
+      "title": "Microsoft recorded $10 billion in revenue from OpenAI",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/",
+      "date": "2026-10-28"
+    },
+    "x35": {
+      "title": "Sony PlayStation 5 has sold over 100 million console units as of November 10, 2026",
+      "publisher": "Shacknews",
+      "url": "https://www.shacknews.com/article/151326/sony-ps5-has-sold-100-million-units-since-launch",
+      "date": "2026-11"
+    },
+    "x36": {
+      "title": "Xbox Game Studios head says \"we want our games to reach the most players that we can\"",
+      "publisher": "Windows Central",
+      "url": "https://www.windowscentral.com/gaming/xbox/xbox-game-studios-head-says-we-want-our-games-to-reach-the-most-players-that-we-can-signaling-more-ps5-releases",
+      "date": "2026-01"
+    },
+    "x56": {
+      "title": "Who Holds Microsoft Corporation (MSFT)? Top 13F Holders at Q3 2026",
+      "publisher": "sec-api.io",
+      "url": "https://sec-api.io/insights/who-holds-microsoft-corporation-msft-top-13f-holders-at-q3-2026-top-10-at-33-2-index-managers-16-3-sec-filing-analysis",
+      "date": "2026-12-11"
+    },
+    "x57": {
+      "title": "Microsoft (MSFT) Institutional Ownership",
+      "publisher": "Business Quant",
+      "url": "https://businessquant.com/stocks/msft/institutional-ownership/",
+      "date": null
+    },
+    "x37": {
+      "title": "Xbox",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xbox",
+      "date": null
+    },
+    "x38": {
+      "title": "IDC: Mac shipments drop 11% in Q3 as global PC market slides 20%",
+      "publisher": "9to5Mac",
+      "url": "https://9to5mac.com/2026/10/08/idc-mac-shipments-drop-11-in-q3-as-global-pc-market-slides-20/",
+      "date": "2026-10-08"
+    },
+    "x39": {
+      "title": "Microsoft 歷年 10-K 財務數據（XBRL company facts）",
+      "publisher": "SEC",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "date": null
+    },
+    "x40": {
+      "title": "List of mergers and acquisitions by Microsoft",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Microsoft",
+      "date": null
+    },
+    "x41": {
+      "title": "Microsoft Paid $27B for LinkedIn; in MSFT Stock, $195B Now",
+      "publisher": "FourWeekMBA",
+      "url": "https://fourweekmba.com/ai-microsoft-paid-27b-for-linkedin-in-msft-stock-195b-now/",
+      "date": null
+    },
+    "x42": {
+      "title": "Nuance Communications",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nuance_Communications",
+      "date": null
+    },
+    "x43": {
+      "title": "The next chapter of the Microsoft–OpenAI partnership",
+      "publisher": "Microsoft",
+      "url": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/",
+      "date": "2025-10-28"
+    },
+    "x54": {
+      "title": "The next phase of the Microsoft OpenAI partnership",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/",
+      "date": "2026-04-27"
+    },
+    "x55": {
+      "title": "OpenAI completes for-profit restructuring, Microsoft stake",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2025/10/28/openai-for-profit-restructuring-microsoft-stake/",
+      "date": "2025-10-28"
+    },
+    "x45": {
+      "title": "Skype",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Skype",
+      "date": null
+    },
+    "x46": {
+      "title": "Sustainability at Microsoft",
+      "publisher": "Microsoft",
+      "url": "https://www.microsoft.com/en-us/corporate-responsibility/sustainability",
+      "date": null
+    },
+    "x47": {
+      "title": "Understanding water use at Microsoft datacenters",
+      "publisher": "Microsoft Local",
+      "url": "https://local.microsoft.com/blog/understanding-water-use-at-microsoft-datacenters/",
+      "date": null
+    },
+    "x48": {
+      "title": "Gates' foundation sold all of its Microsoft shares. Bill Ackman is loading up on the stock.",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/gates-foundation-sold-microsoft-shares-121500412.html",
+      "date": "2026-05"
+    },
+    "x49": {
+      "title": "Xbox Outlines New Exclusivity Plan: Case-by-Case for Single Player Games, While Multiplayer Games Stay Multiplatform",
+      "publisher": "Wccftech",
+      "url": "https://wccftech.com/xbox-exclusivity-plan-single-player-multiplatform/",
+      "date": "2026-06"
+    },
+    "x50": {
+      "title": "Inside the world's quietest room",
+      "publisher": "CNN",
+      "url": "https://edition.cnn.com/style/article/anechoic-chamber-worlds-quietest-room",
+      "date": null
+    },
+    "x51": {
+      "title": "Microsoft finds underwater datacenters are reliable, practical and use energy sustainably",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/source/features/sustainability/project-natick-underwater-datacenter/",
+      "date": "2020-09"
+    },
+    "x52": {
+      "title": "Project Natick",
+      "publisher": "Microsoft Research",
+      "url": "https://natick.research.microsoft.com/",
+      "date": null
+    },
+    "x53": {
+      "title": "Bliss (photograph)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bliss_(photograph)",
+      "date": null
+    },
+    "x24": {
+      "title": "Microsoft Perks & Benefits（員工回報）",
+      "publisher": "Levels.fyi",
+      "url": "https://www.levels.fyi/companies/microsoft/benefits",
+      "date": null
+    },
+    "x25": {
+      "title": "Benefits",
+      "publisher": "Microsoft Careers",
+      "url": "https://careers.microsoft.com/v2/global/en/life-at-microsoft/benefits.html",
+      "date": null
+    }
+  }
 }

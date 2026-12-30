@@ -1,189 +1,1131 @@
 {
- "slug": "alphabet",
- "sites": {
-  "intro": "總部在加州山景城，美國第二大辦公據點是紐約。歐洲的重心分在都柏林（總部）、蘇黎世（工程）與倫敦，亞洲靠印度與台灣。資料中心集中在北美，2025 年占全公司用電 74%。",
-  "items": [
-   {"name":"Googleplex 與 Bay View","city":"山景城","country":"美國","lat":37.422,"lng":-122.084,"kind":"總部","body":"原始園區有 200 萬平方英尺辦公空間。鄰近的新大樓鋪了 9 萬片像龍鱗的太陽能板，裝置容量約 7 MW，供應約四成用電。","src":["x1","x2"]},
-   {"name":"聖約翰轉運站","city":"紐約","country":"美國","lat":40.729,"lng":-74.010,"kind":"辦公室","body":"2024 年 2 月啟用，由舊鐵路貨運站改建，容納約 3,000 名業務與合作夥伴團隊。Google 在紐約共有 1.4 萬多人。","src":["x3","x4"]},
-   {"name":"康索布拉夫斯資料中心","city":"康索布拉夫斯","country":"美國","lat":41.26,"lng":-95.86,"kind":"資料中心","body":"2007 年動工，Google 至今在愛荷華州投資逾 200 億美元。2025 年取水 66 億公升，是所有據點中最多。","src":["x5","x6"]},
-   {"name":"Waymo 梅薩整車廠","city":"梅薩","country":"美國","lat":33.41,"lng":-111.83,"kind":"生產","body":"與汽車代工廠麥格納合作，占地 23.9 萬平方英尺，把自駕系統裝上車。滿載時年產能可達數萬輛。","src":["x7"]},
-   {"name":"量子 AI 園區","city":"聖塔芭芭拉","country":"美國","lat":34.43,"lng":-119.86,"kind":"研發","body":"設計與製造量子晶片的地方，有自己的專用晶片廠房，2024 年的 Willow 晶片就在這裡做出來。","src":["x8"]},
-   {"name":"歐洲總部","city":"都柏林","country":"愛爾蘭","lat":53.340,"lng":-6.236,"kind":"辦公室","body":"管理歐洲、中東與非洲業務。2026 年 7 月揭幕的新大樓 The Bakery 由 1874 年的麵包廠改建，2027 年起可容納 1,900 人。","src":["x9","x10"]},
-   {"name":"蘇黎世工程中心","city":"蘇黎世","country":"瑞士","lat":47.365,"lng":8.525,"kind":"研發","body":"2004 年從兩個人開始，成為美國以外最大的工程據點之一。瑞士公共廣播 swissinfo 報導約有 5,000 名員工。","src":["x11","x12"]},
-   {"name":"Platform 37","city":"倫敦","country":"英國","lat":51.535,"lng":-0.126,"kind":"辦公室","body":"2026 年啟用的英國總部，是一棟橫躺在國王十字車站旁的長型大樓，容納約 4,500 人，連同隔壁舊辦公室共 7,000 人。","src":["x13"]},
-   {"name":"哈米納資料中心","city":"哈米納","country":"芬蘭","lat":60.54,"lng":27.12,"kind":"資料中心","body":"2009 年買下舊造紙廠改建，抽芬蘭灣的海水散熱，累計投資 35 億歐元。廢熱免費供應市區，公司估計可滿足 80% 暖氣需求。","src":["x14","x15","x16"]},
-   {"name":"Ananta 園區","city":"班加羅爾","country":"印度","lat":12.99,"lng":77.69,"kind":"辦公室","body":"2025 年 2 月啟用，是 Google 全球最大辦公室之一，約 160 萬平方英尺，可容納逾 5,000 人。","src":["x17","x18"]},
-   {"name":"維沙卡帕特南 AI 基地","city":"維沙卡帕特南","country":"印度","lat":17.69,"lng":83.22,"kind":"資料中心","body":"2026 年 4 月動工，三座園區合計達 GW 等級，2026 到 2030 年投資約 150 億美元，是美國以外最大的 AI 機房計畫。","src":["x19","x20"]},
-   {"name":"士林 AI 硬體研發中心","city":"台北","country":"台灣","lat":25.09,"lng":121.52,"kind":"研發","body":"2025 年 11 月啟用，是美國以外最大的 AI 基礎設施硬體工程中心。2026 年 9 月宣布辦公空間再增加 60%。","src":["x21","x22"]},
-   {"name":"彰化資料中心","city":"彰化縣","country":"台灣","lat":24.08,"lng":120.42,"kind":"資料中心","body":"2011 年起投資逾 16 億美元。2025 年逐小時計算的無碳電力只有 15%，與台灣電網本身相同，遠低於公司全球平均的 65%。","src":["x23","x6"]},
-   {"name":"基利庫拉資料中心","city":"基利庫拉","country":"智利","lat":-33.36,"lng":-70.73,"kind":"資料中心","body":"位於聖地牙哥近郊，2025 年所用電力有 90% 是無碳電力。取水 10.5 億公升，其中一半排回。","src":["x6"]}
-  ]
- },
- "tech": [
-  {"name":"搜尋引擎：爬取、索引、排序","tag":"搜尋","lead":"先把全世界的網頁抄回來做成一本超大目錄，你一搜尋，就從目錄裡挑最合適的。",
-   "body":"按下搜尋時，Google 查的是事先整理好的索引，所以不到一秒就有結果。整套流程分三步。第一步是爬取：程式 Googlebot 沿著連結，一頁頁抓回公開網頁。第二步是建索引：分析文字、圖片與影片，合併重複頁面，記下每個字出現在哪裡，就像書末的索引；這份索引涵蓋數千億個網頁，超過 1 億 GB。第三步是排序：依字詞、內容品質、網頁好不好用、你的地點與語言等數百種因素排出順序。擋住爬蟲或要登入的內容抓不到，抓到的網頁也不保證都會收進索引。",
-   "why":"結果夠準，人才會一直回來，廣告才有地方放。Google 占全球搜尋引擎使用量 91%，2025 年搜尋廣告營收 2,245 億美元，是公司最大收入。",
-   "diagram":null,"src":["x24","x25","x26","x27","x28"]},
-  {"name":"廣告即時競價","tag":"廣告系統","lead":"每次有人搜尋，背後就辦一場不到一秒的拍賣，決定誰的廣告能出現。",
-   "body":"廣告主先告訴 Google，願意為一次點擊最多付多少錢。有人搜尋時，系統先剔除不合格的廣告，再替剩下的算出「廣告評分」（Ad Rank）：出價之外，還看廣告與網頁的品質、搜尋的字詞、時間、地點和裝置。評分最高的排在最上面，沒過門檻的完全不出現，所以出價低但內容切題的廣告，有機會排在出價高的前面。有人點了才收費，實際金額常低於出價。Google 只公開影響評分的因素與簡化範例，廣告主看不到完整算法，只能參考品質分數調整。",
-   "why":"價格由廣告主互相競爭決定，每一次搜尋都能自動定價，不必派業務一筆筆談。2025 年廣告營收 2,947 億美元，占全公司 73%。",
-   "diagram":{"type":"flow","title":"一次搜尋背後的拍賣","steps":[
-     {"icon":"search","label":"有人搜尋","note":"例如「台北 修水管」"},
-     {"icon":"funnel","label":"剔除不合格","note":"地區不符或違規的先出局"},
-     {"icon":"chart","label":"計算評分","note":"出價、品質與當下情境"},
-     {"icon":"monitor","label":"排定位置","note":"沒過門檻就不顯示"},
-     {"icon":"coins","label":"點了才收費","note":"實付金額常低於出價"}],"loop":false},
-   "src":["x29","x30","x28"]},
-  {"name":"量子錯誤更正","tag":"量子運算","lead":"量子電腦很容易算錯，把很多顆量子位元綁成一組互相檢查，錯誤就會變少。",
-   "body":"量子電腦用量子位元運算，它很容易受環境干擾，通常位元加得越多，錯也越多。Google 把許多顆實體位元排成方格，合起來保存一份資料，彼此檢查、抓出錯誤。2024 年 12 月發表的 Willow 晶片上，方格從 3×3 放大到 5×5 再到 7×7，每放大一級，錯誤率就降一半左右；7×7 方格保存資料的時間，是最好的單顆位元的 2.4 倍。越大越準這件事，研究者追了將近 30 年。離實用仍遠：這只是一個能保存資料的邏輯位元，Google 說要做出有用的機器，元件數量得增加到百萬等級。",
-   "why":"Google 從 2012 年投入量子運算，晶片在自有廠房製造，希望未來用在藥物、能源與 AI 研究。現階段屬於長期投資，還看不到明顯營收。",
-   "diagram":{"type":"bars","title":"方格越大，每輪出錯機率越低","unit":"%","items":[{"label":"3×3 方格","value":0.65},{"label":"5×5 方格","value":0.30},{"label":"7×7 方格","value":0.14}],"note":"2024 年 Willow 論文預印本，神經網路解碼，每輪糾錯的邏輯錯誤率"},
-   "src":["x8","x31","x32"]}
- ],
- "benefits": {
-  "intro":"官網只列項目、很少寫金額，各國辦公室也不同。以下數字來自股東會文件與媒體報導，假期天數是 2022 年公布、適用全球正職員工的版本。",
-  "items":[
-   {"cat":"育兒與家庭","title":"生產者育兒假","value":"24 週","body":"2022 年起，生產的員工有 24 週有薪假，原本是 18 週；其他新手父母有 18 週，原本是 12 週。","src":["x33"]},
-   {"cat":"育兒與家庭","title":"照顧家人假","value":"8 週","body":"家人重病時可請，2022 年從 4 週加倍到 8 週。官網另列備用托育、長輩照顧與不孕治療補助。","src":["x33","x34"]},
-   {"cat":"休假","title":"有薪特休","value":"20 天起","body":"2022 年 4 月起，新進員工每年至少 20 天，原本是 15 天。","src":["x33"]},
-   {"cat":"股票與退休","title":"退休金相對提撥","value":"11,750 美元","body":"2025 年公司補貼 3,000 美元以內全額，或員工提撥額的一半，取較高者，上限 11,750 美元，提撥當下就歸員工所有。","src":["x35"]},
-   {"cat":"股票與退休","title":"學貸補助","value":null,"body":"公司幫忙還學生貸款，並提供一對一財務諮詢。Levels.fyi 整理的員工回報是每年最多 2,500 美元，公司未公布金額。","src":["x34","x36"]},
-   {"cat":"飲食與交通","title":"園區供餐與接駁車","value":null,"body":"辦公室提供正餐與點心。住在舊金山與灣區的員工，可搭有無線網路的免費接駁車到山景城上班。","src":["x34","x1"]},
-   {"cat":"醫療與保險","title":"健康中心與按摩","value":null,"body":"園區設有健康中心、健身房與按摩服務，醫療、牙科與眼科保險涵蓋眷屬，還可替本人與家人申請第二醫療意見。","src":["x34"]},
-   {"cat":"工作方式","title":"任何地點工作","value":"4 週","body":"混合辦公之外，每年有四週可以在其他地方遠距工作。官網也開放兼職與兩人分擔一個職位。","src":["x34"]},
-   {"cat":"學習成長","title":"進修補助與內部教學","value":null,"body":"可申請學費補助，有人靠它從夜班保全念到律師執照。公司另有員工互相開課的平台，捐款也有配捐。","src":["x34"]}
-  ]
- },
- "competitors":[
-  {"name":"Meta","country":"美國","field":"數位廣告","body":"eMarketer 在 4 月預測，2026 年 Meta 淨廣告營收 2,435 億美元，首度超過 Google 的 2,395 億美元。","metric":{"label":"2026 年全球數位廣告占比（eMarketer 預測，Google 為 26.4%）","value":"26.8%"},"src":["x37","x38"]},
-  {"name":"OpenAI","country":"美國","field":"AI 助理與搜尋","body":"使用者有問題改問 ChatGPT，搜尋次數就可能減少。它 2026 年開始賣廣告，8 月時年化營收達 10 億美元。","metric":{"label":"2026 年 10 月 ChatGPT 每週使用者","value":"逾 12 億"},"src":["x39","x40"]},
-  {"name":"亞馬遜","country":"美國","field":"雲端與購物廣告","body":"AWS 市占領先十個百分點，但第三季成長 39%，慢於 Google Cloud 的 103%。它也是第三大數位廣告平台。","metric":{"label":"2026 Q3 全球雲端基礎服務市占（Google 為 16%）","value":"26%"},"src":["x41","x42","x38"]},
-  {"name":"微軟","country":"美國","field":"搜尋、雲端與辦公軟體","body":"Bing 是第二大搜尋引擎，使用量約為 Google 的二十分之一。雲端上 Azure 以 19% 市占排第二，領先 Google Cloud。","metric":{"label":"2026 年 11 月全球搜尋使用占比（Bing）","value":"4.7%"},"src":["x28","x42"]},
-  {"name":"蘋果","country":"美國","field":"手機作業系統","body":"兩家二分手機系統，Android 使用量是 iOS 的 2.6 倍。蘋果也是客戶，新版 Siri 用 Gemini 技術打造。","metric":{"label":"2026 年 11 月全球行動系統使用占比（iOS）","value":"27.9%"},"src":["x43","x44"]}
- ],
- "owners": {
-  "intro":"兩位創辦人 Larry Page 與 Sergey Brin 說了算。他們的 B 股一股有十票，合計只占有投票權股數的 11.1%，卻握有 52.8% 的票。一般人買得到的是 A 股（GOOGL，一股一票）與 C 股（GOOG，沒有投票權）。",
-  "asOf":"2026-09-30",
-  "items":[
-   {"name":"先鋒集團","type":"機構","pct":7.56,"note":"三個申報主體合計"},
-   {"name":"貝萊德","type":"機構","pct":6.71,"note":null},
-   {"name":"Sergey Brin","type":"創辦人","pct":5.84,"note":"握有 25.3% 投票權"},
-   {"name":"道富集團","type":"機構","pct":3.55,"note":null},
-   {"name":"Larry Page","type":"創辦人","pct":3.17,"note":"只計 B 股；投票權 27.4%"},
-   {"name":"富達（FMR）","type":"機構","pct":2.97,"note":"第三季減 810 萬股"},
-   {"name":"Geode 資本管理","type":"機構","pct":2.18,"note":null},
-   {"name":"波克夏海瑟威","type":"公司","pct":0.86,"note":"一年內增為六倍"}
+  "slug": "alphabet",
+  "sites": {
+    "intro": "總部在加州山景城，美國第二大辦公據點是紐約。歐洲的重心分在都柏林（總部）、蘇黎世（工程）與倫敦，亞洲靠印度與台灣。資料中心集中在北美，2025 年占全公司用電 74%。",
+    "items": [
+      {
+        "name": "Googleplex 與 Bay View",
+        "city": "山景城",
+        "country": "美國",
+        "lat": 37.422,
+        "lng": -122.084,
+        "kind": "總部",
+        "body": "原始園區有 200 萬平方英尺辦公空間。鄰近的新大樓鋪了 9 萬片像龍鱗的太陽能板，裝置容量約 7 MW，供應約四成用電。",
+        "src": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "name": "聖約翰轉運站",
+        "city": "紐約",
+        "country": "美國",
+        "lat": 40.729,
+        "lng": -74.01,
+        "kind": "辦公室",
+        "body": "2024 年 2 月啟用，由舊鐵路貨運站改建，容納約 3,000 名業務與合作夥伴團隊。Google 在紐約共有 1.4 萬多人。",
+        "src": [
+          "x3",
+          "x4"
+        ]
+      },
+      {
+        "name": "康索布拉夫斯資料中心",
+        "city": "康索布拉夫斯",
+        "country": "美國",
+        "lat": 41.26,
+        "lng": -95.86,
+        "kind": "資料中心",
+        "body": "2007 年動工，Google 至今在愛荷華州投資逾 200 億美元。2025 年取水 66 億公升，是所有據點中最多。",
+        "src": [
+          "x5",
+          "x6"
+        ]
+      },
+      {
+        "name": "Waymo 梅薩整車廠",
+        "city": "梅薩",
+        "country": "美國",
+        "lat": 33.41,
+        "lng": -111.83,
+        "kind": "生產",
+        "body": "與汽車代工廠麥格納合作，占地 23.9 萬平方英尺，把自駕系統裝上車。滿載時年產能可達數萬輛。",
+        "src": [
+          "x7"
+        ]
+      },
+      {
+        "name": "量子 AI 園區",
+        "city": "聖塔芭芭拉",
+        "country": "美國",
+        "lat": 34.43,
+        "lng": -119.86,
+        "kind": "研發",
+        "body": "設計與製造量子晶片的地方，有自己的專用晶片廠房，2024 年的 Willow 晶片就在這裡做出來。",
+        "src": [
+          "x8"
+        ]
+      },
+      {
+        "name": "歐洲總部",
+        "city": "都柏林",
+        "country": "愛爾蘭",
+        "lat": 53.34,
+        "lng": -6.236,
+        "kind": "辦公室",
+        "body": "管理歐洲、中東與非洲業務。2026 年 7 月揭幕的新大樓 The Bakery 由 1874 年的麵包廠改建，2027 年起可容納 1,900 人。",
+        "src": [
+          "x9",
+          "x10"
+        ]
+      },
+      {
+        "name": "蘇黎世工程中心",
+        "city": "蘇黎世",
+        "country": "瑞士",
+        "lat": 47.365,
+        "lng": 8.525,
+        "kind": "研發",
+        "body": "2004 年從兩個人開始，成為美國以外最大的工程據點之一。瑞士公共廣播 swissinfo 報導約有 5,000 名員工。",
+        "src": [
+          "x11",
+          "x12"
+        ]
+      },
+      {
+        "name": "Platform 37",
+        "city": "倫敦",
+        "country": "英國",
+        "lat": 51.535,
+        "lng": -0.126,
+        "kind": "辦公室",
+        "body": "2026 年啟用的英國總部，是一棟橫躺在國王十字車站旁的長型大樓，容納約 4,500 人，連同隔壁舊辦公室共 7,000 人。",
+        "src": [
+          "x13"
+        ]
+      },
+      {
+        "name": "哈米納資料中心",
+        "city": "哈米納",
+        "country": "芬蘭",
+        "lat": 60.54,
+        "lng": 27.12,
+        "kind": "資料中心",
+        "body": "2009 年買下舊造紙廠改建，抽芬蘭灣的海水散熱，累計投資 35 億歐元。廢熱免費供應市區，公司估計可滿足 80% 暖氣需求。",
+        "src": [
+          "x14",
+          "x15",
+          "x16"
+        ]
+      },
+      {
+        "name": "Ananta 園區",
+        "city": "班加羅爾",
+        "country": "印度",
+        "lat": 12.99,
+        "lng": 77.69,
+        "kind": "辦公室",
+        "body": "2025 年 2 月啟用，是 Google 全球最大辦公室之一，約 160 萬平方英尺，可容納逾 5,000 人。",
+        "src": [
+          "x17",
+          "x18"
+        ]
+      },
+      {
+        "name": "維沙卡帕特南 AI 基地",
+        "city": "維沙卡帕特南",
+        "country": "印度",
+        "lat": 17.69,
+        "lng": 83.22,
+        "kind": "資料中心",
+        "body": "2026 年 4 月動工，三座園區合計達 GW 等級，2026 到 2030 年投資約 150 億美元，是美國以外最大的 AI 機房計畫。",
+        "src": [
+          "x19",
+          "x20"
+        ]
+      },
+      {
+        "name": "士林 AI 硬體研發中心",
+        "city": "台北",
+        "country": "台灣",
+        "lat": 25.09,
+        "lng": 121.52,
+        "kind": "研發",
+        "body": "2025 年 11 月啟用，是美國以外最大的 AI 基礎設施硬體工程中心。2026 年 9 月宣布辦公空間再增加 60%。",
+        "src": [
+          "x21",
+          "x22"
+        ]
+      },
+      {
+        "name": "彰化資料中心",
+        "city": "彰化縣",
+        "country": "台灣",
+        "lat": 24.08,
+        "lng": 120.42,
+        "kind": "資料中心",
+        "body": "2011 年起投資逾 16 億美元。2025 年逐小時計算的無碳電力只有 15%，與台灣電網本身相同，遠低於公司全球平均的 65%。",
+        "src": [
+          "x23",
+          "x6"
+        ]
+      },
+      {
+        "name": "基利庫拉資料中心",
+        "city": "基利庫拉",
+        "country": "智利",
+        "lat": -33.36,
+        "lng": -70.73,
+        "kind": "資料中心",
+        "body": "位於聖地牙哥近郊，2025 年所用電力有 90% 是無碳電力。取水 10.5 億公升，其中一半排回。",
+        "src": [
+          "x6"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "搜尋引擎：爬取、索引、排序",
+      "tag": "搜尋",
+      "lead": "先把全世界的網頁抄回來做成一本超大目錄，你一搜尋，就從目錄裡挑最合適的。",
+      "body": "按下搜尋時，Google 查的是事先整理好的索引，所以不到一秒就有結果。整套流程分三步。第一步是爬取：程式 Googlebot 沿著連結，一頁頁抓回公開網頁。第二步是建索引：分析文字、圖片與影片，合併重複頁面，記下每個字出現在哪裡，就像書末的索引；這份索引涵蓋數千億個網頁，超過 1 億 GB。第三步是排序：依字詞、內容品質、網頁好不好用、你的地點與語言等數百種因素排出順序。擋住爬蟲或要登入的內容抓不到，抓到的網頁也不保證都會收進索引。",
+      "why": "結果夠準，人才會一直回來，廣告才有地方放。Google 占全球搜尋引擎使用量 91%，2025 年搜尋廣告營收 2,245 億美元，是公司最大收入。",
+      "diagram": null,
+      "src": [
+        "x24",
+        "x25",
+        "x26",
+        "x27",
+        "x28"
+      ]
+    },
+    {
+      "name": "廣告即時競價",
+      "tag": "廣告系統",
+      "lead": "每次有人搜尋，背後就辦一場不到一秒的拍賣，決定誰的廣告能出現。",
+      "body": "廣告主先告訴 Google，願意為一次點擊最多付多少錢。有人搜尋時，系統先剔除不合格的廣告，再替剩下的算出「廣告評分」（Ad Rank）：出價之外，還看廣告與網頁的品質、搜尋的字詞、時間、地點和裝置。評分最高的排在最上面，沒過門檻的完全不出現，所以出價低但內容切題的廣告，有機會排在出價高的前面。有人點了才收費，實際金額常低於出價。Google 只公開影響評分的因素與簡化範例，廣告主看不到完整算法，只能參考品質分數調整。",
+      "why": "價格由廣告主互相競爭決定，每一次搜尋都能自動定價，不必派業務一筆筆談。2025 年廣告營收 2,947 億美元，占全公司 73%。",
+      "diagram": {
+        "type": "flow",
+        "title": "一次搜尋背後的拍賣",
+        "steps": [
+          {
+            "icon": "search",
+            "label": "有人搜尋",
+            "note": "例如「台北 修水管」"
+          },
+          {
+            "icon": "funnel",
+            "label": "剔除不合格",
+            "note": "地區不符或違規的先出局"
+          },
+          {
+            "icon": "chart",
+            "label": "計算評分",
+            "note": "出價、品質與當下情境"
+          },
+          {
+            "icon": "monitor",
+            "label": "排定位置",
+            "note": "沒過門檻就不顯示"
+          },
+          {
+            "icon": "coins",
+            "label": "點了才收費",
+            "note": "實付金額常低於出價"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "x29",
+        "x30",
+        "x28"
+      ]
+    },
+    {
+      "name": "量子錯誤更正",
+      "tag": "量子運算",
+      "lead": "量子電腦很容易算錯，把很多顆量子位元綁成一組互相檢查，錯誤就會變少。",
+      "body": "量子電腦用量子位元運算，它很容易受環境干擾，通常位元加得越多，錯也越多。Google 把許多顆實體位元排成方格，合起來保存一份資料，彼此檢查、抓出錯誤。2024 年 12 月發表的 Willow 晶片上，方格從 3×3 放大到 5×5 再到 7×7，每放大一級，錯誤率就降一半左右；7×7 方格保存資料的時間，是最好的單顆位元的 2.4 倍。越大越準這件事，研究者追了將近 30 年。離實用仍遠：這只是一個能保存資料的邏輯位元，Google 說要做出有用的機器，元件數量得增加到百萬等級。",
+      "why": "Google 從 2012 年投入量子運算，晶片在自有廠房製造，希望未來用在藥物、能源與 AI 研究。現階段屬於長期投資，還看不到明顯營收。",
+      "diagram": {
+        "type": "bars",
+        "title": "方格越大，每輪出錯機率越低",
+        "unit": "%",
+        "items": [
+          {
+            "label": "3×3 方格",
+            "value": 0.65
+          },
+          {
+            "label": "5×5 方格",
+            "value": 0.3
+          },
+          {
+            "label": "7×7 方格",
+            "value": 0.14
+          }
+        ],
+        "note": "2024 年 Willow 論文預印本，神經網路解碼，每輪糾錯的邏輯錯誤率"
+      },
+      "src": [
+        "x8",
+        "x31",
+        "x32"
+      ]
+    }
   ],
-  "src":["x45","x46","x47","x48"]
- },
- "capital": {
-  "intro":"2021 到 2024 年，買回自家股票是最大支出，每年 503 億到 622 億美元。2025 年資本支出暴增 74% 到 914 億美元，超過研發與回購。2026 年前三季公司沒有買回任何股票，錢都轉去蓋 AI 資料中心。",
-  "rows":[
-   {"fy":"FY2021","rnd":315.6,"capex":246.4,"buyback":502.7,"dividend":0},
-   {"fy":"FY2022","rnd":395.0,"capex":314.9,"buyback":593.0,"dividend":0},
-   {"fy":"FY2023","rnd":454.3,"capex":322.5,"buyback":615.0,"dividend":0},
-   {"fy":"FY2024","rnd":493.3,"capex":525.4,"buyback":622.2,"dividend":73.6},
-   {"fy":"FY2025","rnd":610.9,"capex":914.5,"buyback":457.1,"dividend":100.5}
+  "benefits": {
+    "intro": "官網只列項目、很少寫金額，各國辦公室也不同。以下數字來自股東會文件與媒體報導，假期天數是 2022 年公布、適用全球正職員工的版本。",
+    "items": [
+      {
+        "cat": "育兒與家庭",
+        "title": "生產者育兒假",
+        "value": "24 週",
+        "body": "2022 年起，生產的員工有 24 週有薪假，原本是 18 週；其他新手父母有 18 週，原本是 12 週。",
+        "src": [
+          "x33"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "照顧家人假",
+        "value": "8 週",
+        "body": "家人重病時可請，2022 年從 4 週加倍到 8 週。官網另列備用托育、長輩照顧與不孕治療補助。",
+        "src": [
+          "x33",
+          "x34"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "有薪特休",
+        "value": "20 天起",
+        "body": "2022 年 4 月起，新進員工每年至少 20 天，原本是 15 天。",
+        "src": [
+          "x33"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "退休金相對提撥",
+        "value": "11,750 美元",
+        "body": "2025 年公司補貼 3,000 美元以內全額，或員工提撥額的一半，取較高者，上限 11,750 美元，提撥當下就歸員工所有。",
+        "src": [
+          "x35"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "學貸補助",
+        "value": null,
+        "body": "公司幫忙還學生貸款，並提供一對一財務諮詢。Levels.fyi 整理的員工回報是每年最多 2,500 美元，公司未公布金額。",
+        "src": [
+          "x34",
+          "x36"
+        ]
+      },
+      {
+        "cat": "飲食與交通",
+        "title": "園區供餐與接駁車",
+        "value": null,
+        "body": "辦公室提供正餐與點心。住在舊金山與灣區的員工，可搭有無線網路的免費接駁車到山景城上班。",
+        "src": [
+          "x34",
+          "x1"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "健康中心與按摩",
+        "value": null,
+        "body": "園區設有健康中心、健身房與按摩服務，醫療、牙科與眼科保險涵蓋眷屬，還可替本人與家人申請第二醫療意見。",
+        "src": [
+          "x34"
+        ]
+      },
+      {
+        "cat": "工作方式",
+        "title": "任何地點工作",
+        "value": "4 週",
+        "body": "混合辦公之外，每年有四週可以在其他地方遠距工作。官網也開放兼職與兩人分擔一個職位。",
+        "src": [
+          "x34"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "進修補助與內部教學",
+        "value": null,
+        "body": "可申請學費補助，有人靠它從夜班保全念到律師執照。公司另有員工互相開課的平台，捐款也有配捐。",
+        "src": [
+          "x34"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "Meta",
+      "country": "美國",
+      "field": "數位廣告",
+      "body": "eMarketer 在 4 月預測，2026 年 Meta 淨廣告營收 2,435 億美元，首度超過 Google 的 2,395 億美元。",
+      "metric": {
+        "label": "2026 年全球數位廣告占比（eMarketer 預測，Google 為 26.4%）",
+        "value": "26.8%"
+      },
+      "src": [
+        "x37",
+        "x38"
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "country": "美國",
+      "field": "AI 助理與搜尋",
+      "body": "使用者有問題改問 ChatGPT，搜尋次數就可能減少。它 2026 年開始賣廣告，8 月時年化營收達 10 億美元。",
+      "metric": {
+        "label": "2026 年 10 月 ChatGPT 每週使用者",
+        "value": "逾 12 億"
+      },
+      "src": [
+        "x39",
+        "x40"
+      ]
+    },
+    {
+      "name": "亞馬遜",
+      "country": "美國",
+      "field": "雲端與購物廣告",
+      "body": "AWS 市占領先十個百分點，但第三季成長 39%，慢於 Google Cloud 的 103%。它也是第三大數位廣告平台。",
+      "metric": {
+        "label": "2026 Q3 全球雲端基礎服務市占（Google 為 16%）",
+        "value": "26%"
+      },
+      "src": [
+        "x41",
+        "x42",
+        "x38"
+      ]
+    },
+    {
+      "name": "微軟",
+      "country": "美國",
+      "field": "搜尋、雲端與辦公軟體",
+      "body": "Bing 是第二大搜尋引擎，使用量約為 Google 的二十分之一。雲端上 Azure 以 19% 市占排第二，領先 Google Cloud。",
+      "metric": {
+        "label": "2026 年 11 月全球搜尋使用占比（Bing）",
+        "value": "4.7%"
+      },
+      "src": [
+        "x28",
+        "x42"
+      ]
+    },
+    {
+      "name": "蘋果",
+      "country": "美國",
+      "field": "手機作業系統",
+      "body": "兩家二分手機系統，Android 使用量是 iOS 的 2.6 倍。蘋果也是客戶，新版 Siri 用 Gemini 技術打造。",
+      "metric": {
+        "label": "2026 年 11 月全球行動系統使用占比（iOS）",
+        "value": "27.9%"
+      },
+      "src": [
+        "x43",
+        "x44"
+      ]
+    }
   ],
-  "note":"財年與曆年相同，取自現金流量表。資本支出為購置不動產與設備，不含融資租賃。2024 年才開始發放股利。","src":["x48","x45"]
- },
- "deals":[
-  {"year":"2026","name":"Anthropic 投資","value":400,"body":"金額是上限：先付 100 億，其餘 300 億看業績。Anthropic 2026 年 11 月上市後，持股約 13%。","src":["x49","x50"]},
-  {"year":"2026","name":"Wiz","value":295,"body":"雲端資安公司，Google 史上最大併購。2025 年宣布價為 320 億，3 月完成時財報認列 295 億。","src":["x51","x52"]},
-  {"year":"2012","name":"摩托羅拉行動","value":125,"body":"為了手機專利買下，兩年後以 29 億美元把手機業務賣給聯想，專利大多留在自己手上。","src":["x53"]},
-  {"year":"2022","name":"Mandiant","value":54,"body":"專門調查駭客入侵的資安公司，併入 Google Cloud。","src":["x53"]},
-  {"year":"2026","name":"Intersect","value":47.5,"body":"替資料中心配套興建電廠的能源開發商，另承接債務。買下它是為了更快取得電力。","src":["x54","x55"]},
-  {"year":"2014","name":"Nest","value":32,"body":"智慧溫控器起家的居家裝置公司，成為 Google 智慧家庭產品的班底。","src":["x53"]},
-  {"year":"2006","name":"YouTube","value":16.5,"body":"成立不到兩年時以股票買下，2025 年光是廣告就帶進 404 億美元。","src":["x53","x27"]},
-  {"year":"2015","name":"SpaceX 投資","value":9,"body":"當時買下約 7.5% 股權。SpaceX 2026 年 6 月上市後，月底這批持股值 941 億美元。","src":["x56"]}
- ],
- "footprint": {
-  "intro":"Google 每年買進與用電量相等的再生能源，但不是每個小時都有綠電可用；逐小時計算，2025 年資料中心的無碳電力占 65%。AI 帶動用電與建廠，排放比 2019 年多了 81%。",
-  "items":[
-   {"label":"2025 年用電量","value":"436 億度","note":"年增 37%，97% 用在資料中心","src":["x6"]},
-   {"label":"2025 年溫室氣體排放","value":"1,447 萬公噸","note":"公司目標口徑，年增 18%","src":["x6"]},
-   {"label":"資料中心無碳電力比重","value":"65%","note":"逐小時計算；台灣為 15%","src":["x6"]},
-   {"label":"2025 年耗水量","value":"411 億公升","note":"年增 34%，補回淡水用量 78%","src":["x6"]},
-   {"label":"資料中心能源效率（PUE）","value":"1.09","note":"每度運算電力外加 0.09 度","src":["x6"]}
-  ]
- },
- "faq":[
-  {"q":"付錢給 Google，就能排在搜尋結果第一名嗎？","a":"不行。Google 說一般搜尋結果不受廣告影響，付錢也不能讓爬蟲更常來抓你的網站。花錢買到的是廣告版位，會標示「贊助」，和一般結果分開。想讓網頁排得前面，要靠內容切題、其他知名網站願意連結，以及網頁好不好用。廣告版位本身也看品質，出價最高的不一定排第一。","src":["x25","x26","x29"]},
-  {"q":"GOOG 和 GOOGL 差在哪裡？","a":"差在投票權。GOOGL 是 A 股，一股一票；GOOG 是 C 股，沒有投票權。2014 年公司配發 C 股，之後發股票給員工或拿來併購，就不會稀釋創辦人的控制權。還有一種沒上市的 B 股，一股十票，大多在 Page 與 Brin 手上。兩人合計握有過半投票權，所以小股東買哪一種，對決策影響都不大。","src":["x47","x57","x45"]},
-  {"q":"搜尋明明是自家的，Google 為什麼還要付錢給蘋果？","a":"為了當 Safari 的預設搜尋引擎。使用者很少更改預設值，誰占住這個位置就拿到搜尋量與廣告費。法院文件顯示，2022 年 Google 付給蘋果 200 億美元。2025 年法院判決仍准許付費，但不准獨家，而且預設合約最多一年。2026 年第三季，Google 付給所有合作夥伴的流量費共 164 億美元。","src":["x58","x59","x60","x61"]},
-  {"q":"Anthropic 是對手，Google 為什麼還投資它？","a":"它也是大客戶。Anthropic 的 Claude 與 Gemini 競爭，但訓練和執行都要大量算力。Google 2026 年 4 月承諾最多投資 400 億美元，同時由 Google Cloud 在五年內提供 5 GW 運算容量。股權可能增值，雲端也有營收。亞馬遜也用同樣做法投資它。","src":["x49","x50"]}
- ],
- "trivia":[
-  {"title":"Google 是拼錯的字","body":"原本想用的是 googol，意思是 1 後面跟著 100 個 0，用來形容要整理的資料多到數不完，結果拼成了 Google。","src":["x62"]},
-  {"title":"差點以 75 萬美元賣掉","body":"1999 年初 Page 與 Brin 想把 Google 賣給入口網站 Excite，開價 100 萬美元，被砍到 75 萬，Excite 執行長還是拒絕了。","src":["x62"]},
-  {"title":"第一個塗鴉是請假條","body":"1998 年 8 月，兩位創辦人要去參加沙漠裡的火人祭，在標誌後面畫了小人，提醒用戶伺服器壞了沒人修。這就是第一個 Google Doodle。","src":["x63"]},
-  {"title":"雇 200 隻山羊割草","body":"2009 年總部不用割草機，改租約 200 隻山羊來吃草一週，由一隻邊境牧羊犬帶隊。公司說花費和割草差不多，而且可愛多了。","src":["x64"]},
-  {"title":"9 億美元變 941 億","body":"2015 年 1 月 Google 投資 SpaceX 9 億美元，當時對方估值約 120 億美元。2026 年 6 月底這批持股值 941 億美元，是原價的一百多倍。","src":["x56"]}
- ],
- "sources": {
-  "x1":{"title":"Googleplex","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Googleplex","date":null},
-  "x2":{"title":"Dragonscale: a beautiful approach to solar","publisher":"Google","url":"https://blog.google/company-news/outreach-and-initiatives/sustainability/dragonscale-solar/","date":"2021"},
-  "x3":{"title":"Welcome to St. John's Terminal, our new home in New York City","publisher":"Google","url":"https://blog.google/company-news/inside-google/life-at-google/google-nyc-st-johns-terminal-office/","date":"2024-02"},
-  "x4":{"title":"Google opens new headquarters within and perched above a historic Manhattan freight terminal","publisher":"Architectural Record","url":"https://www.architecturalrecord.com/articles/16742-google-opens-new-headquarters-withinand-perched-abovea-historic-manhattan-freight-terminal","date":"2024"},
-  "x5":{"title":"Iowa – Google Data Centers","publisher":"Google","url":"https://datacenters.google/locations/iowa/","date":null},
-  "x6":{"title":"Google Environmental Report 2026（涵蓋 2025 年）","publisher":"Google","url":"https://sustainability.google/google-2026-environmental-report/","date":"2026-06-30"},
-  "x7":{"title":"Scaling our fleet through U.S. manufacturing","publisher":"Waymo","url":"https://waymo.com/blog/2025/05/scaling-our-fleet-through-us-manufacturing/","date":"2025-05-05"},
-  "x8":{"title":"Meet Willow, our state-of-the-art quantum chip","publisher":"Google","url":"https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/","date":"2024-12-09"},
-  "x9":{"title":"Google operations add €10bn to Irish economy, research finds","publisher":"The Irish Times","url":"https://www.irishtimes.com/business/2026/07/22/google-operations-add-10bn-to-irish-economy-research-finds/","date":"2026-07-22"},
-  "x10":{"title":"Google's economic impact in the EU（infographic）","publisher":"Google","url":"https://services.google.com/fh/files/misc/infographic_eu_eir_web.pdf","date":null},
-  "x11":{"title":"Google expands presence in Zurich","publisher":"swissinfo.ch","url":"https://www.swissinfo.ch/eng/business/google-expands-presence-in-zurich/46668080","date":"2021"},
-  "x12":{"title":"Zurich calling – Expanding our European tech hub","publisher":"Google","url":"https://blog.google/company-news/inside-google/around-the-globe/google-europe/zurich-expanding-our-european-tech-hub/","date":"2017-01"},
-  "x13":{"title":"Google snaps up former UK HQ amid AI-driven spike in rents","publisher":"ITPro","url":"https://www.itpro.com/workplace-technology/google/google-snaps-up-former-uk-hq-amid-ai-driven-spike-in-rents","date":"2026-11"},
-  "x14":{"title":"Hamina, Finland – Google Data Centers","publisher":"Google","url":"https://www.datacenters.google/locations/hamina-finland/","date":null},
-  "x15":{"title":"Google Uses Sea Water to Cool Finland Data Center","publisher":"Trellis","url":"https://trellis.net/article/google-uses-sea-water-cool-finland-data-center/","date":null},
-  "x16":{"title":"Our first offsite heat recovery project lands in Finland","publisher":"Google","url":"https://blog.google/company-news/inside-google/around-the-globe/google-europe/our-first-offsite-heat-recovery-project-lands-in-finland/","date":"2024-05"},
-  "x17":{"title":"Welcome to Ananta, Google India's new campus in Bengaluru","publisher":"Google","url":"https://blog.google/intl/en-in/company-news/welcome-to-ananta-google-indias-new-campus-in-bengaluru/","date":"2025-02"},
-  "x18":{"title":"Google opens Ananta campus in Bengaluru, one of its largest globally","publisher":"Business Standard","url":"https://www.business-standard.com/technology/tech-news/google-opens-ananta-campus-in-bengaluru-one-of-its-largest-globally-125021900899_1.html","date":"2025-02-19"},
-  "x19":{"title":"Google breaks ground on $15 Billion AI Hub in Andhra Pradesh's Vizag","publisher":"Deccan Herald","url":"https://www.deccanherald.com/business/google-breaks-ground-on-15-billion-ai-hub-in-andhra-pradeshs-vizag-3983882","date":"2026-04-28"},
-  "x20":{"title":"Google to invest $15B in Indian AI infrastructure hub","publisher":"TechCrunch","url":"https://www.techcrunch.com/2025/10/14/google-to-invest-15b-in-indian-ai-infrastructure-hub","date":"2025-10-14"},
-  "x21":{"title":"Google unveils its largest AI hardware infrastructure engineering center outside the U.S. in Taipei","publisher":"Focus Taiwan","url":"https://focustaiwan.tw/business/202511200017","date":"2025-11-20"},
-  "x22":{"title":"深耕台灣二十載：擴展在地佈局，迎向智慧時代","publisher":"Google","url":"https://blog.google/intl/zh-tw/company-news/inside-google/age-of-intelligence/","date":"2026-09-02"},
-  "x23":{"title":"Changhua County, Taiwan – Google Data Centers","publisher":"Google","url":"https://www.datacenters.google/locations/taiwan/","date":null},
-  "x24":{"title":"Google 搜尋運作方式的深入指南","publisher":"Google 搜尋中心","url":"https://developers.google.com/search/docs/fundamentals/how-search-works?hl=zh-tw","date":"2025-12-18"},
-  "x25":{"title":"How Search works: Organizing information","publisher":"Google","url":"https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/organizing-information/","date":null},
-  "x26":{"title":"How Search works: Ranking results","publisher":"Google","url":"https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results/","date":null},
-  "x27":{"title":"Alphabet Inc. Form 10-K for fiscal year 2025","publisher":"Alphabet","url":"https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/GOOG-10-K-2025.pdf","date":"2026-02-05"},
-  "x28":{"title":"Search Engine Market Share Worldwide - November 2026","publisher":"StatCounter","url":"https://gs.statcounter.com/search-engine-market-share","date":"2026-11"},
-  "x29":{"title":"How the Google Ads auction works","publisher":"Google Ads Help","url":"https://support.google.com/google-ads/answer/6366577?hl=en","date":null},
-  "x30":{"title":"About Ad Rank","publisher":"Google Ads Help","url":"https://support.google.com/google-ads/answer/1722122?hl=en","date":null},
-  "x31":{"title":"Quantum error correction below the surface code threshold","publisher":"arXiv／Google Quantum AI","url":"https://arxiv.org/pdf/2408.13687v1","date":"2024-08"},
-  "x32":{"title":"Our quantum hardware: the engine for verifiable quantum advantage","publisher":"Google","url":"https://blog.google/innovation-and-ai/technology/research/quantum-hardware-verifiable-advantage/","date":"2025-10"},
-  "x33":{"title":"Google paid leave, vacation time, maternity and paternity","publisher":"Fortune","url":"https://fortune.com/2022/01/31/google-paid-leave-vacation-time-maternity-paternity-remote/","date":"2022-01-31"},
-  "x34":{"title":"Benefits at Google","publisher":"Google Careers","url":"https://www.google.com/about/careers/applications/benefits/","date":null},
-  "x35":{"title":"Alphabet 2026 Proxy Statement","publisher":"Alphabet","url":"https://s206.q4cdn.com/479360582/files/doc_downloads/2026/GOOG_PXY_2026_WO27_WKV_WR-IR.pdf","date":"2026-04"},
-  "x36":{"title":"Google Benefits","publisher":"Levels.fyi","url":"https://www.levels.fyi/companies/google/benefits","date":null},
-  "x37":{"title":"Meta expected to surpass Google as top digital ad platform","publisher":"Yahoo Finance／Quartz","url":"https://finance.yahoo.com/markets/stocks/articles/meta-expected-surpass-google-top-132723217.html","date":"2026-04-13"},
-  "x38":{"title":"Meta to surpass Google in digital ad revenues for first time: eMarketer","publisher":"Marketing Dive","url":"https://www.marketingdive.com/news/meta-to-surpass-google-in-digital-ad-revenues-for-first-time-emarketer/817384/","date":"2026-04"},
-  "x39":{"title":"Over 90 per cent of OpenAI users access its products for free","publisher":"Indian Television","url":"https://indiantelevision.com/technology/over-90-per-cent-of-openai-users-access-its-products-for-free/","date":null},
-  "x40":{"title":"OpenAI says its ad business has already hit $1B in annualized revenue","publisher":"SiliconANGLE","url":"https://siliconangle.com/2026/08/31/openai-says-its-ad-business-has-already-hit-1b-in-annualized-revenue/","date":"2026-08-31"},
-  "x41":{"title":"AI drives cloud services sector growth to 55% in Q3","publisher":"TelecomTV","url":"https://www.telecomtv.com/content/digital-platforms-services/ai-drives-cloud-services-sector-growth-to-55-in-q3-56566/amp/","date":"2026-10"},
-  "x42":{"title":"Global Cloud Market Reaches $167.7 Billion in Q3 2026 as Growth Hits 55%","publisher":"TechInsights／Synergy Research Group","url":"https://techinsights.com/blog/global-cloud-market-q3-2026-growth","date":"2026-10"},
-  "x43":{"title":"Mobile Operating System Market Share Worldwide - November 2026","publisher":"StatCounter","url":"https://gs.statcounter.com/os-market-share/mobile/worldwide","date":"2026-11"},
-  "x44":{"title":"Joint statement from Google and Apple","publisher":"Google","url":"https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/","date":"2026-01-12"},
-  "x45":{"title":"Who Holds Alphabet Inc. (GOOGL)? Top 13F Holders at Q3 2026","publisher":"sec-api.io","url":"https://sec-api.io/insights/who-holds-alphabet-inc-googl-top-13f-holders-at-q3-2026-vanguard-8-1-founders-52-8-of-votes-sec-filing-analysis","date":"2026-12-11"},
-  "x46":{"title":"Alphabet (GOOGL／GOOG) Institutional Ownership","publisher":"Business Quant","url":"https://businessquant.com/stocks/googl/institutional-ownership/","date":null},
-  "x47":{"title":"What's the difference between GOOG and GOOGL?","publisher":"The Motley Fool","url":"https://www.fool.com/investing/2022/07/27/whats-the-difference-between-goog-and-googl/","date":"2022-07-27"},
-  "x48":{"title":"Alphabet 歷年 10-K 財務數據（XBRL company facts）","publisher":"SEC","url":"https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json","date":null},
-  "x49":{"title":"Google to invest up to $40B in Anthropic in cash and compute","publisher":"TechCrunch","url":"https://techcrunch.com/2026/04/24/google-to-invest-up-to-40b-in-anthropic-in-cash-and-compute/","date":"2026-04-24"},
-  "x50":{"title":"Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It","publisher":"TIKR","url":"https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it","date":"2026-12"},
-  "x51":{"title":"Google completes acquisition of Wiz","publisher":"Google","url":"https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/","date":"2026-03-11"},
-  "x52":{"title":"Alphabet Paid $29.5B for Wiz; in Google Stock, $27.9B Now","publisher":"FourWeekMBA","url":"https://fourweekmba.com/ai-alphabet-paid-29-5b-for-wiz-in-google-stock-27-9b-now/","date":null},
-  "x53":{"title":"List of mergers and acquisitions by Alphabet","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Alphabet","date":null},
-  "x54":{"title":"Alphabet Completes $4.75 Billion Acquisition of Intersect Power","publisher":"Cleary Gottlieb","url":"https://www.clearygottlieb.com/news-and-insights/news-listing/alphabet-completes-4-75-billion-acquisition-of-intersect-power","date":"2026-03"},
-  "x55":{"title":"Alphabet to buy Intersect Power to bypass energy grid bottlenecks","publisher":"TechCrunch","url":"https://techcrunch.com/2025/12/22/alphabet-to-buy-intersect-power-to-bypass-energy-grid-bottlenecks","date":"2025-12-22"},
-  "x56":{"title":"Alphabet's Stake in SpaceX Just Swelled to $94.1 Billion","publisher":"The Motley Fool","url":"https://www.fool.com/investing/2026/07/27/googl-stake-spacex-941-billion-anthropic-even-more/","date":"2026-07-27"},
-  "x57":{"title":"GOOG vs. GOOGL: Why 2 Classes of Alphabet Stock?","publisher":"WTOP","url":"https://wtop.com/news/2026/03/goog-vs-googl-why-2-classes-of-alphabet-stock/","date":"2026-03"},
-  "x58":{"title":"Google's Payments to Apple Reached $20 Billion in 2022, Antitrust Court Documents Show","publisher":"Bloomberg","url":"https://www.bloomberg.com/news/articles/2024-05-01/google-s-payments-to-apple-reached-20-billion-in-2022-cue-says","date":"2024-05-01"},
-  "x59":{"title":"Apple's deals with Google largely unaffected in antitrust case ruling","publisher":"9to5Mac","url":"https://9to5mac.com/2025/09/02/apples-deals-with-google-largely-unaffected-in-antitrust-case-ruling/","date":"2025-09-02"},
-  "x60":{"title":"Alphabet 2026 Q3 Earnings Call (transcript)","publisher":"Alphabet","url":"https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx","date":"2026-10-28"},
-  "x61":{"title":"No breakup for Google: Court opts for behavioral fixes over structural split","publisher":"Computerworld","url":"https://www.computerworld.com/article/4050524/no-breakup-for-google-court-opts-for-behavioral-fixes-over-structural-split.html","date":"2025-09"},
-  "x62":{"title":"History of Google","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/History_of_Google","date":null},
-  "x63":{"title":"Google Doodle","publisher":"Wikipedia","url":"https://en.wikipedia.org/wiki/Google_Doodle","date":null},
-  "x64":{"title":"Google Rents Goats to Mow the Lawn","publisher":"Smithsonian Magazine","url":"https://www.smithsonianmag.com/science-nature/google-rents-goats-to-mow-the-lawn-11402182/","date":"2009-05-07"}
- }
+  "owners": {
+    "intro": "兩位創辦人 Larry Page 與 Sergey Brin 說了算。他們的 B 股一股有十票，合計只占有投票權股數的 11.1%，卻握有 52.8% 的票。一般人買得到的是 A 股（GOOGL，一股一票）與 C 股（GOOG，沒有投票權）。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "先鋒集團",
+        "type": "機構",
+        "pct": 7.56,
+        "note": "三個申報主體合計"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 6.71,
+        "note": null
+      },
+      {
+        "name": "Sergey Brin",
+        "type": "創辦人",
+        "pct": 5.84,
+        "note": "握有 25.3% 投票權"
+      },
+      {
+        "name": "道富集團",
+        "type": "機構",
+        "pct": 3.55,
+        "note": null
+      },
+      {
+        "name": "Larry Page",
+        "type": "創辦人",
+        "pct": 3.17,
+        "note": "只計 B 股；投票權 27.4%"
+      },
+      {
+        "name": "富達（FMR）",
+        "type": "機構",
+        "pct": 2.97,
+        "note": "第三季減 810 萬股"
+      },
+      {
+        "name": "Geode 資本管理",
+        "type": "機構",
+        "pct": 2.18,
+        "note": null
+      },
+      {
+        "name": "波克夏海瑟威",
+        "type": "公司",
+        "pct": 0.86,
+        "note": "一年內增為六倍"
+      }
+    ],
+    "src": [
+      "x45",
+      "x46",
+      "x47",
+      "x48"
+    ]
+  },
+  "capital": {
+    "intro": "2021 到 2024 年，買回自家股票是最大支出，每年 503 億到 622 億美元。2025 年資本支出暴增 74% 到 914 億美元，超過研發與回購。2026 年前三季公司沒有買回任何股票，錢都轉去蓋 AI 資料中心。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": 315.6,
+        "capex": 246.4,
+        "buyback": 502.7,
+        "dividend": 0
+      },
+      {
+        "fy": "FY2022",
+        "rnd": 395.0,
+        "capex": 314.9,
+        "buyback": 593.0,
+        "dividend": 0
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 454.3,
+        "capex": 322.5,
+        "buyback": 615.0,
+        "dividend": 0
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 493.3,
+        "capex": 525.4,
+        "buyback": 622.2,
+        "dividend": 73.6
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 610.9,
+        "capex": 914.5,
+        "buyback": 457.1,
+        "dividend": 100.5
+      }
+    ],
+    "note": "財年與曆年相同，取自現金流量表。資本支出為購置不動產與設備，不含融資租賃。2024 年才開始發放股利。",
+    "src": [
+      "x48",
+      "x45"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2026",
+      "name": "Anthropic 投資",
+      "value": 100,
+      "body": "先付 100 億，另外 300 億看對方業績，合計最多 400 億。Anthropic 2026 年 11 月上市後，持股約 13%。",
+      "src": [
+        "x49",
+        "x50"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Wiz",
+      "value": 295,
+      "body": "雲端資安公司，Google 史上最大併購。2025 年宣布價為 320 億，3 月完成時財報認列 295 億。",
+      "src": [
+        "x51",
+        "x52"
+      ]
+    },
+    {
+      "year": "2012",
+      "name": "摩托羅拉行動",
+      "value": 125,
+      "body": "為了手機專利買下，兩年後以 29 億美元把手機業務賣給聯想，專利大多留在自己手上。",
+      "src": [
+        "x53"
+      ]
+    },
+    {
+      "year": "2022",
+      "name": "Mandiant",
+      "value": 54,
+      "body": "專門調查駭客入侵的資安公司，併入 Google Cloud。",
+      "src": [
+        "x53"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Intersect",
+      "value": 47.5,
+      "body": "替資料中心配套興建電廠的能源開發商，另承接債務。買下它是為了更快取得電力。",
+      "src": [
+        "x54",
+        "x55"
+      ]
+    },
+    {
+      "year": "2014",
+      "name": "Nest",
+      "value": 32,
+      "body": "智慧溫控器起家的居家裝置公司，成為 Google 智慧家庭產品的班底。",
+      "src": [
+        "x53"
+      ]
+    },
+    {
+      "year": "2006",
+      "name": "YouTube",
+      "value": 16.5,
+      "body": "成立不到兩年時以股票買下，2025 年光是廣告就帶進 404 億美元。",
+      "src": [
+        "x53",
+        "x27"
+      ]
+    },
+    {
+      "year": "2015",
+      "name": "SpaceX 投資",
+      "value": 9,
+      "body": "當時買下約 7.5% 股權。SpaceX 2026 年 6 月上市後，月底這批持股值 941 億美元。",
+      "src": [
+        "x56"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "Google 每年買進與用電量相等的再生能源，但不是每個小時都有綠電可用；逐小時計算，2025 年資料中心的無碳電力占 65%。AI 帶動用電與建廠，排放比 2019 年多了 81%。",
+    "items": [
+      {
+        "label": "2025 年用電量",
+        "value": "436 億度",
+        "note": "年增 37%，97% 用在資料中心",
+        "src": [
+          "x6"
+        ]
+      },
+      {
+        "label": "2025 年溫室氣體排放",
+        "value": "1,447 萬公噸",
+        "note": "公司目標口徑，年增 18%",
+        "src": [
+          "x6"
+        ]
+      },
+      {
+        "label": "資料中心無碳電力比重",
+        "value": "65%",
+        "note": "逐小時計算；台灣為 15%",
+        "src": [
+          "x6"
+        ]
+      },
+      {
+        "label": "2025 年耗水量",
+        "value": "411 億公升",
+        "note": "年增 34%，補回淡水用量 78%",
+        "src": [
+          "x6"
+        ]
+      },
+      {
+        "label": "資料中心能源效率（PUE）",
+        "value": "1.09",
+        "note": "每度運算電力外加 0.09 度",
+        "src": [
+          "x6"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "付錢給 Google，就能排在搜尋結果第一名嗎？",
+      "a": "不行。Google 說一般搜尋結果不受廣告影響，付錢也不能讓爬蟲更常來抓你的網站。花錢買到的是廣告版位，會標示「贊助」，和一般結果分開。想讓網頁排得前面，要靠內容切題、其他知名網站願意連結，以及網頁好不好用。廣告版位本身也看品質，出價最高的不一定排第一。",
+      "src": [
+        "x25",
+        "x26",
+        "x29"
+      ]
+    },
+    {
+      "q": "GOOG 和 GOOGL 差在哪裡？",
+      "a": "差在投票權。GOOGL 是 A 股，一股一票；GOOG 是 C 股，沒有投票權。2014 年公司配發 C 股，之後發股票給員工或拿來併購，就不會稀釋創辦人的控制權。還有一種沒上市的 B 股，一股十票，大多在 Page 與 Brin 手上。兩人合計握有過半投票權，所以小股東買哪一種，對決策影響都不大。",
+      "src": [
+        "x47",
+        "x57",
+        "x45"
+      ]
+    },
+    {
+      "q": "搜尋明明是自家的，Google 為什麼還要付錢給蘋果？",
+      "a": "為了當 Safari 的預設搜尋引擎。使用者很少更改預設值，誰占住這個位置就拿到搜尋量與廣告費。法院文件顯示，2022 年 Google 付給蘋果 200 億美元。2025 年法院判決仍准許付費，但不准獨家，而且預設合約最多一年。2026 年第三季，Google 付給所有合作夥伴的流量費共 164 億美元。",
+      "src": [
+        "x58",
+        "x59",
+        "x60",
+        "x61"
+      ]
+    },
+    {
+      "q": "Anthropic 是對手，Google 為什麼還投資它？",
+      "a": "它也是大客戶。Anthropic 的 Claude 與 Gemini 競爭，但訓練和執行都要大量算力。Google 2026 年 4 月承諾最多投資 400 億美元，同時由 Google Cloud 在五年內提供 5 GW 運算容量。股權可能增值，雲端也有營收。亞馬遜也用同樣做法投資它。",
+      "src": [
+        "x49",
+        "x50"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "Google 是拼錯的字",
+      "body": "原本想用的是 googol，意思是 1 後面跟著 100 個 0，用來形容要整理的資料多到數不完，結果拼成了 Google。",
+      "src": [
+        "x62"
+      ]
+    },
+    {
+      "title": "差點以 75 萬美元賣掉",
+      "body": "1999 年初 Page 與 Brin 想把 Google 賣給入口網站 Excite，開價 100 萬美元，被砍到 75 萬，Excite 執行長還是拒絕了。",
+      "src": [
+        "x62"
+      ]
+    },
+    {
+      "title": "第一個塗鴉是請假條",
+      "body": "1998 年 8 月，兩位創辦人要去參加沙漠裡的火人祭，在標誌後面畫了小人，提醒用戶伺服器壞了沒人修。這就是第一個 Google Doodle。",
+      "src": [
+        "x63"
+      ]
+    },
+    {
+      "title": "雇 200 隻山羊割草",
+      "body": "2009 年總部不用割草機，改租約 200 隻山羊來吃草一週，由一隻邊境牧羊犬帶隊。公司說花費和割草差不多，而且可愛多了。",
+      "src": [
+        "x64"
+      ]
+    },
+    {
+      "title": "9 億美元變 941 億",
+      "body": "2015 年 1 月 Google 投資 SpaceX 9 億美元，當時對方估值約 120 億美元。2026 年 6 月底這批持股值 941 億美元，是原價的一百多倍。",
+      "src": [
+        "x56"
+      ]
+    }
+  ],
+  "sources": {
+    "x1": {
+      "title": "Googleplex",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Googleplex",
+      "date": null
+    },
+    "x2": {
+      "title": "Dragonscale: a beautiful approach to solar",
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/dragonscale-solar/",
+      "date": "2021"
+    },
+    "x3": {
+      "title": "Welcome to St. John's Terminal, our new home in New York City",
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/inside-google/life-at-google/google-nyc-st-johns-terminal-office/",
+      "date": "2024-02"
+    },
+    "x4": {
+      "title": "Google opens new headquarters within and perched above a historic Manhattan freight terminal",
+      "publisher": "Architectural Record",
+      "url": "https://www.architecturalrecord.com/articles/16742-google-opens-new-headquarters-withinand-perched-abovea-historic-manhattan-freight-terminal",
+      "date": "2024"
+    },
+    "x5": {
+      "title": "Iowa – Google Data Centers",
+      "publisher": "Google",
+      "url": "https://datacenters.google/locations/iowa/",
+      "date": null
+    },
+    "x6": {
+      "title": "Google Environmental Report 2026（涵蓋 2025 年）",
+      "publisher": "Google",
+      "url": "https://sustainability.google/google-2026-environmental-report/",
+      "date": "2026-06-30"
+    },
+    "x7": {
+      "title": "Scaling our fleet through U.S. manufacturing",
+      "publisher": "Waymo",
+      "url": "https://waymo.com/blog/2025/05/scaling-our-fleet-through-us-manufacturing/",
+      "date": "2025-05-05"
+    },
+    "x8": {
+      "title": "Meet Willow, our state-of-the-art quantum chip",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/",
+      "date": "2024-12-09"
+    },
+    "x9": {
+      "title": "Google operations add €10bn to Irish economy, research finds",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/business/2026/07/22/google-operations-add-10bn-to-irish-economy-research-finds/",
+      "date": "2026-07-22"
+    },
+    "x10": {
+      "title": "Google's economic impact in the EU（infographic）",
+      "publisher": "Google",
+      "url": "https://services.google.com/fh/files/misc/infographic_eu_eir_web.pdf",
+      "date": null
+    },
+    "x11": {
+      "title": "Google expands presence in Zurich",
+      "publisher": "swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/business/google-expands-presence-in-zurich/46668080",
+      "date": "2021"
+    },
+    "x12": {
+      "title": "Zurich calling – Expanding our European tech hub",
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/zurich-expanding-our-european-tech-hub/",
+      "date": "2017-01"
+    },
+    "x13": {
+      "title": "Google snaps up former UK HQ amid AI-driven spike in rents",
+      "publisher": "ITPro",
+      "url": "https://www.itpro.com/workplace-technology/google/google-snaps-up-former-uk-hq-amid-ai-driven-spike-in-rents",
+      "date": "2026-11"
+    },
+    "x14": {
+      "title": "Hamina, Finland – Google Data Centers",
+      "publisher": "Google",
+      "url": "https://www.datacenters.google/locations/hamina-finland/",
+      "date": null
+    },
+    "x15": {
+      "title": "Google Uses Sea Water to Cool Finland Data Center",
+      "publisher": "Trellis",
+      "url": "https://trellis.net/article/google-uses-sea-water-cool-finland-data-center/",
+      "date": null
+    },
+    "x16": {
+      "title": "Our first offsite heat recovery project lands in Finland",
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/our-first-offsite-heat-recovery-project-lands-in-finland/",
+      "date": "2024-05"
+    },
+    "x17": {
+      "title": "Welcome to Ananta, Google India's new campus in Bengaluru",
+      "publisher": "Google",
+      "url": "https://blog.google/intl/en-in/company-news/welcome-to-ananta-google-indias-new-campus-in-bengaluru/",
+      "date": "2025-02"
+    },
+    "x18": {
+      "title": "Google opens Ananta campus in Bengaluru, one of its largest globally",
+      "publisher": "Business Standard",
+      "url": "https://www.business-standard.com/technology/tech-news/google-opens-ananta-campus-in-bengaluru-one-of-its-largest-globally-125021900899_1.html",
+      "date": "2025-02-19"
+    },
+    "x19": {
+      "title": "Google breaks ground on $15 Billion AI Hub in Andhra Pradesh's Vizag",
+      "publisher": "Deccan Herald",
+      "url": "https://www.deccanherald.com/business/google-breaks-ground-on-15-billion-ai-hub-in-andhra-pradeshs-vizag-3983882",
+      "date": "2026-04-28"
+    },
+    "x20": {
+      "title": "Google to invest $15B in Indian AI infrastructure hub",
+      "publisher": "TechCrunch",
+      "url": "https://www.techcrunch.com/2025/10/14/google-to-invest-15b-in-indian-ai-infrastructure-hub",
+      "date": "2025-10-14"
+    },
+    "x21": {
+      "title": "Google unveils its largest AI hardware infrastructure engineering center outside the U.S. in Taipei",
+      "publisher": "Focus Taiwan",
+      "url": "https://focustaiwan.tw/business/202511200017",
+      "date": "2025-11-20"
+    },
+    "x22": {
+      "title": "深耕台灣二十載：擴展在地佈局，迎向智慧時代",
+      "publisher": "Google",
+      "url": "https://blog.google/intl/zh-tw/company-news/inside-google/age-of-intelligence/",
+      "date": "2026-09-02"
+    },
+    "x23": {
+      "title": "Changhua County, Taiwan – Google Data Centers",
+      "publisher": "Google",
+      "url": "https://www.datacenters.google/locations/taiwan/",
+      "date": null
+    },
+    "x24": {
+      "title": "Google 搜尋運作方式的深入指南",
+      "publisher": "Google 搜尋中心",
+      "url": "https://developers.google.com/search/docs/fundamentals/how-search-works?hl=zh-tw",
+      "date": "2025-12-18"
+    },
+    "x25": {
+      "title": "How Search works: Organizing information",
+      "publisher": "Google",
+      "url": "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/organizing-information/",
+      "date": null
+    },
+    "x26": {
+      "title": "How Search works: Ranking results",
+      "publisher": "Google",
+      "url": "https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/ranking-results/",
+      "date": null
+    },
+    "x27": {
+      "title": "Alphabet Inc. Form 10-K for fiscal year 2025",
+      "publisher": "Alphabet",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/GOOG-10-K-2025.pdf",
+      "date": "2026-02-05"
+    },
+    "x28": {
+      "title": "Search Engine Market Share Worldwide - November 2026",
+      "publisher": "StatCounter",
+      "url": "https://gs.statcounter.com/search-engine-market-share",
+      "date": "2026-11"
+    },
+    "x29": {
+      "title": "How the Google Ads auction works",
+      "publisher": "Google Ads Help",
+      "url": "https://support.google.com/google-ads/answer/6366577?hl=en",
+      "date": null
+    },
+    "x30": {
+      "title": "About Ad Rank",
+      "publisher": "Google Ads Help",
+      "url": "https://support.google.com/google-ads/answer/1722122?hl=en",
+      "date": null
+    },
+    "x31": {
+      "title": "Quantum error correction below the surface code threshold",
+      "publisher": "arXiv／Google Quantum AI",
+      "url": "https://arxiv.org/pdf/2408.13687v1",
+      "date": "2024-08"
+    },
+    "x32": {
+      "title": "Our quantum hardware: the engine for verifiable quantum advantage",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/research/quantum-hardware-verifiable-advantage/",
+      "date": "2025-10"
+    },
+    "x33": {
+      "title": "Google paid leave, vacation time, maternity and paternity",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2022/01/31/google-paid-leave-vacation-time-maternity-paternity-remote/",
+      "date": "2022-01-31"
+    },
+    "x34": {
+      "title": "Benefits at Google",
+      "publisher": "Google Careers",
+      "url": "https://www.google.com/about/careers/applications/benefits/",
+      "date": null
+    },
+    "x35": {
+      "title": "Alphabet 2026 Proxy Statement",
+      "publisher": "Alphabet",
+      "url": "https://s206.q4cdn.com/479360582/files/doc_downloads/2026/GOOG_PXY_2026_WO27_WKV_WR-IR.pdf",
+      "date": "2026-04"
+    },
+    "x36": {
+      "title": "Google Benefits",
+      "publisher": "Levels.fyi",
+      "url": "https://www.levels.fyi/companies/google/benefits",
+      "date": null
+    },
+    "x37": {
+      "title": "Meta expected to surpass Google as top digital ad platform",
+      "publisher": "Yahoo Finance／Quartz",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-expected-surpass-google-top-132723217.html",
+      "date": "2026-04-13"
+    },
+    "x38": {
+      "title": "Meta to surpass Google in digital ad revenues for first time: eMarketer",
+      "publisher": "Marketing Dive",
+      "url": "https://www.marketingdive.com/news/meta-to-surpass-google-in-digital-ad-revenues-for-first-time-emarketer/817384/",
+      "date": "2026-04"
+    },
+    "x39": {
+      "title": "Over 90 per cent of OpenAI users access its products for free",
+      "publisher": "Indian Television",
+      "url": "https://indiantelevision.com/technology/over-90-per-cent-of-openai-users-access-its-products-for-free/",
+      "date": null
+    },
+    "x40": {
+      "title": "OpenAI says its ad business has already hit $1B in annualized revenue",
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/08/31/openai-says-its-ad-business-has-already-hit-1b-in-annualized-revenue/",
+      "date": "2026-08-31"
+    },
+    "x41": {
+      "title": "AI drives cloud services sector growth to 55% in Q3",
+      "publisher": "TelecomTV",
+      "url": "https://www.telecomtv.com/content/digital-platforms-services/ai-drives-cloud-services-sector-growth-to-55-in-q3-56566/amp/",
+      "date": "2026-10"
+    },
+    "x42": {
+      "title": "Global Cloud Market Reaches $167.7 Billion in Q3 2026 as Growth Hits 55%",
+      "publisher": "TechInsights／Synergy Research Group",
+      "url": "https://techinsights.com/blog/global-cloud-market-q3-2026-growth",
+      "date": "2026-10"
+    },
+    "x43": {
+      "title": "Mobile Operating System Market Share Worldwide - November 2026",
+      "publisher": "StatCounter",
+      "url": "https://gs.statcounter.com/os-market-share/mobile/worldwide",
+      "date": "2026-11"
+    },
+    "x44": {
+      "title": "Joint statement from Google and Apple",
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple/",
+      "date": "2026-01-12"
+    },
+    "x45": {
+      "title": "Who Holds Alphabet Inc. (GOOGL)? Top 13F Holders at Q3 2026",
+      "publisher": "sec-api.io",
+      "url": "https://sec-api.io/insights/who-holds-alphabet-inc-googl-top-13f-holders-at-q3-2026-vanguard-8-1-founders-52-8-of-votes-sec-filing-analysis",
+      "date": "2026-12-11"
+    },
+    "x46": {
+      "title": "Alphabet (GOOGL／GOOG) Institutional Ownership",
+      "publisher": "Business Quant",
+      "url": "https://businessquant.com/stocks/googl/institutional-ownership/",
+      "date": null
+    },
+    "x47": {
+      "title": "What's the difference between GOOG and GOOGL?",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2022/07/27/whats-the-difference-between-goog-and-googl/",
+      "date": "2022-07-27"
+    },
+    "x48": {
+      "title": "Alphabet 歷年 10-K 財務數據（XBRL company facts）",
+      "publisher": "SEC",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
+      "date": null
+    },
+    "x49": {
+      "title": "Google to invest up to $40B in Anthropic in cash and compute",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/04/24/google-to-invest-up-to-40b-in-anthropic-in-cash-and-compute/",
+      "date": "2026-04-24"
+    },
+    "x50": {
+      "title": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/anthropic-hits-2-1-trillion-alphabet-owns-13-3-of-it",
+      "date": "2026-12"
+    },
+    "x51": {
+      "title": "Google completes acquisition of Wiz",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/",
+      "date": "2026-03-11"
+    },
+    "x52": {
+      "title": "Alphabet Paid $29.5B for Wiz; in Google Stock, $27.9B Now",
+      "publisher": "FourWeekMBA",
+      "url": "https://fourweekmba.com/ai-alphabet-paid-29-5b-for-wiz-in-google-stock-27-9b-now/",
+      "date": null
+    },
+    "x53": {
+      "title": "List of mergers and acquisitions by Alphabet",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_mergers_and_acquisitions_by_Alphabet",
+      "date": null
+    },
+    "x54": {
+      "title": "Alphabet Completes $4.75 Billion Acquisition of Intersect Power",
+      "publisher": "Cleary Gottlieb",
+      "url": "https://www.clearygottlieb.com/news-and-insights/news-listing/alphabet-completes-4-75-billion-acquisition-of-intersect-power",
+      "date": "2026-03"
+    },
+    "x55": {
+      "title": "Alphabet to buy Intersect Power to bypass energy grid bottlenecks",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2025/12/22/alphabet-to-buy-intersect-power-to-bypass-energy-grid-bottlenecks",
+      "date": "2025-12-22"
+    },
+    "x56": {
+      "title": "Alphabet's Stake in SpaceX Just Swelled to $94.1 Billion",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/27/googl-stake-spacex-941-billion-anthropic-even-more/",
+      "date": "2026-07-27"
+    },
+    "x57": {
+      "title": "GOOG vs. GOOGL: Why 2 Classes of Alphabet Stock?",
+      "publisher": "WTOP",
+      "url": "https://wtop.com/news/2026/03/goog-vs-googl-why-2-classes-of-alphabet-stock/",
+      "date": "2026-03"
+    },
+    "x58": {
+      "title": "Google's Payments to Apple Reached $20 Billion in 2022, Antitrust Court Documents Show",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2024-05-01/google-s-payments-to-apple-reached-20-billion-in-2022-cue-says",
+      "date": "2024-05-01"
+    },
+    "x59": {
+      "title": "Apple's deals with Google largely unaffected in antitrust case ruling",
+      "publisher": "9to5Mac",
+      "url": "https://9to5mac.com/2025/09/02/apples-deals-with-google-largely-unaffected-in-antitrust-case-ruling/",
+      "date": "2025-09-02"
+    },
+    "x60": {
+      "title": "Alphabet 2026 Q3 Earnings Call (transcript)",
+      "publisher": "Alphabet",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx",
+      "date": "2026-10-28"
+    },
+    "x61": {
+      "title": "No breakup for Google: Court opts for behavioral fixes over structural split",
+      "publisher": "Computerworld",
+      "url": "https://www.computerworld.com/article/4050524/no-breakup-for-google-court-opts-for-behavioral-fixes-over-structural-split.html",
+      "date": "2025-09"
+    },
+    "x62": {
+      "title": "History of Google",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Google",
+      "date": null
+    },
+    "x63": {
+      "title": "Google Doodle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Google_Doodle",
+      "date": null
+    },
+    "x64": {
+      "title": "Google Rents Goats to Mow the Lawn",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/google-rents-goats-to-mow-the-lawn-11402182/",
+      "date": "2009-05-07"
+    }
+  }
 }

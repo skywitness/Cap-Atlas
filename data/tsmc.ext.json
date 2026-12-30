@@ -210,8 +210,7 @@
         "x17",
         "x18",
         "x19",
-        "x20",
-        "x57"
+        "x20"
       ]
     },
     {
@@ -1085,12 +1084,6 @@
       "publisher": "科技新報",
       "url": "https://technews.tw/2014/06/25/tsmc-10nm-night-hawk-plan/",
       "date": "2014-06-25"
-    },
-    "x57": {
-      "title": "台積電啟動 EUV 動態節能計畫，EUV 最大功耗降低 44%",
-      "publisher": "科技新報",
-      "url": "https://technews.tw/2025/10/02/tsmc-launches-euv-dynamic-energy-saving-plan-reducing-euv-maximum-power-consumption-by-44/",
-      "date": "2025-10-02"
     },
     "x58": {
       "title": "2013 年報：卓越製造",
