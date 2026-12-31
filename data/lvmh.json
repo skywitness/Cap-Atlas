@@ -1,0 +1,1709 @@
+{
+ "slug": "lvmh",
+ "nameZh": "LVMH",
+ "nameEn": "LVMH",
+ "legal": "LVMH Moët Hennessy Louis Vuitton SE",
+ "ticker": "Euronext Paris: MC",
+ "listed": true,
+ "ipo": {
+  "date": "1987",
+  "note": "路易威登 1984 年先在巴黎與紐約上市；1987 年 6 月與酩悅軒尼詩合併後，以 LVMH 名義在巴黎交易"
+ },
+ "founded": "1987-06-03",
+ "founders": [
+  "Alain Chevalier（酩悅軒尼詩）",
+  "Henry Racamier（路易威登）"
+ ],
+ "hq": {
+  "zh": "法國巴黎蒙田大道",
+  "lat": 48.8664,
+  "lng": 2.3047
+ },
+ "ceo": {
+  "name": "Bernard Arnault",
+  "since": "1989-01",
+  "note": "董事長兼執行長，77 歲，家族持股過半"
+ },
+ "tagline": "買下 75 個以上精品品牌，多半在自家門市直接賣給客人",
+ "summary": "LVMH 旗下有路易威登、迪奧、Tiffany、絲芙蘭、酩悅香檳等 75 個以上品牌，2025 年營收約 913 億美元。時裝與皮件占營收 47%，卻貢獻約四分之三的營業利益。中國買氣轉弱，2026 年前三季這個事業群衰退 2%，股價一年跌掉四成多。77 歲的 Bernard Arnault 從 1989 年掌舵至今，家族持股已過半，接班人選還沒公布。",
+ "asOf": "2026-12-30",
+ "facts": [
+  {
+   "label": "2025 年營收",
+   "value": "913.1 億美元",
+   "note": "808.1 億歐元，以歐元計年減 5%",
+   "src": [
+    "fy25",
+    "ecb"
+   ]
+  },
+  {
+   "label": "2025 年淨利",
+   "value": "122.9 億美元",
+   "note": "108.8 億歐元，以歐元計年減 13%",
+   "src": [
+    "fy25",
+    "ecb"
+   ]
+  },
+  {
+   "label": "時裝與皮件的獲利占比",
+   "value": "74%",
+   "note": "149.3 億美元，占集團經常性營業利益",
+   "src": [
+    "fy25",
+    "ecb"
+   ]
+  },
+  {
+   "label": "直營門市",
+   "value": "6,217 家",
+   "note": "2026-06-30；其中美國 1,237 家",
+   "src": [
+    "hy"
+   ]
+  },
+  {
+   "label": "員工",
+   "value": "211,552 人",
+   "note": "2025 年底，比前一年少 2%",
+   "src": [
+    "u25"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "0.193 兆美元",
+   "note": "2026-12-30，比 2025 年底少 48%",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "LVMH 是買出來的集團。1987 年賣酒的酩悅軒尼詩與做行李箱的路易威登合併，兩邊管理層不合，Bernard Arnault 趁機取得控制權。之後三十多年，他把賺來的錢拿去買下一個家族品牌，從 10 個品牌、1.2 萬名員工，長到 75 個以上品牌、21 萬人。",
+  "eras": [
+   {
+    "years": "1743–1986",
+    "title": "香檳、干邑與行李箱，三家老店各自長大",
+    "body": "1743 年有了酩悅香檳，1765 年有了軒尼詩干邑。1854 年 Louis Vuitton 在巴黎開行李箱店，靠平頂、可堆疊的箱子打出名號，1859 年在塞納河邊的阿涅勒設工坊。1896 年兒子 Georges 設計出 Monogram 花紋。1971 年酩悅與軒尼詩合併，1984 年路易威登上市。",
+    "src": [
+     "u25",
+     "lv",
+     "lux",
+     "ra",
+     "fund"
+    ]
+   },
+   {
+    "years": "1987–1995",
+    "title": "40 億美元合併，兩派內鬥讓阿爾諾進場",
+    "body": "1987 年 6 月兩家公司以 40 億美元合併，想防止被併購，掌管兩邊的 Chevalier 與 Racamier 卻吵了起來。Bernard Arnault 1984 年才買下迪奧的母公司，這時受邀入股，聯合英國酒商健力士，1989 年 1 月當上董事長。官司打了一年多，Racamier 在 1990 年離開。",
+    "src": [
+     "fund",
+     "tfl",
+     "wiki",
+     "enc"
+    ]
+   },
+   {
+    "years": "1996–2010",
+    "title": "從賣貨到開店，接連買下絲芙蘭與芬迪",
+    "body": "1996 年花 26 億美元買下免稅店 DFS 的 61%，隔年再以 2.67 億美元買絲芙蘭，開始經營通路。1999 年買進 TAG Heuer、Zenith、Chaumet，成立鐘錶珠寶部門。同年搶 Gucci 失手，34.4% 持股多數賣給今天的開雲集團。2001 年向 Prada 買下芬迪持股，取得過半股權。",
+    "src": [
+     "fund",
+     "tfl",
+     "hist"
+    ]
+   },
+   {
+    "years": "2011–2019",
+    "title": "寶格麗與迪奧歸隊，搶愛馬仕沒成功",
+    "body": "2011 年以約 60 億美元買下寶格麗，2013 年再買 Loro Piana 八成股權。它悄悄累積愛馬仕股份到約 23%，2013 年因揭露違規被法國金融市場管理局處罰，2014 年和解，把股票分給自家股東。2017 年用約 73 億美元把迪奧時裝併進集團，2019 年買下 Belmond 飯店與列車。",
+    "src": [
+     "tfl"
+    ]
+   },
+   {
+    "years": "2020–2026",
+    "title": "買 Tiffany、衝上 5,000 億美元，再跌掉六成",
+    "body": "2021 年 1 月以約 158 億美元完成 Tiffany 收購。疫後消費大熱，2023 年 4 月市值突破 5,000 億美元，歐洲企業第一家。之後中國買氣降溫，營收連兩年下滑。2026 年它開始瘦身，賣掉 Marc Jacobs 與多數 DFS 業務；年底市值剩 0.193 兆美元，家族同時整併控股公司。",
+    "src": [
+     "tfl",
+     "irish",
+     "fy25",
+     "q3",
+     "cmc",
+     "agm"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "1743",
+    "title": "Claude Moët 創立香檳酒莊",
+    "body": "後來由孫子 Jean Remy Moët 推成國際品牌，現有香檳區最大的酒窖。",
+    "kind": "founding",
+    "src": [
+     "moet",
+     "u25"
+    ]
+   },
+   {
+    "date": "1765",
+    "title": "軒尼詩開始做干邑白蘭地",
+    "body": "創辦人是 Richard Hennessy，調酒師由 Fillioux 家族連續傳了八代。",
+    "kind": "founding",
+    "src": [
+     "u25",
+     "hen"
+    ]
+   },
+   {
+    "date": "1816",
+    "title": "凱歌香檳做出轉瓶台",
+    "body": "公司說法是凱歌夫人在這一年發明，讓瓶裡的酵母沉到瓶口，酒液變清。",
+    "kind": "product",
+    "src": [
+     "veuve"
+    ]
+   },
+   {
+    "date": "1854",
+    "title": "路易威登在巴黎開行李箱店",
+    "body": "位在嘉布遣新街 4 號，靠近凡登廣場；五年後在阿涅勒設立工坊。",
+    "kind": "founding",
+    "src": [
+     "lv",
+     "lux",
+     "ra"
+    ]
+   },
+   {
+    "date": "1896",
+    "title": "Monogram 花紋帆布問世",
+    "body": "Georges Vuitton 為紀念父親而設計，2026 年滿 130 週年。",
+    "kind": "product",
+    "src": [
+     "lv",
+     "q3"
+    ]
+   },
+   {
+    "date": "1971",
+    "title": "酩悅香檳與軒尼詩合併",
+    "body": "香檳區可種葡萄的土地受法規限制，酒莊擔心不夠用，找干邑廠分散風險。",
+    "kind": "deal",
+    "src": [
+     "fund"
+    ]
+   },
+   {
+    "date": "1984",
+    "title": "阿爾諾買下破產的 Boussac，得到迪奧",
+    "body": "他當時 35 歲，據報用 1,500 萬美元家族資金加 4,500 萬美元銀行資金買下。",
+    "kind": "deal",
+    "src": [
+     "tfl"
+    ]
+   },
+   {
+    "date": "1987-06-03",
+    "title": "路易威登與酩悅軒尼詩合併成 LVMH",
+    "body": "當時有 10 個品牌、1.2 萬名員工，年營業額 30 億歐元。",
+    "kind": "founding",
+    "src": [
+     "wiki",
+     "hist"
+    ]
+   },
+   {
+    "date": "1989-01",
+    "title": "Bernard Arnault 出任董事長",
+    "body": "與健力士聯手取得控制權，之後一路做到今天。",
+    "kind": "people",
+    "src": [
+     "wiki",
+     "fund"
+    ]
+   },
+   {
+    "date": "1997-07",
+    "title": "買下化妝品連鎖絲芙蘭",
+    "body": "1969 年創立於法國利摩日，現在有 2,200 多家店，是集團第二大事業群的主力。",
+    "kind": "deal",
+    "src": [
+     "tfl",
+     "sep",
+     "u25"
+    ]
+   },
+   {
+    "date": "1999-09",
+    "title": "搶 Gucci 失手，持股賣給對手",
+    "body": "持股一度到 34.4%，多數以 8.06 億美元賣給今天的開雲集團。",
+    "kind": "deal",
+    "src": [
+     "tfl"
+    ]
+   },
+   {
+    "date": "2001-12",
+    "title": "買下 Prada 手上的芬迪股份",
+    "body": "持股升到 51%，2003 年再增到 84%。",
+    "kind": "deal",
+    "src": [
+     "tfl"
+    ]
+   },
+   {
+    "date": "2011",
+    "title": "換股加收購，取得寶格麗",
+    "body": "交易約 43 億歐元（60 億美元），寶格麗家族因此成為 LVMH 大股東之一。",
+    "kind": "deal",
+    "src": [
+     "tfl",
+     "hist"
+    ]
+   },
+   {
+    "date": "2014",
+    "title": "路易威登基金會美術館在巴黎開幕",
+    "body": "建築師 Frank Gehry 設計，位在布洛涅森林裡。",
+    "kind": "infra",
+    "src": [
+     "hist"
+    ]
+   },
+   {
+    "date": "2017",
+    "title": "把迪奧時裝併進集團",
+    "body": "花約 65 億歐元（73 億美元），讓時裝與原本就在集團裡的迪奧香水合體。",
+    "kind": "deal",
+    "src": [
+     "tfl"
+    ]
+   },
+   {
+    "date": "2021-01",
+    "title": "完成收購 Tiffany",
+    "body": "中間一度鬧上法院、重新議價，最後以每股 131.5 美元、約 158 億美元成交。",
+    "kind": "deal",
+    "src": [
+     "tfl"
+    ]
+   },
+   {
+    "date": "2023-04-24",
+    "title": "市值突破 5,000 億美元",
+    "body": "歐洲企業第一次達到，當天股價 903.7 歐元。",
+    "kind": "finance",
+    "src": [
+     "irish"
+    ]
+   },
+   {
+    "date": "2025-07-14",
+    "title": "米蘭法院對 Loro Piana 派駐管理人",
+    "body": "法院認定它沒管好外包廠的勞動問題；2026 年 4 月提前解除。",
+    "kind": "policy",
+    "src": [
+     "lpc",
+     "lpr"
+    ]
+   },
+   {
+    "date": "2026-02-25",
+    "title": "阿爾諾家族持股過半",
+    "body": "法國金融市場管理局公布，家族持有 50.01% 股份。",
+    "kind": "finance",
+    "src": [
+     "half"
+    ]
+   },
+   {
+    "date": "2026-12-30",
+    "title": "控股公司整併案過關",
+    "body": "迪奧公司股東同意合併家族控股公司 Agache，隔天生效並改名 Agache。",
+    "kind": "finance",
+    "src": [
+     "agm"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2007-12-31",
+   "value": 0.0591,
+   "note": "金融海嘯前的年底高點",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2008-12-31",
+   "value": 0.0327,
+   "note": "一年少掉 45%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2019-12-31",
+   "value": 0.234,
+   "note": "一年增加 57%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2023-04-24",
+   "value": 0.5,
+   "note": "首家市值破 5,000 億美元的歐洲公司",
+   "src": [
+    "irish"
+   ]
+  },
+  {
+   "date": "2024-12-31",
+   "value": 0.331,
+   "note": "中國買氣轉弱，一年少 19%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "value": 0.369,
+   "note": "下半年恢復成長，一年增加 12%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "value": 0.193,
+   "note": "比 2025 年底少 48%，全球第 89",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "財年為曆年。原始數字是歐元，用歐洲央行當年平均匯率換成美元（2025 年 1 歐元兌 1.13 美元），所以美元的漲跌會和公司公布的不同：2025 年以歐元計減少 5%，以美元計幾乎持平。淨利是歸屬集團的部分；2014 年含分配愛馬仕股票的利益。各年用當年年報首次公布的數字。頁面上其他歐元金額，也用當年或當季的平均匯率換算。",
+  "rows": [
+   {
+    "fy": "FY2010",
+    "revenue": 269.4,
+    "netIncome": 40.2
+   },
+   {
+    "fy": "FY2011",
+    "revenue": 329.3,
+    "netIncome": 42.7
+   },
+   {
+    "fy": "FY2012",
+    "revenue": 361.1,
+    "netIncome": 44.0
+   },
+   {
+    "fy": "FY2013",
+    "revenue": 387.1,
+    "netIncome": 45.6
+   },
+   {
+    "fy": "FY2014",
+    "revenue": 407.0,
+    "netIncome": 75.0
+   },
+   {
+    "fy": "FY2015",
+    "revenue": 395.7,
+    "netIncome": 39.6
+   },
+   {
+    "fy": "FY2016",
+    "revenue": 416.2,
+    "netIncome": 44.1
+   },
+   {
+    "fy": "FY2017",
+    "revenue": 481.7,
+    "netIncome": 60.6
+   },
+   {
+    "fy": "FY2018",
+    "revenue": 553.0,
+    "netIncome": 75.0
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 600.8,
+    "netIncome": 80.3
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 510.0,
+    "netIncome": 53.7
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 759.5,
+    "netIncome": 142.3
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 833.8,
+    "netIncome": 148.3
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 931.6,
+    "netIncome": 164.1
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 916.6,
+    "netIncome": 135.8
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 913.1,
+    "netIncome": 122.9
+   }
+  ],
+  "src": [
+   "u25",
+   "u22",
+   "d19",
+   "d16",
+   "d13",
+   "d10",
+   "ecb"
+  ]
+ },
+ "latestQuarter": {
+  "label": "2026 Q3（7 至 9 月，年增率以歐元計）",
+  "revenue": 212.9,
+  "yoy": 1.2,
+  "netIncome": null,
+  "grossMargin": null,
+  "opMargin": null,
+  "src": [
+   "q3",
+   "ecbq"
+  ]
+ },
+ "segments": [
+  {
+   "id": "business",
+   "title": "依事業群",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "時裝與皮件",
+     "value": 426.8,
+     "prev": 444.4,
+     "desc": "路易威登、迪奧、芬迪等。以歐元計少 8%，前一年日圓便宜帶來的觀光客買氣退了。"
+    },
+    {
+     "name": "精選零售",
+     "value": 207.3,
+     "prev": 197.7,
+     "desc": "以絲芙蘭為主，另有樂蓬馬歇百貨與免稅店 DFS。以歐元計持平，獲利增加 28%。"
+    },
+    {
+     "name": "鐘錶與珠寶",
+     "value": 118.5,
+     "prev": 114.5,
+     "desc": "Tiffany、寶格麗、TAG Heuer 等。扣掉匯率影響成長 3%，寶格麗又創新高。"
+    },
+    {
+     "name": "香水與化妝品",
+     "value": 92.4,
+     "prev": 91.1,
+     "desc": "迪奧香水、嬌蘭、Fenty Beauty 等。扣掉匯率後持平，中國保養品需求弱。"
+    },
+    {
+     "name": "葡萄酒與烈酒",
+     "value": 60.5,
+     "prev": 63.5,
+     "desc": "香檳大致守住，干邑受中國與美國關稅拖累，以歐元計少 9%。"
+    },
+    {
+     "name": "其他與沖銷",
+     "value": 7.6,
+     "prev": 5.5,
+     "desc": "飯店、報紙、遊艇製造等，再扣掉集團內部互相買賣的部分。"
+    }
+   ],
+   "note": "原始數字為歐元，2025 年用 1.13、2024 年用 1.0824 換算。因為歐元升值，美元數字的變化會比歐元好看，說明欄的增減一律以歐元或公司公布的有機成長為準。",
+   "src": [
+    "fy25",
+    "ecb"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依交貨地區",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "亞洲（不含日本）",
+     "value": 241.7,
+     "prev": 251.6,
+     "desc": "包含中國。2023 年占集團 31%，2025 年降到 26%，2026 年第三季中國又轉弱。"
+    },
+    {
+     "name": "美國",
+     "value": 233.8,
+     "prev": 233.3,
+     "desc": "占 26%，當地客人買氣穩。精選零售有 45% 的營收來自這裡。"
+    },
+    {
+     "name": "歐洲（不含法國）",
+     "value": 164.2,
+     "prev": 157.4,
+     "desc": "占 18%。以歐元計全年持平，但公司說下半年轉為衰退。"
+    },
+    {
+     "name": "其他市場",
+     "value": 125.3,
+     "prev": 117.6,
+     "desc": "上面幾區以外的國家合計，是唯一以歐元計仍成長的區塊。"
+    },
+    {
+     "name": "法國",
+     "value": 76.1,
+     "prev": 75.9,
+     "desc": "占 8%，但全集團有 19% 的員工和 117 座工廠與工坊在法國。"
+    },
+    {
+     "name": "日本",
+     "value": 72.1,
+     "prev": 80.9,
+     "desc": "2024 年日圓大跌吸引觀光客掃貨，2025 年以歐元計少 15%。"
+    }
+   ],
+   "note": "商品送達或售出的地區，不等於客人的國籍。換算方式同上。",
+   "src": [
+    "u25",
+    "ecb"
+   ]
+  },
+  {
+   "id": "profit",
+   "title": "經常性營業利益依事業群",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "時裝與皮件",
+     "value": 149.3,
+     "prev": 164.8,
+     "desc": "利潤率 35%，每賣 100 元賺 35 元，貢獻全集團約四分之三的獲利。"
+    },
+    {
+     "name": "精選零售",
+     "value": 20.1,
+     "prev": 15.0,
+     "desc": "利潤率 9.7%。絲芙蘭成長，DFS 精簡據點後好轉。"
+    },
+    {
+     "name": "鐘錶與珠寶",
+     "value": 17.1,
+     "prev": 16.7,
+     "desc": "利潤率 14.4%，同時花錢翻修 Tiffany 門市，已完成近三分之一。"
+    },
+    {
+     "name": "葡萄酒與烈酒",
+     "value": 11.5,
+     "prev": 14.7,
+     "desc": "利潤率從 2023 年的 31.9% 掉到 19%，獲利兩年少一半。"
+    },
+    {
+     "name": "香水與化妝品",
+     "value": 8.2,
+     "prev": 7.3,
+     "desc": "利潤率 8.9%，比前一年高 0.9 個百分點，是少數獲利成長的事業群。"
+    }
+   ],
+   "note": "這是獲利，與前兩組的營收不能相加。五個事業群合計 206.2 億美元，扣掉「其他」虧損約 5.5 億，集團合計 200.6 億美元（177.6 億歐元）。",
+   "src": [
+    "fy25",
+    "u25",
+    "ecb"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "路易威登",
+   "tag": "皮件與行李箱",
+   "body": "集團最大的品牌，公司不單獨公布業績，首爾經濟日報引述的估計是年營收約 226 億美元。一只皮包平均要 250 道工序，多半在自家 29 座工坊完成，只在自己的店賣，每年還修理逾 50 萬件舊品。",
+   "stat": {
+    "value": "29 座",
+    "label": "皮件工坊（2025 年）"
+   },
+   "src": [
+    "lv",
+    "u25",
+    "sed"
+   ]
+  },
+  {
+   "name": "迪奧",
+   "tag": "時裝與香水",
+   "body": "時裝在 2017 年併進集團，香水部門更早就在。2025 年請來 Jonathan Anderson 包辦男女裝與高級訂製服。公司說 Sauvage 是全球最暢銷的男香。2026 年他的設計帶動成衣與皮件大賣。",
+   "stat": {
+    "value": "11 座",
+    "label": "自有製造工坊"
+   },
+   "src": [
+    "fy25",
+    "u25",
+    "q3",
+    "tfl"
+   ]
+  },
+  {
+   "name": "Tiffany",
+   "tag": "珠寶",
+   "body": "1837 年創立於紐約，2021 年併入集團。全球約 345 家店，工坊裡有 4,000 名工匠，切磨鑽石的工廠分布在比利時、波札那與越南等地。阿爾諾的目標是五年內讓它成為全球第一的珠寶品牌。",
+   "stat": {
+    "value": "約 158 億美元",
+    "label": "2021 年收購價"
+   },
+   "src": [
+    "tif",
+    "prov",
+    "tfl",
+    "suc"
+   ]
+  },
+  {
+   "name": "寶格麗",
+   "tag": "珠寶與腕錶",
+   "body": "1884 年創立的羅馬珠寶商，蛇形 Serpenti 是招牌。2025 年把義大利瓦倫扎工廠擴到 3.3 萬平方公尺，產能加倍，集團說是全球最大的單一品牌珠寶廠，計畫到 2029 年再招 500 多名工匠。",
+   "stat": {
+    "value": "3.3 萬平方公尺",
+    "label": "瓦倫扎珠寶廠"
+   },
+   "src": [
+    "val",
+    "u25"
+   ]
+  },
+  {
+   "name": "絲芙蘭",
+   "tag": "美妝連鎖店",
+   "body": "客人可以自由試用的化妝品店，賣近 500 個品牌，近半是獨家。活躍會員有 8,000 萬人，一年新開約 100 家店。2025 年 9 月獨家引進 Hailey Bieber 的 Rhode，是它史上最大的新品牌上市。",
+   "stat": {
+    "value": "2,242 家",
+    "label": "2025 年底，遍布 35 國"
+   },
+   "src": [
+    "u25",
+    "sep",
+    "rho"
+   ]
+  },
+  {
+   "name": "香檳：酩悅、香檳王、凱歌、庫克",
+   "tag": "葡萄酒",
+   "body": "每賣出五瓶香檳，就有超過一瓶來自 LVMH。酩悅的酒窖長 28 公里，是香檳區最長。市場連兩年萎縮，2025 年集團賣出 6,010 萬瓶，比前一年少 160 萬瓶；2026 年起歐洲需求回溫。",
+   "stat": {
+    "value": "22.1%",
+    "label": "香檳出貨市占（2025 年）"
+   },
+   "src": [
+    "u25",
+    "moet",
+    "q3"
+   ]
+  },
+  {
+   "name": "軒尼詩",
+   "tag": "干邑白蘭地",
+   "body": "全球最大的干邑品牌，外銷 160 多國，向約 1,600 家獨立農戶收購原酒。最大的兩個市場是美國與中國，都碰上關稅問題，2025 年出貨量少了 24%。2026 年在美國推出開瓶即飲的調酒。",
+   "stat": {
+    "value": "48%",
+    "label": "干邑出貨市占（2025 年）"
+   },
+   "src": [
+    "u25",
+    "hen",
+    "q3"
+   ]
+  },
+  {
+   "name": "TAG Heuer、Hublot、Zenith",
+   "tag": "瑞士鐘錶",
+   "body": "三個品牌都自製機芯。集團 2025 年起與一級方程式賽車簽約 10 年，TAG Heuer 重新擔任官方計時，路易威登負責做獎盃箱，酩悅是官方香檳。",
+   "stat": {
+    "value": "10 年",
+    "label": "F1 全球合作"
+   },
+   "src": [
+    "u25",
+    "hist",
+    "fy25"
+   ]
+  },
+  {
+   "name": "Belmond、Cheval Blanc 與報社",
+   "tag": "飯店與媒體",
+   "body": "Belmond 有 27 家飯店、7 列火車，包括威尼斯辛普倫東方快車。集團還擁有《回聲報》、《巴黎人報》、《巴黎競賽》週刊，以及造遊艇的 Royal Van Lent，都歸在「其他」。",
+   "stat": {
+    "value": "43 處",
+    "label": "Belmond 據點，24 個國家與地區"
+   },
+   "src": [
+    "bel",
+    "u25"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "員工分散在 75 個以上品牌，一半以上是門市與行政人員，工匠與產線工人占 16%。法國與美國各占約兩成。2025 年底人數比前一年少 2%，減最多的是亞洲與美國。",
+  "headcount": [
+   {
+    "year": "1987",
+    "count": 12000,
+    "src": [
+     "hist"
+    ]
+   },
+   {
+    "year": "2005",
+    "count": 61088,
+    "src": [
+     "d07"
+    ]
+   },
+   {
+    "year": "2007",
+    "count": 71885,
+    "src": [
+     "d07"
+    ]
+   },
+   {
+    "year": "2009",
+    "count": 77302,
+    "src": [
+     "d10"
+    ]
+   },
+   {
+    "year": "2011",
+    "count": 97559,
+    "src": [
+     "d13"
+    ]
+   },
+   {
+    "year": "2013",
+    "count": 114635,
+    "src": [
+     "d13"
+    ]
+   },
+   {
+    "year": "2015",
+    "count": 125346,
+    "src": [
+     "d16"
+    ]
+   },
+   {
+    "year": "2017",
+    "count": 145247,
+    "src": [
+     "d19"
+    ]
+   },
+   {
+    "year": "2018",
+    "count": 156088,
+    "src": [
+     "d19"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 163309,
+    "src": [
+     "d19"
+    ]
+   },
+   {
+    "year": "2020",
+    "count": 150479,
+    "src": [
+     "u22"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 175647,
+    "src": [
+     "u22"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 196006,
+    "src": [
+     "u22"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 213268,
+    "src": [
+     "u23"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 215637,
+    "src": [
+     "u25"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 211552,
+    "src": [
+     "u25"
+    ]
+   }
+  ],
+  "headcountNote": "各年 12 月底人數，不含學徒。2023 年以前是正職加定期契約；2024 年起多算不保證工時的員工（約 1.1 萬人），前後不能直接比較。1987 年是公司回顧時的約數。",
+  "points": [
+   {
+    "title": "一年走掉近五萬人，正職離職率 18.8%",
+    "body": "2025 年有 49,331 人離開，其中正職 35,759 人。正職離職率比前一年低 0.5 個百分點。公司把內部調動排在對外徵才之前，職缺先放上內部平台 Voices，一年有 1.9 萬多名正職員工換崗。",
+    "src": [
+     "u25",
+     "keyf"
+    ]
+   },
+   {
+    "title": "女性占 71%，關鍵職位一半是女性",
+    "body": "香水化妝品與零售事業的女性都超過八成，酒類最低，約四成。公司訂的目標是關鍵職位半數由女性擔任，2025 年剛好達到。主管級正職的男女薪資差距，經調整後是 2.9%。",
+    "src": [
+     "u25",
+     "keyf"
+    ]
+   },
+   {
+    "title": "老闆薪酬是員工中位數的 72.9 倍",
+    "body": "這是 Bernard Arnault 與全球 99% 正職員工薪酬中位數的比，沒有計入股票。集團 2025 年付出約 157 億美元（139 億歐元）的薪資與獎金。",
+    "src": [
+     "u25"
+    ]
+   },
+   {
+    "title": "酒類部門要減 1,200 人，回到 2019 年規模",
+    "body": "《金融時報》2025 年 5 月取得內部影片，酩悅軒尼詩執行長 Jean-Jacques Guiony 說要縮編逾一成。公司回應，主要靠自然流動、遇缺不補。時間表沒有公布。",
+    "src": [
+     "mhc"
+    ]
+   },
+   {
+    "title": "義大利外包廠剝削勞工，兩個品牌被法院監管",
+    "body": "米蘭法院曾監管迪奧的義大利單位，2025 年 7 月輪到 Loro Piana，理由是沒管好層層轉包的工坊；公司本身未受刑事調查。Loro Piana 停掉逾 100 家廠商後，2026 年 4 月提前解除監管。",
+    "src": [
+     "lpc",
+     "lpr"
+    ]
+   },
+   {
+    "title": "自己辦學徒學校，已訓練 3,803 人",
+    "body": "2014 年成立的工藝學院教製鞋、製錶、皮件等 43 種手藝，學徒一邊上課一邊在品牌工坊上班。2025 年收了 503 人，結業後 71% 進入集團品牌，或在同一行繼續受訓。",
+    "src": [
+     "rse",
+     "u25"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Bernard Arnault",
+    "role": "董事長兼執行長",
+    "note": "1949 年生，學工程出身，從家族營造公司轉行；章程允許他做到 85 歲",
+    "src": [
+     "arn",
+     "age"
+    ]
+   },
+   {
+    "name": "Stéphane Bianchi",
+    "role": "集團總經理",
+    "note": "2018 年加入，管過整個鐘錶珠寶部門，2024 年起負責全集團營運",
+    "src": [
+     "bia"
+    ]
+   },
+   {
+    "name": "Cécile Cabanis",
+    "role": "財務長",
+    "note": "2025 年 2 月上任，之前在食品公司達能待了 17 年",
+    "src": [
+     "cab"
+    ]
+   },
+   {
+    "name": "Pietro Beccari",
+    "role": "時裝集團執行長、路易威登董事長",
+    "note": "義大利人，先後管過芬迪、迪奧與路易威登，2026 年 1 月起兼管時裝集團",
+    "src": [
+     "bec",
+     "imp"
+    ]
+   },
+   {
+    "name": "Damien Bertrand",
+    "role": "路易威登執行長",
+    "note": "2027 年 1 月 1 日上任，曾在萊雅 18 年，帶過 Loro Piana",
+    "src": [
+     "imp"
+    ]
+   },
+   {
+    "name": "Delphine Arnault",
+    "role": "迪奧時裝董事長兼執行長",
+    "note": "阿爾諾的長女，2023 年 2 月接掌迪奧，也是集團董事",
+    "src": [
+     "del"
+    ]
+   },
+   {
+    "name": "Véronique Courtois",
+    "role": "美妝事業群董事長兼執行長",
+    "note": "2026 年 2 月上任，兼管迪奧香水，之前是嬌蘭執行長",
+    "src": [
+     "cou"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "labels": {
+   "title": "從原料到專櫃",
+   "upstream": "上游：原料與工坊從哪來",
+   "downstream": "下游：賣到誰手上",
+   "customers": "客群與通路",
+   "local": "跟台灣的關係"
+  },
+  "intro": "LVMH 盡量把兩頭握在自己手上：上游買葡萄園、皮革廠與珠寶工廠，下游自己開店，時裝與皮件有 95% 的營收來自自家零售。中間的包裝、布料、寶石與部分縫製仍靠外部廠商。瓶頸在稀有原料，以及熟練的工匠。",
+  "upstream": [
+   {
+    "name": "香檳區葡萄農",
+    "country": "法國",
+    "tier": "葡萄與酒",
+    "body": "集團自有 1,684 公頃葡萄園，只夠一年用量的兩成，其餘靠多年契約向農戶與合作社買。",
+    "src": [
+     "u25"
+    ]
+   },
+   {
+    "name": "干邑區原酒農戶",
+    "country": "法國",
+    "tier": "葡萄與酒",
+    "body": "約 1,600 家獨立生產者把蒸餾好的原酒賣給軒尼詩陳放，它自己種的不到需求的 1%。",
+    "src": [
+     "u25"
+    ]
+   },
+   {
+    "name": "Verallia",
+    "country": "法國",
+    "tier": "包裝",
+    "body": "玻璃瓶大廠。2026 年 9 月與酩悅軒尼詩簽研發合作，要做更輕又夠堅固的酒瓶。",
+    "src": [
+     "ver"
+    ]
+   },
+   {
+    "name": "Heng Long",
+    "country": "新加坡",
+    "tier": "皮革與布料",
+    "body": "集團 100% 持有的皮革廠，在新加坡與廣州設有公司，屬於專供工藝與原料的 Métiers d'Art 部門。",
+    "src": [
+     "u25",
+     "rse"
+    ]
+   },
+   {
+    "name": "Nuti Ivo",
+    "country": "義大利",
+    "tier": "皮革與布料",
+    "body": "1955 年創立的托斯卡尼皮革廠，LVMH 2024 年 1 月買下過半股權。",
+    "src": [
+     "u25"
+    ]
+   },
+   {
+    "name": "蒙古喀什米爾合作社",
+    "country": "蒙古",
+    "tier": "皮革與布料",
+    "body": "供應 Loro Piana 已逾 40 年，原料送到它在烏蘭巴托的工廠加工。極端寒冬造成牲畜死亡是最大風險。",
+    "src": [
+     "rse"
+    ]
+   },
+   {
+    "name": "戴比爾斯",
+    "country": "英國",
+    "tier": "寶石",
+    "body": "Tiffany 的原石採購公司是它的長約買家，石頭多半來自波札那。Tiffany 2022 年 3 月起停買俄羅斯原石。",
+    "src": [
+     "natj",
+     "prov"
+    ]
+   },
+   {
+    "name": "Rhode（e.l.f. Beauty）",
+    "country": "美國",
+    "tier": "品牌商",
+    "body": "Hailey Bieber 創立的保養彩妝品牌，2025 年 9 月進絲芙蘭，上市時就是北美門市銷售第一。",
+    "src": [
+     "rho"
+    ]
+   },
+   {
+    "name": "Alphabet",
+    "country": "美國",
+    "tier": "科技與雲端",
+    "body": "用 Google Cloud 建共用的資料與 AI 平台，每月有 4 萬多名員工使用，店員可查客人的喜好。",
+    "src": [
+     "goo"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "美國消費者",
+    "country": "美國",
+    "body": "2025 年占營收 26%，2026 年第三季維持成長；集團在當地有 1,237 家店。",
+    "src": [
+     "u25",
+     "hy",
+     "q3"
+    ]
+   },
+   {
+    "name": "中國與亞洲消費者",
+    "country": "中國等",
+    "body": "亞洲（不含日本）占營收 26%。2026 年第三季中國買氣再轉弱，拖累時裝與皮件衰退 5%。",
+    "src": [
+     "u25",
+     "q3"
+    ]
+   },
+   {
+    "name": "絲芙蘭會員",
+    "country": "全球",
+    "body": "8,000 萬名活躍會員在門市、網站與 App 消費，彩妝賣得最多，香水成長最快。",
+    "src": [
+     "u25"
+    ]
+   },
+   {
+    "name": "帝亞吉歐",
+    "country": "英國",
+    "body": "持有酩悅軒尼詩 34% 股份，也合資經銷，2025 年有 21% 的香檳與干邑從這個通路賣出。",
+    "src": [
+     "u25"
+    ]
+   },
+   {
+    "name": "中國旅遊集團中免",
+    "country": "中國",
+    "body": "2026 年 3 月接手 DFS 的港澳門市，LVMH 同時出資約 5,400 萬美元認購它的新股。",
+    "src": [
+     "cdfg",
+     "hy"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "設計",
+    "body": "創意總監定調：女裝 Nicolas Ghesquière，男裝 Pharrell Williams。",
+    "place": "巴黎"
+   },
+   {
+    "title": "備料",
+    "body": "皮革向長期合作的廠商買，最大一家供應約 22%；五金最大一家約 25%，避免太依賴單一廠商。",
+    "place": "全球"
+   },
+   {
+    "title": "裁切與縫製",
+    "body": "自有工坊有 29 座，其中 18 座在法國。一只皮包平均要 250 道工序。",
+    "place": "法國等 4 國"
+   },
+   {
+    "title": "送進自家門市",
+    "body": "路易威登只在自己的店和官網賣，不批發、不進暢貨中心，定價與陳列都由公司決定。",
+    "place": "全球"
+   },
+   {
+    "title": "維修再用",
+    "body": "12 座維修工坊每年處理逾 50 萬件商品，難修的案子送到專門的工坊或區域中心。",
+    "place": "全球"
+   }
+  ],
+  "stepsProduct": "一只路易威登皮包",
+  "taiwan": {
+   "body": "台灣是銷售市場。路易威登 1983 年在台北開第一家門市，1999 年開中山北路專賣店，2017 年翻修成四層樓；2024 年台北 SOGO 復興店擴成三層，2026 年 9 月在台中大遠百開出全台首家珠寶腕錶專門店。軒尼詩 2001 年設分公司。查不到台灣廠商供貨給 LVMH 的可靠來源。",
+   "src": [
+    "bella",
+    "ctee",
+    "mcl",
+    "bt"
+   ]
+  },
+  "risk": "獲利太集中。時裝與皮件貢獻約四分之三的營業利益，又很看中國與美國客人的心情。製造端的弱點在義大利，成衣與部分皮件靠層層外包，迪奧與 Loro Piana 都因外包廠剝削勞工被米蘭法院派過管理人。葡萄、羊絨這類原料則怕極端氣候。"
+ },
+ "strengths": [
+  {
+   "title": "定價和通路都自己決定",
+   "body": "時裝與皮件有 95% 的營收來自自家零售，約 2,300 家專賣店由公司經營，零售利潤留在自己手上，也直接知道客人買什麼。這個事業群的利潤率是 35%。",
+   "src": [
+    "u25"
+   ]
+  },
+  {
+   "title": "六種生意景氣不同步",
+   "body": "2026 年前三季時裝與皮件衰退 2%，鐘錶珠寶成長 8%、零售成長 6%、酒類成長 5%，合起來仍有 2% 的有機成長。",
+   "src": [
+    "q3"
+   ]
+  },
+  {
+   "title": "現金多，負債低",
+   "body": "2025 年自由現金流約 128 億美元，以歐元計比前一年多 8%。淨負債降到約 77 億美元，只有股東權益的 9.9%。",
+   "src": [
+    "fy25",
+    "u25"
+   ]
+  },
+  {
+   "title": "買得起，也養得起老品牌",
+   "body": "旗下有 1365 年的酒莊、1743 年的香檳、1837 年的珠寶商。集團共用廣告採購、店面談判與研發，再出錢翻修門市、擴建工坊。",
+   "src": [
+    "u25"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "中國客人回不來",
+   "body": "亞洲（不含日本）的營收占比從 2023 年的 31% 降到 26%。首爾經濟日報引述市調公司估計，路易威登 2026 年第四季在中國的銷售會少 23%。",
+   "src": [
+    "u25",
+    "sed"
+   ]
+  },
+  {
+   "title": "分析師說漲價過頭，趕走中產客人",
+   "body": "韓媒報導，Neverfull 中型包在中國的售價比 2019 年貴 50%。貝恩估計，全球精品客人 2026 年會少 1,500 萬人，剩 3.15 億。",
+   "src": [
+    "sed"
+   ]
+  },
+  {
+   "title": "歐元升值吃掉獲利",
+   "body": "衣服和酒多在歐洲做、賣到全世界。2026 年上半年匯率讓營收少了 5 個百分點，經常性營業利益以歐元計少 4%。",
+   "src": [
+    "h1"
+   ]
+  },
+  {
+   "title": "接班人還沒說",
+   "body": "五個子女都在集團任職。Arnault 在 2026 年股東會說「七、八年後再談」。法新社報導，新書描寫家族內部較勁，家族發言人稱內容不實。",
+   "src": [
+    "suc",
+    "afp"
+   ]
+  },
+  {
+   "title": "干邑卡在關稅戰中間",
+   "body": "中國 2025 年 7 月起對歐盟白蘭地課最高 34.9% 的反傾銷稅，承諾最低售價的酒廠可免。酒類事業群的獲利兩年少了一半。",
+   "src": [
+    "bra",
+    "u25"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-30",
+   "title": "迪奧公司股東通過與家族控股公司合併",
+   "body": "迪奧公司吸收 Agache 並改用它的名字，12 月 31 日生效，家族持股集中到一家公司。小股東可用每股 426 歐元（約 451 美元）賣出。",
+   "src": [
+    "agm",
+    "mod"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "title": "與愛馬仕家族後代 Puech 和解",
+   "body": "Puech 說約 600 萬股愛馬仕股票被挪走，2025 年求償約 158 億美元，LVMH 否認。雙方調解後結案，條件未公開。",
+   "src": [
+    "pue"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "路易威登全球最大門市在香港開幕",
+   "body": "位在尖沙咀 K11 Musea，約 4 萬平方英尺，有 11 間展覽室、咖啡館與巧克力店，沿用上海船形店的做法。",
+   "src": [
+    "hk"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "義大利媒體：LVMH 放棄入股 Armani",
+   "body": "《共和報》引述接近公司的人士，理由是 Armani 獲利偏低、靠經銷商賣貨。Armani 的遺囑曾把 LVMH 列為可能的買家。",
+   "src": [
+    "armn"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "title": "路易威登宣布換執行長",
+   "body": "Damien Bertrand 2027 年 1 月 1 日接任；Pietro Beccari 留任董事長，重心移到芬迪等其他品牌。",
+   "src": [
+    "imp",
+    "sed"
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "title": "第三季有機成長只剩 1%",
+   "body": "營收約 213 億美元。時裝與皮件因中國轉弱衰退 5%，精選零售成長 8%，酒類與鐘錶珠寶各成長 6%。",
+   "src": [
+    "q3",
+    "ecbq"
+   ]
+  },
+  {
+   "date": "2026-09-01",
+   "title": "賣掉 Marc Jacobs，結束近 30 年持有",
+   "body": "買家是 WHP Global 與 G-III 的合資公司，媒體報導成交價 9.25 億美元。設計師 Marc Jacobs 續任創意總監。",
+   "src": [
+    "mj",
+    "tfl"
+   ]
+  },
+  {
+   "date": "2026-07-27",
+   "title": "上半年淨利約 66 億美元，以歐元計持平",
+   "body": "營收約 451 億美元，有機成長 2%；經常性營業利益率 22.5%。第二季成長加速到 3%，迪奧新設計、Tiffany 與絲芙蘭都有貢獻。",
+   "src": [
+    "h1"
+   ]
+  }
+ ],
+ "sources": {
+  "u25": {
+   "title": "LVMH 2025 Universal Registration Document",
+   "publisher": "LVMH",
+   "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/aczo-pGXnQHGZKQ5_UniversalRegistrationDocument2025.pdf",
+   "date": "2026-03-31"
+  },
+  "fy25": {
+   "title": "Solid performance in a disrupted global economic and geopolitical environment（2025 年全年業績）",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment",
+   "date": "2026-01-27"
+  },
+  "q3": {
+   "title": "Continued growth in the third quarter of 2026",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/publications/continued-growth-in-the-third-quarter-of-2026",
+   "date": "2026-10-12"
+  },
+  "h1": {
+   "title": "Accelerating growth in the second quarter; solid first-half results（2026 上半年業績）",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/publications/accelerating-growth-in-the-second-quarter---solid-first-half-results",
+   "date": "2026-07-27"
+  },
+  "hy": {
+   "title": "LVMH Interim Financial Report – Six-month period ended June 30, 2026",
+   "publisher": "LVMH",
+   "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/CmJbUDA5Jzsdufho_LVMH_2026Firsthalffinancialreport.pdf",
+   "date": "2026-07-27"
+  },
+  "ecb": {
+   "title": "Euro foreign exchange reference rates: US dollar, annual average（EXR.A.USD.EUR.SP00.A）",
+   "publisher": "歐洲央行",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.USD.EUR.SP00.A?format=csvdata",
+   "date": null
+  },
+  "ecbq": {
+   "title": "Euro foreign exchange reference rates: US dollar, quarterly average（EXR.Q.USD.EUR.SP00.A）",
+   "publisher": "歐洲央行",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/Q.USD.EUR.SP00.A?format=csvdata",
+   "date": null
+  },
+  "cmc": {
+   "title": "LVMH (MC.PA) - Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/lvmh/marketcap/",
+   "date": "2026-12-30"
+  },
+  "irish": {
+   "title": "LVMH becomes first European company to reach $500bn market value",
+   "publisher": "The Irish Times",
+   "url": "https://www.irishtimes.com/business/2023/04/24/lvmh-becomes-first-european-company-to-reach-500bn-market-value",
+   "date": "2023-04-24"
+  },
+  "hist": {
+   "title": "LVMH History",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-group/history",
+   "date": null
+  },
+  "lv": {
+   "title": "Louis Vuitton",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-maisons/fashion-leather-good/louis-vuitton",
+   "date": null
+  },
+  "lux": {
+   "title": "The 200th anniversary of Louis Vuitton's birth: 5 key dates in his career",
+   "publisher": "Luxus Magazine",
+   "url": "https://magazine.luxus-plus.com/en/the-200th-anniversary-of-louis-vuittons-birth-5-key-dates-in-his-career",
+   "date": null
+  },
+  "moet": {
+   "title": "Moët & Chandon",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-maisons/wines-spirits/moet-chandon",
+   "date": null
+  },
+  "veuve": {
+   "title": "Veuve Clicquot",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-maisons/wines-spirits/veuve-clicquot",
+   "date": null
+  },
+  "fund": {
+   "title": "History of LVMH Moët Hennessy Louis Vuitton SA",
+   "publisher": "FundingUniverse",
+   "url": "http://www.fundinguniverse.com/company-histories/lvmh-moet-hennessy-louis-vuitton-sa-history/",
+   "date": null
+  },
+  "tfl": {
+   "title": "LVMH: A Timeline Behind the Building of a Luxury Brands Titan",
+   "publisher": "The Fashion Law",
+   "url": "https://www.thefashionlaw.com/home/lvmh-a-timeline-behind-the-building-of-a-conglomerate",
+   "date": null
+  },
+  "wiki": {
+   "title": "LVMH",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/LVMH",
+   "date": null
+  },
+  "arn": {
+   "title": "Bernard Arnault",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-group/governance/bernard-arnault",
+   "date": null
+  },
+  "bia": {
+   "title": "Stéphane Bianchi",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-group/governance/stephane-bianchi",
+   "date": null
+  },
+  "cab": {
+   "title": "Cécile Cabanis",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-group/governance/cecile-cabanis",
+   "date": null
+  },
+  "bec": {
+   "title": "Pietro Beccari",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-group/governance/pietro-beccari",
+   "date": null
+  },
+  "del": {
+   "title": "Delphine Arnault",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-group/governance/delphine-arnault",
+   "date": null
+  },
+  "cou": {
+   "title": "Véronique Courtois",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-group/governance/veronique-courtois",
+   "date": null
+  },
+  "imp": {
+   "title": "Louis Vuitton Appoints Damien Bertrand as Chief Executive Officer",
+   "publisher": "The Impression",
+   "url": "https://theimpression.com/louis-vuitton-appoints-damien-bertrand-as-chief-executive-officer/",
+   "date": "2026-12-01"
+  },
+  "sed": {
+   "title": "LVMH Loses 60% of Market Value as China Luxury Demand Shrinks",
+   "publisher": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/23/lvmh-loses-60-percent-of-market-value-as-china-luxury",
+   "date": "2026-12-23"
+  },
+  "half": {
+   "title": "LVMH : Le groupe familial Arnault dépasse les 50 % du capital selon l'AMF",
+   "publisher": "ABC Bourse",
+   "url": "https://www.abcbourse.com/marches/lvmh-le-groupe-familial-arnault-depasse-les-50-du-capital-selon-l-amf_690111",
+   "date": "2026-02-25"
+  },
+  "agm": {
+   "title": "Christian Dior : AGM du 30 décembre 2026 : approbation de l'ensemble des résolutions dont la fusion-absorption d'Agache",
+   "publisher": "Christian Dior（Webdisclosure）",
+   "url": "https://www.webdisclosure.fr/press-release/christian-dior-epa-cdi-christian-dior-agm-du-30-decembre-2026-approbation-de-lensemble-des-resolutions-dont-la-fusion-absorption-dagache-et-la-transformation-en-commandite-par-actions-Yrh3wrVd6oU",
+   "date": "2026-12-30"
+  },
+  "mod": {
+   "title": "LVMH Reorganization Moves Ahead as Arnaults Sidestep Final Regulatory Hurdle",
+   "publisher": "Modaes Global",
+   "url": "https://www.modaes.com/global/companies/the-arnaults-clear-the-final-regulatory-hurdle-to-restructure-lvmh-without-resorting-to-takeover-bids",
+   "date": "2026-12-21"
+  },
+  "pue": {
+   "title": "Affaire des actions Hermès : LVMH annonce la fin des procédures judiciaires avec l'héritier Nicolas Puech",
+   "publisher": "franceinfo",
+   "url": "https://www.franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html",
+   "date": "2026-12-30"
+  },
+  "hk": {
+   "title": "Louis Vuitton Visionary Journeys Hong Kong Opens Dec. 12",
+   "publisher": "Haute Living",
+   "url": "https://hauteliving.com/2026/12/louis-vuitton-visionary-journeys-hong-kong/805631/",
+   "date": "2026-12-13"
+  },
+  "armn": {
+   "title": "LVMH aurait renoncé à se positionner sur le dossier Armani en raison d'un manque de visibilité",
+   "publisher": "ABC Bourse",
+   "url": "https://www.abcbourse.com/marches/lvmh-aurait-renonce-a-se-positionner-sur-le-dossier-armani-en-raison-d-un-manque_707087",
+   "date": "2026-12-03"
+  },
+  "mj": {
+   "title": "LVMH completes $925m Marc Jacobs sale",
+   "publisher": "TheIndustry.fashion",
+   "url": "https://www.theindustry.fashion/lvmh-completes-925m-marc-jacobs-sale/",
+   "date": "2026-09-02"
+  },
+  "cdfg": {
+   "title": "CDFG completes DFS Hong Kong and Macau acquisition as LVMH takes stake",
+   "publisher": "DFNI",
+   "url": "https://www.dfnionline.com/latest-news/retail/cdfg-completes-dfs-hong-kong-and-macau-acquisition-as-lvmh-takes-stake-19-03-2026/",
+   "date": "2026-03-19"
+  },
+  "sep": {
+   "title": "Sephora",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-maisons/selective-retailing/sephora",
+   "date": null
+  },
+  "tif": {
+   "title": "Tiffany & Co.",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-maisons/watches-jewelry/tiffany-co",
+   "date": null
+  },
+  "val": {
+   "title": "Bvlgari inaugurates world's largest precious jewelry manufacturing site in Valenza",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/news-lvmh/bvlgari-inaugurates-worlds-largest-precious-jewelry-manufacturing-site-in-valenza",
+   "date": "2025-05-07"
+  },
+  "hen": {
+   "title": "Hennessy",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-maisons/wines-spirits/hennessy",
+   "date": null
+  },
+  "bel": {
+   "title": "Belmond",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-maisons/other-activities/belmond",
+   "date": null
+  },
+  "u22": {
+   "title": "Document d'enregistrement universel 2022",
+   "publisher": "LVMH（bnains.org 存檔）",
+   "url": "https://www.bnains.org/archives/communiques/LVMH/20230328_Document_d_enregistrement_universel_2022_LVMH.pdf",
+   "date": "2023-03-28"
+  },
+  "u23": {
+   "title": "LVMH 2023 Universal Registration Document",
+   "publisher": "LVMH",
+   "url": "https://urd.lvmh.com/en/2023",
+   "date": "2024-03-26"
+  },
+  "d19": {
+   "title": "Document d'enregistrement universel 2019",
+   "publisher": "LVMH（bnains.org 存檔）",
+   "url": "https://www.bnains.org/archives/communiques/LVMH/20200429_Document_d_enregistrement_universel_2019_LVMH.pdf",
+   "date": "2020-04-29"
+  },
+  "d16": {
+   "title": "Document de référence 2016",
+   "publisher": "LVMH（bnains.org 存檔）",
+   "url": "https://www.bnains.org/archives/communiques/LVMH/20170322_Document_de_reference_2016_LVMH.pdf",
+   "date": "2017-03-22"
+  },
+  "d13": {
+   "title": "Document de référence 2013",
+   "publisher": "LVMH（bnains.org 存檔）",
+   "url": "https://www.bnains.org/archives/communiques/LVMH/20140319_Document_de_reference_2013_LVMH.pdf",
+   "date": "2014-03-19"
+  },
+  "d10": {
+   "title": "Document de référence 2010",
+   "publisher": "LVMH（bnains.org 存檔）",
+   "url": "https://www.bnains.org/archives/communiques/LVMH/20110309_Document_de_reference_2010_LVMH.pdf",
+   "date": "2011-03-09"
+  },
+  "d07": {
+   "title": "Document de référence 2007",
+   "publisher": "LVMH（bnains.org 存檔）",
+   "url": "https://www.bnains.org/archives/communiques/LVMH/20080414_Document_de_reference_2007_LVMH.pdf",
+   "date": "2008-04-14"
+  },
+  "mhc": {
+   "title": "LVMH's Moet Hennessy to cut workforce by 10% - FT",
+   "publisher": "RTÉ（路透）",
+   "url": "https://www.rte.ie/news/business/2025/0502/1510693-lvmhs-moet-hennessy-to-cut-jobs",
+   "date": "2025-05-02"
+  },
+  "lpc": {
+   "title": "Loro Piana in court administration on labour exploitation",
+   "publisher": "RTÉ（路透）",
+   "url": "https://www.rte.ie/news/business/2025/0714/1523410-italian-cashmere-firm-loro-piana/",
+   "date": "2025-07-14"
+  },
+  "lpr": {
+   "title": "Loro Piana, il Tribunale di Milano revoca l'amministrazione giudiziaria per caporalato",
+   "publisher": "Il Giorno",
+   "url": "https://www.ilgiorno.it/milano/cronaca/loro-piana-tribunale-revoca-lamministrazione-giudiziaria-caporalato-aqvgt8d6",
+   "date": "2026-04-17"
+  },
+  "rse": {
+   "title": "LVMH 2025 Social and Environmental Responsibility Report",
+   "publisher": "LVMH",
+   "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/9IxbYDKBumd-PTIv_LVMH_RSE2025_GB-accessible.pdf",
+   "date": "2026-07"
+  },
+  "age": {
+   "title": "Arnault can remain as LVMH CEO until he is 85 - AGM",
+   "publisher": "RTÉ（路透）",
+   "url": "https://www.rte.ie/news/business/2025/0417/1508201-arnault-can-remain-as-lvmh-ceo-until-he-is-85-agm",
+   "date": "2025-04-17"
+  },
+  "suc": {
+   "title": "Succession and ambitions: Bernard Arnault holds firm at LVMH shareholder meeting",
+   "publisher": "FashionUnited（AFP）",
+   "url": "https://fashionunited.com/news/people/succession-and-ambitions-bernard-arnault-holds-firm-at-lvmh-shareholder-meeting/2026042371970",
+   "date": "2026-04-23"
+  },
+  "afp": {
+   "title": "LVMH's Arnault dynasty faces its own 'Succession' moment",
+   "publisher": "Malay Mail（AFP）",
+   "url": "https://www.malaymail.com/news/life/2026/12/08/lvmhs-arnault-dynasty-faces-its-own-succession-moment/246456",
+   "date": "2026-12-08"
+  },
+  "ver": {
+   "title": "Moët Hennessy partners with glass manufacturer Verallia to develop lightweight bottles",
+   "publisher": "Global Drinks Intel",
+   "url": "https://drinks-intel.com/wine/moet-hennessy-partners-with-glass-manufacturer-verallia-to-reduce-bottle-weight/",
+   "date": "2026-09-24"
+  },
+  "natj": {
+   "title": "Tiffany Is Now Telling Consumers the Origin of Its Diamonds",
+   "publisher": "National Jeweler",
+   "url": "https://nationaljeweler.com/articles/4077-tiffany-is-now-telling-consumers-the-origin-of-its-diamonds",
+   "date": null
+  },
+  "prov": {
+   "title": "Diamond Provenance & Source Initiative",
+   "publisher": "Tiffany & Co.",
+   "url": "https://www.tiffany.com/engagement/diamond-provenance/",
+   "date": null
+  },
+  "goo": {
+   "title": "How LVMH is using Google Cloud for its “quiet tech”",
+   "publisher": "Google",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/lvmh/",
+   "date": "2025-06-09"
+  },
+  "rho": {
+   "title": "E.l.f. Beauty raises 2026 outlook as Rhode's Sephora launch boosts Q3 sales",
+   "publisher": "Cosmetics Business",
+   "url": "https://cosmeticsbusiness.com/rhode-elf-beauty-q3-boost-sales-2026-outlook-sephora-launch",
+   "date": null
+  },
+  "bra": {
+   "title": "China spares cognac makers from EU brandy dumping duties",
+   "publisher": "RTÉ（路透）",
+   "url": "https://www.rte.ie/news/business/2025/0704/1521834-china-brandy-duties",
+   "date": "2025-07-04"
+  },
+  "bella": {
+   "title": "是家也是美術館，5大亮點看LV Building中山旗艦店",
+   "publisher": "Bella.tw 儂儂",
+   "url": "https://www.bella.tw/articles/Shops/13696",
+   "date": "2017-11-08"
+  },
+  "ctee": {
+   "title": "LV北亞首家三層樓旗艦店 插旗SOGO復興店",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20241129701831-431401",
+   "date": "2024-11-29"
+  },
+  "mcl": {
+   "title": "路易威登全臺首家珠寶腕錶專門店在台中大遠百",
+   "publisher": "Marie Claire 美麗佳人",
+   "url": "https://www.marieclaire.com.tw/fashion/news/96037",
+   "date": "2026-09-22"
+  },
+  "bt": {
+   "title": "把酒類當精品 經營品味",
+   "publisher": "今周刊",
+   "url": "https://www.businesstoday.com.tw/article/category/183016/post/200404290016/",
+   "date": "2004-04-29"
+  },
+  "ra": {
+   "title": "LVMH 2025 Annual Report",
+   "publisher": "LVMH",
+   "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/ac0pyZGXnQHGZK4S_LVMH_RA2025_GB_MEL1.pdf",
+   "date": "2026-04-01"
+  },
+  "enc": {
+   "title": "Arnault, Bernard 1949–",
+   "publisher": "Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/economics/news-wires-white-papers-and-books/arnault-bernard-1949",
+   "date": null
+  },
+  "keyf": {
+   "title": "LVMH Key figures",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/investors/key-figures",
+   "date": null
+  }
+ }
+}

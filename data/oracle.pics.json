@@ -1,0 +1,19 @@
+{
+  "eras": [["mainframe","desk","tape"],["bell","newspaper","oldpc"],["puzzle","book","globe"],["coffee","server","cloud"],["datacenter","crane2","bolt"]],
+  "products": [["datacenter","cloud"],["database"],["signpost","database"],["ssd","server"],["gear","document"],["checkout"],["hospital","heart"],["coffee","code"]],
+  "milestones": ["desk","tape","stamp","bell","broken","database","puzzle","server","mic","cloud","cart","truck","gavel","hospital","crane2","chart","team","phone","document","datacenter"],
+  "strengths": ["lock","store","wallet","gpu"],
+  "risks": ["scale","bank","hourglass","fence","gavel"],
+  "recent": ["fence","cloud","tower","contract","coins","gpu","megaphone","warning"],
+  "points": ["desk","mail","crown","calendar","flask"],
+  "upstream": ["gpu","chip","cores","robotarm","datacenter","server","conveyor","fan","flame","hardhat","crane2","campus"],
+  "downstream": ["brain","chat","search","monitor","hospital","film","coffee"],
+  "steps": ["bolt","hardhat","gpu","fiber","clock","brain"],
+  "competitors": ["parcel","monitor","factory","gpu","hospital","chart"],
+  "deals": ["hospital","team","cart","cable","server","phone","restaurant","film"],
+  "faq": ["book","coffee","wallet","key"],
+  "trivia": ["food","coins","plane","film","anchor"],
+  "footprint": ["bolt","leaf","truck","wind","recycle"],
+  "benefits": ["stroller","house","glasses","safe","tag","tree","gradcap","laptop","umbrella"],
+  "sites": ["tower","crane2","campus","datacenter","crane","hardhat","wind","flame","factory","hospital","code","keyboard","headset","server","palm","map"]
+}

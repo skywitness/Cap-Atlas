@@ -1,0 +1,19 @@
+{
+  "eras": [["garage", "laptop", "person"], ["bell", "car", "charger"], ["conveyor", "robotarm", "factory", "hourglass"], ["trophy", "tag", "factory", "chart"], ["robot", "taxi", "battery", "scissors"]],
+  "products": [["car"], ["code", "camera"], ["taxi"], ["battery", "house"], ["charger"], ["robot"], ["pickup", "truck"], ["chip", "server"]],
+  "milestones": ["garage", "coins", "oldcar", "desk", "bell", "charger", "solar", "car", "gavel", "factory", "medal", "chart", "globe", "tag", "scissors", "taxi", "handshake", "robotarm", "capsule", "broken"],
+  "strengths": ["conveyor", "database", "battery", "safe"],
+  "risks": ["funnel", "warning", "ship", "puzzle", "megaphone"],
+  "recent": ["calendar", "key", "flag", "broken", "pickup", "document", "road", "wafer"],
+  "points": ["desk", "wallet", "gavel", "handshake", "scale", "newspaper"],
+  "upstream": ["battery", "cable", "containership", "chip", "wafer", "gpu", "gear", "bolt", "module", "keyboard", "hammer", "mountain"],
+  "downstream": ["house", "rocket", "leaf", "powerplant", "truck", "pin"],
+  "steps": ["flask", "battery", "robotarm", "engine", "parcel", "cable"],
+  "competitors": ["ship", "taxi", "phone", "tank", "robot"],
+  "deals": ["solar", "rocket", "lock", "battery", "robotarm", "gear"],
+  "faq": ["road", "hourglass", "shield", "store"],
+  "trivia": ["signpost", "house", "coins", "car", "mic"],
+  "footprint": ["leaf", "bolt", "recycle", "drop"],
+  "benefits": ["chart", "safe", "coins", "hospital", "stroller", "calendar", "gradcap", "bus"],
+  "sites": ["campus", "factory", "desk", "truck", "warehouse", "tank", "solar", "flask", "containership", "containers", "flag", "robotarm", "restaurant"]
+}

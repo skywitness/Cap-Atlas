@@ -1,0 +1,19 @@
+{
+  "eras": [["oldpc","bulb","gradcap","cable"],["handshake","transistor","contract"],["bell","puzzle","cartridge","phone"],["fence","shield","mainframe","gavel"],["brain","cloud","chip","coins"]],
+  "products": [["chip"],["brain","package"],["switch"],["fiber"],["antenna","phone"],["cloud","server"],["mainframe","lock"],["ssd","tv"]],
+  "milestones": ["bulb","gradcap","bell","scissors","coins","person","chart","puzzle","handshake","flag","fence","mainframe","shield","key","crown","switch","powerplant","contract","chip","umbrella"],
+  "strengths": ["medal","switch","coins","contract"],
+  "risks": ["funnel","umbrella","signpost","tag","wafer"],
+  "recent": ["server","document","chart","desk","bank","chip","memory","phone"],
+  "points": ["broken","ladder","desk","magnet","wallet","newspaper"],
+  "upstream": ["wafer","memory","ssd","package","conveyor","robotarm","server"],
+  "downstream": ["search","chat","brain","glasses","phone","warehouse","switch"],
+  "steps": ["easel","code","wafer","package","server","datacenter"],
+  "competitors": ["gpu","fiber","chip","cloud"],
+  "deals": ["cloud","antenna","mainframe","shield","ssd","cable","fiber","puzzle"],
+  "faq": ["router","chip","signpost","scale"],
+  "trivia": ["gradcap","key","garage","trophy","food"],
+  "footprint": ["bolt","leaf","truck","drop","recycle"],
+  "benefits": ["coins","tag","wallet","stroller","heart","gradcap","hospital","gift","bus"],
+  "sites": ["campus","tower","antenna","fiber","drop","datacenter","wafer","factory","warehouse","leaf","desk","sun","pin","containership"]
+}

@@ -1,0 +1,1758 @@
+{
+  "slug": "amd",
+  "nameZh": "超微",
+  "nameEn": "AMD",
+  "legal": "Advanced Micro Devices, Inc.",
+  "ticker": "NASDAQ: AMD",
+  "listed": true,
+  "ipo": {
+    "date": "1972-09-27",
+    "note": "每股 15.5 美元，共 62 萬股；1979 年改掛紐約證交所，2015-01-02 移到那斯達克"
+  },
+  "founded": "1969-05-01",
+  "founders": [
+    "Jerry Sanders",
+    "Ed Turney",
+    "John Carey",
+    "Sven Simonsen",
+    "Jack Gifford",
+    "Frank Botte",
+    "Jim Giles",
+    "Larry Stenger"
+  ],
+  "hq": {
+    "zh": "美國加州聖塔克拉拉",
+    "lat": 37.381,
+    "lng": -121.968
+  },
+  "ceo": {
+    "name": "Lisa Su（蘇姿丰）",
+    "since": "2014-10",
+    "note": "生於台南，2022 年起兼任董事長"
+  },
+  "tagline": "設計處理器與 AI 晶片，交台積電代工，賣給雲端與電腦廠",
+  "summary": "超微設計處理器與 GPU，自己沒有晶圓廠。它在 2012 到 2016 年每年虧損，靠 2017 年的 Zen 架構與小晶片設計翻身，伺服器處理器出貨市占升到 35.5%。2026 年第三季營收 133.8 億美元，資料中心占 64%。它用認股權證換到 OpenAI 與 Meta 各 6 GW 的 AI 晶片訂單，接著得準時交出整櫃系統 Helios。",
+  "asOf": "2026-12-29",
+  "facts": [
+    {
+      "label": "FY2025 營收",
+      "value": "346.4 億美元",
+      "note": "年增 34.3%；財年結束於 2025-12-27",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "label": "2026 Q3 營收",
+      "value": "133.8 億美元",
+      "note": "年增 44.7%，單季新高",
+      "src": [
+        "q3"
+      ]
+    },
+    {
+      "label": "資料中心占營收",
+      "value": "64%",
+      "note": "2026 Q3 為 85.5 億美元，年增 97%",
+      "src": [
+        "q3"
+      ]
+    },
+    {
+      "label": "伺服器處理器出貨市占",
+      "value": "35.5%",
+      "note": "2026 Q3，x86 陣營；一年前是 27.8%",
+      "src": [
+        "merc"
+      ]
+    },
+    {
+      "label": "員工",
+      "value": "約 31,000 人",
+      "note": "2025 年底，五年前是 12,600 人",
+      "src": [
+        "k25",
+        "h20"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "0.783 兆美元",
+      "note": "2026-12-29；9 月盤中曾破 1 兆",
+      "src": [
+        "cmc",
+        "th1t"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "超微一開始替別人生產同款晶片，後來跟英特爾搶處理器，買下 ATI 又多了繪圖晶片。它在 2009 年切出晶圓廠，2014 年市值剩 20 億美元出頭。Zen 架構讓它回到伺服器市場，AI 晶片訂單再把市值推過 1 兆美元。",
+    "eras": [
+      {
+        "years": "1969–1980",
+        "title": "裁地毯公司裡的八張桌子，從備援供應商做起",
+        "body": "1969 年 5 月，Jerry Sanders 與七位快捷半導體同事創業，在聖塔克拉拉一家裁地毯的公司裡分到約 25 坪，擺下八張桌子和製圖設備。早期做「第二供應商」，也就是生產別家設計的同款晶片，讓客戶多一個貨源，並照美軍規格測試。1972 年上市，1975 年拆解英特爾 8080，做出第一款處理器。",
+        "src": [
+          "sko",
+          "wiki",
+          "faq"
+        ]
+      },
+      {
+        "years": "1981–1999",
+        "title": "拿到 x86 授權，打完官司後自己設計",
+        "body": "1981 年 IBM 做個人電腦，要求英特爾找第二家供應商，超微因此取得 x86 處理器的生產權。英特爾後來不肯交出 386 的設計，兩家纏訟七年，1994 年超微勝出。這段期間它推出自己的 Am386，七個月賣出 100 萬顆；1996 年買下 NexGen，隔年推出 K6 處理器。",
+        "src": [
+          "wiki",
+          "ency"
+        ]
+      },
+      {
+        "years": "2000–2013",
+        "title": "買下 ATI、切出晶圓廠，虧損中裁員",
+        "body": "2003 年的 Opteron 把 x86 帶進 64 位元。2006 年以約 54 億美元買下繪圖晶片商 ATI，隨後碰上金融海嘯。2009 年把晶圓廠切割成格羅方德，由阿布達比出資；同年英特爾付 12.5 億美元和解。2011、2012 年兩度裁員，2013 年靠 PS4 與 Xbox One 的客製晶片撐住。",
+        "src": [
+          "wiki",
+          "settle",
+          "ps4"
+        ]
+      },
+      {
+        "years": "2014–2021",
+        "title": "蘇姿丰接手，Zen 與小晶片翻身",
+        "body": "2014 年 10 月蘇姿丰接任執行長，年底市值只有 20.7 億美元。她把資源集中到重新設計的核心，2017 年推出 Zen 架構的 Ryzen 與 EPYC。EPYC 把一顆大晶片拆成四塊，超微估算成本只要整塊做的 59%。2019 年改用 7 奈米製程，2020 年底市值升到 1,104 億美元。",
+        "src": [
+          "reg",
+          "cmc",
+          "np",
+          "wiki"
+        ]
+      },
+      {
+        "years": "2022–2026",
+        "title": "買賽靈思、賣 AI 晶片，市值一度破兆",
+        "body": "2022 年以 488 億美元併購賽靈思，2023 年底推出 MI300X 搶 AI 市場。OpenAI 與 Meta 先後簽下 6 GW 訂單，換到合計最多 3.2 億股認股權證。2026 年 7 月推出整櫃系統 Helios，9 月市值盤中突破 1 兆美元，年底回到 0.783 兆。",
+        "src": [
+          "k22",
+          "mi300",
+          "k25",
+          "oai",
+          "meta6",
+          "aai",
+          "th1t",
+          "cmc"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1969-05-01",
+        "title": "超微在德拉瓦州登記成立",
+        "body": "八位創辦人都來自快捷半導體，帶頭的 Jerry Sanders 原本管行銷。",
+        "kind": "founding",
+        "src": [
+          "k25",
+          "wiki"
+        ]
+      },
+      {
+        "date": "1972-09-27",
+        "title": "股票公開上市",
+        "body": "每股 15.5 美元，公司與原股東共賣出 62 萬股。",
+        "kind": "finance",
+        "src": [
+          "faq"
+        ]
+      },
+      {
+        "date": "1975",
+        "title": "推出第一款處理器 Am9080",
+        "body": "反向拆解英特爾 8080 後做出的相容品。",
+        "kind": "product",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "1982-02",
+        "title": "與英特爾簽下 x86 技術交換約",
+        "body": "IBM 要求英特爾備妥第二家供應商，超微取得生產權。",
+        "kind": "deal",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "1991-03",
+        "title": "推出自行設計的 Am386",
+        "body": "打破英特爾獨占，七個月內出貨第 100 萬顆。",
+        "kind": "product",
+        "src": [
+          "ency"
+        ]
+      },
+      {
+        "date": "1996-01",
+        "title": "以 8.57 億美元買下 NexGen",
+        "body": "把對方開發中的 Nx686 改成 K6 處理器，1997 年上市。",
+        "kind": "deal",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2003-04-22",
+        "title": "Opteron 把 x86 帶進 64 位元",
+        "body": "先用在伺服器，隨後推出桌機版 Athlon 64。",
+        "kind": "product",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2006-10-25",
+        "title": "完成收購 ATI",
+        "body": "約 54 億美元，取得 Radeon 顯示卡與繪圖晶片團隊。",
+        "kind": "deal",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2009-11-12",
+        "title": "與英特爾和解",
+        "body": "英特爾付 12.5 億美元，雙方續簽五年專利交叉授權。",
+        "kind": "policy",
+        "src": [
+          "settle",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2013",
+        "title": "PS4 與 Xbox One 都用超微晶片",
+        "body": "主機廠付開發費再按顆買，替超微帶來穩定現金。",
+        "kind": "product",
+        "src": [
+          "ps4",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2014-10-08",
+        "title": "蘇姿丰接任執行長",
+        "body": "原任營運長，接替做了三年的 Rory Read。",
+        "kind": "people",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2017-03-02",
+        "title": "第一代 Ryzen 開賣",
+        "body": "採用從零設計的 Zen 架構，同年推出伺服器版 EPYC。",
+        "kind": "product",
+        "src": [
+          "wiki",
+          "reg"
+        ]
+      },
+      {
+        "date": "2022-02-14",
+        "title": "完成併購賽靈思",
+        "body": "488 億美元全股票交易；隔天收盤市值首度超過英特爾。",
+        "kind": "deal",
+        "src": [
+          "k22",
+          "intc"
+        ]
+      },
+      {
+        "date": "2022-05",
+        "title": "Frontier 登上超級電腦榜首",
+        "body": "第一台每秒算超過百億億次的機器，用超微處理器與 GPU。",
+        "kind": "infra",
+        "src": [
+          "wiki",
+          "lux"
+        ]
+      },
+      {
+        "date": "2023-12-06",
+        "title": "推出 AI 晶片 MI300X",
+        "body": "微軟、Meta、甲骨文與戴爾都在發表當天展示自家用法。",
+        "kind": "product",
+        "src": [
+          "mi300"
+        ]
+      },
+      {
+        "date": "2025-03-31",
+        "title": "完成收購 ZT Systems",
+        "body": "對價 44 億美元，留下設計團隊，工廠 10 月賣給新美亞。",
+        "kind": "deal",
+        "src": [
+          "k25",
+          "zts"
+        ]
+      },
+      {
+        "date": "2025-10-06",
+        "title": "OpenAI 簽下 6 GW 的 GPU 訂單",
+        "body": "超微附上最多 1.6 億股認股權證，每股 0.01 美元。",
+        "kind": "deal",
+        "src": [
+          "oai",
+          "k25"
+        ]
+      },
+      {
+        "date": "2026-02-24",
+        "title": "Meta 也簽下 6 GW",
+        "body": "同樣附最多 1.6 億股權證，首批用替 Meta 客製的 GPU。",
+        "kind": "deal",
+        "src": [
+          "meta6"
+        ]
+      },
+      {
+        "date": "2026-07-23",
+        "title": "發表 MI400 系列與 Helios 機櫃",
+        "body": "超微第一套整櫃 AI 系統，一座裝 72 顆 GPU。",
+        "kind": "product",
+        "src": [
+          "aai"
+        ]
+      },
+      {
+        "date": "2026-09-21",
+        "title": "市值盤中突破 1 兆美元",
+        "body": "股價當天最高 613.31 美元，之後又回落。",
+        "kind": "finance",
+        "src": [
+          "th1t",
+          "ent"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2005-12-31",
+      "value": 0.0133,
+      "note": "Opteron 與 Athlon 64 熱賣，隔年買下 ATI",
+      "src": [
+        "cmc",
+        "wiki"
+      ]
+    },
+    {
+      "date": "2014-12-31",
+      "value": 0.0021,
+      "note": "蘇姿丰接任執行長的那年年底",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2020-12-31",
+      "value": 0.11,
+      "note": "一年增加約 106%",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2022-02-15",
+      "value": 0.198,
+      "note": "併入賽靈思隔天，首度超過英特爾",
+      "src": [
+        "intc"
+      ]
+    },
+    {
+      "date": "2025-12-31",
+      "value": 0.35,
+      "note": "簽下 OpenAI 訂單後，一年增加 72%",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2026-09-21",
+      "value": 1,
+      "note": "盤中首次突破 1 兆美元",
+      "src": [
+        "th1t",
+        "ent"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "value": 0.783,
+      "note": "比一年前多約 1.2 倍，全球第 20",
+      "src": [
+        "cmc"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "財年結束於 12 月最後一個星期六；FY2011、FY2016、FY2022 有 53 週。FY2016 與 FY2017 是公司改用新收入準則後重編的數字。",
+    "rows": [
+      {
+        "fy": "FY2010",
+        "revenue": 64.9,
+        "netIncome": 4.7
+      },
+      {
+        "fy": "FY2011",
+        "revenue": 65.7,
+        "netIncome": 4.9
+      },
+      {
+        "fy": "FY2012",
+        "revenue": 54.2,
+        "netIncome": -11.8
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 53.0,
+        "netIncome": -0.8
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 55.1,
+        "netIncome": -4.0
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 39.9,
+        "netIncome": -6.6
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 43.2,
+        "netIncome": -5.0
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 52.5,
+        "netIncome": -0.3
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 64.8,
+        "netIncome": 3.4
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 67.3,
+        "netIncome": 3.4
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 97.6,
+        "netIncome": 24.9
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 164.3,
+        "netIncome": 31.6
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 236.0,
+        "netIncome": 13.2
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 226.8,
+        "netIncome": 8.5
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 257.9,
+        "netIncome": 16.4
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 346.4,
+        "netIncome": 43.4
+      }
+    ],
+    "src": [
+      "xbrl"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-06-28 至 09-26）",
+    "revenue": 133.8,
+    "yoy": 44.7,
+    "netIncome": 24.3,
+    "grossMargin": 53.9,
+    "opMargin": 21.2,
+    "src": [
+      "q3"
+    ]
+  },
+  "segments": [
+    {
+      "id": "product",
+      "title": "依部門與業務",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "資料中心",
+          "value": 166.4,
+          "prev": 125.8,
+          "desc": "伺服器處理器 EPYC 與 AI 晶片 Instinct。兩條線需求都強，一年增加 32%。"
+        },
+        {
+          "name": "用戶端（電腦處理器）",
+          "value": 106.4,
+          "prev": 70.5,
+          "desc": "桌機與筆電用的 Ryzen。出貨量增加 31%，平均售價也漲了 15%。"
+        },
+        {
+          "name": "遊戲",
+          "value": 39.1,
+          "prev": 26.0,
+          "desc": "遊戲主機的客製晶片加上 Radeon 顯示卡，主機廠補貨帶動營收增加 51%。"
+        },
+        {
+          "name": "嵌入式",
+          "value": 34.5,
+          "prev": 35.6,
+          "desc": "賽靈思的可程式晶片與工業用處理器，各市場需求不一，小跌 3%。"
+        }
+      ],
+      "note": "公司把用戶端與遊戲合併成一個部門，但仍分開揭露營收。AI 晶片營收沒有單獨公布，含在資料中心裡。",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "id": "quarter",
+      "title": "最新一季各業務",
+      "period": "2026 Q3",
+      "prevPeriod": "2025 Q3",
+      "items": [
+        {
+          "name": "資料中心",
+          "value": 85.5,
+          "prev": 43.4,
+          "desc": "一年增加 97%，伺服器處理器賣給雲端與企業都翻倍，MI450 系列也開始出貨。"
+        },
+        {
+          "name": "用戶端（電腦處理器）",
+          "value": 29.5,
+          "prev": 27.5,
+          "desc": "筆電處理器帶動，增加 7%，但記憶體漲價讓電腦買氣在季末轉弱。"
+        },
+        {
+          "name": "嵌入式",
+          "value": 11.1,
+          "prev": 8.6,
+          "desc": "國防、汽車、通訊與工業客戶的需求都轉強，營收增加 29%。"
+        },
+        {
+          "name": "遊戲",
+          "value": 7.7,
+          "prev": 13.0,
+          "desc": "遊戲主機賣到週期後段，客製晶片與顯示卡都少，營收減少 40%。"
+        }
+      ],
+      "note": "一年之間，資料中心占營收的比重從 47% 升到 64%。",
+      "src": [
+        "q3",
+        "call"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依客戶帳單所在地",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "美國",
+          "value": 113.6,
+          "prev": 86.9,
+          "desc": "最大單一市場，占營收 33%，一年增加 31%，增加的金額也最多。"
+        },
+        {
+          "name": "中國（含香港）",
+          "value": 77.5,
+          "prev": 62.3,
+          "desc": "占營收 22%。高階 AI 晶片受美國出口管制，整體營收仍增加 24%。"
+        },
+        {
+          "name": "其他地區",
+          "value": 60.6,
+          "prev": 39.5,
+          "desc": "其餘國家合計，占營收 17%，一年增加 53%，增幅只輸給台灣。"
+        },
+        {
+          "name": "台灣",
+          "value": 51.9,
+          "prev": 33.0,
+          "desc": "占營收 15%，一年增加 57%，是增加最快的地區。只看帳單地址，不代表晶片留在台灣。"
+        },
+        {
+          "name": "新加坡",
+          "value": 42.8,
+          "prev": 36.1,
+          "desc": "占營收 12%，一年增加 19%，在列出的地區裡增幅最小。"
+        }
+      ],
+      "note": "以客戶的帳單地址區分，與晶片最後用在哪裡無關。",
+      "src": [
+        "k25"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Instinct MI455X 與 Helios",
+      "tag": "AI 晶片與機櫃",
+      "body": "2026 年推出的 AI 晶片，單顆帶 432 GB 高頻寬記憶體，比輝達 Vera Rubin 多五成。72 顆加上 18 顆 EPYC 組成一座 Helios 機櫃。超微只供晶片與設計圖，整櫃由慧與、緯穎等廠商做。",
+      "stat": {
+        "value": "72 顆",
+        "label": "每座 Helios 的 GPU"
+      },
+      "src": [
+        "mi400",
+        "aai",
+        "hpe"
+      ]
+    },
+    {
+      "name": "EPYC",
+      "tag": "伺服器處理器",
+      "body": "第六代代號 Venice，2026 年 11 月上市，用台積電 2 奈米，最多 256 核心，標價 14,904 美元。雲端公司用它跑網站、資料庫與 AI 代理，也就是能自己執行多步驟工作的 AI 程式。",
+      "stat": {
+        "value": "35.5%",
+        "label": "伺服器 x86 出貨市占，2026 Q3"
+      },
+      "src": [
+        "ven",
+        "n2",
+        "merc"
+      ]
+    },
+    {
+      "name": "Ryzen",
+      "tag": "電腦處理器",
+      "body": "桌機、筆電與掌上遊戲機的處理器。X3D 型號把快取疊在核心底下，遊戲表現突出。2026 年記憶體漲價拖累買氣，超微估 2027 年全球電腦出貨會再少一成以上。",
+      "stat": {
+        "value": "106.4 億美元",
+        "label": "用戶端 FY2025 營收"
+      },
+      "src": [
+        "k25",
+        "thv",
+        "call"
+      ]
+    },
+    {
+      "name": "Radeon",
+      "tag": "顯示卡",
+      "body": "2006 年買下 ATI 後得到的產品線。現役 RX 9000 系列採 RDNA 4 架構，加強光線追蹤與 AI 畫質。桌機顯示卡出貨市占在 2025 年第四季只剩 5%，2026 年第三季回到約 9%。",
+      "stat": {
+        "value": "約 9%",
+        "label": "桌機顯示卡出貨市占，2026 Q3"
+      },
+      "src": [
+        "k25",
+        "jpr",
+        "wiki"
+      ]
+    },
+    {
+      "name": "遊戲主機客製晶片",
+      "tag": "半客製晶片",
+      "body": "把處理器與 GPU 做在同一顆，照客戶規格修改。PlayStation 5、Xbox Series X 與 Valve 的 Steam Machine 都用它。客戶先付開發費，再按顆購買，營收隨主機週期起落。",
+      "stat": {
+        "value": "39.1 億美元",
+        "label": "遊戲 FY2025 營收，含顯示卡"
+      },
+      "src": [
+        "k25",
+        "wiki"
+      ]
+    },
+    {
+      "name": "Versal、Zynq 與 FPGA",
+      "tag": "可程式晶片",
+      "body": "來自 2022 年併購的賽靈思。FPGA 出廠後還能改寫電路，客戶可以照自己的需求調整功能，用在通訊設備、汽車、醫療儀器、國防與太空。2026 年開始出樣可在太空工作 15 年的型號。",
+      "stat": {
+        "value": "34.5 億美元",
+        "label": "嵌入式 FY2025 營收"
+      },
+      "src": [
+        "k25",
+        "q3"
+      ]
+    },
+    {
+      "name": "Pensando",
+      "tag": "網路晶片",
+      "body": "2022 年併購取得，接手伺服器裡的網路等基礎工作，讓處理器專心運算。Pollara 與 Vulcano 網路卡負責在大量 GPU 之間高速傳資料，Helios 機櫃內外的連線也由它處理。",
+      "stat": null,
+      "src": [
+        "k25",
+        "k22",
+        "aai"
+      ]
+    },
+    {
+      "name": "ROCm",
+      "tag": "AI 軟體平台",
+      "body": "讓 AI 模型在超微 GPU 上執行的開放原始碼軟體，對手是輝達的 CUDA。2026 年推出 ROCm 10 與 ROCm.AI，可搭配 Claude 等 AI 程式助手找出瓶頸，公司說能把數週的調校縮短成幾小時。",
+      "stat": null,
+      "src": [
+        "call",
+        "aai",
+        "semi"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "2025 年底有 31,359 人，工程師占 83%，美洲與亞太各占將近一半。員工數在 2016 年跌到 8,200 人的谷底，2022 年併購賽靈思與 Pensando 後一口氣多出近萬人。",
+    "headcount": [
+      {
+        "year": "2010",
+        "count": 11100,
+        "src": [
+          "h10"
+        ]
+      },
+      {
+        "year": "2011",
+        "count": 11100,
+        "src": [
+          "h11"
+        ]
+      },
+      {
+        "year": "2012",
+        "count": 10340,
+        "src": [
+          "h12"
+        ]
+      },
+      {
+        "year": "2013",
+        "count": 10671,
+        "src": [
+          "h13"
+        ]
+      },
+      {
+        "year": "2014",
+        "count": 9700,
+        "src": [
+          "h14"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 9100,
+        "src": [
+          "h15"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 8200,
+        "src": [
+          "h16"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 8900,
+        "src": [
+          "h17"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 10100,
+        "src": [
+          "h18"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 11400,
+        "src": [
+          "h19"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 12600,
+        "src": [
+          "h20"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 15500,
+        "src": [
+          "h21"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 25000,
+        "src": [
+          "k22"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 26000,
+        "src": [
+          "h23"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 28000,
+        "src": [
+          "h24"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 31000,
+        "src": [
+          "k25"
+        ]
+      }
+    ],
+    "headcountNote": "各財年底的約數，取自歷年 10-K。永續報告的 2025 年底精確人數是 31,359 人。",
+    "points": [
+      {
+        "title": "每六名員工有五人是工程師",
+        "body": "2025 年底 25,942 人擔任工程職，占 83%。女性占全體員工 23%，工程職裡只有 19%。55% 的員工出生於 1981 到 1996 年，另有 14% 是 1997 年後出生。",
+        "src": [
+          "crt",
+          "crr"
+        ]
+      },
+      {
+        "title": "印度約占四分之一人力，亞洲研發據點密集",
+        "body": "超微 2023 年說，全球四分之一員工在印度。蘇姿丰 2026 年 5 月表示，北京、上海、深圳與台北四地的研發中心合計有 4,000 多名工程師。",
+        "src": [
+          "ind",
+          "cd"
+        ]
+      },
+      {
+        "title": "執行長年薪是員工中位數的 341 倍",
+        "body": "依委託書計算，2025 年員工總薪酬中位數為 161,780 美元，蘇姿丰為 5,516 萬美元。公司挑選中位數員工時，把底薪、目標獎金與股票都算了進去。",
+        "src": [
+          "px"
+        ]
+      },
+      {
+        "title": "2024 年底裁員 4%，隔年人數反而更多",
+        "body": "2024 年 11 月宣布裁掉約 4% 的員工，說法是把資源移到成長最大的機會，TechCrunch 估約 1,000 人。2025 年連同併購共增加 5,638 人，扣掉離職，年底比前一年多約 3,000 人。",
+        "src": [
+          "tc",
+          "crt",
+          "k25",
+          "h24"
+        ]
+      },
+      {
+        "title": "自願離職率 4.9%，比前一年略高",
+        "body": "2025 年離職 2,619 人，總離職率 8.9%，其中自願離開的占 4.9%，前一年是 4.3%。年度員工意見調查有 92% 的人填答。",
+        "src": [
+          "crt",
+          "crr"
+        ]
+      },
+      {
+        "title": "兩位老將 2027 年退休，主管大換班",
+        "body": "GPU 技術主管 David Wang 與資料中心主管 Forrest Norrod 分別在 2027 年 3 月與 9 月退休。2026 年 12 月，公司一次升任總裁一人、執行副總裁四人，並由李飛飛接手研究部門。",
+        "src": [
+          "exec"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Lisa Su（蘇姿丰）",
+        "role": "董事長暨執行長",
+        "note": "1969 年生於台南，MIT 電機博士，待過德州儀器、IBM 與飛思卡爾，2012 年加入",
+        "src": [
+          "px",
+          "su"
+        ]
+      },
+      {
+        "name": "Mark Papermaster",
+        "role": "總裁暨技術長",
+        "note": "2011 年加入，主導 Zen 與模組化設計，曾在蘋果管 iPod 與 iPhone 硬體",
+        "src": [
+          "px",
+          "exec"
+        ]
+      },
+      {
+        "name": "Jean Hu",
+        "role": "財務長",
+        "note": "2023 年 1 月上任，之前在 Marvell 當了六年多財務長",
+        "src": [
+          "px"
+        ]
+      },
+      {
+        "name": "Dan McNamara",
+        "role": "資料中心事業群總經理",
+        "note": "2020 年從英特爾加入，負責伺服器處理器，2027 年 1 月起接手整個事業群營運",
+        "src": [
+          "dan",
+          "exec"
+        ]
+      },
+      {
+        "name": "Vamsi Boppana",
+        "role": "AI 事業群總經理",
+        "note": "賽靈思出身，帶過 Versal 與 Zynq 開發，現在統管 GPU、晶片設計與整櫃系統",
+        "src": [
+          "vam",
+          "exec"
+        ]
+      },
+      {
+        "name": "Jack Huynh",
+        "role": "運算與繪圖事業群總經理",
+        "note": "1998 年以處理器設計工程師進公司，曾負責筆電產品與遊戲主機客製晶片",
+        "src": [
+          "px",
+          "exec"
+        ]
+      },
+      {
+        "name": "李飛飛（Fei-Fei Li）",
+        "role": "執行副總裁暨首席科學家",
+        "note": "史丹佛大學教授，主導 ImageNet 影像資料庫，World Labs 併購後加入",
+        "src": [
+          "li",
+          "exec"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "intro": "超微只設計，不製造。最先進的晶圓全靠台積電，封裝與測試大多在中國、馬來西亞和台灣進行。執行長說需求高於供給，截至 2026 年 9 月底，公司已簽下約 488 億美元的採購承諾來搶晶圓、記憶體與載板。",
+    "upstream": [
+      {
+        "name": "台積電",
+        "country": "台灣",
+        "tier": "晶圓代工",
+        "body": "7 奈米以下的處理器與 GPU 晶圓全由它生產，第六代 EPYC 用 2 奈米，也用它的先進封裝。",
+        "src": [
+          "k25",
+          "n2",
+          "sth"
+        ]
+      },
+      {
+        "name": "格羅方德",
+        "country": "美國",
+        "tier": "晶圓代工",
+        "body": "前身是超微 2009 年切出去的晶圓廠，現在主要供應大於 7 奈米的處理器與 GPU 晶圓。",
+        "src": [
+          "k25",
+          "wiki"
+        ]
+      },
+      {
+        "name": "聯電",
+        "country": "台灣",
+        "tier": "晶圓代工",
+        "body": "和台積電、三星一起，生產賽靈思產品線的可程式晶片。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "三星電子",
+        "country": "南韓",
+        "tier": "記憶體",
+        "body": "MI350 系列高頻寬記憶體的主要供應商。2026 年 3 月簽備忘錄，MI455X 的 HBM4 也以它為主。",
+        "src": [
+          "sams"
+        ]
+      },
+      {
+        "name": "通富微電",
+        "country": "中國",
+        "tier": "封裝測試",
+        "body": "與超微合資經營兩家封測廠，超微大部分的封裝測試都在那裡做。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "日月光",
+        "country": "台灣",
+        "tier": "封裝測試",
+        "body": "和旗下矽品一起開發 EFB 封裝，用小塊橋接晶片連接相鄰的晶片，用在第六代 EPYC。",
+        "src": [
+          "tw10"
+        ]
+      },
+      {
+        "name": "力成",
+        "country": "台灣",
+        "tier": "封裝測試",
+        "body": "改用面板來做 EFB 封裝，超微說是業界第一個通過驗證的 2.5D 面板級技術。",
+        "src": [
+          "tw10"
+        ]
+      },
+      {
+        "name": "京元電子",
+        "country": "台灣",
+        "tier": "封裝測試",
+        "body": "年報列名的封測廠，和矽品、通富微電合資廠一起替超微做最後的封裝與測試。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "欣興",
+        "country": "台灣",
+        "tier": "載板",
+        "body": "供應先進封裝用的載板。南電與景碩也在超微 2026 年公布的台灣夥伴名單上。",
+        "src": [
+          "tw10"
+        ]
+      },
+      {
+        "name": "新美亞",
+        "country": "美國",
+        "tier": "機櫃組裝",
+        "body": "2025 年 10 月買下 ZT Systems 的工廠，成為超微優先合作的整櫃製造商。",
+        "src": [
+          "k25",
+          "zts"
+        ]
+      },
+      {
+        "name": "緯穎",
+        "country": "台灣",
+        "tier": "機櫃組裝",
+        "body": "和緯創、英業達一起，把 Helios 從設計圖做到量產。",
+        "src": [
+          "tw10"
+        ]
+      },
+      {
+        "name": "營邦",
+        "country": "台灣",
+        "tier": "機櫃組裝",
+        "body": "參與 Helios 的機構設計，包括機櫃與裡面一層層的運算托盤。",
+        "src": [
+          "tw10"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "OpenAI",
+        "country": "美國",
+        "body": "簽下多年 6 GW 的 GPU 採購，持有最多 1.6 億股認股權證，預計 2026 年第四季起啟用 Helios。",
+        "src": [
+          "oai",
+          "aai"
+        ]
+      },
+      {
+        "name": "Meta",
+        "country": "美國",
+        "body": "2026 年 2 月簽下 6 GW，用替它客製的 GPU。歷來已部署數百萬顆 EPYC，是第六代的首批大客戶。",
+        "src": [
+          "meta6",
+          "meta"
+        ]
+      },
+      {
+        "name": "Anthropic",
+        "country": "美國",
+        "body": "簽約採購最多 2 GW，2027 年上半年開始部署。超微承諾未來最多投資它 50 億美元。",
+        "src": [
+          "ant"
+        ]
+      },
+      {
+        "name": "微軟",
+        "country": "美國",
+        "body": "在 Azure 用 Helios 提供 AI 推論服務，Xbox 主機也用超微的客製晶片。",
+        "src": [
+          "ven",
+          "k25"
+        ]
+      },
+      {
+        "name": "甲骨文",
+        "country": "美國",
+        "body": "首批使用 Helios 的雲端業者之一，新一代雲端主機改用第六代 EPYC。",
+        "src": [
+          "q3",
+          "ven"
+        ]
+      },
+      {
+        "name": "索尼",
+        "country": "日本",
+        "body": "PlayStation 5 的主晶片由超微客製，同一顆裡有處理器與 GPU。",
+        "src": [
+          "k25",
+          "wiki"
+        ]
+      },
+      {
+        "name": "慧與",
+        "country": "美國",
+        "body": "2026 年 12 月起出貨 Helios 整櫃，並推出四款採用第六代 EPYC 的伺服器。",
+        "src": [
+          "hpe"
+        ]
+      }
+    ],
+    "stepsProduct": "第六代 EPYC 處理器",
+    "steps": [
+      {
+        "title": "設計與拆分",
+        "body": "工程師決定要幾塊運算晶片、幾塊 I/O 晶片，以及它們之間怎麼連線。",
+        "place": "美國、印度等地"
+      },
+      {
+        "title": "製造晶圓",
+        "body": "台積電用 2 奈米做運算晶片；負責記憶體與對外連線的 I/O 晶片用較成熟的 6 奈米。",
+        "place": "台灣"
+      },
+      {
+        "title": "切割與篩選",
+        "body": "晶圓切成小晶片後逐塊測試，壞的先丟掉，只拿好的去組裝。",
+        "place": "晶圓廠與封測廠"
+      },
+      {
+        "title": "封裝",
+        "body": "把 8 塊運算晶片和 2 塊 I/O 晶片放進同一個封裝，再用 EFB 橋接技術互連。",
+        "place": "台灣等亞洲封測廠"
+      },
+      {
+        "title": "裝進伺服器",
+        "body": "慧與等品牌廠做成伺服器，代工廠則直接替雲端公司組裝整座機櫃。",
+        "place": "台灣、美國等地"
+      },
+      {
+        "title": "上線服務",
+        "body": "雲端公司把主機切成一份份出租，或拿來跑自家的 AI 代理與網路服務。",
+        "place": "各地資料中心"
+      }
+    ],
+    "taiwan": {
+      "body": "第六代 EPYC 在台灣用 2 奈米量產，封裝找日月光、矽品與力成，載板有欣興、南電與景碩，機櫃由緯穎、緯創、英業達組裝。2026 年 5 月，超微宣布在台灣供應鏈投入逾 100 億美元。它在台北、新竹、台南、高雄都有據點，經濟部也補助它在台南與高雄設研發中心。",
+      "src": [
+        "n2",
+        "tw10",
+        "loc",
+        "bn"
+      ]
+    },
+    "risk": "7 奈米以下的晶圓只有台積電一個來源，封裝測試又多半集中在與通富微電合資的兩家廠。超微在 10-Q 提醒，記憶體全面缺貨與漲價可能推高成本，第三方機櫃零件短缺也會拖慢 Helios 交貨。"
+  },
+  "strengths": [
+    {
+      "title": "伺服器處理器市占一年多了 7.7 個百分點",
+      "body": "Mercury Research 統計，2026 年第三季 x86 出貨占 35.5%，是歷來最高。超微預估 2027 年伺服器營收會再增加一倍。",
+      "src": [
+        "merc",
+        "call"
+      ]
+    },
+    {
+      "title": "一座機櫃裡的主要晶片都自己設計",
+      "body": "Helios 的 GPU、處理器與網路晶片都出自超微，規格可以一起調整。它另外還賣可程式晶片給汽車、通訊與國防客戶。",
+      "src": [
+        "aai",
+        "k25"
+      ]
+    },
+    {
+      "title": "小晶片做了近十年，記憶體裝得多",
+      "body": "MI455X 由 12 塊晶片拼成，周圍放 12 疊高頻寬記憶體，容量 432 GB，比輝達 Vera Rubin 多五成，能放下更大的模型。",
+      "src": [
+        "cdna",
+        "mi400"
+      ]
+    },
+    {
+      "title": "大客戶已簽下多年合約",
+      "body": "OpenAI 與 Meta 各 6 GW、Anthropic 最多 2 GW。超微預估 2027 年營收成長超過 80%，資料中心占比超過八成。",
+      "src": [
+        "oai",
+        "meta6",
+        "ant",
+        "call"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "訂單是用股票換來的",
+      "body": "OpenAI 與 Meta 能以每股 0.01 美元合計買 3.2 億股，約占流通股數 19.5%。權證依股價重估，2026 年第三季損失約 11 億美元。",
+      "src": [
+        "sapi",
+        "q3q",
+        "call"
+      ]
+    },
+    {
+      "title": "替夥伴的機房作保",
+      "body": "超微擔保夥伴的租約與債務，最高 85 億美元；另有 133 億美元的機房租約尚未起租，打算轉給夥伴。對方若違約，帳單會回到超微。",
+      "src": [
+        "q3q"
+      ]
+    },
+    {
+      "title": "規模與軟體都落後輝達",
+      "body": "輝達最新一季資料中心營收 1,076 億美元，是超微的 12.6 倍。SemiAnalysis 說 Helios 量產爬坡慢，內部測試用的 GPU 也不夠。",
+      "src": [
+        "nv",
+        "q3",
+        "semi"
+      ]
+    },
+    {
+      "title": "美國對中國的出口規定一直在變",
+      "body": "2025 年第二季因 MI308 出口受限認列約 8 億美元費用，第四季拿到許可後回沖約 3.6 億。更嚴的新法預計 2027 年 1 月 1 日生效。",
+      "src": [
+        "k25",
+        "leg"
+      ]
+    },
+    {
+      "title": "記憶體漲價壓低電腦買氣",
+      "body": "超微預估 2026 年第四季用戶端與遊戲營收會比前一季少兩成以上，2027 年全球電腦出貨也會減少一成以上。",
+      "src": [
+        "call"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-27",
+      "title": "川普不簽名，晶片出口新法仍將生效",
+      "body": "眾議院先前以 331 比 0 通過。新法限制先進 AI 晶片賣到中國，並要求防止晶片被轉運，預計 2027 年 1 月 1 日成為法律。",
+      "src": [
+        "leg",
+        "yh"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Papermaster 升任總裁，兩位主管宣布退休",
+      "body": "原技術長升總裁並續任技術長，另有四位主管升執行副總裁。執行長說 Helios 正在擴大生產。",
+      "src": [
+        "exec"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "計畫在亞利桑那用台積電 A14 製程",
+      "body": "蘇姿丰出席台積電第五座亞利桑那晶圓廠動土。超微也打算在當地用 2 奈米生產第六代 EPYC。",
+      "src": [
+        "az"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "慧與開始出貨 Helios 機櫃",
+      "body": "雙方也合作以處理器為主的 Helion 機櫃，讓客戶自己調整處理器與 GPU 的比例，用來跑 AI 代理。",
+      "src": [
+        "hpe"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "title": "連兩天宣布完成 World Labs 與 Taalas 併購",
+      "body": "World Labs 做能產生 3D 世界的 AI 模型，創辦人李飛飛出任首席科學家；Taalas 做推論晶片，專門執行訓練好的模型。",
+      "src": [
+        "taa",
+        "wl"
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "title": "第六代 EPYC 上市",
+      "body": "最多 256 核心、512 執行緒，用台積電 2 奈米製造。伺服器廠已開始出貨，微軟與甲骨文的雲端也會提供。",
+      "src": [
+        "ven",
+        "n2"
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "title": "第三季營收 133.8 億美元，創單季新高",
+      "body": "資料中心增加 97%，遊戲減少 40%。公司預估第四季營收約 170 億美元，並說 2027 年成長會超過 80%。",
+      "src": [
+        "q3",
+        "call"
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "title": "投資 Meta 10 億美元，首批 Helios 進駐測試",
+      "body": "Meta 會部署替它客製的 GPU，也參與下一代 MI500 的規劃。這筆錢用來認購 Meta 的增資股票。",
+      "src": [
+        "meta"
+      ]
+    }
+  ],
+  "sources": {
+    "k25": {
+      "title": "AMD Form 10-K for the fiscal year ended December 27, 2025",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000018/amd-20251227.htm",
+      "date": "2026-02-04"
+    },
+    "q3": {
+      "title": "AMD Reports Third Quarter 2026 Financial Results",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+      "date": "2026-11-03"
+    },
+    "q3q": {
+      "title": "AMD Form 10-Q for the quarter ended September 26, 2026",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/amd-20260926.htm",
+      "date": "2026-11-04"
+    },
+    "call": {
+      "title": "AMD Q3 2026 Earnings Call（逐字稿）",
+      "publisher": "AMD 投資人關係",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_7a28ece8d4752e7a3ab04995dd68d020/amd/db/841/9247/webcast_transcript/AMD_Q3_2026_Earnings_Call.pdf",
+      "date": "2026-11-03"
+    },
+    "merc": {
+      "title": "Intel reclaims overall CPU market share for the first time since 2025 — massive desktop gains offset AMD's record server and mobile growth",
+      "publisher": "Tom's Hardware（引用 Mercury Research）",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-reclaims-overall-cpu-market-share-for-the-first-time-since-2025-massive-desktop-gains-offset-amds-record-server-and-mobile-growth",
+      "date": "2026-11-15"
+    },
+    "cmc": {
+      "title": "AMD (AMD) - Market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/amd/marketcap/",
+      "date": "2026-12-29"
+    },
+    "th1t": {
+      "title": "AMD beats Intel to the trillion-dollar club as stock price soars",
+      "publisher": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/amd-beats-intel-to-the-trillion-dollar-club-as-stock-price-soars-firm-joins-nvidia-broadcom-and-sk-hynix-for-companies-worth-over-usd1-trillion",
+      "date": "2026-09-21"
+    },
+    "ent": {
+      "title": "AMD Joins USD 1 Tn Club as Chipmakers Rally on AI Demand",
+      "publisher": "Entrepreneur India",
+      "url": "https://india.entrepreneur.com/business-news/amd-joins-usd-1-tn-club-as-chipmakers-rally-on-ai-demand",
+      "date": "2026-09-23"
+    },
+    "sko": {
+      "title": "A Case Study In Realizing The American Dream: Sanders and Advanced Micro Devices, The First Fifteen Years",
+      "publisher": "電腦歷史博物館（Thomas Skornia 著，超微創業時的律師）",
+      "url": "https://archive.computerhistory.org/resources/access/text/2019/01/102721657-05-01-acc.pdf",
+      "date": "1984"
+    },
+    "wiki": {
+      "title": "AMD",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AMD",
+      "date": null
+    },
+    "faq": {
+      "title": "Investor FAQs",
+      "publisher": "AMD 投資人關係",
+      "url": "https://ir.amd.com/contacts-faq/faq",
+      "date": null
+    },
+    "ency": {
+      "title": "Advanced Micro Devices, Inc.",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/advanced-micro-devices-inc-0",
+      "date": null
+    },
+    "settle": {
+      "title": "AMD and Intel Announce Settlement of All Antitrust and IP Disputes",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/321/amd-and-intel-announce-settlement-of-all-antitrust-and-ip-disputes",
+      "date": "2009-11-12"
+    },
+    "ps4": {
+      "title": "Sony Playstation 4 chip helped AMD avoid bankruptcy",
+      "publisher": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/cpus/sony-playstation-4-chip-helped-amd-avoid-bankruptcy-exec-recounts-how-jaguar-chips-fueled-companys-historic-turnaround",
+      "date": "2024-07-05"
+    },
+    "reg": {
+      "title": "How AMD went from budget Intel alternative to x86 contender",
+      "publisher": "The Register",
+      "url": "https://www.theregister.com/2024/11/27/10_years_su_amd/",
+      "date": "2024-11-27"
+    },
+    "np": {
+      "title": "AMD on Why Chiplets—And Why Now",
+      "publisher": "The Next Platform",
+      "url": "https://www.nextplatform.com/compute/2021/06/09/amd-on-why-chipletsand-why-now/1656118",
+      "date": "2021-06-09"
+    },
+    "k22": {
+      "title": "AMD Form 10-K for the fiscal year ended December 31, 2022",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-23-000047/amd-20221231.htm",
+      "date": "2023-02-27"
+    },
+    "mi300": {
+      "title": "AMD Delivers Leadership Portfolio of Data Center AI Solutions with AMD Instinct MI300 Series",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1173/amd-delivers-leadership-portfolio-of-data-center-ai-solutions-with-amd-instinct-mi300-series",
+      "date": "2023-12-06"
+    },
+    "zts": {
+      "title": "AMD Completes Divestiture of ZT Systems Data Center Infrastructure Manufacturing Business to Sanmina",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1263/amd-completes-divestiture-of-zt-systems-data-center-infrastructuremanufacturing-business-to-sanmina",
+      "date": "2025-10-27"
+    },
+    "oai": {
+      "title": "AMD and OpenAI Announce Strategic Partnership to Deploy 6 Gigawatts of AMD GPUs",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1260/amd-and-openai-announce-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus",
+      "date": "2025-10-06"
+    },
+    "meta6": {
+      "title": "AMD and Meta Announce Expanded Strategic Partnership to Deploy 6 Gigawatts of AMD GPUs",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus",
+      "date": "2026-02-24"
+    },
+    "ant": {
+      "title": "AMD and Anthropic Announce Strategic Partnership to Deploy Up to 2 Gigawatts of AMD Instinct MI450 Series GPUs",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus",
+      "date": "2026-07-22"
+    },
+    "aai": {
+      "title": "AAI 2026: AMD Delivers Full-Stack Compute for the Agentic AI Era",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era",
+      "date": "2026-07-23"
+    },
+    "mi400": {
+      "title": "AMD Instinct MI400 Series GPUs",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/products/accelerators/instinct/mi400.html",
+      "date": null
+    },
+    "intc": {
+      "title": "AMD's Market Cap Surpasses Intel for the First Time",
+      "publisher": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/news/amds-market-cap-surpasses-intel",
+      "date": "2022-02-16"
+    },
+    "lux": {
+      "title": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+      "date": "2026-11-16"
+    },
+    "xbrl": {
+      "title": "AMD Company Facts（XBRL，歷年 10-K 數字）",
+      "publisher": "美國證券交易委員會",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+      "date": null
+    },
+    "ven": {
+      "title": "AMD Showcases 6th Gen AMD EPYC Processors to Lead Next Era of AI and Enterprise Computing",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing",
+      "date": "2026-11-10"
+    },
+    "n2": {
+      "title": "AMD Announces Production Ramp of Next-Generation AMD EPYC Processor \"Venice\" on TSMC 2nm Process Technology",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1287/amd-announces-production-ramp-of-next-generation-amd-epyc-processor-venice-on-tsmc-2nm-process-technology",
+      "date": "2026-05-21"
+    },
+    "jpr": {
+      "title": "Graphics card shipments fall 9.9% in Q3 2026 as AMD gains market share from NVIDIA",
+      "publisher": "TweakTown（引用 Jon Peddie Research）",
+      "url": "https://www.tweaktown.com/news/115123/graphics-card-shipments-fall-9-9-percent-in-q3-2026-as-amd-gains-market-share-from-nvidia/index.html",
+      "date": "2026-12-06"
+    },
+    "semi": {
+      "title": "Can AMD break the CUDA Moat? AMD Advancing AI 2026",
+      "publisher": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/p/can-amd-break-the-cuda-moat-amd-advancing",
+      "date": "2026-07-25"
+    },
+    "thv": {
+      "title": "AMD Ryzen 7 9800X3D Review: Devastating Gaming Performance",
+      "publisher": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/uk/pc-components/cpus/amd-ryzen-7-9800x3d-review-devastating-gaming-performance",
+      "date": "2024-11-06"
+    },
+    "crt": {
+      "title": "Corporate Responsibility Data Tables",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/corporate/corporate-responsibility/cr-data-tables.html",
+      "date": null
+    },
+    "crr": {
+      "title": "AMD 2025-26 Corporate Responsibility Report",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-report.pdf",
+      "date": null
+    },
+    "px": {
+      "title": "AMD 2026 Proxy Statement (DEF 14A)",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-26-129057/d85856ddef14a.htm",
+      "date": "2026-03-27"
+    },
+    "tc": {
+      "title": "AMD lays off 4% of its workforce",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2024/11/13/amd-lays-off-4-of-its-workforce/",
+      "date": "2024-11-13"
+    },
+    "cd": {
+      "title": "AMD CEO calls China world's most dynamic AI ecosystem",
+      "publisher": "中國日報",
+      "url": "https://global.chinadaily.com.cn/a/202605/20/WS6a0d051ba310d6866eb498de.html",
+      "date": "2026-05-20"
+    },
+    "ind": {
+      "title": "AMD Inaugurates its Largest Global Design Center in India",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/newsroom/press-releases/2023-11-27-amd-inaugurates-its-largest-global-design-center-in-india.html",
+      "date": "2023-11-27"
+    },
+    "exec": {
+      "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+      "date": "2026-12-08"
+    },
+    "su": {
+      "title": "Lisa Su",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lisa_Su",
+      "date": null
+    },
+    "dan": {
+      "title": "Dan McNamara",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/corporate/leadership/dan-mcnamara.html",
+      "date": null
+    },
+    "vam": {
+      "title": "Vamsi Boppana",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/corporate/leadership/vamsi-boppana.html",
+      "date": null
+    },
+    "li": {
+      "title": "Dr. Fei-Fei Li",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/corporate/leadership/fei-fei-li.html",
+      "date": null
+    },
+    "tw10": {
+      "title": "AMD Announces More Than $10 Billion in Taiwan Ecosystem Investments to Accelerate AI Infrastructure",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1286/amd-announces-more-than-10-billion-in-taiwan-ecosystem-investments-to-accelerate-ai-infrastructure",
+      "date": "2026-05-21"
+    },
+    "sams": {
+      "title": "Samsung and AMD Expand Strategic Collaboration on Next-Generation AI Memory Solutions",
+      "publisher": "Samsung Newsroom",
+      "url": "https://news.samsung.com/global/samsung-and-amd-expand-strategic-collaboration-on-next-generation-ai-memory-solutions",
+      "date": "2026-03-18"
+    },
+    "hpe": {
+      "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+      "date": "2026-12-02"
+    },
+    "loc": {
+      "title": "AMD Corporate Locations",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/corporate/locations.html",
+      "date": null
+    },
+    "bn": {
+      "title": "AMD拍板研發中心選址！經濟部證實「落腳台南、高雄」",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/80233/amd-r&d-center-answer-k-town",
+      "date": "2024-08-22"
+    },
+    "sapi": {
+      "title": "Who Holds Advanced Micro Devices (AMD)? Top 13F Holders at Q3 2026, SEC Filing Analysis",
+      "publisher": "sec-api.io",
+      "url": "https://sec-api.io/insights/who-holds-advanced-micro-devices-amd-top-13f-holders-at-q3-2026-vanguard-filers-9-84-320m-warrant-shares-sec-filing-analysis",
+      "date": null
+    },
+    "nv": {
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "date": "2026-11-17"
+    },
+    "leg": {
+      "title": "Trump to Let Chip Export Control Bill Become Law Without Signing",
+      "publisher": "Legis1",
+      "url": "https://legis1.com/news/ai-chip-export-bill-trump-wont-sign-but-it-will",
+      "date": "2026-12-28"
+    },
+    "yh": {
+      "title": "Trump Refused To Sign AI Chip Export Bill. But Nvidia's Blackwell Chip Sales To China Still Face a Ban From Jan. 1.",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/trump-refused-sign-ai-chip-154635711.html",
+      "date": "2026-12-28"
+    },
+    "az": {
+      "title": "AMD and TSMC: Building the Future of Advanced Computing in America",
+      "publisher": "AMD Newsroom",
+      "url": "https://newsroom.amd.com/news/amd-tsmc-build-future-advanced-computing-america/",
+      "date": "2026-12-04"
+    },
+    "taa": {
+      "title": "AMD Completes Acquisition of Taalas to Advance AI Inference Innovation",
+      "publisher": "AMD Newsroom",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/",
+      "date": "2026-11-17"
+    },
+    "wl": {
+      "title": "AMD Completes Acquisition of World Labs",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
+      "date": "2026-11-16"
+    },
+    "meta": {
+      "title": "AMD and Meta Advance Strategic Partnership to Power Meta's Superintelligence Infrastructure",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure",
+      "date": "2026-10-27"
+    },
+    "sth": {
+      "title": "AMD Takes the Lid Off of Next-Gen EPYC 9006 Venice as Zen 6 Comes to Servers",
+      "publisher": "ServeTheHome",
+      "url": "https://www.servethehome.com/amd-takes-the-lid-off-of-next-gen-epyc-9006-venice-as-zen-6-comes-to-servers/",
+      "date": "2026-09-25"
+    },
+    "cdna": {
+      "title": "Introducing AMD CDNA 5 Architecture（白皮書）",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/content/dam/amd/en/documents/products/technologies/cdna/amd-cdna5-whitepaper.pdf",
+      "date": null
+    },
+    "h10": {
+      "title": "AMD Form 10-K for fiscal year 2010",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-11-040392/0001193125-11-040392.pdf",
+      "date": "2011-02-18"
+    },
+    "h11": {
+      "title": "AMD Form 10-K for fiscal year 2011",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-12-075837/0001193125-12-075837.pdf",
+      "date": "2012-02-24"
+    },
+    "h12": {
+      "title": "AMD Form 10-K for fiscal year 2012",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-13-069422/0001193125-13-069422.pdf",
+      "date": "2013-02-21"
+    },
+    "h13": {
+      "title": "AMD Form 10-K for fiscal year 2013",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-14-057240/0001193125-14-057240.pdf",
+      "date": "2014-02-18"
+    },
+    "h14": {
+      "title": "AMD Form 10-K for fiscal year 2014",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-15-054362/0001193125-15-054362.pdf",
+      "date": "2015-02-19"
+    },
+    "h15": {
+      "title": "AMD Form 10-K for fiscal year 2015",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-16-000111/amd-12262015x10k.htm",
+      "date": "2016-02-18"
+    },
+    "h16": {
+      "title": "AMD Form 10-K for fiscal year 2016",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-17-000043/amd-12312016x10k.htm",
+      "date": "2017-02-21"
+    },
+    "h17": {
+      "title": "AMD Form 10-K for fiscal year 2017",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-18-000042/amd-12302017x10k.htm",
+      "date": "2018-02-27"
+    },
+    "h18": {
+      "title": "AMD Form 10-K for fiscal year 2018",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-19-000011/amd-12292018x10k.htm",
+      "date": "2019-02-08"
+    },
+    "h19": {
+      "title": "AMD Form 10-K for fiscal year 2019",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-20-000008/0000002488-20-000008.pdf",
+      "date": "2020-02-04"
+    },
+    "h20": {
+      "title": "AMD Form 10-K for fiscal year 2020",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001628280-21-001185/amd-20201226.htm",
+      "date": "2021-01-29"
+    },
+    "h21": {
+      "title": "AMD Form 10-K for fiscal year 2021",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-22-000016/amd-20211225.htm",
+      "date": "2022-02-03"
+    },
+    "h23": {
+      "title": "AMD Form 10-K for fiscal year 2023",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-24-000012/amd-20231230.htm",
+      "date": "2024-01-31"
+    },
+    "h24": {
+      "title": "AMD Form 10-K for fiscal year 2024",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-25-000012/amd-20241228.htm",
+      "date": "2025-02-05"
+    }
+  }
+}

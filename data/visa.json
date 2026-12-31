@@ -1,0 +1,1694 @@
+{
+  "slug": "visa",
+  "nameZh": "Visa",
+  "nameEn": "Visa",
+  "legal": "Visa Inc.",
+  "ticker": "NYSE: V",
+  "listed": true,
+  "ipo": {
+    "date": "2008-03-19",
+    "note": "每股 44 美元，募得 179 億美元，是當時美國史上最大的首次公開發行"
+  },
+  "founded": "1958-09-18",
+  "founders": [
+    "美國銀行（Joseph P. Williams 主導）",
+    "Dee Hock（1970 年帶領它脫離美國銀行獨立）"
+  ],
+  "hq": {
+    "zh": "美國加州舊金山",
+    "lat": 37.776,
+    "lng": -122.39
+  },
+  "ceo": {
+    "name": "Ryan McInerney",
+    "since": "2023-02",
+    "note": "接替 Al Kelly，之前當了近十年總裁"
+  },
+  "tagline": "替銀行和商家傳遞刷卡訊息，每筆收一點網路費",
+  "summary": "Visa 不發卡、不放款，做的是銀行與商家之間的刷卡網路。2026 財年（到 9 月底）處理 2,813 億筆交易，刷卡額 15.7 兆美元，自己留下 459 億美元淨營收，每收 100 美元約賺 51 美元。它同時面對三件事：美國司法部告它壟斷簽帳金融卡，巴西等國自建即時支付，AI 代理與穩定幣則可能改變付錢的方式。",
+  "asOf": "2026-12-30",
+  "facts": [
+    {
+      "label": "FY2026 淨營收",
+      "value": "459 億美元",
+      "note": "年增 15%；財年結束於 2026-09-30",
+      "src": [
+        "q4er"
+      ]
+    },
+    {
+      "label": "FY2026 淨利",
+      "value": "235 億美元",
+      "note": "每收 100 美元，約賺 51 美元",
+      "src": [
+        "q4er"
+      ]
+    },
+    {
+      "label": "FY2026 刷卡金額",
+      "value": "15.7 兆美元",
+      "note": "固定匯率年增 9%，不含提領現金",
+      "src": [
+        "ar26"
+      ]
+    },
+    {
+      "label": "FY2026 處理交易",
+      "value": "2,813 億筆",
+      "note": "年增 9%，平均每秒近 9,000 筆",
+      "src": [
+        "q4er",
+        "q4tr"
+      ]
+    },
+    {
+      "label": "流通的 Visa 卡號",
+      "value": "52 億組",
+      "note": "2026-06-30；可用據點逾 4 億個，含電子錢包合作約 2 億",
+      "src": [
+        "ar26"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "0.826 兆美元",
+      "note": "2026-12-29，全球第 17",
+      "src": [
+        "cmc"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "Visa 從一家銀行的信用卡實驗開始，1970 年變成眾多銀行共有的組織，2008 年才成為上市公司。成長靠的是兩邊一起變多：發卡的銀行愈多，商家愈願意收；收的商家愈多，民眾愈願意辦卡。規模大到讓各國政府開始管它，也開始自己做替代品。",
+    "eras": [
+      {
+        "years": "1958–1969",
+        "title": "先寄卡再說：6 萬張卡塞進夫雷士諾的信箱",
+        "body": "1958 年 9 月 18 日，美國銀行把 6 萬張沒人申請的 BankAmericard 寄到加州夫雷士諾居民家中，當地 300 多家商店願意收。13 個月後全加州有 200 萬張卡，但逾兩成帳款遲繳、盜刷四起，負責人 Joe Williams 離職。1961 年才轉虧為盈，1966 年起授權外州銀行發卡。",
+        "src": [
+          "a16z",
+          "pi99",
+          "wiki"
+        ]
+      },
+      {
+        "years": "1970–1983",
+        "title": "交給銀行共有，改名 Visa",
+        "body": "西雅圖銀行員 Dee Hock 發現各家銀行的帳一團亂，說服美國銀行放手，1970 年由發卡銀行共同成立 National BankAmericard。1973 年電子授權系統上線，核准時間從最久一小時縮到一分鐘內。外國銀行不想發掛著美國銀行名字的卡，1976 年便改名 Visa。1983 年開通全球提款機網路。",
+        "src": [
+          "aba",
+          "wiki",
+          "vh",
+          "cry"
+        ]
+      },
+      {
+        "years": "1984–2006",
+        "title": "從出國用的卡，變成買菜也能刷",
+        "body": "1986 年 Visa 成為奧運全球贊助商，廣告改打「Everywhere you want to be」，同年能用 21 種貨幣清算。1993 年起用類神經網路抓盜刷。1997 年全年刷卡額達 1 兆美元，2001 年發卡滿 10 億張，並承諾持卡人不必負擔盜刷的錢。2004 年簽帳金融卡的金額首度超過信用卡。",
+        "src": [
+          "vh",
+          "oly"
+        ]
+      },
+      {
+        "years": "2007–2015",
+        "title": "各區組織合併成一家公司，隔年上市",
+        "body": "2007 年 10 月，美國、加拿大與國際組織合併成 Visa Inc.，歐洲仍由當地銀行持有。2008 年 3 月以每股 44 美元上市，募得 179 億美元。2010 年花約 20 億美元買下線上收款商 Cybersource，2014 年推出代碼技術，用替代號碼取代真卡號。2015 年 3 月股票 1 拆 4。",
+        "src": [
+          "wiki",
+          "cywk",
+          "tok",
+          "split"
+        ]
+      },
+      {
+        "years": "2016–2026",
+        "title": "併回歐洲，反壟斷官司跟著上門",
+        "body": "2016 年 6 月買回 Visa 歐洲。2021 年因司法部提告，放棄以 53 億美元收購 Plaid。2022 年停止俄羅斯業務，隔年 Ryan McInerney 接任執行長。2024 年司法部又告它壟斷簽帳金融卡市場。2026 年它與 OpenAI 合作、推出穩定幣平台，10 月獲中國人民銀行准許籌備境內清算業務。",
+        "src": [
+          "wiki",
+          "rus",
+          "ceo",
+          "npr",
+          "oai",
+          "vsp",
+          "cn"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1958-09-18",
+        "title": "夫雷士諾寄出 6 萬張 BankAmericard",
+        "body": "沒有申請手續，卡片直接寄到家。維基百科另記為 6.5 萬張。",
+        "kind": "founding",
+        "src": [
+          "a16z",
+          "wiki"
+        ]
+      },
+      {
+        "date": "1966",
+        "title": "美國銀行開始授權外州銀行發卡",
+        "body": "當時法律不准銀行跨州設點，只能靠授權把卡推到全美。",
+        "kind": "deal",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "1970-06",
+        "title": "發卡銀行接手，成立獨立組織",
+        "body": "名為 National BankAmericard，Dee Hock 任執行長到 1984 年。",
+        "kind": "founding",
+        "src": [
+          "wiki",
+          "aba"
+        ]
+      },
+      {
+        "date": "1973",
+        "title": "電子授權與清算系統上線",
+        "body": "這是今天 VisaNet 的前身，刷卡能不能過，改由電腦回答。",
+        "kind": "infra",
+        "src": [
+          "vh",
+          "dee"
+        ]
+      },
+      {
+        "date": "1975",
+        "title": "推出第一張簽帳金融卡",
+        "body": "直接從存款扣錢。到 2004 年，全球金額已經超過信用卡。",
+        "kind": "product",
+        "src": [
+          "vh"
+        ]
+      },
+      {
+        "date": "1976-12-16",
+        "title": "宣布改名 Visa",
+        "body": "公司內部徵名選出，看上它在各種語言裡唸起來都一樣。",
+        "kind": "product",
+        "src": [
+          "wiki",
+          "dee",
+          "vh"
+        ]
+      },
+      {
+        "date": "1983",
+        "title": "開通全球提款機網路",
+        "body": "出國也能用同一張卡領現金，初期多設在機場與觀光景點。",
+        "kind": "infra",
+        "src": [
+          "vh",
+          "enc"
+        ]
+      },
+      {
+        "date": "1986",
+        "title": "成為奧運全球贊助商",
+        "body": "加入奧運 TOP 贊助計畫的創始成員，合約目前簽到 2032 年。",
+        "kind": "deal",
+        "src": [
+          "oly"
+        ]
+      },
+      {
+        "date": "1997",
+        "title": "全年刷卡額達到 1 兆美元",
+        "body": "2006 年增加到 4.4 兆美元，2026 財年是 15.7 兆。",
+        "kind": "finance",
+        "src": [
+          "vh",
+          "ar26"
+        ]
+      },
+      {
+        "date": "2007-10-03",
+        "title": "各區組織合併成 Visa Inc.",
+        "body": "原本是四個不發股票的會員組織，為了上市改組；歐洲維持獨立。",
+        "kind": "deal",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2008-03-19",
+        "title": "在紐約證交所掛牌，代號 V",
+        "body": "前一天以每股 44 美元定價，賣出 4.06 億股，募得 179 億美元。",
+        "kind": "finance",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2010-07-21",
+        "title": "以約 20 億美元買下 Cybersource",
+        "body": "它當時處理全美約四分之一的電子商務金額。",
+        "kind": "deal",
+        "src": [
+          "cywk"
+        ]
+      },
+      {
+        "date": "2014",
+        "title": "推出代碼技術",
+        "body": "手機付款與網購改用替代號碼，外洩了也不等於卡號外洩。",
+        "kind": "product",
+        "src": [
+          "tok"
+        ]
+      },
+      {
+        "date": "2016-06-21",
+        "title": "買回 Visa 歐洲，重新合成一家",
+        "body": "先付 122 億歐元現金與約 53 億歐元的特別股，三年後再付 10 億歐元。",
+        "kind": "deal",
+        "src": [
+          "k16",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2018-06-01",
+        "title": "歐洲大當機約 10 小時",
+        "body": "英國資料中心一個交換器部分故障，5,120 萬筆交易約一成失敗。",
+        "kind": "infra",
+        "src": [
+          "reg"
+        ]
+      },
+      {
+        "date": "2021-01-12",
+        "title": "放棄以 53 億美元收購 Plaid",
+        "body": "司法部兩個月前提告，主張 Visa 想買下潛在對手。",
+        "kind": "policy",
+        "src": [
+          "wiki",
+          "npr"
+        ]
+      },
+      {
+        "date": "2022-03-05",
+        "title": "停止俄羅斯所有業務",
+        "body": "俄羅斯當時約占淨營收 4%。",
+        "kind": "policy",
+        "src": [
+          "rus",
+          "cbs"
+        ]
+      },
+      {
+        "date": "2023-02-01",
+        "title": "Ryan McInerney 接任執行長",
+        "body": "他從 2013 年起擔任總裁，前任 Al Kelly 轉任執行董事長。",
+        "kind": "people",
+        "src": [
+          "ceo"
+        ]
+      },
+      {
+        "date": "2024-09-24",
+        "title": "美國司法部控告 Visa 壟斷簽帳金融卡",
+        "body": "訴狀說它處理全美六成以上交易，每年收 70 多億美元費用；Visa 稱指控沒有根據。",
+        "kind": "policy",
+        "src": [
+          "npr"
+        ]
+      },
+      {
+        "date": "2026-10-13",
+        "title": "獲准在中國籌備清算業務",
+        "body": "取得人民銀行的籌備許可，正式營運前還要再走完審核。",
+        "kind": "policy",
+        "src": [
+          "cn"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2008-12-31",
+      "value": 0.0444,
+      "note": "上市第一年的年底，正逢金融海嘯",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2013-12-31",
+      "value": 0.1404,
+      "note": "一年增加 41%，首次在年底站上 1,000 億美元",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2017-12-31",
+      "value": 0.2661,
+      "note": "併入 Visa 歐洲後一年多，全年增加 42%",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2020-12-31",
+      "value": 0.4822,
+      "note": "疫情讓年營收減少 5%，市值仍增加 16%",
+      "src": [
+        "cmc",
+        "sec"
+      ]
+    },
+    {
+      "date": "2023-12-31",
+      "value": 0.5351,
+      "note": "首次在年底超過 5,000 億美元",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2025-12-31",
+      "value": 0.6851,
+      "note": "一年增加 11%",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "value": 0.826,
+      "note": "全球第 17，比前一年底多約 21%",
+      "src": [
+        "cmc"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "財年結束於 9 月 30 日，FY2026 是 2025 年 10 月到 2026 年 9 月。營收是扣掉給銀行與商家的優惠後的淨營收；淨利是 GAAP 淨利。FY2012 淨利減少，主因是提列商家反壟斷訴訟的費用。",
+    "rows": [
+      {
+        "fy": "FY2008",
+        "revenue": 62.6,
+        "netIncome": 8.0
+      },
+      {
+        "fy": "FY2009",
+        "revenue": 69.1,
+        "netIncome": 23.5
+      },
+      {
+        "fy": "FY2010",
+        "revenue": 80.7,
+        "netIncome": 29.7
+      },
+      {
+        "fy": "FY2011",
+        "revenue": 91.9,
+        "netIncome": 36.5
+      },
+      {
+        "fy": "FY2012",
+        "revenue": 104.2,
+        "netIncome": 21.4
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 117.8,
+        "netIncome": 49.8
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 127.0,
+        "netIncome": 54.4
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 138.8,
+        "netIncome": 63.3
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 150.8,
+        "netIncome": 59.9
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 183.6,
+        "netIncome": 67.0
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 206.1,
+        "netIncome": 103.0
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 229.8,
+        "netIncome": 120.8
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 218.5,
+        "netIncome": 108.7
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 241.1,
+        "netIncome": 123.1
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 293.1,
+        "netIncome": 149.6
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 326.5,
+        "netIncome": 172.7
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 359.3,
+        "netIncome": 197.4
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 400.0,
+        "netIncome": 200.6
+      },
+      {
+        "fy": "FY2026",
+        "revenue": 459.0,
+        "netIncome": 235.0
+      }
+    ],
+    "src": [
+      "sec",
+      "ar26"
+    ]
+  },
+  "latestQuarter": {
+    "label": "FY2026 Q4（2026-07 至 09）",
+    "revenue": 121.4,
+    "yoy": 13.2,
+    "netIncome": 60.0,
+    "grossMargin": null,
+    "opMargin": 59.8,
+    "src": [
+      "q4er"
+    ]
+  },
+  "segments": [
+    {
+      "id": "product",
+      "title": "依收費項目",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "資料處理",
+          "value": 233.7,
+          "prev": 199.9,
+          "desc": "按筆收費：授權、清算與防詐服務。處理筆數增加 9%，加上調價與加值服務，收入增加 17%。"
+        },
+        {
+          "name": "服務費",
+          "value": 199.2,
+          "prev": 175.4,
+          "desc": "按刷卡金額計算，銀行發的卡刷得愈多收得愈多。刷卡額增加 10%，部分項目也調漲。"
+        },
+        {
+          "name": "國際交易",
+          "value": 152.5,
+          "prev": 141.7,
+          "desc": "跨國刷卡與換匯的收入。跨境刷卡額增加 15%，但匯率波動變小，只多收 8%。"
+        },
+        {
+          "name": "其他",
+          "value": 56.8,
+          "prev": 40.5,
+          "desc": "顧問、行銷與品牌授權。世界盃與冬季奧運帶來一波銀行行銷案，增加 40%。"
+        },
+        {
+          "name": "扣除：客戶優惠",
+          "value": -183.2,
+          "prev": -157.5,
+          "desc": "付給銀行與商家的獎勵，換他們多發卡、多收 Visa，直接從收入扣掉，增加 16%。"
+        }
+      ],
+      "note": "前四項相加再減掉客戶優惠，就是淨營收 459 億美元。Visa 另外揭露，加值服務（防詐、顧問、發卡系統等）合計 142 億美元，增加 31%，已分散在前四項裡。",
+      "src": [
+        "ar26"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依地區",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "美國以外",
+          "value": 284.8,
+          "prev": 243.7,
+          "desc": "增加 17%。除了美國，沒有任何一國占到淨營收一成。"
+        },
+        {
+          "name": "美國",
+          "value": 174.2,
+          "prev": 156.3,
+          "desc": "增加 11%。占比從 2024 財年的 41% 降到 38%。"
+        }
+      ],
+      "note": "依發卡或收單客戶所在地計算，合計 459 億美元。",
+      "src": [
+        "ar26"
+      ]
+    },
+    {
+      "id": "volume",
+      "title": "各地刷卡金額",
+      "period": "2025-10 至 2026-09",
+      "prevPeriod": "前一年同期",
+      "items": [
+        {
+          "name": "美國",
+          "value": 75110,
+          "prev": 69150,
+          "desc": "占全球近一半，信用卡成長比簽帳金融卡快。"
+        },
+        {
+          "name": "歐洲",
+          "value": 34090,
+          "prev": 29800,
+          "desc": "以固定匯率算增加 11%，不含跟當地卡組織共用的聯名卡金額。"
+        },
+        {
+          "name": "亞太",
+          "value": 21360,
+          "prev": 20520,
+          "desc": "成長最慢，以固定匯率算只有 4%。"
+        },
+        {
+          "name": "拉丁美洲",
+          "value": 11500,
+          "prev": 9650,
+          "desc": "以固定匯率算增加 14%，卡號數突破 10 億組。"
+        },
+        {
+          "name": "中東歐、中東與非洲",
+          "value": 10210,
+          "prev": 8860,
+          "desc": "以固定匯率算增加 14%。中東衝突影響了部分跨境旅遊消費。"
+        },
+        {
+          "name": "加拿大",
+          "value": 4590,
+          "prev": 4270,
+          "desc": "以固定匯率算增加 7%。"
+        }
+      ],
+      "note": "這是民眾與企業刷掉的錢，合計約 15.7 兆美元，不是 Visa 的營收，也不含提領現金。",
+      "src": [
+        "q4op",
+        "q4tr"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "消費信用卡",
+      "tag": "先消費後付款",
+      "body": "額度與利息由發卡銀行決定，Visa 不放款，也不收利息。全球刷卡額有 56% 在美國以外。2026 年重推高階卡 Visa Infinite，一季內就有 40 多國、逾 70 家發卡機構簽約。",
+      "stat": {
+        "value": "6.11 兆美元",
+        "label": "到 2026 年 6 月的 12 個月"
+      },
+      "src": [
+        "ar26",
+        "q4tr"
+      ]
+    },
+    {
+      "name": "簽帳金融卡與預付卡",
+      "tag": "直接扣存款",
+      "body": "刷卡當下就從存款或儲值餘額扣錢。1975 年推出，現在金額比信用卡還大，美國占近一半。美國司法部 2024 年控告 Visa 壟斷這塊市場，Visa 說這項指控沒有根據，案子還在審理。",
+      "stat": {
+        "value": "7.28 兆美元",
+        "label": "到 2026 年 6 月的 12 個月"
+      },
+      "src": [
+        "ar26",
+        "vh",
+        "npr"
+      ]
+    },
+    {
+      "name": "商務卡",
+      "tag": "企業付款",
+      "body": "公司採購、出差與車隊加油用的卡，也包含一次性的虛擬卡號。2026 財年刷卡額首次超過 2 兆美元，以固定匯率算增加 12%，比個人消費快。Visa 引用第三方資料估計，自己在全球商務卡市占約四成，不含中國與俄羅斯。",
+      "stat": {
+        "value": "逾 2 兆美元",
+        "label": "商務刷卡額 FY2026"
+      },
+      "src": [
+        "ar26"
+      ]
+    },
+    {
+      "name": "Visa Direct",
+      "tag": "轉帳與匯款",
+      "body": "把錢直接送進別人的卡、帳戶或電子錢包，用在個人轉帳、企業撥款與跨境匯款。可以送達的端點有 180 億個，一年前是 120 億個。2026 年 10 月起，合作商可以先用穩定幣 USDC 備款，再付到各國。",
+      "stat": {
+        "value": "逾 150 億筆",
+        "label": "FY2026 交易，約 1.5 兆美元"
+      },
+      "src": [
+        "ar26",
+        "vd"
+      ]
+    },
+    {
+      "name": "感應支付與手機收款",
+      "tag": "實體店付款",
+      "body": "2026 年 9 月，美國面對面刷卡有 76% 用感應。Tap to Phone 讓商家下載 App，就能把手機當刷卡機，已有 2,500 萬支手機在用，2026 年滿 10 億筆交易；用它收款的商家，有三成是第一次收 Visa。",
+      "stat": {
+        "value": "84%",
+        "label": "全球面對面交易用感應，2026 年 9 月"
+      },
+      "src": [
+        "ar26",
+        "tap"
+      ]
+    },
+    {
+      "name": "防詐與資安服務",
+      "tag": "加值服務",
+      "body": "賣風險評分、身分驗證與資安情資給銀行和商家。2024 年買下 Featurespace，2026 年 12 月再完成收購 BioCatch，靠打字節奏與滑動手勢分辨是不是本人。這塊屬於加值服務，整體收入一年增加 31%。",
+      "stat": {
+        "value": "142 億美元",
+        "label": "加值服務合計收入 FY2026"
+      },
+      "src": [
+        "ar26",
+        "bio"
+      ]
+    },
+    {
+      "name": "Cybersource 與 Pismo",
+      "tag": "收款與發卡系統",
+      "body": "Cybersource 幫網路商家串接刷卡、錢包等付款方式。Pismo 是雲端的銀行核心與發卡系統，富國銀行已同意把核心帳務搬過去。兩者都不限 Visa 卡，其他卡組織與即時轉帳也能處理。",
+      "stat": {
+        "value": "28 國",
+        "label": "FY2026 底 Pismo 客戶遍及國家"
+      },
+      "src": [
+        "ar26",
+        "q4tr",
+        "q2tr"
+      ]
+    },
+    {
+      "name": "Visa Intelligent Commerce",
+      "tag": "AI 代理付款",
+      "body": "讓 AI 代理替人買東西時能安全付錢。使用者先設好花費上限與商家類別，代理拿到的是替代號碼，看不到真卡號。近 50 家夥伴已上線，包括 Shopify 的 Shop Pay，OpenAI 也在合作。執行長坦言，目前交易量還很小。",
+      "stat": {
+        "value": "近 50 家",
+        "label": "已上線的 AI 夥伴，2026 年 10 月"
+      },
+      "src": [
+        "ar26",
+        "oai"
+      ]
+    },
+    {
+      "name": "穩定幣卡與結算",
+      "tag": "數位貨幣",
+      "body": "穩定幣是釘住美元等貨幣的數位代幣。逾 225 個發卡計畫把它接上 Visa 卡，2026 財年刷了 100 億美元。銀行也能用穩定幣跟 Visa 結帳，換算成全年約 250 億美元，是一年前的 10 倍左右。",
+      "stat": {
+        "value": "100 億美元",
+        "label": "穩定幣卡消費額 FY2026"
+      },
+      "src": [
+        "ar26",
+        "q4tr",
+        "vsp"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "Visa 有約 34,800 名員工，分布在 90 個國家與地區，65% 在美國以外。人數是 2008 年上市時的六倍，一部分來自併購。2026 年 7 月宣布裁掉約 7%，同一財年淨營收成長 15%。",
+    "headcount": [
+      {
+        "year": "2008",
+        "count": 5765,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2009",
+        "count": 5700,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2010",
+        "count": 6800,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2011",
+        "count": 7500,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2012",
+        "count": 8500,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2013",
+        "count": 9500,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2014",
+        "count": 9500,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 11300,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 14200,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 15000,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 17000,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 17000,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 20500,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 21500,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 26500,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 28800,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 31600,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 34100,
+        "src": [
+          "emp"
+        ]
+      },
+      {
+        "year": "2026",
+        "count": 34800,
+        "src": [
+          "ar26"
+        ]
+      }
+    ],
+    "headcountNote": "各財年底（9 月 30 日）的約數，由 StockAnalysis 整理自歷年申報文件。2016 年 6 月併入 Visa 歐洲。",
+    "points": [
+      {
+        "title": "創紀錄的一年，裁掉約 2,600 人",
+        "body": "2026 年 7 月 28 日公布，約占員工 7%，集中在技術與產品團隊。執行長在信中說，省下的錢要投入潛力最高的業務，AI 也在改變工作方式。該季認列遣散費用 5.63 億美元。",
+        "src": [
+          "lay",
+          "q3tr"
+        ]
+      },
+      {
+        "title": "員工薪酬中位數 15 萬美元",
+        "body": "2026 財年全球員工年度總薪酬中位數是 150,075 美元，執行長 McInerney 是 3,672 萬美元，相差 245 倍。計算包含兼職與各國員工，沒有依當地物價調整。",
+        "src": [
+          "px27"
+        ]
+      },
+      {
+        "title": "九成職位採混合辦公",
+        "body": "徵才頁寫，約 90% 的職位可以部分時間在家工作，這些人每年還能到別的地方工作最多四週，前提是當地法律允許。完全遠端只在少數情況核准。",
+        "src": [
+          "loc",
+          "crs"
+        ]
+      },
+      {
+        "title": "自願離職率約 7%",
+        "body": "2026 財年過去 12 個月的自願離職率約 7%。公司的員工調查顯示，87% 的人會推薦 Visa 是好的工作地點。這是公司自己公布的結果。",
+        "src": [
+          "ar26"
+        ]
+      },
+      {
+        "title": "替退役運動員安排第二份職涯",
+        "body": "Visa 是奧運長年贊助商，也設了「Visa Champions」計畫，讓退役的頂尖選手進公司輪調不同團隊。另有輪調計畫給應屆畢業生，以及給非本科生的技術學徒制。",
+        "src": [
+          "crs",
+          "oly"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Ryan McInerney",
+        "role": "執行長",
+        "note": "曾管摩根大通消費銀行，2013 年加入當總裁；2027 年 1 月股東會後將兼任董事長",
+        "src": [
+          "px27"
+        ]
+      },
+      {
+        "name": "Chris Suh",
+        "role": "財務長",
+        "note": "2023 年 7 月從美商藝電加入，更早在微軟財務部門待了約 25 年",
+        "src": [
+          "px27"
+        ]
+      },
+      {
+        "name": "Rajat Taneja",
+        "role": "技術總裁",
+        "note": "2013 年加入，掌管全球處理網路與資安，之前是美商藝電技術長",
+        "src": [
+          "px27"
+        ]
+      },
+      {
+        "name": "Paul D. Fabara",
+        "role": "風險與客戶服務長",
+        "note": "2019 年加入，負責防詐與跟監理機關往來，之前在美國運通八年",
+        "src": [
+          "px27"
+        ]
+      },
+      {
+        "name": "Kelly Mahon Tullier",
+        "role": "副董事長暨人事與企業事務長",
+        "note": "2014 年加入，當過六年多法務長，之前在百事公司管全球法務團隊",
+        "src": [
+          "px27"
+        ]
+      },
+      {
+        "name": "Andrew Torre",
+        "role": "加值服務總裁",
+        "note": "負責防詐、顧問與發卡系統等生意，之前是中東歐、中東與非洲區總裁",
+        "src": [
+          "ar26",
+          "dxb"
+        ]
+      },
+      {
+        "name": "Antony Cahill",
+        "role": "Visa 歐洲執行長",
+        "note": "2026 年 5 月宣布未來十年在歐洲多投資 5 億歐元，含歐元區資料中心",
+        "src": [
+          "ar26",
+          "eu"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "labels": {
+      "title": "錢怎麼走",
+      "upstream": "付款端：誰發卡、誰提供技術",
+      "downstream": "收款端：誰收下這筆錢",
+      "customers": "收單機構與商家",
+      "local": "跟台灣的關係"
+    },
+    "intro": "Visa 沒有工廠，它夾在兩群客戶中間：一邊是發卡給民眾的銀行，一邊是替商家收款的收單機構。刷卡時訊息走 Visa 的網路，錢在銀行之間移動，Visa 向兩邊各收網路費。瓶頸在網路不能停，以及少數大銀行的談判力。",
+    "upstream": [
+      {
+        "name": "摩根大通",
+        "country": "美國",
+        "tier": "發卡銀行",
+        "body": "Visa 在 2026 年法說會點名的最大客戶之一。2013 年簽下可續約的 10 年合作，把更多信用卡與簽帳金融卡轉到 Visa。",
+        "src": [
+          "q3tr",
+          "jpm"
+        ]
+      },
+      {
+        "name": "美國銀行",
+        "country": "美國",
+        "tier": "發卡銀行",
+        "body": "1958 年推出 Visa 的前身，1970 年把控制權交給各發卡銀行，現在仍是最大客戶之一。",
+        "src": [
+          "q3tr",
+          "wiki"
+        ]
+      },
+      {
+        "name": "富國銀行",
+        "country": "美國",
+        "tier": "發卡銀行",
+        "body": "最大客戶之一。2026 年同意改用 Pismo 的核心帳務系統，並用 Visa Direct 付跨境薪資與貨款。",
+        "src": [
+          "q3tr",
+          "q2tr",
+          "q4tr"
+        ]
+      },
+      {
+        "name": "三星電子",
+        "country": "南韓",
+        "tier": "聯名卡與電子錢包",
+        "body": "2026 年 7 月在美國推出第一張信用卡 Galaxy Card，由巴克萊發行，走 Visa 網路。",
+        "src": [
+          "sam"
+        ]
+      },
+      {
+        "name": "蘋果",
+        "country": "美國",
+        "tier": "聯名卡與電子錢包",
+        "body": "2025 年底起，中國發行的 Visa 卡可放進 Apple Pay 在境外使用，涵蓋 8 家銀行、近 6,000 萬組卡號。",
+        "src": [
+          "q1tr"
+        ]
+      },
+      {
+        "name": "IDEMIA",
+        "country": "法國",
+        "tier": "製卡與刷卡機",
+        "body": "大型製卡商，每年生產並出貨逾 7 億張支付卡，供各國銀行發給客人。",
+        "src": [
+          "ide"
+        ]
+      },
+      {
+        "name": "虹堡科技",
+        "country": "台灣",
+        "tier": "製卡與刷卡機",
+        "body": "刷卡機製造商，2024 年全球出貨逾 500 萬台。2026 年前三季營收有四分之三來自歐洲與美洲。",
+        "src": [
+          "cas",
+          "cas2"
+        ]
+      },
+      {
+        "name": "亞馬遜",
+        "country": "美國",
+        "tier": "雲端與 AI",
+        "body": "2025 年 12 月起，Visa 的 AI 代理付款工具在 AWS 市集上架，雙方並公布訂房與購物的範本流程。",
+        "src": [
+          "aws"
+        ]
+      },
+      {
+        "name": "OpenAI",
+        "country": "美國",
+        "tier": "雲端與 AI",
+        "body": "2026 年 6 月宣布合作，ChatGPT 錢包裡的 AI 代理用 Visa 替代號碼付款，看不到真卡號。",
+        "src": [
+          "oai",
+          "ar26"
+        ]
+      },
+      {
+        "name": "Anthropic",
+        "country": "美國",
+        "tier": "雲端與 AI",
+        "body": "正合作把 Claude 的購物流程範本帶進 Visa 的商家網路。Visa 也參加它的資安計畫 Project Glasswing。",
+        "src": [
+          "ar26",
+          "px27"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "Fiserv",
+        "country": "美國",
+        "body": "收單機構，替商家裝刷卡機、收款入帳。引用 Nilson 排名自稱全美最大，2025 年處理 2.6 兆美元美國交易。",
+        "src": [
+          "fis"
+        ]
+      },
+      {
+        "name": "台新銀行",
+        "country": "台灣",
+        "body": "台北捷運信用卡進站的收單銀行。2026 年 7 月起，全線閘門可用 Visa 等國際卡感應。",
+        "src": [
+          "mrt"
+        ]
+      },
+      {
+        "name": "亞馬遜",
+        "country": "美國",
+        "body": "2022 年 2 月與 Visa 談定全球收卡協議，不再威脅停收英國發行的 Visa 信用卡，也取消星澳兩地的附加費。",
+        "src": [
+          "amz"
+        ]
+      },
+      {
+        "name": "好市多",
+        "country": "美國",
+        "body": "2016 年起，美國賣場的信用卡組織由美國運通換成 Visa，聯名卡由花旗銀行發行。",
+        "src": [
+          "cos"
+        ]
+      },
+      {
+        "name": "Meta",
+        "country": "美國",
+        "body": "2026 年合作在 Facebook 與 Instagram 裡直接付款，用 Visa 的替代號碼完成交易。",
+        "src": [
+          "q3tr"
+        ]
+      },
+      {
+        "name": "小型商家",
+        "country": "全球",
+        "body": "攤販、理髮店與外送員用手機就能收卡。北美洲這類收款在 2026 財年超過 250 億美元，金額最高。",
+        "src": [
+          "tap"
+        ]
+      },
+      {
+        "name": "出國旅客與海淘族",
+        "country": "全球",
+        "body": "跨國刷卡讓 Visa 多收換匯與國際交易費。2026 財年跨境旅遊消費增加 11%，跨境網購增加 15%。",
+        "src": [
+          "q4tr",
+          "ar26"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "感應或插卡",
+        "body": "刷卡機讀出卡號或替代號碼，連同金額與商家資料一起送出。",
+        "place": "商店"
+      },
+      {
+        "title": "收單機構轉送",
+        "body": "替商家收款的銀行或處理商，把這筆請求送進 Visa 的網路。",
+        "place": "收單銀行"
+      },
+      {
+        "title": "Visa 評分並轉送",
+        "body": "VisaNet 替交易打風險分數，再依卡號找到發卡銀行，全程不到一秒。",
+        "place": "Visa 資料中心"
+      },
+      {
+        "title": "發卡銀行核准",
+        "body": "查額度或存款、看風險分數，回覆准或不准，答案原路送回刷卡機。",
+        "place": "發卡銀行"
+      },
+      {
+        "title": "對帳與清算",
+        "body": "Visa 算出各銀行之間誰該付誰、付多少。美元多半當天結清，其他貨幣要一到兩個工作天。",
+        "place": "Visa 與各銀行"
+      },
+      {
+        "title": "商家收到錢",
+        "body": "發卡銀行扣掉交換費後付給收單機構，收單機構再扣手續費，把餘額給商家。",
+        "place": "商家帳戶"
+      }
+    ],
+    "stepsProduct": "一筆刷卡消費",
+    "taiwan": {
+      "body": "台灣有 32 家機構發信用卡，2026 年 10 月底流通約 5,978 萬張，前 10 月刷了約 4.72 兆元。這是各國際卡組織合計，Visa 沒有公布自己的占比。台北捷運 7 月起全線可用 Visa 等卡感應，由台新銀行收單。虛擬資產業者 MaiCoin 4 月與 Visa 簽了合作備忘錄。",
+      "src": [
+        "fsc",
+        "mrt",
+        "mai"
+      ]
+    },
+    "risk": "網路一停，商店就收不到錢。2018 年 6 月英國資料中心一個交換器部分故障，備援沒接上，歐洲約 10 小時裡 520 萬筆交易失敗。公司說，現在有七座獨立資料中心，可用率 99.9999%。另一個弱點是客戶集中，單一客戶就占淨營收 11%。"
+  },
+  "strengths": [
+    {
+      "title": "卡多、店也多，後來者很難追上",
+      "body": "52 億組卡號、逾 4 億個可用據點。2025 年刷卡額 14.6 兆美元，萬事達卡是 8.8 兆，美國運通 1.9 兆。",
+      "src": [
+        "ar26"
+      ]
+    },
+    {
+      "title": "不放款，呆帳是銀行的事",
+      "body": "持卡人欠錢不還，損失由發卡銀行承擔。Visa 只收網路費，2026 財年營業利益率約 61%。",
+      "src": [
+        "ar26"
+      ]
+    },
+    {
+      "title": "防詐與顧問服務長得比刷卡快",
+      "body": "加值服務 2026 財年收入 142 億美元，增加 31%，約等於淨營收的三成，公司預期隔年仍成長兩成以上。",
+      "src": [
+        "ar26",
+        "q4tr"
+      ]
+    },
+    {
+      "title": "能持續調價，現金多半還給股東",
+      "body": "公司多次說調價是成長來源之一。2026 財年買回 205 億美元股票，再發 51 億美元股利。",
+      "src": [
+        "ar26",
+        "q4tr"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "美國司法部的反壟斷官司",
+      "body": "2024 年起訴，指它用合約逼商家不用其他簽帳網路。2025 年 6 月法官駁回 Visa 的撤案請求，仍在審理。",
+      "src": [
+        "ar26",
+        "npr"
+      ]
+    },
+    {
+      "title": "跟商家打了 21 年的手續費官司",
+      "body": "2026 年 6 月和解案獲初步核准：信用卡交換費平均調降 0.1 個百分點、為期五年，還要法院最後同意。2026 財年為此案再提列 16 億美元。",
+      "src": [
+        "mdl",
+        "ar26"
+      ]
+    },
+    {
+      "title": "各國自己做即時支付",
+      "body": "巴西央行的 Pix 在 2025 年下半年占全國交易筆數 54.7%，卡片合計 30.4%。Visa 說這類系統已在 100 多國上線。",
+      "src": [
+        "pix",
+        "ar26"
+      ]
+    },
+    {
+      "title": "大客戶續約要付出更多優惠",
+      "body": "2026 財年給客戶的優惠 183 億美元，增加 16%。公司說 2027 財年約有四分之一的刷卡額要重新簽約，優惠會漲得更快。",
+      "src": [
+        "ar26",
+        "q4tr"
+      ]
+    },
+    {
+      "title": "美國國會想讓信用卡也有第二條網路",
+      "body": "2026 年 1 月重新提出的《信用卡競爭法案》要大銀行的信用卡至少支援兩家網路，且不能只有最大的兩家，川普公開支持。",
+      "src": [
+        "ccca"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-22",
+      "title": "Visa 估美國年底假期零售增加 5%",
+      "body": "線上成長 9.8%，實體店 3.2%，實體店仍占七成。數字含現金等所有付款方式，沒有扣除通膨。",
+      "src": [
+        "hol"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "選定法國蓋歐盟境內資料中心",
+      "body": "設在大巴黎地區的既有機房內，預計 2028 年夏天啟用，讓歐洲交易留在歐盟處理。9 月它被列為歐元區重要支付系統，受歐洲央行監管。",
+      "src": [
+        "fr"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "完成收購防詐公司 BioCatch",
+      "body": "以 24 億美元現金買下，8 月才宣布。它分析打字、滑動與拿手機的方式，客戶有 350 多家銀行。",
+      "src": [
+        "bio",
+        "ar26",
+        "vib"
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "title": "AI 購物測驗：22 個模型平均只過一半多",
+      "body": "Visa 公布自己設計的測驗，要 AI 問清楚需求再決定買不買。整體通過率 57.2%，失敗的案例有 54% 仍然下了單。",
+      "src": [
+        "bench"
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "title": "2026 財年營收 459 億美元，創新高",
+      "body": "增加 15%，淨利 235 億美元。季股利調高 16% 到每股 0.78 美元，預期 2027 財年營收再成長一成出頭。",
+      "src": [
+        "q4er",
+        "q4tr"
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "title": "中國准許 Visa 籌備境內清算業務",
+      "body": "人民銀行核准籌備申請。Visa 在中國經營 40 多年，拿到正式許可並開業後，才能處理境內刷卡。",
+      "src": [
+        "cn",
+        "ar26"
+      ]
+    },
+    {
+      "date": "2026-07-28",
+      "title": "宣布裁員約 2,600 人",
+      "body": "約占員工 7%，以技術與產品職位為主。同一天公布的上一季加值服務收入，以固定匯率算增加 34%。",
+      "src": [
+        "lay",
+        "q3tr"
+      ]
+    },
+    {
+      "date": "2026-07-16",
+      "title": "推出穩定幣平台",
+      "body": "銀行與新創可以在上面鑄造、保管與兌回穩定幣，先支援新發行的 Open USD，並能接上 Visa 原有的結算流程。",
+      "src": [
+        "vsp"
+      ]
+    }
+  ],
+  "sources": {
+    "ar26": {
+      "title": "Visa Annual Report 2026 (Form 10-K)",
+      "publisher": "Visa",
+      "url": "https://s29.q4cdn.com/385744025/files/doc_downloads/2026/AR/V_AR_2027_WO84_WR-85.pdf",
+      "date": "2026-11-05"
+    },
+    "q4er": {
+      "title": "Visa Reports Fiscal Fourth Quarter and Full-Year 2026 Results",
+      "publisher": "Visa",
+      "url": "https://s1.q4cdn.com/050606653/files/content_files/4Q26-Earnings-Release_vFINAL.pdf",
+      "date": "2026-10-27"
+    },
+    "q4op": {
+      "title": "Visa Inc. Q4 2026 Operational Performance Data",
+      "publisher": "Visa",
+      "url": "https://s1.q4cdn.com/050606653/files/content_files/4Q26-Visa-Operational-Performance-Data_vFINAL.pdf",
+      "date": "2026-10-27"
+    },
+    "q4tr": {
+      "title": "Visa Q4 2026 Earnings Call (Corrected Transcript)",
+      "publisher": "Visa／FactSet",
+      "url": "https://s1.q4cdn.com/050606653/files/doc_financials/2026/q4/V-US-CORRECTED-TRANSCRIPT-Visa-Inc-V-US-Q4-2026-Earnings-Call-27-October-2026-500-ET-PM.pdf",
+      "date": "2026-10-27"
+    },
+    "q3tr": {
+      "title": "Visa Q3 2026 Earnings Call (Corrected Transcript)",
+      "publisher": "Visa／FactSet",
+      "url": "https://s1.q4cdn.com/050606653/files/doc_financials/2026/q3/Visa-Inc-V-US-Q3-2026-Earnings-Call-28-July-2026-5_00-PM-ET.pdf",
+      "date": "2026-07-28"
+    },
+    "q2tr": {
+      "title": "Visa Q2 2026 Earnings Call (Corrected Transcript)",
+      "publisher": "Visa／FactSet",
+      "url": "https://s1.q4cdn.com/050606653/files/doc_financials/2026/q2/CORRECTED-TRANSCRIPT_-Visa-Inc-V-US-Q2-2026-Earnings-Call-28-April-2026-5_00-PM-ET-4.pdf",
+      "date": "2026-04-28"
+    },
+    "q1tr": {
+      "title": "Visa Q1 2026 Earnings Call (Corrected Transcript)",
+      "publisher": "Visa／FactSet",
+      "url": "https://s1.q4cdn.com/050606653/files/doc_financials/2026/q1/CORRECTED-TRANSCRIPT_-Visa-Inc-V-US-Q1-2026-Earnings-Call-29-January-2026-5_00-PM-ET.pdf",
+      "date": "2026-01-29"
+    },
+    "px27": {
+      "title": "Visa 2027 Proxy Statement",
+      "publisher": "Visa",
+      "url": "https://s1.q4cdn.com/050606653/files/doc_financials/2026/ar/V_PXY_2027_WKV_WO82_WR.pdf",
+      "date": "2026-12-09"
+    },
+    "crs": {
+      "title": "2025 Corporate Responsibility & Sustainability Report",
+      "publisher": "Visa",
+      "url": "https://corporate.visa.com/content/dam/VCOM/corporate/about-visa/documents/2025-visa-corporate-responsibility-and-sustainability-report.pdf",
+      "date": null
+    },
+    "sec": {
+      "title": "Company Facts: Visa Inc. (XBRL)",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
+      "date": "2026-11-05"
+    },
+    "emp": {
+      "title": "Visa Inc. (V) Number of Employees 2007-2026",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/stocks/v/employees/",
+      "date": "2026-12-27"
+    },
+    "cmc": {
+      "title": "Visa (V) - Market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/visa/marketcap/",
+      "date": "2026-12-29"
+    },
+    "split": {
+      "title": "Stock split history for Visa (V)",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/visa/stock-splits/",
+      "date": null
+    },
+    "vh": {
+      "title": "History of Visa",
+      "publisher": "Visa",
+      "url": "https://africa.visa.com/about-visa/our_business/history-of-visa.html",
+      "date": null
+    },
+    "a16z": {
+      "title": "The Fresno Free-for-All Behind the Original Credit Card",
+      "publisher": "Andreessen Horowitz",
+      "url": "https://a16z.com/the-fresno-free-for-all-behind-the-original-credit-card/",
+      "date": "2019-09-18"
+    },
+    "pi99": {
+      "title": "The Fresno Drop",
+      "publisher": "99% Invisible",
+      "url": "https://99percentinvisible.org/episode/the-fresno-drop/transcript",
+      "date": null
+    },
+    "wiki": {
+      "title": "Visa Inc.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
+      "date": null
+    },
+    "cywk": {
+      "title": "Cybersource",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CyberSource",
+      "date": null
+    },
+    "enc": {
+      "title": "Visa International",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/visa-international",
+      "date": null
+    },
+    "dee": {
+      "title": "Dee Hock: In memoriam",
+      "publisher": "Visa",
+      "url": "https://corporate.visa.com/en/sites/visa-perspectives/company-news/dee-hock-in-memoriam.html",
+      "date": null
+    },
+    "aba": {
+      "title": "Nine Young Bankers Who Changed America: Dee Hock",
+      "publisher": "ABA Banking Journal",
+      "url": "https://bankingjournal.aba.com/2017/06/nine-young-bankers-who-changed-america-dee-hock",
+      "date": "2017-06"
+    },
+    "cry": {
+      "title": "Pragmatic Security: the history of the Visa card",
+      "publisher": "Cryptosmith",
+      "url": "https://cryptosmith.com/?p=318",
+      "date": "2009-11-10"
+    },
+    "oly": {
+      "title": "Worldwide Partner of the Olympic and Paralympic Games through to 2032",
+      "publisher": "Visa",
+      "url": "https://www.visa.com/en-gb/partnerships/olympic-and-paralympic-partnership",
+      "date": null
+    },
+    "tok": {
+      "title": "Visa Issues 10 Billionth Token, Generating $40 Billion in Incremental E-commerce Globally",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2024/Visa-Issues-10-Billionth-Token-Generating-40-Billion-in-Incremental-E-commerce-Globally/default.aspx",
+      "date": "2024-06-04"
+    },
+    "reg": {
+      "title": "Visa fingers 'very rare' data centre switch glitch for payment meltdown",
+      "publisher": "The Register",
+      "url": "https://www.theregister.com/2018/06/19/visa_pins_payment_problems_on_very_rare_fault_in_data_centre_switch/",
+      "date": "2018-06-19"
+    },
+    "rus": {
+      "title": "Visa Suspends All Russia Operations",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2022/Visa-Suspends-All-Russia-Operations/default.aspx",
+      "date": "2022-03-05"
+    },
+    "cbs": {
+      "title": "Visa, Mastercard and American Express suspend operations in Russia over Ukraine invasion",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/visa-mastercard-russia-ukraine-invasion/",
+      "date": "2022-03"
+    },
+    "ceo": {
+      "title": "Visa Announces Leadership Transition",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2022/Visa-Announces-Leadership-Transition/default.aspx",
+      "date": "2022-11-17"
+    },
+    "npr": {
+      "title": "Justice Department accuses Visa of stifling competition in the debit card business",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2024/09/24/nx-s1-5124657/justice-department-doj-visa-debit-card-antitrust-lawsuit",
+      "date": "2024-09-24"
+    },
+    "mdl": {
+      "title": "Visa Statement on U.S. District Court Granting Preliminary Approval of MDL Settlement",
+      "publisher": "Visa",
+      "url": "https://corporate.visa.com/en/sites/visa-perspectives/company-news/visa-statement-mdl-settlement.html",
+      "date": "2026-06-09"
+    },
+    "ccca": {
+      "title": "Credit Card Competition Act of 2026: Implications for Card Issuers, Payment Networks, and Consumers",
+      "publisher": "Kilpatrick Townsend",
+      "url": "https://ktslaw.com/blog/consumer-financial-services/2026/1/credit-card-competition-act-of-2026",
+      "date": "2026-01"
+    },
+    "lay": {
+      "title": "Visa to cut 2,600 jobs as payments giant pushes for efficiency",
+      "publisher": "Human Resources Director",
+      "url": "https://www.hcamag.com/us/specialization/corporate-wellness/visa-to-cut-2600-jobs-as-payments-giant-pushes-for-efficiency/584000",
+      "date": "2026-07-28"
+    },
+    "loc": {
+      "title": "Key Corporate Visa Locations",
+      "publisher": "Visa Careers",
+      "url": "https://corporate.visa.com/en/careers/locations.html",
+      "date": null
+    },
+    "dxb": {
+      "title": "Visa sets up regional headquarters in Dubai",
+      "publisher": "The National",
+      "url": "https://www.thenationalnews.com/business/money/2021/11/08/visa-sets-up-regional-headquarters-in-dubai/",
+      "date": "2021-11-08"
+    },
+    "eu": {
+      "title": "Visa Strengthens Long-Term Commitment to Europe with New €500m Investment in Regional Infrastructure, Growth and Innovation",
+      "publisher": "Visa",
+      "url": "https://www.visa.co.uk/about-visa/newsroom/press-releases.3450557.html",
+      "date": "2026-05-27"
+    },
+    "jpm": {
+      "title": "Visa Inc. and JPMorgan Chase Sign Letter of Intent for New and Expanded Partnership Agreement",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2013/Visa-Inc-and-JPMorgan-Chase-Sign-Letter-of-Intent-for-New-and-Expanded-Partnership-Agreement/default.aspx",
+      "date": "2013-02"
+    },
+    "sam": {
+      "title": "Introducing Samsung Galaxy Card",
+      "publisher": "Samsung",
+      "url": "https://news.samsung.com/us/introducing-samsung-galaxy-card",
+      "date": "2026-07-20"
+    },
+    "ide": {
+      "title": "IDEMIA Secure Transactions Turns One: Shaping the Future of Payments and Connectivity",
+      "publisher": "IDEMIA",
+      "url": "https://www.idemia.com/press-release/idemia-secure-transactions-turns-one-shaping-future-payments-and-connectivity-2025-02-04",
+      "date": "2025-02-04"
+    },
+    "cas": {
+      "title": "Castles POS Terminals in North America",
+      "publisher": "Nilson Report",
+      "url": "https://nilsonreport.com/articles/castles-pos-terminals-in-north-america/",
+      "date": null
+    },
+    "cas2": {
+      "title": "虹堡前3季EPS升至1.86元 明年營運向上",
+      "publisher": "時報資訊",
+      "url": "https://wantrich.chinatimes.com/news/20261113900312-420101",
+      "date": "2026-11-13"
+    },
+    "aws": {
+      "title": "Visa and AWS Enable Next-Generation Agentic Commerce Capabilities",
+      "publisher": "Amazon",
+      "url": "https://press.aboutamazon.com/aws/2025/12/visa-and-aws-enable-next-generation-agentic-commerce-capabilities",
+      "date": "2025-12-01"
+    },
+    "oai": {
+      "title": "Visa Partners with OpenAI to Power the Next Generation of AI Commerce",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-Partners-with-OpenAI-to-Power-the-Next-Generation-of-AI-Commerce/default.aspx",
+      "date": "2026-06-10"
+    },
+    "fis": {
+      "title": "What Scale Really Means in Merchant Acquiring",
+      "publisher": "Fiserv",
+      "url": "https://www.fiserv.com/en/insights/articles-and-blogs/what-scale-really-means-in-merchant-acquiring.html",
+      "date": null
+    },
+    "mrt": {
+      "title": "台北捷運多元支付 7/1 正式開通！台新獨家收單",
+      "publisher": "TechNews 科技新報",
+      "url": "https://technews.tw/2026/06/30/every-pay/",
+      "date": "2026-06-30"
+    },
+    "amz": {
+      "title": "Amazon Strikes Agreement With Visa on Payment Fees",
+      "publisher": "Bloomberg／Yahoo Finance",
+      "url": "https://ca.finance.yahoo.com/news/amazon-says-reached-agreement-visa-035935034.html",
+      "date": "2022-02"
+    },
+    "cos": {
+      "title": "Costco Enters Into a Long Term Co-Brand Credit Card Agreement With Citi and an Acceptance and Co-Brand Agreement With Visa",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2015/Costco-Enters-Into-a-Long-Term-Co-Brand-Credit-Card-Agreement-With-Citi-and-an-Acceptance-and-Co-Brand-Agreement-With-Visa/default.aspx",
+      "date": "2015-03"
+    },
+    "fsc": {
+      "title": "國人太會刷！10月刷卡4,959億元 創同期新高",
+      "publisher": "旺得富理財網",
+      "url": "https://wantrich.chinatimes.com/news/20261210900468-420501",
+      "date": "2026-12-10"
+    },
+    "mai": {
+      "title": "加速國際數位金融布局 MaiCoin 集團攜手 Visa 簽署合約啟動策略合作",
+      "publisher": "經濟日報",
+      "url": "https://udn.com/news/story/7239/9471685",
+      "date": "2026-04-29"
+    },
+    "pix": {
+      "title": "Pix lidera pagamentos no Brasil com 54,7% das transações, diz Banco Central",
+      "publisher": "Band",
+      "url": "https://www.band.com.br/economia/noticias/pix-lidera-pagamentos-no-brasil-com-547-das-transacoes-diz-banco-central-202604081055",
+      "date": "2026-04-08"
+    },
+    "tap": {
+      "title": "A Billion Reasons to Tap: Visa Tap to Phone Surpasses 1 Billion Transactions Globally",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/A-Billion-Reasons-to-Tap-Visa-Tap-to-Phone-Surpasses-1-Billion-Transactions-Globally-6ea2c26ed/default.aspx",
+      "date": "2026-12-16"
+    },
+    "hol": {
+      "title": "What's in the World's Shopping Cart? Visa Finds U.S. Holiday Spending Grew 5.0%",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/Whats-in-the-Worlds-Shopping-Cart-Visa-Finds-U-S--Holiday-Spending-Grew-5-0/default.aspx",
+      "date": "2026-12-22"
+    },
+    "fr": {
+      "title": "Visa chooses France for EU data centre",
+      "publisher": "Visa",
+      "url": "https://corporate.visa.com/en/sites/visa-perspectives/company-news/visa-chooses-france-for-eu-data-centre.html",
+      "date": "2026-12-10"
+    },
+    "bio": {
+      "title": "Visa Completes Acquisition of BioCatch",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-Completes-Acquisition-of-BioCatch/default.aspx",
+      "date": "2026-12-01"
+    },
+    "bench": {
+      "title": "Visa Releases First-of-Its-Kind Industry Benchmark for AI Shopping; Almost Half of Test Runs Fail",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-Releases-First-of-Its-Kind-Industry-Benchmark-for-AI-Shopping-Almost-Half-of-Test-Runs-Fail/default.aspx",
+      "date": "2026-11-05"
+    },
+    "cn": {
+      "title": "Visa Receives Approval to Begin Preparations for a Domestic Business in China",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-Receives-Approval-to-Begin-Preparations-for-a-Domestic-Business-in-China/default.aspx",
+      "date": "2026-10-13"
+    },
+    "vsp": {
+      "title": "Visa Introduces Platform for Stablecoin Minting, Movement and Management",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-Introduces-Platform-for-Stablecoin-Minting-Movement-and-Management/default.aspx",
+      "date": "2026-07-16"
+    },
+    "vd": {
+      "title": "Visa Direct Launches Stablecoin-Powered Money Movement as Pilots Move to Production",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-Direct-Launches-Stablecoin-Powered-Money-Movement-as-Pilots-Move-to-Production/default.aspx",
+      "date": "2026-10-15"
+    },
+    "k16": {
+      "title": "Visa Inc. Form 10-K FY2016",
+      "publisher": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001403161/000140316116000058/v093016.htm",
+      "date": "2016-11"
+    },
+    "vib": {
+      "title": "Visa to Acquire BioCatch",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-to-Acquire-BioCatch/default.aspx",
+      "date": "2026-08-03"
+    }
+  }
+}

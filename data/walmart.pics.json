@@ -1,0 +1,19 @@
+{
+  "eras": [["store", "oldpc", "person"], ["bell", "warehouse", "truck", "oldcar"], ["cart", "globe", "food", "satellite"], ["truck", "drop", "broken", "flag"], ["parcel", "drone", "phone", "crown"]],
+  "products": [["store"], ["card", "warehouse"], ["phone", "truck"], ["ticket"], ["tv", "megaphone"], ["can", "tag"], ["pill"], ["wallet"], ["chat", "brain"]],
+  "milestones": ["store", "cart", "bell", "chart", "warehouse", "satellite", "food", "palm", "newspaper", "flag", "truck", "broken", "laptop", "handshake", "ticket", "scissors", "tv", "signpost", "desk", "trophy"],
+  "strengths": ["pin", "scale", "handshake", "megaphone"],
+  "risks": ["chart", "pill", "parcel", "tag", "gavel"],
+  "recent": ["desk", "bell", "calendar", "drone", "robotarm", "card", "mail", "container"],
+  "points": ["coins", "restaurant", "gradcap", "lock", "desk", "scale"],
+  "upstream": ["washer", "bottle", "can", "cow", "ship", "containers", "tv", "robotarm", "tag", "cloud", "chat", "powerplant"],
+  "downstream": ["cart", "card", "store", "megaphone", "house"],
+  "steps": ["tree", "scissors", "ship", "fridge", "truck", "shelf"],
+  "competitors": ["parcel", "warehouse", "shelf", "store", "coins"],
+  "deals": ["phone", "flag", "laptop", "globe", "tv", "map", "film"],
+  "faq": ["tag", "checkout", "signpost", "scale"],
+  "trivia": ["food", "mic", "balloon", "garage", "book"],
+  "footprint": ["factory", "containership", "solar", "recycle", "charger"],
+  "benefits": ["hospital", "chat", "stroller", "heart", "gradcap", "safe", "coins", "cart", "calendar"],
+  "sites": ["campus", "book", "laptop", "robotarm", "crane", "conveyor", "bottle", "cow", "tower", "leaf", "restaurant", "code", "mountain", "flag", "coffee"]
+}

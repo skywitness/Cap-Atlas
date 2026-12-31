@@ -1,0 +1,1091 @@
+{
+ "slug": "nintendo",
+ "sites": {
+  "intro": "總部、開發中心與工廠都在京都一帶，日本以外最大的據點是美國華盛頓州的雷德蒙與德國法蘭克福。主機由外包廠組裝，自家只剩宇治一座工廠。遊戲工作室分散在美國、加拿大、法國與新加坡。",
+  "items": [
+   {
+    "name": "任天堂總部",
+    "city": "京都",
+    "country": "日本",
+    "lat": 34.97,
+    "lng": 135.756,
+    "kind": "總部",
+    "body": "2000 年搬到南區現址，總部共 2,743 人，管理、開發與銷售都在這裡。",
+    "src": [
+     "xar",
+     "xhist"
+    ]
+   },
+   {
+    "name": "技術開發中心",
+    "city": "京都",
+    "country": "日本",
+    "lat": 34.968,
+    "lng": 135.758,
+    "kind": "研發",
+    "body": "興建中，地上 9 層，預計 2029 年 3 月完工，造價估計 1,210 億日圓，供軟硬體研發用。",
+    "src": [
+     "xtdc"
+    ]
+   },
+   {
+    "name": "宇治工廠",
+    "city": "宇治",
+    "country": "日本",
+    "lat": 34.905,
+    "lng": 135.788,
+    "kind": "生產",
+    "body": "唯一的自家工廠，1983 年設立，145 人。舊紙牌廠的生產與維修業務 2016 年併到這裡。",
+    "src": [
+     "xar",
+     "xogu"
+    ]
+   },
+   {
+    "name": "任天堂博物館",
+    "city": "宇治",
+    "country": "日本",
+    "lat": 34.893,
+    "lng": 135.784,
+    "kind": "門市",
+    "body": "2024 年 10 月開幕，由 1969 年的紙牌工廠改建，可以自己動手做花札，附設商店。",
+    "src": [
+     "xmus",
+     "xogu"
+    ]
+   },
+   {
+    "name": "東京分公司",
+    "city": "東京",
+    "country": "日本",
+    "lat": 35.694,
+    "lng": 139.766,
+    "kind": "辦公室",
+    "body": "租用神田的辦公大樓，196 人，部分空間租給影像與遊戲開發子公司。",
+    "src": [
+     "xar",
+     "xoff"
+    ]
+   },
+   {
+    "name": "Nintendo TOKYO",
+    "city": "東京",
+    "country": "日本",
+    "lat": 35.662,
+    "lng": 139.699,
+    "kind": "門市",
+    "body": "2019 年開在澀谷，是日本第一家官方直營店，2025 年 11 月在福岡開到第四家。",
+    "src": [
+     "xhist",
+     "xfuk"
+    ]
+   },
+   {
+    "name": "超級任天堂世界",
+    "city": "大阪",
+    "country": "日本",
+    "lat": 34.666,
+    "lng": 135.433,
+    "kind": "樂園",
+    "body": "2021 年 3 月在日本環球影城開幕，是全球第一座，由環球影城經營。",
+    "src": [
+     "xsnw",
+     "xhist"
+    ]
+   },
+   {
+    "name": "美國任天堂",
+    "city": "雷德蒙",
+    "country": "美國",
+    "lat": 47.651,
+    "lng": -122.14,
+    "kind": "辦公室",
+    "body": "美洲總部，1,603 人，FY2026 營收 8,760 億日圓。辦公室與近郊物流中心用再生電力。",
+    "src": [
+     "xar",
+     "xenv"
+    ]
+   },
+   {
+    "name": "Retro Studios",
+    "city": "奧斯汀",
+    "country": "美國",
+    "lat": 30.267,
+    "lng": -97.743,
+    "kind": "研發",
+    "body": "1998 年成立的遊戲工作室，由任天堂全資持有，與日本總部合作開發主機遊戲。",
+    "src": [
+     "xret"
+    ]
+   },
+   {
+    "name": "Next Level Games",
+    "city": "溫哥華",
+    "country": "加拿大",
+    "lat": 49.283,
+    "lng": -123.121,
+    "kind": "研發",
+    "body": "2021 年買下，做過《路易吉洋樓》系列，先前已專門替任天堂開發多年。",
+    "src": [
+     "xnlg"
+    ]
+   },
+   {
+    "name": "Nintendo NEW YORK",
+    "city": "紐約",
+    "country": "美國",
+    "lat": 40.758,
+    "lng": -73.979,
+    "kind": "門市",
+    "body": "開在洛克斐勒中心的直營店。美國另一家在舊金山聯合廣場附近。",
+    "src": [
+     "xshop"
+    ]
+   },
+   {
+    "name": "歐洲任天堂",
+    "city": "法蘭克福",
+    "country": "德國",
+    "lat": 50.083,
+    "lng": 8.64,
+    "kind": "辦公室",
+    "body": "1,152 人，員工母語約 35 種。FY2026 營收 5,456 億日圓，總部用再生能源供電。",
+    "src": [
+     "xar",
+     "xemp",
+     "xenv"
+    ]
+   },
+   {
+    "name": "任天堂歐洲研究開發",
+    "city": "巴黎",
+    "country": "法國",
+    "lat": 48.87,
+    "lng": 2.33,
+    "kind": "研發",
+    "body": "前身是影像壓縮公司 Mobiclip，2011 年買下，會員玩經典舊作用的模擬軟體主要出自這裡。",
+    "src": [
+     "xnerd",
+     "xar"
+    ]
+   },
+   {
+    "name": "Nintendo Studios Singapore",
+    "city": "新加坡",
+    "country": "新加坡",
+    "lat": 1.299,
+    "lng": 103.79,
+    "kind": "研發",
+    "body": "原為萬代南夢宮旗下工作室，擅長美術素材，參與過《斯普拉遁》。2025 年 11 月宣布收購。",
+    "src": [
+     "xsg"
+    ]
+   },
+   {
+    "name": "台灣任天堂",
+    "city": "台北",
+    "country": "台灣",
+    "lat": 25.05,
+    "lng": 121.517,
+    "kind": "辦公室",
+    "body": "2025 年新設的子公司，同年 9 月開通台灣版 eShop 下載商店。",
+    "src": [
+     "xoff",
+     "xtw"
+    ]
+   },
+   {
+    "name": "澳洲任天堂",
+    "city": "墨爾本",
+    "country": "澳洲",
+    "lat": -37.905,
+    "lng": 145.23,
+    "kind": "辦公室",
+    "body": "約 100 名正職員工，負責澳洲市場。所有人都能選彈性工時或壓縮工作天數。",
+    "src": [
+     "xoff",
+     "xesg",
+     "xemp"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "可拆控制器與底座",
+   "tag": "主機設計",
+   "lead": "同一台機器，插進底座接電視，立在桌上，或拿在手上都能玩。",
+   "body": "家用主機離不開電視，掌機帶得走但螢幕小。Switch 2 把螢幕、晶片與電池放進約 401 公克的主機，兩支控制器用磁鐵吸在左右，按一下卸除鍵就能拿下來。插進底座時，畫面走 HDMI 送到電視，最高 4K、每秒 60 張，底座裡有風扇幫忙散熱。拿起來玩，畫面最高 1080p。拉開背後支架，兩人各拿一支控制器就能對戰。控制器側面有光學感測器，貼著桌面滑動就是滑鼠。限制在電池，手持約 2 到 6.5 小時就要充電。",
+   "why": "以前主機與掌機要分開開發遊戲，現在一套遊戲兩邊都能用，新作出得比較密。拆下來的控制器一人一支，也讓朋友當場就能加入。",
+   "diagram": null,
+   "src": [
+    "xspec",
+    "xusp",
+    "xfeat",
+    "xbrf",
+    "xiv2"
+   ]
+  },
+  {
+   "name": "舊遊戲即時轉換",
+   "tag": "相容技術",
+   "lead": "新主機裡沒有舊主機的零件，邊玩邊把舊遊戲翻譯成新機器聽得懂的話。",
+   "body": "3DS 能玩 DS 遊戲，是因為機器裡裝了 DS 的硬體。Switch 2 沒有裝 Switch 的硬體，純靠軟體模仿又太吃效能。任天堂採取中間做法：一邊讀取 Switch 遊戲的資料，一邊轉成 Switch 2 能執行的內容，開發者形容像同步口譯。新機器跑得快，有些遊戲的時間點對不上就會出錯，所以團隊把超過 1 萬款遊戲逐一測試。大部分都能玩，少數不行，例如靠紙板把主機裝進去的 Labo VR，因為新機尺寸不同。",
+   "why": "1 億多台 Switch 的玩家換機後，手上的遊戲還能用，也能搬移帳號。FY2026 舊平台遊戲仍賣出 1 億 3,691 萬套。",
+   "diagram": {
+    "type": "flow",
+    "title": "一款舊遊戲怎麼在新主機上跑",
+    "steps": [
+     {
+      "icon": "cartridge",
+      "label": "插入舊遊戲卡",
+      "note": "或下載已買過的版本"
+     },
+     {
+      "icon": "document",
+      "label": "讀取遊戲資料",
+      "note": "內容是寫給舊晶片看的"
+     },
+     {
+      "icon": "gear",
+      "label": "即時轉換",
+      "note": "邊讀邊翻成新格式"
+     },
+     {
+      "icon": "chip",
+      "label": "新晶片執行",
+      "note": "讀取更快，畫面更穩"
+     },
+     {
+      "icon": "handheld",
+      "label": "開始遊玩",
+      "note": "逾 1 萬款事先測過"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "xiv4",
+    "xm26"
+   ]
+  },
+  {
+   "name": "DLSS 畫面放大",
+   "tag": "圖形晶片",
+   "lead": "先畫一張比較小的圖，再讓 AI 補上細節，放大到電視的解析度。",
+   "body": "4K 畫面的點數是 1080p 的四倍，每一點都老實算，掌機晶片與電池撐不住。輝達替 Switch 2 客製的晶片裡有專門做 AI 運算的單元，先用較低解析度算出畫面，再由訓練過的模型推測並補上細節。科技媒體 Digital Foundry 分析，它有兩種版本：一種跟電腦版相近，畫面乾淨，但只放大到 1080p；另一種較輕量，省一半運算時間，能放到 1080p 以上，代價是鏡頭一動就會變糊。要不要用、用哪一種，由各遊戲決定。",
+   "why": "小晶片也能接大電視，主機不必做得又大又貴又耗電。其他公司也比較容易把大型遊戲移植過來，平台上的選擇變多。",
+   "diagram": {
+    "type": "compare",
+    "title": "畫一張 4K 畫面的兩種做法",
+    "left": {
+     "title": "每一點都算",
+     "icon": "gpu",
+     "points": [
+      "點數是 1080p 的四倍",
+      "晶片忙，耗電又發熱",
+      "適合插電的大主機"
+     ]
+    },
+    "right": {
+     "title": "先畫小再放大",
+     "icon": "monitor",
+     "points": [
+      "先算較低解析度的畫面",
+      "AI 補上缺少的細節",
+      "晶片小，電池撐得久",
+      "動得快時可能變糊"
+     ]
+    }
+   },
+   "src": [
+    "xnv",
+    "xdl",
+    "xbrf"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以下以京都母公司的正職員工為主，另外列出美國與澳洲的做法。金額是日圓，1 萬日圓約合 63 美元（以 1 美元兌 159.29 日圓換算）。",
+  "items": [
+   {
+    "cat": "其他",
+    "title": "京都租屋補助",
+    "value": "每月 4.75 萬日圓",
+    "body": "新人前三年自己租屋，京都每月補 47,500 日圓，東京 72,500 日圓，入職搬家另補最多 25 萬日圓。",
+    "src": [
+     "xrec"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "自選福利點數",
+    "value": "1,200 點",
+    "body": "每年發 1,200 點，1 點折抵 100 日圓，可用在醫療、教育、旅行，連買遊戲和電腦都能補助。",
+    "src": [
+     "xrec"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "育嬰假",
+    "value": "到孩子 2 歲",
+    "body": "孩子滿 2 歲前都可以請。母公司男性育嬰假使用率 82.6%，請完假的人全數復職。",
+    "src": [
+     "xchi",
+     "xesg"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "縮短工時帶小孩",
+    "value": "每天少 2 小時",
+    "body": "孩子念完小學三年級前，每天最多少上 2 小時班，另外每年有 5 天育兒假。",
+    "src": [
+     "xchi"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "一年休假 125 天",
+    "value": "125 天",
+    "body": "週休二日加國定假日與夏季、年底假期。另有特休，第一年 15 天，最多 20 天，沒用完可以存起來。",
+    "src": [
+     "xrec"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "上班時間有彈性",
+    "value": "10 至 15 點",
+    "body": "核心時間之外可以自己決定幾點上下班，一天標準工時 7 小時 45 分，原則上要進辦公室。",
+    "src": [
+     "xrec"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "50 歲起可週休三日",
+    "value": "週休 3 日",
+    "body": "50 歲以上的正職幾乎都能申請週休三日或縮短每日工時，也放寬兼職限制，方便規劃退休生活。",
+    "src": [
+     "xemp"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "美國：臨時托育補助",
+    "value": "每年 15 天",
+    "body": "美國員工遇到學校停課或孩子生病，公司補助臨時照顧費用，並代付找保母與家教的平台會費。",
+    "src": [
+     "xemp"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "澳洲：生日放假",
+    "value": "1 天",
+    "body": "澳洲正職員工每年有一天生日假。也可以把工時集中在較少天數，換取多一天休假。",
+    "src": [
+     "xemp"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "索尼",
+   "country": "日本",
+   "field": "家用主機",
+   "body": "PS5 是接電視玩的主機，不能帶出門。2026 年 7 到 9 月出貨 260 萬台，Switch 2 是 267 萬台。",
+   "metric": {
+    "label": "PS5 累計出貨，2026-09-30",
+    "value": "9,790 萬台"
+   },
+   "src": [
+    "xps",
+    "xq2"
+   ]
+  },
+  {
+   "name": "微軟",
+   "country": "美國",
+   "field": "主機與訂閱服務",
+   "body": "Xbox 主機越賣越少，2026 財年最後一季硬體營收又減 13%。微軟主業是軟體與雲端，遊戲只占一塊。",
+   "metric": {
+    "label": "Xbox 硬體營收，2026 財年",
+    "value": "年減 29%"
+   },
+   "src": [
+    "xxb"
+   ]
+  },
+  {
+   "name": "Valve",
+   "country": "美國",
+   "field": "掌機與電腦遊戲",
+   "body": "賣掌機 Steam Deck 與電腦遊戲。2026 年 6 月推出客廳主機，因記憶體短缺，11 月停收候補訂單。",
+   "metric": {
+    "label": "Steam Machine 起始售價",
+    "value": "1,049 美元"
+   },
+   "src": [
+    "xsm"
+   ]
+  },
+  {
+   "name": "騰訊",
+   "country": "中國",
+   "field": "手機遊戲",
+   "body": "旗下有《王者榮耀》與多家海外工作室，靠免費下載、付費道具賺錢，搶的是同一批人的休閒時間。",
+   "metric": {
+    "label": "2025 年海外遊戲營收",
+    "value": "逾 100 億美元"
+   },
+   "src": [
+    "xtc"
+   ]
+  },
+  {
+   "name": "Roblox",
+   "country": "美國",
+   "field": "兒童與青少年",
+   "body": "讓玩家自己做遊戲給別人玩，手機、電腦都能用。2026 年第三季每日用戶比前一年少 9%，規模仍然很大。",
+   "metric": {
+    "label": "每日活躍用戶，2026 Q3",
+    "value": "1.38 億"
+   },
+   "src": [
+    "xrb"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "沒有單一股東說了算，也沒有特別投票權。名冊前幾名多是替投資人保管股票的信託與外國銀行，不等於真正的持有人；2026 年 3 月底外資合計約占 51%。另依大額持股申報，美國資本集團 8 月底持有 5.20%，三菱日聯集團 12 月持有 5.05%。",
+  "asOf": "2026-09-30",
+  "items": [
+   {
+    "name": "日本主信託銀行（信託帳戶）",
+    "type": "機構",
+    "pct": 16.52,
+    "note": "替基金與退休金保管"
+   },
+   {
+    "name": "日本託管銀行（信託帳戶）",
+    "type": "機構",
+    "pct": 5.26,
+    "note": "同樣是保管性質"
+   },
+   {
+    "name": "摩根大通銀行 380752 帳戶",
+    "type": "機構",
+    "pct": 3.75,
+    "note": "外國投資人的保管帳戶"
+   },
+   {
+    "name": "道富銀行 505001 帳戶",
+    "type": "機構",
+    "pct": 3.74,
+    "note": "外國投資人的保管帳戶"
+   },
+   {
+    "name": "大通銀行倫敦證券借貸帳戶",
+    "type": "機構",
+    "pct": 3.73,
+    "note": "借券用的綜合帳戶"
+   },
+   {
+    "name": "京都銀行",
+    "type": "機構",
+    "pct": 3.37,
+    "note": "往來銀行，2026 年 3 月賣出部分"
+   },
+   {
+    "name": "花旗銀行（美國存託憑證）",
+    "type": "機構",
+    "pct": 2.05,
+    "note": "替美國存託憑證持有人保管"
+   },
+   {
+    "name": "挪威政府",
+    "type": "政府",
+    "pct": 1.2,
+    "note": null
+   }
+  ],
+  "src": [
+   "xown",
+   "xar",
+   "xbig",
+   "xdsa"
+  ]
+ },
+ "capital": {
+  "intro": "錢多半花在研發，不在蓋廠。以日圓計，研發費四年增加 74%，FY2026 達到 1,779 億日圓。股利跟著獲利走，換代前的 FY2025 就變少；從 FY2026 期末起，全年股利提高到至少獲利的六成。FY2026 還買回並註銷約 999 億日圓自家股票。",
+  "rows": [
+   {
+    "fy": "FY2022",
+    "rnd": 9.1,
+    "capex": 1.5,
+    "buyback": 8.5,
+    "dividend": 21.4
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 8.1,
+    "capex": 2.5,
+    "buyback": 3.7,
+    "dividend": 17.6
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 9.5,
+    "capex": 2.3,
+    "buyback": 0,
+    "dividend": 16.3
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 9.4,
+    "capex": 2.6,
+    "buyback": 0,
+    "dividend": 12.7
+   },
+   {
+    "fy": "FY2026",
+    "rnd": 11.8,
+    "capex": 3.3,
+    "buyback": 6.6,
+    "dividend": 9.8
+   }
+  ],
+  "note": "財年結束於 3 月 31 日。用公司公布的各年平均匯率由日圓換算（112.34、135.38、144.52、152.48、150.72）。資本支出是公司公布的設備投資，含內部軟體；買回與股利是當年實際付現。",
+  "src": [
+   "xf22",
+   "xf23",
+   "xf24",
+   "xf26",
+   "xm26",
+   "xar"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2015",
+   "name": "DeNA 一成股權",
+   "value": 2.0,
+   "body": "花 220 億日圓互相持股，合作手機遊戲與會員系統。DeNA 2026 年 3 月賣掉部分任天堂股票。",
+   "src": [
+    "xden",
+    "xdsa"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "PUX",
+   "value": 0.01,
+   "body": "影像辨識軟體公司。以 2.1 億日圓加買 20.78%，持股將升到 70%，預定 2027 年 4 月完成。",
+   "src": [
+    "xpux"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "Nintendo Studios Singapore",
+   "value": null,
+   "body": "2025 年 11 月簽約，預定 2026 年 4 月向萬代南夢宮買下八成股權，其餘日後再買。",
+   "src": [
+    "xsg"
+   ]
+  },
+  {
+   "year": "2024",
+   "name": "Shiver Entertainment",
+   "value": null,
+   "body": "邁阿密工作室，專門把大型遊戲移植到 Switch，做過《霍格華茲的傳承》。買下全部股權。",
+   "src": [
+    "xshi"
+   ]
+  },
+  {
+   "year": "2022",
+   "name": "Dynamo Pictures",
+   "value": null,
+   "body": "東京的電腦動畫公司，買下後改名 Nintendo Pictures，負責企劃與製作影像內容。",
+   "src": [
+    "xdyn",
+    "xar"
+   ]
+  },
+  {
+   "year": "2022",
+   "name": "SRD",
+   "value": null,
+   "body": "合作近 40 年的程式開發公司，參與過許多任天堂遊戲，買下全部股權以確保開發人力。",
+   "src": [
+    "xsrd"
+   ]
+  },
+  {
+   "year": "2021",
+   "name": "Next Level Games",
+   "value": null,
+   "body": "加拿大溫哥華的工作室，《路易吉洋樓》系列開發者，買下時已多年只替任天堂做遊戲。",
+   "src": [
+    "xnlg"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "任天堂沒有自己的主機工廠，直接排放很少，九成九以上來自供應商製造與玩家用電。Switch 2 上市那一年，這部分排放變成前一年的 2.8 倍。",
+  "items": [
+   {
+    "label": "2025 財年供應鏈與使用排放（範疇三）",
+    "value": "683 萬公噸",
+    "note": "前一年 248 萬公噸，多來自採購的產品",
+    "src": [
+     "xesg"
+    ]
+   },
+   {
+    "label": "2025 財年自身排放（範疇一加二）",
+    "value": "1.5 萬公噸",
+    "note": "集團辦公室、工廠的燃料與外購電力",
+    "src": [
+     "xesg"
+    ]
+   },
+   {
+    "label": "2025 財年用電量",
+    "value": "約 4,700 萬度",
+    "note": "由 GJ 換算，約三成是再生能源",
+    "src": [
+     "xesg"
+    ]
+   },
+   {
+    "label": "Switch OLED 接電視遊玩耗電",
+    "value": "約 6 瓦",
+    "note": "2017 年首款約 12 瓦，晶片改良後減半",
+    "src": [
+     "xenv"
+    ]
+   },
+   {
+    "label": "通過或正在接受稽核的冶煉廠",
+    "value": "310 / 311 家",
+    "note": "金、鎢、錫、鉭、鈷，2025 財年調查",
+    "src": [
+     "xcsr"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "寶可夢是任天堂的嗎？",
+   "a": "一部分是。負責寶可夢商品與授權的寶可夢公司，任天堂持股 32%，按比例認列獲利。遊戲在日本由寶可夢公司發行部分作品，海外由任天堂發行。寶可夢公司到 2026 年 2 月的財年賺了 1,200.6 億日圓，比前一年多七成。",
+   "src": [
+    "xar",
+    "xq2",
+    "xpok"
+   ]
+  },
+  {
+   "q": "任天堂為什麼不做規格最強的主機？",
+   "a": "硬體主管鹽田興 2026 年 11 月說，重點是能帶來什麼玩法，該投資的地方投資，其他規格可以縮減。這個想法來自 Game Boy 設計者橫井軍平，他主張把成熟便宜的技術用在新地方。Joy-Con 2 的滑鼠功能就是例子，成本不高，卻多了新玩法。",
+   "src": [
+    "xqa",
+    "xiv2",
+    "xvic"
+   ]
+  },
+  {
+   "q": "手上現金那麼多，為什麼不花掉？",
+   "a": "公司的說法是，娛樂產品能不能賣很難預測，主機換代時業績也會掉。有錢墊著，就能慢慢把遊戲做好，失敗了也撐得住。2026 年 9 月底現金存款有 1 兆 5,539 億日圓。這些錢也會用在蓋開發中心、收購工作室與買庫存。",
+   "src": [
+    "xbrf",
+    "xq2r",
+    "xtdc"
+   ]
+  },
+  {
+   "q": "Switch 2 上市一年，為什麼反而漲價？",
+   "a": "公司說，零件漲得不多時會自己吸收，但這次記憶體等零件漲價預計會拖很久，靠提高生產效率補不回來，只好調價。日本漲 1 萬日圓，美國漲 50 美元。社長 2026 年 11 月表示目前沒打算再漲，但下一財年零件成本的衝擊會更大。",
+   "src": [
+    "xqa",
+    "xpri",
+    "xmdj"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "瑪利歐的名字來自房東",
+   "body": "1980 年代初，美國任天堂遲交倉庫房租，房東 Mario Segale 上門理論，主角後來就叫瑪利歐。宮本茂 2015 年證實有這回事。",
+   "src": [
+    "xseg"
+   ]
+  },
+  {
+   "title": "司機感冒，談出掌上遊戲機",
+   "body": "社長司機感冒，橫井軍平代班開車，順口提起計算機大小的遊戲機。社長當天剛好坐在夏普社長旁邊，一週後就找來夏普合作。",
+   "src": [
+    "xvic"
+   ]
+  },
+  {
+   "title": "磁鐵控制器被退件，十年後才實現",
+   "body": "初代 Switch 開發時就想用磁鐵吸住控制器，試作品拿給社長岩田聰看，裝上後一直晃，只好改成滑軌。團隊沒有放棄，到 Switch 2 才做成。",
+   "src": [
+    "xiv2"
+   ]
+  },
+  {
+   "title": "在公司裡找手最小的人",
+   "body": "Joy-Con 2 變大，怕小手握不住，團隊就在公司裡找手小的開發人員來試握，按鍵與搖桿位置用公釐為單位慢慢調。",
+   "src": [
+    "xiv2"
+   ]
+  },
+  {
+   "title": "創業的地方現在是飯店",
+   "body": "京都鍵屋町的舊總部 2022 年 4 月改成飯店丸福樓，共 18 間房，安藤忠雄監修設計，裡面有介紹任天堂歷史的圖書室。",
+   "src": [
+    "xhot"
+   ]
+  }
+ ],
+ "sources": {
+  "xar": {
+   "title": "Annual Report 2026（有價證券報告書英文版）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/annual2603e.pdf",
+   "date": "2026-06-25"
+  },
+  "xhist": {
+   "title": "Company History",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/en/history/index.html",
+   "date": null
+  },
+  "xoff": {
+   "title": "Principal Offices and Facilities",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/en/offices/index.html",
+   "date": null
+  },
+  "xtdc": {
+   "title": "Construction of the Technology Development Center",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/release/en/2026/260625.html",
+   "date": "2026-06-25"
+  },
+  "xogu": {
+   "title": "Utilization of the land of the Nintendo Uji Ogura Plant",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/release/en/2021/210602.html",
+   "date": "2021-06-02"
+  },
+  "xmus": {
+   "title": "Nintendo Museum",
+   "publisher": "GOOD LUCK TRIP",
+   "url": "https://www.gltjp.com/en/directory/item/14621/",
+   "date": null
+  },
+  "xemp": {
+   "title": "サステナビリティ：社員",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/sustainability/report/employees/topics/index.html",
+   "date": null
+  },
+  "xesg": {
+   "title": "データ集：環境、社員、治理",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/sustainability/esg_data/index.html",
+   "date": null
+  },
+  "xenv": {
+   "title": "サステナビリティ：環境",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/sustainability/report/environment/topics/index.html",
+   "date": null
+  },
+  "xcsr": {
+   "title": "サステナビリティ：供應鏈",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/sustainability/report/partners/topics/index.html",
+   "date": null
+  },
+  "xret": {
+   "title": "Retro Studios",
+   "publisher": "Nintendo Careers",
+   "url": "https://careers.nintendo.com/studios/retro-studios",
+   "date": null
+  },
+  "xnlg": {
+   "title": "Notification of the Acquisition of Next Level Games Inc.",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2021/210105e.pdf",
+   "date": "2021-01-05"
+  },
+  "xshop": {
+   "title": "Nintendo Retail Store Locations",
+   "publisher": "美國任天堂",
+   "url": "https://www.nintendo.com/us/retail-locations/",
+   "date": null
+  },
+  "xfuk": {
+   "title": "Nintendo Is Opening Its Fourth Store In Japan This Year",
+   "publisher": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2025/05/nintendo-is-opening-its-fourth-store-in-japan-this-year",
+   "date": "2025-05"
+  },
+  "xq2r": {
+   "title": "Consolidated Financial Highlights: Six Months Ended September 30, 2026",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105e.pdf",
+   "date": "2026-11-05"
+  },
+  "xnerd": {
+   "title": "Nintendo European Research & Development",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nintendo_European_Research_%26_Development",
+   "date": null
+  },
+  "xsg": {
+   "title": "Acquisition of Shares in a Singapore-Based Entity to Strengthen Development Structure",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/release/en/2025/251127.html",
+   "date": "2025-11-27"
+  },
+  "xtw": {
+   "title": "Nintendo To Officially Launch eShop In Taiwan",
+   "publisher": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2025/08/nintendo-to-officially-launch-eshop-in-taiwan",
+   "date": "2025-08-25"
+  },
+  "xsnw": {
+   "title": "Super Nintendo World",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Super_Nintendo_World",
+   "date": null
+  },
+  "xspec": {
+   "title": "Nintendo Switch 2 功能及規格",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.com/tw/hardware/switch2/specs/index.html",
+   "date": null
+  },
+  "xusp": {
+   "title": "Nintendo Switch 2 Tech Specs",
+   "publisher": "美國任天堂",
+   "url": "https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/",
+   "date": null
+  },
+  "xfeat": {
+   "title": "Nintendo Switch 2 Features",
+   "publisher": "美國任天堂",
+   "url": "https://www.nintendo.com/us/gaming-systems/switch-2/features/",
+   "date": null
+  },
+  "xiv2": {
+   "title": "開發人員訪談：Nintendo Switch 2「全部重新打造」",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.com/tw/interview/switch2/02.html",
+   "date": "2025-04-02"
+  },
+  "xiv4": {
+   "title": "開發人員訪談：Nintendo Switch 2「新標準」",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.com/tw/interview/switch2/04.html",
+   "date": "2025-04-02"
+  },
+  "xbrf": {
+   "title": "Corporate Management Policy Briefing（2026 年 11 月）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/261106e.pdf",
+   "date": "2026-11-06"
+  },
+  "xqa": {
+   "title": "Six Months Financial Results Briefing Q&A Summary",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/261106_2e.pdf",
+   "date": "2026-11-06"
+  },
+  "xq2": {
+   "title": "Financial Results Explanatory Material: 2nd Quarter of FY Ending March 2027",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf",
+   "date": "2026-11-05"
+  },
+  "xnv": {
+   "title": "Nintendo Switch 2 Leveled Up With NVIDIA AI-Powered DLSS and 4K Gaming",
+   "publisher": "輝達",
+   "url": "https://blogs.nvidia.com/blog/nintendo-switch-2-leveled-up-with-nvidia-ai-powered-dlss-and-4k-gaming/",
+   "date": "2025-04-03"
+  },
+  "xdl": {
+   "title": "Nintendo Switch 2 supports two different types of Nvidia DLSS",
+   "publisher": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-switch-2-supports-two-different-types-of-nvidia-dlss-a-second-light-version-for-upscaling-beyond-1080p-along-with-the-standard-pc-like-cnn-model",
+   "date": "2025-10"
+  },
+  "xrec": {
+   "title": "2028 年度新卒採用募集要項",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/jobs/recruit/requirements/index.html",
+   "date": null
+  },
+  "xchi": {
+   "title": "育児・介護関連制度の詳細",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/jobs/common/employee_benefits.html",
+   "date": null
+  },
+  "xps": {
+   "title": "PS5 Ships 97.9 Million Units as of September 2026",
+   "publisher": "VGChartz",
+   "url": "https://www.vgchartz.com/article/469577/ps5-ships-979-million-units-as-of-september-2026/",
+   "date": "2026-11"
+  },
+  "xxb": {
+   "title": "Xbox Hardware Revenue Falls By 29% In Latest Fiscal Year After Price Hikes",
+   "publisher": "Tech4Gamers",
+   "url": "https://tech4gamers.com/xbox-hardware-revenue-fell/",
+   "date": "2026-07-30"
+  },
+  "xsm": {
+   "title": "Steam Machine",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Steam_Machine",
+   "date": null
+  },
+  "xtc": {
+   "title": "Tencent Announces 2025 Annual and Fourth Quarter Results",
+   "publisher": "騰訊",
+   "url": "https://static.www.tencent.com/uploads/2026/03/18/c5a080d9b669f63b4e55182acee96bc2.pdf",
+   "date": "2026-03-18"
+  },
+  "xrb": {
+   "title": "Roblox grows revenues in Q3 by 16% but stock falls in after-hours trading",
+   "publisher": "GamesBeat",
+   "url": "https://gamesbeat.com/roblox-grows-revenues-in-q3-by-16-but-stock-falls-in-after-hours-trading/",
+   "date": "2026-10-29"
+  },
+  "xown": {
+   "title": "Status of Shares（截至 2026-09-30）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/en/stock/information/index.html",
+   "date": "2026-09-30"
+  },
+  "xbig": {
+   "title": "任天堂(7974)の大量保有報告書 一覧",
+   "publisher": "株探本舗 Kabutore",
+   "url": "https://www.kabutore.biz/genzaikabuka/tairyohoyu.html?code=7974",
+   "date": "2026-12-21"
+  },
+  "xf22": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2022",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2022/220510e.pdf",
+   "date": "2022-05-10"
+  },
+  "xf23": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2023",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2023/230509e.pdf",
+   "date": "2023-05-09"
+  },
+  "xf24": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2024",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2024/240507e.pdf",
+   "date": "2024-05-07"
+  },
+  "xf26": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2026",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/260508e.pdf",
+   "date": "2026-05-08"
+  },
+  "xm26": {
+   "title": "Financial Results Explanatory Material: Fiscal Year Ended March 2026",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/260508_4e.pdf",
+   "date": "2026-05-08"
+  },
+  "xden": {
+   "title": "Disposition of Treasury Shares by Third-Party Allotment（與 DeNA 業務資本合作）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2015/150317_2e.pdf",
+   "date": "2015-03-17"
+  },
+  "xdsa": {
+   "title": "任天堂、株主の売却意向受け保有株約3,270万株を売出しへ",
+   "publisher": "GameBusiness.jp",
+   "url": "https://www.gamebusiness.jp/article/2026/02/28/26296.html",
+   "date": "2026-02-28"
+  },
+  "xpux": {
+   "title": "当社持分法適用関連会社PUX株式会社の連結子会社化について",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/release/2026/261224.html",
+   "date": "2026-12-24"
+  },
+  "xshi": {
+   "title": "Notice of the Acquisition of Shiver Entertainment, Inc.",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2024/240521e.pdf",
+   "date": "2024-05-21"
+  },
+  "xdyn": {
+   "title": "Notification of the Acquisition of Dynamo Pictures, Inc.",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2022/220714e.pdf",
+   "date": "2022-07-14"
+  },
+  "xsrd": {
+   "title": "Notification of the Acquisition of SRD Co., Ltd.",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2022/220224e.pdf",
+   "date": "2022-02-24"
+  },
+  "xpok": {
+   "title": "株式会社ポケモン、純利益71%増の1200億円──第28期決算公告",
+   "publisher": "GameBusiness.jp",
+   "url": "https://gamebusiness.jp/article/2026/06/01/27087.html",
+   "date": "2026-06-01"
+  },
+  "xpri": {
+   "title": "Notice Regarding Price Revisions for Nintendo Products and Services",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/release/en/2026/260508.html",
+   "date": "2026-05-08"
+  },
+  "xmdj": {
+   "title": "Switch 2銷量暴減4成 任天堂：目前沒考慮追加漲價",
+   "publisher": "MoneyDJ",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e0c1df84-083f-433e-8c4a-cedc8c55e21a",
+   "date": "2026-11-06"
+  },
+  "xseg": {
+   "title": "Mario Segale, namesake of Nintendo's popular mascot, dies at 84",
+   "publisher": "TechSpot",
+   "url": "https://www.techspot.com/news/77235-mario-segale-namesake-nintendo-popular-mascot-dies-84.html",
+   "date": "2018-11"
+  },
+  "xvic": {
+   "title": "How Gunpei Yokoi Reinvented Nintendo",
+   "publisher": "Vice",
+   "url": "https://www.vice.com/en/article/how-gunpei-yokoi-reinvented-nintendo",
+   "date": null
+  },
+  "xhot": {
+   "title": "任天堂旧本社の社屋を利用したホテル“丸福樓”内に特別ライブラリー“dNa”が創設",
+   "publisher": "ファミ通.com",
+   "url": "https://www.famitsu.com/news/202203/29256359.html",
+   "date": "2022-03-29"
+  }
+ }
+}

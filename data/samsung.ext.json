@@ -1,0 +1,1203 @@
+{
+ "slug": "samsung",
+ "sites": {
+  "intro": "總部在首爾南邊的水原，晶片廠沿著京畿道往南排開；記憶體以南韓為主，另有中國西安廠。手機則主要在越南、印度等地組裝。公司在 76 國有 221 個據點，近年的大投資集中在平澤與美國德州。",
+  "items": [
+   {
+    "name": "三星數位城",
+    "city": "水原",
+    "country": "南韓",
+    "lat": 37.259,
+    "lng": 127.054,
+    "kind": "總部",
+    "body": "390 英畝，有四棟高樓和 131 棟建物。公司早年介紹約 3.5 萬人在此上班，還有直升機場。",
+    "src": [
+     "xcity",
+     "xbr25"
+    ]
+   },
+   {
+    "name": "器興園區",
+    "city": "龍仁",
+    "country": "南韓",
+    "lat": 37.222,
+    "lng": 127.097,
+    "kind": "研發",
+    "body": "1983 年設立，三星晶片的起點。新研發中心 NRD-K 在 2030 年前要投入約 20 兆韓元。",
+    "src": [
+     "xssn",
+     "xnrd"
+    ]
+   },
+   {
+    "name": "華城園區",
+    "city": "華城",
+    "country": "南韓",
+    "lat": 37.226,
+    "lng": 127.066,
+    "kind": "生產",
+    "body": "生產 DRAM 與先進邏輯晶片，2022 年 3 奈米 GAA 晶片就在這裡首次量產。",
+    "src": [
+     "xgaa",
+     "xony"
+    ]
+   },
+   {
+    "name": "平澤園區",
+    "city": "平澤",
+    "country": "南韓",
+    "lat": 37.028,
+    "lng": 127.063,
+    "kind": "生產",
+    "body": "已有四座廠，P5 興建中，業界估計耗資逾 60 兆韓元。2028 年完工後，常駐人數預估超過 10 萬。",
+    "src": [
+     "xp5"
+    ]
+   },
+   {
+    "name": "溫陽園區",
+    "city": "牙山",
+    "country": "南韓",
+    "lat": 36.776,
+    "lng": 127.054,
+    "kind": "生產",
+    "body": "晶片封裝基地。ZDNet 報導，新的 HBM 廠投資 6 兆韓元，計畫 2026 年 9 月動工。",
+    "src": [
+     "xony",
+     "xgumi"
+    ]
+   },
+   {
+    "name": "三星顯示器牙山園區",
+    "city": "牙山",
+    "country": "南韓",
+    "lat": 36.813,
+    "lng": 127.071,
+    "kind": "生產",
+    "body": "OLED 面板基地。新的 8.6 代產線計畫投資 4.1 兆韓元，2026 年起供應筆電面板。",
+    "src": [
+     "xa6",
+     "xbr25"
+    ]
+   },
+   {
+    "name": "龜尾智慧城",
+    "city": "龜尾",
+    "country": "南韓",
+    "lat": 36.108,
+    "lng": 128.388,
+    "kind": "生產",
+    "body": "南韓唯一的手機廠區，2023 年報導年產 1,600 萬支旗艦與摺疊機。1995 年燒瑕疵手機也在這裡。",
+    "src": [
+     "xgumi",
+     "xbr25",
+     "xtc"
+    ]
+   },
+   {
+    "name": "光州綠色城",
+    "city": "光州",
+    "country": "南韓",
+    "lat": 35.203,
+    "lng": 126.849,
+    "kind": "生產",
+    "body": "1989 年設立的家電廠。投資 2,400 億韓元增設資料中心冷卻設備產線，2028 年初投產。",
+    "src": [
+     "xgj"
+    ]
+   },
+   {
+    "name": "奧斯汀廠",
+    "city": "奧斯汀",
+    "country": "美國",
+    "lat": 30.376,
+    "lng": -97.637,
+    "kind": "生產",
+    "body": "三星在美國的第一座晶片廠，1996 年選定，2026 年滿 30 年，以成熟製程代工。",
+    "src": [
+     "xaus",
+     "xtx"
+    ]
+   },
+   {
+    "name": "泰勒廠",
+    "city": "泰勒",
+    "country": "美國",
+    "lat": 30.537,
+    "lng": -97.445,
+    "kind": "生產",
+    "body": "2 奈米代工廠，2027 年量產。計畫一路蓋到五座，與奧斯汀合計雇用超過 4,500 人。",
+    "src": [
+     "xtx",
+     "xaus2"
+    ]
+   },
+   {
+    "name": "越南太原手機廠",
+    "city": "太原省",
+    "country": "越南",
+    "lat": 21.43,
+    "lng": 105.88,
+    "kind": "生產",
+    "body": "三星在越南最大的廠，2026 年上半年營收約 162 億美元，比前一年多 22%。",
+    "src": [
+     "xvn"
+    ]
+   },
+   {
+    "name": "越南北寧手機廠",
+    "city": "北寧省",
+    "country": "越南",
+    "lat": 21.2,
+    "lng": 106.0,
+    "kind": "生產",
+    "body": "2009 年起生產手機。北寧與太原兩廠累計出口在 2026 年 6 月底達到 5,000 億美元。",
+    "src": [
+     "xvn2"
+    ]
+   },
+   {
+    "name": "諾伊達手機廠",
+    "city": "諾伊達",
+    "country": "印度",
+    "lat": 28.536,
+    "lng": 77.408,
+    "kind": "生產",
+    "body": "2018 年擴建時，三星稱它是全球最大手機廠，目標年產能從 6,800 萬支加到 1.2 億支。",
+    "src": [
+     "xnoi"
+    ]
+   },
+   {
+    "name": "印度班加羅爾研究院",
+    "city": "班加羅爾",
+    "country": "印度",
+    "lat": 12.972,
+    "lng": 77.7,
+    "kind": "研發",
+    "body": "三星在南韓以外最大的研發中心，做數據機、影音、AI 與物聯網，供全球機種使用。",
+    "src": [
+     "xsri"
+    ]
+   },
+   {
+    "name": "西安記憶體廠",
+    "city": "西安",
+    "country": "中國",
+    "lat": 34.16,
+    "lng": 108.85,
+    "kind": "生產",
+    "body": "生產 NAND 快閃記憶體，兩座廠每月共投片 10 萬片，正改做第九代產品，供 AI 伺服器硬碟用。",
+    "src": [
+     "xxa"
+    ]
+   },
+   {
+    "name": "FläktGroup 總部",
+    "city": "赫爾訥",
+    "country": "德國",
+    "lat": 51.538,
+    "lng": 7.225,
+    "kind": "辦公室",
+    "body": "歐洲最大的空調設備商，2025 年 11 月併入三星，負責歐洲的資料中心冷卻生意。",
+    "src": [
+     "xfkh",
+     "xfk",
+     "xmod"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "摺疊手機螢幕",
+   "tag": "超薄玻璃與鉸鏈",
+   "lead": "把玻璃磨到只有幾十微米厚，再用鉸鏈托住，螢幕就能對折，打開又攤平。",
+   "body": "一般玻璃一折就碎，早期摺疊機只能用塑膠當螢幕表面。三星 2020 年改用超薄玻璃，厚度 30 微米，注入特殊材料強化，通過 20 萬次彎折測試。玻璃底下是可彎的 OLED 面板、緩衝層與支撐板。2026 年的 Z Fold8 把支撐改成鈦合金薄膜加上打孔的鈦板，螢幕攤得更平，摺痕變淺。最底下的鉸鏈由許多零件連動，負責讓兩半同時轉開。弱點是怕灰塵：iFixit 測試時，細粉跑進鉸鏈後發出摩擦聲，手機就打不順了。",
+   "why": "摺疊機單價高，三星 2026 年第三季拿下 69% 出貨。面板還能賣給對手，據韓媒報導，蘋果第一支摺疊手機也由它供應。",
+   "diagram": null,
+   "src": [
+    "xutg",
+    "xutgt",
+    "xf8",
+    "xfix",
+    "xsag"
+   ]
+  },
+  {
+   "name": "環繞式閘極電晶體",
+   "tag": "晶片製程",
+   "lead": "把電流的通道四面包起來，開關關得更緊，晶片就更省電。",
+   "body": "電晶體是晶片裡的開關，由「閘極」控制電流能不能通過。用了十多年的 FinFET 結構，通道像一片立起的鰭，閘極只包住三面，愈做愈小就愈容易漏電。環繞式閘極（GAA）把通道改成幾片疊起來的水平薄片，每片都被閘極完全包住。薄片寬度可以調，要速度就做寬，要省電就做窄。三星 2022 年率先用在 3 奈米，公司稱比 5 奈米省電 45%。難處在良率，Electrek 報導，特斯拉 AI6 晶片就因此延後約半年。",
+   "why": "有了先進製程，才能接特斯拉、博通的 AI 晶片訂單，也能自己做 HBM 的底層晶片，把記憶體和代工一起賣。",
+   "diagram": {
+    "type": "compare",
+    "title": "閘極包住通道的方式",
+    "left": {
+     "title": "FinFET",
+     "icon": "transistor",
+     "points": [
+      "通道是立起來的鰭",
+      "閘極包住三面",
+      "要加寬只能多加一片鰭"
+     ]
+    },
+    "right": {
+     "title": "GAA",
+     "icon": "chip",
+     "points": [
+      "通道是疊起來的薄片",
+      "閘極四面都包住，漏電少",
+      "薄片寬度可以自由調整"
+     ]
+    }
+   },
+   "src": [
+    "xieee",
+    "xgaa",
+    "xel",
+    "xavgo",
+    "xhbm4"
+   ]
+  },
+  {
+   "name": "V-NAND 立體堆疊",
+   "tag": "儲存晶片",
+   "lead": "平房不夠住就蓋高樓：把記憶格一層層往上疊，同樣面積存更多資料。",
+   "body": "手機和硬碟靠 NAND 快閃記憶體存資料。以前記憶格平鋪在晶片表面，能放的數量有限。2013 年三星率先改成往上疊，第一代 24 層。做法是把兩種薄膜交替鋪上很多層，再從最上面往下鑽出細孔，貫穿整棟，把各層的記憶格串起來。2015 年的 48 層產品，一顆比指尖還小的晶片就有 18 億個孔。現在的第九代有 286 層，分兩段蓋再接起來。層數愈多，孔愈難鑽得又深又直，每層也得更薄，還要防止上下層互相干擾。",
+   "why": "AI 服務要暫存大量對話與資料，帶動伺服器硬碟需求。三星 2026 年第三季 NAND 營收 280 億美元，全球第一。",
+   "diagram": {
+    "type": "bars",
+    "title": "三星 V-NAND 的堆疊層數",
+    "unit": "層",
+    "items": [
+     {
+      "label": "2013 第 1 代",
+      "value": 24
+     },
+     {
+      "label": "2015 第 3 代",
+      "value": 48
+     },
+     {
+      "label": "2022 第 8 代",
+      "value": 236
+     },
+     {
+      "label": "2024 第 9 代",
+      "value": 286
+     }
+    ],
+    "note": "年份為量產年；第 8、9 代層數為《首爾經濟日報》報導"
+   },
+   "src": [
+    "xvs",
+    "xvt",
+    "xv48",
+    "xxa",
+    "xbr25",
+    "xtfn"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以下以南韓員工為主，海外各國另有規定。公司 2025 年在全球花了 7.4 兆韓元（約 52 億美元）在員工福利上。",
+  "items": [
+   {
+    "cat": "育兒與家庭",
+    "title": "陪產假",
+    "value": "20 天",
+    "body": "配偶生產可請 20 天有薪假；懷孕員工整個孕期都能申請縮短工時，高風險孕婦照領全薪。",
+    "src": [
+     "xsr26",
+     "xwlb"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "生育禮金",
+    "value": "最高 500 萬韓元",
+    "body": "2026 年勞資協議調高：第一胎 100 萬、第二胎 200 萬、第三胎起 500 萬韓元（約 3,500 美元）。",
+    "src": [
+     "xdeal26",
+     "xfxd"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "公司附設托育",
+    "value": "3,157 個名額",
+    "body": "南韓共 13 處，名額比 2023 年多了 515 個。2025 年有 5,435 人請育嬰假，男性占 37%。",
+    "src": [
+     "xsr26"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "不孕治療假",
+    "value": "5 天",
+    "body": "接受不孕治療可請 5 天有薪假；配偶流產或死產，另有 3 天有薪假。",
+    "src": [
+     "xsr26",
+     "xwlb"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "每月放一個星期五",
+    "value": "1 天",
+    "body": "當月工時做滿，就能在發薪週的星期五休假。2023 年 6 月上路，工廠輪班人員不適用。",
+    "src": [
+     "xwlb",
+     "xfri"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "獎金換股有加碼",
+    "value": "15%",
+    "body": "年度獎金最多可選一半領股票，公司加送 15%，但要抱滿一年才能賣。2026 年有 5.2 萬人選擇。",
+    "src": [
+     "xbr25"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "個人年金補助",
+    "value": null,
+    "body": "員工替自己存個人年金，公司相對提撥，並補助家人的教育費與醫療費。",
+    "src": [
+     "xsr26"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "心理諮商",
+    "value": "65 處",
+    "body": "南韓有 34 處諮商中心與心理診所，海外 31 處。另外提供健康檢查與團體保險。",
+    "src": [
+     "xsr26"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "內部購屋貸款",
+    "value": null,
+    "body": "2026 年勞資協議新增，給名下沒有房子的工會成員申請。",
+    "src": [
+     "xdeal26"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "SK 海力士",
+   "country": "南韓",
+   "field": "HBM 與 DRAM",
+   "body": "HBM 的領先者，長期供應輝達。第三季 DRAM 市占升到 28.7%，與三星的差距縮小。",
+   "metric": {
+    "label": "2026 年 HBM 營收市占（TrendForce）",
+    "value": "45%"
+   },
+   "src": [
+    "xtfh",
+    "xtfd"
+   ]
+  },
+  {
+   "name": "蘋果",
+   "country": "美國",
+   "field": "智慧型手機",
+   "body": "第三季出貨只比三星少 130 萬支。2026 年推出第一支摺疊手機 iPhone Duo，搶攻三星主場。",
+   "metric": {
+    "label": "2026 Q3 出貨量",
+    "value": "5,650 萬支"
+   },
+   "src": [
+    "xom",
+    "xutgt"
+   ]
+  },
+  {
+   "name": "台積電",
+   "country": "台灣",
+   "field": "晶圓代工",
+   "body": "先進製程的龍頭，第三季營收是三星代工的 13 倍多，連特斯拉的 AI5 晶片也同時找兩家做。",
+   "metric": {
+    "label": "2026 Q3 代工市占",
+    "value": "74%"
+   },
+   "src": [
+    "xtff",
+    "xa5"
+   ]
+  },
+  {
+   "name": "美光",
+   "country": "美國",
+   "field": "DRAM 與 NAND",
+   "body": "記憶體第三大廠，也賣記憶體給三星的手機部門，是對手兼供應商。",
+   "metric": {
+    "label": "2026 Q3 DRAM 市占",
+    "value": "20.6%"
+   },
+   "src": [
+    "xtfd",
+    "xq3r"
+   ]
+  },
+  {
+   "name": "LG 電子",
+   "country": "南韓",
+   "field": "電視與家電",
+   "body": "在 OLED 電視上領先，專攻 3,000 美元以上的高價機種；三星靠入門 Mini LED 衝出貨。",
+   "metric": {
+    "label": "2026 Q3 OLED 電視市占",
+    "value": "53%"
+   },
+   "src": [
+    "xatv"
+   ]
+  },
+  {
+   "name": "小米",
+   "country": "中國",
+   "field": "智慧型手機",
+   "body": "全球第三大手機廠，靠低價機打開新興市場。記憶體漲價後銷量大減，與三星的差距拉開。",
+   "metric": {
+    "label": "2026 Q3 出貨量",
+    "value": "3,070 萬支"
+   },
+   "src": [
+    "xom"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "李在鎔個人只有 1.67% 普通股，靠層層持股掌管公司：他有三星物產約 22%，三星物產再握有三星生命 19% 與三星電子 5%。集團與家族合計約 19.7%。外資比例 2026 年 12 月降到 45.6%，是 17 年來最低。",
+  "asOf": "2026-06-30",
+  "items": [
+   {
+    "name": "三星生命",
+    "type": "公司",
+    "pct": 8.57,
+    "note": "含替保戶操作的特別帳戶"
+   },
+   {
+    "name": "國民年金公團",
+    "type": "機構",
+    "pct": 7.89,
+    "note": "南韓的公共退休基金"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 5.14,
+    "note": "股數依 2019 年 1 月申報"
+   },
+   {
+    "name": "三星物產",
+    "type": "公司",
+    "pct": 5.11,
+    "note": "前身就是三星商會"
+   },
+   {
+    "name": "李在鎔",
+    "type": "內部人",
+    "pct": 1.67,
+    "note": "9 月宣布向母親買 719 萬股"
+   },
+   {
+    "name": "三星火災海上保險",
+    "type": "公司",
+    "pct": 1.49,
+    "note": null
+   },
+   {
+    "name": "洪羅喜",
+    "type": "內部人",
+    "pct": 1.25,
+    "note": "李在鎔的母親"
+   },
+   {
+    "name": "李敘顯",
+    "type": "內部人",
+    "pct": 0.78,
+    "note": "李在鎔的妹妹"
+   }
+  ],
+  "src": [
+   "xh26",
+   "xlee",
+   "xfo",
+   "xbr25"
+  ]
+ },
+ "capital": {
+  "intro": "蓋廠是最大開銷，2021 到 2025 年每年花 330 億到 440 億美元。研發費用以韓元計連年創新高，2025 年已接近資本支出的八成。股票買回 2024 年底才重啟。2026 年資本支出預估跳到 84.4 兆韓元（約 630 億美元）。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": 197.4,
+    "capex": 411.6,
+    "buyback": 0,
+    "dividend": 179.1
+   },
+   {
+    "fy": "FY2022",
+    "rnd": 193.0,
+    "capex": 382.7,
+    "buyback": 0,
+    "dividend": 76.0
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 217.0,
+    "capex": 440.9,
+    "buyback": 0,
+    "dividend": 75.5
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 256.9,
+    "capex": 377.0,
+    "buyback": 13.3,
+    "dividend": 79.9
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 265.6,
+    "capex": 334.3,
+    "buyback": 57.6,
+    "dividend": 69.6
+   }
+  ],
+  "note": "本站以美國聯準會 G.5A 各年平均匯率換算。研發含政府補助；資本支出是現金流量表的購置不動產、廠房及設備，與公司宣布的投資額（2025 年 52.7 兆韓元）口徑不同；股利是當年實付。630 億美元依 2026-10-29 匯率換算。",
+  "src": [
+   "xbr25",
+   "xbr24",
+   "xbr23",
+   "xpl22",
+   "xfx",
+   "xfxd",
+   "xkhq3"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2026",
+   "name": "Modexus Solutions",
+   "value": 145,
+   "body": "美國資料中心冷卻設備廠，在 10 國有 29 座工廠。12 月簽約，預計 2027 年年中完成。",
+   "src": [
+    "xmod"
+   ]
+  },
+  {
+   "year": "2016",
+   "name": "Harman",
+   "value": 80,
+   "body": "車用電子與音響廠，2017 年成為全資子公司。八年後營收翻倍。",
+   "src": [
+    "xhm16",
+    "xzf"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "ZF 輔助駕駛事業",
+   "value": 17.7,
+   "body": "由 Harman 出面收購，15 億歐元，取得車前鏡頭與控制器技術，12 月簽約。",
+   "src": [
+    "xzf"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "FläktGroup",
+   "value": 16.8,
+   "body": "德國空調設備商，15 億歐元，用來切入資料中心冷卻，11 月完成。",
+   "src": [
+    "xfkp",
+    "xfk"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "Helix（投資）",
+   "value": 5,
+   "body": "KKR 成立的 AI 資料中心公司。三星電子出 5 億美元，另五家關係企業合出 5 億。",
+   "src": [
+    "xhx"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "Sound United",
+   "value": 3.5,
+   "body": "由 Harman 收購，帶來 B&W、Denon、Marantz 等音響品牌。",
+   "src": [
+    "xsu"
+   ]
+  },
+  {
+   "year": "2024",
+   "name": "Rainbow Robotics",
+   "value": 1.8,
+   "body": "南韓機器人公司，持股從 14.7% 提高到 35%，成為最大股東，合作開發人形機器人。",
+   "src": [
+    "xrb"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "Element Biosciences",
+   "value": 1.75,
+   "body": "美國基因定序儀器廠，6 月增資後成為最大股東，用來發展精準醫療。",
+   "src": [
+    "xeb"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "晶圓廠是用電大戶。海外據點幾乎都換成再生能源，南韓本土的晶圓廠轉換較慢，拖低了整體比例。手機與家電部門的目標是 2030 年淨零，半導體部門是 2050 年。",
+  "items": [
+   {
+    "label": "2025 年用電量",
+    "value": "335 億度",
+    "note": "近八成用在南韓，比前一年多 4%",
+    "src": [
+     "xsr26"
+    ]
+   },
+   {
+    "label": "再生能源占用電比例",
+    "value": "32.5%",
+    "note": "手機家電 94.8%，半導體 26.2%",
+    "src": [
+     "xsr26"
+    ]
+   },
+   {
+    "label": "2025 年自身排放（範疇一加二）",
+    "value": "1,416 萬公噸",
+    "note": "以市場基準計，年減 5%",
+    "src": [
+     "xsr26"
+    ]
+   },
+   {
+    "label": "產品使用階段的排放",
+    "value": "7,958 萬公噸",
+    "note": "顧客用電造成，占範疇三 77%",
+    "src": [
+     "xsr26"
+    ]
+   },
+   {
+    "label": "2025 年回收的廢家電",
+    "value": "63.6 萬公噸",
+    "note": "2009 年起累計超過 750 萬公噸",
+    "src": [
+     "xsr26"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "三星電子和三星集團是同一回事嗎？",
+   "a": "不是。三星集團在南韓有 67 家公司，做保險、造船、營建、飯店、樂園與生技，其中 18 家上市，三星電子是最有名的一家。它們靠互相持股連在一起：三星生命與三星物產合計持有三星電子約 14%，背後的最大個人股東是李在鎔。",
+   "src": [
+    "xbr25",
+    "xh26",
+    "xaj20"
+   ]
+  },
+  {
+   "q": "三星和蘋果是對手，為什麼還互相做生意？",
+   "a": "手機上它們是頭號對手，零件上卻互相買賣。蘋果是三星前五大客戶之一，媒體報導，第一支摺疊 iPhone 的螢幕由三星顯示器獨家供應。反過來，三星的季報也把蘋果列為面板蓋板玻璃的供應商之一。",
+   "src": [
+    "xq3r",
+    "xutgt"
+   ]
+  },
+  {
+   "q": "晶片大賺，為什麼手機反而虧錢？",
+   "a": "記憶體漲價對晶片部門是收入，對手機部門是成本。三星手機也用美光、鎧俠的記憶體，2026 年前三季平均價格比前一年高 263%，手機平均售價只高 13%，補不回來。行動與網路部門第三季因此虧了 0.6 兆韓元。",
+   "src": [
+    "xq3r",
+    "xq3c"
+   ]
+  },
+  {
+   "q": "獲利創新高，股價為什麼還跌？",
+   "a": "股價看的是未來幾年。投資人擔心 AI 支出放緩，各家擴產後記憶體會跌價，彭博報導分析師已下修 2027、2028 年獲利預測。第四季股價跌了 34%，只剩預估獲利的不到 3 倍。三星則說供給吃緊會持續到 2028 年。",
+   "src": [
+    "xqz"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "公司名字是投票選的",
+   "body": "1968 年底開會時，候選名有第一電子、三星電子和三星電氣。七名發起人投票，「三星」和「電子」票數最高。",
+   "src": [
+    "xh1"
+   ]
+  },
+  {
+   "title": "麵條品牌也叫星星",
+   "body": "三星商會的麵條叫「別標」，韓文的「별」就是星星。公司解釋，「三」代表大、多、強，「星」代表永遠發亮。",
+   "src": [
+    "xkhan",
+    "xher"
+   ]
+  },
+  {
+   "title": "送人的新手機打不通",
+   "body": "1995 年李健熙把新款手機當新年禮物送出，卻聽說不能用，覺得很丟臉。不久後，龜尾廠燒掉了 15 萬支手機。",
+   "src": [
+    "xtc",
+    "xelec"
+   ]
+  },
+  {
+   "title": "美國專利連四年最多",
+   "body": "IFI CLAIMS 統計，三星 2025 年在美國拿到 7,054 件專利，比第二名台積電的 4,194 件多了近七成。",
+   "src": [
+    "xifi"
+   ]
+  },
+  {
+   "title": "總部有 9,000 把傘",
+   "body": "公司介紹，下雨天水原園區備有 9,000 把共用雨傘。園區每天供應 7.2 萬份免費餐點，有 500 輛接駁車。",
+   "src": [
+    "xcity"
+   ]
+  }
+ ],
+ "sources": {
+  "xbr25": {
+   "title": "2025 Business Report (for the year ended December 31, 2025)",
+   "publisher": "三星電子投資人關係",
+   "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_Interim_Report.pdf",
+   "date": null
+  },
+  "xbr24": {
+   "title": "2024 Business Report (for the year ended December 31, 2024)",
+   "publisher": "三星電子投資人關係",
+   "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2024_4Q_Interim_Report.pdf",
+   "date": null
+  },
+  "xq3r": {
+   "title": "2026 Interim Business Report (for the quarter ended September 30, 2026)",
+   "publisher": "三星電子投資人關係",
+   "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_3Q_Interim_Report.pdf",
+   "date": null
+  },
+  "xh26": {
+   "title": "2026 Half-year Business Report (for the period ended June 30, 2026)",
+   "publisher": "三星電子投資人關係",
+   "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf",
+   "date": null
+  },
+  "xq3c": {
+   "title": "3Q 2026 Earnings Call (presentation)",
+   "publisher": "三星電子投資人關係",
+   "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_3Q_conference_eng.pdf",
+   "date": "2026-10-29"
+  },
+  "xfx": {
+   "title": "Foreign Exchange Rates, G.5A Annual（South Korean Won，AEXKOUS）",
+   "publisher": "美國聯準會／FRED",
+   "url": "https://fred.stlouisfed.org/series/AEXKOUS",
+   "date": null
+  },
+  "xfxd": {
+   "title": "South Korean Won to U.S. Dollar Spot Exchange Rate（H.10，DEXKOUS）",
+   "publisher": "美國聯準會／FRED",
+   "url": "https://fred.stlouisfed.org/series/DEXKOUS",
+   "date": null
+  },
+  "xqz": {
+   "title": "Samsung stock falls 34% in worst quarter since 2000 on AI doubts",
+   "publisher": "Quartz",
+   "url": "https://qz.com/samsung-stock-worst-quarter-2000-ai-doubts-123026",
+   "date": "2026-12-30"
+  },
+  "xkhan": {
+   "title": "(7) 대구 삼성상회 터-한국재벌의 탄생…정치권력을 넘어선 경제권력의 발원지",
+   "publisher": "週刊京鄉",
+   "url": "https://weekly.khan.co.kr/article/201504071750431",
+   "date": "2015-04-07"
+  },
+  "xh1": {
+   "title": "The History of Samsung Electronics (1): Paving a New Path (1968~1970)",
+   "publisher": "三星電子新聞室",
+   "url": "https://news.samsung.com/global/the-history-of-samsung-electronics",
+   "date": null
+  },
+  "xssn": {
+   "title": "About Us（Samsung Semiconductor timeline）",
+   "publisher": "三星半導體新聞室",
+   "url": "https://news.samsungsemiconductor.com/global/about-us/",
+   "date": null
+  },
+  "xtx": {
+   "title": "Samsung to add 3 more fabs in Texas, investment increases to $133 bil.",
+   "publisher": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil",
+   "date": "2026-12-17"
+  },
+  "xa5": {
+   "title": "Samsung Taylor fab enters production phase for Tesla’s AI5 chip",
+   "publisher": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20260713/samsung-taylor-fab-enters-production-phase-for-teslas-ai5-chip",
+   "date": "2026-07-13"
+  },
+  "xa6": {
+   "title": "World’s First Gen-8.6 OLED Production Line Enters Mass Production and Begins Shipments",
+   "publisher": "TrendForce News",
+   "url": "https://www.trendforce.com/news/2026/01/22/news-worlds-first-gen-8-6-oled-production-line-enters-mass-production-and-begins-shipments/",
+   "date": "2026-01-22"
+  },
+  "xgaa": {
+   "title": "Samsung Begins Chip Production Using 3nm Process Technology With GAA Architecture",
+   "publisher": "三星電子新聞室",
+   "url": "https://news.samsung.com/global/samsung-begins-chip-production-using-3nm-process-technology-with-gaa-architecture",
+   "date": "2022-06-30"
+  },
+  "xutg": {
+   "title": "Samsung Display Introduces Foldable Display with Easily Bendable, Ultra-thin Glass",
+   "publisher": "三星電子美國新聞室",
+   "url": "https://news.samsung.com/us/samsung-utg-glass-foldable-display-easily-bendable-ultra-thin-glass",
+   "date": "2020-02-18"
+  },
+  "xf8": {
+   "title": "Samsung Galaxy Z Fold8 Ultra, Fold8 and Flip8: Foldables, Perfected for Every Way of Living",
+   "publisher": "三星電子新聞室",
+   "url": "https://news.samsung.com/global/samsung-galaxy-z-fold8-ultra-fold8-and-flip8foldables-perfected",
+   "date": "2026-07-22"
+  },
+  "xsr26": {
+   "title": "Samsung Electronics Sustainability Report 2026",
+   "publisher": "三星電子",
+   "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/Samsung_Electronics_Sustainability_Report_2026_ENG.pdf",
+   "date": "2026-06"
+  },
+  "xdeal26": {
+   "title": "Samsung Electronics Labor and Management Reach Dramatic Agreement on Eve of Strike After 6 Months",
+   "publisher": "The Asia Business Daily",
+   "url": "https://www.asiae.co.kr/en/article/2026052109075720401",
+   "date": "2026-05-21"
+  },
+  "xxa": {
+   "title": "Samsung Reportedly to Complete Xi’an Fab Upgrade for V9 NAND by Late 2027",
+   "publisher": "TrendForce News",
+   "url": "https://www.trendforce.com/news/2026-11-24/news-samsung-reportedly-to-complete-xian-fab-upgrade-for-v9-nand-by-late-2027-amid-rising-ai-ssd-demand/",
+   "date": "2026-11-24"
+  },
+  "xtfd": {
+   "title": "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+   "date": "2026-12-01"
+  },
+  "xtfn": {
+   "title": "Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/presscenter/news/20261202-13336.html",
+   "date": "2026-12-02"
+  },
+  "xtff": {
+   "title": "Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+   "date": "2026-12-10"
+  },
+  "xtfh": {
+   "title": "Samsung Poised to Reclaim HBM Revenue Leadership in 2027",
+   "publisher": "TrendForce",
+   "url": "https://trendforce.com/presscenter/news/20261224-13372.html",
+   "date": "2026-12-24"
+  },
+  "xom": {
+   "title": "Global smartphone shipments fell 20% in 3Q26, the lowest third-quarter total since 2013",
+   "publisher": "Omdia",
+   "url": "https://omdia.tech.informa.com/pr/2026/oct/global-smartphone-shipments-fell-20percent-in-3q26-the-lowest-third-quarter-total-since-2013",
+   "date": "2026-10-29"
+  },
+  "xsag": {
+   "title": "Wide foldable craze is just getting started: Galaxy Z Fold 8 supercharges Q3 2026 performance",
+   "publisher": "Android Central",
+   "url": "https://www.androidcentral.com/phones/samsung-galaxy/wide-foldable-craze-galaxy-z-fold-8-supercharges-q3-2026-performance",
+   "date": "2026-11-13"
+  },
+  "xmod": {
+   "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
+   "publisher": "三星電子新聞室",
+   "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+   "date": "2026-12-09"
+  },
+  "xhm16": {
+   "title": "Samsung Electronics to Acquire HARMAN",
+   "publisher": "三星電子新聞室",
+   "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-harman-accelerating-growth-in-automotive-and-connected-technologies",
+   "date": "2016-11-14"
+  },
+  "xzf": {
+   "title": "Samsung acquires ZF’s driver-assistance business for $1.77 bil.",
+   "publisher": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/business/tech-science/20251223/samsung-acquires-zfs-driver-assistance-business-for-177-bil",
+   "date": "2025-12-23"
+  },
+  "xelec": {
+   "title": "Samsung chairman famously burned 150,000 units of phones",
+   "publisher": "The Elec",
+   "url": "https://thelec.net/news/articleView.html?idxno=1771",
+   "date": "2020-10-26"
+  },
+  "xpl22": {
+   "title": "Consolidated Financial Statements 2022 and 2021",
+   "publisher": "三星電子投資人關係",
+   "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2022_con_quarter04_all.pdf",
+   "date": null
+  },
+  "xkhq3": {
+   "title": "Samsung roars back in AI chip race with record W107tr profit",
+   "publisher": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10919169",
+   "date": "2026-10-29"
+  },
+  "xcity": {
+   "title": "20 Things You Didn’t Know about Samsung’s Headquarters in Suwon",
+   "publisher": "三星電子新聞室",
+   "url": "https://news.samsung.com/global/purposely-leaked-20-things-about-samsungs-digital-city",
+   "date": null
+  },
+  "xnrd": {
+   "title": "Samsung Reaches Key Milestone at New Semiconductor R&D Complex",
+   "publisher": "三星電子新聞室",
+   "url": "https://news.samsung.com/global/samsung-reaches-key-milestone-at-new-semiconductor-rd-complex",
+   "date": "2024-11-18"
+  },
+  "xp5": {
+   "title": "On the Front Lines of the AI Chip War... Samsung P5, an \"HBM Arsenal\"",
+   "publisher": "The Asia Business Daily",
+   "url": "https://www.asiae.co.kr/en/article/2026020509440178925",
+   "date": "2026-02-05"
+  },
+  "xony": {
+   "title": "Samsung to Break Ground on KRW 6T Onyang HBM Fab in Sept., P5 Eyes Triple-Fab Shift",
+   "publisher": "TrendForce News",
+   "url": "https://trendforce.com/news/2026/08/20/news-samsung-to-break-ground-on-krw-6t-onyang-hbm-fab-in-sept-p5-eyes-triple-fab-shift-as-expansion-accelerates",
+   "date": "2026-08-20"
+  },
+  "xgumi": {
+   "title": "Samsung to Invest 60.1 Trillion KRW Over 10 Years in Chungcheong, Gyeongsang, and Honam Regions",
+   "publisher": "The Asia Business Daily",
+   "url": "https://www.asiae.co.kr/en/article/2023031509492483970",
+   "date": "2023-03-15"
+  },
+  "xgj": {
+   "title": "Samsung bets W240b on AI data center cooling",
+   "publisher": "The Korea Herald",
+   "url": "https://www.koreaherald.com/article/10845436",
+   "date": "2026-08-19"
+  },
+  "xaus": {
+   "title": "Samsung Austin Semiconductor Celebrates 30 Years",
+   "publisher": "三星電子美國新聞室",
+   "url": "https://news.samsung.com/us/samsung-austin-semiconductor-celebrates-30-years/",
+   "date": "2026-03"
+  },
+  "xaus2": {
+   "title": "Samsung Austin Semiconductor Announces More Than $22.8M in Investments",
+   "publisher": "三星半導體新聞室",
+   "url": "https://news.samsungsemiconductor.com/global/samsung-austin-semiconductor-announces-more-than-22-8m-in-investments-to-support-communities-and-careers-in-central-texas/",
+   "date": "2026-10-15"
+  },
+  "xvn": {
+   "title": "Samsung’s Vietnam operations contribute 17.1% of group revenue",
+   "publisher": "VnEconomy",
+   "url": "https://en.vneconomy.vn/samsung-vietnam-contributes-171-of-group-revenue.htm",
+   "date": "2026-08-26"
+  },
+  "xvn2": {
+   "title": "Samsung Viet Nam reaches US$500 billion export milestone: CEO Roh Tae-moon",
+   "publisher": "越南政府新聞網",
+   "url": "https://en.baochinhphu.vn/samsung-reaches-us500-billion-export-milestone-from-viet-nam-ceo-roh-tae-moon-111260828091808933.htm",
+   "date": "2026-08-28"
+  },
+  "xnoi": {
+   "title": "Samsung Inaugurates World’s Largest Mobile Factory in India",
+   "publisher": "三星電子印度新聞室",
+   "url": "https://news.samsung.com/in/samsung-inaugurates-worlds-largest-mobile-factory-in-india",
+   "date": "2018-07-09"
+  },
+  "xsri": {
+   "title": "SRI Bangalore",
+   "publisher": "Samsung Research",
+   "url": "https://research.samsung.com/sri-b",
+   "date": null
+  },
+  "xfk": {
+   "title": "Samsung Electronics Completes Acquisition of HVAC Company FläktGroup",
+   "publisher": "三星電子新聞室",
+   "url": "https://news.samsung.com/global/samsung-electronics-completes-acquisition-of-hvac-company-flaktgroup",
+   "date": "2025-11-06"
+  },
+  "xfkh": {
+   "title": "Samsung to acquire FläktGroup from Triton",
+   "publisher": "FläktGroup",
+   "url": "https://www.flaktgroup.com/en/news/news-archive/2025/may/samsung-to-acquire-flaktgroup-from-triton/",
+   "date": "2025-05-14"
+  },
+  "xfkp": {
+   "title": "Samsung Electronics to buy FläktGroup for 1.5bil euro",
+   "publisher": "New Straits Times（路透）",
+   "url": "https://www.nst.com.my/amp/business/corporate/2025/05/1215760/samsung-electronics-buy-fl%C3%A4ktgroup-15bil-euro",
+   "date": "2025-05-14"
+  },
+  "xfix": {
+   "title": "Galaxy Z Fold8 Teardown: Samsung’s Best Foldable Still Has a Hinge Problem",
+   "publisher": "iFixit",
+   "url": "https://www.ifixit.com/News/118647/galaxy-z-fold8-teardown-samsungs-best-foldable-still-has-a-hinge-problem",
+   "date": null
+  },
+  "xieee": {
+   "title": "Samsung’s 3-nm Tech Shows Nanosheet Transistor Advantage",
+   "publisher": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/nanoclast/semiconductors/memory/samsungs-3nm-tech-shows-nanosheet-transistor-advantage",
+   "date": "2021-03-05"
+  },
+  "xel": {
+   "title": "Samsung’s Texas fab enters production for Tesla’s AI5 chip on 2nm",
+   "publisher": "Electrek",
+   "url": "https://electrek.co/2026/07/13/samsung-taylor-fab-tesla-ai5-chip-2nm/",
+   "date": "2026-07-13"
+  },
+  "xavgo": {
+   "title": "Samsung Electronics and Broadcom Expand Strategic Collaboration Across Memory and Foundry Technologies",
+   "publisher": "三星電子新聞室",
+   "url": "https://news.samsung.com/global/samsung-electronics-and-broadcom-expand-strategic-collaboration-across-memory-and-foundry-technologies",
+   "date": "2026-07-25"
+  },
+  "xvs": {
+   "title": "The Story Behind Samsung’s Pioneering V-NAND Memory Solution",
+   "publisher": "三星電子美國新聞室",
+   "url": "https://news.samsung.com/us/story-behind-samsungs-pioneering-v-nand-memory-solution/",
+   "date": "2021-06-08"
+  },
+  "xvt": {
+   "title": "Samsung V-NAND: A Landmark of the Hyperscale AI Era",
+   "publisher": "三星半導體",
+   "url": "https://semiconductor.samsung.com/news-events/tech-blog/samsung-v-nand-landmark-of-the-hyperscale-ai-era",
+   "date": null
+  },
+  "xv48": {
+   "title": "Samsung mass produces 256Gb 3D vertical NAND chips",
+   "publisher": "InfoWorld",
+   "url": "https://www.infoworld.com/article/2251956/samsung-mass-produces-256gb-3d-vertical-nand-chips-2.html",
+   "date": "2015-08-11"
+  },
+  "xwlb": {
+   "title": "Pursuit of Work-life Balance",
+   "publisher": "三星電子永續網站",
+   "url": "https://www.samsung.com/global/sustainability/popup/popup_doc/AYUqrWsKDbMAIx_C",
+   "date": null
+  },
+  "xfri": {
+   "title": "Samsung jumps on 4-day workweek bandwagon as it gives staff one Friday off each month",
+   "publisher": "Fortune（彭博）",
+   "url": "https://fortune.com/2023/06/14/samsung-4-day-workweek-bandwagon-gives-staff-one-friday-off-each-month-bid-retain-talent/",
+   "date": "2023-06-14"
+  },
+  "xatv": {
+   "title": "Q3 2026 Global Advanced TV Market: Korea’s Top TV Brands Take Diverging Product Mix Strategies",
+   "publisher": "Counterpoint Research",
+   "url": "https://counterpointresearch.com/en/insights/global-advanced-tv-market-q3-2026",
+   "date": "2026-12-07"
+  },
+  "xlee": {
+   "title": "Chairman Lee Jae-yong Purchases 7.18 Million Samsung Electronics Shares Held by His Mother, Hong Ra-hee",
+   "publisher": "Financial News",
+   "url": "https://en.fnnews.com/news/202609091812514971",
+   "date": "2026-09-09"
+  },
+  "xfo": {
+   "title": "Foreign ownership of Samsung Electronics hits lowest level in 17 years",
+   "publisher": "The Herald Business",
+   "url": "https://mbiz.heraldcorp.com/article/10973736",
+   "date": "2026-12-18"
+  },
+  "xhx": {
+   "title": "Samsung To Invest USD 1 Billion in AI Infrastructure Company Helix",
+   "publisher": "三星電子新聞室",
+   "url": "https://news.samsung.com/global/samsung-to-invest-usd-1-billion-in-ai-infrastructure-company-helix",
+   "date": "2026-09-29"
+  },
+  "xsu": {
+   "title": "Samsung is paying $350 million for audio brands Bowers & Wilkins, Denon, Marantz and Polk",
+   "publisher": "Engadget",
+   "url": "https://www.engadget.com/audio/samsung-is-paying-350-million-for-audio-brands-bowers--wilkins-denon-marantz-and-polk-131514754.html",
+   "date": "2025-05-07"
+  },
+  "xrb": {
+   "title": "Samsung pays $181M to become largest shareholder of Rainbow Robotics",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2024/12/30/samsung-pays-181m-to-become-largest-shareholder-of-rainbow-robotics",
+   "date": "2024-12-30"
+  },
+  "xeb": {
+   "title": "Samsung Becomes Top Shareholder of U.S. Genomics Firm Element",
+   "publisher": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/finance/2026/06/10/samsung-becomes-top-shareholder-of-us-genomics-firm-element",
+   "date": "2026-06-10"
+  },
+  "xaj20": {
+   "title": "Lee Kun-hee, man behind Samsung’s rise to tech titan, dies at 78",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2020/10/25/lee-kun-hee-man-behind-samsungs-rise-to-tech-titan-dies-at-78",
+   "date": "2020-10-25"
+  },
+  "xher": {
+   "title": "Heritage | Brand Identity",
+   "publisher": "三星電子美國",
+   "url": "https://www.samsung.com/us/about-us/leadership-and-mission/heritage/",
+   "date": null
+  },
+  "xifi": {
+   "title": "U.S. Patent Applications Fall 9% After Record High（IFI CLAIMS 2025 Patent Rankings）",
+   "publisher": "Digital Science",
+   "url": "https://www.digital-science.com/press-releases/ifi-claims-2025-patent-rankings/",
+   "date": "2026-01"
+  },
+  "xtc": {
+   "title": "How Samsung Got Big",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2013/06/01/how-samsung-got-big/",
+   "date": "2013-06-01"
+  },
+  "xutgt": {
+   "title": "Samsung, Apple Reportedly Eye Stronger Foldable Displays with Etched Ultra-Thin Glass by 2028",
+   "publisher": "TrendForce News",
+   "url": "https://www.trendforce.com/news/2026/11/06/news-samsung-apple-reportedly-eye-stronger-foldable-displays-with-etched-ultra-thin-glass-by-2028/",
+   "date": "2026-11-06"
+  },
+  "xhbm4": {
+   "title": "Samsung Ships Industry-First Commercial HBM4 With Ultimate Performance for AI Computing",
+   "publisher": "三星電子新聞室",
+   "url": "https://news.samsung.com/global/samsung-ships-industry-first-commercial-hbm4-with-ultimate-performance-for-ai-computing",
+   "date": "2026-02-12"
+  },
+  "xbr23": {
+   "title": "2023 Business Report (for the year ended December 31, 2023)",
+   "publisher": "三星電子投資人關係",
+   "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2023_4Q_Interim_Report.pdf",
+   "date": null
+  }
+ }
+}

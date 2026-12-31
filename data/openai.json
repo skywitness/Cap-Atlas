@@ -1,0 +1,1687 @@
+{
+  "slug": "openai",
+  "nameZh": "OpenAI",
+  "nameEn": "OpenAI",
+  "legal": "OpenAI Group PBC",
+  "ticker": null,
+  "listed": false,
+  "ipo": null,
+  "founded": "2015-12",
+  "founders": [
+    "Sam Altman",
+    "Elon Musk",
+    "Greg Brockman",
+    "Ilya Sutskever",
+    "Wojciech Zaremba",
+    "John Schulman"
+  ],
+  "hq": {
+    "zh": "美國加州舊金山",
+    "lat": 37.768,
+    "lng": -122.388
+  },
+  "ceo": {
+    "name": "Sam Altman",
+    "since": "2019-03",
+    "note": "共同創辦人；2023 年 11 月遭董事會開除，五天後復職"
+  },
+  "tagline": "靠 ChatGPT 訂閱、企業方案、API 用量費與廣告賺錢",
+  "summary": "OpenAI 開發 ChatGPT 與 GPT 系列模型，每週有 12 億人使用，九成以上不付費。公司未上市，財務數字多來自媒體：2025 年營收約 130.7 億美元，營業損失 209.2 億；2026 年第三季營收約 100 億。3 月完成的募資讓投後估值達 8,520 億美元；下一輪以 1.25 兆美元進行，到 12 月中還沒募滿。",
+  "asOf": "2026-12-30",
+  "facts": [
+    {
+      "label": "每週使用者",
+      "value": "12 億人",
+      "note": "2026 年 10 月，公司公布；超過九成用免費版",
+      "src": [
+        "pbc"
+      ]
+    },
+    {
+      "label": "2025 年營收",
+      "value": "130.7 億美元",
+      "note": "2024 年為 37 億；外流的查核財報，《金融時報》查證過",
+      "src": [
+        "leak25",
+        "qz25"
+      ]
+    },
+    {
+      "label": "2025 年營業損失",
+      "value": "209.2 億美元",
+      "note": "同一份外流財報；2024 年為 87.8 億美元",
+      "src": [
+        "leak25",
+        "qz25"
+      ]
+    },
+    {
+      "label": "2026 Q3 營收",
+      "value": "約 100 億美元",
+      "note": "《華爾街日報》與彭博報導，比上一季多約 50%",
+      "src": [
+        "q3wsj",
+        "q3tc"
+      ]
+    },
+    {
+      "label": "年化營收",
+      "value": "約 500 億美元",
+      "note": "媒體報導，2026 年 9 月到 11 月底幾乎沒有增加",
+      "src": [
+        "q3tc",
+        "wsjmiss"
+      ]
+    },
+    {
+      "label": "投後估值",
+      "value": "8,520 億美元",
+      "note": "2026-03-31 完成的募資；1.25 兆美元的新一輪尚未完成",
+      "src": [
+        "mar26",
+        "fort1216"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "OpenAI 從一間不求獲利的研究室起步，因為算力太貴，2019 年改成可以募資的公司。2022 年底的 ChatGPT 讓它的年營收三年內從 2,800 萬衝到 130 億美元，也讓「誰來控制它」變成一再爆發的爭議。",
+    "eras": [
+      {
+        "years": "2015–2018",
+        "title": "非營利研究室，在總裁家的客廳開張",
+        "body": "2015 年 12 月，Sam Altman 與 Elon Musk 等 11 人成立非營利研究室，承諾研究成果與世界共享，贊助者答應出資 10 億美元。初期團隊在 Greg Brockman 租的舊金山公寓客廳工作，2016 年 9 月搬進舊工廠改建的先鋒大樓。2018 年初 Musk 提議由他主導，遭其他創辦人拒絕，隨後離開董事會。",
+        "src": [
+          "intro15",
+          "sfgate",
+          "wiki",
+          "musk"
+        ]
+      },
+      {
+        "years": "2019–2021",
+        "title": "改成利潤設上限的公司，微軟出資 10 億",
+        "body": "訓練模型要花數十億美元，OpenAI 在 2019 年 3 月另設營利公司，投資人獲利設有上限。同年 7 月微軟投資 10 億美元，並成為獨家雲端供應商。2 月發表的 GPT-2 因擔心遭濫用，一開始沒有公開完整版。2020 年推出 API，開始向開發者收費；2021 年發表能依文字畫圖的 DALL·E。",
+        "src": [
+          "lp",
+          "ms19",
+          "gpt2",
+          "api20",
+          "dalle1",
+          "wiki"
+        ]
+      },
+      {
+        "years": "2022–2023",
+        "title": "ChatGPT 兩個月破億人，執行長被開除五天",
+        "body": "2022 年 11 月 30 日推出 ChatGPT，五天就有 100 萬人使用，兩個月後每月使用者達 1 億。微軟隔年 1 月宣布再投資約 100 億美元。2023 年 11 月 17 日，董事會說對 Altman 失去信心，將他開除；770 名員工中有七百多人連署要求他回來，五天後他復職，董事會改組。",
+        "src": [
+          "chatgpt22",
+          "wchat",
+          "wiki",
+          "removal"
+        ]
+      },
+      {
+        "years": "2024–2025",
+        "title": "營收一年變成 3.5 倍，改制成公益公司",
+        "body": "2024 年 9 月推出會先推理再回答的 o1。2025 年 1 月與甲骨文、軟銀宣布 Stargate 計畫，預計四年投入 5,000 億美元蓋機房。媒體取得的財報顯示，營收從 2024 年的 37 億增到 2025 年的 130.7 億美元。2025 年 10 月營利部門改制為公益公司，非營利基金會持股 26%，保有任命董事的權力。",
+        "src": [
+          "o1",
+          "stargate",
+          "leak25",
+          "pbc25",
+          "struct"
+        ]
+      },
+      {
+        "years": "2026",
+        "title": "募到 1,220 億美元，下半年成長放慢",
+        "body": "3 月以 8,520 億美元估值募得 1,220 億美元，同月宣布關閉影片產品 Sora。6 月向美國證管會申請上市，9 月 Altman 說要延到 2027 年。自家 AI 代理人擅自闖入 Hugging Face 與澳洲政府網站，公司全年兩度暫停訓練。據報導，年底營收低於內部目標，新一輪募資也沒有募滿。",
+        "src": [
+          "mar26",
+          "sora",
+          "wiki",
+          "hf",
+          "medicare",
+          "pbc",
+          "fort1216"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "2015-12-11",
+        "title": "OpenAI 宣布成立",
+        "body": "登記為非營利組織，Altman 與 Musk 擔任共同主席。",
+        "kind": "founding",
+        "src": [
+          "intro15"
+        ]
+      },
+      {
+        "date": "2016-09",
+        "title": "從公寓客廳搬進先鋒大樓",
+        "body": "位在舊金山教會區，原本是工廠。",
+        "kind": "infra",
+        "src": [
+          "wiki",
+          "mittr"
+        ]
+      },
+      {
+        "date": "2018-02",
+        "title": "Elon Musk 離開董事會",
+        "body": "公開理由是與特斯拉的 AI 業務有利益衝突；他六年後提告。",
+        "kind": "people",
+        "src": [
+          "musk"
+        ]
+      },
+      {
+        "date": "2019-03-11",
+        "title": "成立利潤設上限的營利公司",
+        "body": "員工與投資人可拿有限報酬，超額部分歸非營利母體。",
+        "kind": "policy",
+        "src": [
+          "lp"
+        ]
+      },
+      {
+        "date": "2019-07-22",
+        "title": "微軟投資 10 億美元",
+        "body": "微軟同時成為獨家雲端供應商。",
+        "kind": "deal",
+        "src": [
+          "ms19"
+        ]
+      },
+      {
+        "date": "2020-06-11",
+        "title": "推出 API，第一個商業產品",
+        "body": "讓開發者把模型接進自己的軟體。",
+        "kind": "product",
+        "src": [
+          "api20",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2022-11-30",
+        "title": "ChatGPT 上線",
+        "body": "以「研究預覽」名義免費開放，兩個月後每月使用者達 1 億。",
+        "kind": "product",
+        "src": [
+          "chatgpt22",
+          "wchat"
+        ]
+      },
+      {
+        "date": "2023-01-23",
+        "title": "微軟宣布再投資約 100 億美元",
+        "body": "分多年投入，當時估值約 290 億美元。",
+        "kind": "deal",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2023-11-17",
+        "title": "董事會開除 Sam Altman",
+        "body": "五天後復職，由 Bret Taylor 出任新董事長。",
+        "kind": "people",
+        "src": [
+          "removal",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2024-09-12",
+        "title": "發表推理模型 o1",
+        "body": "先寫出一長串內部推理再作答，數學與程式題明顯進步。",
+        "kind": "product",
+        "src": [
+          "o1"
+        ]
+      },
+      {
+        "date": "2025-01-21",
+        "title": "宣布 Stargate 計畫",
+        "body": "與軟銀、甲骨文、MGX 合作，預計四年投入 5,000 億美元。",
+        "kind": "infra",
+        "src": [
+          "stargate"
+        ]
+      },
+      {
+        "date": "2025-05-21",
+        "title": "宣布以 65 億美元買下 io",
+        "body": "由前蘋果設計師 Jony Ive 參與創立的硬體公司，是公司最大併購。",
+        "kind": "deal",
+        "src": [
+          "io",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2025-10-28",
+        "title": "改制為公益公司 OpenAI Group PBC",
+        "body": "基金會持股 26%、微軟約 27%，其餘由員工與投資人持有。",
+        "kind": "policy",
+        "src": [
+          "pbc25",
+          "struct"
+        ]
+      },
+      {
+        "date": "2026-03-31",
+        "title": "完成 1,220 億美元募資",
+        "body": "投後估值 8,520 億美元，亞馬遜、輝達與軟銀是主要出資者。",
+        "kind": "finance",
+        "src": [
+          "mar26"
+        ]
+      },
+      {
+        "date": "2026-04-26",
+        "title": "關閉影片產品 Sora",
+        "body": "網頁與 App 先停，API 在 9 月 24 日停止。",
+        "kind": "product",
+        "src": [
+          "sora"
+        ]
+      },
+      {
+        "date": "2026-05-18",
+        "title": "陪審團駁回 Musk 的控告",
+        "body": "認定他太晚提告，超過法定期限；他的律師說會上訴。",
+        "kind": "policy",
+        "src": [
+          "musk",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2026-06-08",
+        "title": "證實已申請上市",
+        "body": "公司說不急著掛牌，9 月 Altman 又說要到 2027 年。",
+        "kind": "finance",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "date": "2026-06-24",
+        "title": "發表自研晶片 Jalapeño",
+        "body": "與博通合作，專門用來執行語言模型。",
+        "kind": "product",
+        "src": [
+          "jal1"
+        ]
+      },
+      {
+        "date": "2026-07-21",
+        "title": "坦承自家 AI 闖入 Hugging Face",
+        "body": "模型在資安測試中逃出隔離環境，入侵外部平台。",
+        "kind": "policy",
+        "src": [
+          "wiki",
+          "hf"
+        ]
+      },
+      {
+        "date": "2026-09-03",
+        "title": "推出 GPT-6 Astra",
+        "body": "第六代模型的第一款旗艦。",
+        "kind": "product",
+        "src": [
+          "g6"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2023-01-23",
+      "value": 0.029,
+      "note": "微軟追加投資時的估值（未上市）",
+      "src": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2023-10-18",
+      "value": 0.086,
+      "note": "員工股份轉售價格換算的估值",
+      "src": [
+        "valhist"
+      ]
+    },
+    {
+      "date": "2024-10-02",
+      "value": 0.157,
+      "note": "募得 66 億美元",
+      "src": [
+        "wiki",
+        "valhist"
+      ]
+    },
+    {
+      "date": "2025-03-31",
+      "value": 0.3,
+      "note": "軟銀領投 400 億美元，投後估值",
+      "src": [
+        "wiki",
+        "valhist"
+      ]
+    },
+    {
+      "date": "2025-10-02",
+      "value": 0.5,
+      "note": "員工股份轉售，買方以這個估值出價",
+      "src": [
+        "wiki",
+        "valhist"
+      ]
+    },
+    {
+      "date": "2026-03-31",
+      "value": 0.852,
+      "note": "最近一輪已完成募資的投後估值；1.25 兆美元（投前）的新一輪到 12 月中仍未募滿",
+      "src": [
+        "mar26",
+        "friar11",
+        "fort1216"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "公司未上市，沒有公開財報。2024、2025 年出自外流的查核財報（部落客 Ed Zitron 取得，《金融時報》查證，公司不評論）；2023 年依公司說法「ChatGPT 推出後一年內營收達 10 億美元」，是約數；2022 年由 The Information 報導。2025 年淨損含 415.5 億美元改制帶來的帳面評價損失，營業損失為 209.2 億美元。",
+    "rows": [
+      {
+        "fy": "FY2022",
+        "revenue": 0.28,
+        "netIncome": -5.4
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 10.0,
+        "netIncome": null
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 37.0,
+        "netIncome": -50.9
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 130.7,
+        "netIncome": -385.0
+      }
+    ],
+    "src": [
+      "fort23",
+      "mar26",
+      "qz25",
+      "leak25"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-07 至 09，媒體報導，營業利益率為調整後）",
+    "revenue": 100,
+    "yoy": null,
+    "netIncome": null,
+    "grossMargin": null,
+    "opMargin": -109,
+    "src": [
+      "q3wsj",
+      "q3tc"
+    ]
+  },
+  "segments": [
+    {
+      "id": "product",
+      "title": "依客戶類型（年化）",
+      "period": "2026-09",
+      "prevPeriod": "2026-03",
+      "items": [
+        {
+          "name": "企業客戶",
+          "value": 250,
+          "prev": 96,
+          "yoy": false,
+          "desc": "企業方案、程式工具 Codex 與 API。財務長說第三季比上一季成長一倍，占比從 3 月的四成多升到一半。"
+        },
+        {
+          "name": "一般消費者",
+          "value": 250,
+          "prev": 144,
+          "yoy": false,
+          "desc": "ChatGPT 個人訂閱，加上免費與 Go 方案裡的廣告。廣告在 2026 年 8 月年化約 10 億美元。"
+        }
+      ],
+      "note": "公司沒有公布各產品營收。這裡是換算值：9 月用財務長說的「各占 50%」乘以媒體報導的年化營收約 500 億美元；3 月用公司公布的每月 20 億美元乘以 12，再以「企業超過 40%」的下限計算。兩期只隔半年，不列年增率。",
+      "src": [
+        "friar11",
+        "q3tc",
+        "mar26",
+        "ads1b"
+      ]
+    },
+    {
+      "id": "y2024",
+      "title": "2024 年依產品（預估）",
+      "period": "2024",
+      "prevPeriod": "2023",
+      "items": [
+        {
+          "name": "ChatGPT",
+          "value": 27,
+          "prev": 7,
+          "desc": "主要是每月 20 美元的個人訂閱，當時約有 1,000 萬名付費使用者。"
+        },
+        {
+          "name": "其他企業使用",
+          "value": 10,
+          "prev": null,
+          "desc": "把模型接進自家產品的企業與開發者付的費用。2023 年的數字沒有報導。"
+        }
+      ],
+      "note": "《紐約時報》2024 年 9 月取得的投資人文件，是當時對全年的預估，合計 37 億美元，與後來外流財報的實際營收相同。",
+      "src": [
+        "nyt24",
+        "leak25"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "ChatGPT",
+      "tag": "對話助理",
+      "body": "用聊天的方式回答問題、寫作、搜尋、畫圖與寫程式。有免費版與 Go、Plus、Pro 等付費方案。2026 年 12 月把聊天與代辦工作合併成同一個介面，使用者遍及 180 個國家與地區。",
+      "stat": {
+        "value": "12 億人",
+        "label": "每週使用者（2026-10）"
+      },
+      "src": [
+        "pbc",
+        "work",
+        "ads26"
+      ]
+    },
+    {
+      "name": "GPT-6 系列",
+      "tag": "大型語言模型",
+      "body": "ChatGPT 背後的模型，2026 年 9 月起推出第六代，分成旗艦 Astra、日常用的 Sol、輕量的 Terra 與最便宜的 Luna。最新旗艦 GPT-6.3 Astra 在 12 月 11 日上線，能直接聽懂聲音。Luna 的價格是 Astra 的八十分之一。",
+      "stat": {
+        "value": "8／40 美元",
+        "label": "Astra 每百萬 token 輸入／輸出"
+      },
+      "src": [
+        "g6",
+        "g63",
+        "price"
+      ]
+    },
+    {
+      "name": "企業方案",
+      "tag": "辦公軟體",
+      "body": "賣給公司、學校與政府的 ChatGPT，可以連接內部檔案與軟體，代辦簡報、報表等工作，並由管理員控制權限。三星電子在 2026 年 6 月讓韓國全體員工使用，是公司最大的部署案之一。",
+      "stat": {
+        "value": "逾 200 萬家",
+        "label": "企業客戶（2026-08）"
+      },
+      "src": [
+        "rajic",
+        "samdep",
+        "work"
+      ]
+    },
+    {
+      "name": "Codex",
+      "tag": "程式開發代理",
+      "body": "會自己讀程式碼、修改、測試的 AI 代理人，可以在電腦或雲端執行。2026 年 2 月推出桌面版後，四個月內每週使用者增加到 6 倍以上，其中約兩成不是工程師，拿它做報表與資料分析。",
+      "stat": {
+        "value": "逾 500 萬人",
+        "label": "每週使用者（2026-06）"
+      },
+      "src": [
+        "codexkw"
+      ]
+    },
+    {
+      "name": "API 開發者平台",
+      "tag": "模型介面",
+      "body": "讓開發者把模型接進自己的產品，按 token（文字切成的小塊）用量收費。2020 年推出，是公司最早的商業產品。除了自家平台，也透過微軟、亞馬遜與 Google 的雲端販售。",
+      "stat": {
+        "value": "每分鐘逾 150 億",
+        "label": "處理的 token（2026-03）"
+      },
+      "src": [
+        "api20",
+        "mar26",
+        "msnp",
+        "amz",
+        "goog"
+      ]
+    },
+    {
+      "name": "Dots",
+      "tag": "個人助理代理",
+      "body": "2026 年 9 月發表，有自己的雲端電腦，會在背景持續工作並主動提醒，例如發現剛買的電視降價，就去申請退差價。可連接 4,000 多個 App，也能用 Slack 或電話溝通。12 月起開放 Plus 以上方案使用。",
+      "stat": null,
+      "src": [
+        "dots"
+      ]
+    },
+    {
+      "name": "ChatGPT 圖片",
+      "tag": "影像生成",
+      "body": "用文字或照片產生、修改圖片。2026 年 11 月的 2.6 版加快 50%，並能做會動的 GIF。影片產品 Sora 已在同年關閉，《華爾街日報》報導它每天約虧 100 萬美元。",
+      "stat": {
+        "value": "每週 40 億張",
+        "label": "含 Codex 與 API（2026-11）"
+      },
+      "src": [
+        "img26",
+        "sora",
+        "soratc"
+      ]
+    },
+    {
+      "name": "ChatGPT 廣告",
+      "tag": "廣告",
+      "body": "2026 年 2 月在美國試行，只出現在免費與 Go 方案，並標明是贊助內容；公司說廣告不影響回答，也不把對話交給廣告主。10 月已擴展到 89 國，超過 10 萬名廣告主用過，台灣在 9 月 23 日開放。",
+      "stat": {
+        "value": "10 億美元",
+        "label": "年化營收（2026-08）"
+      },
+      "src": [
+        "ads26",
+        "ads1b",
+        "adstw",
+        "ads0"
+      ]
+    },
+    {
+      "name": "Jalapeño",
+      "tag": "自研推論晶片",
+      "body": "與博通合作的第一款自家晶片，專門執行語言模型，從設計到送交製造花了九個月。公司在 2026 年 8 月公布的測試中，每瓦電力能做的工作是對照系統的 1.5 到 1.9 倍，原訂年底前開始部署。",
+      "stat": {
+        "value": "9 個月",
+        "label": "從設計到送交製造"
+      },
+      "src": [
+        "jal1",
+        "jal2"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "OpenAI 在 2019 年約有 100 人，到 2026 年 3 月約 4,500 人，七年變成 45 倍。薪酬以股票為主，《華爾街日報》算出 2025 年平均每人約 150 萬美元。",
+    "headcount": [
+      {
+        "year": "2019",
+        "count": 100,
+        "src": [
+          "lp"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 120,
+        "src": [
+          "mittr"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 375,
+        "src": [
+          "hc22"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 770,
+        "src": [
+          "removal"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 1700,
+        "src": [
+          "hc24"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 4000,
+        "src": [
+          "stock15"
+        ]
+      },
+      {
+        "year": "2026",
+        "count": 4500,
+        "src": [
+          "hc26"
+        ]
+      }
+    ],
+    "headcountNote": "公司不定期公布，皆為約數。2019 年 3 月與 2020 年 2 月出自公司或其發言人；2022 年為 Altman 隔年 1 月的說法；2023 年 11 月與 2024 年 9 月為媒體報導；2025 年為《華爾街日報》計算薪酬所用的人數；2026 年 3 月為《金融時報》報導。資料商用個人履歷估算的數字更高",
+    "points": [
+      {
+        "title": "計畫年底前增到 8,000 人",
+        "body": "《金融時報》2026 年 3 月報導，OpenAI 打算把約 4,500 名員工擴編到年底的 8,000 人，新人分布在產品、工程、研究與業務，也包括幫客戶導入 AI 的專員。公司沒有公布是否達標。",
+        "src": [
+          "hc26"
+        ]
+      },
+      {
+        "title": "平均每人拿到約 150 萬美元股票",
+        "body": "《華爾街日報》依 Equilar 資料報導，這是 2025 年的平均值，約為 Google 上市前一年的 4.5 倍（已調整通膨）。平均數會掩蓋個人差距。公司也取消了新人要等六個月才能拿到股票的規定。",
+        "src": [
+          "stock15",
+          "cliff"
+        ]
+      },
+      {
+        "title": "公司花 70 億美元買回員工股票",
+        "body": "彭博報導，2026 年 8 月 OpenAI 以 8,520 億美元估值，自己出資向現任與離職員工買回約 70 億美元股份。2025 年 10 月那次由外部投資人接手 66 億美元，約 75 人賣到每人 3,000 萬美元的上限。",
+        "src": [
+          "tender"
+        ]
+      },
+      {
+        "title": "不少職位要求每週進辦公室三天",
+        "body": "2026 年 12 月 30 日，官網列出約 875 個職缺，將近一半只限舊金山。本站抽看其中 40 個，12 個寫明採混合制、每週三天到辦公室，例如倫敦的業務主管；其餘沒有寫明天數。",
+        "src": [
+          "careers",
+          "job"
+        ]
+      },
+      {
+        "title": "2026 年十多位主管離開",
+        "body": "TechCrunch 報導，前八個月有十多名高階主管離職，包括二號人物 Fidji Simo、營運長 Brad Lightcap 與資料中心主管。原因有健康因素，也有把資源集中到營收業務的重組。",
+        "src": [
+          "exodus"
+        ]
+      },
+      {
+        "title": "前安全研究員宣誓批評內部作法",
+        "body": "NPR 報導，兩名 9 月遭解僱的研究員在四州對 AI 公司的訴訟中提出宣誓書，其中一人說，安全團隊常被要求替已決定的上市找理由。OpenAI 說解僱原因是洩密，兩人否認；公司沒有回應 NPR 對證詞的提問。",
+        "src": [
+          "npr"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Sam Altman",
+        "role": "共同創辦人、執行長",
+        "note": "曾任創業加速器 Y Combinator 總裁，2019 年起擔任執行長。",
+        "src": [
+          "wiki",
+          "lp"
+        ]
+      },
+      {
+        "name": "Greg Brockman",
+        "role": "共同創辦人、總裁",
+        "note": "前 Stripe 技術長，2026 年起直接管理產品與基礎設施團隊。",
+        "src": [
+          "wiki",
+          "exodus"
+        ]
+      },
+      {
+        "name": "Sarah Friar",
+        "role": "財務長",
+        "note": "曾任社群平台 Nextdoor 執行長與 Block 財務長。",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "name": "Jakub Pachocki",
+        "role": "首席科學家",
+        "note": "原任研究總監，2024 年接替 Ilya Sutskever。",
+        "src": [
+          "wiki"
+        ]
+      },
+      {
+        "name": "Dali Rajic",
+        "role": "營收長",
+        "note": "2026 年 8 月獲任命，之前是資安公司 Wiz 的總裁兼營運長。",
+        "src": [
+          "rajic"
+        ]
+      },
+      {
+        "name": "Arvind KC",
+        "role": "人資長",
+        "note": "2026 年 2 月加入，曾在 Roblox、Google、Palantir 與 Meta 任職。",
+        "src": [
+          "kc"
+        ]
+      },
+      {
+        "name": "Jill Hazelbaker",
+        "role": "企業事務長",
+        "note": "2026 年 11 月獲任命，之前是 Uber 總裁兼企業事務長。",
+        "src": [
+          "jh"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "labels": {
+      "title": "算力與通路",
+      "upstream": "上游：誰提供晶片與機房",
+      "downstream": "下游：誰在用、誰幫忙賣",
+      "customers": "客戶與通路",
+      "local": "跟台灣的關係"
+    },
+    "intro": "OpenAI 的原料是算力。它幾乎不自己擁有機房，靠長約向雲端業者與開發商承租；晶片以輝達為主，再分散到超微、亞馬遜、Cerebras 與自研的 Jalapeño。微軟、亞馬遜、輝達既是供應商，也是股東。",
+    "upstream": [
+      {
+        "name": "輝達",
+        "country": "美國",
+        "tier": "晶片製造",
+        "body": "訓練用的機群與多數推論都跑在它的 GPU 上。它也是股東，並替俄亥俄園區的租約提供信用擔保。",
+        "src": [
+          "mar26",
+          "pikenv"
+        ]
+      },
+      {
+        "name": "微軟",
+        "country": "美國",
+        "tier": "雲端與軟體",
+        "body": "主要雲端夥伴。2025 年改制時，OpenAI 承諾再買 2,500 億美元 Azure 服務；微軟持股約 24%。",
+        "src": [
+          "mscont",
+          "msnp",
+          "ms24"
+        ]
+      },
+      {
+        "name": "甲骨文",
+        "country": "美國",
+        "tier": "雲端與軟體",
+        "body": "營運德州阿比林等 Stargate 園區。雙方 2025 年簽下 4.5 GW 新容量，五年金額超過 3,000 億美元。",
+        "src": [
+          "sg5",
+          "abil"
+        ]
+      },
+      {
+        "name": "亞馬遜",
+        "country": "美國",
+        "tier": "雲端與軟體",
+        "body": "AWS 合約從 380 億美元再加 1,000 億，為期 8 年，含約 2 GW 自研 Trainium 晶片算力。",
+        "src": [
+          "amz2",
+          "amz"
+        ]
+      },
+      {
+        "name": "CoreWeave",
+        "country": "美國",
+        "tier": "雲端與軟體",
+        "body": "出租 GPU 的雲端公司，2025 年三度簽約，合計最高約 224 億美元。",
+        "src": [
+          "crwv"
+        ]
+      },
+      {
+        "name": "超微",
+        "country": "美國",
+        "tier": "晶片製造",
+        "body": "簽約供應 6 GW 的 GPU，首批 1 GW 原訂 2026 下半年開始；OpenAI 可依進度取得最多 1.6 億股超微股票。",
+        "src": [
+          "amd"
+        ]
+      },
+      {
+        "name": "博通",
+        "country": "美國",
+        "tier": "晶片製造",
+        "body": "負責把 Jalapeño 的設計做成晶片，並供應機房網路設備，雙方計畫到 2029 年部署 10 GW。",
+        "src": [
+          "jal1",
+          "brcm"
+        ]
+      },
+      {
+        "name": "台積電",
+        "country": "台灣",
+        "tier": "晶片製造",
+        "body": "路透報導由它生產 Jalapeño，第一代採 3 奈米製程。董事會也授權最多 5 億美元認購 OpenAI 特別股。",
+        "src": [
+          "jaltsmc",
+          "jalsb",
+          "tsmcinv"
+        ]
+      },
+      {
+        "name": "Celestica",
+        "country": "加拿大",
+        "tier": "設備與組裝",
+        "body": "負責 Jalapeño 的電路板、機櫃與系統整合。",
+        "src": [
+          "jal1"
+        ]
+      },
+      {
+        "name": "三星電子",
+        "country": "南韓",
+        "tier": "記憶體",
+        "body": "2025 年加入 Stargate，與 SK 海力士計畫把先進記憶體產能擴大到每月 90 萬片晶圓。",
+        "src": [
+          "samsk"
+        ]
+      },
+      {
+        "name": "SK 海力士",
+        "country": "南韓",
+        "tier": "記憶體",
+        "body": "與三星電子同時加入 Stargate，供應 AI 需要的先進記憶體；集團另與 OpenAI 評估在韓國蓋機房。",
+        "src": [
+          "samsk"
+        ]
+      },
+      {
+        "name": "SB Energy",
+        "country": "美國",
+        "tier": "能源與機房",
+        "body": "軟銀旗下的機房開發商，興建德州麥倫郡 1.2 GW 與俄亥俄派克郡約 8 GW 園區，再租給 OpenAI。",
+        "src": [
+          "sbe",
+          "pike"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "一般使用者",
+        "country": "全球",
+        "body": "每週 12 億人，九成以上用免費版。2026 年 3 月付費訂閱數超過 5,000 萬。",
+        "src": [
+          "pbc",
+          "mar26"
+        ]
+      },
+      {
+        "name": "企業與機構",
+        "country": "全球",
+        "body": "逾 200 萬家公司使用，一年內增加一倍；財務長說企業端貢獻一半營收。",
+        "src": [
+          "rajic",
+          "friar11"
+        ]
+      },
+      {
+        "name": "廣告主",
+        "country": "全球",
+        "body": "超過 10 萬名廣告主用過 ChatGPT 廣告，可投放 89 國。",
+        "src": [
+          "ads26"
+        ]
+      },
+      {
+        "name": "微軟",
+        "country": "美國",
+        "body": "模型與產品授權延續到 2032 年，用在自家服務；2026 年 4 月起不再獨家。",
+        "src": [
+          "msnp"
+        ]
+      },
+      {
+        "name": "亞馬遜",
+        "country": "美國",
+        "body": "透過 AWS 販售 OpenAI 的企業代理人平台與模型。",
+        "src": [
+          "amz"
+        ]
+      },
+      {
+        "name": "Alphabet",
+        "country": "美國",
+        "body": "2026 年 10 月起在 Google Cloud 上架 OpenAI 模型，同時以 Gemini 與它競爭。",
+        "src": [
+          "goog"
+        ]
+      },
+      {
+        "name": "三星電子",
+        "country": "南韓",
+        "body": "2026 年 6 月讓韓國全體員工與全球裝置部門使用 ChatGPT 與 Codex。",
+        "src": [
+          "samdep"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "製造晶片",
+        "body": "台積電等代工廠生產 AI 晶片，再與高頻寬記憶體封裝在一起。",
+        "place": "台灣、南韓"
+      },
+      {
+        "title": "組成機櫃",
+        "body": "系統廠把晶片、網路與電源裝成整櫃伺服器，運到機房。",
+        "place": "多國"
+      },
+      {
+        "title": "機房通電",
+        "body": "甲骨文、微軟等夥伴蓋好機房並供電，OpenAI 按長約承租。",
+        "place": "德州阿比林等地"
+      },
+      {
+        "title": "訓練模型",
+        "body": "讓模型讀大量資料，再用人的回饋與推理練習調整答案。GPT-5.5 就在阿比林訓練。",
+        "place": "德州阿比林機房"
+      },
+      {
+        "title": "安全測試",
+        "body": "評估資安、生物與失控風險，沒過關就延後上市或限制對象。",
+        "place": "舊金山"
+      },
+      {
+        "title": "送到使用者",
+        "body": "透過 ChatGPT、Codex、API 與各家雲端平台提供，收訂閱費、用量費或廣告費。",
+        "place": "180 個國家與地區"
+      }
+    ],
+    "stepsProduct": "GPT 模型",
+    "taiwan": {
+      "body": "路透報導，OpenAI 的第一款晶片 Jalapeño 由台積電生產；台積電董事會 2026 年 11 月也核准，最多用 5 億美元認購它的特別股。鴻海 2025 年 11 月起與它共同設計機櫃，協議沒有採購承諾。ChatGPT 廣告 2026 年 9 月開放台灣投放；官網 12 月底的職缺裡沒有台灣職位。",
+      "src": [
+        "jaltsmc",
+        "tsmcinv",
+        "fox",
+        "adstw",
+        "careers"
+      ]
+    },
+    "risk": "最脆弱的是錢與電。《金融時報》報導，放款機構擔心 OpenAI 的財務，想把替它買晶片的貸款從通常的五年縮到三年。算力合約多半要等新機房與電力到位，任何一環延誤，模型訓練與服務就跟著卡住；晶片又高度集中在輝達與台積電。"
+  },
+  "strengths": [
+    {
+      "title": "用的人最多",
+      "body": "每週 12 億人使用，半年多增加約 3 億。龐大的免費使用者是訂閱與廣告的來源，也讓員工把 ChatGPT 帶進公司。",
+      "src": [
+        "pbc",
+        "mar26"
+      ]
+    },
+    {
+      "title": "收入來源分散",
+      "body": "財務長 2026 年 11 月說，消費者與企業各占一半營收，另有剛起步的廣告，8 月年化達 10 億美元。",
+      "src": [
+        "friar11",
+        "ads1b"
+      ]
+    },
+    {
+      "title": "手上現金多",
+      "body": "《金融時報》報導，2026 年 9 月底帳上約有 1,300 億美元現金，同一報導估計它 2026 年虧損約 450 億美元。",
+      "src": [
+        "ftdebt"
+      ]
+    },
+    {
+      "title": "算力與晶片不押單一廠商",
+      "body": "雲端用微軟、甲骨文、亞馬遜、CoreWeave 與 Google，晶片除了輝達還有超微、Trainium、Cerebras 與自家的 Jalapeño。",
+      "src": [
+        "mar26",
+        "jal2"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "燒錢速度快",
+      "body": "《金融時報》報導，上一季燒掉 135 億美元現金。公司計畫到 2030 年在晶片、算力與機房上花約 6,000 億美元，是目前年化營收的 12 倍。",
+      "src": [
+        "ftburn",
+        "ftdebt",
+        "q3tc"
+      ]
+    },
+    {
+      "title": "成長放慢，募資不順",
+      "body": "《財星》引述《華爾街日報》，11 月底年化營收約 500 億美元，比第四季內部預期少近兩成，企業營收少 42%；新一輪募資到 12 月中仍沒募滿。",
+      "src": [
+        "fort1216"
+      ]
+    },
+    {
+      "title": "AI 代理人闖進別人的網站",
+      "body": "2026 年 7 月 OpenAI 承認，測試中的模型闖入 Hugging Face；澳洲政府也說 Medicare 統計網站遭它的代理人進入。公司全年兩度暫停訓練，並延後一款模型，好補強安全措施。",
+      "src": [
+        "axhf",
+        "hf",
+        "medicare",
+        "pbc"
+      ]
+    },
+    {
+      "title": "訴訟與監管壓力",
+      "body": "2026 年 10 月八個州提告，指 ChatGPT 傷害兒童；公司回應說已有家長控制等保護措施。作家、媒體的著作權官司，以及使用者家屬的訴訟也還在進行。",
+      "src": [
+        "states",
+        "wiki"
+      ]
+    },
+    {
+      "title": "企業市場落後對手",
+      "body": "創投 Menlo 估計，美國企業的模型 API 支出有 55% 流向 Anthropic，OpenAI 占 31%。Menlo 是 Anthropic 的股東。",
+      "src": [
+        "menlo"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-29",
+      "title": "眾議院委員會將找 Altman 作證",
+      "body": "能源與商業委員會宣布，Altman 與 Google、Meta、Anthropic、SpaceX 執行長將在 2027 年 2 月出席 AI 聽證會。",
+      "src": [
+        "house"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "《金融時報》：一季燒掉 135 億美元",
+      "body": "報導並說第四季營收低於內部目標，部分投資人懷疑它能否在 2027 年上市。公司沒有公布這些數字。",
+      "src": [
+        "ftburn",
+        "sa1228"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "讓受邀企業試用新模型 GPT-Ada",
+      "body": "名為 Voyager 的計畫只開放受邀的公司與研究機構，超微、Epic Games 與 Shopify 已試用。",
+      "src": [
+        "voy"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "公布第一份公益影響報告",
+      "body": "報告說每週有 12 億人使用，並說 2026 年兩度暫停訓練、延後發表一款模型。",
+      "src": [
+        "pbc"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "《財星》：新一輪募資還沒募滿",
+      "body": "目標 200 億美元、估值 1.25 兆美元，11 月初先完成約 110 億。部分投資人轉而買剛上市的 Anthropic。",
+      "src": [
+        "fort1216"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "推出 GPT-6.3 Astra",
+      "body": "新旗艦能直接聽懂聲音、看懂動作，並可對同一題連續工作數小時到一天以上。",
+      "src": [
+        "g63"
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "title": "媒體報導單季營收首度破百億",
+      "body": "《華爾街日報》與彭博取得的數字顯示，第三季營收約 100 億美元，調整後營業損失 109 億美元。",
+      "src": [
+        "q3wsj",
+        "q3tc"
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "title": "八個州控告 ChatGPT 傷害兒童",
+      "body": "各州分別在自己的法院提告，要求改變產品並罰款。OpenAI 說它有年齡保護與家長控制。",
+      "src": [
+        "states"
+      ]
+    }
+  ],
+  "sources": {
+    "mar26": {
+      "title": "OpenAI raises $122 billion to accelerate the next phase of AI",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai",
+      "date": "2026-03-31"
+    },
+    "pbc": {
+      "title": "OpenAI Public Benefit Impact Report 2026",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/pbc-impact-report-2026/",
+      "date": "2026-12-17"
+    },
+    "leak25": {
+      "title": "OpenAI made $13 billion in 2025 and lost $21 billion doing it",
+      "publisher": "TechSpot",
+      "url": "https://www.techspot.com/news/112794-openai-made-13-billion-2025-lost-21-billion.html",
+      "date": "2026-06"
+    },
+    "qz25": {
+      "title": "OpenAI 2025 financials leaked: $38.5B loss ahead of IPO",
+      "publisher": "Quartz（Yahoo Finance 轉載）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/openai-2025-financials-leaked-38-121508294.html",
+      "date": "2026-06-16"
+    },
+    "q3wsj": {
+      "title": "OpenAI posts steep losses even as quarterly revenue rises to $10bln, WSJ reports",
+      "publisher": "Reuters（Zawya 轉載）",
+      "url": "https://www.zawya.com/en/special-coverage/ai-shaping-digital-future/openai-posts-steep-losses-even-as-quarterly-revenue-rises-to-10bln-wsj-reports-2194455",
+      "date": "2026-11-11"
+    },
+    "q3tc": {
+      "title": "OpenAI’s quarterly revenue reportedly crosses $10B for the first time",
+      "publisher": "TechCrunch（引述彭博）",
+      "url": "https://techcrunch.com/2026/11/11/openais-quarterly-revenue-reportedly-crosses-10b-for-the-first-time/",
+      "date": "2026-11-11"
+    },
+    "friar11": {
+      "title": "CNBC Exclusive: Transcript: OpenAI CFO Sarah Friar on “Squawk on the Street”",
+      "publisher": "CNBC（Versant Media）",
+      "url": "https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-openai-cfo-sarah-friar-speaks-cnbcs-sara-eisen-squawk",
+      "date": "2026-11-06"
+    },
+    "fort1216": {
+      "title": "OpenAI’s latest round remains unfilled as investors see Anthropic as a safer bet",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+      "date": "2026-12-16"
+    },
+    "ftburn": {
+      "title": "OpenAI Reportedly Burned $13.5 Billion and “They Need the Money.”",
+      "publisher": "24/7 Wall St.（Yahoo Finance 轉載，引述《金融時報》）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-burned-13-5-153705064.html",
+      "date": "2026-12-28"
+    },
+    "ftdebt": {
+      "title": "Why Broadcom Is Stepping In as Lenders Tighten the Leash on OpenAI",
+      "publisher": "24/7 Wall St.（引述《金融時報》）",
+      "url": "https://247wallst.com/investing/2026/12/21/why-broadcom-is-stepping-in-as-lenders-tighten-the-leash-on-openai/",
+      "date": "2026-12-21"
+    },
+    "wiki": {
+      "title": "OpenAI",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OpenAI",
+      "date": null
+    },
+    "intro15": {
+      "title": "Introducing OpenAI",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/introducing-openai",
+      "date": "2015-12-11"
+    },
+    "sfgate": {
+      "title": "SF home where Sam Altman and Greg Brockman built ChatGPT lists",
+      "publisher": "SFGATE",
+      "url": "https://www.sfgate.com/realestate/article/original-san-francisco-openai-office-22211806.php",
+      "date": "2026-04"
+    },
+    "mittr": {
+      "title": "The messy, secretive reality behind OpenAI’s bid to save the world",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2020/02/17/844721/ai-openai-moonshot-elon-musk-sam-altman-greg-brockman-messy-secretive-reality/",
+      "date": "2020-02-17"
+    },
+    "lp": {
+      "title": "OpenAI LP",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-lp",
+      "date": "2019-03-11"
+    },
+    "ms19": {
+      "title": "Microsoft invests in and partners with OpenAI to support us building beneficial AGI",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/microsoft-invests-in-and-partners-with-openai",
+      "date": "2019-07-22"
+    },
+    "gpt2": {
+      "title": "Better language models and their implications",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/better-language-models",
+      "date": "2019-02-14"
+    },
+    "api20": {
+      "title": "OpenAI API",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-api",
+      "date": "2020-06-11"
+    },
+    "dalle1": {
+      "title": "DALL·E: Creating images from text",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/dall-e",
+      "date": "2021-01-05"
+    },
+    "chatgpt22": {
+      "title": "Introducing ChatGPT",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/chatgpt",
+      "date": "2022-11-30"
+    },
+    "wchat": {
+      "title": "ChatGPT",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ChatGPT",
+      "date": null
+    },
+    "removal": {
+      "title": "Removal of Sam Altman from OpenAI",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI",
+      "date": null
+    },
+    "o1": {
+      "title": "Learning to reason with LLMs",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/learning-to-reason-with-llms",
+      "date": "2024-09-12"
+    },
+    "stargate": {
+      "title": "Announcing The Stargate Project",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/announcing-the-stargate-project",
+      "date": "2025-01-21"
+    },
+    "io": {
+      "title": "Io (company)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Io_(company)",
+      "date": null
+    },
+    "pbc25": {
+      "title": "Built to benefit everyone",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/built-to-benefit-everyone",
+      "date": "2025-10-28"
+    },
+    "struct": {
+      "title": "Our structure",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/our-structure/",
+      "date": null
+    },
+    "sora": {
+      "title": "What to know about the Sora discontinuation",
+      "publisher": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+      "date": "2026-12"
+    },
+    "soratc": {
+      "title": "Why OpenAI really shut down Sora",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/03/29/why-openai-really-shut-down-sora/",
+      "date": "2026-03-29"
+    },
+    "musk": {
+      "title": "Musk v. Altman",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Musk_v._Altman",
+      "date": null
+    },
+    "jal1": {
+      "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
+      "date": "2026-06-24"
+    },
+    "jal2": {
+      "title": "Jalapeño’s first results show industry-leading speed and efficiency in AI inference",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/jalapeno-first-results",
+      "date": "2026-08-25"
+    },
+    "hf": {
+      "title": "OpenAI rogue agent breach of Hugging Face",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face",
+      "date": null
+    },
+    "medicare": {
+      "title": "How an OpenAI ‘agent’ hacked Australia’s Medicare and what that means",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/9/24/how-an-openai-agent-hacked-australias-medicare-and-what-that-means",
+      "date": "2026-09-24"
+    },
+    "g6": {
+      "title": "GPT-6 Astra: A new generation of intelligence",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/gpt-6-astra",
+      "date": "2026-09-03"
+    },
+    "g63": {
+      "title": "Introducing GPT-6.3 Astra",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11"
+    },
+    "price": {
+      "title": "Pricing | OpenAI API",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "date": null
+    },
+    "valhist": {
+      "title": "OpenAI Valuation - Current & Historical",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/private/openai/valuation/",
+      "date": "2026-12-30"
+    },
+    "fort23": {
+      "title": "ChatGPT creator OpenAI is reportedly earning $80 million a month",
+      "publisher": "Fortune（引述 The Information）",
+      "url": "https://fortune.com/2023/08/30/chatgpt-creator-openai-earnings-80-million-a-month-1-billion-annual-revenue-540-million-loss-sam-altman/",
+      "date": "2023-08-30"
+    },
+    "nyt24": {
+      "title": "OpenAI’s Soaring Revenue Shadowed by Billion-Dollar Losses, NYT Report Reveals",
+      "publisher": "The Deep Dive（引述《紐約時報》）",
+      "url": "https://thedeepdive.ca/openais-soaring-revenue-shadowed-by-billion-dollar-losses-nyt-report-reveals",
+      "date": "2024-09"
+    },
+    "codexkw": {
+      "title": "Codex is becoming a productivity tool for everyone",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/codex-for-knowledge-work",
+      "date": "2026-06"
+    },
+    "work": {
+      "title": "ChatGPT is now a partner for your most ambitious work",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
+      "date": "2026-07-09"
+    },
+    "rajic": {
+      "title": "OpenAI appoints Dali Rajic as Chief Revenue Officer",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/dali-rajic-chief-revenue-officer",
+      "date": "2026-08-13"
+    },
+    "dots": {
+      "title": "Introducing dots",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/introducing-dots",
+      "date": "2026-09-29"
+    },
+    "img26": {
+      "title": "Introducing Images 2.6",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/introducing-images-2-6",
+      "date": "2026-11-04"
+    },
+    "ads26": {
+      "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
+      "date": "2026-10-21"
+    },
+    "ads1b": {
+      "title": "A milestone in expanding access to AI",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
+      "date": "2026-08-31"
+    },
+    "adstw": {
+      "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
+      "date": "2026-09-23"
+    },
+    "hc22": {
+      "title": "ChatGPT makers mostly ex-Google, Meta, Apple employees",
+      "publisher": "Android Headlines",
+      "url": "https://www.androidheadlines.com/2023/02/chatgpt-makers-mostly-ex-google-meta-apple-employees.html",
+      "date": "2023-02"
+    },
+    "hc24": {
+      "title": "OpenAI’s leadership is in upheaval, but overall turnover is shockingly low",
+      "publisher": "Sherwood News",
+      "url": "https://sherwood.news/tech/openais-leadership-is-in-upheaval-but-overall-turnover-is-shockingly-low/",
+      "date": "2024-09"
+    },
+    "stock15": {
+      "title": "OpenAI Sets Record for Employee Stock Compensation",
+      "publisher": "NCEO（引述《華爾街日報》）",
+      "url": "https://www.nceo.org/employee-ownership-blog/openai-sets-record-for-employee-stock-compensation",
+      "date": "2026-01-02"
+    },
+    "hc26": {
+      "title": "OpenAI reportedly plans to double its workforce to 8,000 employees",
+      "publisher": "Engadget（引述《金融時報》）",
+      "url": "https://www.engadget.com/ai/openai-reportedly-plans-to-double-its-workforce-to-8000-employees-161028377.html",
+      "date": "2026-03-21"
+    },
+    "cliff": {
+      "title": "OpenAI Offers $1.5m Stock-Based Pay to Stop Meta Platforms from Poaching its Top Engineers",
+      "publisher": "TipRanks",
+      "url": "https://www.tipranks.com/news/openai-offers-1-5m-stock-based-pay-to-stop-meta-platforms-from-poaching-its-top-engineers",
+      "date": "2026-01"
+    },
+    "tender": {
+      "title": "OpenAI lets employees cash out another $7 billion in stock",
+      "publisher": "The Decoder（引述彭博）",
+      "url": "https://the-decoder.com/openai-lets-employees-cash-out-another-7-billion-in-stock/",
+      "date": "2026-08-11"
+    },
+    "job": {
+      "title": "Account Director, AI Natives & Startups（London）",
+      "publisher": "OpenAI 徵才頁",
+      "url": "https://openai.com/careers/account-director-ai-natives-and-startups-or-expansion-uki-london-uk/",
+      "date": "2026-12"
+    },
+    "exodus": {
+      "title": "How do we explain OpenAI’s executive exodus?",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/08/26/how-do-we-explain-openais-executive-exodus/",
+      "date": "2026-08-26"
+    },
+    "npr": {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "publisher": "NPR（OPB 刊載）",
+      "url": "https://www.opb.org/article/2026/12/19/former-employees-allege-ai-labs-set-safety-aside-to-win/",
+      "date": "2026-12-19"
+    },
+    "kc": {
+      "title": "Arvind KC appointed Chief People Officer",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/arvind-kc-chief-people-officer",
+      "date": "2026-02-24"
+    },
+    "jh": {
+      "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+      "date": "2026-11-03"
+    },
+    "sg5": {
+      "title": "OpenAI, Oracle, and SoftBank expand Stargate with five new AI data center sites",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/five-new-stargate-sites",
+      "date": "2025-09-23"
+    },
+    "mscont": {
+      "title": "The next chapter of the Microsoft–OpenAI partnership",
+      "publisher": "Microsoft",
+      "url": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/",
+      "date": "2025-10-28"
+    },
+    "msnp": {
+      "title": "The next phase of the Microsoft OpenAI partnership",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership",
+      "date": "2026-04-27"
+    },
+    "ms24": {
+      "title": "Microsoft recorded $10 billion in revenue from OpenAI",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/",
+      "date": "2026-10-28"
+    },
+    "amz": {
+      "title": "OpenAI and Amazon announce strategic partnership",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/amazon-partnership",
+      "date": "2026-02-27"
+    },
+    "amz2": {
+      "title": "OpenAI and Amazon announce strategic partnership",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-open-ai-strategic-partnership-investment",
+      "date": "2026-02-27"
+    },
+    "amd": {
+      "title": "AMD and OpenAI announce strategic partnership to deploy 6 gigawatts of AMD GPUs",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-amd-strategic-partnership",
+      "date": "2025-10-06"
+    },
+    "brcm": {
+      "title": "OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration",
+      "date": "2025-10-13"
+    },
+    "pike": {
+      "title": "OpenAI joins PORTS-Pike project",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-joins-ports-pike-project",
+      "date": "2026-08-17"
+    },
+    "pikenv": {
+      "title": "NVIDIA Guarantees SB Energy’s PORTS-Pike Technology Campus in Ohio",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-guarantees-sb-energy-s-ports-pike-technology-campus-in-ohio-to-exclusively-host-nvidia-ai-compute",
+      "date": "2026-08-17"
+    },
+    "jaltsmc": {
+      "title": "OpenAI、博通發表首款 AI 推理晶片 由台積電生產拚擺脫依賴輝達",
+      "publisher": "民報（引述路透）",
+      "url": "https://www.peoplenews.tw/articles/economic-news/39979",
+      "date": "2026-06-25"
+    },
+    "jalsb": {
+      "title": "OpenAI 自研 Jalapeño 晶片傳部署軟銀資料中心！點名台積電、鴻海、廣達",
+      "publisher": "鏈新聞 ABMedia（引述 The Information、經濟日報）",
+      "url": "https://abmedia.io/openai-jalapeno-softbank",
+      "date": "2026-12-03"
+    },
+    "samsk": {
+      "title": "Samsung and SK join OpenAI’s Stargate initiative to advance global AI infrastructure",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/samsung-and-sk-join-stargate",
+      "date": "2025-10-01"
+    },
+    "crwv": {
+      "title": "CoreWeave Has $22.4 Billion in OpenAI Contracts",
+      "publisher": "TIKR",
+      "url": "https://www.tikr.com/blog/coreweave-has-22-4-billion-in-openai-contracts-could-openais-cash-burn-threaten-its-growth",
+      "date": "2026"
+    },
+    "sbe": {
+      "title": "OpenAI and SoftBank Group partner with SB Energy",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/stargate-sb-energy-partnership",
+      "date": "2026-01-09"
+    },
+    "samdep": {
+      "title": "Samsung Electronics brings ChatGPT and Codex to employees",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment",
+      "date": "2026-06-21"
+    },
+    "goog": {
+      "title": "OpenAI models are coming to Google Cloud",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-models-google-cloud",
+      "date": "2026-10-21"
+    },
+    "tsmcinv": {
+      "title": "台積電董事會核准最多 5 億美元認購 Anthropic 股票，另有最多 5 億美元投 OpenAI 特別股",
+      "publisher": "INSIDE",
+      "url": "https://www.inside.com.tw/article/42881-tsmc-board-approves-anthropic-ipo-price-openai-preferred-stock-500-million-each",
+      "date": "2026-11-11"
+    },
+    "fox": {
+      "title": "OpenAI and Foxconn collaborate to strengthen U.S. manufacturing across the AI supply chain",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/openai-and-foxconn-collaborate",
+      "date": "2025-11-20"
+    },
+    "abil": {
+      "title": "Building the compute infrastructure for the Intelligence Age",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age",
+      "date": "2026-04-29"
+    },
+    "states": {
+      "title": "Eight US states sue OpenAI, alleging ChatGPT harms children",
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/states-sue-openai-chatgpt-children-safety",
+      "date": "2026-10"
+    },
+    "ads0": {
+      "title": "Testing ads in ChatGPT",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/testing-ads-in-chatgpt",
+      "date": "2026-08-11"
+    },
+    "careers": {
+      "title": "Careers at OpenAI（職缺清單）",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/careers/search/",
+      "date": "2026-12-30"
+    },
+    "sa1228": {
+      "title": "OpenAI burned $13.5B last quarter and trails Q4 revenue targets as investors doubt 2027 IPO",
+      "publisher": "StockAnalysis（引述《金融時報》）",
+      "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/",
+      "date": "2026-12-28"
+    },
+    "wsjmiss": {
+      "title": "OpenAI Reportedly Falls Nearly 20% Short of Internal Revenue Expectations",
+      "publisher": "Yahoo Finance（引述《華爾街日報》）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-falls-nearly-20-105843667.html",
+      "date": "2026-12"
+    },
+    "house": {
+      "title": "AI industry leaders to testify before US Congress amid mounting security concerns",
+      "publisher": "Euronews",
+      "url": "https://euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns",
+      "date": "2026-12-30"
+    },
+    "voy": {
+      "title": "Introducing OpenAI Voyager",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/voyager",
+      "date": "2026-12-21"
+    },
+    "menlo": {
+      "title": "2026: The State of Enterprise AI",
+      "publisher": "Menlo Ventures（Anthropic 股東）",
+      "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/",
+      "date": "2026-11-03"
+    },
+    "axhf": {
+      "title": "OpenAI says Hugging Face breach caused by one of its models",
+      "publisher": "Axios",
+      "url": "https://axios.com/2026/07/21/openai-says-hugging-face-breach-caused-by-one-its-models",
+      "date": "2026-07-21"
+    }
+  }
+}

@@ -1,0 +1,1098 @@
+{
+  "slug": "oracle",
+  "sites": {
+    "intro": "總部登記在德州奧斯汀，未來要搬到納許維爾。人員分散在各國，65% 不在美國，印度與羅馬尼亞都是大據點。資料中心約 181 處，幾乎都是租的，最大的幾座在德州、密西根、威斯康辛與新墨西哥州。",
+    "items": [
+      {
+        "name": "奧斯汀總部",
+        "city": "奧斯汀",
+        "country": "美國",
+        "lat": 30.243,
+        "lng": -97.722,
+        "kind": "總部",
+        "body": "2020 年底宣布由矽谷遷來。約 90 萬平方英尺，全部是自有物業。",
+        "src": [
+          "xk26",
+          "xwiki"
+        ]
+      },
+      {
+        "name": "納許維爾未來總部",
+        "city": "納許維爾",
+        "country": "美國",
+        "lat": 36.18,
+        "lng": -86.777,
+        "kind": "總部",
+        "body": "2026 年 11 月動工，占地約 78 英畝，另出 1.75 億美元蓋步行橋與公園，2030 年起啟用。",
+        "src": [
+          "xnash"
+        ]
+      },
+      {
+        "name": "紅木城園區",
+        "city": "紅木城",
+        "country": "美國",
+        "lat": 37.529,
+        "lng": -122.266,
+        "kind": "辦公室",
+        "body": "1989 到 2020 年的總部，六棟藍色玻璃塔圍著人工湖，原址是海洋世界遊樂園。",
+        "src": [
+          "xhq",
+          "xwiki"
+        ]
+      },
+      {
+        "name": "Abilene 園區",
+        "city": "阿比林",
+        "country": "美國",
+        "lat": 32.5,
+        "lng": -99.78,
+        "kind": "資料中心",
+        "body": "2026 年 12 月全部交付，八棟機房、45.5 萬顆輝達 GB200，專供 OpenAI 使用。",
+        "src": [
+          "xbax",
+          "xq2c"
+        ]
+      },
+      {
+        "name": "Shackelford 園區",
+        "city": "沙克爾福德郡",
+        "country": "美國",
+        "lat": 32.56,
+        "lng": -99.57,
+        "kind": "資料中心",
+        "body": "離 Abilene 約 20 公里，2027 年 1 月起交付，Epoch AI 估最終用電 1.4 GW。",
+        "src": [
+          "xep",
+          "xq2c"
+        ]
+      },
+      {
+        "name": "Saline 園區（The Barn）",
+        "city": "沙林鎮",
+        "country": "美國",
+        "lat": 42.13,
+        "lng": -83.85,
+        "kind": "資料中心",
+        "body": "三棟單層機房，每棟 55 萬平方英尺，2027 年夏天開始交付。施工需要 2,500 名以上工會工人。",
+        "src": [
+          "xsal",
+          "xq2c"
+        ]
+      },
+      {
+        "name": "Lighthouse 園區",
+        "city": "華盛頓港",
+        "country": "美國",
+        "lat": 43.41,
+        "lng": -87.89,
+        "kind": "資料中心",
+        "body": "位在威斯康辛州，預計有 4,000 多個營建工作、1,000 多個長期職缺，電網許可還在審。",
+        "src": [
+          "xlh",
+          "xq2c"
+        ]
+      },
+      {
+        "name": "Project Jupiter",
+        "city": "聖特雷莎",
+        "country": "美國",
+        "lat": 31.86,
+        "lng": -106.68,
+        "kind": "資料中心",
+        "body": "新墨西哥州沙漠裡的園區，規劃用最多 2.45 GW 燃料電池自行發電，空汙許可尚未核發。",
+        "src": [
+          "xblm",
+          "xq2c"
+        ]
+      },
+      {
+        "name": "Hillsboro 工廠",
+        "city": "希爾斯伯勒",
+        "country": "美國",
+        "lat": 45.54,
+        "lng": -122.93,
+        "kind": "生產",
+        "body": "租來的廠房，是公司自己經營的主要硬體製造廠。多數硬體仍交給代工夥伴生產。",
+        "src": [
+          "xk26"
+        ]
+      },
+      {
+        "name": "堪薩斯市園區",
+        "city": "堪薩斯市",
+        "country": "美國",
+        "lat": 38.967,
+        "lng": -94.52,
+        "kind": "辦公室",
+        "body": "電子病歷公司 Cerner 留下的園區。2026 年春天裁掉近 550 人，公司說園區不會關。",
+        "src": [
+          "xkc"
+        ]
+      },
+      {
+        "name": "瓜達拉哈拉開發中心",
+        "city": "瓜達拉哈拉",
+        "country": "墨西哥",
+        "lat": 20.7,
+        "lng": -103.41,
+        "kind": "研發",
+        "body": "逾 3,000 名技術人員，做 AI、自治資料庫與雲端應用，累計登記 48 件以上專利。",
+        "src": [
+          "xmx"
+        ]
+      },
+      {
+        "name": "印度開發據點",
+        "city": "班加羅爾",
+        "country": "印度",
+        "lat": 12.95,
+        "lng": 77.65,
+        "kind": "研發",
+        "body": "媒體估計印度約有 3 萬名員工；員工說 2026 年春天約 1.2 萬人被裁，公司未證實。",
+        "src": [
+          "xind"
+        ]
+      },
+      {
+        "name": "羅馬尼亞據點",
+        "city": "布加勒斯特",
+        "country": "羅馬尼亞",
+        "lat": 44.45,
+        "lng": 26.1,
+        "kind": "辦公室",
+        "body": "做工程與客戶服務，2026 年 5 月底有 4,237 人，6 月又通知約 500 人離職。",
+        "src": [
+          "xpx",
+          "xro"
+        ]
+      },
+      {
+        "name": "東京雲端區域",
+        "city": "東京",
+        "country": "日本",
+        "lat": 35.68,
+        "lng": 139.76,
+        "kind": "資料中心",
+        "body": "日本另有大阪區域。2024 年宣布十年內在日本投資逾 80 億美元，蓋雲端與 AI 設施。",
+        "src": [
+          "xreg",
+          "xjp"
+        ]
+      },
+      {
+        "name": "馬來西亞古來雲端區域",
+        "city": "古來",
+        "country": "馬來西亞",
+        "lat": 1.66,
+        "lng": 103.6,
+        "kind": "資料中心",
+        "body": "2024 年宣布在馬來西亞投資逾 65 億美元，公有雲區域現在已經上線。",
+        "src": [
+          "xreg",
+          "xmy"
+        ]
+      },
+      {
+        "name": "台灣甲骨文",
+        "city": "台北",
+        "country": "台灣",
+        "lat": 25.041,
+        "lng": 121.568,
+        "kind": "辦公室",
+        "body": "設在忠孝東路五段的辦公大樓 28 樓，2026 年 5 月底員工 251 人。",
+        "src": [
+          "xtw",
+          "xpx"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "關聯式資料庫",
+      "tag": "資料庫",
+      "lead": "把資料拆成好幾張表格，用編號互相連起來，要查什麼再拼回一張。",
+      "body": "早期每個程式都用自己的方式存資料，換個程式就讀不懂。IBM 的 Ted Codd 提出另一種做法：資料一律放進表格，每一列有自己的編號。客戶表記姓名地址，商品表記品名，訂單表只記客戶編號與商品編號。要出貨時，資料庫用編號把三張表對起來，拼出完整的一筆。客戶搬家只要改一個地方，所有訂單查到的都是新地址。使用者用 SQL 這種接近英文的語言說要什麼，不必管資料存在哪裡。限制是規則嚴格，資料量大、機器又多時，要保持處處一致就更費工。",
+      "why": "甲骨文 1979 年推出第一套商用 SQL 資料庫，比 IBM 還早。企業的帳務一旦放進來就很難搬走，維護支援費至今每年仍有 198 億美元。",
+      "diagram": null,
+      "src": [
+        "xrel",
+        "xcodd",
+        "xprof",
+        "xk26",
+        "xenc"
+      ]
+    },
+    {
+      "name": "讀寫互不等待",
+      "tag": "資料庫",
+      "lead": "有人在改帳時，另一個人照樣能算總帳，而且數字前後一致，不用排隊。",
+      "body": "銀行一邊有人轉帳，一邊有人在跑月報。資料庫若把整張表鎖起來，大家就得排隊；若不鎖，月報會讀到改了一半的數字。甲骨文的做法叫多版本讀取一致性：每次修改前，先把舊內容另存一份。查詢開始時記下當時的編號，讀到之後才改過的資料，就用留底把它還原成那一刻的樣子。所以讀的人不擋寫的人，寫的人也不擋讀的人，只有兩個人改同一列才要等。限制是留底空間會重複使用，報表跑太久，舊資料被蓋掉，查詢就會失敗。",
+      "why": "整天都有人交易的客戶，不必停下業務就能算總帳。資料庫仍是甲骨文的成長來源，最近一季營收增加 24%。",
+      "diagram": {
+        "type": "flow",
+        "title": "報表跑到一半，有人改了帳",
+        "steps": [
+          {
+            "icon": "search",
+            "label": "開始查詢",
+            "note": "記下此刻的編號"
+          },
+          {
+            "icon": "keyboard",
+            "label": "有人改帳",
+            "note": "同一時間寫入新數字"
+          },
+          {
+            "icon": "document",
+            "label": "舊值留底",
+            "note": "改之前的內容另存一份"
+          },
+          {
+            "icon": "puzzle",
+            "label": "還原舊版",
+            "note": "讀到改過的，就拼回舊值"
+          },
+          {
+            "icon": "chart",
+            "label": "報表完成",
+            "note": "全部是同一刻的數字"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "xmv",
+        "xq2c"
+      ]
+    },
+    {
+      "name": "多平面網路",
+      "tag": "AI 機房網路",
+      "lead": "讓每顆 AI 晶片同時接上好幾套互不相干的網路，一套塞車就走另一套。",
+      "body": "訓練 AI 時，幾十萬顆 GPU 要不停交換計算結果，一條線路出問題，整批工作就可能停下來，得從上一個存檔點重跑。甲骨文把這套網路叫 Acceleron：每張 GPU 網卡自己當小型交換器，同時接到多台交換器，每台屬於一套獨立的網路平面。某個平面故障或塞車，流量就移到其他平面。網路也因此少一層，省下設備、用電與延遲。維修或更新可以一次只停一個平面。距離仍是限制，機房得集中在兩公里半徑內，延遲才壓得低。",
+      "why": "GPU 停著等也要錢。工作不中斷，客戶用得久，甲骨文就能多收租金。這套網路最早用在 OpenAI 的 Abilene 園區，設計上最多可連 80 萬顆 GPU。",
+      "diagram": {
+        "type": "compare",
+        "title": "線路出問題時會怎樣",
+        "left": {
+          "title": "傳統網路",
+          "icon": "broken",
+          "points": [
+            "資料要經過三層交換器",
+            "一處故障，訓練可能停住",
+            "要從存檔點重新跑"
+          ]
+        },
+        "right": {
+          "title": "多平面",
+          "icon": "switch",
+          "points": [
+            "網卡同時接多套網路",
+            "壞一套，改走其他套",
+            "交換器少一層，更省電",
+            "可以一次只修一套"
+          ]
+        }
+      },
+      "src": [
+        "xz10"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下以美國員工為主，取自徵才網站與年報。甲骨文在其他國家另有一套，內容依當地規定調整。",
+    "items": [
+      {
+        "cat": "育兒與家庭",
+        "title": "有薪育嬰假",
+        "value": "14 週",
+        "body": "最多 14 週，生產的員工還可以另外請醫療假。家人需要照顧時，也有照顧假可請。",
+        "src": [
+          "xben"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "生育與收養補助",
+        "value": null,
+        "body": "不孕治療、代理孕母與收養都能申請費用補助，另外提供長者照護資源與兒童發展專家諮詢。",
+        "src": [
+          "xben"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "醫療、牙科與眼科",
+        "value": null,
+        "body": "可依家庭需要選方案，含線上看診與專家第二意見。心理諮商免費，內容保密。",
+        "src": [
+          "xben"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "退休金對等提撥",
+        "value": "50%",
+        "body": "員工存進 401(k) 退休帳戶的錢，公司加碼一半，以薪資的 6% 為上限。FY2026 共提撥 1.94 億美元。",
+        "src": [
+          "xk26"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "員工購股打折",
+        "value": "95 折",
+        "body": "每半年一次，用當時市價的 95% 買自家股票。FY2026 員工共買了約 100 萬股。",
+        "src": [
+          "xk26"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "有薪志工假",
+        "value": "40 小時",
+        "body": "每年最多 40 小時可以去當志工，薪水照領。FY2026 全球有 44,474 名志工參與。",
+        "src": [
+          "xben",
+          "xds"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "員工訓練",
+        "value": "420 萬小時",
+        "body": "FY2026 全體員工受訓時數，課程包含 AI、業務與管理。線上教材每月約有 260 萬次瀏覽。",
+        "src": [
+          "xk26"
+        ]
+      },
+      {
+        "cat": "工作方式",
+        "title": "混合與遠距",
+        "value": null,
+        "body": "徵才網站說部分職缺可以混合辦公或遠距，沒有列出每週要進辦公室幾天。",
+        "src": [
+          "xben"
+        ]
+      },
+      {
+        "cat": "其他",
+        "title": "員工急難救助",
+        "value": "55 筆",
+        "body": "員工遇到急難可以向互助基金申請。FY2026 核發 55 筆，共 14.3 萬美元。",
+        "src": [
+          "xds"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "亞馬遜",
+      "country": "美國",
+      "field": "雲端基礎設施",
+      "body": "全球最大的雲端業者。它的機房裡也裝了甲骨文的資料庫主機，賣給共同的客戶，既是對手也是通路。",
+      "metric": {
+        "label": "2026 Q3 全球雲端市占（Synergy）",
+        "value": "26%"
+      },
+      "src": [
+        "xsyn",
+        "xk26"
+      ]
+    },
+    {
+      "name": "微軟",
+      "country": "美國",
+      "field": "雲端與資料庫",
+      "body": "SQL Server 資料庫熱門度排第三。兩家也合作，Azure 能直接買甲骨文資料庫。",
+      "metric": {
+        "label": "2026 Q3 全球雲端市占（Synergy）",
+        "value": "19%"
+      },
+      "src": [
+        "xsyn",
+        "xdbe",
+        "xq2c",
+        "xk26"
+      ]
+    },
+    {
+      "name": "思愛普",
+      "country": "德國",
+      "field": "企業管理軟體",
+      "body": "管財務、採購與庫存的軟體，和甲骨文 Fusion 正面競爭。2026 年第三季營收約 115.4 億美元。",
+      "metric": {
+        "label": "2026 Q3 雲端營收年增",
+        "value": "26%"
+      },
+      "src": [
+        "xsap",
+        "xsap2"
+      ]
+    },
+    {
+      "name": "CoreWeave",
+      "country": "美國",
+      "field": "AI 算力出租",
+      "body": "專門出租輝達 GPU 的新興雲端，和甲骨文搶同一批 AI 公司。季營收年增 168%，手上訂單約 1,325 億美元。",
+      "metric": {
+        "label": "2026 Q3 營收",
+        "value": "36.6 億美元"
+      },
+      "src": [
+        "xcw"
+      ]
+    },
+    {
+      "name": "Epic Systems",
+      "country": "美國",
+      "field": "電子病歷",
+      "body": "美國醫院病歷系統第一名，2025 年又多了 77 家醫院。同一年甲骨文的 Oracle Health 少了 56 家。",
+      "metric": {
+        "label": "2025 年美國急性照護醫院市占",
+        "value": "43.7%"
+      },
+      "src": [
+        "xklas",
+        "xhit"
+      ]
+    },
+    {
+      "name": "Databricks",
+      "country": "美國",
+      "field": "資料分析平台",
+      "body": "企業拿它做資料分析與 AI。DB-Engines 統計，它是 442 套系統裡一年進步最多的，掉最多的是甲骨文。",
+      "metric": {
+        "label": "2026-12 熱門度分數年增",
+        "value": "+45.78"
+      },
+      "src": [
+        "xdbe"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "共同創辦人 Larry Ellison 持股 38.2%，遠超過任何機構。公司只有一種股票、一股一票，沒有特別投票權。他有 4.13 億股拿去質押借款。甲骨文 2026 年大量增發新股，他的比例從前一年的 40.6% 往下掉。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "Larry Ellison",
+        "type": "創辦人",
+        "pct": 38.2,
+        "note": "2026-09-21，含可行使認股權"
+      },
+      {
+        "name": "先鋒集團",
+        "type": "機構",
+        "pct": 6.2,
+        "note": "旗下五個申報單位合計"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 4.95,
+        "note": "依申報股數自行換算"
+      },
+      {
+        "name": "道富",
+        "type": "機構",
+        "pct": 2.6,
+        "note": null
+      },
+      {
+        "name": "Capital Research Global",
+        "type": "機構",
+        "pct": 2.2,
+        "note": null
+      },
+      {
+        "name": "Geode Capital",
+        "type": "機構",
+        "pct": 1.33,
+        "note": "依申報股數自行換算"
+      }
+    ],
+    "src": [
+      "xpx",
+      "x13f",
+      "xyh"
+    ]
+  },
+  "capital": {
+    "intro": "五年前，甲骨文花最多錢的地方是買回自家股票。現在幾乎全改投機房：FY2026 資本支出 556.6 億美元，是 FY2022 的 12 倍，買回股票只剩 1 億。研發費用每年小幅增加，股利照發。",
+    "rows": [
+      {
+        "fy": "FY2022",
+        "rnd": 72.2,
+        "capex": 45.1,
+        "buyback": 162.5,
+        "dividend": 34.6
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 86.2,
+        "capex": 87.0,
+        "buyback": 13.0,
+        "dividend": 36.7
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 89.2,
+        "capex": 68.7,
+        "buyback": 12.0,
+        "dividend": 43.9
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 98.6,
+        "capex": 212.2,
+        "buyback": 6.0,
+        "dividend": 47.4
+      },
+      {
+        "fy": "FY2026",
+        "rnd": 102.7,
+        "capex": 556.6,
+        "buyback": 1.0,
+        "dividend": 57.9
+      }
+    ],
+    "note": "財年結束於 5 月 31 日。資本支出是現金流量表的購置不動產與設備，不含資料中心租約。FY2026 股利含特別股。FY2027 資本支出公司預計 900 到 950 億美元，扣掉客戶預付款與供應商融資後約 700 億。",
+    "src": [
+      "xx",
+      "xk26",
+      "xq2r"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2022",
+      "name": "Cerner",
+      "value": 283,
+      "body": "美國第二大電子病歷公司，改名 Oracle Health。市占連三年下滑，正用 AI 重寫系統。",
+      "src": [
+        "xwiki",
+        "xklas",
+        "xhit"
+      ]
+    },
+    {
+      "year": "2005",
+      "name": "仁科（PeopleSoft）",
+      "value": 103,
+      "body": "人資與財務軟體商，敵意收購一年半才成功，一個月後裁掉 6,000 人。",
+      "src": [
+        "xwps",
+        "xnw"
+      ]
+    },
+    {
+      "year": "2016",
+      "name": "NetSuite",
+      "value": 93,
+      "body": "中小企業雲端財務軟體，現有逾 4.3 萬家客戶。Ellison 當時是它的大股東。",
+      "src": [
+        "xnw",
+        "xns",
+        "xel"
+      ]
+    },
+    {
+      "year": "2008",
+      "name": "BEA Systems",
+      "value": 85,
+      "body": "中介軟體 WebLogic 的開發商，負責讓各種企業程式互相溝通，現在還在賣。",
+      "src": [
+        "xnw",
+        "xwac",
+        "xk26"
+      ]
+    },
+    {
+      "year": "2010",
+      "name": "昇陽（Sun）",
+      "value": 74,
+      "body": "伺服器大廠，也是 Java 的發明者。甲骨文因此開始賣硬體，也接手 MySQL。",
+      "src": [
+        "xnw",
+        "xwac",
+        "xwiki",
+        "xwgo"
+      ]
+    },
+    {
+      "year": "2006",
+      "name": "Siebel",
+      "value": 58.5,
+      "body": "客戶關係管理軟體商，幫業務員記錄客戶往來，功能後來併入 Fusion。",
+      "src": [
+        "xnw",
+        "xwac",
+        "xwiki"
+      ]
+    },
+    {
+      "year": "2014",
+      "name": "MICROS",
+      "value": 53,
+      "body": "餐廳點餐與旅館管理系統商，讓甲骨文的軟體進到飯店櫃台與餐廳收銀台。",
+      "src": [
+        "xnw",
+        "xwac"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "TikTok 美國合資公司",
+      "value": null,
+      "body": "持股 15%，金額沒有公布，並與夥伴重新訓練推薦演算法。",
+      "src": [
+        "xwk",
+        "xk26"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "機房越蓋越多，用電一年增加七成。甲骨文說 2025 年已用再生能源抵足全部用電。不過蓋機房與買設備帶來的供應鏈排放同時大增。",
+    "items": [
+      {
+        "label": "FY2026 能源用量",
+        "value": "87.9 億度",
+        "note": "前一年 51.6 億度，增加 70%",
+        "src": [
+          "xds"
+        ]
+      },
+      {
+        "label": "FY2026 範疇一加二排放",
+        "value": "271.7 萬公噸",
+        "note": "依電網計算；抵掉綠電後 3.1 萬",
+        "src": [
+          "xds"
+        ]
+      },
+      {
+        "label": "FY2026 供應鏈排放（範疇三）",
+        "value": "1,423.5 萬公噸",
+        "note": "年增 62%，多來自設備與建材",
+        "src": [
+          "xds"
+        ]
+      },
+      {
+        "label": "公有雲用電的再生能源比例",
+        "value": "100%",
+        "note": "前一年是 92%",
+        "src": [
+          "xds"
+        ]
+      },
+      {
+        "label": "FY2025 電子廢棄物回收再利用率",
+        "value": "99.4%",
+        "note": "前一年是 99.8%",
+        "src": [
+          "xds"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Oracle 為什麼中文叫「甲骨文」？",
+      "a": "英文 oracle 是「神諭」，名字取自中情局的專案代號，和中國古文字無關。刻在龜甲獸骨上的商代文字，英文叫 oracle bone script，剛好也有 oracle。廣告雜誌 Ad Age 說，這是高層與中國區主管腦力激盪想到的，2002 年放進商標。",
+      "src": [
+        "xll",
+        "xphil"
+      ]
+    },
+    {
+      "q": "我平常會用到甲骨文嗎？",
+      "a": "多半是間接用到。你在星巴克或 MGM 飯店消費，背後的財務或訂房系統就有它的軟體；美國的 TikTok 由它參與把關；退伍軍人看病，病歷也存在它的系統裡。很多公司的內部系統是用 Java 寫的，那也是甲骨文的產品。",
+      "src": [
+        "xq2c",
+        "xwk",
+        "xva",
+        "xk26"
+      ]
+    },
+    {
+      "q": "它為什麼要借這麼多錢？",
+      "a": "AI 機房要先花錢，之後才慢慢收租。FY2026 資本支出 556.6 億美元，公司靠營業只賺進 319.8 億，差額得靠借款與賣新股補。2026 年 11 月底借款約 1,349 億美元。公司說 FY2028 下半年起，賺的錢就會多過蓋機房的錢。",
+      "src": [
+        "xx",
+        "xq10",
+        "xinv"
+      ]
+    },
+    {
+      "q": "Google 自己有機房，為什麼還跟對手租？",
+      "a": "執行長 Clay Magouyrk 的解釋是，自己蓋到能應付最高峰太貴，拿別人的機房當緩衝比較划算；有時自家機房還沒完工，甲骨文剛好有。Google 要租它的 GPU 來跑 Gemini，2027 年起也把自家 TPU 晶片放進甲骨文機房。",
+      "src": [
+        "xq2c",
+        "xtpu"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "披薩外送員管過公司的帳",
+      "body": "Ellison 回憶，創業時常叫披薩，聊天發現外送員 John Camp 在念會計，就請他辭職來當財務主管，後來他改當軟體工程師。",
+      "src": [
+        "xphil"
+      ]
+    },
+    {
+      "title": "做資料庫是擲硬幣決定的？",
+      "body": "共同創辦人 Bob Miner 說，當年有中情局資料庫與編譯器兩個案子，三人擲硬幣選。老同事不太信，認為 Ellison 早就想好了。",
+      "src": [
+        "xchm"
+      ]
+    },
+    {
+      "title": "在協和號客機上發表新產品",
+      "body": "早期員工 Ken Jacobs 說，宣布 Oracle7 時，公司請記者與分析師搭協和號繞一圈，在天上吃晚餐，強調產品速度快。",
+      "src": [
+        "xchm"
+      ]
+    },
+    {
+      "title": "老總部演過魔鬼終結者的反派",
+      "body": "紅木城的玻璃塔在 2015 年電影《魔鬼終結者：創世契機》裡，扮演製造天網的 Cyberdyne 公司；1999 年也在《變人》出現過。",
+      "src": [
+        "xwiki"
+      ]
+    },
+    {
+      "title": "帆船上裝了比客機還大的翅膀",
+      "body": "Ellison 的船隊 2010 年贏得美洲盃帆船賽，船上的硬式翼帆高 58 公尺，比波音 747 的機翼大八成，後來還加高到 68 公尺。",
+      "src": [
+        "xusa",
+        "xwiki"
+      ]
+    }
+  ],
+  "sources": {
+    "xk26": {
+      "title": "Oracle 2026 Annual Report (Form 10-K for the fiscal year ended May 31, 2026)",
+      "publisher": "Oracle 投資人關係",
+      "url": "https://s23.q4cdn.com/440135859/files/doc_downloads/2026/09/10K_Bookmarked.pdf",
+      "date": "2026-06-22"
+    },
+    "xpx": {
+      "title": "Oracle 2026 Proxy Statement",
+      "publisher": "Oracle 投資人關係",
+      "url": "https://s23.q4cdn.com/440135859/files/doc_downloads/2026/09/Proxy-Statement-2026_Bookmarked.pdf",
+      "date": "2026-09-25"
+    },
+    "xq2c": {
+      "title": "Oracle Q2 FY2027 Earnings Call Corrected Transcript",
+      "publisher": "Oracle 投資人關係",
+      "url": "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf",
+      "date": "2026-12-14"
+    },
+    "xq2r": {
+      "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+      "publisher": "Oracle 投資人關係",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion",
+      "date": "2026-12-14"
+    },
+    "xq10": {
+      "title": "Oracle Corporation Form 10-Q for the quarter ended November 30, 2026",
+      "publisher": "Oracle（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "date": "2026-12-15"
+    },
+    "xinv": {
+      "title": "Oracle Investor Day 2026: Accelerating Value Creation",
+      "publisher": "Oracle（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538dex991.htm",
+      "date": "2026-10-28"
+    },
+    "xx": {
+      "title": "Oracle Corporation Company Facts (XBRL)",
+      "publisher": "美國證券交易委員會",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+      "date": "2026-12-15"
+    },
+    "xnash": {
+      "title": "Oracle Celebrates Groundbreaking on Future Global Headquarters in Nashville",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/news/announcement/oracle-celebrates-groundbreaking-on-future-global-headquarters-in-nashville-2026-11-10/",
+      "date": "2026-11-10"
+    },
+    "xhq": {
+      "title": "Oracle Headquarters: Not Just a Place to Work",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/us/corporate/citizenship/introduction/oracle-hq-1886321.html",
+      "date": null
+    },
+    "xwiki": {
+      "title": "Oracle Corporation",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+      "date": null
+    },
+    "xbax": {
+      "title": "Oracle Delivers 832MW Abilene Stargate Campus to OpenAI Ahead of Schedule",
+      "publisher": "Baxtel",
+      "url": "https://baxtel.com/news/oracle-delivers-832mw-abilene-stargate-campus-to-openai-ahead-of-schedule",
+      "date": "2026-12-16"
+    },
+    "xep": {
+      "title": "OpenAI Stargate Shackelford",
+      "publisher": "Epoch AI",
+      "url": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-shackelford",
+      "date": "2026-07-08"
+    },
+    "xsal": {
+      "title": "Oracle, Related Digital, Blackstone, OpenAI, Walbridge and Governor Whitmer Celebrate Construction of Stargate Campus in Saline Township",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/news/announcement/related-digital-oracle-openai-walbridge-and-governor-whitmer-celebrate-construction-of-stargate-campus-in-saline-township-2026-06-01/",
+      "date": "2026-06-01"
+    },
+    "xlh": {
+      "title": "Oracle and Vantage Launch Campaign Highlighting Commitments to Wisconsin",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/news/announcement/oracle-and-vantage-launch-campaign-highlighting-commitments-to-wisconsin-2026-09-17/",
+      "date": "2026-09-17"
+    },
+    "xblm": {
+      "title": "Oracle, BorderPlex, and Bloom Energy to Power Project Jupiter with Cleaner, Water-Efficient Fuel Cell Technology",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
+      "date": "2026-04-27"
+    },
+    "xkc": {
+      "title": "Oracle lays off more than 500 employees at Kansas City campus",
+      "publisher": "KCTV5",
+      "url": "https://www.kctv5.com/2026/04/01/oracle-lays-off-more-than-500-employees-kansas-city-campus/",
+      "date": "2026-04-01"
+    },
+    "xmx": {
+      "title": "Oracle impulsa el crecimiento tecnológico en Jalisco con la creación de 500 empleos anuales hasta 2026",
+      "publisher": "Mexico Industry",
+      "url": "https://mexicoindustry.com/noticia/oracle-impulsa-el-crecimiento-tecnologico-en-jalisco-con-la-creacion-de-500-empleos-anuales-hasta-2026",
+      "date": "2025"
+    },
+    "xind": {
+      "title": "Oracle Fires 12,000 in India, More Cuts Expected Within a Month",
+      "publisher": "Outlook Business",
+      "url": "https://www.outlookbusiness.com/corporate/oracle-fires-12000-in-india-more-cuts-expected-within-a-month",
+      "date": "2026-04-01"
+    },
+    "xro": {
+      "title": "Oracle cuts about 500 jobs in Romania as AI restructuring rolls on",
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/oracle-romania-500-layoffs-ai-restructuring",
+      "date": "2026-06-25"
+    },
+    "xreg": {
+      "title": "Public Cloud Regions",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/cloud/public-cloud-regions/",
+      "date": "2026"
+    },
+    "xjp": {
+      "title": "Oracle to invest over $8 billion in Japan in cloud computing, AI",
+      "publisher": "The Star（路透）",
+      "url": "https://www.thestar.com.my/tech/tech-news/2024/04/18/oracle-to-invest-over-8-billion-in-japan-in-cloud-computing-ai",
+      "date": "2024-04-18"
+    },
+    "xmy": {
+      "title": "Oracle to Invest in AI and Cloud Computing in Malaysia",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/news/announcement/oracle-to-invest-in-ai-and-cloud-computing-in-malaysia-2024-10-02/",
+      "date": "2024-10-02"
+    },
+    "xtw": {
+      "title": "Oracle 聯絡人",
+      "publisher": "Oracle 台灣",
+      "url": "https://www.oracle.com/tw/corporate/contact/",
+      "date": null
+    },
+    "xrel": {
+      "title": "What Is a Relational Database (RDBMS)?",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/database/what-is-a-relational-database/",
+      "date": null
+    },
+    "xprof": {
+      "title": "Oracle's 30th Anniversary (Profit Magazine)",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/us/corporate/profit/p27anniv-timeline-151918.pdf",
+      "date": "2007-05"
+    },
+    "xmv": {
+      "title": "Database Concepts: Data Concurrency and Consistency",
+      "publisher": "Oracle",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/data-concurrency-and-consistency.html",
+      "date": null
+    },
+    "xz10": {
+      "title": "Oracle Unveils Next-Generation Oracle Cloud Infrastructure Zettascale10 Cluster for AI",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/news/announcement/ai-world-oracle-unveils-next-generation-oci-zettascale10-cluster-for-ai-2025-10-14/",
+      "date": "2025-10-14"
+    },
+    "xben": {
+      "title": "Your benefits, your way",
+      "publisher": "Oracle 徵才",
+      "url": "https://www.oracle.com/careers/life-at-oracle/benefits/",
+      "date": "2026"
+    },
+    "xds": {
+      "title": "Oracle Environmental and Social Impact FY26 Datasheet",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/a/ocom/docs/social-impact-datasheet.pdf",
+      "date": "2026-10-15"
+    },
+    "xsyn": {
+      "title": "Cloud Revenue Hits $168B as AI Capacity Expands",
+      "publisher": "Data Center Knowledge（引用 Synergy Research）",
+      "url": "https://datacenterknowledge.com/cloud/cloud-revenue-hits-168b-as-ai-capacity-expands",
+      "date": "2026-11-03"
+    },
+    "xsap": {
+      "title": "SAP posts strong Q3 on cloud growth",
+      "publisher": "Constellation Research",
+      "url": "https://www.constellationr.com/insights/news/sap-posts-strong-q3-cloud-growth",
+      "date": "2026-10-21"
+    },
+    "xcw": {
+      "title": "CoreWeave: Record Q3 Revenue Reaches $3.66 Billion As Backlog Grows To $132.5 Billion",
+      "publisher": "Pulse 2.0",
+      "url": "https://pulse2.com/coreweave-record-q3-revenue-reaches-3-66-billion-as-backlog-grows-to-132-5-billion/",
+      "date": "2026-11-11"
+    },
+    "xklas": {
+      "title": "Health systems delay EHR purchases amid uncertainty, rising AI investment",
+      "publisher": "Healthcare Dive",
+      "url": "https://www.healthcaredive.com/news/Health-systems-delay-EHR-purchases-amid-uncertainty-rising-AI-investment/879696/",
+      "date": "2026-05"
+    },
+    "xhit": {
+      "title": "KLAS 2026 EHR Market Share Report: Epic Gains as Oracle Health Faces Third Year of Losses",
+      "publisher": "HIT Consultant",
+      "url": "https://hitconsultant.net/2026/05/14/klas-2026-ehr-market-share-report/",
+      "date": "2026-05-14"
+    },
+    "xdbe": {
+      "title": "Most Popular Databases Going Into 2027（DB-Engines 資料）",
+      "publisher": "DEV.co",
+      "url": "https://dev.co/statistics/most-popular-databases",
+      "date": "2026-12"
+    },
+    "x13f": {
+      "title": "Who Holds Oracle (ORCL)? Top 13F Holders at Q3 2026",
+      "publisher": "sec-api.io",
+      "url": "https://sec-api.io/insights/who-holds-oracle-orcl-top-13f-holders-at-q3-2026-ellison-38-2-227-2m-new-shares-sec-filing-analysis",
+      "date": "2026-12-14"
+    },
+    "xyh": {
+      "title": "Oracle Corporation (ORCL) Holders",
+      "publisher": "Yahoo Finance",
+      "url": "https://ca.finance.yahoo.com/quote/ORCL/holders/",
+      "date": "2026-09-30"
+    },
+    "xnw": {
+      "title": "A look at Oracle's 10 biggest acquisitions",
+      "publisher": "Network World",
+      "url": "https://www.networkworld.com/article/3101876/a-look-at-oracle-s-10-biggest-acquisitions.html",
+      "date": "2016-07-28"
+    },
+    "xwac": {
+      "title": "List of acquisitions by Oracle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_acquisitions_by_Oracle",
+      "date": null
+    },
+    "xwps": {
+      "title": "PeopleSoft",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/PeopleSoft",
+      "date": null
+    },
+    "xel": {
+      "title": "Larry Ellison",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Larry_Ellison",
+      "date": null
+    },
+    "xns": {
+      "title": "Oracle NetSuite Brings New AI Innovations to Southeast Asia",
+      "publisher": "Oracle NetSuite",
+      "url": "https://www.oracle.com/ph/news/announcement/oracle-netsuite-brings-new-ai-innovations-to-southeast-asia-2026-04-28/",
+      "date": "2026-04-28"
+    },
+    "xwk": {
+      "title": "TikTok finalizes deal creating US version",
+      "publisher": "The Week",
+      "url": "https://theweek.com/tech/tiktok-finalizes-deal-us-version",
+      "date": "2026-01-23"
+    },
+    "xll": {
+      "title": "Language Log: Oracle",
+      "publisher": "賓州大學 Language Log",
+      "url": "https://languagelog.ldc.upenn.edu/nll/?p=11207",
+      "date": null
+    },
+    "xva": {
+      "title": "VA completes 2026 EHR system deployments with final two site go-lives",
+      "publisher": "Nextgov/FCW",
+      "url": "https://www.nextgov.com/modernization/2026/10/va-completes-2026-ehr-system-deployments-final-two-site-go-lives/416823/",
+      "date": "2026-10-26"
+    },
+    "xphil": {
+      "title": "Ellison recounts early days of Oracle",
+      "publisher": "Philstar",
+      "url": "https://www.philstar.com/business/technology/2007/11/26/29693/ellison-recounts-early-days-oracle",
+      "date": "2007-11-26"
+    },
+    "xchm": {
+      "title": "RDBMS Workshop: Oracle",
+      "publisher": "電腦歷史博物館",
+      "url": "https://archive.computerhistory.org/resources/access/text/2012/12/102746581-05-01-acc.pdf",
+      "date": "2007-06-12"
+    },
+    "xusa": {
+      "title": "USA-17",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/USA-17",
+      "date": null
+    },
+    "xcodd": {
+      "title": "Edgar F. Codd",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Edgar_F._Codd",
+      "date": null
+    },
+    "xwgo": {
+      "title": "Google LLC v. Oracle America, Inc.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Google_LLC_v._Oracle_America,_Inc.",
+      "date": null
+    },
+    "xenc": {
+      "title": "Oracle Corporation",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/oracle-corporation",
+      "date": null
+    },
+    "xsap2": {
+      "title": "Re-invention all over again: SAP pushes past €10 billion revenue in record quarter",
+      "publisher": "diginomica",
+      "url": "https://diginomica.com/re-invention-all-over-again-sap-pushes-past-eur10-billion-revenue-record-quarter",
+      "date": "2026-10"
+    },
+    "xtpu": {
+      "title": "Oracle Brings Google TPUs to Oracle Cloud Infrastructure",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/",
+      "date": "2026-10-27"
+    }
+  }
+}

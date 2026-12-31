@@ -1,0 +1,1754 @@
+{
+  "slug": "disney",
+  "nameZh": "迪士尼",
+  "nameEn": "Disney",
+  "legal": "The Walt Disney Company",
+  "ticker": "NYSE: DIS",
+  "listed": true,
+  "ipo": {
+    "date": "1940-04-02",
+    "note": "首次公開發行可轉換特別股 15.5 萬股，每股 25 美元；普通股 1957-11-12 在紐約證交所掛牌，承銷價 13.88 美元"
+  },
+  "founded": "1923-10-16",
+  "founders": [
+    "Walt Disney",
+    "Roy O. Disney"
+  ],
+  "hq": {
+    "zh": "美國加州柏本克",
+    "lat": 34.156,
+    "lng": -118.325
+  },
+  "ceo": {
+    "name": "Josh D'Amaro",
+    "since": "2026-03",
+    "note": "原本掌管樂園與郵輪事業，接替 Bob Iger"
+  },
+  "tagline": "賣故事與角色：電影、串流、體育轉播、樂園、郵輪與授權商品",
+  "summary": "迪士尼靠故事與角色賺錢，同一個角色會出現在電影、串流、樂園、郵輪和玩具上。2026 財年營收 1,023.4 億美元，首度突破 1,000 億；三大事業部的獲利有 57% 來自樂園與體驗。串流的營業利益一年增加近一倍，有線電視頻道則持續流失訂戶。2026 年 3 月 Josh D'Amaro 接任執行長，同一年裁員好幾輪，也花 90 億美元買回自家股票。",
+  "asOf": "2026-12-30",
+  "facts": [
+    {
+      "label": "FY2026 營收",
+      "value": "1,023.4 億美元",
+      "note": "年增 8.4%；這個財年多算一週，共 53 週",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "label": "FY2026 淨利",
+      "value": "99.0 億美元",
+      "note": "年減 20%，前一年有 Hulu 帶來的一次性稅務利益",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "label": "樂園與體驗營業利益",
+      "value": "111.9 億美元",
+      "note": "占三大事業部合計 197.3 億的 57%",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "label": "樂園入園人次",
+      "value": "約 1.47 億",
+      "note": "2025 年，TEA 估計，含授權經營的東京",
+      "src": [
+        "tea"
+      ]
+    },
+    {
+      "label": "員工",
+      "value": "約 23.4 萬人",
+      "note": "2026 財年底；美國約 17.3 萬人",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "約 0.23 兆美元",
+      "note": "2026-12-29；2020 年底曾到 0.33 兆",
+      "src": [
+        "cmc",
+        "samc"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "迪士尼從一間租來的小辦公室做動畫短片起家，每次有了賣座角色，就把它搬到下一種生意：先是商品與電視，再來是樂園、郵輪和串流。華特過世後公司一度低迷，1984 年起靠新經營團隊與一連串併購重新長大。",
+    "eras": [
+      {
+        "years": "1923–1940",
+        "title": "叔叔家的車庫起家，押注第一部動畫長片",
+        "body": "1923 年華特·迪士尼搬到洛杉磯，借住叔叔家，在車庫裡做動畫，10 月初改租一家房仲公司的後半間。10 月 16 日他簽下《愛麗絲喜劇》合約，與哥哥洛伊合開工作室。1928 年米奇以有聲短片《汽船威利號》走紅。1937 年《白雪公主》花費 140 萬美元、動用逾 750 位畫師，成為當時最賣座的電影。",
+        "src": [
+          "d23k",
+          "wdfm",
+          "d23h",
+          "d23sw"
+        ]
+      },
+      {
+        "years": "1941–1966",
+        "title": "戰後靠電視籌錢，蓋出第一座迪士尼樂園",
+        "body": "1941 年約 300 名動畫師罷工五週，二戰又讓海外票房縮水，公司接連虧錢。1950 年《仙履奇緣》賣座，才喘過氣來。1954 年起迪士尼在 ABC 製播電視節目，替樂園籌錢兼打廣告。1955 年加州迪士尼樂園開幕，造價 1,700 萬美元。1966 年 12 月華特過世，享年 65 歲。",
+        "src": [
+          "wiki",
+          "d23h",
+          "d23dl",
+          "w125"
+        ]
+      },
+      {
+        "years": "1967–1983",
+        "title": "佛羅里達與東京開園，電影卻走下坡",
+        "body": "洛伊接手完成弟弟的計畫，1971 年 10 月佛羅里達的華特迪士尼世界開幕，他兩個多月後過世。1982 年 EPCOT 開幕，那年公司獲利有 69% 來自樂園。1983 年東京迪士尼樂園開幕，由日本的東方樂園公司擁有並經營，迪士尼收權利金。同時期看家庭片的觀眾變少，電影部門表現低迷。",
+        "src": [
+          "d23h",
+          "wiki",
+          "k26"
+        ]
+      },
+      {
+        "years": "1984–2004",
+        "title": "擋下惡意收購，動畫復興再買下 ABC",
+        "body": "1984 年投資人 Saul Steinberg 想買下公司，迪士尼花約 3.26 億美元買回他的持股。Michael Eisner 隨後接任執行長，靠《小美人魚》《獅子王》重振動畫，十年內市值從約 20 億升到 220 億美元。1992 年巴黎園區開幕，1996 年以 190 億美元併購大都會／ABC。",
+        "src": [
+          "wiki",
+          "d23h"
+        ]
+      },
+      {
+        "years": "2005–2026",
+        "title": "買下皮克斯、漫威與福斯，轉向串流",
+        "body": "Bob Iger 2005 年接執行長，14 年內買下皮克斯、漫威、盧卡斯影業與 21 世紀福斯。2019 年 Disney+ 上線，隔年疫情讓樂園關門，公司裁掉 3.2 萬人，虧損 28.6 億美元。Iger 2022 年回任，再裁 7,000 人；2026 年 3 月 Josh D'Amaro 接棒。",
+        "src": [
+          "wiki",
+          "ar20",
+          "iger",
+          "cut23",
+          "dam"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1923-10-16",
+        "title": "簽下《愛麗絲喜劇》合約，公司誕生",
+        "body": "發行商 M. J. Winkler 訂下系列短片。公司把這天當作生日，當時叫迪士尼兄弟卡通工作室。",
+        "kind": "founding",
+        "src": [
+          "d23h",
+          "wdfm"
+        ]
+      },
+      {
+        "date": "1928-11-18",
+        "title": "《汽船威利號》在紐約首映",
+        "body": "聲音與畫面同步的米奇短片，在殖民戲院上映後一炮而紅。",
+        "kind": "product",
+        "src": [
+          "d23h"
+        ]
+      },
+      {
+        "date": "1937-12-21",
+        "title": "《白雪公主》首映",
+        "body": "公司第一部動畫長片，做了三年，事前有人笑稱是「迪士尼的蠢事」，結果大賣。",
+        "kind": "product",
+        "src": [
+          "d23sw",
+          "wiki"
+        ]
+      },
+      {
+        "date": "1940-04-02",
+        "title": "發行特別股籌錢",
+        "body": "15.5 萬股可轉換特別股，每股 25 美元。普通股到 1957 年 11 月才在紐約證交所掛牌。",
+        "kind": "finance",
+        "src": [
+          "mpd",
+          "gs"
+        ]
+      },
+      {
+        "date": "1955-07-17",
+        "title": "加州迪士尼樂園開幕",
+        "body": "蓋在安納罕的柳橙園上，開幕式由 ABC 電視直播。",
+        "kind": "infra",
+        "src": [
+          "d23dl",
+          "wiki"
+        ]
+      },
+      {
+        "date": "1966-12-15",
+        "title": "華特·迪士尼過世",
+        "body": "享年 65 歲，佛羅里達的新樂園還在規劃，由哥哥洛伊接手。",
+        "kind": "people",
+        "src": [
+          "d23h",
+          "w125"
+        ]
+      },
+      {
+        "date": "1971-10-01",
+        "title": "佛州華特迪士尼世界開幕",
+        "body": "第一座園區是魔法王國，另有旅館、露營區與高爾夫球場。",
+        "kind": "infra",
+        "src": [
+          "d23h"
+        ]
+      },
+      {
+        "date": "1983-04-15",
+        "title": "東京迪士尼樂園開幕",
+        "body": "美國以外的第一座，日本公司出資經營，迪士尼授權。",
+        "kind": "infra",
+        "src": [
+          "d23h",
+          "k26"
+        ]
+      },
+      {
+        "date": "1984",
+        "title": "Eisner 與 Wells 接手經營",
+        "body": "兩名外部投資人想收購拆分公司，新團隊上任後風波平息。",
+        "kind": "people",
+        "src": [
+          "d23h"
+        ]
+      },
+      {
+        "date": "1992-04-12",
+        "title": "巴黎園區開幕",
+        "body": "當時叫歐洲迪士尼，第一年吸引近 1,100 萬人次。",
+        "kind": "infra",
+        "src": [
+          "d23h",
+          "wiki"
+        ]
+      },
+      {
+        "date": "1996",
+        "title": "完成併購大都會／ABC",
+        "body": "花 190 億美元，拿到 ABC 電視網、10 家電視台與體育台 ESPN。",
+        "kind": "deal",
+        "src": [
+          "d23h",
+          "wiki"
+        ]
+      },
+      {
+        "date": "1998-07-30",
+        "title": "第一艘郵輪「迪士尼魔法號」首航",
+        "body": "航行加勒比海，停靠公司買下的巴哈馬私人島嶼 Castaway Cay。",
+        "kind": "product",
+        "src": [
+          "wiki",
+          "d23h"
+        ]
+      },
+      {
+        "date": "2006-01-24",
+        "title": "宣布以 74 億美元買皮克斯",
+        "body": "全部以股票支付，5 月完成。《玩具總動員》的團隊從合作夥伴變成自家人。",
+        "kind": "deal",
+        "src": [
+          "pix",
+          "d23h"
+        ]
+      },
+      {
+        "date": "2009-12-31",
+        "title": "買下漫威完成",
+        "body": "交易金額約 40 億美元，取得鋼鐵人、美國隊長等角色。",
+        "kind": "deal",
+        "src": [
+          "mvl",
+          "mvl0"
+        ]
+      },
+      {
+        "date": "2012-10-30",
+        "title": "宣布以 40.5 億美元買盧卡斯影業",
+        "body": "拿到《星際大戰》與特效公司光影魔幻工業。",
+        "kind": "deal",
+        "src": [
+          "luc",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2016-06-16",
+        "title": "上海迪士尼樂園開幕",
+        "body": "迪士尼持股 43%，其餘由上海申迪集團持有。",
+        "kind": "infra",
+        "src": [
+          "wiki",
+          "k26"
+        ]
+      },
+      {
+        "date": "2019-03-20",
+        "title": "21 世紀福斯併購案生效",
+        "body": "總對價 695 億美元，取得《辛普森家庭》《阿凡達》與 Hulu 控制權。",
+        "kind": "deal",
+        "src": [
+          "fox",
+          "ar19"
+        ]
+      },
+      {
+        "date": "2019-11-12",
+        "title": "Disney+ 在美、加、荷上線",
+        "body": "一天內超過 1,000 萬人註冊，其中包含免費試用。",
+        "kind": "product",
+        "src": [
+          "dplus",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2022-11-20",
+        "title": "Bob Iger 回任執行長",
+        "body": "接替上任不到三年的 Bob Chapek，董事會要他兩年內培養接班人。",
+        "kind": "people",
+        "src": [
+          "iger",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2026-03-18",
+        "title": "Josh D'Amaro 接任執行長",
+        "body": "在公司 28 年，原掌管樂園與郵輪。Dana Walden 同時出任總裁暨創意長。",
+        "kind": "people",
+        "src": [
+          "dam",
+          "k26"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "1984",
+      "value": 0.002,
+      "note": "Eisner 接手時約 20 億美元",
+      "src": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "1994",
+      "value": 0.022,
+      "note": "十年後約 220 億美元，《獅子王》那年上映",
+      "src": [
+        "wiki"
+      ]
+    },
+    {
+      "date": "2008-12-31",
+      "value": 0.042,
+      "note": "金融海嘯，一年少掉三成",
+      "src": [
+        "samc"
+      ]
+    },
+    {
+      "date": "2015-12-31",
+      "value": 0.174,
+      "note": "七年變成四倍多，漫威與《星際大戰》電影接連賣座",
+      "src": [
+        "samc"
+      ]
+    },
+    {
+      "date": "2020-12-31",
+      "value": 0.328,
+      "note": "樂園關門，但 Disney+ 上線不到一年就有 7,370 萬訂戶",
+      "src": [
+        "samc",
+        "ar20"
+      ]
+    },
+    {
+      "date": "2022-12-30",
+      "value": 0.158,
+      "note": "串流一年虧 40 億美元，市值兩年少掉一半",
+      "src": [
+        "samc",
+        "ar22"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "value": 0.23,
+      "note": "比 2025 年底高約 13%",
+      "src": [
+        "cmc",
+        "samc"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "財年結束於最接近 9 月 30 日的星期六。FY2026 有 53 週，公司估計多出的一週帶來約 16 億美元營收。淨利是歸屬迪士尼股東的部分。FY2019 起併入 21 世紀福斯。",
+    "rows": [
+      {
+        "fy": "FY2012",
+        "revenue": 422.8,
+        "netIncome": 56.8
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 450.4,
+        "netIncome": 61.4
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 488.1,
+        "netIncome": 75.0
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 524.7,
+        "netIncome": 83.8
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 556.3,
+        "netIncome": 93.9
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 551.4,
+        "netIncome": 89.8
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 594.3,
+        "netIncome": 126.0
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 696.1,
+        "netIncome": 110.5
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 653.9,
+        "netIncome": -28.6
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 674.2,
+        "netIncome": 20.0
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 827.2,
+        "netIncome": 31.5
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 889.0,
+        "netIncome": 23.5
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 913.6,
+        "netIncome": 49.7
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 944.3,
+        "netIncome": 124.0
+      },
+      {
+        "fy": "FY2026",
+        "revenue": 1023.4,
+        "netIncome": 99.0
+      }
+    ],
+    "src": [
+      "ar16",
+      "ar18",
+      "ar21",
+      "ar24",
+      "k26"
+    ]
+  },
+  "latestQuarter": {
+    "label": "FY2026 Q4（2026-06-28 至 10-03，14 週）",
+    "revenue": 259.5,
+    "yoy": 15.5,
+    "netIncome": 26.1,
+    "grossMargin": null,
+    "opMargin": null,
+    "src": [
+      "er"
+    ]
+  },
+  "segments": [
+    {
+      "id": "business",
+      "title": "依事業部",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "娛樂",
+          "value": 459.0,
+          "prev": 420.2,
+          "desc": "電影、串流與一般電視頻道。串流訂戶與月費增加，《動物方城市2》等片帶動票房。"
+        },
+        {
+          "name": "樂園與體驗",
+          "value": 395.7,
+          "prev": 361.6,
+          "desc": "樂園、旅館、郵輪與授權商品。人均門票收入增加 5%，兩艘新郵輪加入營運。"
+        },
+        {
+          "name": "體育",
+          "value": 168.7,
+          "prev": 162.5,
+          "desc": "以 ESPN 為主。授權費率調漲，加上併入 NFL Network，抵銷訂戶減少與 UFC 轉播權到期。"
+        }
+      ],
+      "note": "採對外營收，已扣掉部門之間互相支付的 24.2 億美元，合計等於總營收。營業利益依序是娛樂 54.4 億、樂園與體驗 111.9 億、體育 30.9 億美元。",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "id": "source",
+      "title": "依收入來源",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "訂閱費與頻道授權費",
+          "value": 416.9,
+          "prev": 377.8,
+          "desc": "串流訂戶付的月費，加上有線與網路電視業者按訂戶數付的頻道費，占營收四成。"
+        },
+        {
+          "name": "樂園門票",
+          "value": 127.1,
+          "prev": 117.1,
+          "desc": "含付費快速通關。增加的金額多半來自票價，入園人次只貢獻約 1 個百分點。"
+        },
+        {
+          "name": "廣告",
+          "value": 115.3,
+          "prev": 111.2,
+          "desc": "ABC、ESPN 與串流的廣告。體育廣告單價上漲 7%，娛樂類廣告單價則下滑。"
+        },
+        {
+          "name": "旅館、郵輪與度假",
+          "value": 105.4,
+          "prev": 92.1,
+          "desc": "成長最快的一塊，增加 14%，主因是郵輪載客天數變多。"
+        },
+        {
+          "name": "商品與餐飲",
+          "value": 103.3,
+          "prev": 96.4,
+          "desc": "在樂園、郵輪和迪士尼商店賣的紀念品與吃喝。"
+        },
+        {
+          "name": "商品授權與其他",
+          "value": 87.5,
+          "prev": 86.0,
+          "desc": "玩具、服飾廠商付的角色授權金，加上贊助、音樂與東京園區權利金等。"
+        },
+        {
+          "name": "內容銷售",
+          "value": 68.0,
+          "prev": 63.7,
+          "desc": "電影票房分帳，加上把影片賣給其他電視台、平台與出租通路。"
+        }
+      ],
+      "note": "已扣除部門之間的交易。「商品授權與其他」是把年報的商品授權 41.2 億與其他 46.3 億美元相加。",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依地區",
+      "period": "FY2026",
+      "prevPeriod": "FY2025",
+      "items": [
+        {
+          "name": "美洲",
+          "value": 820.7,
+          "prev": 764.3,
+          "desc": "占八成，其中九成以上來自美國。"
+        },
+        {
+          "name": "歐洲",
+          "value": 124.9,
+          "prev": 110.9,
+          "desc": "巴黎園區 2026 年 3 月開放《冰雪奇緣》主題區，帶動入園。"
+        },
+        {
+          "name": "亞太",
+          "value": 77.9,
+          "prev": 69.1,
+          "desc": "上海、香港園區與日本授權，加上 2026 年 3 月起以新加坡為母港的郵輪。"
+        }
+      ],
+      "note": "依內容授權地或服務發生地計算，已扣除部門之間的交易。",
+      "src": [
+        "k26",
+        "er"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Disney+ 與 Hulu",
+      "tag": "影音串流",
+      "body": "迪士尼、皮克斯、漫威、《星際大戰》與國家地理的內容都在 Disney+，Hulu 在美國主打一般影集，2026 年 12 月起併進同一個 App。2025 年 9 月底 Disney+ 有 1.32 億訂戶，之後年報不再列人數。",
+      "stat": {
+        "value": "25.7 億美元",
+        "label": "FY2026 營業利益，年增 97%"
+      },
+      "src": [
+        "er",
+        "ar25",
+        "uni"
+      ]
+    },
+    {
+      "name": "電影片廠",
+      "tag": "電影",
+      "body": "旗下有迪士尼、皮克斯、漫威、盧卡斯影業、20 世紀影業、探照燈等七個片廠。2026 年《玩具總動員5》與《復仇者聯盟：末日崛起》全球票房都破 10 億美元。蜘蛛人電影是例外，發行權在索尼手上。",
+      "stat": {
+        "value": "逾 60 億美元",
+        "label": "2026 年全球票房"
+      },
+      "src": [
+        "box6",
+        "doom",
+        "k26",
+        "berg"
+      ]
+    },
+    {
+      "name": "ESPN",
+      "tag": "體育轉播",
+      "body": "轉播 NFL、NBA、大學美式足球與網球公開賽。迪士尼持有 72%，赫斯特集團 18%，美式足球聯盟 10%。美國有線電視訂戶剩約 5,400 萬戶，2019 年還有 8,300 萬戶，所以另推可以單買的 ESPN 串流。",
+      "stat": {
+        "value": "186.3 億美元",
+        "label": "體育事業 FY2026 營收"
+      },
+      "src": [
+        "k26",
+        "ar19"
+      ]
+    },
+    {
+      "name": "美國兩大度假區",
+      "tag": "樂園",
+      "body": "佛州的華特迪士尼世界占地約 2.5 萬英畝，有四座樂園與 18 處自營旅館；加州迪士尼度假區有兩座樂園。2026 財年入園人次增加 3%，每人花費增加 4%。反派主題區與《怪獸電力公司》主題區都在施工。",
+      "stat": {
+        "value": "279.2 億美元",
+        "label": "美國樂園與體驗營收，含郵輪"
+      },
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "name": "海外樂園",
+      "tag": "樂園",
+      "body": "巴黎由迪士尼經營，香港持股 48%、上海 43%，東京則由日本公司擁有，迪士尼只收權利金。阿布達比的新園區 2025 年宣布，迪士尼不出資。巴黎的《冰雪奇緣》主題區 2026 年 3 月開放。",
+      "stat": {
+        "value": "69.6 億美元",
+        "label": "海外樂園與體驗 FY2026 營收"
+      },
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "name": "迪士尼郵輪",
+      "tag": "旅遊",
+      "body": "船上有角色見面會、音樂劇與兒童俱樂部，巴哈馬還有兩處專屬停靠點。船隊在 2026 財年增加到八艘，最大的「迪士尼探險號」以新加坡為母港，有 2,100 間客艙。公司計畫 2030 年底擴充到 13 艘。",
+      "stat": {
+        "value": "8 艘",
+        "label": "2026 財年底船隊"
+      },
+      "src": [
+        "k26",
+        "cru",
+        "adv"
+      ]
+    },
+    {
+      "name": "授權商品與商店",
+      "tag": "消費產品",
+      "body": "把米奇、公主、漫威等角色授權給玩具、服飾、食品廠商，抽取售價一定比例的權利金。《License Global》估計，2025 年迪士尼授權商品的全球零售額約 630 億美元。自營商店剩日本約 40 家、北美約 20 家。",
+      "stat": {
+        "value": "46.9 億美元",
+        "label": "消費產品 FY2026 營收"
+      },
+      "src": [
+        "k26",
+        "lic"
+      ]
+    },
+    {
+      "name": "ABC、FX 與國家地理頻道",
+      "tag": "電視",
+      "body": "ABC 是美國主要無線電視網，靠 8 家自有電視台與約 245 家聯播台播送。FX 做影集，國家地理頻道由迪士尼持股 73%。海外還有約 180 個頻道。訂戶逐年減少，公司預期授權費與廣告會繼續下滑。",
+      "stat": {
+        "value": "93.6 億美元",
+        "label": "一般電視頻道 FY2025 營收"
+      },
+      "src": [
+        "k26",
+        "ar25"
+      ]
+    },
+    {
+      "name": "遊戲",
+      "tag": "電玩與虛擬世界",
+      "body": "迪士尼把角色授權給遊戲公司開發，2026 年 3 月把遊戲部門併入娛樂事業。它持有《要塞英雄》開發商 Epic Games 10% 股份，雙方正在做一個與《要塞英雄》相連的迪士尼世界。",
+      "stat": {
+        "value": "22 億美元",
+        "label": "Epic Games 持股帳面價值"
+      },
+      "src": [
+        "k26",
+        "ent"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "約 23.4 萬名員工裡，四分之三在美國，多數在樂園工作，公司稱樂園員工為「演出成員」（cast member）。77% 是全職，15% 兼職，8% 是季節性人力。樂園員工、編劇、演員與導演多受工會合約保障。",
+    "headcount": [
+      {
+        "year": "2000",
+        "count": 120000,
+        "src": [
+          "saemp"
+        ]
+      },
+      {
+        "year": "2005",
+        "count": 133000,
+        "src": [
+          "saemp"
+        ]
+      },
+      {
+        "year": "2010",
+        "count": 149000,
+        "src": [
+          "saemp"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 185000,
+        "src": [
+          "ar15"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 195000,
+        "src": [
+          "ar16"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 199000,
+        "src": [
+          "ar17"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 201000,
+        "src": [
+          "ar18"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 223000,
+        "src": [
+          "ar19"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 203000,
+        "src": [
+          "ar20"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 190000,
+        "src": [
+          "ar21"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 220000,
+        "src": [
+          "ar22"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 225000,
+        "src": [
+          "ar23"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 233000,
+        "src": [
+          "ar24"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 231000,
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "year": "2026",
+        "count": 234000,
+        "src": [
+          "k26"
+        ]
+      }
+    ],
+    "headcountNote": "各財年底約數，含兼職與季節性員工，取自歷年年報。2010 年以前引用 StockAnalysis 整理的申報資料，只列部分年份。2019 年併入 21 世紀福斯。",
+    "points": [
+      {
+        "title": "2026 年裁員好幾輪，遣散費用 3.92 億美元",
+        "body": "4 月新執行長上任後裁約 1,000 人，7 月再裁數百人，皮克斯至少 116 人。8 月對年滿 50 歲、年資 10 年以上的主管開放優退。公司目標是 2029 財年前，一年省下約 30 億美元營運費用。",
+        "src": [
+          "lay7",
+          "vero",
+          "k26",
+          "er"
+        ]
+      },
+      {
+        "title": "員工年薪中位數 5.7 萬美元，執行長是 805 倍",
+        "body": "2025 財年的中位數員工，是在樂園領時薪、年資 8 年多的全職人員，全年薪酬 56,932 美元。當時的執行長 Bob Iger 領 4,585 萬美元。",
+        "src": [
+          "px"
+        ]
+      },
+      {
+        "title": "美國樂園時薪 18 美元起，加州拉高到 24 美元",
+        "body": "公司說，美國樂園時薪員工幾乎都有 18 美元以上，實領中位數超過 21 美元。加州園區約 1.4 萬人 2024 年一度授權罷工，隨後談成三年合約，基本時薪提高到 24 美元。",
+        "src": [
+          "imp",
+          "cbs"
+        ]
+      },
+      {
+        "title": "扮角色的演員有了工會，第一份合約還沒談成",
+        "body": "加州樂園近 1,700 名角色與遊行演員 2024 年 5 月投票加入演員工會。談判從同年底開始，已超過 50 天，2027 年 1 月還要再談。他們目前時薪 26 到 31.27 美元。",
+        "src": [
+          "aea"
+        ]
+      },
+      {
+        "title": "遠端的科技人員也要一週進辦公室四天",
+        "body": "四天進辦公室的規定 2023 年就有，部分科技團隊原本例外。2026 年 9 月公司把範圍擴大到產品與技術部門，不照做可能被解僱，沒有公布影響人數。",
+        "src": [
+          "rto"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Josh D'Amaro",
+        "role": "執行長",
+        "note": "55 歲，在迪士尼 28 年，2020 年起掌管樂園、郵輪與商品，2026 年 3 月接任",
+        "src": [
+          "k26",
+          "dam"
+        ]
+      },
+      {
+        "name": "Dana Walden",
+        "role": "總裁暨創意長",
+        "note": "公司首位創意長，負責電影、影集、串流與遊戲，之前與 Bergman 共同主管娛樂事業",
+        "src": [
+          "k26",
+          "ent"
+        ]
+      },
+      {
+        "name": "Hugh Johnston",
+        "role": "財務長",
+        "note": "2023 年 12 月從百事公司財務長轉任，同時是微軟董事",
+        "src": [
+          "k26"
+        ]
+      },
+      {
+        "name": "Thomas Mazloum",
+        "role": "樂園與體驗事業董事長",
+        "note": "1998 年加入，管過郵輪與加州樂園，2026 年 3 月接 D'Amaro 的位子",
+        "src": [
+          "maz",
+          "maz2"
+        ]
+      },
+      {
+        "name": "Alan Bergman",
+        "role": "電影片廠董事長",
+        "note": "2001 年起在片廠任主管，經手皮克斯、漫威、盧卡斯影業與福斯片廠的整合",
+        "src": [
+          "berg"
+        ]
+      },
+      {
+        "name": "Jimmy Pitaro",
+        "role": "ESPN 董事長",
+        "note": "2018 年接管 ESPN，之前負責消費產品與互動媒體",
+        "src": [
+          "pit"
+        ]
+      },
+      {
+        "name": "Karandeep Anand",
+        "role": "技術長",
+        "note": "首位技術長，2026 年 10 月上任，之前是 Character.AI 執行長",
+        "src": [
+          "cto"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "labels": {
+      "title": "故事怎麼變生意",
+      "upstream": "上游：誰提供版權、人才與技術",
+      "downstream": "下游：誰付錢給迪士尼",
+      "customers": "主要客戶與通路",
+      "local": "跟台灣的關係"
+    },
+    "intro": "迪士尼的原料是故事與轉播權，2026 財年花了約 238 億美元製作和購買內容，下一年要增加到約 260 億。成品先進戲院，再上串流與電視，賣座的角色接著變成玩具、遊樂設施與郵輪表演，同一個故事收好幾次錢。",
+    "upstream": [
+      {
+        "name": "美式足球聯盟（NFL）",
+        "country": "美國",
+        "tier": "版權與內容",
+        "body": "媒體 2021 年估計，ESPN 每年付約 26 億美元轉播費。2026 年聯盟再用 NFL Network 換得 ESPN 10% 股份。",
+        "src": [
+          "nflp",
+          "k26"
+        ]
+      },
+      {
+        "name": "索尼",
+        "country": "日本",
+        "tier": "版權與內容",
+        "body": "握有蜘蛛人電影的製作與發行權，2026 年的新片就由索尼發行。2022 到 2026 年的索尼電影也授權給 Disney+ 播出。",
+        "src": [
+          "k26",
+          "er",
+          "wiki"
+        ]
+      },
+      {
+        "name": "美國編劇與演員工會",
+        "country": "美國",
+        "tier": "創作與製作",
+        "body": "編劇、導演、演員多簽工會合約。2023 財年編劇罷工近五個月、演員近四個月，影集與電影都因此延後。",
+        "src": [
+          "k26"
+        ]
+      },
+      {
+        "name": "西基電腦動畫",
+        "country": "台灣",
+        "tier": "創作與製作",
+        "body": "盧卡斯影業從《星際大戰：複製人之戰》影集起長期合作的台灣公司，製作 3D 電腦動畫。",
+        "src": [
+          "lfa"
+        ]
+      },
+      {
+        "name": "Epic Games",
+        "country": "美國",
+        "tier": "技術",
+        "body": "《曼達洛人》的虛擬攝影棚用它的 Unreal 遊戲引擎即時算背景。迪士尼持股 10%，也合作《要塞英雄》裡的迪士尼世界。",
+        "src": [
+          "fxg",
+          "k26",
+          "ent"
+        ]
+      },
+      {
+        "name": "亞馬遜",
+        "country": "美國",
+        "tier": "技術",
+        "body": "旗下 AWS 是 Disney+ 往全球鋪開時的首選雲端業者，2021 年公布時已用到 50 多項服務。",
+        "src": [
+          "aws"
+        ]
+      },
+      {
+        "name": "輝達",
+        "country": "美國",
+        "tier": "技術",
+        "body": "它的 GPU 算出虛擬攝影棚的場景，也與迪士尼、Google DeepMind 合作開發機器人模擬引擎。",
+        "src": [
+          "fxg",
+          "newt"
+        ]
+      },
+      {
+        "name": "Adobe",
+        "country": "美國",
+        "tier": "技術",
+        "body": "2026 年成為迪士尼官方 AI 合作夥伴，替它訓練專屬的圖像生成模型。樂園設計部門已拿來把手繪草圖變成彩色概念圖。",
+        "src": [
+          "adb"
+        ]
+      },
+      {
+        "name": "邁爾船廠（Meyer Werft）",
+        "country": "德國",
+        "tier": "船舶與園區",
+        "body": "迪士尼夢想號、願望號等郵輪都在這裡造。2024 年再接下四艘訂單，2027 到 2031 年陸續交船。",
+        "src": [
+          "mw"
+        ]
+      },
+      {
+        "name": "可口可樂",
+        "country": "美國",
+        "tier": "船舶與園區",
+        "body": "1955 年加州樂園開幕時就贊助園內飲料店，合作 70 年。2025 年推出《星際大戰》聯名包裝，部分只在美國園區賣。",
+        "src": [
+          "coke",
+          "coke2"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "串流訂戶",
+        "country": "全球",
+        "body": "付月費看 Disney+ 與 Hulu。最後一次公布人數是 2025 年 9 月底，分別約 1.32 億與 6,400 萬。",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "樂園與郵輪遊客",
+        "country": "全球",
+        "body": "買門票、住旅館、吃飯、買紀念品。2026 財年全球遊客數增加 5%，但香港與上海轉弱。",
+        "src": [
+          "k26",
+          "er"
+        ]
+      },
+      {
+        "name": "Alphabet",
+        "country": "美國",
+        "body": "旗下 YouTube TV 按訂戶數付費播 ABC、ESPN 等頻道。2025 年 10 月底談不攏，停播 15 天後簽下多年新約。",
+        "src": [
+          "ytv"
+        ]
+      },
+      {
+        "name": "AMC 戲院",
+        "country": "美國",
+        "body": "與片商拆分票房。迪士尼名列它 2025 年美國票房收入的前七大片商，這七家合計占約 83%。",
+        "src": [
+          "amc"
+        ]
+      },
+      {
+        "name": "東方樂園公司",
+        "country": "日本",
+        "body": "擁有並經營東京迪士尼度假區，依營收付權利金給迪士尼。2025 會計年度營收 7,045 億日圓，創新高。",
+        "src": [
+          "k26",
+          "olc"
+        ]
+      },
+      {
+        "name": "美泰兒（Mattel）",
+        "country": "美國",
+        "body": "付權利金生產迪士尼公主與《冰雪奇緣》娃娃，2025 年 10 月續簽多年全球授權。",
+        "src": [
+          "mat"
+        ]
+      },
+      {
+        "name": "沃爾瑪",
+        "country": "美國",
+        "body": "迪士尼把實體光碟授權給其他公司發行，再賣進沃爾瑪、亞馬遜等零售商。",
+        "src": [
+          "k26"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "製作電影",
+        "body": "導演、編劇、作曲家與動畫師合力做出一部長片。《冰雪奇緣》2013 年上映。",
+        "place": "柏本克"
+      },
+      {
+        "title": "戲院上映",
+        "body": "與戲院拆分票房，全球收到約 12 億美元，也試出觀眾喜歡哪些角色。",
+        "place": "全球戲院"
+      },
+      {
+        "title": "上串流與電視",
+        "body": "下檔後放上 Disney+ 與迪士尼頻道，付月費的家庭隨時都能重看。",
+        "place": "各地家庭"
+      },
+      {
+        "title": "授權做商品",
+        "body": "美泰兒等廠商付權利金做娃娃與服飾，這個系列一年全球零售額超過 10 億美元。",
+        "place": "全球零售店"
+      },
+      {
+        "title": "蓋進樂園",
+        "body": "香港 2023 年開出第一個《冰雪奇緣》主題區，巴黎 2026 年 3 月跟進。",
+        "place": "香港、巴黎"
+      },
+      {
+        "title": "拍續集再來一輪",
+        "body": "第三集預定 2027 年 11 月上映，娃娃授權合約也已涵蓋新片。",
+        "place": "柏本克"
+      }
+    ],
+    "stepsProduct": "《冰雪奇緣》",
+    "taiwan": {
+      "body": "迪士尼在台灣沒有樂園，也沒有官方商店，靠在地廠商授權做商品。《經理人》報導，2025 年 9 月的授權商大會來了 600 多位夥伴。Disney+ 2021 年進台灣，起初由台灣大哥大獨家合作，2026 年 12 月起三大電信都能代收月費。動畫公司西基則長期替《星際大戰》影集製作動畫。",
+      "src": [
+        "mgr",
+        "ctee",
+        "lfa"
+      ]
+    },
+    "risk": "最難補的是人和轉播權。2023 財年編劇與演員同時停工，新片與影集整批延後。NFL 轉播費上次續約漲了約三成，ESPN 的有線電視訂戶卻從 2019 年的 8,300 萬戶掉到 5,400 萬戶，得靠漲價與自家串流補上。"
+  },
+  "strengths": [
+    {
+      "title": "一個角色能收好幾次錢",
+      "body": "漫威電影宇宙 39 部片累計票房 361.5 億美元（含索尼發行的蜘蛛人），角色還會出現在串流、玩具、樂園和郵輪上。授權商品一年全球零售額約 630 億美元，業界第一。",
+      "src": [
+        "doom",
+        "lic"
+      ]
+    },
+    {
+      "title": "樂園與體驗穩定供應現金",
+      "body": "2026 財年營業利益 111.9 億美元，利潤率 28%，占三大事業部獲利的 57%。人均花費與遊客數同時增加。",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "title": "串流從燒錢變成賺錢",
+      "body": "Disney+ 與 Hulu 2026 財年營業利益 25.7 億美元，比前一年多 97%，利潤率 11.5%。",
+      "src": [
+        "er"
+      ]
+    },
+    {
+      "title": "現場賽事讓它在美國收視排第二",
+      "body": "尼爾森統計，2026 年 9 月迪士尼占美國電視收視 11.0%，僅次於 YouTube。2027 年 2 月將首次轉播超級盃。",
+      "src": [
+        "niel",
+        "sbowl"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "有線電視訂戶一直流失",
+      "body": "公司在年報裡直說，一般電視頻道的授權費與廣告會繼續下滑。ESPN 的訂戶七年少了三分之一以上，目前靠調漲費率撐住營收。",
+      "src": [
+        "k26",
+        "ar19"
+      ]
+    },
+    {
+      "title": "香港與上海園區轉弱",
+      "body": "2026 財年第四季兩地入園人次惡化，公司預期壓力會延續到 2027 財年。海外樂園與體驗的營業利益全年減少 5%。",
+      "src": [
+        "er",
+        "k26"
+      ]
+    },
+    {
+      "title": "內容越來越貴",
+      "body": "2027 財年預計花 260 億美元在影視與體育內容，比前一年多約 9%。片子不賣座，行銷費照樣當期認列。",
+      "src": [
+        "er",
+        "k26"
+      ]
+    },
+    {
+      "title": "早期角色的版權開始到期",
+      "body": "美國 1928 年的《汽船威利號》與片中早期版本的角色，版權已經到期。年報提醒，日後會有更多作品跟進，部分收入會受影響。",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "title": "與美國監管機關和股東的官司",
+      "body": "聯邦通訊委員會要求 8 家 ABC 電視台提前換照，迪士尼提告，案子還在打。另有股東指控公司誤導 Disney+ 的成本與成長，2027 年 11 月開庭，公司說會全力應訴。",
+      "src": [
+        "k26",
+        "fcc"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-28",
+      "title": "片廠 2026 年全球票房破 60 億美元",
+      "body": "這是迪士尼第六度達標，也是今年第一家做到的片商。《玩具總動員5》與《復仇者聯盟：末日崛起》都破 10 億美元。",
+      "src": [
+        "box6"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "《復仇者聯盟：末日崛起》全球開片 9.77 億美元",
+      "body": "美加首週末 3.65 億美元，創影史紀錄；全球開片金額排第二，僅次於《復仇者聯盟：終局之戰》。台灣 12 月 16 日上映，首日約新台幣 4,050 萬元。",
+      "src": [
+        "doom",
+        "bella"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "沃爾瑪前執行長 Doug McMillon 將進董事會",
+      "body": "2027 年 2 月 2 日生效。他在沃爾瑪做了 12 年執行長，2026 年 1 月底退休。",
+      "src": [
+        "mcm"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Hulu 的內容開始完整併進 Disney+",
+      "body": "直播電視與付費加購頻道也收進同一個 App。獨立的 Hulu App 何時關閉，公司還沒公布。",
+      "src": [
+        "uni2",
+        "uni"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "title": "法官暫時擋下 ABC 電視台提前換照",
+      "body": "聯邦法官認為，迪士尼主張監管機關報復言論的說法很可能成立，先發禁制令。聯邦通訊委員會不服，已提出上訴。",
+      "src": [
+        "fcc",
+        "k26"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "title": "第四季營收年增 16%，股利調高到每股 2 美元",
+      "body": "營收 259.5 億美元，其中約 16 億來自多出的一週。公司打算 2027 財年再買回 90 億美元股票，也不再單獨公布串流獲利。",
+      "src": [
+        "er",
+        "k26"
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "title": "賣掉 A+E 頻道集團 50% 股份",
+      "body": "賣給原本的合夥人赫斯特集團，拿回約 13 億美元現金。這筆投資 2026 財年已認列 10 億美元減損。",
+      "src": [
+        "k26"
+      ]
+    },
+    {
+      "date": "2026-07-21",
+      "title": "再裁數百人，皮克斯最多",
+      "body": "皮克斯至少 116 人離開，ESPN 也有多位主播被裁。ESPN 董事長說，這跟整併 NFL 資產後重新檢視組織有關。",
+      "src": [
+        "lay7"
+      ]
+    }
+  ],
+  "sources": {
+    "k26": {
+      "title": "Annual Report on Form 10-K, fiscal year ended October 3, 2026",
+      "publisher": "The Walt Disney Company",
+      "url": "https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-10k.pdf",
+      "date": "2026-11-17"
+    },
+    "er": {
+      "title": "Fourth Quarter and Full Year Fiscal 2026 Earnings Release and Shareholder Letter",
+      "publisher": "The Walt Disney Company",
+      "url": "https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-earnings.pdf",
+      "date": "2026-11-17"
+    },
+    "ar25": {
+      "title": "2025 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://investors.thewaltdisneycompany.com/files/doc_financials/2025/ar/2025-Annual-Report.pdf",
+      "date": "2025-11-13"
+    },
+    "ar24": {
+      "title": "2024 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2025/01/2024-Annual-Report.pdf",
+      "date": null
+    },
+    "ar23": {
+      "title": "2023 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2024/02/2023-Annual-Report.pdf",
+      "date": null
+    },
+    "ar22": {
+      "title": "2022 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2023/02/2022-Annual-Report.pdf",
+      "date": null
+    },
+    "ar21": {
+      "title": "2021 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2022/01/2021-Annual-Report.pdf",
+      "date": null
+    },
+    "ar20": {
+      "title": "2020 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2021/01/2020-Annual-Report.pdf",
+      "date": null
+    },
+    "ar19": {
+      "title": "2019 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2020/01/2019-Annual-Report.pdf",
+      "date": null
+    },
+    "ar18": {
+      "title": "2018 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2019/01/2018-Annual-Report.pdf",
+      "date": null
+    },
+    "ar17": {
+      "title": "2017 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2017-Annual-Report.pdf",
+      "date": null
+    },
+    "ar16": {
+      "title": "2016 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2016-Annual-Report.pdf",
+      "date": null
+    },
+    "ar15": {
+      "title": "2015 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2015-Annual-Report.pdf",
+      "date": null
+    },
+    "px": {
+      "title": "2026 Notice of Annual Meeting and Proxy Statement",
+      "publisher": "The Walt Disney Company",
+      "url": "https://investors.thewaltdisneycompany.com/files/doc_financials/2025/ar/2026-Proxy-Statement.pdf",
+      "date": "2026-01-22"
+    },
+    "tea": {
+      "title": "Attendance slides at top theme parks worldwide in 2025",
+      "publisher": "Theme Park Insider（引用 TEA Global Experience Index）",
+      "url": "https://www.themeparkinsider.com/flume/202610/12730/",
+      "date": "2026-10"
+    },
+    "cmc": {
+      "title": "Walt Disney market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/walt-disney/marketcap/",
+      "date": "2026-12-30"
+    },
+    "samc": {
+      "title": "The Walt Disney Company market cap history",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/stocks/dis/market-cap/",
+      "date": "2026-12-30"
+    },
+    "saemp": {
+      "title": "The Walt Disney Company employees 1996–2026",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/stocks/dis/employees/",
+      "date": "2026-12-29"
+    },
+    "d23h": {
+      "title": "Disney History",
+      "publisher": "D23（迪士尼官方影迷會）",
+      "url": "https://d23.com/disney-history/",
+      "date": null
+    },
+    "d23k": {
+      "title": "Kingswell Avenue",
+      "publisher": "D23 Disney A to Z",
+      "url": "https://d23.com/a-to-z/kingswell-avenue/",
+      "date": null
+    },
+    "d23sw": {
+      "title": "Snow White and the Seven Dwarfs (film)",
+      "publisher": "D23 Disney A to Z",
+      "url": "https://d23.com/a-to-z/snow-white-and-the-seven-dwarfs-film/",
+      "date": null
+    },
+    "d23dl": {
+      "title": "Disneyland",
+      "publisher": "D23 Disney A to Z",
+      "url": "https://d23.com/a-to-z/disneyland/",
+      "date": null
+    },
+    "wdfm": {
+      "title": "100 Years Ago: The First Disney Bros. Movie",
+      "publisher": "The Walt Disney Family Museum",
+      "url": "https://waltdisney.org/blog/100-years-ago-first-disney-bros-movie",
+      "date": "2023"
+    },
+    "w125": {
+      "title": "Celebrating Walt Disney's 125th Birthday",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/walt-disney-125th-birthday/",
+      "date": "2026-12"
+    },
+    "mpd": {
+      "title": "Motion Picture Daily (Apr–Jun 1940)",
+      "publisher": "Media History Digital Library",
+      "url": "https://lantern.mediahist.org/catalog/motionpicturedai47unse_0_0020",
+      "date": "1940-04-02"
+    },
+    "gs": {
+      "title": "Disney Magic Comes to NYSE in IPO",
+      "publisher": "Goldman Sachs",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/1957-disney-ipo",
+      "date": null
+    },
+    "wiki": {
+      "title": "The Walt Disney Company",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+      "date": null
+    },
+    "mvl": {
+      "title": "Disney Completes Marvel Acquisition",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-completes-marvel-acquisition/",
+      "date": "2009-12-31"
+    },
+    "mvl0": {
+      "title": "Disney To Acquire Marvel Entertainment",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-to-acquire-marvel-entertainment/",
+      "date": "2009-08-31"
+    },
+    "pix": {
+      "title": "Disney To Acquire Pixar",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-to-acquire-pixar/",
+      "date": "2006-01-24"
+    },
+    "luc": {
+      "title": "Disney to Acquire Lucasfilm Ltd. (Exhibit 99.1)",
+      "publisher": "The Walt Disney Company（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312512441509/d429302dex991.htm",
+      "date": "2012-10-30"
+    },
+    "fox": {
+      "title": "Disney's Acquisition of 21st Century Fox Will Bring an Unprecedented Collection of Content and Talent",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/disneys-acquisition-of-21st-century-fox-will-bring-an-unprecedented-collection-of-content-and-talent-to-consumers-around-the-world/",
+      "date": "2019-03-19"
+    },
+    "dplus": {
+      "title": "Disney Plus hits 10 million subscribers in 1 day",
+      "publisher": "ABC7",
+      "url": "https://abc7.com/post/disney-plus-hits-10m-subscribers-in-1-day/5694739/",
+      "date": "2019-11-13"
+    },
+    "iger": {
+      "title": "The Walt Disney Company Board of Directors Appoints Robert A. Iger as Chief Executive Officer",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-board-of-directors-appoints-robert-a-iger-as-chief-executive-officer/",
+      "date": "2022-11-20"
+    },
+    "cut23": {
+      "title": "Disney to eliminate 7,000 jobs, CEO Bob Iger says",
+      "publisher": "ABC7 Chicago",
+      "url": "https://abc7chicago.com/post/disney-layoffs-bob-iger-earnings-call/12787757/",
+      "date": "2023-02-08"
+    },
+    "dam": {
+      "title": "Josh D'Amaro Named Next Chief Executive Officer of The Walt Disney Company",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/josh-damaro-named-next-chief-executive-officer-of-the-walt-disney-company/",
+      "date": "2026-02-03"
+    },
+    "ent": {
+      "title": "The Walt Disney Company Sets Leadership Team for Expanded Disney Entertainment Segment",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-sets-leadership-team-for-expanded-disney-entertainment-segment/",
+      "date": "2026-03-16"
+    },
+    "cto": {
+      "title": "The Walt Disney Company Names Karandeep Anand to Newly Created Role of Chief Technology Officer",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-names-karandeep-anand-to-newly-created-role-of-chief-technology-officer/",
+      "date": "2026-09-18"
+    },
+    "maz": {
+      "title": "Thomas Mazloum",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/thomas-mazloum/",
+      "date": null
+    },
+    "maz2": {
+      "title": "Experiences leadership announcement",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/experiences-leadership/",
+      "date": "2026-03-11"
+    },
+    "berg": {
+      "title": "Alan Bergman",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/alan-bergman/",
+      "date": null
+    },
+    "pit": {
+      "title": "Jimmy Pitaro",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/james-pitaro/",
+      "date": null
+    },
+    "box6": {
+      "title": "The Walt Disney Studios Crosses $6 Billion Worldwide at the 2026 Box Office",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/studios-6-billion-worldwide-box-office/",
+      "date": "2026-12-28"
+    },
+    "doom": {
+      "title": "'Avengers: Doomsday' Sets All-Time Domestic Opening Record, Second-Biggest Global Debut Ever",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/",
+      "date": "2026-12-20"
+    },
+    "bella": {
+      "title": "《復仇者聯盟：末日崛起》全台首日飆4千萬",
+      "publisher": "Bella 儂儂",
+      "url": "https://www.bella.tw/articles/movies&culture/61736/avengers-doomsday-taiwan-opening-day-box-office-secret-wars",
+      "date": "2026-12"
+    },
+    "mcm": {
+      "title": "The Walt Disney Company Board Appoints Doug McMillon as New Director",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-board-appoints-doug-mcmillon-as-new-director/",
+      "date": "2026-12-03"
+    },
+    "uni": {
+      "title": "Hulu Phaseout: Disney+ Merger In December, No Shutdown Date",
+      "publisher": "Outlook India",
+      "url": "https://www.outlookindia.com/art-entertainment/hulu-app-phaseout-disney-plus-hulu-merger-december-2026-unified-app-live-tv-price-what-subscribers-need-to-know",
+      "date": "2026-11"
+    },
+    "uni2": {
+      "title": "Disney Plus and Hulu have officially merged into a single app",
+      "publisher": "Android Authority",
+      "url": "https://www.androidauthority.com/disney-plus-and-hulu-officially-merge-3741894/",
+      "date": "2026-12-01"
+    },
+    "fcc": {
+      "title": "FCC Appeals Ruling Blocking Early License Reviews of Disney's Eight ABC Stations",
+      "publisher": "Law Commentary",
+      "url": "https://www.lawcommentary.com/articles/fcc-appeals-disney-abc-license-review-first-amendment",
+      "date": "2026-12"
+    },
+    "lay7": {
+      "title": "Disney reportedly lays off hundreds of employees, Pixar hit hard despite blockbuster success",
+      "publisher": "Fox Business",
+      "url": "https://www.foxbusiness.com/economy/disney-lays-hundreds-employees-pixar-hit-hard-despite-blockbuster-success",
+      "date": "2026-07-22"
+    },
+    "vero": {
+      "title": "Disney offers voluntary early retirement packages to longtime executives amid restructuring push",
+      "publisher": "Fox Business",
+      "url": "https://www.foxbusiness.com/markets/disney-offers-voluntary-early-retirement-packages-longtime-executives-amid-restructuring-push",
+      "date": "2026-08"
+    },
+    "rto": {
+      "title": "Disney Orders Remote Workers Back To The Office Four Days A Week",
+      "publisher": "Allwork.Space",
+      "url": "https://allwork.space/2026/09/disney-orders-remote-workers-back-to-the-office-four-days-a-week/",
+      "date": "2026-09"
+    },
+    "aea": {
+      "title": "Negotiations Underway with Actors' Equity Association",
+      "publisher": "Disneyland Resort Public Affairs",
+      "url": "https://disneyexperiences.com/disneyland/our-cast/our-work-with-unions/disneyland-negotiations-actors-equity-association/",
+      "date": "2026-12"
+    },
+    "cbs": {
+      "title": "Disney cast members ratify contract that outlines $24 base hourly wage",
+      "publisher": "CBS Los Angeles",
+      "url": "https://www.cbsnews.com/losangeles/news/disney-cast-members-new-contract-raise-disneyland-anaheim-unions/",
+      "date": "2024-07-29"
+    },
+    "imp": {
+      "title": "Investing in Our People",
+      "publisher": "Disney Impact",
+      "url": "https://impact.disney.com/investing-in-our-people/",
+      "date": null
+    },
+    "lic": {
+      "title": "Disney Maintains Licensing Dominance with $63B in Retail Sales of Licensed Consumer Products",
+      "publisher": "License Global",
+      "url": "https://www.licenseglobal.com/rankings-lists/disney-maintains-licensing-dominance-with-63b-in-retail-sales-of-licensed-consumer-products",
+      "date": "2026"
+    },
+    "cru": {
+      "title": "Disney Believe to Debut World's First 'Encanto' Musical",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/believe-cruise-ship-details/",
+      "date": "2026"
+    },
+    "adv": {
+      "title": "Disney Cruise Line Christens 'Disney Adventure' in Singapore",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/adventure-cruise-ship-christening/",
+      "date": "2026-03"
+    },
+    "niel": {
+      "title": "YouTube Tops Nielsen's September 2026 Media Distributor Gauge; Skydance Claims No. 1 in October",
+      "publisher": "Nielsen",
+      "url": "https://www.nielsen.com/news-center/2026/media-distributor-gauge-sep-oct-2026/",
+      "date": "2026-12-15"
+    },
+    "sbowl": {
+      "title": "Super Bowl LXI to stream on Disney+",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/super-bowl-disney-plus/",
+      "date": "2026"
+    },
+    "nflp": {
+      "title": "Disney and the NFL Agree to Renewed Deal; ABC Returns to Super Bowl Rotation",
+      "publisher": "Programming Insider",
+      "url": "https://programminginsider.com/disney-and-the-nfl-agree-to-renewed-deal-abc-returns-to-super-bowl-rotation/",
+      "date": "2021"
+    },
+    "lfa": {
+      "title": "Lucasfilm Animation",
+      "publisher": "Lucasfilm",
+      "url": "https://www.lucasfilm.com/what-we-do/animation/",
+      "date": null
+    },
+    "fxg": {
+      "title": "Art of LED wall virtual production, part one: lessons from the Mandalorian",
+      "publisher": "fxguide",
+      "url": "https://www.fxguide.com/fxfeatured/art-of-led-wall-virtual-production-part-one-lessons-from-the-mandalorian/",
+      "date": "2020-03"
+    },
+    "aws": {
+      "title": "The Walt Disney Company Uses AWS to Support the Global Expansion of Disney+",
+      "publisher": "Amazon",
+      "url": "https://press.aboutamazon.com/2021/4/the-walt-disney-company-uses-aws-to-support-the-global-expansion-of-disney",
+      "date": "2021-04-29"
+    },
+    "newt": {
+      "title": "Announcing Newton, an Open-Source Physics Engine for Robotics Simulation",
+      "publisher": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/announcing-newton-an-open-source-physics-engine-for-robotics-simulation/",
+      "date": "2025-03"
+    },
+    "adb": {
+      "title": "Disney gets custom Firefly models as Adobe widens Google tie-up",
+      "publisher": "RedShark News",
+      "url": "https://www.redsharknews.com/adobe-disney-ai-alliance-google-partnership",
+      "date": "2026"
+    },
+    "mw": {
+      "title": "Meyer Werft to build four new ships joining the Disney Cruise Line fleet",
+      "publisher": "Meyer Werft",
+      "url": "https://www.meyerwerft.de/en/press/press_detail/meyer_werft_to_build_four_new_ships_joining_the_disney_cruise_line_fleet.jsp",
+      "date": "2024-08"
+    },
+    "coke": {
+      "title": "How the 'Coca-Cola x Star Wars: Refresh Your Galaxy' Campaign Celebrates Connection",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/coca-cola-star-wars-campaign/",
+      "date": "2025"
+    },
+    "coke2": {
+      "title": "New Coca-Cola Collaboration Celebrates Star Wars Fans Across the Galaxy",
+      "publisher": "Disney Parks Blog",
+      "url": "https://disneyparksblog.com/disney-experiences/new-coca-cola-collaboration-celebrates-star-wars-fans/",
+      "date": "2025"
+    },
+    "ytv": {
+      "title": "Disney and YouTube TV agree carriage deal",
+      "publisher": "IBC",
+      "url": "https://www.ibc.org/monetisation/news/disney-and-youtube-tv-agree-carriage-deal/22831",
+      "date": "2025-11"
+    },
+    "amc": {
+      "title": "Annual Report on Form 10-K, fiscal year 2025",
+      "publisher": "AMC Entertainment",
+      "url": "https://investor.amctheatres.com/sec-filings/all-sec-filings/content/0001411579-26-000016/0001411579-26-000016.pdf",
+      "date": "2026-02"
+    },
+    "olc": {
+      "title": "Tokyo Disney Resort Hit a Net Sales Record in FY25",
+      "publisher": "WDW News Today",
+      "url": "https://wdwnt.com/2026/04/tokyo-disney-resort-hit-a-net-sales-record-in-fy25/",
+      "date": "2026-04"
+    },
+    "mat": {
+      "title": "Mattel and Disney Consumer Products Renew Multi-Year Global Licensing Agreement for Disney Princess and Disney Frozen",
+      "publisher": "Mattel",
+      "url": "https://investors.mattel.com/news/news-details/2025/Mattel-and-Disney-Consumer-Products-Renew-Multi-Year-Global-Licensing-Agreement-for-Disney-Princess-and-Disney-Frozen-Franchises/default.aspx",
+      "date": "2025-10-20"
+    },
+    "mgr": {
+      "title": "沒有樂園也能造夢：迪士尼如何在台灣延續「IP經濟」？",
+      "publisher": "經理人",
+      "url": "https://www.managertoday.com.tw/articles/view/71062",
+      "date": "2025"
+    },
+    "ctee": {
+      "title": "電信三雄搶OTT支付商機 Disney+擴大在台通路布局",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20261225700166-430502",
+      "date": "2026-12-25"
+    }
+  }
+}

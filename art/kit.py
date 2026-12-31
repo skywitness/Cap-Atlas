@@ -357,6 +357,29 @@ def polar(poly, rot=0):
         return best
     return f
 
+def polar_union(circles, rot=0):
+    """幾個圓的聯集（雲朵外形）；圓 (x, y, r) 都要包住或靠近原點。"""
+    a = math.radians(rot); C = [(x * math.cos(a) - y * math.sin(a), x * math.sin(a) + y * math.cos(a), r) for x, y, r in circles]
+    def f(t):
+        best = .3
+        for x, y, r in C:
+            b = x * math.cos(t) + y * math.sin(t); d = r * r - (x * x + y * y - b * b)
+            if d > 0: best = max(best, b + math.sqrt(d))
+        return best
+    return f
+def polar_rect(cx, cy, w, d, rot=0):
+    """離原點較遠的小矩形，看不到的方向回傳 0。"""
+    a = math.radians(rot); P = [(x * math.cos(a) - y * math.sin(a), x * math.sin(a) + y * math.cos(a)) for x, y in rrect(w, d, .1, cx, cy, 3)]
+    def f(t):
+        dx, dy = math.cos(t), math.sin(t); best = 0
+        for (x1, y1), (x2, y2) in zip(P, P[1:] + P[:1]):
+            ex, ey = x2 - x1, y2 - y1; q = dx * ey - dy * ex
+            if abs(q) < 1e-9: continue
+            r = (x1 * ey - y1 * ex) / q; u = (x1 * dy - y1 * dx) / q
+            if r > 0 and 0 <= u <= 1: best = max(best, r)
+        return best
+    return f
+
 def shaped(R, shape, n=240):
     """島形，面積都等於半徑 R 的圓，所以島仍可互相比較大小。畫面上的左右對應 rot=45。"""
     if shape == "round": g = lambda t: 1 + .012 * math.cos(3 * t)
@@ -371,10 +394,23 @@ def shaped(R, shape, n=240):
     elif shape == "coin": g = lambda t: 1 + .013 * math.cos(48 * t)
     elif shape == "pill": g = polar(rrect(3.0, 1.62, .8), 45)
     elif shape == "store": g = polar(rrect(2.5, 1.95, .22), 0)
+    elif shape == "fold": g = polar([(-1.42, -1.0), (-.1, -1.0), (0, -.84), (.1, -1.0), (1.42, -1.0), (1.5, -.9), (1.5, .9), (1.42, 1.0), (.1, 1.0), (0, .84), (-.1, 1.0), (-1.42, 1.0), (-1.5, .9), (-1.5, -.9)], 45)   # 攤開的摺疊手機
+    elif shape == "gear": g = lambda t: 1 + .062 * max(-1, min(1, 3 * math.sin(12 * t)))
+    elif shape == "cloud": cs = [(-.95, -.1, .62), (-.35, .45, .72), (.45, .42, .7), (1.0, -.08, .6), (.4, -.42, .62), (-.35, -.45, .62)]; g = polar_union(cs, 45)
+    elif shape == "dimm": g = polar([(-1.62, -.78), (.12, -.78), (.12, -.56), (.34, -.56), (.34, -.78), (1.62, -.78), (1.62, .78), (-1.62, .78)], 45)   # 記憶體條，前緣有防呆缺口
+    elif shape == "chiplet": q = [(-1.3, -1), (-.5, -1), (-.5, -.84), (-.38, -.84), (-.38, -1), (.38, -1), (.38, -.84), (.5, -.84), (.5, -1), (1.3, -1), (1.3, 1), (.5, 1), (.5, .84), (.38, .84), (.38, 1), (-.38, 1), (-.38, .84), (-.5, .84), (-.5, 1), (-1.3, 1)]; g = polar(q, 45)
+    elif shape == "drum": g = lambda t: 1
+    elif shape == "cap": g = lambda t: 1 + .034 * math.cos(21 * t)
+    elif shape == "gem": g = polar([(-1.35, -.55), (-.85, -1.0), (.85, -1.0), (1.35, -.55), (1.35, .55), (.85, 1.0), (-.85, 1.0), (-1.35, .55)], 45)
+    elif shape == "card": g = polar(rrect(2.95, 1.86, .2), 45)
+    elif shape == "dpad": g = polar([(-.5, -1.35), (.5, -1.35), (.5, -.5), (1.35, -.5), (1.35, .5), (.5, .5), (.5, 1.35), (-.5, 1.35), (-.5, .5), (-1.35, .5), (-1.35, -.5), (-.5, -.5)], 45)
+    elif shape == "star": g = polar([((1.55 if k % 2 == 0 else .92) * math.cos(math.pi / 2 + k * math.pi / 5), (1.55 if k % 2 == 0 else .92) * math.sin(math.pi / 2 + k * math.pi / 5)) for k in range(10)], 45)
+    elif shape == "carbody": b_ = polar(rrect(3.1, 1.5, .55), 45); w_ = [polar_rect(x, y, .62, .34, 45) for x in (-.88, .88) for y in (-.78, .78)]; g = lambda t: max(b_(t), *(f(t) for f in w_))
+    elif shape == "hull": g = polar([(-1.6, -.72), (.7, -.72), (1.25, -.45), (1.75, 0), (1.25, .45), (.7, .72), (-1.6, .72)], 45)   # 船身俯視，船頭朝右
     elif shape == "taiwan": g = polar([((x - 121.02) * .915, y - 23.72) for x, y in TAIWAN][::-1], 45)
     v = [g(2 * math.pi * i / n) for i in range(n)]
-    if shape in ("twin", "bubble", "taiwan", "battery", "drop"):   # 稍微磨圓
-        for _ in range(3 if shape not in ("bubble", "battery") else 2): v = [(v[i - 1] + 2 * v[i] + v[(i + 1) % n]) / 4 for i in range(n)]
+    if shape in ("twin", "bubble", "taiwan", "battery", "drop", "fold", "cloud", "star", "carbody", "hull", "dpad", "gem", "gear"):   # 稍微磨圓
+        for _ in range({"bubble": 2, "battery": 2, "fold": 1, "gem": 1, "dpad": 2, "gear": 1, "star": 4}.get(shape, 3)): v = [(v[i - 1] + 2 * v[i] + v[(i + 1) % n]) / 4 for i in range(n)]
     ar = sum(x * x for x in v) / n; k = R / math.sqrt(ar) * (.88 if shape == "taiwan" else 1); v = [x * k for x in v]
     return (lambda t: v[round(t / (2 * math.pi) * n) % n]), n
 

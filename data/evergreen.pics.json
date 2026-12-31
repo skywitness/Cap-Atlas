@@ -1,0 +1,207 @@
+{
+  "eras": [
+    [
+      "ship",
+      "anchor",
+      "tv"
+    ],
+    [
+      "containership",
+      "globe",
+      "map"
+    ],
+    [
+      "crane",
+      "bell",
+      "plane"
+    ],
+    [
+      "puzzle",
+      "handshake",
+      "newspaper"
+    ],
+    [
+      "containers",
+      "coins",
+      "leaf",
+      "robotarm"
+    ]
+  ],
+  "products": [
+    [
+      "containership",
+      "globe"
+    ],
+    [
+      "map",
+      "anchor"
+    ],
+    [
+      "ship",
+      "factory"
+    ],
+    [
+      "signpost",
+      "sun"
+    ],
+    [
+      "snow",
+      "fish"
+    ],
+    [
+      "euv",
+      "wind"
+    ],
+    [
+      "crane",
+      "containers"
+    ],
+    [
+      "laptop",
+      "document"
+    ]
+  ],
+  "milestones": [
+    "ship",
+    "map",
+    "container",
+    "flag",
+    "globe",
+    "crown",
+    "bell",
+    "crane",
+    "contract",
+    "puzzle",
+    "newspaper",
+    "handshake",
+    "warning",
+    "chart",
+    "coins",
+    "molecule",
+    "robotarm",
+    "tank",
+    "leaf",
+    "signpost"
+  ],
+  "strengths": [
+    "handshake",
+    "safe",
+    "leaf",
+    "anchor"
+  ],
+  "risks": [
+    "scale",
+    "containership",
+    "document",
+    "fence",
+    "flame"
+  ],
+  "recent": [
+    "helm",
+    "calendar",
+    "containers",
+    "map",
+    "mic",
+    "coins"
+  ],
+  "points": [
+    "wallet",
+    "coins",
+    "helm",
+    "contract",
+    "gradcap"
+  ],
+  "upstream": [
+    "crane2",
+    "containership",
+    "hammer",
+    "ship",
+    "anchor",
+    "trophy",
+    "key",
+    "container",
+    "containers",
+    "crane",
+    "clock",
+    "handshake"
+  ],
+  "downstream": [
+    "store",
+    "parcel",
+    "wind",
+    "fish",
+    "containership",
+    "crane"
+  ],
+  "steps": [
+    "laptop",
+    "truck",
+    "crane",
+    "ship",
+    "containers",
+    "train"
+  ],
+  "competitors": [
+    "crown",
+    "puzzle",
+    "handshake",
+    "map",
+    "sun",
+    "anchor"
+  ],
+  "deals": [
+    "containership",
+    "ship",
+    "crane",
+    "tower",
+    "contract",
+    "anchor",
+    "sun"
+  ],
+  "faq": [
+    "warning",
+    "plane",
+    "scale",
+    "containers"
+  ],
+  "trivia": [
+    "stamp",
+    "tag",
+    "recycle",
+    "medal",
+    "food"
+  ],
+  "footprint": [
+    "flame",
+    "leaf",
+    "barrel",
+    "cable",
+    "tank"
+  ],
+  "benefits": [
+    "food",
+    "bus",
+    "heart",
+    "stroller",
+    "safe",
+    "chat",
+    "clock",
+    "book",
+    "trunk"
+  ],
+  "sites": [
+    "tower",
+    "helm",
+    "robotarm",
+    "crane",
+    "anchor",
+    "containers",
+    "clock",
+    "containership",
+    "palm",
+    "sun",
+    "ship",
+    "desk",
+    "house"
+  ]
+}

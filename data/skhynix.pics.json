@@ -1,0 +1,207 @@
+{
+ "eras": [
+  [
+   "factory",
+   "chip",
+   "crane2",
+   "person"
+  ],
+  [
+   "bank",
+   "document",
+   "broken"
+  ],
+  [
+   "flag",
+   "wafer",
+   "handshake"
+  ],
+  [
+   "memory",
+   "euv",
+   "ssd"
+  ],
+  [
+   "bell",
+   "datacenter",
+   "tag",
+   "module"
+  ]
+ ],
+ "products": [
+  [
+   "memory",
+   "gpu"
+  ],
+  [
+   "module",
+   "server"
+  ],
+  [
+   "blocks",
+   "datacenter"
+  ],
+  [
+   "phone"
+  ],
+  [
+   "gamepad",
+   "chip"
+  ],
+  [
+   "wafer"
+  ],
+  [
+   "ssd"
+  ],
+  [
+   "factory"
+  ]
+ ],
+ "milestones": [
+  "stamp",
+  "transistor",
+  "chip",
+  "bell",
+  "puzzle",
+  "mail",
+  "gavel",
+  "calendar",
+  "factory",
+  "handshake",
+  "memory",
+  "crane2",
+  "ssd",
+  "gpu",
+  "ladder",
+  "cable",
+  "coins",
+  "flag",
+  "hardhat",
+  "package"
+ ],
+ "strengths": [
+  "memory",
+  "contract",
+  "safe",
+  "package"
+ ],
+ "risks": [
+  "ladder",
+  "tag",
+  "team",
+  "lock",
+  "gavel"
+ ],
+ "recent": [
+  "euv",
+  "memory",
+  "bank",
+  "coins",
+  "desk",
+  "trophy",
+  "handshake",
+  "crane2"
+ ],
+ "points": [
+  "wallet",
+  "chart",
+  "mail",
+  "calendar",
+  "warning",
+  "fence"
+ ],
+ "upstream": [
+  "euv",
+  "gear",
+  "hammer",
+  "robotarm",
+  "conveyor",
+  "chip",
+  "wafer",
+  "flask",
+  "ssd",
+  "module",
+  "package",
+  "crane2"
+ ],
+ "downstream": [
+  "gpu",
+  "search",
+  "cloud",
+  "antenna",
+  "module"
+ ],
+ "steps": [
+  "wafer",
+  "chip",
+  "ladder",
+  "package",
+  "server"
+ ],
+ "competitors": [
+  "phone",
+  "module",
+  "flag",
+  "ssd",
+  "puzzle"
+ ],
+ "deals": [
+  "brain",
+  "bank",
+  "ssd",
+  "coins",
+  "puzzle",
+  "module",
+  "factory",
+  "datacenter"
+ ],
+ "faq": [
+  "hourglass",
+  "scale",
+  "trophy",
+  "globe"
+ ],
+ "trivia": [
+  "stamp",
+  "food",
+  "tag",
+  "tower",
+  "blocks"
+ ],
+ "footprint": [
+  "factory",
+  "solar",
+  "bolt",
+  "drop",
+  "leaf"
+ ],
+ "benefits": [
+  "coins",
+  "vial",
+  "gift",
+  "stroller",
+  "book",
+  "calendar",
+  "heart",
+  "gradcap",
+  "clock"
+ ],
+ "sites": [
+  "campus",
+  "module",
+  "crane2",
+  "wafer",
+  "ssd",
+  "package",
+  "hardhat",
+  "handshake",
+  "microscope",
+  "chip",
+  "tower",
+  "desk",
+  "code",
+  "ship",
+  "plane"
+ ]
+}

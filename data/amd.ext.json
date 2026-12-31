@@ -1,0 +1,1074 @@
+{
+  "slug": "amd",
+  "sites": {
+    "intro": "總部在聖塔克拉拉，研發分散在美國、印度、大中華區、加拿大與歐洲。超微沒有晶圓廠，據點幾乎都是辦公室與實驗室；生產端只有與通富微電合資的封測廠。",
+    "items": [
+      {
+        "name": "超微總部",
+        "city": "聖塔克拉拉",
+        "country": "美國",
+        "lat": 37.381,
+        "lng": -121.968,
+        "kind": "總部",
+        "body": "2016 年簽約租下約 22 萬平方英尺，從桑尼維爾搬來，隔著高速公路就是英特爾總部。",
+        "src": [
+          "xwiki",
+          "xk25"
+        ]
+      },
+      {
+        "name": "奧斯汀園區",
+        "city": "奧斯汀",
+        "country": "美國",
+        "lat": 30.247,
+        "lng": -97.866,
+        "kind": "研發",
+        "body": "2025 年用電 4,500 萬度，居各城市之首。市區另一處擴建實驗室，登記造價 1.63 億美元。",
+        "src": [
+          "xcrt",
+          "xtdlr",
+          "xloc"
+        ]
+      },
+      {
+        "name": "聖荷西園區",
+        "city": "聖荷西",
+        "country": "美國",
+        "lat": 37.252,
+        "lng": -121.931,
+        "kind": "研發",
+        "body": "位在 Logic Drive，是 2022 年併購賽靈思後接手的加州據點，年報列為主要營運地之一。",
+        "src": [
+          "xk25",
+          "xloc"
+        ]
+      },
+      {
+        "name": "萬錦園區",
+        "city": "萬錦",
+        "country": "加拿大",
+        "lat": 43.846,
+        "lng": -79.38,
+        "kind": "研發",
+        "body": "原本是 ATI 總部，2006 年隨併購加入。2025 年用電 2,900 萬度，在各據點中排在前段。",
+        "src": [
+          "xwiki",
+          "xcrt"
+        ]
+      },
+      {
+        "name": "Taalas 團隊",
+        "city": "多倫多",
+        "country": "加拿大",
+        "lat": 43.653,
+        "lng": -79.383,
+        "kind": "研發",
+        "body": "2026 年 11 月併入的推論晶片新創，2023 年成立，做法是照著 AI 模型來設計硬體。",
+        "src": [
+          "xtaal",
+          "xtaa"
+        ]
+      },
+      {
+        "name": "都柏林研發中心",
+        "city": "都柏林",
+        "country": "愛爾蘭",
+        "lat": 53.287,
+        "lng": -6.417,
+        "kind": "研發",
+        "body": "賽靈思 1994 年設立。2023 年宣布四年投入最多 1.35 億美元，增聘最多 290 人；科克也有分部。",
+        "src": [
+          "xire"
+        ]
+      },
+      {
+        "name": "Silo AI 團隊",
+        "city": "赫爾辛基",
+        "country": "芬蘭",
+        "lat": 60.166,
+        "lng": 24.93,
+        "kind": "研發",
+        "body": "2024 年以 6.65 億美元買下的 AI 新創，超微現在赫爾辛基、埃斯波與坦佩雷等地都有辦公室。",
+        "src": [
+          "xwiki",
+          "xloc"
+        ]
+      },
+      {
+        "name": "Technostar 園區",
+        "city": "班加羅爾",
+        "country": "印度",
+        "lat": 12.98,
+        "lng": 77.72,
+        "kind": "研發",
+        "body": "2023 年啟用，50 萬平方英尺，是超微最大的設計中心，計畫容納約 3,000 名工程師。",
+        "src": [
+          "xind"
+        ]
+      },
+      {
+        "name": "海得拉巴園區",
+        "city": "海得拉巴",
+        "country": "印度",
+        "lat": 17.436,
+        "lng": 78.375,
+        "kind": "研發",
+        "body": "有兩座園區，其中一座原屬賽靈思。2025 年合計用電 2,600 萬度，全數使用再生能源。",
+        "src": [
+          "xcrt",
+          "xk25"
+        ]
+      },
+      {
+        "name": "上海研發中心",
+        "city": "上海",
+        "country": "中國",
+        "lat": 31.2,
+        "lng": 121.6,
+        "kind": "研發",
+        "body": "2026 年滿 20 年，是超微全球最大的研發據點之一。北京與深圳也有研發團隊。",
+        "src": [
+          "xcd"
+        ]
+      },
+      {
+        "name": "新加坡據點",
+        "city": "新加坡",
+        "country": "新加坡",
+        "lat": 1.335,
+        "lng": 103.963,
+        "kind": "辦公室",
+        "body": "兩處據點 2025 年合計用電 4,500 萬度，和奧斯汀並列。美國以外，超微的設備資產以這裡最多。",
+        "src": [
+          "xcrt",
+          "xk25"
+        ]
+      },
+      {
+        "name": "檳城辦公室",
+        "city": "峇六拜",
+        "country": "馬來西亞",
+        "lat": 5.305,
+        "lng": 100.29,
+        "kind": "辦公室",
+        "body": "2025 年 8 月啟用新大樓與工程實驗室，可容納 1,200 多人，做晶片設計和全球後勤服務。",
+        "src": [
+          "xpen"
+        ]
+      },
+      {
+        "name": "TF-AMD 封測廠",
+        "city": "檳城",
+        "country": "馬來西亞",
+        "lat": 5.24,
+        "lng": 100.44,
+        "kind": "生產",
+        "body": "與通富微電合資，負責封裝與測試。2022 年宣布投資近 20 億令吉蓋第二座廠，占地約 14 英畝。",
+        "src": [
+          "xmida",
+          "xk25"
+        ]
+      },
+      {
+        "name": "台北南港辦公室",
+        "city": "台北",
+        "country": "台灣",
+        "lat": 25.058,
+        "lng": 121.615,
+        "kind": "研發",
+        "body": "大中華區四個研發據點之一。台灣另有新竹、新北、桃園、苗栗、台南與高雄等地的據點。",
+        "src": [
+          "xcd",
+          "xloc"
+        ]
+      },
+      {
+        "name": "台南研發中心",
+        "city": "台南",
+        "country": "台灣",
+        "lat": 22.925,
+        "lng": 120.288,
+        "kind": "研發",
+        "body": "經濟部 2024 年核准補助，總經費新台幣 86.4 億元，研究矽光子、AI 與異質整合；高雄也設點。",
+        "src": [
+          "xtn",
+          "xbn",
+          "xloc"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "小晶片（chiplet）",
+      "tag": "晶片設計",
+      "lead": "把一大塊晶片拆成幾小塊分開做，再拼起來，壞一塊只丟一塊，成本就降下來。",
+      "body": "晶片面積越大，晶圓上一個小瑕疵就可能毀掉整塊。超微估算，2017 年的 32 核心 EPYC 若做成單塊，要 777 平方毫米；拆成四塊 213 平方毫米的小晶片，矽面積多用一成，成本卻只要 59%。之後它把分工做得更細：運算晶片用最新製程，負責記憶體與對外連線的 I/O 晶片用較舊的製程。第六代 EPYC 就是 8 塊 2 奈米運算晶片，配 2 塊 6 奈米 I/O 晶片。代價是資料跨晶片傳送較慢也較耗電，封裝和測試也更複雜。",
+      "why": "2 奈米產能只留給最需要的運算晶片，供貨緊時能多做幾顆。同一塊小晶片也能搭出不同核心數的產品，不必每款重新設計。",
+      "diagram": null,
+      "src": [
+        "xnp",
+        "xcwp",
+        "xsth"
+      ]
+    },
+    {
+      "name": "3D V-Cache 疊層快取",
+      "tag": "先進封裝",
+      "lead": "把一塊快取記憶體疊在處理器底下，常用的資料就放在手邊，遊戲跑得更順。",
+      "body": "處理器算得快，去主記憶體拿資料卻要等。快取是核心旁的小倉庫，容量越大等待越少，但做在同一塊晶片上會占掉核心的位置。超微另外做一塊 64 MB 的快取晶片，用銅對銅直接貼合，不靠焊錫凸點，總容量增加到 96 MB。前兩代把快取疊在上面，像蓋了棉被，熱散不掉，時脈只好壓低。2024 年的 Ryzen 7 9800X3D 改把快取移到底下，核心直接貼近散熱器。它也不是每款遊戲都有用，少數遊戲還慢了 1% 到 2%。",
+      "why": "Tom's Hardware 實測，9800X3D 的遊戲表現平均比英特爾旗艦 285K 快 35%。EPYC 也用這項技術，賣給跑工程模擬的客戶。",
+      "diagram": {
+        "type": "layers",
+        "title": "9800X3D 的剖面，由上到下",
+        "layers": [
+          {
+            "icon": "fan",
+            "label": "散熱器",
+            "note": "熱從核心直接帶走"
+          },
+          {
+            "icon": "cores",
+            "label": "運算核心",
+            "note": "8 個核心，4 奈米"
+          },
+          {
+            "icon": "magnet",
+            "label": "銅對銅貼合",
+            "note": "不用焊錫凸點，間距 9 微米"
+          },
+          {
+            "icon": "memory",
+            "label": "快取晶片",
+            "note": "64 MB，用 7 奈米就夠"
+          },
+          {
+            "icon": "package",
+            "label": "封裝載板",
+            "note": "把整顆晶片接到主機板"
+          }
+        ]
+      },
+      "src": [
+        "xthv",
+        "xvc"
+      ]
+    },
+    {
+      "name": "低位元運算（MXFP4）",
+      "tag": "AI 運算",
+      "lead": "把 AI 裡的數字寫短一點，每次搬動的資料變少，同一顆晶片就能算得更快。",
+      "body": "AI 模型由大量數字組成，以前每個數字常用 32 或 16 個位元記錄。回答問題時多半不必那麼精細，寫短一點就能省下記憶體與電力。開放運算計畫（OCP）訂出 MX 格式：每 32 個數字綁成一組，共用一個 8 位元的倍率，MXFP4 的每個數字只留 4 位元。MI455X 內建這種格式的運算電路，峰值速度是 16 位元的 8 倍。缺點是會失準，2026 年一篇論文指出 MXFP4 的準確度落後輝達自家的 NVFP4，要再用軟體補救。",
+      "why": "同樣的記憶體能放下更大的模型，每度電能回答更多問題。MX 是公開標準，由超微與微軟、輝達等公司一起制定，各家晶片都能採用。",
+      "diagram": {
+        "type": "bars",
+        "title": "MI455X 用不同位元數的峰值速度",
+        "unit": "PFLOPS",
+        "items": [
+          {
+            "label": "32 位元",
+            "value": 0.32
+          },
+          {
+            "label": "16 位元",
+            "value": 5.03
+          },
+          {
+            "label": "8 位元",
+            "value": 20.13
+          },
+          {
+            "label": "4 位元",
+            "value": 40.26
+          }
+        ],
+        "note": "AMD CDNA 5 白皮書的理論峰值；1 PFLOPS 是每秒 1,000 兆次運算。16 位元為矩陣運算值"
+      },
+      "src": [
+        "xmx",
+        "xcdna",
+        "xmxp"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "前八項適用美國正職員工，每週工作滿 20 小時就有資格，到職第一天生效。最後一項是台灣員工的版本。",
+    "items": [
+      {
+        "cat": "育兒與家庭",
+        "title": "育嬰假全薪",
+        "value": "12 週",
+        "body": "孩子出生、收養或寄養後 12 個月內都能請，領全薪。另有每年最多 20 天的補助臨時托育。",
+        "src": [
+          "xusb"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "健康帳戶補助",
+        "value": "1,400 美元",
+        "body": "選高自付額醫療險並加保家人，公司每年存 1,400 美元進健康帳戶，單身是 700 美元。家人每年也有 8 次心理諮商。",
+        "src": [
+          "xusb"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "全公司一起放假",
+        "value": "4 天",
+        "body": "除了 12 天國定與彈性假日，每年還有四天「充電日」，全公司在同一天休息。",
+        "src": [
+          "xusb"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "特休逐年增加",
+        "value": "3–5 週",
+        "body": "新進員工每年三週，隨年資最多加到五週。資深技術主管以上改成彈性休假，不計天數。",
+        "src": [
+          "xusb"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "退休金相對提撥",
+        "value": "75%",
+        "body": "員工存進退休帳戶的前 6% 薪資，公司再配 75%，到職當天就全歸員工，離職也帶得走。",
+        "src": [
+          "xusb"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "打折買自家股票",
+        "value": "85 折",
+        "body": "可用最多 15% 的薪水認購，價格取期初與期末較低者再打 85 折。績效好的人另有限制型股票。",
+        "src": [
+          "xusb"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "進修補助",
+        "value": "5,250 美元",
+        "body": "每年最多核銷 5,250 美元，要主管同意，也看公司當年預算。",
+        "src": [
+          "xusb"
+        ]
+      },
+      {
+        "cat": "員工優惠",
+        "title": "自家產品折扣",
+        "value": "15%–25%",
+        "body": "買盒裝處理器、Radeon 顯示卡與搭配的主機板可拿回饋。捐款給公益團體，公司每年最多配捐 1,500 美元。",
+        "src": [
+          "xusb"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "台灣員工特休",
+        "value": "15–30 天",
+        "body": "依年資計算，陪產假有 20 個工作天，病假 12 天。員工、配偶與子女的醫療險保費由公司全付。",
+        "src": [
+          "xtwb"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "輝達",
+      "country": "美國",
+      "field": "AI 晶片與顯示卡",
+      "body": "AI 晶片與顯示卡的龍頭，軟體 CUDA 的使用者多。它也推出 Vera 處理器，回頭搶 EPYC 的生意。",
+      "metric": {
+        "label": "最近一季資料中心營收",
+        "value": "1,076 億美元"
+      },
+      "src": [
+        "xnv",
+        "xjpr",
+        "xsemi"
+      ]
+    },
+    {
+      "name": "英特爾",
+      "country": "美國",
+      "field": "x86 處理器",
+      "body": "多年的老對手。伺服器市占流失，資料中心營收仍增加 78%；桌機市占 2026 年第三季一口氣搶回 5 個百分點。",
+      "metric": {
+        "label": "伺服器 x86 出貨市占，2026 Q3",
+        "value": "64.5%"
+      },
+      "src": [
+        "xmerc",
+        "xint"
+      ]
+    },
+    {
+      "name": "博通",
+      "country": "美國",
+      "field": "替雲端公司客製 AI 晶片",
+      "body": "替 Google、Meta、OpenAI 與 Anthropic 設計專用晶片，後三家同時也是超微的大客戶。",
+      "metric": {
+        "label": "AI 晶片季營收，至 2026-11-01",
+        "value": "223 億美元"
+      },
+      "src": [
+        "xavgo"
+      ]
+    },
+    {
+      "name": "安謀（Arm）",
+      "country": "英國",
+      "field": "伺服器處理器",
+      "body": "過去主要授權設計，現在賣起第一款自有量產晶片 AGI，鎖定 AI 代理，OpenAI 等公司會採用。",
+      "metric": null,
+      "src": [
+        "xarm"
+      ]
+    },
+    {
+      "name": "Altera",
+      "country": "美國",
+      "field": "FPGA 可程式晶片",
+      "body": "賽靈思的老對手，2015 年被英特爾買走，2025 年由銀湖資本取得 51% 股權，重新獨立經營。",
+      "metric": {
+        "label": "2024 年營收",
+        "value": "約 15 億美元"
+      },
+      "src": [
+        "xalt",
+        "xk25"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "一股一票，沒有特別投票權。創辦人已不在大股東之列，前幾名都是指數基金與資產管理公司，董事與主管合計約 0.5%。真正可能改變股權的是 OpenAI 與 Meta 的認股權證，全數行使約等於現有股數的 19.5%，截至 2026 年 9 月底都還沒有歸屬。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "先鋒集團（五家合計）",
+        "type": "機構",
+        "pct": 9.84,
+        "note": "2026 年起分成多家申報"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 9.3,
+        "note": "依 Yahoo 所列股數自行換算"
+      },
+      {
+        "name": "道富",
+        "type": "機構",
+        "pct": 4.6,
+        "note": null
+      },
+      {
+        "name": "景順",
+        "type": "機構",
+        "pct": 3.29,
+        "note": null
+      },
+      {
+        "name": "富達（FMR）",
+        "type": "機構",
+        "pct": 3.25,
+        "note": "第三季加碼 2,773 萬股"
+      },
+      {
+        "name": "Geode 資本管理",
+        "type": "機構",
+        "pct": 2.46,
+        "note": null
+      },
+      {
+        "name": "摩根大通",
+        "type": "機構",
+        "pct": 2.32,
+        "note": "第三季減持 228 萬股"
+      },
+      {
+        "name": "普信",
+        "type": "機構",
+        "pct": 2.24,
+        "note": null
+      }
+    ],
+    "src": [
+      "xsapi",
+      "xyh",
+      "xpx"
+    ]
+  },
+  "capital": {
+    "intro": "沒有晶圓廠，錢主要花在研發。2025 年研發 80.9 億美元，是資本支出的 8.3 倍，四年內增為 2.8 倍。2026 年前三季資本支出 18.5 億美元，已接近 2025 全年的兩倍，多半用來替資料中心產品搶設備與產能。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": 28.5,
+        "capex": 3.0,
+        "buyback": 17.6,
+        "dividend": 0
+      },
+      {
+        "fy": "FY2022",
+        "rnd": 50.1,
+        "capex": 4.5,
+        "buyback": 37.0,
+        "dividend": 0
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 58.7,
+        "capex": 5.5,
+        "buyback": 9.9,
+        "dividend": 0
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 64.6,
+        "capex": 6.4,
+        "buyback": 8.6,
+        "dividend": 0
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 80.9,
+        "capex": 9.7,
+        "buyback": 13.2,
+        "dividend": 0
+      }
+    ],
+    "note": "取自現金流量表。資本支出為購置不動產與設備；股票買回不含代員工繳稅而扣下的股票。公司目前不發現金股利，記為 0。",
+    "src": [
+      "xx",
+      "xcall",
+      "xq3",
+      "xfaq"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2022",
+      "name": "賽靈思",
+      "value": 488,
+      "body": "可程式晶片龍頭，全股票交易。產品分到嵌入式與資料中心兩個部門。",
+      "src": [
+        "xk22"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "World Labs",
+      "value": 82,
+      "body": "李飛飛共同創辦的 AI 公司，全股票交易。金額是宣布時的估值。",
+      "src": [
+        "xq3q",
+        "xwl"
+      ]
+    },
+    {
+      "year": "2006",
+      "name": "ATI",
+      "value": 54,
+      "body": "加拿大繪圖晶片商，帶來 Radeon 顯示卡，後來的主機晶片與 AI 晶片都從這裡長出來。",
+      "src": [
+        "xwiki",
+        "xps"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "ZT Systems",
+      "value": 44,
+      "body": "伺服器設計與製造商。留下設計團隊，工廠轉手賣給新美亞。",
+      "src": [
+        "xk25"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Taalas",
+      "value": 29,
+      "body": "多倫多推論晶片新創。金額含最多約 14 億美元的或有對價，達標才付。",
+      "src": [
+        "xq3q",
+        "xtaal"
+      ]
+    },
+    {
+      "year": "2022",
+      "name": "Pensando",
+      "value": 16.6,
+      "body": "資料中心網路晶片公司，現在負責 Helios 機櫃的連線。",
+      "src": [
+        "xk22",
+        "xaai"
+      ]
+    },
+    {
+      "year": "1996",
+      "name": "NexGen",
+      "value": 8.6,
+      "body": "處理器設計公司，未完成的 Nx686 變成超微的 K6。",
+      "src": [
+        "xwiki"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "Silo AI",
+      "value": 6.7,
+      "body": "芬蘭 AI 新創，全現金收購，想在 AI 上追趕輝達。",
+      "src": [
+        "xwiki"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "超微自己排放不多，外部排放裡約 85% 來自賣出去的產品插電使用，所以它把目標放在讓晶片每度電算更多。自家用電隨研發擴張，2025 年增加 11%。",
+    "items": [
+      {
+        "label": "2025 年自家用電",
+        "value": "2.62 億度",
+        "note": "58% 來自再生能源，前一年 50%",
+        "src": [
+          "xcrt"
+        ]
+      },
+      {
+        "label": "自身排放（範疇一加二）",
+        "value": "42,972 公噸",
+        "note": "比 2020 年少 30%，2030 目標減半",
+        "src": [
+          "xcrt",
+          "xcrr"
+        ]
+      },
+      {
+        "label": "價值鏈排放（範疇三）",
+        "value": "2,408 萬公噸",
+        "note": "公司估計值，2025 年，多為產品用電",
+        "src": [
+          "xcrt"
+        ]
+      },
+      {
+        "label": "AI 運算節點的能效",
+        "value": "38 倍",
+        "note": "2020 到 2025 年的進步，原目標 30 倍",
+        "src": [
+          "xcrr"
+        ]
+      },
+      {
+        "label": "整座機櫃能效的 2030 目標",
+        "value": "20 倍",
+        "note": "以 2024 年為基準，2026 年估達 4 倍",
+        "src": [
+          "xcrr"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "超微為什麼也能做英特爾的 x86 處理器？",
+      "a": "1981 年 IBM 做個人電腦，條件是英特爾要有第二個生產商，超微因此拿到授權。兩家後來為 386 打了七年官司。2009 年英特爾付 12.5 億美元和解，並再簽五年專利交叉授權，雙方能用彼此的專利，各自設計晶片。",
+      "src": [
+        "xwiki",
+        "xsettle"
+      ]
+    },
+    {
+      "q": "超微為什麼要送客戶股票？",
+      "a": "OpenAI 與 Meta 各拿到最多 1.6 億股的認股權證，每股只付 0.01 美元。條件是買滿一定數量的 GPU，超微股價也要達標，最後一批的門檻是 600 美元。客戶買得越多拿得越多，超微換到長約，代價是原股東的持股被稀釋。",
+      "src": [
+        "xsapi",
+        "xoai",
+        "xmeta6"
+      ]
+    },
+    {
+      "q": "超微和輝達的 AI 晶片差在哪裡？",
+      "a": "MI455X 放了 12 疊高頻寬記憶體，容量 432 GB，比輝達 Rubin 多五成，頻寬相近。超微主打開放標準的機櫃與開源軟體，輝達的軟體較成熟、客戶也多。輝達最近一季資料中心營收約是超微的 12.6 倍。",
+      "src": [
+        "xsth2",
+        "xmi400",
+        "xsemi",
+        "xnv",
+        "xq3"
+      ]
+    },
+    {
+      "q": "超微為什麼沒有自己的晶圓廠？",
+      "a": "以前有，德州奧斯汀的廠 1979 年就投產。每一代製程的蓋廠費用越來越貴，超微在金融海嘯時又缺錢，2009 年把工廠切割成格羅方德，由阿布達比出資。它從此專心設計，現在 7 奈米以下的晶片全交給台積電。",
+      "src": [
+        "xwiki",
+        "xps",
+        "xk25"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "差五分鐘湊到創業資金",
+      "body": "1969 年募資截止日，錢還差一點。下午 4 點 55 分，快遞送來一張 10 萬美元支票，總額變成 150.5 萬美元，剛好跨過門檻。",
+      "src": [
+        "xsko"
+      ]
+    },
+    {
+      "title": "K5 的 K 是氪星石",
+      "body": "第一款自行設計架構的 x86 處理器叫 K5，K 指超人的弱點氪星石（Kryptonite），暗指當時獨大的英特爾就是超人。",
+      "src": [
+        "xwiki"
+      ]
+    },
+    {
+      "title": "與輝達執行長是親戚",
+      "body": "蘇姿丰的外公，是黃仁勳母親的大哥。兩人都當上科技公司主管之後，才在一場業界活動上第一次見面。",
+      "src": [
+        "xsu"
+      ]
+    },
+    {
+      "title": "抽獎送二十年房貸",
+      "body": "1970 年代末房價與利率飆高，創辦人辦抽獎，得主每月領 1,000 美元，連領 20 年。抽中的是時薪不到 4 美元的大夜班員工。",
+      "src": [
+        "xsko"
+      ]
+    },
+    {
+      "title": "火星車上有它的晶片",
+      "body": "毅力號 2021 年登陸火星，車上用耐輻射的 Virtex 5 可程式晶片辨識與比對影像，並先篩掉沒用的資料再傳回地球。",
+      "src": [
+        "xmars"
+      ]
+    }
+  ],
+  "sources": {
+    "xk25": {
+      "title": "AMD Form 10-K for the fiscal year ended December 27, 2025",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000018/amd-20251227.htm",
+      "date": "2026-02-04"
+    },
+    "xq3": {
+      "title": "AMD Reports Third Quarter 2026 Financial Results",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+      "date": "2026-11-03"
+    },
+    "xq3q": {
+      "title": "AMD Form 10-Q for the quarter ended September 26, 2026",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/amd-20260926.htm",
+      "date": "2026-11-04"
+    },
+    "xcall": {
+      "title": "AMD Q3 2026 Earnings Call（逐字稿）",
+      "publisher": "AMD 投資人關係",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_7a28ece8d4752e7a3ab04995dd68d020/amd/db/841/9247/webcast_transcript/AMD_Q3_2026_Earnings_Call.pdf",
+      "date": "2026-11-03"
+    },
+    "xmerc": {
+      "title": "Intel reclaims overall CPU market share for the first time since 2025 — massive desktop gains offset AMD's record server and mobile growth",
+      "publisher": "Tom's Hardware（引用 Mercury Research）",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-reclaims-overall-cpu-market-share-for-the-first-time-since-2025-massive-desktop-gains-offset-amds-record-server-and-mobile-growth",
+      "date": "2026-11-15"
+    },
+    "xsko": {
+      "title": "A Case Study In Realizing The American Dream: Sanders and Advanced Micro Devices, The First Fifteen Years",
+      "publisher": "電腦歷史博物館（Thomas Skornia 著，超微創業時的律師）",
+      "url": "https://archive.computerhistory.org/resources/access/text/2019/01/102721657-05-01-acc.pdf",
+      "date": "1984"
+    },
+    "xwiki": {
+      "title": "AMD",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AMD",
+      "date": null
+    },
+    "xnp": {
+      "title": "AMD on Why Chiplets—And Why Now",
+      "publisher": "The Next Platform",
+      "url": "https://www.nextplatform.com/compute/2021/06/09/amd-on-why-chipletsand-why-now/1656118",
+      "date": "2021-06-09"
+    },
+    "xsettle": {
+      "title": "AMD and Intel Announce Settlement of All Antitrust and IP Disputes",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/321/amd-and-intel-announce-settlement-of-all-antitrust-and-ip-disputes",
+      "date": "2009-11-12"
+    },
+    "xoai": {
+      "title": "AMD and OpenAI Announce Strategic Partnership to Deploy 6 Gigawatts of AMD GPUs",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1260/amd-and-openai-announce-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus",
+      "date": "2025-10-06"
+    },
+    "xmeta6": {
+      "title": "AMD and Meta Announce Expanded Strategic Partnership to Deploy 6 Gigawatts of AMD GPUs",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus",
+      "date": "2026-02-24"
+    },
+    "xaai": {
+      "title": "AAI 2026: AMD Delivers Full-Stack Compute for the Agentic AI Era",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era",
+      "date": "2026-07-23"
+    },
+    "xmi400": {
+      "title": "AMD Instinct MI400 Series GPUs",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/products/accelerators/instinct/mi400.html",
+      "date": null
+    },
+    "xk22": {
+      "title": "AMD Form 10-K for the fiscal year ended December 31, 2022",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-23-000047/amd-20221231.htm",
+      "date": "2023-02-27"
+    },
+    "xjpr": {
+      "title": "Graphics card shipments fall 9.9% in Q3 2026 as AMD gains market share from NVIDIA",
+      "publisher": "TweakTown（引用 Jon Peddie Research）",
+      "url": "https://www.tweaktown.com/news/115123/graphics-card-shipments-fall-9-9-percent-in-q3-2026-as-amd-gains-market-share-from-nvidia/index.html",
+      "date": "2026-12-06"
+    },
+    "xsemi": {
+      "title": "Can AMD break the CUDA Moat? AMD Advancing AI 2026",
+      "publisher": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/p/can-amd-break-the-cuda-moat-amd-advancing",
+      "date": "2026-07-25"
+    },
+    "xthv": {
+      "title": "AMD Ryzen 7 9800X3D Review: Devastating Gaming Performance",
+      "publisher": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/uk/pc-components/cpus/amd-ryzen-7-9800x3d-review-devastating-gaming-performance",
+      "date": "2024-11-06"
+    },
+    "xcrt": {
+      "title": "Corporate Responsibility Data Tables",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/corporate/corporate-responsibility/cr-data-tables.html",
+      "date": null
+    },
+    "xcrr": {
+      "title": "AMD 2025-26 Corporate Responsibility Report",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/corporate-responsibility-report.pdf",
+      "date": null
+    },
+    "xpx": {
+      "title": "AMD 2026 Proxy Statement (DEF 14A)",
+      "publisher": "AMD 投資人關係（SEC 申報）",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-26-129057/d85856ddef14a.htm",
+      "date": "2026-03-27"
+    },
+    "xind": {
+      "title": "AMD Inaugurates its Largest Global Design Center in India",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/newsroom/press-releases/2023-11-27-amd-inaugurates-its-largest-global-design-center-in-india.html",
+      "date": "2023-11-27"
+    },
+    "xcd": {
+      "title": "AMD CEO calls China world's most dynamic AI ecosystem",
+      "publisher": "中國日報",
+      "url": "https://global.chinadaily.com.cn/a/202605/20/WS6a0d051ba310d6866eb498de.html",
+      "date": "2026-05-20"
+    },
+    "xsu": {
+      "title": "Lisa Su",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lisa_Su",
+      "date": null
+    },
+    "xloc": {
+      "title": "AMD Corporate Locations",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/corporate/locations.html",
+      "date": null
+    },
+    "xbn": {
+      "title": "AMD拍板研發中心選址！經濟部證實「落腳台南、高雄」",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/80233/amd-r&d-center-answer-k-town",
+      "date": "2024-08-22"
+    },
+    "xsapi": {
+      "title": "Who Holds Advanced Micro Devices (AMD)? Top 13F Holders at Q3 2026, SEC Filing Analysis",
+      "publisher": "sec-api.io",
+      "url": "https://sec-api.io/insights/who-holds-advanced-micro-devices-amd-top-13f-holders-at-q3-2026-vanguard-filers-9-84-320m-warrant-shares-sec-filing-analysis",
+      "date": null
+    },
+    "xnv": {
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "publisher": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "date": "2026-11-17"
+    },
+    "xsth": {
+      "title": "AMD Takes the Lid Off of Next-Gen EPYC 9006 Venice as Zen 6 Comes to Servers",
+      "publisher": "ServeTheHome",
+      "url": "https://www.servethehome.com/amd-takes-the-lid-off-of-next-gen-epyc-9006-venice-as-zen-6-comes-to-servers/",
+      "date": "2026-09-25"
+    },
+    "xcdna": {
+      "title": "Introducing AMD CDNA 5 Architecture（白皮書）",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/content/dam/amd/en/documents/products/technologies/cdna/amd-cdna5-whitepaper.pdf",
+      "date": null
+    },
+    "xtaa": {
+      "title": "AMD Completes Acquisition of Taalas to Advance AI Inference Innovation",
+      "publisher": "AMD Newsroom",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/",
+      "date": "2026-11-17"
+    },
+    "xwl": {
+      "title": "AMD Completes Acquisition of World Labs",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
+      "date": "2026-11-16"
+    },
+    "xsth2": {
+      "title": "AMD Instinct MI455X Deep Dive: CDNA 5 Marks the Next Era of Instinct",
+      "publisher": "ServeTheHome",
+      "url": "https://www.servethehome.com/amd-instinct-mi455x-deep-dive-cdna-5-marks-the-next-era-of-instinct/5/",
+      "date": "2026-08-12"
+    },
+    "xcwp": {
+      "title": "AMD Chiplet Ecosystem（白皮書）",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/content/dam/amd/en/documents/solutions/technologies/chiplet-architecture-white-paper.pdf",
+      "date": "2024-12-09"
+    },
+    "xvc": {
+      "title": "AMD 3D V-Cache Technology",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/products/processors/technologies/3d-v-cache.html",
+      "date": null
+    },
+    "xmx": {
+      "title": "OCP MicroXcaling (MX) Specification, Version 1.1",
+      "publisher": "Open Compute Project",
+      "url": "https://www.opencompute.org/wp-content/uploads/2026/10/OCP_MicroXcaling_Spec_v1.1.0.pdf",
+      "date": "2026-10-09"
+    },
+    "xmxp": {
+      "title": "Unveiling the Potential of Quantization with MXFP4: Strategies for Quantization Error Reduction",
+      "publisher": "arXiv",
+      "url": "https://arxiv.org/html/2603.08713v1",
+      "date": null
+    },
+    "xusb": {
+      "title": "Total Rewards at a Glance: United States",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/content/dam/amd/en/documents/careers/united-states-benefits-at-a-glance.pdf",
+      "date": null
+    },
+    "xtwb": {
+      "title": "Total Rewards at a Glance: Taiwan",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/content/dam/amd/en/documents/careers/taiwan-benefits-at-a-glance.pdf",
+      "date": null
+    },
+    "xint": {
+      "title": "Intel Reports Third-Quarter 2026 Financial Results",
+      "publisher": "Finviz（Intel 新聞稿）",
+      "url": "https://finviz.com/news/412059/intel-reports-third-quarter-2026-financial-results",
+      "date": "2026-10-29"
+    },
+    "xavgo": {
+      "title": "Broadcom posts record Q4 revenue driven by booming AI chip and software demand",
+      "publisher": "SDxCentral",
+      "url": "https://www.sdxcentral.com/news/broadcom-posts-record-q4-revenue-driven-by-booming-ai-chip-and-software-demand/",
+      "date": null
+    },
+    "xalt": {
+      "title": "Altera's Growth Signals a Recovery in the FPGA Market",
+      "publisher": "TechTime",
+      "url": "https://techtime.news/?p=7651",
+      "date": "2026-07-14"
+    },
+    "xarm": {
+      "title": "Arm AGI CPU",
+      "publisher": "Arm",
+      "url": "https://www.arm.com/products/cloud-datacenter/arm-agi-cpu",
+      "date": null
+    },
+    "xyh": {
+      "title": "AMD Major Holders",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMD/holders/",
+      "date": "2026-09-30"
+    },
+    "xx": {
+      "title": "AMD Company Facts（XBRL，歷年 10-K 數字）",
+      "publisher": "美國證券交易委員會",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json",
+      "date": null
+    },
+    "xfaq": {
+      "title": "Investor FAQs",
+      "publisher": "AMD 投資人關係",
+      "url": "https://ir.amd.com/contacts-faq/faq",
+      "date": null
+    },
+    "xtdlr": {
+      "title": "AMD Met Center Expansion: Building D, Phase 2",
+      "publisher": "德州執照與監管局",
+      "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2025009008",
+      "date": null
+    },
+    "xire": {
+      "title": "AMD Announces Plan to Invest $135 Million to Expand Adaptive Computing Research, Development and Engineering Operations in Ireland",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1139/amd-announces-plan-to-invest-135-million-to-expand",
+      "date": "2023-06-21"
+    },
+    "xpen": {
+      "title": "AMD Expands R&D Footprint with State-of-the-art Malaysian Facility",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/blogs/2025/amd-expands-rd-footprint-with-state-of-the-art-facility.html",
+      "date": "2025-08-13"
+    },
+    "xmida": {
+      "title": "TF-AMD Expands its Presence in Malaysia with New Manufacturing Site",
+      "publisher": "馬來西亞投資發展局",
+      "url": "https://www.mida.gov.my/media-release/tf-amd-expands-its-presence-in-malaysia-with-new-manufacturing-site/",
+      "date": "2022-06-14"
+    },
+    "xtn": {
+      "title": "AMD 矽光子與異質整合研發能量將落腳台灣南部",
+      "publisher": "科技新報",
+      "url": "https://technews.tw/2025/10/21/amd-to-focus-silicon-photonics-and-heterogeneous-integration-rd-efforts-in-southern-taiwan/",
+      "date": "2025-10-21"
+    },
+    "xtaal": {
+      "title": "AMD Acquires Taalas to Advance Compute Solutions for Rapidly Growing AI Inference Market",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1296/amd-acquires-taalas-to-advance-compute-solutions-for-rapidly-growing-ai-inference-market",
+      "date": "2026-08-06"
+    },
+    "xmars": {
+      "title": "NASA Rover Exploring Mars Using Adaptive Computing Technology from AMD",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/content/dam/amd/en/documents/resources/case-studies/nasa-mars-case-study.pdf",
+      "date": null
+    },
+    "xps": {
+      "title": "Sony Playstation 4 chip helped AMD avoid bankruptcy",
+      "publisher": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/cpus/sony-playstation-4-chip-helped-amd-avoid-bankruptcy-exec-recounts-how-jaguar-chips-fueled-companys-historic-turnaround",
+      "date": "2024-07-05"
+    }
+  }
+}

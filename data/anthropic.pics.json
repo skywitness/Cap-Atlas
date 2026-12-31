@@ -1,0 +1,19 @@
+{
+  "eras": [["team","book","flask"],["chat","handshake","cloud","parcel"],["code","chart","laptop"],["shield","gavel","warning","drone"],["bell","tower","document","chart"]],
+  "products": [["brain"],["shield","key"],["chat","tag"],["code","keyboard"],["cloud","cable"],["desk","laptop"],["calendar","phone"],["puzzle"]],
+  "milestones": ["team","coins","chat","parcel","puzzle","code","gavel","bank","handshake","chart","broken","warning","memory","lock","gpu","scale","document","bell","trophy"],
+  "strengths": ["team","chip","cloud"],
+  "risks": ["chart","contract","warning","scale","key"],
+  "recent": ["bug","megaphone","brain","chart","bank","bell","document","gavel"],
+  "points": ["team","tag","wallet","desk","megaphone"],
+  "upstream": ["chip","cloud","contract","rocket","server","gpu","module","wafer","memory","package","powerplant","datacenter"],
+  "downstream": ["laptop","cloud","search","monitor","database","shield"],
+  "steps": ["wafer","server","datacenter","brain","shield","chat"],
+  "competitors": ["chat","search","rocket","code","flag"],
+  "deals": ["handshake","dna","gear","monitor","vial","bolt"],
+  "faq": ["lock","hourglass","globe","scale"],
+  "trivia": ["book","store","road","mic","megaphone"],
+  "footprint": ["leaf","powerplant","cable","bolt"],
+  "benefits": ["stroller","heart","gift","wallet","hospital","food","palm","gradcap","house"],
+  "sites": ["campus","tower","mountain","bus","microscope","bank","car","flag","chat","pin","datacenter","server","crane2","rocket","snow","globe"]
+}

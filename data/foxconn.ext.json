@@ -1,0 +1,1199 @@
+{
+  "slug": "foxconn",
+  "sites": {
+    "intro": "總部在新北土城，生產重心仍在中國，近五年大力往印度、越南、墨西哥和美國擴廠。穆迪統計，2026 年 11 月在 24 國有 241 座工廠。手機多半在中國與印度組裝，AI 伺服器集中在台灣、墨西哥與美國。",
+    "items": [
+      {
+        "name": "虎躍總部",
+        "city": "新北土城",
+        "country": "台灣",
+        "lat": 24.975,
+        "lng": 121.445,
+        "kind": "總部",
+        "body": "啟用超過 30 年，負責營運與客戶新產品導入。屋頂太陽能一年約發 85 萬度電，供應廠內照明。",
+        "src": [
+          "xroof"
+        ]
+      },
+      {
+        "name": "南青 AI 伺服器廠",
+        "city": "桃園",
+        "country": "台灣",
+        "lat": 25.05,
+        "lng": 121.28,
+        "kind": "生產",
+        "body": "2023 年 12 月入選世界經濟論壇燈塔工廠，也就是自動化與數位化的示範廠。",
+        "src": [
+          "xwef"
+        ]
+      },
+      {
+        "name": "高雄 K-1 AI 資料中心",
+        "city": "高雄",
+        "country": "台灣",
+        "lat": 22.6,
+        "lng": 120.3,
+        "kind": "資料中心",
+        "body": "2025 年 10 月宣布，率先採用 800 伏特直流供電，用來示範伺服器、機房與綠電的整合。",
+        "src": [
+          "x800"
+        ]
+      },
+      {
+        "name": "深圳龍華園區",
+        "city": "深圳",
+        "country": "中國",
+        "lat": 22.66,
+        "lng": 114.04,
+        "kind": "生產",
+        "body": "深圳主廠，占地約 2.3 平方公里，第一支 iPhone 在這裡生產。財新 2019 年稱深圳員工逾 30 萬人。",
+        "src": [
+          "xcx"
+        ]
+      },
+      {
+        "name": "鄭州園區",
+        "city": "鄭州",
+        "country": "中國",
+        "lat": 34.55,
+        "lng": 113.85,
+        "kind": "生產",
+        "body": "全球最大的 iPhone 工廠。財新 2024 年報導，淡季約 10 萬人，旺季增到 20 萬人。",
+        "src": [
+          "xzz"
+        ]
+      },
+      {
+        "name": "成都園區",
+        "city": "成都",
+        "country": "中國",
+        "lat": 30.76,
+        "lng": 103.93,
+        "kind": "生產",
+        "body": "2009 年與成都市簽約、2010 年啟用，2021 年入選燈塔工廠，是產能往內陸移的代表。",
+        "src": [
+          "xcx",
+          "xms",
+          "xwef"
+        ]
+      },
+      {
+        "name": "北寧廠區",
+        "city": "北寧",
+        "country": "越南",
+        "lat": 21.18,
+        "lng": 106.07,
+        "kind": "生產",
+        "body": "2026 年 1 月成為越南第一座永續燈塔工廠，供應鏈相關的範疇三排放減少 22%。",
+        "src": [
+          "xwef"
+        ]
+      },
+      {
+        "name": "斯里伯魯布德廠",
+        "city": "清奈近郊",
+        "country": "印度",
+        "lat": 12.97,
+        "lng": 79.95,
+        "kind": "生產",
+        "body": "2017 年起生產 iPhone。2024 年公司回報勞動官員，員工 41,281 人，其中 33,360 人是女性。",
+        "src": [
+          "xmar",
+          "xwen"
+        ]
+      },
+      {
+        "name": "德瓦納哈利廠",
+        "city": "班加羅爾近郊",
+        "country": "印度",
+        "lat": 13.25,
+        "lng": 77.71,
+        "kind": "生產",
+        "body": "2025 年春天投產 iPhone，投資 2,000 億盧比、占地 300 英畝，邦政府官員說要雇到 5 萬人。",
+        "src": [
+          "xdh"
+        ]
+      },
+      {
+        "name": "瓜達拉哈拉伺服器廠",
+        "city": "瓜達拉哈拉",
+        "country": "墨西哥",
+        "lat": 20.6,
+        "lng": -103.35,
+        "kind": "生產",
+        "body": "做輝達 GB200 等 AI 伺服器。主管 2024 年說，這會是全球最大的 GB200 生產基地。",
+        "src": [
+          "xmx",
+          "xgtai"
+        ]
+      },
+      {
+        "name": "休士頓廠",
+        "city": "休士頓",
+        "country": "美國",
+        "lat": 29.86,
+        "lng": -95.51,
+        "kind": "生產",
+        "body": "替輝達、蘋果做 AI 伺服器，2027 年初起生產貨櫃式機房，也規劃在產線使用人形機器人。",
+        "src": [
+          "xdsx",
+          "xtrd",
+          "xhum"
+        ]
+      },
+      {
+        "name": "芒特普萊森特廠",
+        "city": "威斯康辛",
+        "country": "美國",
+        "lat": 42.68,
+        "lng": -87.93,
+        "kind": "生產",
+        "body": "原本要蓋液晶面板廠，後來改做伺服器。約 1,500 人，再投資 5.69 億美元、增加 1,374 個職缺。",
+        "src": [
+          "xwis",
+          "xwen"
+        ]
+      },
+      {
+        "name": "洛茲敦廠",
+        "city": "俄亥俄",
+        "country": "美國",
+        "lat": 41.15,
+        "lng": -80.86,
+        "kind": "生產",
+        "body": "通用汽車舊廠，2022 年買來做電動車，2025 年賣給軟銀，仍由鴻海營運，改做 AI 伺服器。",
+        "src": [
+          "xsoft"
+        ]
+      },
+      {
+        "name": "帕爾杜比采廠",
+        "city": "帕爾杜比采",
+        "country": "捷克",
+        "lat": 50.03,
+        "lng": 15.76,
+        "kind": "生產",
+        "body": "2000 年買下的歐洲據點，做電腦與伺服器。2026 年宣布將替法國 Bull 生產歐洲市場的 AI 系統。",
+        "src": [
+          "xbn2",
+          "xwen",
+          "xbull"
+        ]
+      },
+      {
+        "name": "FUSO BUS 富山工廠",
+        "city": "富山",
+        "country": "日本",
+        "lat": 36.67,
+        "lng": 137.17,
+        "kind": "生產",
+        "body": "與三菱扶桑各出資一半，2026 年 11 月開始營運，生產柴油巴士與電動巴士。",
+        "src": [
+          "xgold"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "AI 伺服器機櫃怎麼組起來",
+      "tag": "系統組裝",
+      "lead": "把二十幾台扁扁的機器插進同一座櫃子，接上電和冷水，讓它們像一台大電腦一起算。",
+      "body": "以輝達 GB200／GB300 為例，一座機櫃放 18 個運算托盤和 9 個交換器托盤，共 72 顆 GPU。背後的線匣裝了 5,000 多條銅線，讓 GPU 直接互通。電源架把電送上一根粗銅條，托盤推進去就接通。整櫃約 120 kW 的熱，靠分歧管把冷卻液送進每個托盤帶走。難處在線多、接頭多，一點碰傷就可能整套報廢。輝達說，舊款托盤人工要組兩個半小時，新一代拿掉大部分線與軟管，機器五分鐘能組完。",
+      "why": "機櫃愈複雜，能一次做完零件、組裝與測試的廠商愈少。鴻海自製接頭、匯流排與機殼，除了組裝費還能賺零件的錢，也讓雲端業者早點拿到機櫃。",
+      "diagram": null,
+      "src": [
+        "xdoc",
+        "xnvocp",
+        "xvr",
+        "xrob",
+        "xocp",
+        "xq2t"
+      ]
+    },
+    {
+      "name": "精密模具與沖壓",
+      "tag": "金屬加工",
+      "lead": "先做出一個精準的「模子」，再用它一次壓出成千上萬個一模一樣的零件。",
+      "body": "手機殼、連接器端子、伺服器機箱，都是金屬或塑膠進模具裡成形。模具差一點，後面幾百萬個零件就全部歪掉。鴻海 1977 年自己蓋模具廠，把師傅的經驗寫成標準流程，這是它能從旋鈕跨到連接器的原因。現在公司說精密模具的加工精度可到 2 微米，約是頭髮直徑的幾十分之一；光學鏡頭與光通訊元件要做到 1 微米以內。2026 年科技日展出一次沖壓成形的機殼，材料利用率比傳統加工提升 3.3 倍。",
+      "why": "AI 機房要把很多光纖對準晶片，誤差只能到微米等級。董事長說，手機對精度的要求有限，光通訊卻很高，正好讓鴻海切進新零件。",
+      "diagram": {
+        "type": "flow",
+        "title": "一個金屬零件怎麼從圖變成量產品",
+        "steps": [
+          {
+            "icon": "laptop",
+            "label": "畫設計圖",
+            "note": "先算好形狀與公差"
+          },
+          {
+            "icon": "hammer",
+            "label": "開模具",
+            "note": "切削鋼材，精度到 2 微米"
+          },
+          {
+            "icon": "gear",
+            "label": "沖壓成形",
+            "note": "一次壓出機殼或端子"
+          },
+          {
+            "icon": "microscope",
+            "label": "量測",
+            "note": "超出公差就修模"
+          },
+          {
+            "icon": "conveyor",
+            "label": "大量生產",
+            "note": "同一副模具重複使用"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "xbn1",
+        "xq3t",
+        "xtech"
+      ]
+    },
+    {
+      "name": "教機器人組裝伺服器",
+      "tag": "機器人與模擬",
+      "lead": "讓機械手臂先在電腦模擬裡練習插線、鎖螺絲，再到真的伺服器上動手。",
+      "body": "伺服器裡的軟線和小插座，對機器人很難：線會彎，插孔間隙又小。鴻海跟輝達花一年研究 GB300 測試托盤，挑出兩件最麻煩的工作：裝匯流排要鎖 16 顆螺絲，還有插四個排線接頭。機器人用相機抓零件位置，在模擬裡練插入動作，再用真機修正。2026 年 10 月公布的結果，裝匯流排成功率超過 95%，插接頭 90% 到 95%。鴻海訂的量產門檻是 99.5%，時間不能超過熟練工的兩倍；匯流排目前要 160 秒，目標是 124 秒。",
+      "why": "一櫃 AI 伺服器至少要價 300 萬美元，少一次碰撞就少一筆損失。公司說，自產機器人 2026 年已開始進美國與台灣的 AI 伺服器產線。",
+      "diagram": {
+        "type": "bars",
+        "title": "機器人成功率離量產還差多少",
+        "unit": "%",
+        "items": [
+          {
+            "label": "插排線接頭",
+            "value": 90
+          },
+          {
+            "label": "裝匯流排",
+            "value": 95
+          },
+          {
+            "label": "量產門檻",
+            "value": 99.5
+          }
+        ],
+        "note": "輝達 2026 年 10 月公布；匯流排為 95% 以上，接頭為 90–95%，圖中取下限"
+      },
+      "src": [
+        "xrob",
+        "xrob2",
+        "xq3t",
+        "xgtai"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下以台灣員工為主，多取自 2025 年報。中國、印度、越南等地的作業員適用當地制度，公司沒有逐一公開。新台幣金額按 2025 年平均匯率 31.17 元換算。",
+    "items": [
+      {
+        "cat": "育兒與家庭",
+        "title": "0 到 6 歲育兒津貼",
+        "value": "每月 480 美元",
+        "body": "2020 年起每個孩子每月發 1.5 萬元新台幣，直到學齡前。2025 年共 1,044 位幼兒受惠，發出約 581 萬美元。",
+        "src": [
+          "xbaby",
+          "xar"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "孕期交通補助與哺乳室",
+        "value": null,
+        "body": "懷孕員工可申請車資補助，有一對一健康諮詢；廠區哺集乳室不限時段與次數。",
+        "src": [
+          "xar"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "員工持股信託",
+        "value": "83.6% 參加",
+        "body": "公司設立員工福利共榮會，讓員工長期持有自家股票。83.6% 是 2025 年的參與率。",
+        "src": [
+          "xar"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "年度健檢補助",
+        "value": "最高 1,120 美元",
+        "body": "每人每年補助 2.5 萬元新台幣，40 歲以上提高到 3.5 萬元，2025 年有 3,042 人使用。",
+        "src": [
+          "xar"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "健檢有薪假",
+        "value": "每年 1 天",
+        "body": "公司稱優於法令：每年多給一天有薪公假，讓員工去做一日健康檢查。",
+        "src": [
+          "xar",
+          "xben"
+        ]
+      },
+      {
+        "cat": "其他",
+        "title": "24 小時心理諮詢",
+        "value": "604 人次",
+        "body": "員工協助方案提供家庭、情緒、法律與財務等八類諮詢，外派人員另有國際 SOS 醫療支援。",
+        "src": [
+          "xar",
+          "xben"
+        ]
+      },
+      {
+        "cat": "飲食與交通",
+        "title": "員工餐廳與食安實驗室",
+        "value": "抽檢 1,004 件",
+        "body": "營養師設計餐點熱量，自有實驗室每日抽驗。2025 年曾讓一家高風險供應商停供一個月。",
+        "src": [
+          "xar",
+          "xben"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "富士康大學線上課程",
+        "value": "7.9 萬部",
+        "body": "集團內部的教育訓練平台，2025 年新增 1.56 萬部課件，全年受訓逾 3,670 萬小時。",
+        "src": [
+          "xar"
+        ]
+      },
+      {
+        "cat": "員工優惠",
+        "title": "健身房、社團與年終活動",
+        "value": null,
+        "body": "廠區有健身房與教練，社團活動可申請補助，另有生日、節慶禮金與結婚禮金。",
+        "src": [
+          "xben",
+          "xar"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "廣達",
+      "country": "台灣",
+      "field": "AI 伺服器",
+      "body": "集邦 6 月估，廣達 2026 年拿下輝達整櫃約 36%，超過鴻海的 30.5%，主要客戶也是大型雲端業者。",
+      "metric": {
+        "label": "2026 Q3 營收",
+        "value": "348.7 億美元"
+      },
+      "src": [
+        "xtf",
+        "xq2382",
+        "xfed"
+      ]
+    },
+    {
+      "name": "緯創",
+      "country": "台灣",
+      "field": "AI 伺服器與主機板",
+      "body": "輝達運算板的主要供應商，客戶偏向戴爾等品牌與新興雲端業者。集邦估整櫃占比最高約 22%。營收含子公司緯穎。",
+      "metric": {
+        "label": "2026 Q3 營收",
+        "value": "359.1 億美元"
+      },
+      "src": [
+        "xtf",
+        "xtn4",
+        "xq3231",
+        "xfed"
+      ]
+    },
+    {
+      "name": "緯穎",
+      "country": "台灣",
+      "field": "雲端客製伺服器",
+      "body": "緯創子公司，專做雲端業者的客製晶片伺服器。營業利益率 7.5%，約是鴻海的兩倍。",
+      "metric": {
+        "label": "2026 Q3 營收",
+        "value": "135.8 億美元"
+      },
+      "src": [
+        "xtf",
+        "xq6669",
+        "xfed"
+      ]
+    },
+    {
+      "name": "立訊精密",
+      "country": "中國",
+      "field": "iPhone 組裝與連接器",
+      "body": "中國的代工廠，承接愈來愈多蘋果新機組裝；2025 年底也在越南申請擴充遊戲機產能，跟鴻海搶同一批客戶。",
+      "metric": {
+        "label": "2026 Q3 營收",
+        "value": "163.9 億美元"
+      },
+      "src": [
+        "xcny",
+        "xxbox",
+        "xqlux",
+        "xfch"
+      ]
+    },
+    {
+      "name": "塔塔電子",
+      "country": "印度",
+      "field": "iPhone 組裝",
+      "body": "接手緯創與和碩的印度工廠後快速追上。鴻海仍做印度大部分的 iPhone，但差距在縮小。",
+      "metric": {
+        "label": "2025 年印度 iPhone 出口占比",
+        "value": "37–40%"
+      },
+      "src": [
+        "xtata",
+        "xind"
+      ]
+    },
+    {
+      "name": "和碩",
+      "country": "台灣",
+      "field": "手機、電腦與伺服器代工",
+      "body": "過去也組裝 iPhone，印度廠已由塔塔接手，在墨西哥另有生產據點。營業利益率約 2%，比鴻海低。",
+      "metric": {
+        "label": "2026 Q3 營收",
+        "value": "121.6 億美元"
+      },
+      "src": [
+        "xind",
+        "xgtai",
+        "xq4938",
+        "xfed"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "創辦人郭台銘是最大股東，持股 12.4%，2023 年辭去董事後不再參與董事會。一股一票，沒有特別投票權股份。九席董事中五席是獨立董事，董事長劉揚偉持股不到 0.01%。",
+    "asOf": "2026-03-31",
+    "items": [
+      {
+        "name": "郭台銘",
+        "type": "創辦人",
+        "pct": 12.4,
+        "note": "另有配偶與未成年子女 0.02%"
+      },
+      {
+        "name": "新制勞工退休基金",
+        "type": "政府",
+        "pct": 1.77,
+        "note": "台灣勞工的退休金"
+      },
+      {
+        "name": "元大台灣卓越 50 ETF",
+        "type": "機構",
+        "pct": 1.68,
+        "note": "股票代號 0050"
+      },
+      {
+        "name": "列支敦士登銀行投資專戶",
+        "type": "機構",
+        "pct": 1.3,
+        "note": "由渣打銀行託管，背後投資人未揭露"
+      },
+      {
+        "name": "先鋒全球股票指數基金",
+        "type": "機構",
+        "pct": 1.26,
+        "note": "不含美國的國際股市"
+      },
+      {
+        "name": "先鋒新興市場指數基金",
+        "type": "機構",
+        "pct": 1.2,
+        "note": null
+      },
+      {
+        "name": "iShares 新興市場 ETF",
+        "type": "機構",
+        "pct": 0.99,
+        "note": "貝萊德管理"
+      },
+      {
+        "name": "挪威央行",
+        "type": "政府",
+        "pct": 0.96,
+        "note": "管理挪威主權基金"
+      }
+    ],
+    "src": [
+      "xar",
+      "xwgou"
+    ]
+  },
+  "capital": {
+    "intro": "資本支出三年內從約 33 億增到 56 億美元，主要用在 AI 伺服器與各國新廠，2025 年是研發的 1.4 倍。研發約 39 億美元，占營收 1.5%。母公司這五年沒有買回自家股票，前一年獲利約一半以現金發給股東。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": 37.6,
+        "capex": 33.0,
+        "buyback": 0,
+        "dividend": 19.8
+      },
+      {
+        "fy": "FY2022",
+        "rnd": 38.3,
+        "capex": 32.9,
+        "buyback": 0,
+        "dividend": 24.2
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 35.3,
+        "capex": 35.9,
+        "buyback": 0,
+        "dividend": 23.6
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 36.1,
+        "capex": 42.5,
+        "buyback": 0,
+        "dividend": 23.3
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 39.1,
+        "capex": 55.8,
+        "buyback": 0,
+        "dividend": 25.9
+      }
+    ],
+    "note": "會計年度為曆年，由新台幣按各年平均匯率換算。資本支出是取得不動產、廠房及設備的現金支出；股利是當年實際付給母公司股東的現金，對應前一年獲利。2026 年前三季資本支出已達新台幣 1,617 億元，約 51 億美元。",
+    "src": [
+      "xfs25",
+      "xfs24",
+      "xfs23",
+      "xfs22",
+      "xfed",
+      "xq3p"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2016",
+      "name": "夏普（Sharp）",
+      "value": 38.5,
+      "body": "3,888 億日圓取得 66% 股權，拿到面板技術與家電品牌。2026 年 3 月底連同關係人持股降到 34%。",
+      "src": [
+        "xshp",
+        "xfj",
+        "xar"
+      ]
+    },
+    {
+      "year": "2003",
+      "name": "國碁電子",
+      "value": 10.7,
+      "body": "以新台幣 367 億元合併網通設備廠，補上寬頻與網路設備的設計團隊，隔年完成。",
+      "src": [
+        "xbn2",
+        "xfed"
+      ]
+    },
+    {
+      "year": "2018",
+      "name": "貝爾金（Belkin）",
+      "value": 8.7,
+      "body": "旗下鴻騰精密買下充電線與配件品牌，連同網路設備 Linksys、智慧家電 Wemo。",
+      "src": [
+        "xbel"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "三菱電機移動（50%）",
+      "value": 7.3,
+      "body": "1,150 億日圓，尚未交割。做車用馬達與控制軟體，預計 2027 年 10 月完成。",
+      "src": [
+        "xmelco",
+        "xfj"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "波蘭 EMP Auto（32.6%）",
+      "value": 6.4,
+      "body": "出資 6 億歐元，與波蘭政府支持的 EMP 合資造車，預計 2027 年第二季完成。",
+      "src": [
+        "xemp",
+        "xfeu"
+      ]
+    },
+    {
+      "year": "2023",
+      "name": "採埃孚底盤模組（50%）",
+      "value": 6.2,
+      "body": "與德國採埃孚合資做車軸系統，出資上限 5.6 億歐元，它當時占全球車軸組裝約 26%。",
+      "src": [
+        "xzf"
+      ]
+    },
+    {
+      "year": "2022",
+      "name": "俄亥俄州洛茲敦車廠",
+      "value": 2.3,
+      "body": "買來替新創代工皮卡，對方 2023 年破產並提告。2025 年以 3.75 億美元轉賣軟銀。",
+      "src": [
+        "xlt",
+        "xsoft"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "東元電機（10%）",
+      "value": null,
+      "body": "雙方增資換股，沒有付現。東元補上機電工程能力，一起賣貨櫃式 AI 機房。",
+      "src": [
+        "xswap",
+        "xteco"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "代工廠的碳排主要來自外購電力。鴻海提前達到 2030 年綠電過半的目標，採購量中約七成以憑證形式取得。2025 年排放總量在年報截稿時還沒公布。",
+    "items": [
+      {
+        "label": "2025 年綠電占比",
+        "value": "68.4%",
+        "note": "原目標是 2030 年達 50%",
+        "src": [
+          "xgreen"
+        ]
+      },
+      {
+        "label": "2025 年綠電採購量",
+        "value": "67.2 億度",
+        "note": "直購 18.7 億度，憑證 48.5 億度",
+        "src": [
+          "xgreen"
+        ]
+      },
+      {
+        "label": "2024 年自身碳排",
+        "value": "261 萬公噸",
+        "note": "範疇一加範疇二，市場基礎",
+        "src": [
+          "xar"
+        ]
+      },
+      {
+        "label": "與 2020 年相比",
+        "value": "−52%",
+        "note": "目標 2030 年減 42%，已超前",
+        "src": [
+          "xar"
+        ]
+      },
+      {
+        "label": "全球廠區 100% 綠電",
+        "value": "2040 年",
+        "note": "2050 年價值鏈淨零",
+        "src": [
+          "xar",
+          "xgreen"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "鴻海跟富士康是同一家公司嗎？",
+      "a": "是同一個集團。鴻海精密是台灣的上市母公司，FOXCONN 是 1980 年代開始用的英文品牌，在中國叫富士康。集團裡還有好幾家各自上市的公司：做伺服器的工業富聯在上海，做手機的富智康與做連接器的鴻騰精密在香港。工業富聯 2025 年貢獻了集團約七成的營業利益。",
+      "src": [
+        "xgp",
+        "xms",
+        "xbn1",
+        "xfs25"
+      ]
+    },
+    {
+      "q": "營收 8 兆元，為什麼只賺 1,900 億？",
+      "a": "代工常要先買進晶片與零件，再連同組裝費一起賣出去，零件的錢也算營收。2025 年每收 100 元，材料與製造成本花掉約 94 元，扣掉費用與稅剩 2.3 元。有些 AI 伺服器改由客戶自備晶片，營收會變少，但鴻海不必墊款。",
+      "src": [
+        "xar",
+        "xq3t"
+      ]
+    },
+    {
+      "q": "鴻海真的有一百萬名員工嗎？",
+      "a": "旺季有。官網寫季節性高峰約 100 萬人，鄭州廠每年新 iPhone 上市前會大量招人。年報統計的 2025 年底人數是 648,492 人，2026 年 3 月底降到 620,433 人，差別幾乎都在產線作業員。拿不同時點的數字比較，會誤以為大裁員。",
+      "src": [
+        "xgp",
+        "xar",
+        "xzz"
+      ]
+    },
+    {
+      "q": "夏普現在還是鴻海的嗎？",
+      "a": "鴻海還是大股東，但持股已不到一半。2016 年它買下 66%；到 2026 年 3 月底，公司直接持有 22.3%，加上董事、經理人與所控制的事業，合計 34.1%。劉揚偉兼任夏普會長，2026 年 6 月雙方簽備忘錄，要一起推 AI 伺服器與機器人。",
+      "src": [
+        "xshp",
+        "xar",
+        "xsharp"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "Foxconn 的 Fox 真的是狐狸",
+      "body": "媒體報導，conn 取自連接器（connector），Fox 則是郭台銘喜歡的動物。連接器正是公司從塑膠廠轉型成電子廠的第一個產品。",
+      "src": [
+        "xline"
+      ]
+    },
+    {
+      "title": "員工運動會抽出十個千萬紅包",
+      "body": "2026 年 2 月，鴻海在台北大巨蛋辦運動會，逾 3 萬名員工與眷屬參加。郭台銘加碼 3 億元新台幣，十人各拿 1,000 萬元，約 32 萬美元。",
+      "src": [
+        "xsport",
+        "xfed"
+      ]
+    },
+    {
+      "title": "鴻海有兩顆自己的衛星在天上",
+      "body": "第二代珍珠號每顆重約 9.5 公斤，2026 年 5 月搭 SpaceX 火箭升空，在 600 公里高的軌道上互傳資料，任務期五年。",
+      "src": [
+        "xsat",
+        "xsat2"
+      ]
+    },
+    {
+      "title": "總部屋頂種百香果，還養蚯蚓",
+      "body": "土城虎躍廠在太陽能板下種百香果、草莓與番茄，用蚯蚓分解廚餘和落葉。每月約 317 公斤咖啡渣，送給附近小農堆肥。",
+      "src": [
+        "xroof"
+      ]
+    },
+    {
+      "title": "電視旋鈕是「第一級」",
+      "body": "郭台銘把任何產品拆成十級：旋鈕是第一級，電路板組裝是第六級，能出貨的成品是第十級。今天 AI 伺服器業界講的 L6、L10、L11，數法很像。",
+      "src": [
+        "xline",
+        "xq2t"
+      ]
+    }
+  ],
+  "sources": {
+    "xar": {
+      "title": "2025 公司年報（完整版）",
+      "publisher": "鴻海",
+      "url": "https://image.honhai.com/upload/202605/financy_by_year/2025%E5%85%AC%E5%8F%B8%E5%B9%B4%E5%A0%B1(%E5%AE%8C%E6%95%B4%E7%89%88)_20260519_2629.pdf",
+      "date": "2026-05-19"
+    },
+    "xfs25": {
+      "title": "2025 年第四季合併財務報告",
+      "publisher": "鴻海",
+      "url": "https://image.honhai.com/upload/202603/financy_by_quarterly/2025Q4_consolidared_report(c)_20260316_8056.pdf",
+      "date": "2026-03-16"
+    },
+    "xq3t": {
+      "title": "2026 年第三季法人說明會逐字稿",
+      "publisher": "鴻海",
+      "url": "https://image.honhai.com/upload/202611/law_talk/Hon_Hai_3Q26_Results_Transcript_Chinese_20261112_0176.pdf",
+      "date": "2026-11-12"
+    },
+    "xq2t": {
+      "title": "2026 年第二季法人說明會逐字稿",
+      "publisher": "鴻海",
+      "url": "https://image.honhai.com/upload/202608/law_talk/Hon_Hai_2Q26_Results_Transcript_Chinese_20260818_4465.pdf",
+      "date": "2026-08-12"
+    },
+    "xq3p": {
+      "title": "2026 年第三季法人說明會簡報",
+      "publisher": "鴻海",
+      "url": "https://image.honhai.com/upload/202611/law_talk/Hon%20Hai%203Q26%20Results_Chinese_20261112_2692.pdf",
+      "date": "2026-11-12"
+    },
+    "xfed": {
+      "title": "Foreign Exchange Rates H.10: Taiwan, Historical Rates",
+      "publisher": "美國聯準會",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm",
+      "date": "2026-12-28"
+    },
+    "xfj": {
+      "title": "Foreign Exchange Rates H.10: Japan, Historical Rates",
+      "publisher": "美國聯準會",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+      "date": "2026-12-28"
+    },
+    "xms": {
+      "title": "集團大事紀",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/about/group-profile/key-milestones",
+      "date": null
+    },
+    "xgp": {
+      "title": "集團概述",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/about/group-profile",
+      "date": null
+    },
+    "xcx": {
+      "title": "How Foxconn’s Terry Gou Built a Manufacturing Empire on the Mainland",
+      "publisher": "財新（Caixin Global）",
+      "url": "https://www.caixinglobal.com/2019-05-07/foxconns-gou-knows-how-to-play-local-governments-off-one-another-101418181.html",
+      "date": "2019-05-07"
+    },
+    "xwen": {
+      "title": "Foxconn",
+      "publisher": "維基百科",
+      "url": "https://en.wikipedia.org/wiki/Foxconn",
+      "date": null
+    },
+    "xsoft": {
+      "title": "SoftBank acquires Foxconn's Ohio facility to build Stargate AI servers",
+      "publisher": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/softbank-acquires-foxconns-ohio-facility-to-build-stargate-ai-servers-usd375-million-deal-says-foxconn-will-continue-to-operate-the-plant",
+      "date": "2025-08-18"
+    },
+    "xwis": {
+      "title": "鴻海與美國威州 WEDC 宣布簽訂四年獎勵計畫",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/1919",
+      "date": "2025-11-26"
+    },
+    "xdh": {
+      "title": "Foxconn hires 30,000 workers in eight months at Devanahalli plant",
+      "publisher": "Deccan Herald",
+      "url": "https://www.deccanherald.com/business/companies/foxconn-hires-30000-workers-in-eight-months-at-devanahalli-plant-3839766",
+      "date": "2025-12-22"
+    },
+    "xmar": {
+      "title": "Indian officials visit Foxconn iPhone plant, question executives about hiring",
+      "publisher": "The Daily Star／路透",
+      "url": "https://www.thedailystar.net/business/news/indian-officials-visit-foxconn-iphone-plant-question-executives-about-hiring-3648061",
+      "date": "2024-07-04"
+    },
+    "xtrd": {
+      "title": "Foxconn to Pour $72M Into Houston AI Server Facility",
+      "publisher": "The Real Deal",
+      "url": "https://therealdeal.com/texas/2026/07/21/foxconn-to-pour-72m-into-houston-ai-server-facility/",
+      "date": "2026-07-21"
+    },
+    "xdsx": {
+      "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+      "publisher": "輝達",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+      "date": "2026-12-01"
+    },
+    "xocp": {
+      "title": "鴻海 OCP 2026 秀 NVIDIA Vera Rubin 平台創新",
+      "publisher": "科技新報",
+      "url": "https://finance.technews.tw/2026/10/13/ocp-2026-foxconn/",
+      "date": "2026-10-13"
+    },
+    "xgold": {
+      "title": "鴻海勇奪2026台灣併購金鑫獎三大獎",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2174",
+      "date": "2026-12-16"
+    },
+    "xshp": {
+      "title": "Sharp shares up more than 10% after Foxconn completes stake purchase",
+      "publisher": "The Star／路透",
+      "url": "https://www.thestar.com.my/tech/tech-news/2016/08/16/sharp-shares-up-more-than-10-after-foxconn-completes-stake-purchase",
+      "date": "2016-08-16"
+    },
+    "xmelco": {
+      "title": "鴻海與三菱電機簽訂策略聯盟 攜手經營汽車設備事業",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2123",
+      "date": "2026-10-16"
+    },
+    "xemp": {
+      "title": "鴻海科技集團與波蘭ElectroMobility Poland簽署合資協議",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2175",
+      "date": "2026-12-17"
+    },
+    "xswap": {
+      "title": "東元電機與鴻海策略聯盟增資換股",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/1797",
+      "date": "2025-07-30"
+    },
+    "xtf": {
+      "title": "集邦曝3家ODM業者吞近9成市占率",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260625700192-430502",
+      "date": "2026-06-25"
+    },
+    "xtn4": {
+      "title": "AI 伺服器出貨鴻海領先廣達、緯創",
+      "publisher": "科技新報",
+      "url": "https://finance.technews.tw/2026/05/12/foxconn-leads-quanta-and-wistron-in-ai-server-shipments/",
+      "date": "2026-05-12"
+    },
+    "xind": {
+      "title": "Apple Begins iPhone 18 Pro Series Production In India, Tata Share Set To Grow",
+      "publisher": "Outlook Business",
+      "url": "https://www.outlookbusiness.com/corporate/apple-begins-iphone-18-pro-series-production-in-india-tata-share-set-to-grow",
+      "date": "2026-08-13"
+    },
+    "xbn1": {
+      "title": "從塑膠旋鈕做到AI伺服器！一文盤點鴻海轉型關鍵",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/83290/foxconn-good-2025",
+      "date": "2025-05-19"
+    },
+    "xbn2": {
+      "title": "十年成長63倍",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/4777/BN-ARTICLE-4777",
+      "date": "2005-01-15"
+    },
+    "x800": {
+      "title": "鴻海與NVIDIA合作在高雄導入800 VDC 電力架構",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/1849",
+      "date": "2025-10-14"
+    },
+    "xteco": {
+      "title": "東元與鴻海合作展示基於 NVIDIA DSX POD的模組化資料中心",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2142",
+      "date": "2026-10-30"
+    },
+    "xwgou": {
+      "title": "Terry Gou",
+      "publisher": "維基百科",
+      "url": "https://en.wikipedia.org/wiki/Terry_Gou",
+      "date": null
+    },
+    "xxbox": {
+      "title": "Microsoft is reportedly partnering with Foxconn to expand Xbox manufacturing",
+      "publisher": "Windows Central",
+      "url": "https://www.windowscentral.com/gaming/xbox/microsoft-is-reportedly-partnering-with-foxconn-to-expand-xbox-manufacturing-by-4-8-million-devices-per-year-as-grand-theft-auto-6-looms",
+      "date": "2025-12-04"
+    },
+    "xroof": {
+      "title": "鴻海虎躍總部綠能發電增18倍 再攜社區推動資源生態循環",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/1575",
+      "date": "2025-04-22"
+    },
+    "xwef": {
+      "title": "鴻海北寧省廠區成越南國家首座可持續燈塔工廠",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/1952",
+      "date": "2026-01-16"
+    },
+    "xzz": {
+      "title": "Extra Jobs and Higher Wages at Foxconn’s iPhone City for Latest Model",
+      "publisher": "財新（Caixin Global）",
+      "url": "https://www.caixinglobal.com/2024-08-14/extra-jobs-and-higher-wages-at-foxconns-iphone-city-for-latest-model-102226222.html",
+      "date": "2024-08-14"
+    },
+    "xmx": {
+      "title": "Foxconn building Nvidia superchip facility in Mexico, executives say",
+      "publisher": "路透（Yahoo Finance）",
+      "url": "https://sg.finance.yahoo.com/news/foxconn-says-building-worlds-largest-024924787.html",
+      "date": "2024-10-08"
+    },
+    "xgtai": {
+      "title": "Mexiko als Hub für KI-Rechenzentren in Nordamerika",
+      "publisher": "德國聯邦外貿與投資署（GTAI）",
+      "url": "https://www.gtai.de/de/trade/mexiko/branchen/rechenzentren-2006322",
+      "date": "2026-06-23"
+    },
+    "xhum": {
+      "title": "Foxconn to deploy humanoid robots at Houston AI server plant",
+      "publisher": "The Star／路透",
+      "url": "https://www.thestar.com.my/tech/tech-news/2025/10/29/foxconn-to-deploy-humanoid-robots-at-houston-ai-server-plant",
+      "date": "2025-10-29"
+    },
+    "xbull": {
+      "title": "鴻海與法國Bull 宣布攜手合作強化歐洲AI工廠與基礎設施製造能力",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2047",
+      "date": "2026-06-01"
+    },
+    "xdoc": {
+      "title": "DGX GB200 User Guide: Hardware",
+      "publisher": "輝達",
+      "url": "https://docs.nvidia.com/dgx/dgxgb200-user-guide/hardware.html",
+      "date": null
+    },
+    "xnvocp": {
+      "title": "NVIDIA Contributes NVIDIA GB200 NVL72 Designs to Open Compute Project",
+      "publisher": "輝達技術部落格",
+      "url": "https://developer.nvidia.com/blog/nvidia-contributes-nvidia-gb200-nvl72-designs-to-open-compute-project",
+      "date": "2024-10-15"
+    },
+    "xvr": {
+      "title": "Vera Rubin NVL72, Bluefield, and NVLink（Vera CPU 專文第 3 頁）",
+      "publisher": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/cpus/nvidia-spills-the-beans-on-vera-cpu-spec-benchmarks-revealed-olympus-architecture-detailed-and-more/3",
+      "date": "2026-07-20"
+    },
+    "xtech": {
+      "title": "2026鴻海科技日登場 展現AI Factory端到端的製造實力",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2133",
+      "date": "2026-10-30"
+    },
+    "xrob": {
+      "title": "The Machines that Make the Machines",
+      "publisher": "輝達技術部落格",
+      "url": "https://developer.nvidia.com/blog/the-machines-that-make-the-machines/",
+      "date": "2026-10"
+    },
+    "xrob2": {
+      "title": "〈製造機器的機器〉：鴻海與 NVIDIA 合作 挑戰 GB300 測試托盤的智慧化組裝",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2128",
+      "date": "2026-10-26"
+    },
+    "xbaby": {
+      "title": "鴻海「0到6歲公司養」，月發1.5萬津貼！3年下來，產後留職率提升多少？",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/74653/foxconn-childcare-policy",
+      "date": "2023-03-30"
+    },
+    "xben": {
+      "title": "員工福利措施",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/about/employee-benefits?category=benefit",
+      "date": null
+    },
+    "xq2382": {
+      "title": "Quanta Computer (TPE:2382) Income Statement, Quarterly",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/tpe/2382/financials/?p=quarterly",
+      "date": "2026-11"
+    },
+    "xq3231": {
+      "title": "Wistron (TPE:3231) Income Statement, Quarterly",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/tpe/3231/financials/?p=quarterly",
+      "date": "2026-11"
+    },
+    "xq6669": {
+      "title": "Wiwynn (TPE:6669) Income Statement, Quarterly",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/tpe/6669/financials/?p=quarterly",
+      "date": "2026-11"
+    },
+    "xq4938": {
+      "title": "Pegatron (TPE:4938) Income Statement, Quarterly",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/tpe/4938/financials/?p=quarterly",
+      "date": "2026-11"
+    },
+    "xqlux": {
+      "title": "Luxshare Precision (SHE:002475) Income Statement, Quarterly",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/she/002475/financials/?p=quarterly",
+      "date": "2026-10"
+    },
+    "xfch": {
+      "title": "Foreign Exchange Rates H.10: China, Historical Rates",
+      "publisher": "美國聯準會",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+      "date": "2026-12-28"
+    },
+    "xfeu": {
+      "title": "Foreign Exchange Rates H.10: Euro, Historical Rates",
+      "publisher": "美國聯準會",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+      "date": "2026-12-28"
+    },
+    "xtata": {
+      "title": "A quarter of all iPhones are now made in India. Apple is pushing for more",
+      "publisher": "Tech Wire Asia",
+      "url": "https://techwireasia.com/2026/03/apple-iphone-production-india-25-percent-global-output/",
+      "date": "2026-03-12"
+    },
+    "xcny": {
+      "title": "拆解蘋果iPhone Duo：亞洲供應鏈深度參與 台韓扮演關鍵角色",
+      "publisher": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6604966",
+      "date": "2026-09-11"
+    },
+    "xfs24": {
+      "title": "2024 年第四季合併財務報告",
+      "publisher": "鴻海",
+      "url": "https://image.honhai.com/financy_by_quarterly/2024Q4_consolidared_report(c).pdf",
+      "date": "2025-03-14"
+    },
+    "xfs22": {
+      "title": "2022 年第四季合併財務報告",
+      "publisher": "鴻海",
+      "url": "https://image.honhai.com/financy_by_quarterly/2022Q4_consolidared_report(c).pdf",
+      "date": "2023-03-15"
+    },
+    "xfs23": {
+      "title": "2023 年第四季合併財務報告",
+      "publisher": "鴻海",
+      "url": "https://image.honhai.com/financy_by_quarterly/112Q4_%E9%B4%BB%E6%B5%B7%E5%90%88%E4%BD%B5%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf",
+      "date": "2024-03-14"
+    },
+    "xbel": {
+      "title": "Foxconn Acquires Popular Accessory Maker Belkin Along With Linksys and Wemo",
+      "publisher": "MacRumors",
+      "url": "https://www.macrumors.com/2018/03/26/foxconn-acquires-belkin-linksys-wemo/",
+      "date": "2018-03-26"
+    },
+    "xzf": {
+      "title": "Hon Hai to buy ZF Group axle system assembly unit",
+      "publisher": "台北時報",
+      "url": "https://www.taipeitimes.com/News/biz/archives/2023/07/25/2003803686",
+      "date": "2023-07-25"
+    },
+    "xlt": {
+      "title": "Lordstown Motors",
+      "publisher": "維基百科",
+      "url": "https://en.wikipedia.org/wiki/Lordstown_Motors",
+      "date": null
+    },
+    "xgreen": {
+      "title": "Hon Hai eyes 100% green power use in global sites by 2040",
+      "publisher": "中央社 Focus Taiwan",
+      "url": "https://focustaiwan.tw/business/202609070018",
+      "date": "2026-09-07"
+    },
+    "xsharp": {
+      "title": "鴻海科技集團與SHARP簽署策略合作備忘錄",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2074",
+      "date": "2026-06-24"
+    },
+    "xline": {
+      "title": "從土城鐵皮屋起家，到打造「世界工廠」！郭台銘如何替台商打開紅色大門？",
+      "publisher": "商業周刊（LINE TODAY）",
+      "url": "https://today.line.me/tw/v3/article/vX36KZo",
+      "date": "2025-12-18"
+    },
+    "xsport": {
+      "title": "全鴻海運動會台北大巨蛋登場 逾3萬名員工眷屬參與",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/1961",
+      "date": "2026-02-12"
+    },
+    "xsat": {
+      "title": "鴻海二代低軌衛星順利升空 啟動衛星間通訊鏈路驗證",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2008",
+      "date": "2026-05-04"
+    },
+    "xsat2": {
+      "title": "鴻海參展TASTI 2026　第二代珍珠號雙星展現新世代太空通訊成果",
+      "publisher": "鴻海",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2152",
+      "date": "2026-11-08"
+    }
+  }
+}

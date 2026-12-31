@@ -1,0 +1,19 @@
+{
+  "eras": [["house","oldpc","gradcap","book"],["bell","camera","phone","headset"],["gavel","warning","chart","shield"],["broken","desk","hourglass"],["datacenter","brain","glasses","coins"]],
+  "products": [["phone","store"],["camera"],["chat","lock"],["megaphone"],["robot","cart"],["brain"],["glasses"],["headset"],["chip"]],
+  "milestones": ["gradcap","person","camera","bell","chat","warning","gavel","chart","signpost","desk","book","megaphone","coins","brain","scale","gpu","broken","shield","robot","bank"],
+  "strengths": ["globe","chart","coins","glasses"],
+  "risks": ["funnel","gavel","key","tag","fence"],
+  "recent": ["robot","gavel","clapper","key","bank","chart","cart","chat"],
+  "points": ["broken","bug","desk","wallet","calendar","scissors"],
+  "upstream": ["gpu","chip","package","wafer","server","conveyor","switch","fiber","cloud","powerplant","flame","headset"],
+  "downstream": ["megaphone","containership","store","glasses","code"],
+  "steps": ["chip","wafer","server","datacenter","brain","phone"],
+  "competitors": ["clapper","tv","camera","chat","glasses"],
+  "deals": ["chat","tag","glasses","headset","robot","camera","mail","watch"],
+  "faq": ["mic","lock","key","cable"],
+  "trivia": ["signpost","search","telescope","film","ship"],
+  "footprint": ["bolt","leaf","server","wind","drop"],
+  "benefits": ["calendar","palm","stroller","coins","wallet","hospital","heart","plane","scale"],
+  "sites": ["campus","tower","glasses","headset","desk","globe","server","snow","cloud","datacenter","brain","crane2","hardhat","fan"]
+}

@@ -1,0 +1,1169 @@
+{
+  "slug": "skhynix",
+  "sites": {
+    "intro": "晶圓廠集中在南韓的利川與清州，龍仁正在蓋第三個基地。中國有三座廠：無錫做 DRAM、大連做 NAND、重慶做封裝測試。美國目前只有研發與銷售，印第安納州的封裝廠 2026 年 8 月才動工。",
+    "items": [
+      {
+        "name": "利川總部園區",
+        "city": "利川",
+        "country": "南韓",
+        "lat": 37.255,
+        "lng": 127.487,
+        "kind": "總部",
+        "body": "1983 年就在這裡動工，現有 M10、M14、M16 三座廠。M16 高 105 公尺，是公司第一座用極紫外光曝光的廠。",
+        "src": [
+          "x101",
+          "xm16"
+        ]
+      },
+      {
+        "name": "清州園區",
+        "city": "清州",
+        "country": "南韓",
+        "lat": 36.644,
+        "lng": 127.424,
+        "kind": "生產",
+        "body": "原本以 NAND 為主，新廠 M15X 改做 HBM 用的 DRAM。另在蓋 19 兆韓元的先進封裝廠，2027 年底完工。",
+        "src": [
+          "xm15x",
+          "xy2",
+          "xf1"
+        ]
+      },
+      {
+        "name": "龍仁半導體聚落",
+        "city": "龍仁",
+        "country": "南韓",
+        "lat": 37.16,
+        "lng": 127.31,
+        "kind": "生產",
+        "body": "約 416 公頃，計畫投入 600 兆韓元蓋四座廠，目標 2033 年全部完工。第一間無塵室 2027 年 2 月啟用。",
+        "src": [
+          "xy2"
+        ]
+      },
+      {
+        "name": "無錫 DRAM 廠",
+        "city": "無錫",
+        "country": "中國",
+        "lat": 31.53,
+        "lng": 120.39,
+        "kind": "生產",
+        "body": "2006 年完工的海外最大生產子公司，2025 年底資產 9.2 兆韓元。引進美國設備要年年申請許可。",
+        "src": [
+          "xh26",
+          "xchn"
+        ]
+      },
+      {
+        "name": "大連 NAND 廠",
+        "city": "大連",
+        "country": "中國",
+        "lat": 39.05,
+        "lng": 121.79,
+        "kind": "生產",
+        "body": "2021 年底從英特爾接手，專做 Solidigm 用的 192 層快閃記憶體。隔壁廠房 2023 年蓋好，至今沒裝滿設備。",
+        "src": [
+          "xin1",
+          "xat"
+        ]
+      },
+      {
+        "name": "重慶封裝測試廠",
+        "city": "重慶",
+        "country": "中國",
+        "lat": 29.6,
+        "lng": 106.37,
+        "kind": "生產",
+        "body": "2013 年設立，負責晶片的封裝與測試，位在西永綜合保稅區。",
+        "src": [
+          "xh26",
+          "xf1"
+        ]
+      },
+      {
+        "name": "印第安納先進封裝廠",
+        "city": "西拉法葉",
+        "country": "美國",
+        "lat": 40.46,
+        "lng": -86.93,
+        "kind": "生產",
+        "body": "投資逾 40 億美元，與普渡大學合作研發，預計約 1,000 名員工，2029 年下半年起把南韓晶圓做成 HBM。",
+        "src": [
+          "xind"
+        ]
+      },
+      {
+        "name": "SK hynix America",
+        "city": "聖荷西",
+        "country": "美國",
+        "lat": 37.41,
+        "lng": -121.94,
+        "kind": "辦公室",
+        "body": "1983 年設立的美國銷售公司，負責全公司近七成營收所在的市場，隔壁是研發子公司。",
+        "src": [
+          "xh26",
+          "xbr"
+        ]
+      },
+      {
+        "name": "Solidigm 總部",
+        "city": "蘭喬科爾多瓦",
+        "country": "美國",
+        "lat": 38.59,
+        "lng": -121.28,
+        "kind": "研發",
+        "body": "加州沙加緬度附近的四棟樓園區，擴建後逾 25 萬平方英尺，開發資料中心用固態硬碟。",
+        "src": [
+          "xcbs",
+          "xsk"
+        ]
+      },
+      {
+        "name": "日本研發中心",
+        "city": "東京",
+        "country": "日本",
+        "lat": 35.66,
+        "lng": 139.745,
+        "kind": "研發",
+        "body": "2019 年成立，起初研究影像感測器。2026 年底改派部門主管駐點，加強與日本材料、設備商合作。",
+        "src": [
+          "xjp"
+        ]
+      },
+      {
+        "name": "SK hynix Taiwan",
+        "city": "台北",
+        "country": "台灣",
+        "lat": 25.08,
+        "lng": 121.555,
+        "kind": "辦公室",
+        "body": "1996 年設立的銷售公司，在中山區植福路。2026 年底改組後，台灣要設統管銷售與研發的據點組織。",
+        "src": [
+          "xh26",
+          "xorg"
+        ]
+      },
+      {
+        "name": "竹北研發公司",
+        "city": "竹北",
+        "country": "台灣",
+        "lat": 24.845,
+        "lng": 121.01,
+        "kind": "研發",
+        "body": "2013 年設在台元科技園區，由 SK hynix memory solutions Taiwan 負責晶片研發。",
+        "src": [
+          "xh26"
+        ]
+      },
+      {
+        "name": "格但斯克研發據點",
+        "city": "格但斯克",
+        "country": "波蘭",
+        "lat": 54.38,
+        "lng": 18.47,
+        "kind": "研發",
+        "body": "2021 年為承接英特爾儲存事業而設，替 Solidigm 做研發。",
+        "src": [
+          "xh26",
+          "xin1"
+        ]
+      },
+      {
+        "name": "新加坡銷售公司",
+        "city": "新加坡",
+        "country": "新加坡",
+        "lat": 1.279,
+        "lng": 103.854,
+        "kind": "辦公室",
+        "body": "1991 年設立的亞洲銷售公司，Solidigm 的新加坡公司也登記在同一地址。",
+        "src": [
+          "xh26"
+        ]
+      },
+      {
+        "name": "德國銷售公司",
+        "city": "法蘭克福",
+        "country": "德國",
+        "lat": 50.05,
+        "lng": 8.57,
+        "kind": "辦公室",
+        "body": "1989 年設立，位在法蘭克福機場旁，與英國公司一起負責歐洲市場。",
+        "src": [
+          "xh26"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "HBM 高頻寬記憶體",
+      "tag": "記憶體架構",
+      "lead": "把很多片記憶體疊成一棟樓，用垂直電梯送資料，就近餵給旁邊的 AI 晶片。",
+      "body": "GPU 算得再快，資料送不過來也只能乾等。一般記憶體插在主機板上，通道少。HBM 把 8 到 12 片 DRAM 磨薄疊起來，在晶片上打出數千個垂直細孔（矽穿孔），讓訊號直接上下傳。最底層是負責控制的邏輯晶片，整疊再和 GPU 並排放在中介層（布滿細線路的底板）上。12 層 HBM4 有 2,048 條資料通道，每秒傳超過 2TB。代價是難做又占產能：晶片薄了容易翹曲，疊高了散熱變差，做出同樣容量至少要用掉兩倍的 DRAM 產能。",
+      "why": "2025 年 HBM 營收增加一倍以上，是當年獲利創新高的主要推力。2026 年 7 月，輝達也簽意向書，要長期合作開發下一代 HBM。",
+      "diagram": null,
+      "src": [
+        "xh4d",
+        "xh4s",
+        "xts",
+        "xm15x",
+        "xmr",
+        "xfy",
+        "xnv"
+      ]
+    },
+    {
+      "name": "MR-MUF 堆疊封裝",
+      "tag": "封裝技術",
+      "lead": "晶片全部疊好後一次加熱接牢，再灌入液態材料填縫，熱比較散得掉。",
+      "body": "疊起來的晶片靠微小金屬凸點相連，縫隙要填滿才穩固，也才導得走熱。業界常見做法是每疊一片就貼一層薄膜，再加熱加壓，晶片愈薄愈容易壓彎。SK 海力士 2019 年改成一次加熱，讓所有凸點同時接合，再灌液態材料並固化。散熱用的凸點最多能放到四倍，第三代 HBM 的散熱因此好了 36%。疊到 12 層時，每片晶片又薄了 40%，公司再加一道瞬間高溫固定，防止翹曲。更高的堆疊可能得換方法，公司也在測試不用凸點的混合鍵合。",
+      "why": "散熱和良率決定 HBM 能不能穩定交貨。公司 2024 年說，它是唯一採用這種做法的記憶體廠，並把 HBM 市場領先歸功於它。",
+      "diagram": {
+        "type": "compare",
+        "title": "兩種疊晶片的方法",
+        "left": {
+          "title": "貼膜加壓",
+          "icon": "document",
+          "points": [
+            "每疊一片貼一層薄膜",
+            "每一層都要加熱加壓",
+            "薄晶片容易被壓彎"
+          ]
+        },
+        "right": {
+          "title": "灌膠一次接合",
+          "icon": "memory",
+          "points": [
+            "全部疊好再一次加熱",
+            "液態材料流進縫隙固化",
+            "散熱凸點最多可放四倍"
+          ]
+        }
+      },
+      "src": [
+        "xmr",
+        "xe4",
+        "xhyb",
+        "xnam"
+      ]
+    },
+    {
+      "name": "4D NAND 立體堆疊",
+      "tag": "儲存晶片",
+      "lead": "把控制電路搬到記憶格底下，像把停車場蓋在大樓地下，省出整塊地。",
+      "body": "NAND 靠一格一格的記憶格存資料，往上疊愈多層，同樣面積裝愈多。旁邊還要留一塊地方放控制電路。SK 海力士 2018 年把這塊電路移到記憶格正下方，跟自家 72 層產品比，晶片小了三成以上，每片晶圓的產出多 49%。公司把它取名 4D，結構其實仍是立體堆疊。疊高之後的難題是鑽孔：設備一次大約只能鑽穿 100 層，321 層就得分三段疊、鑽三次，再把三段孔接通。孔沒對準會傷到記憶格，所以還要自動校正。",
+      "why": "層數多，一片晶圓就能賣更多容量。2026 年第三季 NAND 營收約 183 億美元，AI 資料中心搶著買大容量硬碟。",
+      "diagram": {
+        "type": "layers",
+        "title": "321 層晶片的剖面（由上到下）",
+        "layers": [
+          {
+            "icon": "memory",
+            "label": "上段記憶格",
+            "note": "約 100 層，第三次鑽孔"
+          },
+          {
+            "icon": "memory",
+            "label": "中段記憶格",
+            "note": "約 100 層，與上下段對準"
+          },
+          {
+            "icon": "memory",
+            "label": "下段記憶格",
+            "note": "約 100 層，第一次鑽孔"
+          },
+          {
+            "icon": "transistor",
+            "label": "控制電路",
+            "note": "2018 年起移到最底下"
+          },
+          {
+            "icon": "wafer",
+            "label": "矽晶圓",
+            "note": "所有結構的地基"
+          }
+        ]
+      },
+      "src": [
+        "x4d",
+        "x96",
+        "xn32",
+        "xhbf",
+        "xq3",
+        "xfxd"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下以南韓本社員工為主，資料來自公司新聞室、申報文件與韓國媒體。近年加碼最多的是生育與育兒。",
+    "items": [
+      {
+        "cat": "股票與退休",
+        "title": "利潤分紅",
+        "value": "10%",
+        "body": "每年拿營業利益的一成當獎金總額，沒有個人上限，2025 年起約定維持 10 年。2026 年改成現金、股票各半，也可以選擇全拿股票。",
+        "src": [
+          "xps",
+          "xvot",
+          "xvt"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "不孕治療全額補助",
+        "value": "100%",
+        "body": "治療與手術費用全由公司負擔，不限次數，另外還有不孕治療假。",
+        "src": [
+          "xyna",
+          "xup"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "生育禮金",
+        "value": "500 萬韓元",
+        "body": "第三胎起每胎 500 萬韓元（約 3,500 美元），第一、二胎各 100 萬韓元。",
+        "src": [
+          "xyna",
+          "xfx"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "陪產假",
+        "value": "25 天",
+        "body": "配偶生產時可請，2025 年有 1,091 人用過，比前一年多 297 人。",
+        "src": [
+          "xyna",
+          "xbr"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "孩子入學照顧假",
+        "value": "3 個月",
+        "body": "小孩上小學那一年，爸媽都能申請。女性員工還可以把一年的育嬰假延長到兩年。",
+        "src": [
+          "xup"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "每月多放一個週五",
+        "value": "1 天",
+        "body": "平均每週做滿 40 小時，當月第三個星期五就能休息，不必扣特休，2022 年 4 月開始。",
+        "src": [
+          "xhf",
+          "xin9"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "全員健康檢查",
+        "value": "2 年 1 次",
+        "body": "2023 年起所有員工都能做完整健檢，輪班人員加驗專屬項目。合作醫院的優待也涵蓋直系家屬。",
+        "src": [
+          "xup"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "企業內大學 SKHU",
+        "value": "8 年",
+        "body": "大學畢業的新人入職就註冊一年級，八年內照職級修完學分。2024 年開了約 1,600 門實體課、8,000 門線上課。",
+        "src": [
+          "xyna"
+        ]
+      },
+      {
+        "cat": "工作方式",
+        "title": "彈性排班",
+        "value": "22,129 人",
+        "body": "2026 年上半年使用自選工時的人數，超過本社員工六成。居家辦公的只有 37 人。",
+        "src": [
+          "xh26"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "三星電子",
+      "country": "南韓",
+      "field": "DRAM、HBM 與 NAND",
+      "body": "DRAM 與 NAND 都是第一，HBM 正在追趕。TrendForce 預估 2027 年會奪回 HBM 營收第一。",
+      "metric": {
+        "label": "2026 Q3 DRAM 市占",
+        "value": "37.8%"
+      },
+      "src": [
+        "xtfd",
+        "xtfn",
+        "xtfh"
+      ]
+    },
+    {
+      "name": "美光",
+      "country": "美國",
+      "field": "DRAM、HBM 與 NAND",
+      "body": "DRAM 第三大廠，2002 年差點買下海力士。TrendForce 估 2026 年占全球 HBM 營收 21%。",
+      "metric": {
+        "label": "2026 Q3 DRAM 市占",
+        "value": "20.6%"
+      },
+      "src": [
+        "xtfd",
+        "xtfh",
+        "xmi"
+      ]
+    },
+    {
+      "name": "長鑫存儲",
+      "country": "中國",
+      "field": "一般 DRAM",
+      "body": "中國的 DRAM 廠，2026 年 7 月剛上市。Counterpoint 統計，它的營收市占一年從 5% 升到 9%。",
+      "metric": {
+        "label": "2026 Q3 DRAM 市占（Counterpoint）",
+        "value": "9%"
+      },
+      "src": [
+        "xcx",
+        "xq2k"
+      ]
+    },
+    {
+      "name": "鎧俠",
+      "country": "日本",
+      "field": "NAND",
+      "body": "既是對手也是投資標的：SK 海力士握有可換成約 14% 股權的可轉債，但目前沒有投票權。",
+      "metric": {
+        "label": "2026 Q3 NAND 市占",
+        "value": "15%"
+      },
+      "src": [
+        "xtfn",
+        "xkx"
+      ]
+    },
+    {
+      "name": "Sandisk",
+      "country": "美國",
+      "field": "NAND 與固態硬碟",
+      "body": "在 NAND 市場排第五，同時跟 SK 海力士合作訂標準，要做介於 HBM 與硬碟之間的新記憶體 HBF。",
+      "metric": {
+        "label": "2026 Q3 NAND 市占",
+        "value": "11.0%"
+      },
+      "src": [
+        "xtfn",
+        "xhbf"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "SK 集團靠層層持股掌管公司：會長崔泰源有控股公司 SK 17.9%，SK 有 SK Square 32.2%，SK Square 再持有 SK 海力士 20%。崔泰源本人直接持股不到 0.001%。每股一票，沒有特別投票權。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "SK Square",
+        "type": "公司",
+        "pct": 20.0,
+        "note": "SK 集團的投資公司，2021 年自 SK 電訊分出"
+      },
+      {
+        "name": "國民年金公團",
+        "type": "機構",
+        "pct": 7.9,
+        "note": "南韓公共退休基金，2026-10-15"
+      },
+      {
+        "name": "Capital Group",
+        "type": "機構",
+        "pct": 5.05,
+        "note": "美國資產管理公司，2026-01-14"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 5.0,
+        "note": "2026-02-10 申報"
+      },
+      {
+        "name": "員工持股會",
+        "type": "內部人",
+        "pct": 0.19,
+        "note": "2025-12-31"
+      }
+    ],
+    "src": [
+      "xq3",
+      "xbr",
+      "xnps"
+    ]
+  },
+  "capital": {
+    "intro": "記憶體廠賺多少就得蓋多少：2025 年資本支出約 194 億美元，是研發的四倍。2023 年虧損時砍掉一半以上。五年內沒有買回股票，2026 年才一口氣買了 60 兆韓元（約 444 億美元）。2026 年前三季的資本支出已有 31.0 兆韓元，超過 2025 全年。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": 35.3,
+        "capex": 109.1,
+        "buyback": 0,
+        "dividend": 7.0
+      },
+      {
+        "fy": "FY2022",
+        "rnd": 38.0,
+        "capex": 147.2,
+        "buyback": 0,
+        "dividend": 13.0
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 32.1,
+        "capex": 63.7,
+        "buyback": 0,
+        "dividend": 6.3
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 36.3,
+        "capex": 117.0,
+        "buyback": 0,
+        "dividend": 6.1
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 47.4,
+        "capex": 193.6,
+        "buyback": 0,
+        "dividend": 11.8
+      }
+    ],
+    "note": "本站以美國聯準會 G.5A 各年平均匯率換算。研發含列為資產的開發費；資本支出是現金流量表的購置不動產、廠房及設備；股利是當年實付。60 兆韓元是 2026 年 8 月至 12 月兩次買回的合計，依買回期間平均匯率換算。",
+    "src": [
+      "xbr",
+      "xbr23",
+      "xbr22",
+      "xq3",
+      "xbb2",
+      "xfx",
+      "xfxd"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2026",
+      "name": "美國 AI 投資子公司",
+      "value": 100,
+      "body": "把 Solidigm 原公司改組成 AI 投資公司，承諾分批注資，硬碟業務移到新公司。",
+      "src": [
+        "xaic"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "外部 AI 與半導體基金",
+      "value": 100,
+      "body": "12 月董事會通過，2027 年分四季出資，由外部機構管理，名單未公布。",
+      "src": [
+        "xfnd"
+      ]
+    },
+    {
+      "year": "2021",
+      "name": "英特爾 NAND 事業",
+      "value": 88,
+      "body": "原訂 90 億美元，分兩次實付 66 億與 22 億，2025 年完成，成為 Solidigm。",
+      "src": [
+        "xf1",
+        "xin1"
+      ]
+    },
+    {
+      "year": "2018",
+      "name": "鎧俠",
+      "value": 35.6,
+      "body": "隨貝恩資本投入 3.9 兆韓元。2026 年 6 月賣掉股權部分，仍留著可轉債。",
+      "src": [
+        "xkm",
+        "xf1",
+        "xax"
+      ]
+    },
+    {
+      "year": "1999",
+      "name": "LG 半導體",
+      "value": 21.5,
+      "body": "政府推動的整併，以 2.56 兆韓元買下約六成股權，也扛下大筆債務。",
+      "src": [
+        "xlgb",
+        "xax"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "南亞科",
+      "value": 5,
+      "body": "子公司 Solidigm 以每股 223.9 元新台幣認購 7,139 萬股私募股票。",
+      "src": [
+        "xnya",
+        "xtw"
+      ]
+    },
+    {
+      "year": "2022",
+      "name": "Key Foundry",
+      "value": 4.5,
+      "body": "花 5,760 億韓元買下的清州晶圓代工廠，改名 SK keyfoundry。",
+      "src": [
+        "xf1",
+        "xfx"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Penguin Solutions 特別股",
+      "value": 3.8,
+      "body": "美國 AI 機房系統商，10 月向集團關係企業買下全部可轉換特別股。",
+      "src": [
+        "xq3"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "晶圓廠日夜運轉，耗電耗水。公司承諾 2050 年全面使用再生電力，但產量愈大，排放也跟著增加。",
+    "items": [
+      {
+        "label": "2025 年溫室氣體排放（南韓廠區）",
+        "value": "501 萬公噸",
+        "note": "年增 3.3%，向政府申報的數字",
+        "src": [
+          "xq3"
+        ]
+      },
+      {
+        "label": "再生電力占比",
+        "value": "31%",
+        "note": "2025 年全球生產據點，2030 年目標 33%",
+        "src": [
+          "xgr"
+        ]
+      },
+      {
+        "label": "2025 年水電燃料費",
+        "value": "21.5 億美元",
+        "note": "3.05 兆韓元，合併報表口徑",
+        "src": [
+          "xbr",
+          "xfx"
+        ]
+      },
+      {
+        "label": "2025 年回收再用的水",
+        "value": "7,359 萬公噸",
+        "note": "比 2022 年多 54%",
+        "src": [
+          "xwa"
+        ]
+      },
+      {
+        "label": "製程氣體排放",
+        "value": "−52%",
+        "note": "2025 年與 2020 年相比",
+        "src": [
+          "xgr"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "記憶體缺貨會缺到什麼時候？",
+      "a": "公司 2026 年 10 月說，先進製程難、蓋廠又久，供不應求會到 2030 年，DRAM 與 HBM 到 2029 年幾乎都已賣出。TrendForce 看法較保守：2027 年 DRAM 仍缺，但漲幅縮小；NAND 會供過於求，價格轉跌。",
+      "src": [
+        "xq3n",
+        "xkjd",
+        "xtf27"
+      ]
+    },
+    {
+      "q": "為什麼 2026 年第二季淨利比營收還多？",
+      "a": "那一季營收 79.3 兆韓元，淨利卻有 93.9 兆。多出來的主要是投資日本鎧俠的收益：2018 年投入 3.9 兆韓元，鎧俠股價大漲後，賣股與評價利益一次入帳。第三季金融資產評價由盈轉虧，淨利又掉到 39.8 兆韓元。",
+      "src": [
+        "xq2n",
+        "xq2k",
+        "xkm",
+        "xq3"
+      ]
+    },
+    {
+      "q": "SK 海力士和三星，誰比較大？",
+      "a": "看比什麼。2026 年第三季 DRAM 營收，三星占 37.8%，SK 海力士 28.7%；HBM 則是 SK 海力士領先。年底市值三星 0.859 兆美元，SK 海力士 0.594 兆。2026 年 6 月 22 日，後者的普通股市值曾超過三星，是 25 年來頭一回。",
+      "src": [
+        "xtfd",
+        "xtfh",
+        "xrnk",
+        "xcmc"
+      ]
+    },
+    {
+      "q": "為什麼美股的 SKHY 比首爾貴很多？",
+      "a": "10 單位 SKHY 等於 1 股南韓股票，但 2026 年 12 月，換算下來美股平均貴了四成。原因是南韓股票換成美國憑證有上限，只能占總股數 2.5%，掛牌時就用完了。套利的人沒辦法把便宜的股票搬過去賣，價差就一直留著。",
+      "src": [
+        "xadr",
+        "xyh"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "法人其實生於 1949 年",
+      "body": "現代集團 1983 年沒有另開公司，而是把 1949 年 10 月設立的一家建設公司改名成現代電子，所以年報寫的設立日比晶片事業早 33 年。",
+      "src": [
+        "xbr"
+      ]
+    },
+    {
+      "title": "便利商店賣「HBM 晶片」",
+      "body": "南韓 7-ELEVEN 與公司推出蜂蜜香蕉口味零食，英文縮寫剛好是 HBM。2026 年 6 月黃仁勳在首爾街頭發給路人後，週末業績比前一週多 704%。",
+      "src": [
+        "xsn"
+      ]
+    },
+    {
+      "title": "股價曾經只剩 135 韓元",
+      "body": "2003 年 3 月股價跌到 135 韓元，同月底公司把 21 股併成 1 股。2026 年 6 月 22 日收盤價是 291.9 萬韓元。",
+      "src": [
+        "xmi",
+        "xq3",
+        "xrnk"
+      ]
+    },
+    {
+      "title": "M16 廠跟 37 層樓一樣高",
+      "body": "利川的 M16 長 336 公尺、高 105 公尺，面積約八座足球場，25 個月蓋好，動用 334 萬人次工人。",
+      "src": [
+        "xm16"
+      ]
+    },
+    {
+      "title": "Hynix 是拼出來的字",
+      "body": "2001 年改名時，把 high（高）和 electronics（電子）拼成 Hynix。2012 年加入 SK 集團後，前面再加上 SK。",
+      "src": [
+        "xwk"
+      ]
+    }
+  ],
+  "sources": {
+    "xq3": {
+      "title": "분기보고서 (2026.09)",
+      "publisher": "SK 海力士（南韓 DART 電子公告）",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001715",
+      "date": "2026-11-16"
+    },
+    "xh26": {
+      "title": "반기보고서 (2026.06)",
+      "publisher": "SK 海力士（南韓 DART 電子公告）",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003509",
+      "date": "2026-08-14"
+    },
+    "xbr": {
+      "title": "사업보고서 (2025.12)",
+      "publisher": "SK 海力士（南韓 DART 電子公告）",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000635",
+      "date": "2026-03-17"
+    },
+    "xbr23": {
+      "title": "사업보고서 (2023.12)",
+      "publisher": "SK 海力士（南韓 DART 電子公告）",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240319000684",
+      "date": "2024-03-19"
+    },
+    "xbr22": {
+      "title": "사업보고서 (2022.12)",
+      "publisher": "SK 海力士（南韓 DART 電子公告）",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230321001209",
+      "date": "2023-03-21"
+    },
+    "xfx": {
+      "title": "Foreign Exchange Rates -- G.5A Annual",
+      "publisher": "美國聯準會",
+      "url": "https://www.federalreserve.gov/releases/g5a/current/",
+      "date": null
+    },
+    "xfxd": {
+      "title": "H.10 Foreign Exchange Rates: Historical Rates for the Korean Won",
+      "publisher": "美國聯準會",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ko.htm",
+      "date": "2026-12-24"
+    },
+    "xf1": {
+      "title": "SK hynix Inc. Form F-1/A (Amendment No. 2)",
+      "publisher": "SK 海力士（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526295501/d32785df1a.htm",
+      "date": "2026-07-06"
+    },
+    "xq3n": {
+      "title": "SK hynix Announces 3Q26 Financial Results",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+      "date": "2026-10-28"
+    },
+    "xq2n": {
+      "title": "SK hynix Announces 2Q26 Financial Results",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/q2-2026-business-results/",
+      "date": "2026-07-29"
+    },
+    "xfy": {
+      "title": "SK hynix Announces FY25 Financial Results",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/",
+      "date": "2026-01-28"
+    },
+    "xh4s": {
+      "title": "SK hynix Ships World’s First 12-Layer HBM4 Samples to Customers",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/sk-hynix-ships-world-first-12-layer-hbm4-samples-to-customers/",
+      "date": "2025-03-19"
+    },
+    "xh4d": {
+      "title": "SK hynix Completes World’s First HBM4 Development and Readies Mass Production",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/sk-hynix-completes-worlds-first-hbm4-development-and-readies-mass-production/",
+      "date": "2025-09-12"
+    },
+    "xts": {
+      "title": "SK hynix Partners with TSMC to Strengthen HBM Technological Leadership",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/sk-hynix-partners-with-tsmc-to-strengthen-hbm-technological-leadership/",
+      "date": "2024-04-19"
+    },
+    "xmr": {
+      "title": "[Rulebreakers’ Revolutions] How MR-MUF’s Heat Control Breakthrough Elevated HBM to New Heights",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/rulebreaker-revolutions-mr-muf-unlocks-hbm-heat-control/",
+      "date": null
+    },
+    "xe4": {
+      "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "date": "2026-12-27"
+    },
+    "xhbf": {
+      "title": "SK hynix Unveils First HBF Standard Specifications with Sandisk",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/hbf-at-fms-2026/",
+      "date": "2026-08-04"
+    },
+    "xn32": {
+      "title": "SK hynix Starts Mass Production of World’s First 321-High NAND",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/sk-hynix-starts-mass-production-of-world-first-321-high-nand/",
+      "date": "2024-11-21"
+    },
+    "xin1": {
+      "title": "SK hynix Completes the First Phase of Intel NAND and SSD Business Acquisition",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/sk-hynix-completes-the-first-phase-of-intel-nand-and-ssd-business-acquisition/",
+      "date": "2021-12-30"
+    },
+    "xind": {
+      "title": "SK hynix Holds Groundbreaking Ceremony for HBM Production Base in Indiana",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/groundbreaking-ceremony-in-indiana/",
+      "date": "2026-08-28"
+    },
+    "xy2": {
+      "title": "SK hynix Invests 54 Trillion Won in Yongin Y2 and Cheongju M17",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/fab-facility-investment-2026/",
+      "date": "2026-08-07"
+    },
+    "xnv": {
+      "title": "SK Group and NVIDIA Expand Strategic Partnership Across AI Factories and Next-Generation Memory",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/skhynix-nvidia-partnership-2026/",
+      "date": "2026-07-25"
+    },
+    "xm16": {
+      "title": "SK hynix Announces the Completion of M16 Plant Construction",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/sk-hynix-announces-the-completion-of-m16-plant-construction/",
+      "date": "2021-02-01"
+    },
+    "xlgb": {
+      "title": "현대전자, LG반도체 경영권 인수",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.co.kr/acquisition-of-management-rights-to-lg-semiconductor/",
+      "date": "1999-07"
+    },
+    "xtfd": {
+      "title": "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+      "date": "2026-12-01"
+    },
+    "xtfh": {
+      "title": "Samsung Poised to Reclaim HBM Revenue Leadership in 2027",
+      "publisher": "TrendForce",
+      "url": "https://trendforce.com/presscenter/news/20261224-13372.html",
+      "date": "2026-12-24"
+    },
+    "xtf27": {
+      "title": "Cuts to Chinese CSP Demand Weigh on Price Outlook, Slowing Memory Industry Revenue Growth in 2027",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261125-13321.html",
+      "date": "2026-11-25"
+    },
+    "xnam": {
+      "title": "SK hynix May Stick With MR-MUF for HBM4 16-High amid Fluxless Bonding Evaluation",
+      "publisher": "TrendForce News",
+      "url": "https://www.trendforce.com/news/2026/01/13/news-sk-hynix-may-stick-with-mr-muf-for-hbm4-16-high-despite-asmpt-tc-bonder-orders/",
+      "date": "2026-01-13"
+    },
+    "xnya": {
+      "title": "南亞科決議辦理私募普通股 引進鎧俠、Sandisk 等四方國際大廠認購",
+      "publisher": "經濟日報",
+      "url": "https://money.udn.com/money/story/5612/9402911",
+      "date": "2026-03-25"
+    },
+    "xjp": {
+      "title": "Korean chipmakers deepen ties with Japanese suppliers",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/companies/20261207/korean-chipmakers-deepen-ties-with-japanese-suppliers",
+      "date": "2026-12-07"
+    },
+    "xfnd": {
+      "title": "SK hynix Inc. Form 6-K: Capital Contribution to an AI and Semiconductor Fund",
+      "publisher": "SK 海力士（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002120882/000119312526508936/d157104d6k.htm",
+      "date": "2026-12-28"
+    },
+    "xbb2": {
+      "title": "SK하이닉스, 20조 자사주 매입 완료",
+      "publisher": "DealSite",
+      "url": "https://dealsite.co.kr/articles/174924",
+      "date": "2026-12-21"
+    },
+    "xorg": {
+      "title": "SK하이닉스, 2027년 정기 임원인사…신규 32명 선임",
+      "publisher": "IT Times",
+      "url": "https://www.ittimes.com/news/articleView.html?idxno=88305",
+      "date": "2026-12-03"
+    },
+    "xvot": {
+      "title": "SK하이닉스, ‘7억 성과급’ 현금·자사주 50%씩 받는다",
+      "publisher": "CEO Score Daily",
+      "url": "https://ceoscoredaily.com/page/view/2026091612440826501",
+      "date": "2026-09-16"
+    },
+    "xps": {
+      "title": "SK하이닉스 '1억 성과급' 타결",
+      "publisher": "世界日報（南韓）",
+      "url": "https://www.segye.com/newsView/20250904506412",
+      "date": "2025-09-04"
+    },
+    "xchn": {
+      "title": "Samsung, SK hynix face tougher fight to sustain China operations",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261222/samsung-sk-hynix-face-tougher-fight-to-sustain-china-operations",
+      "date": "2026-12-22"
+    },
+    "xkjd": {
+      "title": "SK hynix says DRAM, HBM booked through 2029 as profit soars to $62B",
+      "publisher": "Korea JoongAng Daily",
+      "url": "https://koreajoongangdaily.com/business/sk-hynix-says-dram-hbm-booked-through-2029-as-profit-soars-to-62b/12942008",
+      "date": "2026-10-28"
+    },
+    "xq2k": {
+      "title": "SK hynix posts record Q2 profit on AI demand, but shares slide on growth doubts",
+      "publisher": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/sk-hynix-posts-record-q2-profit-on-ai-demand-but-shares-slide-on-growth-doubts/12796737",
+      "date": "2026-07-29"
+    },
+    "xcbs": {
+      "title": "Tech company Solidigm invests over $100M to grow operations in Rancho Cordova",
+      "publisher": "CBS Sacramento",
+      "url": "https://www.cbsnews.com/sacramento/news/tech-company-solidigm-grow-operations-rancho-cordova/",
+      "date": null
+    },
+    "xrnk": {
+      "title": "SK하이닉스, 삼성전자 제치고 시가총액 1위 올라",
+      "publisher": "iNews24",
+      "url": "https://www.inews24.com/view/1978678",
+      "date": "2026-06-22"
+    },
+    "xcmc": {
+      "title": "Market capitalization of SK Hynix (000660.KS)",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/sk-hynix/marketcap/",
+      "date": "2026-12-30"
+    },
+    "xm15x": {
+      "title": "SK hynix to Produce DRAM From M15X in Cheongju",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/sk-hynix-to-produce-dram-from-m15x-in-cheongju/",
+      "date": "2024-04-24"
+    },
+    "x4d": {
+      "title": "[Tech Pathfinder] How SK hynix’s Advanced 4D NAND Technologies Are Overcoming Stacking Limitations",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/how-sk-hynixs-advanced-4d-nand-technologies-are-overcoming-stacking-limitations/",
+      "date": null
+    },
+    "x96": {
+      "title": "SK hynix Inc. Launches the World’s First ‘CTF-based 4D NAND Flash’ (96-Layer 512Gb TLC)",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/sk-hynix-inc-launches-the-worlds-first-ctf-based-4d-nand-flash-96-layer-512gb-tlc/",
+      "date": "2018-11-04"
+    },
+    "xaic": {
+      "title": "SK hynix to Establish U.S. Arm Specialized in AI Solutions",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/sk-hynix-to-establish-ai-solutions-arm-in-us/",
+      "date": "2026-01-28"
+    },
+    "x101": {
+      "title": "[Semiconductor 101] “Where” in the World Are Semiconductors Made and Applied?",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.com/en/semiconductor-101-sk-hynix-on-where-chips-are-made-and-used/",
+      "date": null
+    },
+    "xhf": {
+      "title": "[Hi 인터뷰] 매월 즐기는 재충전의 시간 ‘해피 프라이데이’란?",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.co.kr/hi-interview-happy-friday/",
+      "date": null
+    },
+    "xin9": {
+      "title": "'출범 10주년' SK하이닉스, '해피 프라이데이' 신설",
+      "publisher": "iNews24",
+      "url": "https://www.inews24.com/view/1465866",
+      "date": "2022-03-31"
+    },
+    "xup": {
+      "title": "[SK하이닉스 업글하닉 #Family&Life Care 편]",
+      "publisher": "SK 海力士新聞室",
+      "url": "https://news.skhynix.co.kr/sk_hynix_upgrade_program_3/",
+      "date": "2022"
+    },
+    "xyna": {
+      "title": "SK하이닉스, 맞춤 복지 '더 시리즈'로 '강한 기업문화' 구축 속도",
+      "publisher": "韓聯社（Daum）",
+      "url": "https://v.daum.net/v/20250323075108859",
+      "date": "2025-03-23"
+    },
+    "xat": {
+      "title": "SK Hynix needs a Trump 2027 deal to expand its Dalian NAND fab",
+      "publisher": "Asia Times",
+      "url": "https://asiatimes.com/2026/10/sk-hynix-needs-a-trump-2027-deal-to-expand-its-dalian-nand-fab/",
+      "date": "2026-10"
+    },
+    "xsk": {
+      "title": "Solidigm Expands Sacramento Development, Fueling Global AI Leadership",
+      "publisher": "SK",
+      "url": "https://eng.sk.com/news/solidigm-expands-sacramento-development-fueling-global-ai-leadership",
+      "date": "2026-04"
+    },
+    "xhyb": {
+      "title": "SK hynix Reportedly Completes 12-High Hybrid Bonding HBM Validation, Raises Yields for Mass Production",
+      "publisher": "TrendForce News",
+      "url": "https://www.trendforce.com/news/2026/04/29/news-sk-hynix-reportedly-completes-12-high-hybrid-bonding-hbm-validation-works-to-raise-yields-for-mass-production/",
+      "date": "2026-04-29"
+    },
+    "xtfn": {
+      "title": "Global Top Five NAND Flash Suppliers’ Combined Revenue Rose by 25.2% QoQ in 3Q26",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261202-13336.html",
+      "date": "2026-12-02"
+    },
+    "xcx": {
+      "title": "CXMT's DRAM Revenue Share Slips to 9% in Q3 as HBM4 Looms",
+      "publisher": "XenoSpectrum（引述 Counterpoint Research）",
+      "url": "https://xenospectrum.com/en/cxmt-dram-share-q3-2026/",
+      "date": "2026-11-07"
+    },
+    "xkx": {
+      "title": "SK hynix Effectively Becomes the Second-Largest Shareholder of Rival Japanese Firm Kioxia",
+      "publisher": "The Asia Business Daily",
+      "url": "https://view.asiae.co.kr/en/article/2026072619172414668",
+      "date": "2026-07-26"
+    },
+    "xkm": {
+      "title": "SK하이닉스 4조 투자한 키오시아 '잭팟'…60조 가치 평가도",
+      "publisher": "Money Today",
+      "url": "https://www.mt.co.kr/industry/2026/07/09/2026070916072122706",
+      "date": "2026-07-09"
+    },
+    "xnps": {
+      "title": "국민연금, 주식 지분 조정중… 석화·건설↑, 반도체·조선↓",
+      "publisher": "世界日報（南韓）",
+      "url": "https://www.segye.com/newsView/20261020518721",
+      "date": "2026-10-20"
+    },
+    "xtw": {
+      "title": "H.10 Foreign Exchange Rates: Historical Rates for the Taiwan Dollar",
+      "publisher": "美國聯準會",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm",
+      "date": "2026-12-24"
+    },
+    "xax": {
+      "title": "South Korean Won to U.S. Dollar Spot Exchange Rate, Annual (AEXKOUS)",
+      "publisher": "FRED（聖路易聯邦準備銀行）",
+      "url": "https://fred.stlouisfed.org/series/AEXKOUS",
+      "date": null
+    },
+    "xgr": {
+      "title": "[ESG 리더스] 곽노정 SK하이닉스 사장 \"AI 시대, 기술과 환경의 균형 중요\"",
+      "publisher": "綠色經濟新聞（南韓）",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=354435",
+      "date": null
+    },
+    "xwa": {
+      "title": "SK하이닉스, 용수 3억톤 넘게 아꼈다…재이용도 '급증'",
+      "publisher": "SBS Biz",
+      "url": "https://biz.sbs.co.kr/amp/article/20000333814",
+      "date": "2026-09-10"
+    },
+    "xadr": {
+      "title": "ADR 발행 한도 소진…본주에서 ADR로 전환 어려워",
+      "publisher": "世界日報（南韓）",
+      "url": "https://www.segye.com/newsView/20261227504101",
+      "date": "2026-12-27"
+    },
+    "xyh": {
+      "title": "SK Hynix ADR Cap Keeps 51% Premium Arbitrage Alive",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-adr-cap-keeps-204102084.html",
+      "date": "2026-07"
+    },
+    "xsn": {
+      "title": "젠슨 황이 뜯자 매출 8배…편의점 과자까지 번진 ‘AI 열풍’",
+      "publisher": "世界日報（南韓）",
+      "url": "https://www.segye.com/newsView/20260609501968",
+      "date": "2026-06-09"
+    },
+    "xmi": {
+      "title": "정부, 2002년 하이닉스 마이크론 매각 압박",
+      "publisher": "韓國經濟新聞",
+      "url": "https://www.hankyung.com/article/202606260639r",
+      "date": "2026-06-26"
+    },
+    "xwk": {
+      "title": "SK Hynix",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SK_Hynix",
+      "date": null
+    },
+    "xvt": {
+      "title": "SK하이닉스 임단협 재합의안 가결…성과급 현금 50% 확정",
+      "publisher": "SBS Biz",
+      "url": "https://biz.sbs.co.kr/amp/article/20000334959",
+      "date": "2026-09-16"
+    }
+  }
+}

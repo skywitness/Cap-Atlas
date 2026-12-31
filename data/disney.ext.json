@@ -1,0 +1,1092 @@
+{
+  "slug": "disney",
+  "sites": {
+    "intro": "片廠與總部集中在加州，體育台在康乃狄克州，樂園分布在美國、法國、日本、上海與香港。公司帳上的長期資產有七成在美洲，幾乎都在美國。",
+    "items": [
+      {
+        "name": "總部與迪士尼片廠",
+        "city": "柏本克",
+        "country": "美國",
+        "lat": 34.156,
+        "lng": -118.325,
+        "kind": "總部",
+        "body": "1940 年搬進現址，靠《白雪公主》的獲利蓋成。連同周邊共有 182 英畝自有土地，用作辦公、拍片與倉庫。",
+        "src": [
+          "xk26",
+          "xwiki"
+        ]
+      },
+      {
+        "name": "幻想工程總部",
+        "city": "格倫代爾",
+        "country": "美國",
+        "lat": 34.161,
+        "lng": -118.285,
+        "kind": "研發",
+        "body": "設計全球樂園的部門，在這裡做模型、雕塑與會走動的機器角色。",
+        "src": [
+          "xlai",
+          "xmaz"
+        ]
+      },
+      {
+        "name": "皮克斯園區",
+        "city": "埃默里維爾",
+        "country": "美國",
+        "lat": 37.833,
+        "lng": -122.284,
+        "kind": "生產",
+        "body": "占地 20 英畝，製作《玩具總動員5》等動畫；2026 年 7 月裁員至少 116 人。",
+        "src": [
+          "xk26",
+          "xlay"
+        ]
+      },
+      {
+        "name": "盧卡斯影業",
+        "city": "舊金山",
+        "country": "美國",
+        "lat": 37.799,
+        "lng": -122.449,
+        "kind": "生產",
+        "body": "《星際大戰》的製作公司。迪士尼在舊金山租用約 5 萬平方公尺的辦公與製作空間。",
+        "src": [
+          "xk26",
+          "xluc"
+        ]
+      },
+      {
+        "name": "Robert A. Iger 大樓",
+        "city": "紐約",
+        "country": "美國",
+        "lat": 40.726,
+        "lng": -74.005,
+        "kind": "辦公室",
+        "body": "占一整個街廓的全電力大樓，有三座大型攝影棚，ABC 談話節目《The View》在此錄影。",
+        "src": [
+          "xny"
+        ]
+      },
+      {
+        "name": "ESPN 園區",
+        "city": "布里斯托",
+        "country": "美國",
+        "lat": 41.656,
+        "lng": -72.9,
+        "kind": "生產",
+        "body": "ESPN 的製播基地，自有土地 117 英畝，辦公、製作與轉播設備都在一起。",
+        "src": [
+          "xk26"
+        ]
+      },
+      {
+        "name": "加州迪士尼度假區",
+        "city": "安納罕",
+        "country": "美國",
+        "lat": 33.812,
+        "lng": -117.919,
+        "kind": "樂園",
+        "body": "1955 年開幕，占地約 550 英畝，有兩座樂園、三家旅館，約 3.6 萬名員工。",
+        "src": [
+          "xk26",
+          "xemp"
+        ]
+      },
+      {
+        "name": "華特迪士尼世界",
+        "city": "奧蘭多",
+        "country": "美國",
+        "lat": 28.385,
+        "lng": -81.564,
+        "kind": "樂園",
+        "body": "約 2.5 萬英畝，四座樂園、約 2.3 萬間客房。魔法王國 2025 年 1,780 萬人次，全球最多。",
+        "src": [
+          "xk26",
+          "xtea"
+        ]
+      },
+      {
+        "name": "卡納維爾港",
+        "city": "卡納維爾角",
+        "country": "美國",
+        "lat": 28.408,
+        "lng": -80.61,
+        "kind": "港口",
+        "body": "迪士尼郵輪在佛州的主要母港。2027 年 11 月起，三艘願望級新船都從這裡出發。",
+        "src": [
+          "xpc"
+        ]
+      },
+      {
+        "name": "Castaway Cay",
+        "city": "阿巴科",
+        "country": "巴哈馬",
+        "lat": 26.083,
+        "lng": -77.533,
+        "kind": "港口",
+        "body": "1996 年買下的 1,000 英畝無人島，專供迪士尼郵輪停靠。",
+        "src": [
+          "xcay",
+          "xk26"
+        ]
+      },
+      {
+        "name": "巴黎迪士尼樂園",
+        "city": "馬恩河谷",
+        "country": "法國",
+        "lat": 48.872,
+        "lng": 2.776,
+        "kind": "樂園",
+        "body": "占地約 5,200 英畝，兩座樂園、七家旅館。第二座樂園 2026 年 3 月改名並開放《冰雪奇緣》主題區。",
+        "src": [
+          "xk26",
+          "xpar"
+        ]
+      },
+      {
+        "name": "東京迪士尼度假區",
+        "city": "浦安",
+        "country": "日本",
+        "lat": 35.633,
+        "lng": 139.88,
+        "kind": "樂園",
+        "body": "由日本的東方樂園公司擁有並經營，2026 年 1 月迎來第 9 億名遊客。",
+        "src": [
+          "xk26",
+          "xtok"
+        ]
+      },
+      {
+        "name": "上海迪士尼度假區",
+        "city": "上海",
+        "country": "中國",
+        "lat": 31.144,
+        "lng": 121.657,
+        "kind": "樂園",
+        "body": "迪士尼持股 43%。2025 年入園約 1,499 萬人次，蜘蛛人主題區施工中。",
+        "src": [
+          "xk26",
+          "xtea"
+        ]
+      },
+      {
+        "name": "香港迪士尼樂園",
+        "city": "香港",
+        "country": "香港",
+        "lat": 22.313,
+        "lng": 114.042,
+        "kind": "樂園",
+        "body": "在大嶼山，迪士尼持股 48%，香港政府 52%。2025 年入園人次少 3%。",
+        "src": [
+          "xk26",
+          "xtea"
+        ]
+      },
+      {
+        "name": "濱海灣郵輪中心",
+        "city": "新加坡",
+        "country": "新加坡",
+        "lat": 1.267,
+        "lng": 103.863,
+        "kind": "港口",
+        "body": "最大的「迪士尼探險號」以此為母港，2026 年 3 月首航，有 2,100 間客艙。",
+        "src": [
+          "xadv",
+          "xk26",
+          "xadw"
+        ]
+      },
+      {
+        "name": "阿布達比迪士尼（規劃中）",
+        "city": "阿布達比",
+        "country": "阿拉伯聯合大公國",
+        "lat": 24.489,
+        "lng": 54.607,
+        "kind": "樂園",
+        "body": "2025 年 5 月宣布，由當地的 Miral 出資興建並經營，迪士尼收權利金與服務費。",
+        "src": [
+          "xk26",
+          "xwiki"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "多平面攝影機",
+      "tag": "動畫技術",
+      "lead": "把一張背景拆成好幾層玻璃畫，鏡頭一推近，平面的卡通就有了遠近。",
+      "body": "傳統動畫只有一張背景，鏡頭往前推，遠方的月亮也會跟著變大，看起來很假。迪士尼的 William Garity 團隊把畫面拆開，樹、房子、月亮各用油彩畫在一片玻璃上，上下隔開疊進直立的架子，攝影機從最上方往下拍。每拍一格，各層就移動不同距離，近的動得多，遠的動得少。最多可以疊七層，要十來名技師一起操作，1 秒影片得拍 24 格。1937 年先用短片《老磨坊》試拍，同年用在《白雪公主》。後來由電腦合成取代。",
+      "why": "《老磨坊》拿下奧斯卡最佳動畫短片，攝影機本身也得到科學技術獎。它讓動畫有了電影感，《白雪公主》大賣，公司才有錢蓋柏本克的新片廠。",
+      "diagram": null,
+      "src": [
+        "xmp",
+        "xmpw",
+        "xpeta",
+        "xwiki"
+      ]
+    },
+    {
+      "name": "會說話的機器演員",
+      "tag": "樂園技術",
+      "lead": "把聲音和動作錄成同一套節目，機器人偶就能整天說話、眨眼、唱歌。",
+      "body": "迪士尼叫它 Audio-Animatronics。華特在紐奧良買到一隻機械鳥，請工程師拆開研究，想把動畫搬到現實空間。團隊先做小人偶，發現尺寸太小塞不下零件，改做真人大小，把驅動裝置藏進身體裡。1963 年加州樂園的提基神殿讓 200 多隻鳥、花朵與神像合唱，1964 年紐約世博會再推出林肯總統。動作事先編好，跟著聲音與數位訊號播放，所以每一場都一樣。代價是開發很花時間與工程人力。近年迪士尼研究部門與輝達、Google DeepMind 合作模擬引擎，要做出能四處走動的角色。",
+      "why": "人偶能整天重複同一場演出，把電影角色變成只有樂園看得到的東西。公司說，現在全球每座迪士尼樂園都有。",
+      "diagram": {
+        "type": "flow",
+        "title": "一個人偶怎麼學會演戲",
+        "steps": [
+          {
+            "icon": "mic",
+            "label": "錄聲音",
+            "note": "先錄好台詞、音效與歌曲"
+          },
+          {
+            "icon": "tape",
+            "label": "編動作",
+            "note": "每個表情對上聲音訊號"
+          },
+          {
+            "icon": "gear",
+            "label": "裝進身體",
+            "note": "驅動零件藏在人偶裡"
+          },
+          {
+            "icon": "robot",
+            "label": "上台演出",
+            "note": "聲音與動作同步播放"
+          },
+          {
+            "icon": "castle",
+            "label": "一天演很多場",
+            "note": "每一場都一模一樣"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "xaa",
+        "xaad",
+        "xaae",
+        "xnewt"
+      ]
+    },
+    {
+      "name": "LED 虛擬攝影棚",
+      "tag": "影視特效",
+      "lead": "演員站在巨大的螢幕牆裡，不用飛去沙漠，也不用對著綠幕想像。",
+      "body": "盧卡斯影業旗下的光影魔幻工業把這套做法叫 StageCraft，為 Disney+ 影集《曼達洛人》打造。攝影棚圍著約 6 公尺高、270 度的 LED 牆，頭頂也是螢幕，表演區直徑約 23 公尺。感測器追蹤攝影機的位置，遊戲引擎即時重算背景，鏡頭往旁邊移，遠山也會跟著偏移，看起來像實景。螢幕的光直接照在演員身上，主角的反光盔甲才會映出正確的風景。第一季有一半以上這樣拍。限制是場景得在開拍前就做好，效果不夠好的鏡頭仍要後製換掉。",
+      "why": "同一座攝影棚可以換成任何星球，省去出外景。拍攝當下就看得到成品，光影魔幻工業也開放其他片商使用這套系統。",
+      "diagram": {
+        "type": "compare",
+        "title": "拍一顆外星球，兩種做法",
+        "left": {
+          "title": "綠幕",
+          "icon": "clapper",
+          "points": [
+            "演員對著空布幕想像",
+            "背景等後製才加上",
+            "盔甲會映出綠光"
+          ]
+        },
+        "right": {
+          "title": "LED 攝影棚",
+          "icon": "monitor",
+          "points": [
+            "開拍時就看得到場景",
+            "背景跟著鏡頭移動",
+            "螢幕的光照亮演員"
+          ]
+        }
+      },
+      "src": [
+        "xfxg",
+        "xsw"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下以美國員工為主，全職、兼職與各地工會合約的資格不同。樂園員工占多數，所以最有名的福利是免費入園。",
+    "items": [
+      {
+        "cat": "員工優惠",
+        "title": "免費進樂園",
+        "value": "2 週",
+        "body": "全職與兼職員工做滿兩週，就能免費進迪士尼樂園；部分旅館、餐廳與商品另有折扣。",
+        "src": [
+          "xben"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "學費公司先付",
+        "value": "9,400 人",
+        "body": "時薪員工可透過 Disney Aspire 念到大學，學費由公司先付。2025 財年底有 9,400 人在學，已有 5,600 人畢業。",
+        "src": [
+          "xssi",
+          "ximp"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "子女獎學金",
+        "value": null,
+        "body": "員工子女念高三時可以申請 Disney Scholars 獎學金，看成績、課外活動與社區服務決定。",
+        "src": [
+          "ximp"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "自動加入退休儲蓄",
+        "value": "90 天",
+        "body": "符合資格者到職 90 天後自動加入 401(k)。年滿 18 歲、做滿一年，還可能領到公司另外提撥的退休金。",
+        "src": [
+          "xgob"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "員工專屬診所",
+        "value": null,
+        "body": "奧蘭多、安納罕一帶與柏本克設有 Center for Living Well，有醫師、諮商師與藥局。",
+        "src": [
+          "xemp",
+          "xk26"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "免費心理支持",
+        "value": "24 小時",
+        "body": "全天都有保密專線，提供諮商、轉介與危機處理，不另外收費。",
+        "src": [
+          "xk26"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "不孕治療與代孕補助",
+        "value": "7.5 萬美元",
+        "body": "年報寫有生育與收養福利，沒有列金額。第三方網站整理，不孕治療、代孕與凍卵合計最高 7.5 萬美元。",
+        "src": [
+          "xk26",
+          "xres"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "托育與照護",
+        "value": null,
+        "body": "部分地點有公司內托育、低價托育與臨時托育，另提供長者照護與寵物照護資源。",
+        "src": [
+          "xben",
+          "xk26"
+        ]
+      },
+      {
+        "cat": "其他",
+        "title": "每週發薪",
+        "value": "每週",
+        "body": "徵才頁寫明，薪水按週發放，員工可以選擇直接匯入銀行帳戶。",
+        "src": [
+          "xben"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "Netflix",
+      "country": "美國",
+      "field": "影音串流",
+      "body": "付費會員約是 Disney+ 的 2.5 倍。2025 年營收 452 億美元，增加 16%。",
+      "metric": {
+        "label": "2025 年底付費會員",
+        "value": "逾 3.25 億"
+      },
+      "src": [
+        "xnfl",
+        "xar25"
+      ]
+    },
+    {
+      "name": "康卡斯特（環球影城）",
+      "country": "美國",
+      "field": "主題樂園",
+      "body": "2025 年 5 月在奧蘭多開出 Epic Universe，當年吸引約 400 萬人次，直接跟佛州迪士尼搶客。",
+      "metric": {
+        "label": "2025 年入園人次",
+        "value": "6,210 萬"
+      },
+      "src": [
+        "xtea",
+        "xtea2"
+      ]
+    },
+    {
+      "name": "Skydance",
+      "country": "美國",
+      "field": "影視與電視網",
+      "body": "派拉蒙 2026 年 10 月併購華納兄弟探索後改名，旗下有 CBS、CNN、Paramount+ 與 HBO Max。",
+      "metric": {
+        "label": "2026 年 10 月美國電視收視占比",
+        "value": "14.4%"
+      },
+      "src": [
+        "xsky",
+        "xniel"
+      ]
+    },
+    {
+      "name": "Alphabet",
+      "country": "美國",
+      "field": "看電視的時間",
+      "body": "YouTube 9 月是美國電視收視最高的媒體公司，迪士尼所有頻道加串流合計 11.0%，排第二。",
+      "metric": {
+        "label": "2026 年 9 月美國電視收視占比",
+        "value": "13.6%"
+      },
+      "src": [
+        "xniel"
+      ]
+    },
+    {
+      "name": "亞馬遜",
+      "country": "美國",
+      "field": "體育轉播",
+      "body": "Prime Video 播 NFL 週四夜賽事，跟 ESPN 搶轉播權與體育迷。",
+      "metric": {
+        "label": "2026-09-17 單場平均收看",
+        "value": "1,910 萬人"
+      },
+      "src": [
+        "xniel"
+      ]
+    },
+    {
+      "name": "六旗樂園",
+      "country": "美國",
+      "field": "地區型樂園",
+      "body": "北美的連鎖樂園業者，加拿大奇境也是它的。2025 年旗下美國主要樂園入園人次少 4% 到 7.5%。",
+      "metric": {
+        "label": "2025 年入園人次",
+        "value": "4,739 萬"
+      },
+      "src": [
+        "xtea"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "每股一票，沒有特別投票權，也沒有單一控制股東。華特與洛伊的後代不在持股 5% 以上的名單裡，全體董事與主管持股合計不到 1%。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "先鋒集團",
+        "type": "機構",
+        "pct": 9.78,
+        "note": "五個申報單位合計"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 6.9,
+        "note": "2026-01-15 委託書數字"
+      },
+      {
+        "name": "道富",
+        "type": "機構",
+        "pct": 4.86,
+        "note": null
+      },
+      {
+        "name": "摩根大通",
+        "type": "機構",
+        "pct": 3.02,
+        "note": "一季內減少三成"
+      },
+      {
+        "name": "Geode Capital",
+        "type": "機構",
+        "pct": 2.43,
+        "note": null
+      }
+    ],
+    "src": [
+      "xown",
+      "xpx"
+    ]
+  },
+  "capital": {
+    "intro": "資本支出四年增加 76%，2026 財年有 70.9 億美元投在樂園、旅館與郵輪。股利 2024 財年恢復發放，買回股票的金額在 2026 財年跳到 90 億美元，公司打算下一年再買 90 億。",
+    "rows": [
+      {
+        "fy": "FY2022",
+        "rnd": null,
+        "capex": 49.4,
+        "buyback": 0,
+        "dividend": 0
+      },
+      {
+        "fy": "FY2023",
+        "rnd": null,
+        "capex": 49.7,
+        "buyback": 0,
+        "dividend": 0
+      },
+      {
+        "fy": "FY2024",
+        "rnd": null,
+        "capex": 54.1,
+        "buyback": 29.9,
+        "dividend": 13.7
+      },
+      {
+        "fy": "FY2025",
+        "rnd": null,
+        "capex": 80.2,
+        "buyback": 35.0,
+        "dividend": 18.0
+      },
+      {
+        "fy": "FY2026",
+        "rnd": null,
+        "capex": 87.0,
+        "buyback": 90.0,
+        "dividend": 26.3
+      }
+    ],
+    "note": "資本支出是投資樂園、度假村與其他不動產設備的現金支出，不含影視內容（2026 財年約 238 億美元）。年報沒有單獨列出研發費用。FY2022 與 FY2023 沒有發股利，也沒有買回股票。",
+    "src": [
+      "xk26",
+      "xar24"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2019",
+      "name": "21 世紀福斯",
+      "value": 695,
+      "body": "取得《阿凡達》《辛普森家庭》、國家地理與 Hulu 控制權，地區體育台依監管要求另外賣掉。",
+      "src": [
+        "xar19",
+        "xwiki"
+      ]
+    },
+    {
+      "year": "1996",
+      "name": "大都會／ABC",
+      "value": 190,
+      "body": "買下 ABC 電視網與 ESPN。當時是美國史上第二大的併購案。",
+      "src": [
+        "xd23",
+        "xwiki"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "Hulu 其餘 33% 股權",
+      "value": 90,
+      "body": "2023 年 12 月先付 NBC 環球 86 億，2025 年估價完成後再補約 4 億美元，全數拿下。",
+      "src": [
+        "xk26"
+      ]
+    },
+    {
+      "year": "2006",
+      "name": "皮克斯",
+      "value": 74,
+      "body": "以股票向賈伯斯等股東買下，皮克斯主管接著兼管迪士尼動畫部門。",
+      "src": [
+        "xpix",
+        "xwiki"
+      ]
+    },
+    {
+      "year": "2012",
+      "name": "盧卡斯影業",
+      "value": 40.5,
+      "body": "取得《星際大戰》與光影魔幻工業，現金與股票各約一半。",
+      "src": [
+        "xlfl",
+        "xwiki"
+      ]
+    },
+    {
+      "year": "2009",
+      "name": "漫威",
+      "value": 40,
+      "body": "取得鋼鐵人、美國隊長等角色。漫威電影宇宙 39 部片累計票房 361.5 億美元。",
+      "src": [
+        "xmvl",
+        "xdoom"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "NFL Network 等資產",
+      "value": 30,
+      "body": "ESPN 用自家 10% 股份換來，沒有付現金。30 億是公司估計的公允價值。",
+      "src": [
+        "xk26"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "Epic Games",
+      "value": 15,
+      "body": "入股《要塞英雄》開發商。2026 年持股升到 10%，帳面價值約 22 億美元。",
+      "src": [
+        "xwiki",
+        "xk26"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "自身排放主要來自樂園、旅館與辦公園區用電，以及郵輪燃油。目標是 2030 年比 2019 年減少 46.2%，公司說到 2025 財年底的進度是 36%。以下是 2025 財年數字。",
+    "items": [
+      {
+        "label": "自身排放（範疇一加二）",
+        "value": "151.1 萬公噸",
+        "note": "市場別計算，比前一年多 1.1%",
+        "src": [
+          "xssi",
+          "xgoal"
+        ]
+      },
+      {
+        "label": "用電量",
+        "value": "20.8 億度",
+        "note": "比前一年少 1.7%",
+        "src": [
+          "xssi"
+        ]
+      },
+      {
+        "label": "無碳電力占用電",
+        "value": "48%",
+        "note": "前一年是 49%，含再生能源與核電等",
+        "src": [
+          "xssi"
+        ]
+      },
+      {
+        "label": "用水量",
+        "value": "約 3,590 萬噸",
+        "note": "原文 94.8 億加侖，本站換算",
+        "src": [
+          "xssi"
+        ]
+      },
+      {
+        "label": "營運廢棄物未送掩埋或焚化",
+        "value": "63%",
+        "note": "2021 年是 61%",
+        "src": [
+          "xssi"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "迪士尼最賺錢的是電影還是樂園？",
+      "a": "是樂園。2026 財年樂園、郵輪與授權商品合計賺 111.9 億美元營業利益，電影、串流與一般電視頻道是 54.4 億，體育 30.9 億。不過樂園賣的正是電影裡的角色，巴黎園區 2026 年開放《冰雪奇緣》主題區後，業績就明顯成長。",
+      "src": [
+        "xk26",
+        "xer"
+      ]
+    },
+    {
+      "q": "東京迪士尼為什麼不是迪士尼自己的？",
+      "a": "東京園區 1983 年開幕，由日本的東方樂園公司擁有並經營，迪士尼提供角色授權與設計。晨星估計，東方樂園平均把營收的 7% 付給迪士尼，合約最長可以延到 2076 年。阿布達比新園區也採這種不出資、只收權利金的做法。",
+      "src": [
+        "xk26",
+        "xmorn",
+        "xolc"
+      ]
+    },
+    {
+      "q": "米老鼠的版權過期了嗎？",
+      "a": "只有最早的版本過期。美國對這類老作品保護 95 年，1928 年的《汽船威利號》在 2024 年 1 月 1 日進入公共領域，片中的米奇與米妮大家都能用。後來的造型仍受版權保護，米奇同時也是迪士尼的商標。各國規定不同，其他地方不一定適用。",
+      "src": [
+        "xduke",
+        "xnpr",
+        "xk26"
+      ]
+    },
+    {
+      "q": "漫威是迪士尼的，蜘蛛人電影為什麼由索尼發行？",
+      "a": "漫威在被迪士尼買下之前，就把蜘蛛人電影的製作與發行權授權給索尼，這份合約至今有效，2026 年的新片也由索尼上映。商品與樂園不在此限：蜘蛛人是迪士尼主要的授權角色之一，上海樂園也正在蓋蜘蛛人主題區。",
+      "src": [
+        "xk26",
+        "xer"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "用體育主播換回一隻兔子",
+      "body": "幸運兔奧斯華是華特 1927 年的作品，權利卻在發行商手上。2006 年迪士尼放主播 Al Michaels 去 NBC，換回奧斯華與幾項賽事轉播權。",
+      "src": [
+        "xosw",
+        "xespn"
+      ]
+    },
+    {
+      "title": "米奇的第一筆授權金：300 美元",
+      "body": "一名紐約商人付 300 美元，想把米奇印在鉛筆寫字本上。華特正缺錢，就答應了，迪士尼的授權生意從此開始。",
+      "src": [
+        "xd23"
+      ]
+    },
+    {
+      "title": "一大七小的奧斯卡",
+      "body": "1939 年《白雪公主》拿到特製獎座：一座標準小金人，加上七座迷你版，代表七個小矮人。頒獎的是童星秀蘭·鄧波兒。",
+      "src": [
+        "xosc"
+      ]
+    },
+    {
+      "title": "魔法王國其實蓋在二樓",
+      "body": "佛州地下水位高，不好挖地道，員工通道只好蓋在地面，樂園再疊上去。通道裡有更衣室、辦公室與送貨路線，遊客看不到。",
+      "src": [
+        "xutl"
+      ]
+    },
+    {
+      "title": "報童看的默片，變成第一部長片",
+      "body": "1917 年，15 歲的報童華特在堪薩斯城看《白雪公主》默片。畫面同時投在四面銀幕上，他印象太深，20 年後拍成動畫。",
+      "src": [
+        "xswf"
+      ]
+    }
+  ],
+  "sources": {
+    "xk26": {
+      "title": "Annual Report on Form 10-K, fiscal year ended October 3, 2026",
+      "publisher": "The Walt Disney Company",
+      "url": "https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-10k.pdf",
+      "date": "2026-11-17"
+    },
+    "xer": {
+      "title": "Fourth Quarter and Full Year Fiscal 2026 Earnings Release and Shareholder Letter",
+      "publisher": "The Walt Disney Company",
+      "url": "https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-earnings.pdf",
+      "date": "2026-11-17"
+    },
+    "xar24": {
+      "title": "2024 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2025/01/2024-Annual-Report.pdf",
+      "date": null
+    },
+    "xar19": {
+      "title": "2019 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2020/01/2019-Annual-Report.pdf",
+      "date": null
+    },
+    "xpx": {
+      "title": "2026 Notice of Annual Meeting and Proxy Statement",
+      "publisher": "The Walt Disney Company",
+      "url": "https://investors.thewaltdisneycompany.com/files/doc_financials/2025/ar/2026-Proxy-Statement.pdf",
+      "date": "2026-01-22"
+    },
+    "xwiki": {
+      "title": "The Walt Disney Company",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+      "date": null
+    },
+    "xlai": {
+      "title": "We Toured Disney's Secretive Imagineering Offices In Glendale",
+      "publisher": "LAist",
+      "url": "https://laist.com/news/entertainment/disney-imagineering-offices-tour-inside",
+      "date": null
+    },
+    "xmaz": {
+      "title": "Thomas Mazloum",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/thomas-mazloum/",
+      "date": null
+    },
+    "xlay": {
+      "title": "Disney reportedly lays off hundreds of employees, Pixar hit hard",
+      "publisher": "Fox Business",
+      "url": "https://www.foxbusiness.com/economy/disney-lays-hundreds-employees-pixar-hit-hard-despite-blockbuster-success",
+      "date": "2026-07-22"
+    },
+    "xluc": {
+      "title": "Who We Are",
+      "publisher": "Lucasfilm",
+      "url": "https://www.lucasfilm.com/who-we-are/",
+      "date": null
+    },
+    "xny": {
+      "title": "Inside The Walt Disney Company's New NYC Headquarters",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/disney-new-york-headquarters/",
+      "date": null
+    },
+    "xemp": {
+      "title": "Employee Experience",
+      "publisher": "Disney Experiences",
+      "url": "https://disneyexperiences.com/employee-experience/",
+      "date": null
+    },
+    "xtea": {
+      "title": "Attendance slides at top theme parks worldwide in 2025",
+      "publisher": "Theme Park Insider（引用 TEA Global Experience Index）",
+      "url": "https://www.themeparkinsider.com/flume/202610/12730/",
+      "date": "2026-10"
+    },
+    "xtea2": {
+      "title": "TEA 2025: Disney Attendance Holds Steady, Universal Makes Its Move With Epic Universe",
+      "publisher": "WDWMagic",
+      "url": "https://www.wdwmagic.com/attractions/magic-kingdom/news/27oct2026-tea-2025-disney-holds-steady-universal-makes-its-move-with-epic-universe.htm",
+      "date": "2026-10-27"
+    },
+    "xpc": {
+      "title": "Disney Cruise Line expands Central Florida fleet with new Wish Class ships",
+      "publisher": "WDBO",
+      "url": "https://www.wdbo.com/news/local/disney-cruise-line-expands-central-florida-fleet-with-new-wish-class-ships/CZAEJEL4DZGJVN3JH4D3BTPPVI/",
+      "date": "2026-08"
+    },
+    "xcay": {
+      "title": "Castaway Cay",
+      "publisher": "D23 Disney A to Z",
+      "url": "https://d23.com/a-to-z/castaway-cay/",
+      "date": null
+    },
+    "xpar": {
+      "title": "Disneyland Paris Unveils Disney Adventure World and Opens World of Frozen",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/disneyland-paris-adventure-world-opening/",
+      "date": "2026-03-29"
+    },
+    "xtok": {
+      "title": "Tokyo Disneyland and Tokyo DisneySea Welcome Their 900 Millionth Guest",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/tokyo-disneyland-disneysea-900-millionth-guest/",
+      "date": "2026-01"
+    },
+    "xadv": {
+      "title": "Disney Cruise Line Christens 'Disney Adventure' in Singapore",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/adventure-cruise-ship-christening/",
+      "date": "2026-03"
+    },
+    "xadw": {
+      "title": "Disney Adventure",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Disney_Adventure",
+      "date": null
+    },
+    "xmp": {
+      "title": "Multiplane camera",
+      "publisher": "D23 Disney A to Z",
+      "url": "https://d23.com/disney-a-to-z/multiplane-camera/",
+      "date": null
+    },
+    "xmpw": {
+      "title": "Multiplane camera",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Multiplane_camera",
+      "date": null
+    },
+    "xpeta": {
+      "title": "How Disney's Multiplane Camera Achieved the Illusion of Depth",
+      "publisher": "PetaPixel",
+      "url": "https://petapixel.com/2025/04/04/how-disneys-multiplane-camera-achieved-the-illusion-of-depth",
+      "date": "2025-04-04"
+    },
+    "xaa": {
+      "title": "The Early Days of Audio-Animatronics",
+      "publisher": "The Walt Disney Family Museum",
+      "url": "https://www.waltdisney.org/blog/early-days-audio-animatronicsc",
+      "date": null
+    },
+    "xaad": {
+      "title": "Audio-Animatronics",
+      "publisher": "D23 Disney A to Z",
+      "url": "https://d23.com/a-to-z/audio-animatronics/",
+      "date": null
+    },
+    "xaae": {
+      "title": "Disney Audio-Animatronics Technology: Bringing Your Favorite Characters to Life",
+      "publisher": "Disney Experiences",
+      "url": "https://disneyexperiences.com/disney-animatronics/",
+      "date": null
+    },
+    "xnewt": {
+      "title": "Announcing Newton, an Open-Source Physics Engine for Robotics Simulation",
+      "publisher": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/announcing-newton-an-open-source-physics-engine-for-robotics-simulation/",
+      "date": "2025-03"
+    },
+    "xfxg": {
+      "title": "Art of LED wall virtual production, part one: lessons from the Mandalorian",
+      "publisher": "fxguide",
+      "url": "https://www.fxguide.com/fxfeatured/art-of-led-wall-virtual-production-part-one-lessons-from-the-mandalorian/",
+      "date": "2020-03"
+    },
+    "xsw": {
+      "title": "This is the Way: How Innovative Technology Immersed Us in the World of The Mandalorian",
+      "publisher": "StarWars.com",
+      "url": "https://www.starwars.com/news/the-mandalorian-stagecraft-feature",
+      "date": null
+    },
+    "xben": {
+      "title": "Benefits",
+      "publisher": "Disney Careers",
+      "url": "https://join.disneycareers.com/global/en/benefits",
+      "date": null
+    },
+    "ximp": {
+      "title": "Investing in Our People",
+      "publisher": "Disney Impact",
+      "url": "https://impact.disney.com/investing-in-our-people/",
+      "date": null
+    },
+    "xssi": {
+      "title": "2025 Sustainability & Social Impact Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://impact.disney.com/resources/2025-ssi-report/",
+      "date": null
+    },
+    "xgob": {
+      "title": "6 Incredible Perks of Being a Disney Employee",
+      "publisher": "GOBankingRates",
+      "url": "https://www.gobankingrates.com/money/jobs/incredible-perks-disney-employee/",
+      "date": null
+    },
+    "xres": {
+      "title": "15 companies that offer fertility benefits",
+      "publisher": "Rescripted",
+      "url": "https://rescripted.com/posts/15-companies-that-offer-fertility-benefits",
+      "date": null
+    },
+    "xnfl": {
+      "title": "Final Q4 25 Shareholder Letter",
+      "publisher": "Netflix",
+      "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2025/q4/FINAL-Q4-25-Shareholder-Letter.pdf",
+      "date": "2026-01"
+    },
+    "xar25": {
+      "title": "2025 Annual Report",
+      "publisher": "The Walt Disney Company",
+      "url": "https://investors.thewaltdisneycompany.com/files/doc_financials/2025/ar/2025-Annual-Report.pdf",
+      "date": "2025-11-13"
+    },
+    "xniel": {
+      "title": "YouTube Tops Nielsen's September 2026 Media Distributor Gauge; Skydance Claims No. 1 in October",
+      "publisher": "Nielsen",
+      "url": "https://www.nielsen.com/news-center/2026/media-distributor-gauge-sep-oct-2026/",
+      "date": "2026-12-15"
+    },
+    "xsky": {
+      "title": "Paramount closes on $81 billion takeover of Warner Bros. Discovery, joining two of America's oldest Hollywood studios",
+      "publisher": "KSAT／AP",
+      "url": "https://www.ksat.com/news/politics/2026/10/06/paramount-closes-on-81-billion-takeover-of-warner-bros-discovery-joining-two-of-americas-oldest-hollywood-studios/",
+      "date": "2026-10-06"
+    },
+    "xown": {
+      "title": "Who Holds Walt Disney (DIS)? Top 13F Holders at Q3 2026",
+      "publisher": "sec-api.io",
+      "url": "https://sec-api.io/insights/who-holds-walt-disney-dis-top-13f-holders-at-q3-2026-vanguard-9-78-of-shares-top-20-managers-36-7-derived-sec-filing-analysis",
+      "date": "2026-12-21"
+    },
+    "xd23": {
+      "title": "Disney History",
+      "publisher": "D23（迪士尼官方影迷會）",
+      "url": "https://d23.com/disney-history/",
+      "date": null
+    },
+    "xpix": {
+      "title": "Disney To Acquire Pixar",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-to-acquire-pixar/",
+      "date": "2006-01-24"
+    },
+    "xlfl": {
+      "title": "Disney to Acquire Lucasfilm Ltd. (Exhibit 99.1)",
+      "publisher": "The Walt Disney Company（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001039/000119312512441509/d429302dex991.htm",
+      "date": "2012-10-30"
+    },
+    "xmvl": {
+      "title": "Disney To Acquire Marvel Entertainment",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-to-acquire-marvel-entertainment/",
+      "date": "2009-08-31"
+    },
+    "xdoom": {
+      "title": "'Avengers: Doomsday' Sets All-Time Domestic Opening Record",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/",
+      "date": "2026-12-20"
+    },
+    "xgoal": {
+      "title": "Environmental Goals",
+      "publisher": "Disney Impact",
+      "url": "https://impact.disney.com/environmental-sustainability/environmental-goals/",
+      "date": null
+    },
+    "xmorn": {
+      "title": "Oriental Land Co Ltd",
+      "publisher": "Morningstar",
+      "url": "https://www.morningstar.com/stocks/XTKS/4661/quote",
+      "date": null
+    },
+    "xolc": {
+      "title": "Presentation for Individual Investors",
+      "publisher": "Oriental Land Co., Ltd.",
+      "url": "https://www.olc.co.jp/en/ir/individual/main/01/teaserItems2/00/link/irp2025-02e.pdf",
+      "date": "2025"
+    },
+    "xduke": {
+      "title": "Mickey, Disney, and the Public Domain: a 95-year Love Triangle",
+      "publisher": "Duke Law Center for the Study of the Public Domain",
+      "url": "https://web.law.duke.edu/cspd/mickey/",
+      "date": "2023-12"
+    },
+    "xnpr": {
+      "title": "Early version of Mickey Mouse enters the public domain",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2024/01/01/1221606624/mickey-mouse-public-domain-disney",
+      "date": "2024-01-01"
+    },
+    "xosw": {
+      "title": "Walt Disney's 1927 Animated Star Oswald The Lucky Rabbit Returns To Disney",
+      "publisher": "The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/walt-disneys-1927-animated-star-oswald-the-lucky-rabbit-returns-to-disney/",
+      "date": "2006-02-09"
+    },
+    "xespn": {
+      "title": "Al Michaels deal reunites Disney with original animated character",
+      "publisher": "ESPN",
+      "url": "https://www.espn.com/espn/wire/_/section/nfl/id/2325512",
+      "date": "2006-02"
+    },
+    "xosc": {
+      "title": "Snow White and the Seven Dwarfs Honorary Academy Award",
+      "publisher": "The Walt Disney Family Museum",
+      "url": "https://www.waltdisney.org/blog/snow-white-and-seven-dwarfs-honorary-academy-awardr",
+      "date": null
+    },
+    "xutl": {
+      "title": "Disney in a Minute: What is a Utilidor?",
+      "publisher": "TouringPlans",
+      "url": "https://touringplans.com/blog/disney-in-a-minute-what-is-a-utilidor/",
+      "date": null
+    },
+    "xswf": {
+      "title": "Snow White and the Seven Dwarfs (film)",
+      "publisher": "D23 Disney A to Z",
+      "url": "https://d23.com/a-to-z/snow-white-and-the-seven-dwarfs-film/",
+      "date": null
+    }
+  }
+}

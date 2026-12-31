@@ -1,0 +1,19 @@
+{
+  "eras": [["tv", "garage", "bicycle", "transistor"], ["oldpc", "factory", "bell"], ["phone", "conveyor", "handshake", "warning"], ["tower", "monitor", "crane2", "flag"], ["datacenter", "car", "robotarm"]],
+  "products": [["server", "drop"], ["cores"], ["phone", "gamepad"], ["laptop", "tablet"], ["cable", "fan"], ["switch", "fiber"], ["bus", "suv"], ["cloud", "container"]],
+  "milestones": ["tv", "cable", "factory", "bell", "oldpc", "hammer", "coins", "newspaper", "monitor", "server", "person", "car", "phone", "document", "brain", "handshake", "datacenter", "wallet", "chart", "motor"],
+  "strengths": ["gear", "globe", "chart", "bank"],
+  "risks": ["scale", "hourglass", "puzzle", "map", "lock"],
+  "recent": ["suv", "medal", "calendar", "camera", "coins", "handshake", "phone", "gpu"],
+  "points": ["clock", "newspaper", "wallet", "team", "search", "document"],
+  "upstream": ["gpu", "chip", "module", "transistor", "cable", "phone", "container", "bolt", "motor", "wind"],
+  "downstream": ["phone", "server", "search", "chat", "datacenter", "gamepad", "suv"],
+  "steps": ["cable", "chip", "robotarm", "server", "container", "cloud"],
+  "competitors": ["server", "chip", "cloud", "earbuds", "phone", "laptop"],
+  "deals": ["tv", "router", "charger", "motor", "suv", "wheel", "pickup", "fan"],
+  "faq": ["puzzle", "coins", "team", "monitor"],
+  "trivia": ["cable", "wallet", "satellite", "plant", "tv"],
+  "footprint": ["leaf", "stamp", "flame", "recycle", "wind"],
+  "benefits": ["stroller", "taxi", "chart", "hospital", "calendar", "heart", "food", "gradcap", "gift"],
+  "sites": ["solar", "robotarm", "datacenter", "phone", "conveyor", "tablet", "leaf", "team", "crane2", "server", "container", "monitor", "pickup", "flag", "bus"]
+}

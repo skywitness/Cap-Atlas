@@ -1,0 +1,1066 @@
+{
+ "slug": "lvmh",
+ "sites": {
+  "intro": "總部在巴黎蒙田大道，生產集中在法國、義大利與瑞士，光法國就有 117 座工廠與工坊。員工分布平均，法國、歐洲其他國家、美國與亞洲各有四到五萬人。集團擁有香檳區 1,872 公頃土地，多數店面則是租來的。",
+  "items": [
+   {
+    "name": "LVMH 總部",
+    "city": "巴黎",
+    "country": "法國",
+    "lat": 48.8664,
+    "lng": 2.3047,
+    "kind": "總部",
+    "body": "位在蒙田大道 22 號，集團自有大樓。法國員工約 4 萬人，占全球 19%。",
+    "src": [
+     "xhi",
+     "xu"
+    ]
+   },
+   {
+    "name": "阿涅勒工坊",
+    "city": "塞納河畔阿涅勒",
+    "country": "法國",
+    "lat": 48.9146,
+    "lng": 2.2869,
+    "kind": "生產",
+    "body": "路易威登 1859 年設立，專做硬箱與訂製品。2018 年報導約有 200 名工匠，一年接 450 件。",
+    "src": [
+     "xra",
+     "xtat"
+    ]
+   },
+   {
+    "name": "酩悅香檳酒窖",
+    "city": "埃佩爾奈",
+    "country": "法國",
+    "lat": 49.0426,
+    "lng": 3.9679,
+    "kind": "生產",
+    "body": "地下通道長逾 28 公里，是香檳區最大的酒窖，酒在恆溫恆濕的環境裡陳放。",
+    "src": [
+     "xmo"
+    ]
+   },
+   {
+    "name": "軒尼詩 Pont Neuf 裝瓶廠",
+    "city": "干邑",
+    "country": "法國",
+    "lat": 45.694,
+    "lng": -0.329,
+    "kind": "生產",
+    "body": "2017 年啟用，2.6 萬平方公尺。軒尼詩所有生產都在干邑完成。",
+    "src": [
+     "xu"
+    ]
+   },
+   {
+    "name": "Hélios 研究中心",
+    "city": "聖讓德布賴",
+    "country": "法國",
+    "lat": 47.913,
+    "lng": 1.972,
+    "kind": "研發",
+    "body": "2013 年啟用，1.8 萬平方公尺，負責迪奧、嬌蘭等保養品與彩妝配方。",
+    "src": [
+     "xhi",
+     "xu"
+    ]
+   },
+   {
+    "name": "寶格麗珠寶廠",
+    "city": "瓦倫扎",
+    "country": "義大利",
+    "lat": 45.013,
+    "lng": 8.643,
+    "kind": "生產",
+    "body": "2025 年擴到 3.3 萬平方公尺，產能加倍，附設對外招生的珠寶學校。",
+    "src": [
+     "xval"
+    ]
+   },
+   {
+    "name": "Zenith 錶廠",
+    "city": "勒洛克勒",
+    "country": "瑞士",
+    "lat": 47.056,
+    "lng": 6.749,
+    "kind": "生產",
+    "body": "1865 年在當地創立，機芯與手錶都在自有廠房製作，1969 年推出自動計時機芯 El Primero。",
+    "src": [
+     "xze",
+     "xu"
+    ]
+   },
+   {
+    "name": "Rochambeau 皮件工坊",
+    "city": "阿爾瓦拉多",
+    "country": "美國",
+    "lat": 32.406,
+    "lng": -97.212,
+    "kind": "生產",
+    "body": "2019 年由川普與阿爾諾揭幕。路透 2025 年報導，產能不如預期，員工不到 300 人。",
+    "src": [
+     "xtx"
+    ]
+   },
+   {
+    "name": "Loro Piana 羊絨廠",
+    "city": "烏蘭巴托",
+    "country": "蒙古",
+    "lat": 47.92,
+    "lng": 106.92,
+    "kind": "生產",
+    "body": "在產地加工喀什米爾纖維，原料來自合作逾 40 年的牧民合作社。",
+    "src": [
+     "xrs",
+     "xu"
+    ]
+   },
+   {
+    "name": "絲芙蘭總部",
+    "city": "塞納河畔訥伊",
+    "country": "法國",
+    "lat": 48.8846,
+    "lng": 2.2686,
+    "kind": "辦公室",
+    "body": "管理全球 35 個市場、約 5.2 萬名員工與近 500 個上架品牌。",
+    "src": [
+     "xse"
+    ]
+   },
+   {
+    "name": "Tiffany The Landmark",
+    "city": "紐約",
+    "country": "美國",
+    "lat": 40.7625,
+    "lng": -73.974,
+    "kind": "門市",
+    "body": "第五大道旗艦店，1940 年開幕，2023 年 4 月整修後重開，共 10 層樓。",
+    "src": [
+     "xtl"
+    ]
+   },
+   {
+    "name": "The Louis",
+    "city": "上海",
+    "country": "中國",
+    "lat": 31.2296,
+    "lng": 121.461,
+    "kind": "門市",
+    "body": "2025 年開幕的船形店，長 114.5 公尺，結合展覽、咖啡館與賣場，第一年逾百萬人造訪。",
+    "src": [
+     "xcd",
+     "ximp"
+    ]
+   },
+   {
+    "name": "LV The Place 香港",
+    "city": "香港",
+    "country": "香港",
+    "lat": 22.2945,
+    "lng": 114.1745,
+    "kind": "門市",
+    "body": "2026 年 12 月開幕，約 4 萬平方英尺，是路易威登全球最大的門市。",
+    "src": [
+     "xhk"
+    ]
+   },
+   {
+    "name": "樂蓬馬歇百貨",
+    "city": "巴黎",
+    "country": "法國",
+    "lat": 48.8511,
+    "lng": 2.3244,
+    "kind": "門市",
+    "body": "1852 年開業，公司說是世界第一家百貨公司；店面 7.7 萬平方公尺由集團自有。",
+    "src": [
+     "xbm",
+     "xu"
+    ]
+   },
+   {
+    "name": "馴化園",
+    "city": "巴黎",
+    "country": "法國",
+    "lat": 48.8787,
+    "lng": 2.2635,
+    "kind": "樂園",
+    "body": "拿破崙三世時代開的遊樂園，由 LVMH 經營，有 42 項設施，2018 年花約 8,300 萬美元整修。",
+    "src": [
+     "xja",
+     "xecb"
+    ]
+   },
+   {
+    "name": "路易威登中山旗艦店",
+    "city": "台北",
+    "country": "台灣",
+    "lat": 25.0537,
+    "lng": 121.5235,
+    "kind": "門市",
+    "body": "1999 年開的全台第一間專賣店，2017 年翻修成四層樓，外牆由交織的 LV 字母構成。",
+    "src": [
+     "xbe"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "瓶中二次發酵",
+   "tag": "香檳釀造",
+   "lead": "把酒、糖和酵母封進瓶子，讓它自己長出氣泡，再把酵母渣倒出來。",
+   "body": "葡萄酒釀好時沒有氣泡。酒廠每公升加 24 公克糖與酵母，裝瓶封口，酵母吃糖放出二氧化碳，兩個月內把瓶壓推到約 6 大氣壓。之後至少躺 15 個月，讓死掉的酵母釋放香氣。最後要把渣弄走：瓶子斜插在轉瓶架上，每次轉八分之一圈並慢慢豎直，渣就滑到瓶口。瓶口浸進零下 25 度的鹽水，結成 4 公分冰塞，開蓋時被壓力噴出，再補酒、壓上軟木塞。手工轉瓶至少六週，現在多用機器。",
+   "why": "每瓶都要在酒窖躺上幾年，錢和空間都被占住，新對手很難追上。酩悅有 28 公里酒窖，集團占香檳出貨 22.1%。",
+   "diagram": null,
+   "src": [
+    "xc1",
+    "xc2",
+    "xc3",
+    "xc4",
+    "xc5",
+    "xmo",
+    "xu"
+   ]
+  },
+  {
+   "name": "商品數位護照",
+   "tag": "防偽與追溯",
+   "lead": "替每件商品發一張改不掉的電子身分證，手機一掃就知道真假和來歷。",
+   "body": "精品怕假貨，也怕二手市場說不清來源。LVMH 2021 年與 Prada、卡地亞等對手合組 Aura 聯盟，共用一套區塊鏈（多方保管、事後難以竄改的帳本）。商品裝上 NFC 晶片或 QR code，把材質、產地與證書登記上去；客人掃描就能查，也能登記為物主，轉賣時一起移交。到 2026 年 6 月已登記逾 8,000 萬件，Rimowa 2023 年起每只行李箱都內建晶片。它只能防止事後竄改，出廠時輸入的內容仍靠品牌把關。",
+   "why": "歐盟將要求商品附數位護照，早做早合規。商品轉賣後，品牌也能接觸到新主人，提供維修與保養。",
+   "diagram": {
+    "type": "flow",
+    "title": "一件商品的數位身分證",
+    "steps": [
+     {
+      "icon": "chip",
+      "label": "裝上晶片",
+      "note": "或印上 QR code"
+     },
+     {
+      "icon": "database",
+      "label": "登記上鏈",
+      "note": "寫入材質、產地與證書"
+     },
+     {
+      "icon": "phone",
+      "label": "客人掃描",
+      "note": "確認真偽，登記為物主"
+     },
+     {
+      "icon": "hammer",
+      "label": "留下維修紀錄",
+      "note": "保養與保固都查得到"
+     },
+     {
+      "icon": "handshake",
+      "label": "轉賣過戶",
+      "note": "身分證跟著商品走"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "xau",
+    "xau2",
+    "xrs",
+    "xu"
+   ]
+  },
+  {
+   "name": "碳複合遊絲",
+   "tag": "機械錶",
+   "lead": "用奈米碳管做手錶裡控制快慢的彈簧，靠近磁鐵也不會走不準。",
+   "body": "遊絲是機械錶裡控制快慢的螺旋彈簧。傳統金屬遊絲怕磁，摔到會變形；矽做的不怕磁，但容易斷，專利也限制誰能用。TAG Heuer 改用奈米碳管：先讓直徑 3 到 7 奈米的碳管像樹林一樣長在晶圓上，再填入碳把它們黏住。2019 年第一代上市後，發現量產品會吸濕氣，只零星使用。2025 年新版加了防水防油的表面處理重新推出，兩款錶各限量 50 只，能不能用到一般款式還要看後續。",
+   "why": "關鍵零件自己做，就不必向別人買，也能和用矽遊絲的對手區隔。技術成熟後，集團裡其他錶廠也可能用上。",
+   "diagram": {
+    "type": "compare",
+    "title": "遊絲換材料，差在哪",
+    "left": {
+     "title": "金屬遊絲",
+     "icon": "magnet",
+     "points": [
+      "靠近磁場會受影響",
+      "強烈撞擊會變形",
+      "製程成熟，可大量生產"
+     ]
+    },
+    "right": {
+     "title": "碳複合遊絲",
+     "icon": "watch",
+     "points": [
+      "不受磁場影響",
+      "公司稱耐 5,000 G 衝擊",
+      "重量更輕，形狀可設計",
+      "目前只有限量款使用"
+     ]
+    }
+   },
+   "src": [
+    "xsj"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "各國、各品牌的福利不同，沒有一套全集團通用的清單。以下註明適用範圍；美國員工的假別與保險細節，公司沒有公開。",
+  "items": [
+   {
+    "cat": "股票與退休",
+    "title": "員工認股計畫",
+    "value": "13.5 萬人",
+    "body": "2024 年首次開放，涵蓋 11 個國家與地區、七成員工，用優惠條件買公司股票；法國近六成員工參加。",
+    "src": [
+     "xu"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "法國員工分紅",
+    "value": "98%",
+    "body": "除了法定分紅，98% 的法國員工另有獎勵協議，也能存進公司儲蓄計畫，部分品牌加碼提撥。",
+    "src": [
+     "xu",
+     "xrs"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "陪產假薪水照付",
+    "value": "28 天",
+    "body": "香水品牌部門的協議：25 天陪產假加 3 天出生假都領全薪，產假與收養假也不減薪。",
+    "src": [
+     "xmd"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "照顧家人有薪假",
+    "value": "10 天",
+    "body": "迪奧時裝員工陪生病或失能的家人就醫，每年最多多 10 天有薪假，另有心理支援。",
+    "src": [
+     "xrs"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "急難與心理支援",
+    "value": "24 小時",
+    "body": "LVMH Heart Fund 全球員工都能打，匿名免費。2021 年成立以來，近 1.5 萬人用過。",
+    "src": [
+     "xu",
+     "xrs"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "在職訓練",
+    "value": "2.3 天",
+    "body": "2025 年平均每人受訓天數，82% 的員工上過課，換算每名全職約花 1,183 美元。",
+    "src": [
+     "xu",
+     "xecb"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "工藝學徒學校",
+    "value": "503 人",
+    "body": "2025 年新收學徒，在 6 個國家邊上課邊進工坊實作，學製鞋、製錶等手藝。",
+    "src": [
+     "xrs"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "內部轉職優先",
+    "value": "1.9 萬人",
+    "body": "各品牌職缺先放上內部平台 Voices，再對外徵才。2025 年有逾 1.9 萬名正職換崗。",
+    "src": [
+     "xu",
+     "xke"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "採收季宿舍",
+    "value": "9 處",
+    "body": "酩悅 2014 到 2024 年花 1,500 萬歐元（約 1,700 萬美元）蓋 9 處採葡萄工宿舍，目標是住得下六成的人。",
+    "src": [
+     "xu"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "愛馬仕",
+   "country": "法國",
+   "field": "皮件與時裝",
+   "body": "規模約 LVMH 的五分之一，利潤率卻更高。2025 年皮件成長 13%，股市市值也曾短暫超越 LVMH。",
+   "metric": {
+    "label": "2025 年營業利益率",
+    "value": "41%"
+   },
+   "src": [
+    "xher",
+    "xtfa"
+   ]
+  },
+  {
+   "name": "開雲集團",
+   "country": "法國",
+   "field": "時裝與皮件",
+   "body": "旗下有 Gucci、聖羅蘭與寶緹嘉。Gucci 2025 年營收少了 22%，正換設計師與執行長重整。",
+   "metric": {
+    "label": "2025 年營收",
+    "value": "約 166 億美元"
+   },
+   "src": [
+    "xker",
+    "xecb"
+   ]
+  },
+  {
+   "name": "歷峰集團",
+   "country": "瑞士",
+   "field": "珠寶與鐘錶",
+   "body": "擁有卡地亞與梵克雅寶，珠寶部門營收約 191 億美元，比 LVMH 整個鐘錶珠寶事業還大。",
+   "metric": {
+    "label": "2026 財年營收",
+    "value": "約 260 億美元"
+   },
+   "src": [
+    "xri",
+    "xecq",
+    "xu"
+   ]
+  },
+  {
+   "name": "香奈兒",
+   "country": "英國",
+   "field": "時裝與美妝",
+   "body": "沒有上市。新設計師 Matthieu Blazy 帶來新客人，2025 年恢復成長，營業利益增加 5%。",
+   "metric": {
+    "label": "2025 年營收",
+    "value": "193 億美元"
+   },
+   "src": [
+    "xch"
+   ]
+  },
+  {
+   "name": "Ulta Beauty",
+   "country": "美國",
+   "field": "美妝連鎖店",
+   "body": "絲芙蘭在美國的主要對手，有逾 1,500 家店，平價與專櫃品牌一起賣，還附美髮沙龍。",
+   "metric": {
+    "label": "2025 財年營收",
+    "value": "124 億美元"
+   },
+   "src": [
+    "xul"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "Bernard Arnault 家族說了算。股票登記持有滿三年就有兩票，所以家族持股 50.21%，投票權達 66.39%。家族透過 Christian Dior 公司持股，這家公司 2026 年 12 月 31 日與家族控股公司合併，改名 Agache。",
+  "asOf": "2026-06-30",
+  "items": [
+   {
+    "name": "阿爾諾家族集團",
+    "type": "內部人",
+    "pct": 50.21,
+    "note": "含 Christian Dior 公司"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 2.4,
+    "note": "2026-09-30"
+   },
+   {
+    "name": "先鋒集團",
+    "type": "機構",
+    "pct": 1.99,
+    "note": "2026-11-30"
+   },
+   {
+    "name": "法國信託局（CDC）",
+    "type": "政府",
+    "pct": 1.24,
+    "note": "2025-12-31，間接持股"
+   },
+   {
+    "name": "挪威主權基金",
+    "type": "政府",
+    "pct": 1.09,
+    "note": "2026-06-30"
+   },
+   {
+    "name": "東方匯理",
+    "type": "機構",
+    "pct": 0.85,
+    "note": "2026-11-30"
+   }
+  ],
+  "src": [
+   "xhy",
+   "xu",
+   "xinv",
+   "xagm"
+  ]
+ },
+ "capital": {
+  "intro": "最大一筆是給股東的股利，近四年都超過 60 億美元。資本支出 2023 年衝到 81 億美元，除了翻修門市，還買下巴黎與倫敦的店面大樓，之後連兩年下降。研發費很少，主要花在保養品與彩妝；廣告與公關才是大錢，2025 年約 104 億美元。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": 1.7,
+    "capex": 31.5,
+    "buyback": 6.6,
+    "dividend": 41.7
+   },
+   {
+    "fy": "FY2022",
+    "rnd": 1.8,
+    "capex": 52.3,
+    "buyback": 17.0,
+    "dividend": 63.4
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 2.2,
+    "capex": 80.9,
+    "buyback": 17.1,
+    "dividend": 67.6
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 2.2,
+    "capex": 59.9,
+    "buyback": 3.4,
+    "dividend": 70.3
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 2.3,
+    "capex": 51.6,
+    "buyback": 18.5,
+    "dividend": 73.1
+   }
+  ],
+  "note": "原始數字為歐元，用歐洲央行各年平均匯率換算。資本支出是公司所稱的營運投資淨額，不含租賃。買回自家股票是買進減處分的淨額。股利只算 LVMH 母公司發的，不含子公司少數股東。",
+  "src": [
+   "xu",
+   "xu22",
+   "xu23",
+   "xecb"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2021",
+   "name": "Tiffany",
+   "value": 158,
+   "body": "美國珠寶品牌，每股 131.5 美元。買下後翻修近三分之一的門市。",
+   "src": [
+    "xtf",
+    "xu"
+   ]
+  },
+  {
+   "year": "2017",
+   "name": "迪奧時裝",
+   "value": 73.4,
+   "body": "約 65 億歐元，向阿爾諾家族的公司買進，和原有的迪奧香水合體。",
+   "src": [
+    "xtf",
+    "xecb"
+   ]
+  },
+  {
+   "year": "2011",
+   "name": "寶格麗",
+   "value": 59.9,
+   "body": "約 43 億歐元，寶格麗家族拿持股換 LVMH 股票，成為大股東之一。",
+   "src": [
+    "xtf",
+    "xecb"
+   ]
+  },
+  {
+   "year": "2019",
+   "name": "Belmond",
+   "value": 32,
+   "body": "含負債的總價。擁有威尼斯奇普里亞尼飯店與東方快車列車。",
+   "src": [
+    "xtf"
+   ]
+  },
+  {
+   "year": "2013",
+   "name": "Loro Piana",
+   "value": 26.6,
+   "body": "20 億歐元買八成股權。2025 年再花 10 億歐元，持股增到 94%。",
+   "src": [
+    "xtf",
+    "xu",
+    "xecb"
+   ]
+  },
+  {
+   "year": "1996",
+   "name": "DFS",
+   "value": 26,
+   "body": "免稅店 61% 股權，當時在亞洲有 180 家店。2026 年分批賣掉。",
+   "src": [
+    "xfu",
+    "xhy",
+    "xq3"
+   ]
+  },
+  {
+   "year": "2016",
+   "name": "Rimowa",
+   "value": 7.1,
+   "body": "1898 年創立的德國行李箱品牌，6.4 億歐元買下八成股權。",
+   "src": [
+    "xtf",
+    "xecb"
+   ]
+  },
+  {
+   "year": "1997",
+   "name": "絲芙蘭",
+   "value": 2.7,
+   "body": "當年只花 2.67 億美元，現在撐起集團第二大事業群。",
+   "src": [
+    "xfu",
+    "xu"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "自己工廠與門市的排放只占全部的約 4%，大宗在原料、運輸與客人使用。公司目標是 2026 年全面改用再生或低碳能源，2025 年做到 75%。",
+  "items": [
+   {
+    "label": "2025 年自身排放（範疇一加二）",
+    "value": "21.4 萬公噸",
+    "note": "比 2023 年少 37%，以購電合約計",
+    "src": [
+     "xu"
+    ]
+   },
+   {
+    "label": "2025 年供應鏈排放（範疇三）",
+    "value": "555 萬公噸",
+    "note": "比 2023 年少 13%，公司估算",
+    "src": [
+     "xu"
+    ]
+   },
+   {
+    "label": "再生與低碳能源占比",
+    "value": "75%",
+    "note": "2024 年是 70%",
+    "src": [
+     "xu"
+    ]
+   },
+   {
+    "label": "2025 年總能源用量",
+    "value": "約 18 億度",
+    "note": "比 2023 年少 4%",
+    "src": [
+     "xke"
+    ]
+   },
+   {
+    "label": "復育或保護的動植物棲地",
+    "value": "430 萬公頃",
+    "note": "目標 2030 年 500 萬公頃",
+    "src": [
+     "xfy"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "LV 和 LVMH 是同一家公司嗎？",
+   "a": "LV 是路易威登，LVMH 是它的母公司。名字來自 1987 年的合併：LV 代表路易威登，M 是酩悅香檳，H 是軒尼詩。除了這三家，集團還有迪奧、芬迪、Tiffany、寶格麗、絲芙蘭等 75 個以上品牌，各有自己的執行長與設計團隊。",
+   "src": [
+    "xhi",
+    "xu"
+   ]
+  },
+  {
+   "q": "路易威登為什麼從不打折？",
+   "a": "阿爾諾 2018 年對投資人說，路易威登不辦特賣，也沒有任何一家暢貨中心，因為怕傷害品牌。它做得到，是因為只在自己的門市和官網賣，沒有百貨或經銷商會自行降價。代價是存貨賣不掉的風險，全由自己承擔。",
+   "src": [
+    "xnd",
+    "xu"
+   ]
+  },
+  {
+   "q": "迪奧和 LVMH 到底誰擁有誰？",
+   "a": "有兩個迪奧。賣衣服、皮包和香水的品牌，是 LVMH 的子公司。另一個是上市的 Christian Dior 公司，它是阿爾諾家族的控股工具，2025 年底握有 LVMH 42.17% 股份。後者 2026 年 12 月 31 日與 Agache 合併改名，之後就不再同名。",
+   "src": [
+    "xu",
+    "xtf",
+    "xagm"
+   ]
+  },
+  {
+   "q": "阿爾諾退休後誰接班？",
+   "a": "還沒公布。2025 年股東會把執行長年齡上限從 80 歲提高到 85 歲，他今年 77 歲。五個子女都在集團：Delphine 管迪奧，Antoine 管形象，Alexandre 在酒類部門，Frédéric 管 Loro Piana，Jean 負責路易威登手錶。",
+   "src": [
+    "xag",
+    "xsu"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "香檳酒窖以前要戴面罩",
+   "body": "十九世紀的玻璃瓶不夠堅固，1828 年有酒廠損失多達八成。瓶子在窖裡連環爆炸，工人得戴面罩下去。",
+   "src": [
+    "xc1",
+    "xc4"
+   ]
+  },
+  {
+   "title": "向魔術師胡迪尼下戰帖",
+   "body": "Georges Vuitton 1886 年發明撬不開的行李箱鎖，公開挑戰脫逃大師胡迪尼從上鎖的箱子裡逃出來，對方沒有回應。",
+   "src": [
+    "xhd",
+    "xlx"
+   ]
+  },
+  {
+   "title": "創辦人走路去巴黎",
+   "body": "Louis Vuitton 在法國東部山區長大，十幾歲離家，徒步走到巴黎，沿途打零工，花了約兩年，才開始當製箱學徒。",
+   "src": [
+    "xhd",
+    "xlx"
+   ]
+  },
+  {
+   "title": "奧運獎牌鑲了艾菲爾鐵塔",
+   "body": "2024 年巴黎奧運獎牌由旗下珠寶商 Chaumet 設計，中央的六角形鐵片，是鐵塔整修時保留下來的原件。",
+   "src": [
+    "xme"
+   ]
+  },
+  {
+   "title": "一年抄出 980 萬件仿冒品",
+   "body": "2025 年海關與各地執法單位配合集團出動 14,329 次，另有逾 220 萬則網路上的違法內容下架。",
+   "src": [
+    "xu"
+   ]
+  }
+ ],
+ "sources": {
+  "xu": {
+   "title": "LVMH 2025 Universal Registration Document",
+   "publisher": "LVMH",
+   "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/aczo-pGXnQHGZKQ5_UniversalRegistrationDocument2025.pdf",
+   "date": "2026-03-31"
+  },
+  "xfy": {
+   "title": "Solid performance in a disrupted global economic and geopolitical environment（2025 年全年業績）",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment",
+   "date": "2026-01-27"
+  },
+  "xq3": {
+   "title": "Continued growth in the third quarter of 2026",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/publications/continued-growth-in-the-third-quarter-of-2026",
+   "date": "2026-10-12"
+  },
+  "xhy": {
+   "title": "LVMH Interim Financial Report – Six-month period ended June 30, 2026",
+   "publisher": "LVMH",
+   "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/CmJbUDA5Jzsdufho_LVMH_2026Firsthalffinancialreport.pdf",
+   "date": "2026-07-27"
+  },
+  "xecb": {
+   "title": "Euro foreign exchange reference rates: US dollar, annual average（EXR.A.USD.EUR.SP00.A）",
+   "publisher": "歐洲央行",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.USD.EUR.SP00.A?format=csvdata",
+   "date": null
+  },
+  "xecq": {
+   "title": "Euro foreign exchange reference rates: US dollar, quarterly average（EXR.Q.USD.EUR.SP00.A）",
+   "publisher": "歐洲央行",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/Q.USD.EUR.SP00.A?format=csvdata",
+   "date": null
+  },
+  "xhi": {
+   "title": "LVMH History",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-group/history",
+   "date": null
+  },
+  "xra": {
+   "title": "LVMH 2025 Annual Report",
+   "publisher": "LVMH",
+   "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/ac0pyZGXnQHGZK4S_LVMH_RA2025_GB_MEL1.pdf",
+   "date": "2026-04-01"
+  },
+  "xmo": {
+   "title": "Moët & Chandon",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-maisons/wines-spirits/moet-chandon",
+   "date": null
+  },
+  "xfu": {
+   "title": "History of LVMH Moët Hennessy Louis Vuitton SA",
+   "publisher": "FundingUniverse",
+   "url": "http://www.fundinguniverse.com/company-histories/lvmh-moet-hennessy-louis-vuitton-sa-history/",
+   "date": null
+  },
+  "xtf": {
+   "title": "LVMH: A Timeline Behind the Building of a Luxury Brands Titan",
+   "publisher": "The Fashion Law",
+   "url": "https://www.thefashionlaw.com/home/lvmh-a-timeline-behind-the-building-of-a-conglomerate",
+   "date": null
+  },
+  "xval": {
+   "title": "Bvlgari inaugurates world's largest precious jewelry manufacturing site in Valenza",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/news-lvmh/bvlgari-inaugurates-worlds-largest-precious-jewelry-manufacturing-site-in-valenza",
+   "date": "2025-05-07"
+  },
+  "xse": {
+   "title": "Sephora",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-maisons/selective-retailing/sephora",
+   "date": null
+  },
+  "xhk": {
+   "title": "Louis Vuitton Visionary Journeys Hong Kong Opens Dec. 12",
+   "publisher": "Haute Living",
+   "url": "https://hauteliving.com/2026/12/louis-vuitton-visionary-journeys-hong-kong/805631/",
+   "date": "2026-12-13"
+  },
+  "ximp": {
+   "title": "Louis Vuitton Appoints Damien Bertrand as Chief Executive Officer",
+   "publisher": "The Impression",
+   "url": "https://theimpression.com/louis-vuitton-appoints-damien-bertrand-as-chief-executive-officer/",
+   "date": "2026-12-01"
+  },
+  "xrs": {
+   "title": "LVMH 2025 Social and Environmental Responsibility Report",
+   "publisher": "LVMH",
+   "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/9IxbYDKBumd-PTIv_LVMH_RSE2025_GB-accessible.pdf",
+   "date": "2026-07"
+  },
+  "xke": {
+   "title": "LVMH Key figures",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/investors/key-figures",
+   "date": null
+  },
+  "xu22": {
+   "title": "Document d'enregistrement universel 2022",
+   "publisher": "LVMH（bnains.org 存檔）",
+   "url": "https://www.bnains.org/archives/communiques/LVMH/20230328_Document_d_enregistrement_universel_2022_LVMH.pdf",
+   "date": "2023-03-28"
+  },
+  "xu23": {
+   "title": "LVMH 2023 Universal Registration Document",
+   "publisher": "LVMH",
+   "url": "https://urd.lvmh.com/en/2023",
+   "date": "2024-03-26"
+  },
+  "xagm": {
+   "title": "Christian Dior : AGM du 30 décembre 2026 : approbation de l'ensemble des résolutions dont la fusion-absorption d'Agache",
+   "publisher": "Christian Dior（Webdisclosure）",
+   "url": "https://www.webdisclosure.fr/press-release/christian-dior-epa-cdi-christian-dior-agm-du-30-decembre-2026-approbation-de-lensemble-des-resolutions-dont-la-fusion-absorption-dagache-et-la-transformation-en-commandite-par-actions-Yrh3wrVd6oU",
+   "date": "2026-12-30"
+  },
+  "xsu": {
+   "title": "Succession and ambitions: Bernard Arnault holds firm at LVMH shareholder meeting",
+   "publisher": "FashionUnited（AFP）",
+   "url": "https://fashionunited.com/news/people/succession-and-ambitions-bernard-arnault-holds-firm-at-lvmh-shareholder-meeting/2026042371970",
+   "date": "2026-04-23"
+  },
+  "xag": {
+   "title": "Arnault can remain as LVMH CEO until he is 85 - AGM",
+   "publisher": "RTÉ（路透）",
+   "url": "https://www.rte.ie/news/business/2025/0417/1508201-arnault-can-remain-as-lvmh-ceo-until-he-is-85-agm",
+   "date": "2025-04-17"
+  },
+  "xbe": {
+   "title": "是家也是美術館，5大亮點看LV Building中山旗艦店",
+   "publisher": "Bella.tw 儂儂",
+   "url": "https://www.bella.tw/articles/Shops/13696",
+   "date": "2017-11-08"
+  },
+  "xtat": {
+   "title": "The Art of Travel: Decoding Louis Vuitton's Bespoke Trunks",
+   "publisher": "Tatler Asia",
+   "url": "https://www.tatlerasia.com/style/fashion/the-art-of-travel",
+   "date": "2018-08-08"
+  },
+  "xtx": {
+   "title": "LVMH finds making Louis Vuitton bags messy in Texas",
+   "publisher": "Yahoo Finance（路透）",
+   "url": "https://finance.yahoo.com/news/lvmh-finds-making-louis-vuitton-050412465.html",
+   "date": "2025-04-10"
+  },
+  "xtl": {
+   "title": "Tiffany & Co. Unveils Its Newly Redesigned New York City Landmark at 57th Street and Fifth Avenue",
+   "publisher": "Tiffany & Co.",
+   "url": "https://press.tiffany.com/?p=38047",
+   "date": null
+  },
+  "xcd": {
+   "title": "Louis Vuitton unveils The Louis in Shanghai",
+   "publisher": "China Daily",
+   "url": "https://www.chinadaily.com.cn/a/202506/28/WS685f5742a31000e9a573915e.html",
+   "date": "2025-06-28"
+  },
+  "xja": {
+   "title": "Le Jardin d'Acclimatation",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-maisons/other-activities/jardin-dacclimatation",
+   "date": null
+  },
+  "xbm": {
+   "title": "Le Bon Marché Rive Gauche",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-maisons/selective-retailing/le-bon-marche-rive-gauche",
+   "date": null
+  },
+  "xze": {
+   "title": "Zenith",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/our-maisons/watches-jewelry/zenith",
+   "date": null
+  },
+  "xc1": {
+   "title": "Second fermentation (\"capturing the sparkle\")",
+   "publisher": "Union des Maisons de Champagne",
+   "url": "https://maisons-champagne.com/en/appellation/stages-in-winemaking/from-still-wine-to-sparkling-wine/article/second-fermentation-capturing-the-sparkle",
+   "date": null
+  },
+  "xc2": {
+   "title": "Pointage, Remuage (riddling) and Dépointage",
+   "publisher": "Union des Maisons de Champagne",
+   "url": "https://maisons-champagne.com/en/appellation/stages-in-winemaking/from-still-wine-to-sparkling-wine/article/pointage-remuage-riddling-and-depointage",
+   "date": null
+  },
+  "xc3": {
+   "title": "Disgorgement",
+   "publisher": "Union des Maisons de Champagne",
+   "url": "https://maisons-champagne.com/en/appellation/stages-in-winemaking/preparation-for-shipment-many-years-later/article/disgorgement",
+   "date": null
+  },
+  "xc4": {
+   "title": "Tirage or bottling the blended wine",
+   "publisher": "Union des Maisons de Champagne",
+   "url": "https://maisons-champagne.com/en/appellation/stages-in-winemaking/from-grape-must-to-still-wines/article/tirage-or-bottling-the-blended-wine",
+   "date": null
+  },
+  "xc5": {
+   "title": "The history of riddling (remuage)",
+   "publisher": "Union des Maisons de Champagne",
+   "url": "https://maisons-champagne.com/en/appellation/stages-in-winemaking/article/the-history-of-riddling-remuage",
+   "date": null
+  },
+  "xau": {
+   "title": "« Pour les marques de luxe, l'objectif n'est pas la mise en place de la technologie pour la technologie » Marcel Härtlein, Aura Blockchain Consortium",
+   "publisher": "Journal du Luxe",
+   "url": "https://www.journalduluxe.fr/fr/interview/entretien-marcel-hartlein-ceo-aura-blockchain-consortium-vivatech-2026/amp",
+   "date": "2026-06-17"
+  },
+  "xau2": {
+   "title": "Appuyée par l'industrie du luxe, la blockchain Aura passe le cap des 50 millions de produits",
+   "publisher": "Journal du Luxe",
+   "url": "https://www.journalduluxe.fr/fr/business/lvmh-prada-cartier-otb-blockchain-luxe-aura",
+   "date": "2024-09-13"
+  },
+  "xsj": {
+   "title": "In-Depth: TAG Heuer Achieves Carbon Hairspring Industrialisation",
+   "publisher": "SJX Watches",
+   "url": "https://watchesbysjx.com/2025/09/tag-heuer-th-carbonspring-monaco-carrera.html",
+   "date": "2025-09-04"
+  },
+  "xmd": {
+   "title": "Accord d'entreprise LVMH FRAGRANCE BRANDS (T09226078203)",
+   "publisher": "MaitreData（法國公司協議公開資料）",
+   "url": "https://www.maitredata.com/app/accords-entreprise/lvmh-fragrance-brands/377461",
+   "date": "2026-02-11"
+  },
+  "xher": {
+   "title": "Hermès International: 2025 Full-Year Results",
+   "publisher": "Hermès（MFN）",
+   "url": "https://www.mfn.se/one/a/hermes/hermes-international-2025-full-year-results-a01f2a5e",
+   "date": "2026-02-12"
+  },
+  "xker": {
+   "title": "Kering - 2025 results: Sequential improvement, unlocking the next phase of sustainable & profitable growth",
+   "publisher": "Kering（MFN）",
+   "url": "https://mfn.se/all/a/kering/kering-2025-results-sequential-improvement-unlocking-the-next-phase-of-sustainable-and-profitable-growth-df4cbf96",
+   "date": "2026-02-10"
+  },
+  "xri": {
+   "title": "Richemont delivers strong sales growth and solid results for the year ended 31 March 2026",
+   "publisher": "Richemont",
+   "url": "https://www.richemont.com/news-media/press-releases-news/richemont-delivers-strong-sales-growth-and-solid-results-for-the-year-ended-31-march-2026/",
+   "date": "2026-05-22"
+  },
+  "xch": {
+   "title": "Chanel returns to growth as new designs win over shoppers",
+   "publisher": "RTÉ（路透）",
+   "url": "https://www.rte.ie/news/business/2026/0520/1574258-chanel-annual-results/",
+   "date": "2026-05-20"
+  },
+  "xul": {
+   "title": "Ulta Beauty Announces Fourth Quarter and Fiscal 2025 Results and Provides Fiscal 2026 Guidance",
+   "publisher": "Ulta Beauty",
+   "url": "https://www.ulta.com/investor/news-events/press-releases/detail/224/ulta-beauty-announces-fourth-quarter-and-fiscal-2025-results-and-provides-fiscal-2026-guidance",
+   "date": "2026-03-12"
+  },
+  "xinv": {
+   "title": "LVMH Shareholders（Who Owns LVMH Moet?）",
+   "publisher": "Investing.com",
+   "url": "https://ph.investing.com/equities/l.v.m.h.-ownership",
+   "date": null
+  },
+  "xnd": {
+   "title": "LVMH CEO still doesn't trust that online retail won't damage luxury brands",
+   "publisher": "Glossy",
+   "url": "https://www.glossy.co/evolution-of-luxury/lvmh-ceo-still-doesnt-trust-that-online-retail-wont-damage-luxury-brands",
+   "date": "2018-01-25"
+  },
+  "xhd": {
+   "title": "10 Facts About Louis Vuitton—the Man Behind the Brand",
+   "publisher": "Mental Floss",
+   "url": "https://www.mentalfloss.com/culture/fashion-beauty/louis-vuitton-fashion-designer-facts",
+   "date": "2021-08-03"
+  },
+  "xlx": {
+   "title": "The 200th anniversary of Louis Vuitton's birth: 5 key dates in his career",
+   "publisher": "Luxus Magazine",
+   "url": "https://magazine.luxus-plus.com/en/the-200th-anniversary-of-louis-vuittons-birth-5-key-dates-in-his-career",
+   "date": null
+  },
+  "xme": {
+   "title": "LVMH unveils medals for the Olympic and Paralympic Games Paris 2024",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/en/news-lvmh/in-the-heart-of-12-place-vendome-the-emblematic-hotel",
+   "date": "2024-02-08"
+  },
+  "xtfa": {
+   "title": "Stock exchange: LVMH narrowly overtakes Hermès as top capitalisation on CAC 40",
+   "publisher": "FashionUnited（AFP）",
+   "url": "https://fashionunited.com/news/business/stock-exchange-lvmh-narrowly-overtakes-hermes-as-top-capitalisation-on-cac-40/2025041865584",
+   "date": "2025-04-18"
+  }
+ }
+}

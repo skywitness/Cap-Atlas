@@ -1,0 +1,19 @@
+{
+  "eras": [["garage","transistor","wafer","gradcap"],["bell","factory","oldpc","handshake"],["person","megaphone","crane2","chip"],["phone","wafer","tablet"],["datacenter","euv","gpu","globe"]],
+  "products": [["wafer"],["chip","cores"],["phone","chip"],["package","memory"],["fiber","cores"],["euv","wafer"],["camera","car"],["puzzle","code"]],
+  "milestones": ["person","wafer","chart","bell","puzzle","handshake","desk","package","phone","trophy","chip","pin","transistor","factory","crown","crane2","hammer","cores","crane","map"],
+  "strengths": ["crown","chip","handshake","package"],
+  "risks": ["mountain","funnel","scale","fence","bolt"],
+  "recent": ["crane2","chart","hardhat","coins","bank","wafer","euv","factory"],
+  "points": ["wallet","megaphone","magnet","gavel","plane","lock"],
+  "upstream": ["euv","gear","flask","wafer","drop","gas","molecule","trunk","conveyor","hardhat","package","bolt"],
+  "downstream": ["gpu","phone","switch","server","antenna","car","handshake"],
+  "steps": ["code","stamp","euv","package","microscope","server"],
+  "competitors": ["phone","factory","flag","chip","car"],
+  "deals": ["factory","car","euv","tree","brain","search","chip","puzzle"],
+  "faq": ["search","globe","coins","warning"],
+  "trivia": ["cards","person","clock","stroller","train"],
+  "footprint": ["solar","leaf","drop","recycle","tank"],
+  "benefits": ["coins","chart","stroller","house","calendar","hospital","umbrella","gift","restaurant"],
+  "sites": ["tower","microscope","package","chip","datacenter","wafer","factory","palm","tree","crane2","car","flask","gear","flag","oldpc"]
+}

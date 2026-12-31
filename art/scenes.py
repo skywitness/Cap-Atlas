@@ -6,7 +6,7 @@ from islands import TINT, WAFER, car, glasses, lattice, name_curve, pumpjack, sc
 
 def plate(w, d, c, th=.16, r=.18): box(w, d, th, (0, 0, -th), c, r, .035)
 def walls(w, d, h, c, c2=None, th=.08):
-    box(w, th, h, (0, d / 2 - th / 2, 0), c, .02, .015); box(th, d, h, (-w / 2 + th / 2, 0, 0), c2 or c, .02, .015)
+    box(w, th, h, (0, d / 2 - th / 2, 0), c, .02, .015); box(th, d, h - .004, (-w / 2 + th / 2, 0, 0), c2 or c, .02, .015)
 def on_back(x, z, y): return at((x, y, z))          # 貼在後牆（面向 -Y）
 def on_left(y, z, x): return at((x, y, z), 90)      # 貼在左牆（面向 +X）
 def table(w, d, h, c="#C99A62", leg="#9A7248", loc=(0, 0, 0), rot=0):
@@ -678,4 +678,5 @@ if __name__ == "__main__":
         kit.reset(); print(">>", a)
         if a.startswith("crowd-"):
             d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", a[6:] + ".json"), encoding="utf-8")); crowd(a[6:], d["people"]["headcount"][-1]["count"], 5000); fit((900, 640), .02); render(a)
-        else: globals()[a.replace("-", "_")](); render(a)
+        else:
+            import scenes2; f = a.replace("-", "_"); (globals().get(f) or getattr(scenes2, f))(); render(a)

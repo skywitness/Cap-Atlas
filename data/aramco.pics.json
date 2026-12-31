@@ -1,0 +1,19 @@
+{
+  "eras": [["flag", "oilwell", "pickup", "house"], ["pipeline", "tower", "handshake"], ["refinery", "offshore", "containership", "palm"], ["broken", "bell", "flask", "barrel"], ["flame", "ship", "warning", "pipeline"]],
+  "products": [["barrel"], ["flame", "pipeline"], ["gas", "plane"], ["molecule", "flask"], ["bottle", "can"], ["store", "car"], ["containership", "contract"], ["solar", "wind"], ["brain", "datacenter"]],
+  "milestones": ["contract", "oilwell", "flag", "mountain", "team", "coins", "crown", "pipeline", "person", "stamp", "road", "bug", "drone", "bell", "handshake", "trophy", "chart", "fence", "flame", "warning"],
+  "strengths": ["coins", "gear", "anchor", "scale"],
+  "risks": ["helm", "broken", "chart", "gavel", "thermometer"],
+  "recent": ["ship", "barrel", "contract", "tag", "newspaper", "chart", "brain", "tower"],
+  "points": ["gradcap", "person", "ladder", "house", "hardhat", "desk"],
+  "upstream": ["hammer", "offshore", "truck", "engine", "motor", "crane2", "anchor", "gear", "pipeline"],
+  "downstream": ["factory", "tank", "handshake", "road", "refinery", "ship", "gas"],
+  "steps": ["drop", "refinery", "pipeline", "containership", "flask", "plane"],
+  "competitors": ["oilwell", "snow", "flag", "offshore"],
+  "deals": ["molecule", "handshake", "bottle", "brain", "refinery", "engine", "crane2", "gas"],
+  "faq": ["hourglass", "scale", "map", "leaf"],
+  "trivia": ["oilwell", "crown", "desk", "cow", "crane2"],
+  "footprint": ["powerplant", "drop", "warning", "fish", "tree"],
+  "benefits": ["calendar", "tag", "safe", "clock", "house", "hospital", "gradcap", "book", "bus"],
+  "sites": ["campus", "oilwell", "refinery", "flame", "mountain", "offshore", "tower", "factory", "container", "flame", "gas", "microscope", "flask", "ship", "refinery", "tank"]
+}

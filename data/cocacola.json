@@ -1,0 +1,1730 @@
+{
+  "slug": "cocacola",
+  "nameZh": "可口可樂",
+  "nameEn": "Coca-Cola",
+  "legal": "The Coca-Cola Company",
+  "ticker": "NYSE: KO",
+  "listed": true,
+  "ipo": {
+    "date": "1919",
+    "note": "每股 40 美元，發行 50 萬股"
+  },
+  "founded": "1886-05-08",
+  "founders": [
+    "John Pemberton",
+    "Asa Candler"
+  ],
+  "hq": {
+    "zh": "美國喬治亞州亞特蘭大",
+    "lat": 33.771,
+    "lng": -84.397
+  },
+  "ceo": {
+    "name": "Henrique Braun",
+    "since": "2026-03",
+    "note": "1996 年進公司，接替 James Quincey"
+  },
+  "tagline": "賣濃縮糖漿給各地裝瓶商，靠配方與品牌收錢",
+  "summary": "可口可樂公司握有配方與品牌，把濃縮液賣給全球約 200 家裝瓶商，由他們加水、灌氣、裝瓶、送貨。旗下飲料在 200 多國每天賣出 22 億份，2025 年營收 479.4 億美元，營業利益率 28.7%。過去十年它把多數自營裝瓶廠賣掉，員工從 12.3 萬人減到 6.6 萬人。執行長 Henrique Braun 在 2026 年 3 月上任。與國稅局的稅務官司到 10 月底還沒判決，敗訴可能再補約 140 億美元。",
+  "asOf": "2026-12-29",
+  "facts": [
+    {
+      "label": "2025 年營收",
+      "value": "479.4 億美元",
+      "note": "年增 2%；曆年制，12 月底結帳",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "label": "2025 年淨利",
+      "value": "131.1 億美元",
+      "note": "年增 23%，每收 100 美元約賺 27 美元",
+      "src": [
+        "k25",
+        "xbrl"
+      ]
+    },
+    {
+      "label": "每天賣出",
+      "value": "22 億份",
+      "note": "全球每天喝掉 650 億份飲料，它占約 3%",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "label": "2025 年銷量",
+      "value": "338 億標準箱",
+      "note": "一箱是 24 份 8 盎司，前一年 337 億箱",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "label": "員工",
+      "value": "約 65,900 人",
+      "note": "2025 年底；美國只占 8,900 人",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "0.405 兆美元",
+      "note": "2026-12-29，全球第 34，一年增加約三分之一",
+      "src": [
+        "cmc"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "可口可樂從藥房櫃檯的一杯糖漿起家，把裝瓶權交給各地業者，三十多年就鋪滿美國。二戰時它跟著美軍出海，戰後買下更多飲料品牌。2010 年它先收回北美裝瓶廠，後來又一批批賣掉，回到只賣濃縮液與品牌的做法。",
+    "eras": [
+      {
+        "years": "1886–1918",
+        "title": "藥房裡一杯 5 美分，到上千家裝瓶廠",
+        "body": "1886 年 5 月 8 日，藥劑師 John Pemberton 提著一壺糖漿走到亞特蘭大的雅各藥房，兌上氣泡水，一杯賣 5 美分，第一年平均一天賣 9 杯。帳房 Frank Robinson 取了名字，寫下那款草寫字。Asa Candler 接手後在 1892 年成立公司。1899 年兩名律師拿到裝瓶權，1920 年全美已有 1,200 多家裝瓶廠。",
+        "src": [
+          "birth",
+          "bottle",
+          "k25"
+        ]
+      },
+      {
+        "years": "1919–1945",
+        "title": "2,500 萬美元易主，跟著美軍走向海外",
+        "body": "1919 年，銀行家 Ernest Woodruff 的團隊用 2,500 萬美元買下公司，並以每股 40 美元公開發行。兒子 Robert 1923 年當上總裁。1941 年美國參戰，他下令讓每個軍人不管在哪裡都能用 5 美分買到一瓶。公司運了 64 座裝瓶廠到海外，戰爭期間軍人喝掉 50 多億瓶，許多當地人也第一次嘗到可口可樂。",
+        "src": [
+          "wck",
+          "war"
+        ]
+      },
+      {
+        "years": "1946–1980",
+        "title": "芬達、雪碧、美粒果加入，不再只賣可樂",
+        "body": "戰時德國分公司用替代原料調出芬達，1955 年在義大利改成柳橙口味。同一年罐裝可樂出現。1960 年公司買下果汁廠美粒果，1961 年在美國推出檸檬萊姆口味的雪碧。1978 年重返中國市場。百事可樂也在這段期間追上來，可口可樂在美國可樂市場的占有率從戰後的 60%，掉到 1983 年不足 24%。",
+        "src": [
+          "wfanta",
+          "wck",
+          "wco",
+          "wsprite",
+          "wnew"
+        ]
+      },
+      {
+        "years": "1981–2009",
+        "title": "改配方 79 天就認錯，波克夏開始買股",
+        "body": "Roberto Goizueta 在 1980 年代掌舵，1982 年買下哥倫比亞影業，同年推出健怡可口可樂，兩年內成為全球最暢銷的低卡汽水。1985 年他把沿用近百年的配方改甜，公司收到 4 萬多通抱怨電話與信件，79 天後宣布原味回歸。1988 年波克夏開始買進。1998 年底市值 1,652 億美元，之後十多年都沒能超過。",
+        "src": [
+          "wco",
+          "chron",
+          "wnew",
+          "l88",
+          "cmc"
+        ]
+      },
+      {
+        "years": "2010–2026",
+        "title": "買回裝瓶廠再賣掉，員工少一半",
+        "body": "2010 年買下北美主要裝瓶商，員工一年增加近 4.7 萬人。2015 年起做法倒過來，裝瓶廠一批批賣給獨立業者，自營裝瓶占營收從 52% 降到 12%。資金改投 Costa 咖啡、fairlife 乳品與 BODYARMOR 運動飲料。2026 年 3 月 Henrique Braun 接執行長，11 月賣掉非洲最大裝瓶商的控制權。",
+        "src": [
+          "k10",
+          "sys",
+          "k19",
+          "k25",
+          "braun",
+          "ccba"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1886-05-08",
+        "title": "第一杯可口可樂在雅各藥房賣出",
+        "body": "地點在亞特蘭大市區，一杯 5 美分，第一年平均每天賣 9 杯。",
+        "kind": "founding",
+        "src": [
+          "birth"
+        ]
+      },
+      {
+        "date": "1892",
+        "title": "Asa Candler 成立可口可樂公司",
+        "body": "他從 Pemberton 與其他持有人手上，逐步買齊配方與權利。",
+        "kind": "founding",
+        "src": [
+          "k25",
+          "birth"
+        ]
+      },
+      {
+        "date": "1899",
+        "title": "裝瓶權交給兩名查塔努加律師",
+        "body": "從此公司賣糖漿、別人裝瓶的分工成形，一直沿用到今天。",
+        "kind": "deal",
+        "src": [
+          "bottle",
+          "us140"
+        ]
+      },
+      {
+        "date": "1915-11-16",
+        "title": "曲線瓶設計取得專利",
+        "body": "當時的要求是摸黑拿到，或碎在地上，也認得出是可口可樂。",
+        "kind": "product",
+        "src": [
+          "bottle"
+        ]
+      },
+      {
+        "date": "1919-09-12",
+        "title": "公司易主並公開發行股票",
+        "body": "成交價 2,500 萬美元，以每股 40 美元發行 50 萬股。",
+        "kind": "finance",
+        "src": [
+          "wck"
+        ]
+      },
+      {
+        "date": "1928",
+        "title": "開始贊助奧運",
+        "body": "從阿姆斯特丹奧運起，之後每屆都是贊助商。",
+        "kind": "deal",
+        "src": [
+          "wck"
+        ]
+      },
+      {
+        "date": "1943-06-29",
+        "title": "艾森豪電報要求送 10 座裝瓶廠到戰地",
+        "body": "第一座半年內在阿爾及爾開工，整場戰爭共運出 64 座。",
+        "kind": "infra",
+        "src": [
+          "war"
+        ]
+      },
+      {
+        "date": "1961",
+        "title": "雪碧在美國上市",
+        "body": "兩年前在西德誕生，原本叫芬達清檸檬，對手是七喜。",
+        "kind": "product",
+        "src": [
+          "wsprite"
+        ]
+      },
+      {
+        "date": "1978",
+        "title": "重返中國市場",
+        "body": "1949 年退出，1980 年在北京設裝瓶廠，起初主要賣給外國遊客。",
+        "kind": "infra",
+        "src": [
+          "wck"
+        ]
+      },
+      {
+        "date": "1982",
+        "title": "花 6.92 億美元買下哥倫比亞影業",
+        "body": "旗下拍出《魔鬼剋星》，1989 年以 15 億美元賣給索尼。",
+        "kind": "deal",
+        "src": [
+          "wco"
+        ]
+      },
+      {
+        "date": "1985-04-23",
+        "title": "改變配方，79 天後認錯",
+        "body": "新口味在盲測贏過舊口味，仍擋不住抗議，原味以 Classic 之名重新上架。",
+        "kind": "product",
+        "src": [
+          "wnew"
+        ]
+      },
+      {
+        "date": "1988",
+        "title": "波克夏開始買進股票",
+        "body": "當年買 1,417 萬股，1994 年買滿 1 億股，成本 13 億美元。",
+        "kind": "finance",
+        "src": [
+          "l88",
+          "l94"
+        ]
+      },
+      {
+        "date": "2007-06-07",
+        "title": "41 億美元買下 glacéau",
+        "body": "旗下有維他命水與 smartwater，補上無氣泡飲料。",
+        "kind": "deal",
+        "src": [
+          "glac",
+          "k07"
+        ]
+      },
+      {
+        "date": "2010-10-02",
+        "title": "收回北美主要裝瓶商 CCE 的事業",
+        "body": "年底員工增為 139,600 人，美國員工從 11,700 增到 70,400 人。",
+        "kind": "deal",
+        "src": [
+          "k10"
+        ]
+      },
+      {
+        "date": "2019-01",
+        "title": "買下 Costa 咖啡",
+        "body": "花 49 億美元，第一次擁有大型連鎖門市。",
+        "kind": "deal",
+        "src": [
+          "k19"
+        ]
+      },
+      {
+        "date": "2020-01",
+        "title": "拿下 fairlife 全部股權",
+        "body": "買進其餘 57.5%，尾款依業績計算，最後一筆 2025 年才付清。",
+        "kind": "deal",
+        "src": [
+          "k20",
+          "k25"
+        ]
+      },
+      {
+        "date": "2020-11-18",
+        "title": "稅務法院多半支持國稅局",
+        "body": "爭點是 2007 到 2009 年海外授權利潤怎麼分，公司後來上訴。",
+        "kind": "policy",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "date": "2026-03-31",
+        "title": "Henrique Braun 接任執行長",
+        "body": "前任 James Quincey 做了近九年，轉任執行董事長。",
+        "kind": "people",
+        "src": [
+          "braun",
+          "k25"
+        ]
+      },
+      {
+        "date": "2026-11-27",
+        "title": "賣出非洲最大裝瓶商的控制權",
+        "body": "買方是 Coca-Cola HBC，可口可樂留下 25%。",
+        "kind": "deal",
+        "src": [
+          "ccba"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "1996-12-31",
+      "value": 0.1306,
+      "note": "可口可樂在這一年贊助主場亞特蘭大的奧運",
+      "src": [
+        "cmc",
+        "wck"
+      ]
+    },
+    {
+      "date": "1998-12-31",
+      "value": 0.1652,
+      "note": "這個年底高點，之後 14 個年底都沒能超過",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2005-12-31",
+      "value": 0.0955,
+      "note": "1996 年以來最低的年底市值",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2013-12-31",
+      "value": 0.1818,
+      "note": "年底市值首次超過 1998 年",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2022-12-31",
+      "value": 0.2751,
+      "note": "年底市值創下當時新高",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2025-12-31",
+      "value": 0.3007,
+      "note": "年底市值首次站上 3,000 億美元",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "value": 0.405,
+      "note": "全球第 34，比一年前多約三分之一",
+      "src": [
+        "cmc"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "曆年制，12 月 31 日結帳。淨利是歸屬可口可樂股東的 GAAP 淨利。2017、2018 年採公司後來重編的數字（原先公布 354.1 與 318.6 億美元）。2017 年起營收下降，主因是賣掉北美裝瓶廠；2017 年淨利偏低。",
+    "rows": [
+      {
+        "fy": "FY2010",
+        "revenue": 351.2,
+        "netIncome": 117.9
+      },
+      {
+        "fy": "FY2011",
+        "revenue": 465.4,
+        "netIncome": 85.8
+      },
+      {
+        "fy": "FY2012",
+        "revenue": 480.2,
+        "netIncome": 90.2
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 468.5,
+        "netIncome": 85.8
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 460.0,
+        "netIncome": 71.0
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 442.9,
+        "netIncome": 73.5
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 418.6,
+        "netIncome": 65.3
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 362.1,
+        "netIncome": 12.5
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 343.0,
+        "netIncome": 64.3
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 372.7,
+        "netIncome": 89.2
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 330.1,
+        "netIncome": 77.5
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 386.6,
+        "netIncome": 97.7
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 430.0,
+        "netIncome": 95.4
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 457.5,
+        "netIncome": 107.1
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 470.6,
+        "netIncome": 106.3
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 479.4,
+        "netIncome": 131.1
+      }
+    ],
+    "src": [
+      "xbrl",
+      "k25"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-07 至 09）",
+    "revenue": 133.8,
+    "yoy": 7.4,
+    "netIncome": 40.1,
+    "grossMargin": 63.2,
+    "opMargin": 33.4,
+    "src": [
+      "q3q",
+      "q3"
+    ]
+  },
+  "segments": [
+    {
+      "id": "business",
+      "title": "依業務別：濃縮液與成品",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "國際濃縮液",
+          "value": 195.1,
+          "prev": 189.1,
+          "desc": "賣給美國以外裝瓶商的濃縮液與糖漿，毛利率比成品高，漲價與銷量都有貢獻。"
+        },
+        {
+          "name": "美國成品飲料",
+          "value": 101.7,
+          "prev": 95.5,
+          "desc": "自己做好、直接賣給通路的飲料，不經過獨立裝瓶商，一年增加約 6.5%。"
+        },
+        {
+          "name": "國際成品飲料",
+          "value": 93.1,
+          "prev": 97.9,
+          "desc": "海外自營裝瓶廠與 Costa 門市等。賣掉菲律賓與印度部分裝瓶區後，數字縮小。"
+        },
+        {
+          "name": "美國濃縮液",
+          "value": 89.6,
+          "prev": 88.1,
+          "desc": "賣給美國裝瓶商的濃縮液，以及賣給餐廳現調用的糖漿，後者由公司自己生產。"
+        }
+      ],
+      "note": "公司只揭露濃縮液與成品兩種業務，不公布各品牌營收。四項相加為總營收 479.4 億美元；濃縮液合計占 59%，卻做了 85% 的銷量。",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "id": "segment",
+      "title": "依營運部門",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "北美",
+          "value": 195.8,
+          "prev": 188.6,
+          "desc": "占全公司營收四成。銷量少 1%，靠漲價與產品組合讓營收增加約 4%。"
+        },
+        {
+          "name": "歐洲、中東與非洲",
+          "value": 108.3,
+          "prev": 102.8,
+          "desc": "銷量增加 3%，歐亞與中東成長最快，歐洲少 1%。Costa 門市算在這裡。"
+        },
+        {
+          "name": "拉丁美洲",
+          "value": 63.3,
+          "prev": 64.7,
+          "desc": "漲價帶來 11 個百分點，被披索等貨幣貶值全部吃掉。墨西哥銷量少 4%。"
+        },
+        {
+          "name": "自營裝瓶事業",
+          "value": 57.3,
+          "prev": 62.2,
+          "desc": "還握在手上的裝瓶廠，在亞洲與非洲。陸續賣出後，占營收剩 12%。"
+        },
+        {
+          "name": "亞太",
+          "value": 53.3,
+          "prev": 51.3,
+          "desc": "銷量持平，水、茶與咖啡增加 3%，被雪碧、芬達這類汽水的減少抵消。"
+        },
+        {
+          "name": "公司總部與其他",
+          "value": 1.4,
+          "prev": 1.1,
+          "desc": "不屬於任何地區部門的零星收入。"
+        }
+      ],
+      "note": "取對外營收，不含部門之間的買賣，合計 479.4 億美元。",
+      "src": [
+        "k25"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "可口可樂（原味）",
+      "tag": "可樂",
+      "body": "1886 年問世，連同零糖、健怡等同名產品，占全公司銷量 47%。原味可樂 2025 年在美國銷量少 5.3%，市占 18.5% 仍居冠，是第二名胡椒博士的兩倍多。美國 2025 年秋天另外推出蔗糖版，只有 12 盎司玻璃瓶裝。",
+      "stat": {
+        "value": "18.5%",
+        "label": "2025 年美國汽水銷量市占"
+      },
+      "src": [
+        "k25",
+        "rank",
+        "rank2",
+        "cane"
+      ]
+    },
+    {
+      "name": "零糖可口可樂與健怡",
+      "tag": "無糖可樂",
+      "body": "零糖版 Coca-Cola Zero Sugar 是財報裡成長最快的產品，2026 年第二、三季全球銷量都增加 16%，每個地區都成長。1982 年上市的健怡也回溫，第三季增加 6%，靠的是北美與亞太。",
+      "stat": {
+        "value": "+16%",
+        "label": "零糖可樂 2026 Q3 全球銷量"
+      },
+      "src": [
+        "q3",
+        "q2",
+        "wdiet"
+      ]
+    },
+    {
+      "name": "雪碧",
+      "tag": "檸檬萊姆汽水",
+      "body": "1959 年在西德誕生，1961 年以雪碧之名在美國上市，對手是七喜。2025 年在美國市占 7.9%，排第五，又被百事可樂超前。中國推出帶檸檬味的雪碧加茶，帶動 2026 年第二季銷量。",
+      "stat": {
+        "value": "7.9%",
+        "label": "2025 年美國汽水銷量市占"
+      },
+      "src": [
+        "wsprite",
+        "rank",
+        "rank2",
+        "q2"
+      ]
+    },
+    {
+      "name": "芬達",
+      "tag": "水果汽水",
+      "body": "1940 年德國分公司拿不到可樂糖漿，改用甜菜糖、乳清與蘋果渣調出替代品，名字取自德文的「想像力」。現在的柳橙口味 1955 年在義大利開發，全球口味超過 200 種。",
+      "stat": {
+        "value": "200 多種",
+        "label": "全球口味"
+      },
+      "src": [
+        "wfanta"
+      ]
+    },
+    {
+      "name": "水與運動飲料",
+      "tag": "無氣泡飲料",
+      "body": "品牌有 Dasani、smartwater、Topo Chico 與 BODYARMOR。2026 年第三季水類銷量增加 8%，運動飲料減少 3%。2021 年花 56 億美元買齊的 BODYARMOR 不如預期，兩年減損 17.2 億美元。",
+      "stat": {
+        "value": "+8%",
+        "label": "水類 2026 Q3 全球銷量"
+      },
+      "src": [
+        "k25",
+        "q3",
+        "k21"
+      ]
+    },
+    {
+      "name": "果汁與乳品",
+      "tag": "早餐飲料",
+      "body": "果汁有美粒果、Simply 與英國的 innocent，乳品主力是 fairlife 過濾牛奶。前執行長說，fairlife 零售額十年間從 1,000 萬美元長到近 40 億美元。投資 6.5 億美元的紐約州新廠 2026 年投產。",
+      "stat": {
+        "value": "近 40 億美元",
+        "label": "fairlife 2024 年零售額"
+      },
+      "src": [
+        "k25",
+        "wfair",
+        "webster"
+      ]
+    },
+    {
+      "name": "Costa 咖啡",
+      "tag": "咖啡連鎖",
+      "body": "2019 年買下的英國咖啡連鎖，2025 年底自己承租 1,379 家門市，另有加盟店與自助咖啡機。《電訊報》報導，豆價上漲又有便宜對手，2024 年營業虧損擴大到 1,350 萬英鎊。公司 2025 年想賣掉它，出價不夠而喊停。",
+      "stat": {
+        "value": "1,379 家",
+        "label": "2025 年底承租門市"
+      },
+      "src": [
+        "k25",
+        "wcosta",
+        "costa"
+      ]
+    },
+    {
+      "name": "餐廳現調糖漿",
+      "tag": "餐飲通路",
+      "body": "速食店與電影院的可樂，是機器把糖漿和氣泡水當場兌出來的。在美國，糖漿由可口可樂自己做，再賣給餐廳或批發商；其他國家多半授權裝瓶商做。麥當勞從 1955 年起就是客戶。",
+      "stat": null,
+      "src": [
+        "k25",
+        "mcd"
+      ]
+    },
+    {
+      "name": "罐裝調酒",
+      "tag": "含酒精飲料",
+      "body": "近年跨進即飲調酒，有和威士忌品牌合作的 Jack Daniel's & Coca-Cola、檸檬味的 Lemon-Dou，以及 Topo Chico 氣泡酒。在美國由一家隔離的子公司經手，製造與配送都交給別家公司。",
+      "stat": null,
+      "src": [
+        "k25"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "2025 年底有 65,900 名員工，其中只有 8,900 人在美國。高點是 2012 年的 150,900 人，兩年前才買下北美裝瓶事業。裝瓶廠陸續賣掉後人數減半，但加上各地裝瓶夥伴，整個體系仍有 70 多萬人。",
+    "headcount": [
+      {
+        "year": "2000",
+        "count": 36900,
+        "src": [
+          "k00"
+        ]
+      },
+      {
+        "year": "2005",
+        "count": 55000,
+        "src": [
+          "k05"
+        ]
+      },
+      {
+        "year": "2007",
+        "count": 90500,
+        "src": [
+          "k07"
+        ]
+      },
+      {
+        "year": "2009",
+        "count": 92800,
+        "src": [
+          "k10"
+        ]
+      },
+      {
+        "year": "2010",
+        "count": 139600,
+        "src": [
+          "k10"
+        ]
+      },
+      {
+        "year": "2012",
+        "count": 150900,
+        "src": [
+          "k12"
+        ]
+      },
+      {
+        "year": "2014",
+        "count": 129200,
+        "src": [
+          "k15"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 123200,
+        "src": [
+          "k15"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 100300,
+        "src": [
+          "k17"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 61800,
+        "src": [
+          "k17"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 62600,
+        "src": [
+          "k19"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 86200,
+        "src": [
+          "k19"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 80300,
+        "src": [
+          "k21"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 79000,
+        "src": [
+          "k21"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 82500,
+        "src": [
+          "k23"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 79100,
+        "src": [
+          "k23"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 69700,
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 65900,
+        "src": [
+          "k25"
+        ]
+      }
+    ],
+    "headcountNote": "年底約數，取自歷年 10-K，不含獨立裝瓶商。大起大落多半來自買賣裝瓶廠。",
+    "points": [
+      {
+        "title": "十年少了 5.7 萬人，多半跟著裝瓶廠離開",
+        "body": "2015 年底有 123,200 人，2025 年底剩 65,900 人。美國從 60,900 人降到 8,900 人，因為北美裝瓶事業賣給了獨立業者。2025 年又少 3,800 人，公司說主因是出售事業。",
+        "src": [
+          "k15",
+          "k17",
+          "k25"
+        ]
+      },
+      {
+        "title": "總部先裁 75 人，重整分批進行",
+        "body": "公司通報喬治亞州政府，2026 年 2 月底起裁掉亞特蘭大總部約 75 人，占當地 3,100 人的 2.5%。人資主管在信中說，縮編會在幾個月內分波進行。發言人說，有職位取消，也會有新職位。",
+        "src": [
+          "fox",
+          "ajclay"
+        ]
+      },
+      {
+        "title": "年薪中位數 17,947 美元，那個人是英國咖啡師",
+        "body": "2025 年的中位數員工，是 Costa 在英國的兼職時薪咖啡師。前執行長 James Quincey 同年薪酬 3,120.8 萬美元，是中位數的 1,739 倍。公司說，兼職門市人員拉低了中位數。",
+        "src": [
+          "px"
+        ]
+      },
+      {
+        "title": "罷工多半發生在裝瓶商，不是總公司",
+        "body": "公司自己在北美只有約 400 人受團體協約保障。賓州裝瓶商 Abarta 的員工 2026 年 10 月起罷工兩個月，12 月以九成同意票通過四年新約，工會說內容包括加薪。",
+        "src": [
+          "k25",
+          "abarta"
+        ]
+      },
+      {
+        "title": "想換領域，可以先接短期專案",
+        "body": "內部系統 Thrive Opportunity Marketplace 會把短期專案，配給有時間、有興趣的員工，累積不同部門的經驗。公司另有線上課程、教練與導師制度。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "title": "新執行長從 1996 年一路做上來",
+        "body": "Henrique Braun 有美國與巴西雙重國籍，大學念農業工程，待過供應鏈、行銷與裝瓶事業，管過大中華區、巴西與拉丁美洲。2026 年 3 月底接任，前任留下來當執行董事長。",
+        "src": [
+          "braun",
+          "k25"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Henrique Braun",
+        "role": "執行長",
+        "note": "2026 年 3 月 31 日上任，1996 年在亞特蘭大進公司，之前是營運長",
+        "src": [
+          "braun"
+        ]
+      },
+      {
+        "name": "James Quincey",
+        "role": "執行董事長",
+        "note": "2017 年 5 月到 2026 年 3 月擔任執行長，任內繼續出售自營裝瓶廠",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "John Murphy",
+        "role": "總裁暨財務長",
+        "note": "1988 年進公司，財務長 2027 年 4 月交給 David Elkins，同年打算退休",
+        "src": [
+          "cfo"
+        ]
+      },
+      {
+        "name": "Manuel Arroyo",
+        "role": "行銷暨客戶商務長",
+        "note": "2020 年起管全球行銷，2026 年加管大客戶，中間曾離開去經營橄欖油公司",
+        "src": [
+          "arroyo"
+        ]
+      },
+      {
+        "name": "Rob Gehring",
+        "role": "北美營運總裁",
+        "note": "2026 年 12 月 1 日上任，之前是 Monster 美洲執行長，也管過太古的美國裝瓶事業",
+        "src": [
+          "gehr"
+        ]
+      },
+      {
+        "name": "Sedef Salingan Sahin",
+        "role": "數位長",
+        "note": "2026 年 3 月底轉任，統籌數據與 AI，之前管歐亞與中東市場",
+        "src": [
+          "sahin"
+        ]
+      },
+      {
+        "name": "Tapaswee Chandele",
+        "role": "人資長",
+        "note": "2026 年 5 月上任，2001 年在印度從儲備幹部做起",
+        "src": [
+          "chan"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "labels": {
+      "title": "從糖漿到貨架",
+      "upstream": "上游：原料、包材與夥伴",
+      "downstream": "下游：裝瓶商與大客戶",
+      "customers": "裝瓶商與通路",
+      "local": "跟台灣的關係"
+    },
+    "intro": "可口可樂自己只做最前面一段：30 座工廠把香料與其他原料調成濃縮液與糖漿，再賣給裝瓶商。水、糖、瓶罐與貨車多由裝瓶商負責，前五大獨立裝瓶商就占全球銷量 44%。鋁罐、柳橙汁與部分代糖的供應商不多，是比較緊的環節。",
+    "upstream": [
+      {
+        "name": "Cutrale",
+        "country": "美國",
+        "tier": "原料",
+        "body": "柳橙汁的主要供應商，果汁來自佛羅里達與巴西，供果汁飲料使用。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "美國酪農合作社",
+        "country": "美國",
+        "tier": "原料",
+        "body": "把生乳賣給 fairlife。來源集中在少數幾家合作社，公司說必要時能找到替代。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Stepan",
+        "country": "美國",
+        "tier": "原料",
+        "body": "據維基百科引述的報導，它供應去除古柯鹼的古柯葉萃取物。2026 年又向緝毒局申請進口古柯葉。",
+        "src": [
+          "wstep",
+          "dea"
+        ]
+      },
+      {
+        "name": "Ball",
+        "country": "美國",
+        "tier": "包材",
+        "body": "鋁罐大廠。2025 年銷售額有 14% 來自可口可樂裝瓶商的聯合採購公司與關係企業。",
+        "src": [
+          "ball"
+        ]
+      },
+      {
+        "name": "宏全",
+        "country": "台灣",
+        "tier": "包材",
+        "body": "供應瓶蓋與寶特瓶，2008 年把吹瓶產線裝進可口可樂桃園廠，台南廠也代工充填飲料。",
+        "src": [
+          "hon"
+        ]
+      },
+      {
+        "name": "遠東新世紀",
+        "country": "台灣",
+        "tier": "包材",
+        "body": "做食品級再生寶特瓶原料，公司說可口可樂是指定用料的品牌之一，也供應日本的製瓶廠。",
+        "src": [
+          "fenc"
+        ]
+      },
+      {
+        "name": "Krones",
+        "country": "德國",
+        "tier": "設備",
+        "body": "替裝瓶商 CCEP 的德國工廠裝設吹瓶、充填、封蓋一體機，每小時做約 3 萬支大瓶裝。",
+        "src": [
+          "krones"
+        ]
+      },
+      {
+        "name": "Monster",
+        "country": "美國",
+        "tier": "合作品牌",
+        "body": "能量飲料公司，可口可樂持股 21%。部分可口可樂裝瓶商替它配送，並支付配銷協調費。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "WPP",
+        "country": "英國",
+        "tier": "行銷",
+        "body": "全球創意與媒體夥伴。2026 年 10 月比稿後續任，但北美媒體業務改給別家。",
+        "src": [
+          "agency"
+        ]
+      },
+      {
+        "name": "Omnicom",
+        "country": "美國",
+        "tier": "行銷",
+        "body": "2026 年 10 月拿下北美媒體業務，12 月起分階段接手。可口可樂 2025 年廣告費 54 億美元。",
+        "src": [
+          "agency",
+          "xbrl"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "Coca-Cola FEMSA",
+        "country": "墨西哥",
+        "body": "全球最大的可口可樂裝瓶商，2025 年賣出 41.5 億標準箱，遍及墨西哥、巴西等國。可口可樂持股 28%。",
+        "src": [
+          "kof",
+          "k25"
+        ]
+      },
+      {
+        "name": "Coca-Cola Europacific Partners",
+        "country": "英國",
+        "body": "負責 31 國、近 6 億消費者，包括英、德、法、澳洲與菲律賓。可口可樂 2025 年底持股 18%。",
+        "src": [
+          "nordic",
+          "k25"
+        ]
+      },
+      {
+        "name": "Coca-Cola HBC",
+        "country": "瑞士",
+        "body": "2026 年 11 月買下非洲裝瓶商後，銷量升到全球第二，做 43 個市場、約 12 億人的生意。",
+        "src": [
+          "ccba"
+        ]
+      },
+      {
+        "name": "Arca Continental",
+        "country": "墨西哥",
+        "body": "負責墨西哥北部與西部、厄瓜多、秘魯、阿根廷北部，以及美國德州等地。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "太古可口可樂",
+        "country": "香港",
+        "body": "在中國 11 省與上海、香港、台灣、越南、泰國等地裝瓶，服務約 9.1 億人口。",
+        "src": [
+          "swire"
+        ]
+      },
+      {
+        "name": "可口可樂聯合裝瓶",
+        "country": "美國",
+        "body": "涵蓋美國 14 州，2025 年瓶罐銷量有 21% 進了沃爾瑪。可口可樂同年 11 月賣光持股，拿回 23.9 億美元。",
+        "src": [
+          "coke",
+          "k25"
+        ]
+      },
+      {
+        "name": "麥當勞",
+        "country": "美國",
+        "body": "1955 年起合作。《紐約時報》2014 年稱它是最大的餐廳客戶，糖漿用不鏽鋼桶送，其他餐廳多用塑膠袋。",
+        "src": [
+          "mcd"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "調濃縮液",
+        "body": "香料、焦糖色素、咖啡因等原料按配方調成濃縮液。新加坡大士廠就供應 24 個亞太市場。",
+        "place": "新加坡"
+      },
+      {
+        "title": "賣給裝瓶商",
+        "body": "裝瓶商依合約只能向可口可樂或它指定的廠商買濃縮液，在自己的區域裝瓶銷售。",
+        "place": "各國裝瓶商"
+      },
+      {
+        "title": "加糖與水",
+        "body": "裝瓶廠加入糖或代糖做成糖漿，再按比例兌上處理過的水。",
+        "place": "當地裝瓶廠"
+      },
+      {
+        "title": "灌氣與裝瓶",
+        "body": "打入二氧化碳，灌進剛吹好的寶特瓶，封蓋、貼標、檢查後裝箱。",
+        "place": "當地裝瓶廠"
+      },
+      {
+        "title": "送到貨架",
+        "body": "裝瓶商把飲料送到超市、便利商店、餐廳與自動販賣機，並負責冰箱與陳列。",
+        "place": "門市與餐廳"
+      },
+      {
+        "title": "回收空瓶",
+        "body": "2025 年全球約有 67% 的瓶罐被回收或重複裝填，部分再做成新瓶子。",
+        "place": "回收廠"
+      }
+    ],
+    "stepsProduct": "一瓶寶特瓶可樂",
+    "taiwan": {
+      "body": "台灣的可口可樂由香港太古旗下的裝瓶商生產，工廠在桃園，2025 年賣出 7,100 萬標準箱，營收約 3.1 億美元（港幣 24.55 億元換算），正在擴充桃園廠產能。台灣人平均一年喝 73 份（每份 8 盎司），十年前是 57 份。宏全供應瓶蓋與寶特瓶，遠東新世紀供應再生瓶料。一般民眾 1968 年 7 月才買得到。",
+      "src": [
+        "swire",
+        "fx",
+        "hon",
+        "fenc",
+        "tw68"
+      ]
+    },
+    "risk": "最難掌握的是公司管不到的那一段。85% 的銷量靠獨立裝瓶商，他們罷工、財務吃緊或不想投資，可口可樂只能協調。原料方面，柑橘受黃龍病與乾旱影響，公司視為關鍵原料的蔗糖素主要來自美國與中國，鋁罐供應商家數也少。"
+  },
+  "strengths": [
+    {
+      "title": "不必自己裝瓶，毛利率 61.6%",
+      "body": "獨立裝瓶商扛下 85% 的銷量。公司 2025 年資本支出 21.1 億美元，只占營收 4%。營業利益率 28.7%，百事同年是 12.2%。",
+      "src": [
+        "k25",
+        "pep"
+      ]
+    },
+    {
+      "title": "手上有 32 個十億美元級品牌",
+      "body": "準執行長 Braun 2026 年 2 月說，一年新增兩個：墨西哥乳品 Santa Clara 與英國果汁 innocent。這些品牌有四分之三不是汽水。",
+      "src": [
+        "cagny"
+      ]
+    },
+    {
+      "title": "市場夠分散，一地下滑撐得住",
+      "body": "2025 年墨西哥銷量少 4%，北美少 1%，全球仍持平。美國只占銷量 16%，墨西哥、中國、巴西與印度合占 33%。",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "title": "連續 64 年調高股利",
+      "body": "2026 年每股發 2.12 美元，前一年是 2.04 美元。2025 年共發出 87.8 億美元，持有 4 億股的波克夏領走 8 億多美元。",
+      "src": [
+        "k25",
+        "xbrl",
+        "px"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "稅務官司最多可能再補 140 億美元",
+      "body": "國稅局要把更多海外利潤算回美國母公司。公司 2024 年已先付 60 億美元，上訴法院 2026 年 6 月開庭，到 10 月底還沒判決。公司估計，敗訴會讓稅率高 3.8 個百分點。",
+      "src": [
+        "q3q",
+        "tax"
+      ]
+    },
+    {
+      "title": "飲料稅與健康訴訟升溫",
+      "body": "墨西哥 2026 年調高飲料稅，裝瓶商 FEMSA 第一季當地銷量少 2.6%。舊金山市 2025 年 12 月控告它與其他九家公司，指超加工食品的行銷誤導消費者。",
+      "src": [
+        "kofq",
+        "sf"
+      ]
+    },
+    {
+      "title": "美國人喝的原味可樂變少",
+      "body": "Beverage Digest 統計，2025 年原味可樂在美國銷量少 5.3%。北美全體銷量 2025 年少 1%，2026 年第三季營收成長也低於其他地區。",
+      "src": [
+        "rank",
+        "k25",
+        "q3q"
+      ]
+    },
+    {
+      "title": "塑膠瓶惹上環保官司",
+      "body": "巴爾的摩市、洛杉磯郡與美屬維京群島先後提告，指塑膠包裝汙染環境，公司說有充分理由抗辯。一次性寶特瓶占包裝數量 48%。",
+      "src": [
+        "k25",
+        "env"
+      ]
+    },
+    {
+      "title": "買來的品牌不一定賺",
+      "body": "BODYARMOR 商標兩年減損 17.2 億美元。《電訊報》報導，公司想以至少 20 億英鎊賣掉 Costa，約是買價一半，仍找不到買家。",
+      "src": [
+        "k25",
+        "costa"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-17",
+      "title": "丹麥與芬蘭裝瓶權擬轉給 CCEP",
+      "body": "雙方簽下不具約束力的意向書，預計 2029 年 1 月 1 日從嘉士伯手上移交。條件還沒談定，公司說不保證成交。",
+      "src": [
+        "nordic"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "波克夏董事長 Howard G. Buffett 進董事會",
+      "body": "他 2010 到 2017 年當過董事，這次是第二度加入。波克夏持有 4 億股，是可口可樂最大股東。",
+      "src": [
+        "hgb"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "title": "非洲最大裝瓶商控制權賣給 Coca-Cola HBC",
+      "body": "賣出 75% 股權，涵蓋 14 國，業界媒體報導交易約 26 億美元。可口可樂留下 25%，對方六年內可再買。",
+      "src": [
+        "ccba",
+        "ccba2"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "title": "下一任財務長從藥廠找來",
+      "body": "必治妥施貴寶財務長 David Elkins 2027 年 4 月 2 日接任。現任 John Murphy 續任總裁，預定 2027 年退休。",
+      "src": [
+        "cfo"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "title": "印度裝瓶事業送件申請上市",
+      "body": "Hindustan Coca-Cola Holdings 打算釋出最多 15% 股份，全由可口可樂方面賣出，持股將從 60% 降到 45%。",
+      "src": [
+        "drhp"
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "title": "第三季營收 133.8 億美元，調高全年預測",
+      "body": "營收增加 7%，全球銷量增加 5%，印度、中國、墨西哥與巴西領先。零糖可樂增加 16%，北美銷量則持平。",
+      "src": [
+        "q3"
+      ]
+    },
+    {
+      "date": "2026-09-15",
+      "title": "體系宣布 2030 年前在美國投資 100 億美元",
+      "body": "可口可樂與 61 家美國裝瓶夥伴，2026 到 2030 年要擴建工廠、倉庫與辦公室，地點包括加州、科羅拉多州與佛州。",
+      "src": [
+        "us140"
+      ]
+    },
+    {
+      "date": "2026-07-16",
+      "title": "fairlife 遭勒索軟體攻擊，美國產線停工",
+      "body": "外人侵入部分生產系統並取走資料。7 月 27 日公司說，四座美國工廠多數恢復生產，對財務沒有重大影響。",
+      "src": [
+        "ran1",
+        "ran2"
+      ]
+    }
+  ],
+  "sources": {
+    "k25": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2025",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-010047/ko-20251231.htm",
+      "date": "2026-02-20"
+    },
+    "xbrl": {
+      "title": "COCA COLA CO XBRL company facts（歷年營收、淨利、現金流）",
+      "publisher": "美國證券交易委員會（SEC）",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021344.json",
+      "date": null
+    },
+    "q3": {
+      "title": "Coca-Cola Reports Third Quarter 2026 Results and Raises Full Year Guidance",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1176/coca-cola-reports-third-quarter-2026-results-and-raises-full-year-guidance",
+      "date": "2026-10-27"
+    },
+    "q3q": {
+      "title": "Form 10-Q for the quarter ended October 2, 2026",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-067844/0001628280-26-067844.pdf",
+      "date": "2026-10-28"
+    },
+    "q2": {
+      "title": "Coca-Cola Reports Second Quarter 2026 Results and Raises Full Year Guidance",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1168/coca-cola-reports-second-quarter-2026-results-and-raises-full-year-guidance",
+      "date": "2026-07-28"
+    },
+    "birth": {
+      "title": "The Birth of a Refreshing Idea",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/about-us/history/the-birth-of-a-refreshing-idea",
+      "date": null
+    },
+    "bottle": {
+      "title": "The History of the Coca-Cola Contour Bottle",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/about-us/history/the-history-of-the-coca-cola-contour-bottle",
+      "date": null
+    },
+    "war": {
+      "title": "The Chronicle of Coca-Cola: A Symbol of Friendship",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/about-us/history/the-chronicle-of-coca-cola-a-symbol-of-friendship",
+      "date": null
+    },
+    "chron": {
+      "title": "The Chronicle of Coca-Cola: A Global Business",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/about-us/history/the-chronicle-of-coca-cola-a-global-business",
+      "date": "2012-01-01"
+    },
+    "sys": {
+      "title": "The Coca-Cola System",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/about-us/coca-cola-system",
+      "date": null
+    },
+    "wck": {
+      "title": "Coca-Cola",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+      "date": null
+    },
+    "wco": {
+      "title": "The Coca-Cola Company",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Coca-Cola_Company",
+      "date": null
+    },
+    "wnew": {
+      "title": "New Coke",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/New_Coke",
+      "date": null
+    },
+    "wfanta": {
+      "title": "Fanta",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fanta",
+      "date": null
+    },
+    "wsprite": {
+      "title": "Sprite (drink)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sprite_(drink)",
+      "date": null
+    },
+    "wdiet": {
+      "title": "Diet Coke",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Diet_Coke",
+      "date": null
+    },
+    "wfair": {
+      "title": "Fairlife",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fairlife",
+      "date": null
+    },
+    "wcosta": {
+      "title": "Costa Coffee",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Costa_Coffee",
+      "date": null
+    },
+    "wstep": {
+      "title": "Stepan Company",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stepan_Company",
+      "date": null
+    },
+    "cmc": {
+      "title": "Coca-Cola (KO) - Market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/coca-cola/marketcap/",
+      "date": "2026-12-29"
+    },
+    "l88": {
+      "title": "Chairman's Letter - 1988",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/letters/1988.html",
+      "date": null
+    },
+    "l94": {
+      "title": "Chairman's Letter - 1994",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/letters/1994.html",
+      "date": null
+    },
+    "glac": {
+      "title": "The Coca-Cola Company to Acquire Glaceau, Maker of Vitaminwater, for $4.1 Billion",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/307/the-coca-cola-company-to-acquire-glaceau-maker-of-vitaminwater-for-4-1-billion",
+      "date": "2007-05-25"
+    },
+    "k00": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2000",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-01-000005/0001.txt",
+      "date": null
+    },
+    "k05": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2005",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001047469-06-002588/a2167326z10-k.htm",
+      "date": null
+    },
+    "k07": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2007",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001193125-08-041768/d10k.htm",
+      "date": null
+    },
+    "k10": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2010",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001047469-11-001506/a2202147z10-k.htm",
+      "date": null
+    },
+    "k12": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2012",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-13-000007/a2012123110-k.htm",
+      "date": null
+    },
+    "k15": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2015",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-16-000050/a2015123110-k.htm",
+      "date": null
+    },
+    "k17": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2017",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-18-000008/a2017123110-k.htm",
+      "date": null
+    },
+    "k19": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2019",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-20-000006/a2019123110-k.htm",
+      "date": null
+    },
+    "k20": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2020",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-21-000008/ko-20201231.htm",
+      "date": null
+    },
+    "k21": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2021",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-22-000009/ko-20211231.htm",
+      "date": null
+    },
+    "k23": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2023",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-24-000009/ko-20231231.htm",
+      "date": null
+    },
+    "braun": {
+      "title": "Henrique Braun, Chief Executive Officer",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/about-us/leadership/henrique-braun",
+      "date": null
+    },
+    "arroyo": {
+      "title": "Manuel Arroyo, EVP, Chief Marketing and Customer Commercial Officer",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/about-us/leadership/manuel-arroyo",
+      "date": null
+    },
+    "sahin": {
+      "title": "Sedef Salingan Sahin, EVP and Chief Digital Officer",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/about-us/leadership/sedef-salingan-sahin",
+      "date": null
+    },
+    "chan": {
+      "title": "Tapaswee Chandele, EVP and Global Chief People Officer",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/about-us/leadership/tapaswee-chandele",
+      "date": null
+    },
+    "cfo": {
+      "title": "The Coca-Cola Company Names David Elkins as Incoming Chief Financial Officer",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1178/the-coca-cola-company-names-david-elkins-as-incoming-chief-financial-officer",
+      "date": "2026-11-23"
+    },
+    "ccba": {
+      "title": "The Coca-Cola Company and Gutsche Family Investments Close on Sale of Controlling Interest in Coca-Cola Beverages Africa to Coca-Cola HBC AG",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1179/the-coca-cola-company-and-gutsche-family-investments-close-on-sale-of-controlling-interest-in-coca-cola-beverages-africa-to-coca-cola-hbc-ag",
+      "date": "2026-11-27"
+    },
+    "ccba2": {
+      "title": "Coca-Cola HBC completes $2.6bn Africa deal",
+      "publisher": "BeverageDaily",
+      "url": "https://www.beveragedaily.com/Article/2026/11/30/coca-cola-hbc-completes-26bn-africa-deal/",
+      "date": "2026-11-30"
+    },
+    "hgb": {
+      "title": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1180/howard-g-buffett-to-rejoin-board-of-directors-of-the-coca-cola-company",
+      "date": "2026-12-09"
+    },
+    "nordic": {
+      "title": "The Coca-Cola Company and Coca-Cola Europacific Partners announce nonbinding letter of intent for proposed transition of Denmark and Finland franchises",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/media-center/coca-cola-europacific-partners-denmark-finland-franchise",
+      "date": "2026-12-17"
+    },
+    "gehr": {
+      "title": "The Coca-Cola Company Names Rob Gehring President of North America Operating Unit",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1172/the-coca-cola-company-names-rob-gehring-president-of-north-america-operating-unit",
+      "date": "2026-09-25"
+    },
+    "us140": {
+      "title": "The Coca-Cola System: A 140-Year Legacy That Continues to Deliver for America",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1171/the-coca-cola-system-a-140-year-legacy-that-continues-to-deliver-for-america",
+      "date": "2026-09-15"
+    },
+    "ran1": {
+      "title": "The Coca-Cola Company Announces Technology Disruption Involving fairlife Operations",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1166/the-coca-cola-company-announces-technology-disruption-involving-fairlife-operations",
+      "date": "2026-07-16"
+    },
+    "ran2": {
+      "title": "The Coca-Cola Company Announces Significant Progress in Restoring fairlife Operations Following Technology Disruption",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1167/the-coca-cola-company-announces-significant-progress-in-restoring-fairlife-operations-following-technology-disruption",
+      "date": "2026-07-27"
+    },
+    "agency": {
+      "title": "The Coca-Cola Company Selects Agency Partners to Accelerate the Future of Marketing",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1175/the-coca-cola-company-selects-agency-partners-to-accelerate-the-future-of-marketing",
+      "date": "2026-10-22"
+    },
+    "drhp": {
+      "title": "Jubilant-Backed Largest Soft Drink Bottler With 37% Market Share Heads Towards IPO",
+      "publisher": "IPO Central",
+      "url": "https://ipocentral.in/hindustan-coca-cola-ipo-drhp-filing-analysis/",
+      "date": "2026-11-11"
+    },
+    "rank": {
+      "title": "Coke rival Pepsi climbs up among top US soda brands, besting Sprite",
+      "publisher": "The Atlanta Journal-Constitution",
+      "url": "https://www.ajc.com/business/2026/04/coke-rival-pepsi-climbs-up-among-top-us-soda-brands-besting-sprite",
+      "date": "2026-04-09"
+    },
+    "rank2": {
+      "title": "The Absolute Best-Selling Soda In America Has Been A Fan Favorite Since 1886",
+      "publisher": "Chowhound",
+      "url": "https://www.chowhound.com/2216486/what-is-best-selling-soda-in-america/",
+      "date": null
+    },
+    "cane": {
+      "title": "Coca-Cola introduces their cane sugar soda in the USA",
+      "publisher": "Yahoo News",
+      "url": "https://www.yahoo.com/news/articles/coca-cola-introduces-cane-suger-170931513.html",
+      "date": null
+    },
+    "webster": {
+      "title": "New Fairlife facility building toward full production",
+      "publisher": "Dairy Processing",
+      "url": "https://www.dairyprocessing.com/articles/4352-new-fairlife-facility-building-toward-full-production",
+      "date": "2026-08-26"
+    },
+    "costa": {
+      "title": "Coca-Cola abandons Costa Coffee sale",
+      "publisher": "The Telegraph（Yahoo Finance 轉載）",
+      "url": "https://finance.yahoo.com/news/coca-cola-abandons-costa-coffee-123041198.html",
+      "date": "2026-01"
+    },
+    "mcd": {
+      "title": "McDonald's, Coca-Cola built their firm bond on handshake",
+      "publisher": "Toledo Blade（紐約時報稿）",
+      "url": "https://www.toledoblade.com/Retail/2014/06/01/McDonald-s-Coke-built-firm-bond-on-handshake.print",
+      "date": "2014-06-01"
+    },
+    "cagny": {
+      "title": "The Coca-Cola Company at CAGNY Conference 2026（逐字稿）",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/_assets/_2ca1fd8b1d655b58f15d1c9ffaf6f30b/cocacolacompany/db/857/11092/file/CORRECTED+TRANSCRIPT++The+Coca-Cola+Co.%28KO-US%29%2C+Consumer+Analyst+Group+Of+New+York+Conference%2C+17-February-2026+10+00+AM+ET.pdf",
+      "date": "2026-02-17"
+    },
+    "fox": {
+      "title": "Coca-Cola planning layoffs at its Atlanta headquarters",
+      "publisher": "FOX 5 Atlanta",
+      "url": "https://www.fox5atlanta.com/news/coca-cola-planning-layoff-its-atlanta-headquarters",
+      "date": null
+    },
+    "ajclay": {
+      "title": "Coca-Cola will reorganize its workforce in 2026. It starts with 75 layoffs",
+      "publisher": "The Atlanta Journal-Constitution",
+      "url": "https://www.ajc.com/business/2025/12/coca-cola-will-reorganize-its-workforce-in-2026-it-starts-with-75-layoffs",
+      "date": "2025-12"
+    },
+    "px": {
+      "title": "2026 Proxy Statement",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/_assets/cocacolacompany/sec/0001104659-26-028215/0001104659-26-028215.pdf",
+      "date": "2026-03-16"
+    },
+    "abarta": {
+      "title": "Abarta Coca-Cola Teamsters Win Strike, Ratify New Agreement",
+      "publisher": "Teamsters（PR Newswire）",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261222ph25797/abarta-coca-cola-teamsters-win-strike-ratify-new-agreement",
+      "date": "2026-12-22"
+    },
+    "dea": {
+      "title": "Importer of Controlled Substances Application: Stepan Company",
+      "publisher": "美國緝毒局（Federal Register）",
+      "url": "https://public-inspection.federalregister.gov/2026-04303.pdf",
+      "date": "2026-03-04"
+    },
+    "ball": {
+      "title": "Ball Corporation Form 10-K for the fiscal year ended December 31, 2025",
+      "publisher": "Ball Corporation",
+      "url": "https://investors.ball.com/sec-filings/all-sec-filings/content/0001104659-26-017410/0001104659-26-017410.pdf",
+      "date": "2026-02-19"
+    },
+    "hon": {
+      "title": "宏全國際集團：歷史沿革",
+      "publisher": "宏全國際",
+      "url": "https://www.honchuan.com/tw/about-thc/about-honchuan/history",
+      "date": null
+    },
+    "fenc": {
+      "title": "國內首創 遠東新與7-ELEVEN合作推動「循環經濟資源回收機」",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20220804700844-439803",
+      "date": "2022-08-04"
+    },
+    "krones": {
+      "title": "Coca-Cola makes three investments in Germany",
+      "publisher": "Krones",
+      "url": "https://www.krones.com/en/company/press/magazine/reference/coca-cola-makes-three-investments-in-germany.php",
+      "date": null
+    },
+    "kof": {
+      "title": "Coca-Cola FEMSA Fourth Quarter and Full Year 2025 Results",
+      "publisher": "Coca-Cola FEMSA",
+      "url": "https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_en/2025/coca-cola-femsa-results-4q25.pdf",
+      "date": "2026-02-24"
+    },
+    "kofq": {
+      "title": "Coca-Cola FEMSA First Quarter 2026 Earnings Call Transcript",
+      "publisher": "Coca-Cola FEMSA",
+      "url": "https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_en/2026/transcript-q1-2026-earnings-call.pdf",
+      "date": null
+    },
+    "swire": {
+      "title": "Swire Pacific 2025 Annual Results",
+      "publisher": "太古股份有限公司（香港交易所）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0312/2026031200167.pdf",
+      "date": "2026-03-12"
+    },
+    "coke": {
+      "title": "Coca-Cola Consolidated, Inc. Form 10-K for the fiscal year ended December 31, 2025",
+      "publisher": "Coca-Cola Consolidated（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/317540/000162828026009057/coke-20251231.htm",
+      "date": "2026-02-18"
+    },
+    "fx": {
+      "title": "Foreign Exchange Rates - G.5A Annual",
+      "publisher": "美國聯邦準備理事會",
+      "url": "https://www.federalreserve.gov/releases/g5a/current/default.htm",
+      "date": null
+    },
+    "tw68": {
+      "title": "食品史上的7月28日 台灣生產的可口可樂上市",
+      "publisher": "食力 foodNEXT",
+      "url": "https://www.foodnext.net/column/columnist/paper/4593736578",
+      "date": null
+    },
+    "env": {
+      "title": "2025 Environmental Update",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/content/dam/corporate/us/en/reports/2025-environmental-update/2025-environmental-update.pdf",
+      "date": "2026-08-28"
+    },
+    "pep": {
+      "title": "PepsiCo Form 10-K for the fiscal year ended December 27, 2025",
+      "publisher": "PepsiCo",
+      "url": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+      "date": "2026-02-03"
+    },
+    "sf": {
+      "title": "San Francisco City Attorney Chiu sues largest manufacturers of ultra-processed foods",
+      "publisher": "舊金山市政府",
+      "url": "https://www.sf.gov/news-san-francisco-city-attorney-chiu-sues-largest-manufacturers-of-ultra-processed-foods",
+      "date": "2025-12-02"
+    },
+    "tax": {
+      "title": "11th Circuit weighs Coca-Cola, IRS clash over transfer pricing methodology change-up",
+      "publisher": "Thomson Reuters",
+      "url": "https://tax.thomsonreuters.com/news/11th-circuit-weighs-coca-cola-irs-clash-over-transfer-pricing-methodology-change-up/",
+      "date": null
+    }
+  }
+}

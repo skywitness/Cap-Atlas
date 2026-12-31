@@ -1,0 +1,19 @@
+{
+  "eras": [["loom", "factory", "engine"], ["umbrella", "coffee", "desk", "gradcap"], ["bottle", "shield", "umbrella", "car"], ["train", "plane", "phone"], ["laptop", "handshake", "newspaper", "bank"]],
+  "products": [["car"], ["umbrella", "globe"], ["train", "container"], ["powerplant", "bolt"], ["plane", "gear"], ["house", "hammer"], ["gas", "road"], ["ticket", "calendar"], ["chart", "book"]],
+  "milestones": ["loom", "handshake", "coins", "crown", "umbrella", "food", "fence", "bottle", "car", "shield", "train", "engine", "phone", "ship", "newspaper", "trophy", "desk", "house", "signpost", "document"],
+  "strengths": ["safe", "clock", "scale", "handshake"],
+  "risks": ["car", "signpost", "flame", "ladder", "train"],
+  "recent": ["plane", "gavel", "newspaper", "coins", "document", "train", "search", "house"],
+  "points": ["wallet", "desk", "handshake", "plane", "document", "puzzle"],
+  "upstream": ["car", "umbrella", "globe", "shield", "train", "powerplant", "engine", "truck", "coins", "bank", "flag"],
+  "downstream": ["phone", "card", "search", "bottle", "bank", "oilwell", "containership"],
+  "steps": ["mail", "desk", "safe", "chart", "car", "dna"],
+  "competitors": ["car", "house", "globe", "train", "bank"],
+  "deals": ["engine", "train", "umbrella", "blocks", "gas", "flask", "oilwell", "house"],
+  "faq": ["team", "coins", "tag", "helm"],
+  "trivia": ["monitor", "handshake", "calendar", "desk", "truck"],
+  "footprint": ["leaf", "powerplant", "wind", "recycle", "gas"],
+  "benefits": ["coins", "map", "book", "train", "calendar", "stroller", "food", "plant", "hospital"],
+  "sites": ["tower", "campus", "train", "crane", "warehouse", "fridge", "flask", "barrel", "tank", "cable", "house", "globe", "plane", "gear", "hammer"]
+}

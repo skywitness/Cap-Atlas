@@ -1,0 +1,1132 @@
+{
+  "slug": "toyota",
+  "sites": {
+    "intro": "總部、研發中心與多座工廠集中在愛知縣豐田市一帶，日本員工占全球一半以上。海外在 27 個國家與地區有 50 多個製造據點，2025 年約三分之二的豐田與 Lexus 在日本以外生產。",
+    "items": [
+      {
+        "name": "豐田汽車總部與技術中心",
+        "city": "豐田市",
+        "country": "日本",
+        "lat": 35.053,
+        "lng": 137.155,
+        "kind": "總部",
+        "body": "總部與研發中心合計 23,479 名員工。1938 年啟用的本社工廠也在這一帶。",
+        "src": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "name": "東京總部",
+        "city": "東京",
+        "country": "日本",
+        "lat": 35.704,
+        "lng": 139.75,
+        "kind": "辦公室",
+        "body": "位在文京區後樂，公司稱為東京本社。名古屋車站旁另有一處辦公室。",
+        "src": [
+          "x16"
+        ]
+      },
+      {
+        "name": "元町工廠",
+        "city": "豐田市",
+        "country": "日本",
+        "lat": 35.066,
+        "lng": 137.13,
+        "kind": "生產",
+        "body": "生產 Crown、Mirai、bZ4X 等，8,035 人。1959 年啟用，2029 年起停產翻新。",
+        "src": [
+          "x1",
+          "x2",
+          "x51"
+        ]
+      },
+      {
+        "name": "田原工廠",
+        "city": "田原市",
+        "country": "日本",
+        "lat": 34.68,
+        "lng": 137.24,
+        "kind": "生產",
+        "body": "生產 Land Cruiser 250、4Runner 與 Lexus GX 等，員工 6,564 人。",
+        "src": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "name": "豐田技術中心下山",
+        "city": "豐田市與岡崎市",
+        "country": "日本",
+        "lat": 35.03,
+        "lng": 137.31,
+        "kind": "研發",
+        "body": "面積約 595 公頃的車輛研發據點，1,941 人在這裡工作。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "name": "Woven City",
+        "city": "裾野市",
+        "country": "日本",
+        "lat": 35.22,
+        "lng": 138.91,
+        "kind": "研發",
+        "body": "舊工廠旁的測試城鎮，2025 年 9 月開城。2026 年中約 100 名居民，第一期目標約 300 人。",
+        "src": [
+          "x1",
+          "x4"
+        ]
+      },
+      {
+        "name": "豐田九州宮田工廠",
+        "city": "宮若市",
+        "country": "日本",
+        "lat": 33.72,
+        "lng": 130.66,
+        "kind": "生產",
+        "body": "Lexus RX、NX、ES 的主要產地，年產能 43 萬輛，全公司 10,573 人。",
+        "src": [
+          "x3"
+        ]
+      },
+      {
+        "name": "肯塔基廠",
+        "city": "喬治城",
+        "country": "美國",
+        "lat": 38.25,
+        "lng": -84.54,
+        "kind": "生產",
+        "body": "豐田全球最大的整車廠，2025 年組裝 44.4 萬輛，做油電 Camry 與 RAV4，約 1 萬人。",
+        "src": [
+          "x5"
+        ]
+      },
+      {
+        "name": "德州廠",
+        "city": "聖安東尼奧",
+        "country": "美國",
+        "lat": 29.26,
+        "lng": -98.54,
+        "kind": "生產",
+        "body": "生產 Tundra 與 Sequoia。2026 年宣布投資 36 億美元加蓋第二條線，接手 Tacoma。",
+        "src": [
+          "x6"
+        ]
+      },
+      {
+        "name": "北卡羅來納電池廠",
+        "city": "利柏蒂",
+        "country": "美國",
+        "lat": 35.86,
+        "lng": -79.57,
+        "kind": "生產",
+        "body": "日本以外第一座自有電池廠，投資近 140 億美元，全產能每年 30 GWh，2025 年 11 月投產。",
+        "src": [
+          "x7"
+        ]
+      },
+      {
+        "name": "加拿大廠",
+        "city": "安大略省",
+        "country": "加拿大",
+        "lat": 43.4,
+        "lng": -80.36,
+        "kind": "生產",
+        "body": "8,298 名員工，加拿大 2025 年共生產 53.7 萬輛豐田與 Lexus。",
+        "src": [
+          "x1",
+          "x8"
+        ]
+      },
+      {
+        "name": "豐田汽車泰國",
+        "city": "北欖府",
+        "country": "泰國",
+        "lat": 13.65,
+        "lng": 100.55,
+        "kind": "生產",
+        "body": "豐田在東南亞最大的生產國，做 Hilux 等車，7,463 人，2025 年產 56.5 萬輛。",
+        "src": [
+          "x1",
+          "x8",
+          "x9"
+        ]
+      },
+      {
+        "name": "國瑞汽車觀音廠",
+        "city": "桃園",
+        "country": "台灣",
+        "lat": 25.04,
+        "lng": 121.12,
+        "kind": "生產",
+        "body": "2026 年 10 月起生產 Noah、Voxy 運回日本。國瑞 2025 年共生產 12.2 萬輛豐田車。",
+        "src": [
+          "x8",
+          "x9",
+          "x15"
+        ]
+      },
+      {
+        "name": "英國廠",
+        "city": "伯納斯頓",
+        "country": "英國",
+        "lat": 52.86,
+        "lng": -1.62,
+        "kind": "生產",
+        "body": "1992 年投產，做油電 Corolla 與 GR Corolla，2025 年生產 9.2 萬輛。",
+        "src": [
+          "x8",
+          "x10",
+          "x11"
+        ]
+      },
+      {
+        "name": "豐田基洛斯卡",
+        "city": "比達迪",
+        "country": "印度",
+        "lat": 12.8,
+        "lng": 77.4,
+        "kind": "生產",
+        "body": "兩座廠年產能 34.2 萬輛，做 Innova 等車。另在馬哈拉施特拉邦蓋第三座廠，2029 年投產。",
+        "src": [
+          "x12",
+          "x13"
+        ]
+      },
+      {
+        "name": "Lexus 上海廠",
+        "city": "上海金山",
+        "country": "中國",
+        "lat": 30.74,
+        "lng": 121.34,
+        "kind": "生產",
+        "body": "豐田獨資，總投資逾 140 億人民幣，造電動車與電池，預計 2027 年投產，年產能 10 萬輛。",
+        "src": [
+          "x14",
+          "x1"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "油電混合系統",
+      "tag": "動力系統",
+      "lead": "引擎、發電機和馬達用一組齒輪接在一起，電腦隨時分配誰出力，所以省油。",
+      "body": "豐田用一組行星齒輪把三樣東西連起來：引擎接在行星架，發電機接在中央的太陽齒輪，外圈齒輪連著驅動馬達與車輪。輕踩油門、電量夠時引擎熄火，只靠馬達；需要力氣時引擎和馬達一起推；引擎也會順便帶動發電機充電。減速時車輪反過來帶馬達發電，把電存回電池。齒輪一直咬合，不靠離合器切換，能隨車速無段調整。限制是電池小，只用電跑不遠；想拉長純電距離，要改買裝大電池的插電版。",
+      "why": "電動化車款占豐田 2026 財年銷量 48%，累計賣出 3,681 萬輛。它不必等充電站普及就能賣，在美國庫存只剩約六天。",
+      "diagram": null,
+      "src": [
+        "x17",
+        "x59",
+        "x19",
+        "x20",
+        "x34"
+      ]
+    },
+    {
+      "name": "豐田生產方式",
+      "tag": "生產管理",
+      "lead": "後一站用掉幾個零件，前一站才補幾個；一有問題就停線，不讓瑕疵品往下流。",
+      "body": "一台車有三萬多個零件，全部先做好放著會占地、壓資金。豐田的做法有兩根支柱。第一是「及時生產」：每站只留最低量，後站取走零件，就靠看板通知前站補做。看板是一張寫明零件、數量與時間的卡片。第二是「自働化」：機器或人發現異常就停下來，燈號板亮起，現場立刻找原因。這個想法來自線一斷就會自己停的織布機。缺點是緩衝很少，2022 年一家供應商被駭，日本 14 座工廠就停工一天。",
+      "why": "零件不堆在倉庫，資金周轉快，瑕疵也在當站就抓到。豐田正把這套方法寫進工廠控制平台與機器人，公司說導入後工廠交期縮短一半。",
+      "diagram": {
+        "type": "flow",
+        "title": "一個零件怎麼被「拉」出來",
+        "steps": [
+          {
+            "icon": "cart",
+            "label": "客戶下單",
+            "note": "照賣車的速度排生產"
+          },
+          {
+            "icon": "car",
+            "label": "組裝線取件",
+            "note": "只拿這台車要用的零件"
+          },
+          {
+            "icon": "card",
+            "label": "看板傳回",
+            "note": "卡片寫明品項與數量"
+          },
+          {
+            "icon": "robotarm",
+            "label": "前站補做",
+            "note": "少幾個就做幾個"
+          },
+          {
+            "icon": "truck",
+            "label": "送到線邊",
+            "note": "供應商也照看板送貨"
+          }
+        ],
+        "loop": true
+      },
+      "src": [
+        "x21",
+        "x22",
+        "x23",
+        "x20"
+      ]
+    },
+    {
+      "name": "全固態電池",
+      "tag": "電池",
+      "lead": "把電池裡的液體換成固體，充電更快、體積更小，但要耐用很難。",
+      "body": "現在電動車的鋰電池，靠液體電解質讓鋰離子在正負極之間移動。全固態電池改用固體電解質，離子跑得更快，也耐得住高溫與高電壓，可望加大輸出、拉長續航、縮短充電。難題是壽命：充放電時固體反覆膨脹收縮，容易產生裂縫，擋住離子的路。豐田說已找到解法，並分別和出光興產、住友金屬礦山合作，準備量產電解質與正極材料。公司目標 2027 到 2028 年上市，Electrek 報導初期產量有限，接近 2030 年才會放大。",
+      "why": "豐田純電車起步比對手晚，2026 年前 11 月只占銷量 4%。公司說新電池在性能不變下，體積可比傳統電池小三分之一，車型設計更有彈性。",
+      "diagram": {
+        "type": "compare",
+        "title": "液態與全固態電池差在哪",
+        "left": {
+          "title": "液態鋰電池",
+          "icon": "battery",
+          "points": [
+            "鋰離子在液體裡移動",
+            "舊款 bZ4X 約 30 分鐘充到八成",
+            "技術成熟，已大量生產"
+          ]
+        },
+        "right": {
+          "title": "全固態電池",
+          "icon": "bolt",
+          "points": [
+            "離子穿過固體，速度更快",
+            "2023 年目標：10 分鐘充到八成",
+            "反覆充放電易裂，還在準備量產"
+          ]
+        }
+      },
+      "src": [
+        "x1",
+        "x24",
+        "x8"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下以日本母公司的正職員工為主，資料來自豐田徵才網站與永續報告書；海外子公司各有制度。公司另提供約 4,000 項旅遊、購物與照護優惠。",
+    "items": [
+      {
+        "cat": "其他",
+        "title": "單人宿舍",
+        "value": "約 60 處",
+        "body": "都是單人房，多數附一個停車位，有大浴場，部分有餐廳與三溫暖。離家遠的人原則上都能申請。",
+        "src": [
+          "x25"
+        ]
+      },
+      {
+        "cat": "其他",
+        "title": "家庭宿舍",
+        "value": "3 萬日圓起",
+        "body": "有眷屬的員工可租，兩房格局月租 3 萬日圓起，房型與租金因地區而異，原則上最多住 10 年。",
+        "src": [
+          "x26"
+        ]
+      },
+      {
+        "cat": "員工優惠",
+        "title": "買新車有補助",
+        "value": null,
+        "body": "員工買新車可領補助，也能用較低保費投保豐田集團的團體車險。網站沒有公布補助金額。",
+        "src": [
+          "x25"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "育嬰假",
+        "value": "最長 2 年",
+        "body": "男女都能請到孩子滿兩歲，比法定原則的一歲長。2026 財年男性請假率 79%，平均 2.4 個月。",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "公司附設托兒所",
+        "value": null,
+        "body": "有清晨與過夜托育，並用巴士接送附近工廠員工的孩子，方便輪班的爸媽，也照顧生病的孩子。",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "病童照顧假",
+        "value": "15 天",
+        "body": "一個孩子每年約當 15 天，兩個以上 20 天，可用到孩子 18 歲。縮短工時也適用到 18 歲。",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "員工持股會",
+        "value": "6,857 萬股",
+        "body": "從月薪與獎金扣款買豐田股票，2026 年 3 月底全體合計持有約 6,857 萬股。另有退休金與確定提撥年金。",
+        "src": [
+          "x1",
+          "x26"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "特休幾乎都休掉",
+        "value": "90.4%",
+        "body": "2026 財年工會會員平均請掉當年特休的比率，兩年前是 87.8%。每月平均加班 20.3 小時。",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "cat": "工作方式",
+        "title": "彈性工時",
+        "value": "39,201 人",
+        "body": "2026 財年使用彈性工時的人數，超過母公司員工一半。部分職務可在家工作，工廠產線則多為輪班。",
+        "src": [
+          "x19"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "福斯集團",
+      "country": "德國",
+      "field": "全球銷量",
+      "body": "旗下有福斯、奧迪與保時捷，銷量全球第二。2025 年賣出 898 萬輛，比豐田集團少兩百多萬輛。",
+      "metric": {
+        "label": "2026 上半年銷量",
+        "value": "約 413 萬輛"
+      },
+      "src": [
+        "x27",
+        "x55"
+      ]
+    },
+    {
+      "name": "現代汽車集團",
+      "country": "南韓",
+      "field": "休旅車與油電車",
+      "body": "含現代與起亞，全球第三。市占 7.6%，與第二名福斯只差半個百分點。",
+      "metric": {
+        "label": "2026 上半年銷量",
+        "value": "約 358 萬輛"
+      },
+      "src": [
+        "x27",
+        "x28"
+      ]
+    },
+    {
+      "name": "比亞迪",
+      "country": "中國",
+      "field": "純電與插電混動",
+      "body": "路透說，它與其他中國車廠正在東南亞與歐洲搶走日系車市占。2026 上半年海外賣 78.9 萬輛，增加 68%。",
+      "metric": {
+        "label": "2026 上半年銷量",
+        "value": "約 181 萬輛"
+      },
+      "src": [
+        "x27",
+        "x31"
+      ]
+    },
+    {
+      "name": "通用汽車",
+      "country": "美國",
+      "field": "北美皮卡與休旅車",
+      "body": "2008 年全球銷量首次被豐田超越，2026 上半年市占 4.5%，排第八。兩家在北美搶皮卡與休旅車客人。",
+      "metric": {
+        "label": "2026 上半年銷量",
+        "value": "約 272 萬輛"
+      },
+      "src": [
+        "x27",
+        "x28",
+        "x56"
+      ]
+    },
+    {
+      "name": "本田",
+      "country": "日本",
+      "field": "油電車與轎車",
+      "body": "同樣靠油電車，CR-V 直接對上 RAV4。2026 上半年中國產量少了近四成，北美則增加。",
+      "metric": {
+        "label": "2026 上半年全球產量",
+        "value": "168 萬輛"
+      },
+      "src": [
+        "x29",
+        "x30"
+      ]
+    },
+    {
+      "name": "特斯拉",
+      "country": "美國",
+      "field": "純電休旅車",
+      "body": "Model Y 與 RAV4 爭全球最暢銷車款，英國媒體統計，2025 年 RAV4 以約 101 萬輛小勝。",
+      "metric": {
+        "label": "Model Y 2025 年銷量",
+        "value": "約 99 萬輛"
+      },
+      "src": [
+        "x30"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "沒有特別投票權，也沒有單一控制股東。前兩名是替投資人保管股票的信託銀行。董事長豐田章男個人持有約 2,410 萬股，換算只占約 0.2%。最大企業股東豐田自動織機在 2026 年 5 月把 9.17% 持股賣回給豐田。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "日本 Master Trust 信託銀行",
+        "type": "機構",
+        "pct": 13.08,
+        "note": "信託業務代管，多位投資人合計"
+      },
+      {
+        "name": "日本 Custody 銀行",
+        "type": "機構",
+        "pct": 6.42,
+        "note": "信託業務代管"
+      },
+      {
+        "name": "日本生命保險",
+        "type": "機構",
+        "pct": 5.38,
+        "note": null
+      },
+      {
+        "name": "道富銀行",
+        "type": "機構",
+        "pct": 4.69,
+        "note": null
+      },
+      {
+        "name": "電裝（Denso）",
+        "type": "公司",
+        "pct": 3.82,
+        "note": "豐田集團的零件公司"
+      },
+      {
+        "name": "摩根大通銀行",
+        "type": "機構",
+        "pct": 3.79,
+        "note": null
+      },
+      {
+        "name": "紐約梅隆銀行",
+        "type": "機構",
+        "pct": 3.23,
+        "note": "美國存託憑證的保管人"
+      },
+      {
+        "name": "豐田不動產",
+        "type": "公司",
+        "pct": 2.12,
+        "note": "集團公司，豐田章男任會長"
+      }
+    ],
+    "src": [
+      "x32",
+      "x1"
+    ]
+  },
+  "capital": {
+    "intro": "研發加資本支出從 FY2022 的 2.5 兆日圓增加到 FY2026 的 3.9 兆日圓。FY2026 買回股票暴增，因為豐田花 3.66 兆日圓買下豐田自動織機手上的豐田股份。股利連年增加，FY2026 每股 95 日圓。",
+    "rows": [
+      {
+        "fy": "FY2022",
+        "rnd": 100.4,
+        "capex": 119.9,
+        "buyback": 38.9,
+        "dividend": 64.1
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 92.0,
+        "capex": 118.9,
+        "buyback": 22.2,
+        "dividend": 60.5
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 82.9,
+        "capex": 138.7,
+        "buyback": 75.9,
+        "dividend": 69.8
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 86.7,
+        "capex": 139.5,
+        "buyback": 13.1,
+        "dividend": 77.0
+      },
+      {
+        "fy": "FY2026",
+        "rnd": 100.8,
+        "capex": 158.3,
+        "buyback": 242.2,
+        "dividend": 82.0
+      }
+    ],
+    "note": "財年到 3 月 31 日，用豐田揭露的各年平均匯率 112、135、145、153、151 日圓自行換算。研發是當年支出金額，資本支出不含出租用車輛。買回股票依決議年度歸屬，FY2026 那筆在 2026 年 3 月 31 日至 4 月 27 日收購。FY2027 另核准最多 1.3 兆日圓。",
+    "src": [
+      "x33",
+      "x34",
+      "x35",
+      "x36",
+      "x20"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2026",
+      "name": "豐田自動織機（優先股）",
+      "value": 46.4,
+      "body": "集團約 5.9 兆日圓私有化案。豐田依 2025 年公告的計畫，投資約 7,000 億日圓優先股。",
+      "src": [
+        "x37",
+        "x53"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "Joby Aviation",
+      "value": 8.9,
+      "body": "電動飛行計程車公司。累計承諾金額，2025 年 5 月到位 2.5 億美元，另一筆未見完成公告。",
+      "src": [
+        "x38",
+        "x39"
+      ]
+    },
+    {
+      "year": "2019",
+      "name": "鈴木",
+      "value": 8.8,
+      "body": "以約 960 億日圓取得 4.94% 股權，鈴木也買進約 480 億日圓的豐田股票。",
+      "src": [
+        "x40"
+      ]
+    },
+    {
+      "year": "2021",
+      "name": "Lyft 自駕部門 Level 5",
+      "value": 5.5,
+      "body": "由子公司 Woven Planet 買下，併入後自駕團隊約 1,200 人。",
+      "src": [
+        "x41"
+      ]
+    },
+    {
+      "year": "2016",
+      "name": "大發工業",
+      "value": null,
+      "body": "1998 年起是子公司，2016 年用換股方式全數收購，專做輕型車與小車。",
+      "src": [
+        "x42",
+        "x43"
+      ]
+    },
+    {
+      "year": "2019",
+      "name": "速霸陸",
+      "value": null,
+      "body": "簽約把持股從約 17% 提高到 20%，合作開發純電車平台。",
+      "src": [
+        "x52"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "日野與三菱扶桑合併",
+      "value": null,
+      "body": "卡車子公司日野併入新控股公司 Archion，4 月上市，日野不再列入豐田合併報表。",
+      "src": [
+        "x1",
+        "x44"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "豐田的碳排有 99% 來自公司外部，其中七成是車主開車時排出的。工廠目標是 2035 年碳中和，Lexus 在日本的生產用電，外購部分已全是再生電力。",
+    "items": [
+      {
+        "label": "2025 年自身排放（範疇一加二）",
+        "value": "452 萬公噸",
+        "note": "市場基礎，比前一年少一成",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "label": "2025 年供應鏈與用車排放（範疇三）",
+        "value": "5.09 億公噸",
+        "note": "車主開車占 72%",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "label": "全球工廠再生電力比例",
+        "value": "51%",
+        "note": "原訂 2025 年目標是 25%",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "label": "2025 年能源用量",
+        "value": "205 億度",
+        "note": "含天然氣等燃料，每輛車約 2.3 千度",
+        "src": [
+          "x19"
+        ]
+      },
+      {
+        "label": "2025 年取水量",
+        "value": "3,600 萬公噸",
+        "note": "每生產一輛車約 4 公噸",
+        "src": [
+          "x19"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "油電車不用插電，電從哪裡來？",
+      "a": "兩個來源。引擎運轉時會帶動發電機，把多餘的力氣變成電；踩煞車或放開油門時，車輪反過來帶動馬達發電，把原本變成熱散掉的能量收回電池。電池很小，只用來幫忙起步、加速，所以最終的能量還是來自汽油。想用外部電力就要買插電版。",
+      "src": [
+        "x17"
+      ]
+    },
+    {
+      "q": "豐田為什麼不全力做純電車？",
+      "a": "公司的說法是各地能源條件與用車方式差很多，所以油電、插電、純電、氫能都做，稱為「多元路線」。純電車目前還少，2026 年前 11 月賣 38.8 萬輛，約占 4%。財務長說，先把以油電車為主的 1,000 萬輛體質顧好，再把純電車加上去。",
+      "src": [
+        "x1",
+        "x8",
+        "x54"
+      ]
+    },
+    {
+      "q": "台灣製的 Noah 和 Voxy，為什麼台灣買不到？",
+      "a": "這條產線是為日本開的。日本等車時間太長，豐田才在 2026 年 10 月請桃園的國瑞汽車幫忙。車子是日規右駕，全球目前都沒有左駕版，要在台灣賣得另外開發。和泰汽車到 2026 年 12 月還沒有宣布在台銷售計畫。",
+      "src": [
+        "x45",
+        "x57"
+      ]
+    },
+    {
+      "q": "豐田家族現在還控制豐田嗎？",
+      "a": "從持股看沒有。董事長豐田章男是創辦人的孫子，個人持股換算約 0.2%，也沒有特別投票權。他 2009 到 2023 年當社長，之後兩任社長都不是豐田家的人。集團公司電裝、豐田不動產、愛信合計持股約 7.4%，他兼任豐田不動產會長。",
+      "src": [
+        "x1",
+        "x32",
+        "x60"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "Toyota 是徵圖比賽改來的",
+      "body": "早期車標寫 Toyoda。1936 年公開徵求新標誌後改成 Toyota，念起來較清亮，片假名剛好八畫，在日本象徵好運。",
+      "src": [
+        "x46",
+        "x47"
+      ]
+    },
+    {
+      "title": "學超市管理，卻沒人逛過超市",
+      "body": "1954 年的靈感來自一篇美國飛機廠用超市方式省錢的報導。當時日本超市很少，豐田內部沒人去過，只能照文章推敲。",
+      "src": [
+        "x48"
+      ]
+    },
+    {
+      "title": "豐田市原本不叫豐田市",
+      "body": "總部所在地原名舉母市，1959 年 1 月才改用公司的名字。隔年，最早的舉母工廠也改名為本社工廠。",
+      "src": [
+        "x49"
+      ]
+    },
+    {
+      "title": "1968 年就想做油電車",
+      "body": "豐田最早想用燃氣渦輪引擎搭配電力，但找不到夠好的充電電池，1980 年代初喊停，1990 年代中才為 Prius 重新啟動。",
+      "src": [
+        "x18"
+      ]
+    },
+    {
+      "title": "創辦人曾經研究直升機",
+      "body": "豐田喜一郎 1936 年買了一架法國超小型飛機來研究。1943 年公司做出一架雙座小型直升機的原型機。",
+      "src": [
+        "x50"
+      ]
+    }
+  ],
+  "sources": {
+    "x1": {
+      "title": "Annual Report on Form 20-F for the fiscal year ended March 31, 2026",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/pages/global_toyota/ir/library/sec/20-F_202603_final.pdf",
+      "date": "2026-06-10"
+    },
+    "x2": {
+      "title": "Production Sites – Japan",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/japan.html",
+      "date": "2026-11-05"
+    },
+    "x3": {
+      "title": "Company Outline",
+      "publisher": "Toyota Motor Kyushu, Inc.",
+      "url": "https://toyota-kyushu.com/english/company/profile.html",
+      "date": "2025-04"
+    },
+    "x4": {
+      "title": "Toyota Woven City Officially Launches as a Test Course for the Future of Mobility",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/corporate/43347785.html",
+      "date": "2025-09-25"
+    },
+    "x5": {
+      "title": "Toyota Motor Manufacturing Kentucky",
+      "publisher": "Toyota USA Newsroom",
+      "url": "https://pressroom.toyota.com/facility/toyota-motor-manufacturing-kentucky/",
+      "date": "2026"
+    },
+    "x6": {
+      "title": "Toyota Announces $3.6B Expansion, 2,000 New Jobs at its San Antonio Plant",
+      "publisher": "Toyota USA Newsroom",
+      "url": "https://pressroom.toyota.com/toyota-announces-3-6b-expansion-2000-new-jobs-at-its-san-antonio-plant/",
+      "date": "2026-07-06"
+    },
+    "x7": {
+      "title": "Toyota Charges into U.S. Battery Manufacturing",
+      "publisher": "Toyota USA Newsroom",
+      "url": "https://pressroom.toyota.com/toyota-charges-into-u-s-battery-manufacturing/",
+      "date": "2025-11-12"
+    },
+    "x8": {
+      "title": "Sales, Production, and Export Results for November 2026（含 Excel 明細）",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/company/profile/production-sales-figures/202611.html",
+      "date": "2026-12-24"
+    },
+    "x9": {
+      "title": "Production Sites – Asia, Middle East, and others",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/asia.html",
+      "date": "2026-11-16"
+    },
+    "x10": {
+      "title": "Production Sites – Europe",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/europe.html",
+      "date": "2026-05-08"
+    },
+    "x11": {
+      "title": "Local production in the United Kingdom",
+      "publisher": "75 Years of TOYOTA",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/leaping_forward_as_a_global_corporation/chapter1/section4/item4.html",
+      "date": null
+    },
+    "x12": {
+      "title": "Why Toyota is building its third plant in India",
+      "publisher": "Business Today",
+      "url": "https://www.businesstoday.in/auto/story/why-toyota-is-building-its-third-plant-in-india-530998-2026-05-12",
+      "date": "2026-05-12"
+    },
+    "x13": {
+      "title": "Toyota to Build a New Vehicle Manufacturing Plant in India",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/corporate/44318893.html",
+      "date": "2026-05-11"
+    },
+    "x14": {
+      "title": "Toyota breaks ground on EV, battery plant in Jinshan",
+      "publisher": "Shanghai Municipal Government",
+      "url": "https://english.shanghai.gov.cn/en-ExpressNewsClips-Videos-WhatsNew/20250627/ab551bcc483c4d25801846d2abc6e4ab.html",
+      "date": "2025-06-27"
+    },
+    "x15": {
+      "title": "和泰證實國瑞10月生產Noah、Voxy，台灣觀音廠將回銷日本市場",
+      "publisher": "TVBS 地球黃金線",
+      "url": "https://cars.tvbs.com.tw/car-news/322850",
+      "date": "2026-05-22"
+    },
+    "x16": {
+      "title": "Overview",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/company/profile/overview/",
+      "date": null
+    },
+    "x17": {
+      "title": "精緻可憐複雑怪奇？ THS（トヨタ・ハイブリッド・システム）はどのように動いているのか",
+      "publisher": "Motor Fan",
+      "url": "https://motor-fan.jp/article/1529290/",
+      "date": "2017-10-01"
+    },
+    "x18": {
+      "title": "Development of Prius and Hybrid Strategy",
+      "publisher": "75 Years of TOYOTA",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/leaping_forward_as_a_global_corporation/chapter4/section8/item1_a.html",
+      "date": null
+    },
+    "x19": {
+      "title": "Sustainability Data Book 2026",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/pages/global_toyota/sustainability/report/sdb/sdb26_en.pdf",
+      "date": "2026-09"
+    },
+    "x20": {
+      "title": "FY2027 Second Quarter Financial Results（簡報）",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_presentation_en.pdf",
+      "date": "2026-11-05"
+    },
+    "x21": {
+      "title": "Toyota Production System",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/company/vision-and-philosophy/production-system/",
+      "date": null
+    },
+    "x22": {
+      "title": "Toyota Production System and kanban",
+      "publisher": "75 Years of TOYOTA",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/entering_the_automotive_business/chapter1/section4/item4.html",
+      "date": null
+    },
+    "x23": {
+      "title": "Toyota’s just in time manufacturing faced with disruptive cyberattack",
+      "publisher": "Malwarebytes",
+      "url": "https://www.malwarebytes.com/blog/news/2022/03/toyotas-just-in-time-manufacturing-faced-with-disruptive-cyberattack",
+      "date": "2022-03-02"
+    },
+    "x24": {
+      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "publisher": "Electrek",
+      "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+      "date": "2026-12-22"
+    },
+    "x25": {
+      "title": "福利厚生（新卒向け）",
+      "publisher": "トヨタ自動車 採用情報",
+      "url": "https://recruit.toyota/environment/benefits_saiyo/",
+      "date": null
+    },
+    "x26": {
+      "title": "福利厚生（キャリア向け）",
+      "publisher": "トヨタ自動車 採用情報",
+      "url": "https://recruit.toyota/environment/benefits_career/",
+      "date": null
+    },
+    "x27": {
+      "title": "Global Auto Sales Rankings for First Half of 2026 Released",
+      "publisher": "Internet Info Agency",
+      "url": "https://english.news18a.com/news/english_286144.html",
+      "date": "2026-08"
+    },
+    "x28": {
+      "title": "Three Chinese automakers: BYD, Geely and Chery break into the global top 10",
+      "publisher": "TechNode",
+      "url": "https://technode.com/2026/08/06/three-chinese-automakers-byd-geely-and-chery-break-into-the-global-top-10/",
+      "date": "2026-08-06"
+    },
+    "x29": {
+      "title": "Production, Sales and Export Results for June, 2026",
+      "publisher": "Honda Motor",
+      "url": "https://global.honda/en/newsroom/news/2026/c260730eng.html",
+      "date": "2026-07-30"
+    },
+    "x30": {
+      "title": "The world’s best-selling cars",
+      "publisher": "Auto Express",
+      "url": "https://www.autoexpress.co.uk/best/selling-cars-worlds",
+      "date": "2026-08-12"
+    },
+    "x31": {
+      "title": "Toyota and Nissan in talks on engine cooperation, source says",
+      "publisher": "Reuters（Khaleej Times）",
+      "url": "https://www.khaleejtimes.com/business/toyota-and-nissan-in-talks-on-engine-cooperation-source-says",
+      "date": "2026-12-23"
+    },
+    "x32": {
+      "title": "半期報告書（2026年9月中間期）",
+      "publisher": "トヨタ自動車",
+      "url": "https://global.toyota/pages/global_toyota/ir/library/securities-report/archives/archives_2026_09.pdf",
+      "date": "2026-11-12"
+    },
+    "x33": {
+      "title": "FY2026 Financial Summary（含補充資料）",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_summary_en.pdf",
+      "date": "2026-05-08"
+    },
+    "x34": {
+      "title": "FY2026 Financial Results Presentation",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_4q_presentation_en.pdf",
+      "date": "2026-05-08"
+    },
+    "x35": {
+      "title": "FY2025 Financial Summary（含補充資料）",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2025_4q_summary_en.pdf",
+      "date": "2025-05-08"
+    },
+    "x36": {
+      "title": "FY2023 Financial Summary（含補充資料）",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2023_4q_summary_en.pdf",
+      "date": "2023-05-10"
+    },
+    "x37": {
+      "title": "Toyota Group to Accelerate Collaboration … Through Privatization of Toyota Industries Corporation",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/corporate/42882940.html",
+      "date": "2025-06-03"
+    },
+    "x38": {
+      "title": "Toyota To Invest $500 Million in Joby Aviation",
+      "publisher": "Toyota USA Newsroom",
+      "url": "https://pressroom.toyota.com/toyota-to-invest-500-million-in-joby-aviation/",
+      "date": "2024-10-02"
+    },
+    "x39": {
+      "title": "Joby Aviation Announces Closing of $250 Million Investment",
+      "publisher": "Joby Aviation",
+      "url": "https://ir.jobyaviation.com/news-events/press-releases/detail/130/joby-aviation-announces-closing-of-250-million-investment",
+      "date": "2025-05-27"
+    },
+    "x40": {
+      "title": "Toyota and Suzuki Enter into Capital Alliance Agreement",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/corporate/29375884.html",
+      "date": "2019-08-28"
+    },
+    "x41": {
+      "title": "Woven Planet Holdings Announces Acquisition of Lyft’s Level 5 Division",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/corporate/35244091.html",
+      "date": "2021-04-27"
+    },
+    "x42": {
+      "title": "トヨタ自動車とダイハツ工業、両ブランドで小型車事業強化",
+      "publisher": "トヨタ自動車",
+      "url": "https://global.toyota/en/detail/11038291",
+      "date": "2016-01-29"
+    },
+    "x43": {
+      "title": "有価証券報告書（2026年3月期）",
+      "publisher": "トヨタ自動車",
+      "url": "https://global.toyota/pages/global_toyota/ir/library/securities-report/archives/archives_2026_03.pdf",
+      "date": "2026-06-10"
+    },
+    "x44": {
+      "title": "Japan's New Truck Giant ARCHION Faces Rough Voyage",
+      "publisher": "東洋經濟",
+      "url": "https://toyokeizai.net/articles/-/948767",
+      "date": "2026-06-22"
+    },
+    "x45": {
+      "title": "台灣製Toyota Noah、Voxy 10月投產，國瑞生產日本賣台幣80萬有找",
+      "publisher": "TVBS 地球黃金線",
+      "url": "https://cars.tvbs.com.tw/car-news/340770",
+      "date": "2026-09-02"
+    },
+    "x46": {
+      "title": "Emblem",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/mobility/toyota-brand/emblem/",
+      "date": null
+    },
+    "x47": {
+      "title": "Overall Chronological Table 1931–1940",
+      "publisher": "75 Years of TOYOTA",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1931.html",
+      "date": null
+    },
+    "x48": {
+      "title": "The supermarket method",
+      "publisher": "75 Years of TOYOTA",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section7/item4.html",
+      "date": null
+    },
+    "x49": {
+      "title": "Construction of the Motomachi Plant",
+      "publisher": "75 Years of TOYOTA",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/entering_the_automotive_business/chapter1/section1/item1.html",
+      "date": null
+    },
+    "x50": {
+      "title": "Aircraft research",
+      "publisher": "75 Years of TOYOTA",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section5/item9.html",
+      "date": null
+    },
+    "x51": {
+      "title": "Toyota Announces Full-Scale Renovation of Motomachi Plant",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/corporate/45103686.html",
+      "date": "2026-12-23"
+    },
+    "x52": {
+      "title": "Toyota and Subaru Agree on New Business and Capital Alliance",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/newsroom/corporate/29916271.html",
+      "date": "2019-09-27"
+    },
+    "x53": {
+      "title": "Toyota's tender offer for Toyota Industries ends in success",
+      "publisher": "時事通信社（The Nation）",
+      "url": "https://www.nationthailand.com/news/world/40064211",
+      "date": "2026-03-24"
+    },
+    "x54": {
+      "title": "Q&A Summary of the Second-Quarter Financial Results Briefing for Investors for FY2027",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_qa_en.pdf",
+      "date": "2026-11-05"
+    },
+    "x59": {
+      "title": "Advancement of Toyota Hybrid System II (THS-II)",
+      "publisher": "Toyota Motor Corporation",
+      "url": "https://global.toyota/en/powertrain/ths/",
+      "date": "2016-12-06"
+    },
+    "x60": {
+      "title": "Akio Toyoda",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Akio_Toyoda",
+      "date": null
+    },
+    "x55": {
+      "title": "Toyota Tops Global Auto Sales for the Sixth Consecutive Year",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-data/h02670/",
+      "date": "2026-01-29"
+    },
+    "x56": {
+      "title": "Global financial crisis and Toyota",
+      "publisher": "75 Years of TOYOTA",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/leaping_forward_as_a_global_corporation/chapter5/section1/item3.html",
+      "date": null
+    },
+    "x57": {
+      "title": "國瑞Toyota Noah、Voxy外銷破千，產量超車Yaris Cross跟Town Ace",
+      "publisher": "TVBS 地球黃金線",
+      "url": "https://cars.tvbs.com.tw/car-news/343128",
+      "date": "2026-12-11"
+    }
+  }
+}

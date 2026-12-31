@@ -1,0 +1,19 @@
+{
+  "eras": [["loom", "oldcar", "contract"], ["shelf", "card", "factory", "truck"], ["car", "ship", "handshake"], ["engine", "battery", "globe", "warning"], ["suv", "container", "document", "person"]],
+  "products": [["car"], ["suv"], ["engine", "battery"], ["crown", "car"], ["pickup"], ["mountain", "suv"], ["charger", "bolt"], ["bus", "ship"], ["contract", "coins"]],
+  "milestones": ["loom", "oldcar", "stamp", "bell", "megaphone", "shelf", "store", "factory", "car", "puzzle", "handshake", "crown", "engine", "globe", "medal", "mic", "gavel", "house", "person", "lock"],
+  "strengths": ["battery", "road", "medal", "safe"],
+  "risks": ["container", "map", "tag", "crane2", "document"],
+  "recent": ["calendar", "crane2", "conveyor", "chat", "ship", "warning", "chart", "pickup"],
+  "points": ["handshake", "wallet", "bulb", "stroller", "hardhat"],
+  "upstream": ["fan", "gear", "loom", "bug", "battery", "bolt", "refinery", "mountain", "hammer", "wafer", "gpu", "motor"],
+  "downstream": ["pickup", "store", "handshake", "pin", "suv", "contract"],
+  "steps": ["battery", "hammer", "robotarm", "easel", "conveyor", "key"],
+  "competitors": ["car", "suv", "charger", "pickup", "engine", "bolt"],
+  "deals": ["loom", "drone", "handshake", "taxi", "puzzle", "mountain", "truck"],
+  "faq": ["cable", "signpost", "ship", "crown"],
+  "trivia": ["easel", "cart", "map", "hourglass", "plane"],
+  "footprint": ["factory", "road", "wind", "flame", "drop"],
+  "benefits": ["tower", "house", "key", "stroller", "blocks", "thermometer", "chart", "palm", "clock"],
+  "sites": ["tower", "desk", "crane2", "mountain", "road", "house", "crown", "factory", "pickup", "battery", "car", "wheel", "ship", "conveyor", "hardhat", "charger"]
+}

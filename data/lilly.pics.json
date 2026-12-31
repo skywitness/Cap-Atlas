@@ -1,0 +1,19 @@
+{
+  "eras": [["garage", "pill", "scale"], ["vial", "pen", "microscope", "bell"], ["lipstick", "dna", "flask", "oldpc"], ["broken", "hourglass", "document", "gavel"], ["pen", "scale", "crane2", "crown"]],
+  "products": [["pen"], ["scale"], ["pill"], ["heart", "molecule"], ["calendar", "pen"], ["shield", "fan"], ["drop", "heart"], ["brain"], ["vial", "pen"]],
+  "milestones": ["garage", "vial", "bell", "shield", "dna", "capsule", "cards", "pill", "broken", "chart", "handshake", "gavel", "hourglass", "brain", "scissors", "drop", "scale", "brain", "crown", "factory"],
+  "strengths": ["molecule", "lock", "crane2", "trophy"],
+  "risks": ["tag", "ladder", "gavel", "stamp", "calendar"],
+  "recent": ["newspaper", "globe", "document", "scale", "coins", "chart", "crane2", "calendar"],
+  "points": ["team", "desk", "coins", "gavel", "signpost", "shield"],
+  "upstream": ["flask", "vial", "pen", "factory", "parcel", "pill", "map", "gpu", "contract", "handshake", "hospital"],
+  "downstream": ["truck", "warehouse", "parcel", "house", "contract", "hospital", "globe"],
+  "steps": ["molecule", "vial", "pen", "snow", "store", "calendar"],
+  "competitors": ["pill", "cell", "shield", "brain", "handshake", "calendar"],
+  "deals": ["cell", "hourglass", "flask", "dna", "contract", "molecule", "brain", "heart"],
+  "faq": ["globe", "pill", "factory", "tag"],
+  "trivia": ["pill", "lipstick", "newspaper", "cow", "bank"],
+  "footprint": ["solar", "leaf", "recycle", "bottle", "drop"],
+  "benefits": ["stroller", "heart", "blocks", "calendar", "clock", "coins", "gradcap", "chat", "ticket"],
+  "sites": ["tower", "campus", "dna", "truck", "pen", "barrel", "palm", "molecule", "cell", "flask", "parcel", "pen", "factory", "containers", "globe", "stamp"]
+}

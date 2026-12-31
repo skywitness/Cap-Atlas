@@ -1,0 +1,19 @@
+{
+  "eras": [["garage","rocket","oldpc"],["capsule","rocket","handshake"],["satellite","rocket","dish","coins"],["person","capsule","satellite","laptop"],["bell","brain","datacenter","rocket"]],
+  "products": [["dish","satellite"],["phone","satellite"],["rocket"],["crane2","rocket"],["capsule"],["datacenter","gpu"],["chat","brain"],["megaphone","chat"],["code","robot"]],
+  "milestones": ["garage","globe","rocket","capsule","coins","ladder","recycle","car","satellite","person","contract","router","broken","robotarm","antenna","handshake","bell","code","globe","trophy"],
+  "strengths": ["rocket","chart","clock","safe"],
+  "risks": ["contract","hourglass","key","gavel","flame"],
+  "recent": ["satellite","chip","robotarm","gift","broken","gpu","chart","code"],
+  "points": ["team","wallet","warning","gavel","desk","medal"],
+  "upstream": ["gpu","wafer","package","euv","chip","server","fan","battery","engine","router","module","antenna"],
+  "downstream": ["brain","search","flag","cloud","antenna","plane"],
+  "steps": ["satellite","dish","router","rocket","globe","house"],
+  "competitors": ["flag","satellite","flame","rocket","antenna","datacenter"],
+  "deals": ["brain","code","chat","antenna","signpost","puzzle","umbrella"],
+  "faq": ["pin","mountain","key","sun"],
+  "trivia": ["book","food","film","house","recycle"],
+  "footprint": ["powerplant","warning","drop","satellite"],
+  "benefits": ["tag","calendar","wallet","palm","hospital","stroller","bus","house"],
+  "sites": ["campus","factory","engine","satellite","dish","rocket","capsule","containership","datacenter","powerplant","brain","wafer","crane2","tower","desk","globe"]
+}

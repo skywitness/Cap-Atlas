@@ -567,8 +567,10 @@ CURRENT = [None]
 def build(slug):
     """畫一座島：島體依市值，地標用同名函式（slug 的 - 換成 _），沒有就用 generic。"""
     CURRENT[0] = slug; c = CFG[slug]; z, r = island(c["cap"], c["seed"], c["lo"], c["hi"], shape=c.get("shape"), bands=c.get("bands")); R = base_r(c["cap"])
-    if slug in SKIRT: SKIRT[slug](R)
-    with at((0, 0, z), 0, c.get("zoom", 1.15)): globals().get(slug.replace("-", "_"), generic)(0); EXTRA.get(slug, lambda z: None)(0)
+    import islands2 as I2   # 第二批公司的地標
+    skirt = SKIRT.get(slug) or I2.SKIRT.get(slug)
+    if skirt: skirt(R)
+    with at((0, 0, z), 0, c.get("zoom", 1.15)): (globals().get(slug.replace("-", "_")) or getattr(I2, slug, None) or generic)(0); EXTRA.get(slug, lambda z: None)(0)
     anchor("base", (0, 0, 0)); anchor("front", (R * .7, -R * .7, 0)); return z, r
 
 HULL = ["#C24B3A", "#2F5D8C", "#D98A2B", "#3F7F78", "#7C5BB0"]

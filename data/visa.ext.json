@@ -1,0 +1,1021 @@
+{
+  "slug": "visa",
+  "sites": {
+    "intro": "總部在舊金山，工程團隊散在舊金山灣區、奧斯汀、班加羅爾、新加坡與華沙。真正撐住刷卡的是資料中心，公司 2025 年說共有七座。2026 年起，它在歐洲加蓋據點，回應各國想把支付資料留在當地的要求。",
+    "items": [
+      {
+        "name": "Visa 全球總部",
+        "city": "舊金山",
+        "country": "美國",
+        "lat": 37.776,
+        "lng": -122.39,
+        "kind": "總部",
+        "body": "2024 年 6 月啟用的 13 層大樓，在巨人隊球場對岸，啟用時約 1,000 人進駐，內有創新中心與屋頂平台。",
+        "src": [
+          "xmr",
+          "xwiki"
+        ]
+      },
+      {
+        "name": "Foster City 園區",
+        "city": "福斯特城",
+        "country": "美國",
+        "lat": 37.56,
+        "lng": -122.27,
+        "kind": "研發",
+        "body": "2024 年以前的總部。2019 年的規畫是縮成約 57.5 萬平方英尺，給 3,000 名產品與技術人員使用。",
+        "src": [
+          "xwiki"
+        ]
+      },
+      {
+        "name": "Ashburn 資料中心",
+        "city": "阿什本",
+        "country": "美國",
+        "lat": 39.044,
+        "lng": -77.488,
+        "kind": "資料中心",
+        "body": "占地 44 英畝，牆厚約 46 公分，備用電力 28 MW，燃料夠撐五天。全公司只有 75 人能進核心機房。",
+        "src": [
+          "xeng"
+        ]
+      },
+      {
+        "name": "科羅拉多資料中心",
+        "city": "高地牧場",
+        "country": "美國",
+        "lat": 39.54,
+        "lng": -104.97,
+        "kind": "資料中心",
+        "body": "在丹佛近郊，跟 Ashburn 同步運作。Visa 2009 年說，任一座都能單獨扛下全球交易量。",
+        "src": [
+          "xhr",
+          "xwiki"
+        ]
+      },
+      {
+        "name": "奧斯汀技術中心",
+        "city": "奧斯汀",
+        "country": "美國",
+        "lat": 30.4,
+        "lng": -97.72,
+        "kind": "研發",
+        "body": "2012 年宣布設立的全球資訊科技中心，到 2019 年已租下四棟樓，有近 2,000 名員工。",
+        "src": [
+          "xwiki"
+        ]
+      },
+      {
+        "name": "亞特蘭大辦公室",
+        "city": "亞特蘭大",
+        "country": "美國",
+        "lat": 33.784,
+        "lng": -84.384,
+        "kind": "辦公室",
+        "body": "2023 年啟用，位在中城。當地有 70 多家支付處理公司，離客戶近，也方便招募技術人才。",
+        "src": [
+          "xatl"
+        ]
+      },
+      {
+        "name": "Visa 歐洲總部",
+        "city": "倫敦",
+        "country": "英國",
+        "lat": 51.518,
+        "lng": -0.18,
+        "kind": "辦公室",
+        "body": "目前在帕丁頓。已簽下金絲雀碼頭 One Canada Square 約 30 萬平方英尺、15 年租約，2028 年夏天搬遷。",
+        "src": [
+          "xlon"
+        ]
+      },
+      {
+        "name": "法蘭克福歐元區總部",
+        "city": "法蘭克福",
+        "country": "德國",
+        "lat": 50.11,
+        "lng": 8.68,
+        "kind": "辦公室",
+        "body": "2026 年 5 月宣布設立，管歐元區分公司與中歐團隊，附設歐洲創新中心，監管它的歐洲央行也在這座城市。",
+        "src": [
+          "xeu"
+        ]
+      },
+      {
+        "name": "華沙技術與解決方案中心",
+        "city": "華沙",
+        "country": "波蘭",
+        "lat": 52.23,
+        "lng": 21.0,
+        "kind": "研發",
+        "body": "2027 年 3 月啟用，正在裝修 14 層樓。2023 年的計畫是陸續招募最多 1,500 名技術與產品人員。",
+        "src": [
+          "xeu",
+          "xpol"
+        ]
+      },
+      {
+        "name": "法國資料中心（籌備中）",
+        "city": "大巴黎地區",
+        "country": "法國",
+        "lat": 48.86,
+        "lng": 2.35,
+        "kind": "資料中心",
+        "body": "2026 年 12 月選定，設在既有機房內，預計 2028 年夏天啟用，讓歐盟的交易在歐盟內處理。",
+        "src": [
+          "xfr"
+        ]
+      },
+      {
+        "name": "中東歐、中東與非洲總部",
+        "city": "杜拜",
+        "country": "阿拉伯聯合大公國",
+        "lat": 25.095,
+        "lng": 55.156,
+        "kind": "辦公室",
+        "body": "2021 年啟用，9,290 平方公尺，管約 90 個國家，創新中心裡模擬了商店、捷運與機場貴賓室。",
+        "src": [
+          "xdxb"
+        ]
+      },
+      {
+        "name": "約翰尼斯堡資料中心",
+        "city": "約翰尼斯堡",
+        "country": "南非",
+        "lat": -26.204,
+        "lng": 28.047,
+        "kind": "資料中心",
+        "body": "2025 年 7 月啟用，非洲第一座。屬於 10 億蘭特非洲投資計畫，位置與規模因安全理由不公開。",
+        "src": [
+          "xjoz"
+        ]
+      },
+      {
+        "name": "班加羅爾技術中心",
+        "city": "班加羅爾",
+        "country": "印度",
+        "lat": 12.972,
+        "lng": 77.594,
+        "kind": "研發",
+        "body": "2014 年宣布設立，負責開發讓外部公司接上 VisaNet 的程式介面與開發工具。",
+        "src": [
+          "xblr"
+        ]
+      },
+      {
+        "name": "新加坡解決方案中心",
+        "city": "新加坡",
+        "country": "新加坡",
+        "lat": 1.318,
+        "lng": 103.893,
+        "kind": "研發",
+        "body": "2026 年 11 月公布，位在巴耶利峇，聚集 1,500 多名技術與產品人員，研究 AI、資安與量子運算。",
+        "src": [
+          "xsgp"
+        ]
+      },
+      {
+        "name": "Prisma 與 Newpay",
+        "city": "布宜諾斯艾利斯",
+        "country": "阿根廷",
+        "lat": -34.604,
+        "lng": -58.382,
+        "kind": "辦公室",
+        "body": "2026 年 2 月買下。Prisma 替銀行處理發卡系統，Newpay 經營即時支付與 Banelco 提款機網路。",
+        "src": [
+          "xpri",
+          "xar26"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "刷卡授權",
+      "tag": "支付網路",
+      "lead": "卡片一嗶，訊息就跑去問發卡銀行能不能付，再把答案帶回店裡。",
+      "body": "店家的刷卡機不知道你有沒有錢，只有發卡銀行知道。刷卡機先把卡號、金額與店家資料交給收單銀行，再送進 Visa 的網路 VisaNet。VisaNet 評估盜刷風險，依卡號找到發卡銀行；銀行查過額度或存款，回答准或不准，答案循原路送回刷卡機。Visa 說，它的系統幾毫秒就能處理完自己這一段。這一步只是答應付款，錢要等後面的清算才會移動。",
+      "why": "每過一筆就收一次處理費，2026 財年有 2,813 億筆。一萬四千多家金融機構接上同一個網路，後來者很難從零湊齊。",
+      "diagram": null,
+      "src": [
+        "xar26",
+        "xeng"
+      ]
+    },
+    {
+      "name": "代碼化",
+      "tag": "資料安全",
+      "lead": "手機和網站存的是替代號碼，就算被偷，也拿不到你的真卡號。",
+      "body": "在網路商店存卡號，商家一被駭，16 碼真卡號就外流。代碼化改成發一組替代號碼給手機錢包或網站，付款時連同加密資料一起送出，真卡號不必交給商家。偷到替代號碼的人幾乎用不了。這項技術 2014 年推出，到 2026 年初已有逾 175 億組，是實體卡的三倍多，逾六成線上交易都用它。它需要銀行、錢包與商家一起配合，2025 財年仍有約 16% 的網購要手動輸入卡號。",
+      "why": "Visa 說代碼化最多能讓詐騙率降六成，交易核准率也會提高。銀行少賠錢，商家少掉單，AI 代理付款也建在同一套號碼上。",
+      "diagram": {
+        "type": "compare",
+        "title": "網站存的是什麼號碼",
+        "left": {
+          "title": "存真卡號",
+          "icon": "card",
+          "points": [
+            "網站保管 16 碼真卡號",
+            "網站被駭，卡號跟著外流",
+            "每家網站都是一個破口"
+          ]
+        },
+        "right": {
+          "title": "存替代號碼",
+          "icon": "key",
+          "points": [
+            "網站只拿到替代號碼",
+            "偷走也幾乎用不了",
+            "付款時附上加密資料",
+            "AI 代理也用同一套"
+          ]
+        }
+      },
+      "src": [
+        "xar26",
+        "xtok",
+        "xq1tr"
+      ]
+    },
+    {
+      "name": "即時防詐評分",
+      "tag": "人工智慧",
+      "lead": "每刷一次，電腦在一毫秒內比對幾百項特徵，猜這筆是不是盜刷。",
+      "body": "等客人發現帳單不對，盜刷的人早就跑了，所以判斷要在核准之前做完。Visa Advanced Authorization 把這筆交易跟網路上數十億筆過去的交易比對，官網說它在一毫秒內看 400 項特徵，算出風險分數，交給發卡銀行決定放行、拒絕或再確認身分。Visa 從 1993 年起用類神經網路抓盜刷，近年改用數十億筆交易訓練的大型交易模型來加強。它也會誤判，分數抓太緊，正常客人會被擋在櫃台。",
+      "why": "Visa 說自己的 AI 系統一年擋下逾 400 億美元詐騙。評分也能用在其他品牌的卡片上，收入算在加值服務。",
+      "diagram": {
+        "type": "flow",
+        "title": "核准之前多跑的一道檢查",
+        "steps": [
+          {
+            "icon": "terminal",
+            "label": "收到刷卡請求",
+            "note": "卡號、金額、地點與店家"
+          },
+          {
+            "icon": "search",
+            "label": "比對特徵",
+            "note": "400 項，不到一毫秒"
+          },
+          {
+            "icon": "thermometer",
+            "label": "算出風險分數",
+            "note": "越高越可疑"
+          },
+          {
+            "icon": "bank",
+            "label": "發卡銀行判斷",
+            "note": "放行、拒絕或再驗證"
+          },
+          {
+            "icon": "shield",
+            "label": "擋下盜刷",
+            "note": "結果再拿來訓練模型"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "xvaa",
+        "xfsc2",
+        "xvh",
+        "xar26",
+        "xeng"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "取自 2025 年企業責任報告、委託書與徵才頁。各國內容不同，退休金提撥與學費補助適用美國員工。",
+    "items": [
+      {
+        "cat": "股票與退休",
+        "title": "退休金加倍提撥",
+        "value": "1 配 2",
+        "body": "美國員工每存 1 美元退休金，公司給 2 美元，上限是底薪的 5%。2026 年公司提撥最多 36,000 美元，全數立即歸員工。",
+        "src": [
+          "xcrs",
+          "xpx27"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "新生兒陪伴假",
+        "value": "至少 14 週",
+        "body": "支薪，父母都適用。另有個人與家庭照顧假，以及托育和長輩照顧服務。",
+        "src": [
+          "xcrs"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "生育與收養補助",
+        "value": null,
+        "body": "涵蓋不孕治療、代理孕母與收養，實際內容依所在國家而定。",
+        "src": [
+          "xcrs"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "免費心理諮商",
+        "value": "24 小時",
+        "body": "全球員工隨時可以電話或面對面諮商。美國員工的子女與受扶養人也能免費使用。",
+        "src": [
+          "xcrs"
+        ]
+      },
+      {
+        "cat": "工作方式",
+        "title": "換個地方上班",
+        "value": "每年 4 週",
+        "body": "混合辦公的員工每年最多四週可以在別的地點工作，約九成職位符合資格。",
+        "src": [
+          "xloc",
+          "xcrs"
+        ]
+      },
+      {
+        "cat": "工作方式",
+        "title": "週五下午不開會",
+        "value": null,
+        "body": "公司設有「無會議週五下午」與身心調適時數，實際安排依地區不同。",
+        "src": [
+          "xcrs"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "支薪志工假",
+        "value": "16 小時",
+        "body": "每人每年 16 小時。2025 財年有 11,600 多人參加，累計超過 9.3 萬小時。",
+        "src": [
+          "xcrs"
+        ]
+      },
+      {
+        "cat": "其他",
+        "title": "捐款公司跟著捐",
+        "value": "1 萬美元",
+        "body": "員工捐給合格慈善團體，Visa 基金會等額配捐，每人每年最多 1 萬美元。",
+        "src": [
+          "xcrs"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "學費補助與內部大學",
+        "value": "32.1 萬小時",
+        "body": "2025 財年 Visa University 的授課總時數。美國全職員工到外面進修，也能申請學費補助。",
+        "src": [
+          "xcrs"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "萬事達卡",
+      "country": "美國",
+      "field": "全球卡片網路",
+      "body": "最像 Visa 的對手，同樣只做網路、不發卡。2025 年刷卡額約是 Visa 的六成，筆數約三分之二。",
+      "metric": {
+        "label": "2025 年刷卡額（Visa 14.6 兆）",
+        "value": "8.8 兆美元"
+      },
+      "src": [
+        "xar26",
+        "xmak"
+      ]
+    },
+    {
+      "name": "中國銀聯",
+      "country": "中國",
+      "field": "卡片網路",
+      "body": "在中國居領先地位，海外有 183 個國家與地區可用。雙方也合作：2026 年 2 月宣布，Visa Direct 將能匯款到銀聯簽帳卡。",
+      "metric": {
+        "label": "境外發行的銀聯卡",
+        "value": "近 3 億張"
+      },
+      "src": [
+        "xup",
+        "xar26",
+        "xcnup"
+      ]
+    },
+    {
+      "name": "美國運通",
+      "country": "美國",
+      "field": "高階信用卡",
+      "body": "卡片少、刷得多：1.53 億張卡一年刷 1.9 兆美元，平均每張約 1.2 萬美元，是 Visa 的四倍多。",
+      "metric": {
+        "label": "2025 年刷卡額",
+        "value": "1.9 兆美元"
+      },
+      "src": [
+        "xar26"
+      ]
+    },
+    {
+      "name": "Pix（巴西央行）",
+      "country": "巴西",
+      "field": "即時轉帳",
+      "body": "央行經營的手機轉帳系統，2025 年下半年處理 429 億筆，已超過巴西信用卡、簽帳卡與預付卡加總。",
+      "metric": {
+        "label": "2025 下半年巴西交易筆數占比",
+        "value": "54.7%"
+      },
+      "src": [
+        "xpix"
+      ]
+    },
+    {
+      "name": "UPI（印度）",
+      "country": "印度",
+      "field": "即時轉帳",
+      "body": "銀行帳戶直接互轉的系統，一年筆數已接近 Visa 全球處理量，並開始跟新加坡等國的系統互連。",
+      "metric": {
+        "label": "2025–26 財年交易",
+        "value": "2,416 億筆"
+      },
+      "src": [
+        "xupi",
+        "xar26"
+      ]
+    },
+    {
+      "name": "Capital One（Discover）",
+      "country": "美國",
+      "field": "發卡兼網路",
+      "body": "大型銀行，擁有 Discover 與 Diners Club 兩個網路。Visa 年報說，這種同時直接接觸持卡人與商家的系統，可能更容易適應新規定。",
+      "metric": {
+        "label": "2025 年 Discover 與 Diners 刷卡額",
+        "value": "2,570 億美元"
+      },
+      "src": [
+        "xar26"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "沒有創辦家族，也沒有單一控制者，最大的股東是指數基金公司。比例以在紐約掛牌的 A 股計算，A 股約占全部經濟利益的 93%。其餘 B 股、C 股與特別股沒有掛牌，只能對合併等少數事項投票。董事與主管合計持有不到 1%。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "先鋒集團",
+        "type": "機構",
+        "pct": 9.67,
+        "note": "旗下五個申報單位合計"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 7.35,
+        "note": "2024-02 申報股數，見 2026-12 委託書"
+      },
+      {
+        "name": "道富",
+        "type": "機構",
+        "pct": 4.92,
+        "note": null
+      },
+      {
+        "name": "富達",
+        "type": "機構",
+        "pct": 2.78,
+        "note": "一季增加約 12%"
+      },
+      {
+        "name": "Geode Capital",
+        "type": "機構",
+        "pct": 2.7,
+        "note": null
+      },
+      {
+        "name": "摩根士丹利",
+        "type": "機構",
+        "pct": 2.65,
+        "note": null
+      },
+      {
+        "name": "普徠仕",
+        "type": "機構",
+        "pct": 1.9,
+        "note": "五年減少超過一半"
+      },
+      {
+        "name": "TCI 基金",
+        "type": "機構",
+        "pct": 1.76,
+        "note": "英國避險基金"
+      }
+    ],
+    "src": [
+      "xown",
+      "xpx27"
+    ]
+  },
+  "capital": {
+    "intro": "Visa 不蓋工廠，2026 財年資本支出 16.7 億美元，只占淨營收不到 4%，多用在機房設備與軟體。賺來的錢大多還給股東：五年買回 792 億美元股票，發出 209 億美元股利，加起來比同期淨利還多。",
+    "rows": [
+      {
+        "fy": "FY2022",
+        "rnd": null,
+        "capex": 9.7,
+        "buyback": 115.9,
+        "dividend": 32.0
+      },
+      {
+        "fy": "FY2023",
+        "rnd": null,
+        "capex": 10.6,
+        "buyback": 121.0,
+        "dividend": 37.5
+      },
+      {
+        "fy": "FY2024",
+        "rnd": null,
+        "capex": 12.6,
+        "buyback": 167.1,
+        "dividend": 42.2
+      },
+      {
+        "fy": "FY2025",
+        "rnd": null,
+        "capex": 14.8,
+        "buyback": 183.2,
+        "dividend": 46.3
+      },
+      {
+        "fy": "FY2026",
+        "rnd": null,
+        "capex": 16.7,
+        "buyback": 204.5,
+        "dividend": 51.1
+      }
+    ],
+    "note": "資本支出是購置不動產、設備與技術的現金支出。公司沒有單獨揭露研發費用。買回金額不含存進訴訟託管帳戶的錢（2026 財年約 13 億美元）。",
+    "src": [
+      "xsec",
+      "xar26"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2016",
+      "name": "Visa 歐洲",
+      "value": 200,
+      "body": "買回獨立的歐洲組織。金額是 139 億美元現金加 61 億美元特別股，不含三年後另付的 10 億歐元。",
+      "src": [
+        "xk16"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "BioCatch",
+      "value": 24,
+      "body": "12 月完成。用打字節奏與滑動手勢辨認詐騙，保護 7.6 億名用戶、18 億台裝置。",
+      "src": [
+        "xbio",
+        "xvib"
+      ]
+    },
+    {
+      "year": "2010",
+      "name": "Cybersource",
+      "value": 20,
+      "body": "網路商家收款系統，旗下有 Authorize.net，現在是 Visa 收款平台的核心。",
+      "src": [
+        "xcywk",
+        "xar26"
+      ]
+    },
+    {
+      "year": "2022",
+      "name": "Tink",
+      "value": 19,
+      "body": "瑞典開放銀行公司，讓 App 在客人同意後讀取銀行帳戶、直接從帳戶付款。",
+      "src": [
+        "xk22",
+        "xar26"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Prisma 與 Newpay",
+      "value": 15,
+      "body": "阿根廷的發卡處理與即時支付公司，2 月完成，仍待當地競爭主管機關審查。",
+      "src": [
+        "xar26",
+        "xpri"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "Featurespace",
+      "value": 9.46,
+      "body": "英國 AI 防詐公司，即時分析帳戶行為是否反常，併入風險與資安服務。",
+      "src": [
+        "xar25",
+        "xar26"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "Pismo",
+      "value": 9.29,
+      "body": "雲端銀行核心與發卡系統，2026 年拿下富國銀行，客戶遍及 28 國。",
+      "src": [
+        "xar25",
+        "xq4tr",
+        "xq2tr"
+      ]
+    },
+    {
+      "year": "2021",
+      "name": "Currencycloud",
+      "value": 8.93,
+      "body": "跨境匯款與換匯平台，併入 Visa Direct。金額含 Visa 原本就持有的股份。",
+      "src": [
+        "xk22",
+        "xar26"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "沒有工廠，自身排放大多來自資料中心與辦公室。用電 2019 年以來增加 25%，靠購電合約與憑證換成再生能源，帳面排放才降下來。供應商的排放是自身的 47 倍。",
+    "items": [
+      {
+        "label": "2025 財年用電量",
+        "value": "2.19 億度",
+        "note": "資料中心占三分之二",
+        "src": [
+          "xcrs"
+        ]
+      },
+      {
+        "label": "再生能源占用電比例",
+        "value": "100%",
+        "note": "含購電合約與能源憑證",
+        "src": [
+          "xcrs"
+        ]
+      },
+      {
+        "label": "2025 財年自身排放（範疇一加二）",
+        "value": "1.3 萬公噸",
+        "note": "依購電合約計算，比 2019 財年少 70%",
+        "src": [
+          "xcrs"
+        ]
+      },
+      {
+        "label": "2025 財年供應鏈排放（範疇三）",
+        "value": "61.1 萬公噸",
+        "note": "85% 來自採購商品與服務",
+        "src": [
+          "xcrs"
+        ]
+      },
+      {
+        "label": "2025 財年取水量",
+        "value": "4.1 億公升",
+        "note": "37% 是回收水",
+        "src": [
+          "xcrs"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "刷卡手續費都被 Visa 賺走了嗎？",
+      "a": "沒有。商家付的手續費由收單機構訂，其中一部分是交換費，付給發卡銀行。Visa 另外向兩邊的銀行收網路費，跟交換費分開計算。用 2026 財年的淨營收除以刷卡額，約是 0.29%，等於每刷 1,000 元，Visa 拿到將近 3 元，這裡面還含顧問與防詐服務的收入。",
+      "src": [
+        "xar26"
+      ]
+    },
+    {
+      "q": "Visa 跟萬事達卡差在哪裡？",
+      "a": "對持卡人差別不大。兩家都只經營網路，卡片由銀行發行，利率、額度與回饋也是銀行決定。主要差在規模：2025 年 Visa 刷了 14.6 兆美元、3,360 億筆，萬事達卡 8.8 兆美元、2,230 億筆。真正有感的是商家選邊，例如美國好市多 2016 年起改收 Visa。",
+      "src": [
+        "xar26",
+        "xcos"
+      ]
+    },
+    {
+      "q": "發卡銀行當機，卡還刷得過嗎？",
+      "a": "有機會。銀行沒回應時，Visa 可以先代為決定准不准。公司說在南非，用 AI 判斷的核准率約 86%，只靠固定規則約 4%。反過來，Visa 自己出問題就麻煩了：2018 年 6 月歐洲當機約 10 小時，520 萬筆交易失敗，英國持卡人受影響最多。",
+      "src": [
+        "xar26",
+        "xreg"
+      ]
+    },
+    {
+      "q": "穩定幣和 AI 會讓 Visa 沒生意嗎？",
+      "a": "公司自己把穩定幣列為可能的競爭者，做法是先接進來。2026 財年穩定幣卡刷了 100 億美元，不到全部刷卡額的 0.1%；AI 代理付款也才起步。眼前分量更大的對手，是巴西 Pix、印度 UPI 這類政府支持的即時轉帳，民眾用手機就能付，不必經過卡片網路。",
+      "src": [
+        "xar26",
+        "xpix",
+        "xupi"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "連狗都收到過信用卡",
+      "body": "1958 年起美國銀行大量寄卡，記者 Joe Nocera 說，有過世的人和狗收到卡片。美國國會 1970 年立法，禁止把信用卡寄給沒有申請的人。",
+      "src": [
+        "xpi99",
+        "xcry"
+      ]
+    },
+    {
+      "title": "為了防對手，卡片中間打洞",
+      "body": "早期各家銀行各做各的。Dee Hock 回憶，有家銀行在卡片正中央打洞，商家的壓卡機裝上鋼釘，別家的卡就放不進去。",
+      "src": [
+        "xaba"
+      ]
+    },
+    {
+      "title": "打造 Visa 的人不愛借錢",
+      "body": "Dee Hock 接下信用卡業務前，已經跟太太約好，除了房貸不借任何錢。他對信用卡沒興趣，只是答應老闆試試看。",
+      "src": [
+        "xaba"
+      ]
+    },
+    {
+      "title": "屋頂撐得住 6 公尺的雪",
+      "body": "Ashburn 資料中心的屋頂厚約 61 公分、面積 8.5 英畝，外牆耐得住時速約 270 公里的風。Visa 說當地根本下不了這麼多雪。",
+      "src": [
+        "xeng"
+      ]
+    },
+    {
+      "title": "卡片上那隻鴿子",
+      "body": "1983 年起，多數 Visa 卡貼上鴿子雷射圖案，轉動時會變化，用來防偽。舊卡放到紫外線燈下，還會再浮出另一隻鴿子。",
+      "src": [
+        "xwiki"
+      ]
+    }
+  ],
+  "sources": {
+    "xar26": {
+      "title": "Visa Annual Report 2026 (Form 10-K)",
+      "publisher": "Visa",
+      "url": "https://s29.q4cdn.com/385744025/files/doc_downloads/2026/AR/V_AR_2027_WO84_WR-85.pdf",
+      "date": "2026-11-05"
+    },
+    "xq4tr": {
+      "title": "Visa Q4 2026 Earnings Call (Corrected Transcript)",
+      "publisher": "Visa／FactSet",
+      "url": "https://s1.q4cdn.com/050606653/files/doc_financials/2026/q4/V-US-CORRECTED-TRANSCRIPT-Visa-Inc-V-US-Q4-2026-Earnings-Call-27-October-2026-500-ET-PM.pdf",
+      "date": "2026-10-27"
+    },
+    "xq2tr": {
+      "title": "Visa Q2 2026 Earnings Call (Corrected Transcript)",
+      "publisher": "Visa／FactSet",
+      "url": "https://s1.q4cdn.com/050606653/files/doc_financials/2026/q2/CORRECTED-TRANSCRIPT_-Visa-Inc-V-US-Q2-2026-Earnings-Call-28-April-2026-5_00-PM-ET-4.pdf",
+      "date": "2026-04-28"
+    },
+    "xq1tr": {
+      "title": "Visa Q1 2026 Earnings Call (Corrected Transcript)",
+      "publisher": "Visa／FactSet",
+      "url": "https://s1.q4cdn.com/050606653/files/doc_financials/2026/q1/CORRECTED-TRANSCRIPT_-Visa-Inc-V-US-Q1-2026-Earnings-Call-29-January-2026-5_00-PM-ET.pdf",
+      "date": "2026-01-29"
+    },
+    "xpx27": {
+      "title": "Visa 2027 Proxy Statement",
+      "publisher": "Visa",
+      "url": "https://s1.q4cdn.com/050606653/files/doc_financials/2026/ar/V_PXY_2027_WKV_WO82_WR.pdf",
+      "date": "2026-12-09"
+    },
+    "xcrs": {
+      "title": "2025 Corporate Responsibility & Sustainability Report",
+      "publisher": "Visa",
+      "url": "https://corporate.visa.com/content/dam/VCOM/corporate/about-visa/documents/2025-visa-corporate-responsibility-and-sustainability-report.pdf",
+      "date": null
+    },
+    "xsec": {
+      "title": "Company Facts: Visa Inc. (XBRL)",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json",
+      "date": "2026-11-05"
+    },
+    "xvh": {
+      "title": "History of Visa",
+      "publisher": "Visa",
+      "url": "https://africa.visa.com/about-visa/our_business/history-of-visa.html",
+      "date": null
+    },
+    "xpi99": {
+      "title": "The Fresno Drop",
+      "publisher": "99% Invisible",
+      "url": "https://99percentinvisible.org/episode/the-fresno-drop/transcript",
+      "date": null
+    },
+    "xwiki": {
+      "title": "Visa Inc.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
+      "date": null
+    },
+    "xcywk": {
+      "title": "Cybersource",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/CyberSource",
+      "date": null
+    },
+    "xaba": {
+      "title": "Nine Young Bankers Who Changed America: Dee Hock",
+      "publisher": "ABA Banking Journal",
+      "url": "https://bankingjournal.aba.com/2017/06/nine-young-bankers-who-changed-america-dee-hock",
+      "date": "2017-06"
+    },
+    "xcry": {
+      "title": "Pragmatic Security: the history of the Visa card",
+      "publisher": "Cryptosmith",
+      "url": "https://cryptosmith.com/?p=318",
+      "date": "2009-11-10"
+    },
+    "xtok": {
+      "title": "Visa Issues 10 Billionth Token, Generating $40 Billion in Incremental E-commerce Globally",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2024/Visa-Issues-10-Billionth-Token-Generating-40-Billion-in-Incremental-E-commerce-Globally/default.aspx",
+      "date": "2024-06-04"
+    },
+    "xreg": {
+      "title": "Visa fingers 'very rare' data centre switch glitch for payment meltdown",
+      "publisher": "The Register",
+      "url": "https://www.theregister.com/2018/06/19/visa_pins_payment_problems_on_very_rare_fault_in_data_centre_switch/",
+      "date": "2018-06-19"
+    },
+    "xloc": {
+      "title": "Key Corporate Visa Locations",
+      "publisher": "Visa Careers",
+      "url": "https://corporate.visa.com/en/careers/locations.html",
+      "date": null
+    },
+    "xdxb": {
+      "title": "Visa sets up regional headquarters in Dubai",
+      "publisher": "The National",
+      "url": "https://www.thenationalnews.com/business/money/2021/11/08/visa-sets-up-regional-headquarters-in-dubai/",
+      "date": "2021-11-08"
+    },
+    "xeu": {
+      "title": "Visa Strengthens Long-Term Commitment to Europe with New €500m Investment in Regional Infrastructure, Growth and Innovation",
+      "publisher": "Visa",
+      "url": "https://www.visa.co.uk/about-visa/newsroom/press-releases.3450557.html",
+      "date": "2026-05-27"
+    },
+    "xcos": {
+      "title": "Costco Enters Into a Long Term Co-Brand Credit Card Agreement With Citi and an Acceptance and Co-Brand Agreement With Visa",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2015/Costco-Enters-Into-a-Long-Term-Co-Brand-Credit-Card-Agreement-With-Citi-and-an-Acceptance-and-Co-Brand-Agreement-With-Visa/default.aspx",
+      "date": "2015-03"
+    },
+    "xpix": {
+      "title": "Pix lidera pagamentos no Brasil com 54,7% das transações, diz Banco Central",
+      "publisher": "Band",
+      "url": "https://www.band.com.br/economia/noticias/pix-lidera-pagamentos-no-brasil-com-547-das-transacoes-diz-banco-central-202604081055",
+      "date": "2026-04-08"
+    },
+    "xfr": {
+      "title": "Visa chooses France for EU data centre",
+      "publisher": "Visa",
+      "url": "https://corporate.visa.com/en/sites/visa-perspectives/company-news/visa-chooses-france-for-eu-data-centre.html",
+      "date": "2026-12-10"
+    },
+    "xbio": {
+      "title": "Visa Completes Acquisition of BioCatch",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-Completes-Acquisition-of-BioCatch/default.aspx",
+      "date": "2026-12-01"
+    },
+    "xeng": {
+      "title": "The heart of Visa: inside the engine of global commerce",
+      "publisher": "Visa",
+      "url": "https://corporate.visa.com/en/sites/visa-perspectives/security-trust/inside-visa-global-commerce-engine.html",
+      "date": "2025-10-29"
+    },
+    "xk16": {
+      "title": "Visa Inc. Form 10-K FY2016",
+      "publisher": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001403161/000140316116000058/v093016.htm",
+      "date": "2016-11"
+    },
+    "xvib": {
+      "title": "Visa to Acquire BioCatch",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-to-Acquire-BioCatch/default.aspx",
+      "date": "2026-08-03"
+    },
+    "xmak": {
+      "title": "Mastercard Incorporated Form 10-K FY2025",
+      "publisher": "Mastercard",
+      "url": "https://s25.q4cdn.com/479285134/files/doc_financials/2025/q4/MA-12-31-2025-10-K-as-filed-with-standard-exhibits.pdf",
+      "date": "2026-02-11"
+    },
+    "xmr": {
+      "title": "The future of work and commerce meet at Mission Rock",
+      "publisher": "Visa",
+      "url": "https://corporate.visa.com/en/sites/visa-perspectives/company-news/mission-rock-market-support-center.html",
+      "date": "2024-06-07"
+    },
+    "xhr": {
+      "title": "Visa Opens New Data Center in the U.S.",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2009/Visa-Opens-New-Data-Center-in-the-US/default.aspx",
+      "date": "2009"
+    },
+    "xatl": {
+      "title": "The importance of local presence in a global marketplace",
+      "publisher": "Visa",
+      "url": "https://usa.visa.com/visa-everywhere/blog/bdp/2023/02/06/the-importance-of-1675719644758.html",
+      "date": "2023-02-08"
+    },
+    "xlon": {
+      "title": "Visa relocates European headquarters to London's Canary Wharf",
+      "publisher": "RTÉ",
+      "url": "https://www.rte.ie/news/business/2025/1205/1547398-visa-moves-european-hq-to-canary-wharf",
+      "date": "2025-12-05"
+    },
+    "xpol": {
+      "title": "Visa Plans New Global Technology and Product Hub in Poland to Support 24/7 Development Model for Innovation",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2023/Visa-Plans-New-Global-Technology-and-Product-Hub-in-Poland-to-Support-247-Development-Model-for-Innovation/default.aspx",
+      "date": "2023"
+    },
+    "xjoz": {
+      "title": "Visa opens its first South African data centre",
+      "publisher": "TechCentral",
+      "url": "https://techcentral.co.za/visa-first-south-african-data-centre/267234/",
+      "date": "2025-07-23"
+    },
+    "xblr": {
+      "title": "Visa Selects Bangalore as Site for New Technology Center",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2014/Visa-Selects-Bangalore-as-Site-for-New-Technology-Center/default.aspx",
+      "date": "2014"
+    },
+    "xsgp": {
+      "title": "Visa establishes global capability hubs in Singapore to build the future of global commerce",
+      "publisher": "The Asian Banker",
+      "url": "https://www.theasianbanker.com/press-releases/visa-establishes-global-capability-hubs-in-singapore-to-build-the-future-of-global-commerce",
+      "date": "2026-11-05"
+    },
+    "xpri": {
+      "title": "Visa Completes Acquisition of Prisma and Newpay",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-Completes-Acquisition-of-Prisma-and-Newpay/default.aspx",
+      "date": "2026-02-27"
+    },
+    "xvaa": {
+      "title": "Visa Protect risk solutions optimize authorization performance",
+      "publisher": "Visa",
+      "url": "https://www.visa.com/en-us/solutions/secure-card-payments",
+      "date": null
+    },
+    "xfsc2": {
+      "title": "What is fraud scoring",
+      "publisher": "Visa",
+      "url": "https://www.visa.com/en-us/thought-leadership/risk-fraud/what-is-fraud-scoring",
+      "date": null
+    },
+    "xown": {
+      "title": "Who Holds Visa (V)? Top 13F Holders at Q3 2026",
+      "publisher": "sec-api.io",
+      "url": "https://sec-api.io/insights/who-holds-visa-v-top-13f-holders-at-q3-2026-vanguard-9-7-class-a-92-6-of-economic-interest-sec-filing-analysis",
+      "date": "2026-12-14"
+    },
+    "xup": {
+      "title": "UnionPay at Davos 2026: Showcasing China's Economic Resilience for a New Global Development Blueprint",
+      "publisher": "China UnionPay／PR Newswire",
+      "url": "https://tools.prnewswire.com/en-us/live/20823/release/20260126EN70816",
+      "date": "2026-01-26"
+    },
+    "xupi": {
+      "title": "UPI completes 10 glorious years, Emerges as World’s Largest Real-Time Payments Platform",
+      "publisher": "印度新聞資訊局（PIB）",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2257087",
+      "date": "2026-04-30"
+    },
+    "xar25": {
+      "title": "Visa Fiscal 2025 Annual Report (Form 10-K)",
+      "publisher": "Visa",
+      "url": "https://s29.q4cdn.com/385744025/files/doc_downloads/2025/Visa-Fiscal-2025-Annual-Report.pdf",
+      "date": "2025-11-06"
+    },
+    "xk22": {
+      "title": "Visa Inc. Form 10-K FY2022",
+      "publisher": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316122000081/v-20220930.htm",
+      "date": "2022-11"
+    },
+    "xcnup": {
+      "title": "Visa Direct and UnionPay International Will Extend Global Money Movement Network to Billions of Cards in Chinese Mainland",
+      "publisher": "Visa",
+      "url": "https://investor.visa.com/news/news-details/2026/Visa-Direct-and-UnionPay-International-Will-Extend-Global-Money-Movement-Network-to-Billions-of-Cards-in-Chinese-Mainland/default.aspx",
+      "date": "2026-02-03"
+    }
+  }
+}

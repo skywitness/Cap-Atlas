@@ -1,0 +1,1113 @@
+{
+  "slug": "cocacola",
+  "sites": {
+    "intro": "總部與北美團隊在亞特蘭大，濃縮液與糖漿由 30 座自家工廠生產，再送往各國。整個體系有 950 多座生產設施，多數屬於獨立裝瓶商，下面也列入幾座代表性的夥伴工廠。",
+    "items": [
+      {
+        "name": "可口可樂全球總部",
+        "city": "亞特蘭大",
+        "country": "美國",
+        "lat": 33.771,
+        "lng": -84.397,
+        "kind": "總部",
+        "body": "占地 35 英畝，29 層大樓從 1979 年用到現在，約 3,100 人上班，北美團隊與工程單位也在這裡。",
+        "src": [
+          "xk25",
+          "xloc",
+          "xfox"
+        ]
+      },
+      {
+        "name": "可口可樂博物館（World of Coca-Cola）",
+        "city": "亞特蘭大",
+        "country": "美國",
+        "lat": 33.763,
+        "lng": -84.393,
+        "kind": "樂園",
+        "body": "2007 年搬到現址的企業博物館，可以試喝約 60 種各國口味，祕方金庫也在館內展示。",
+        "src": [
+          "xwworld",
+          "xwck"
+        ]
+      },
+      {
+        "name": "第一家裝瓶公司所在地",
+        "city": "查塔努加",
+        "country": "美國",
+        "lat": 35.046,
+        "lng": -85.309,
+        "kind": "生產",
+        "body": "1899 年兩名當地律師拿到裝瓶權後，在這裡成立可口可樂第一個裝瓶事業。",
+        "src": [
+          "xus140",
+          "xbottle"
+        ]
+      },
+      {
+        "name": "fairlife 韋伯斯特廠",
+        "city": "韋伯斯特",
+        "country": "美國",
+        "lat": 43.212,
+        "lng": -77.43,
+        "kind": "生產",
+        "body": "紐約州新廠，投資 6.5 億美元，2026 年投產，全開後每天可處理 500 萬到 600 萬磅牛奶。",
+        "src": [
+          "xwebster",
+          "xwfair"
+        ]
+      },
+      {
+        "name": "fairlife 庫珀斯維爾廠",
+        "city": "庫珀斯維爾",
+        "country": "美國",
+        "lat": 43.064,
+        "lng": -85.935,
+        "kind": "生產",
+        "body": "密西根州，2013 年啟用的第一座 fairlife 工廠，正在加兩條產線，預計 2028 年初完工。",
+        "src": [
+          "xwfair"
+        ]
+      },
+      {
+        "name": "Ballina 濃縮液廠",
+        "city": "巴利納",
+        "country": "愛爾蘭",
+        "lat": 54.115,
+        "lng": -9.155,
+        "kind": "生產",
+        "body": "400 多名員工，濃縮液賣到四大洲。2023 年成為可口可樂第一座獲選「燈塔工廠」的據點。",
+        "src": [
+          "xmayo",
+          "xwef"
+        ]
+      },
+      {
+        "name": "布魯塞爾研發中心",
+        "city": "布魯塞爾",
+        "country": "比利時",
+        "lat": 50.833,
+        "lng": 4.307,
+        "kind": "研發",
+        "body": "2000 年啟用，80 多名科學家與專家，每年開發約 300 種新配方、包裝與配送方案。",
+        "src": [
+          "xbrx",
+          "xrd"
+        ]
+      },
+      {
+        "name": "Costa 烘豆廠",
+        "city": "巴西爾登",
+        "country": "英國",
+        "lat": 51.576,
+        "lng": 0.489,
+        "kind": "生產",
+        "body": "2017 年花 3,800 萬英鎊興建，年烘豆量從 1.1 萬公噸拉高到 4.5 萬公噸。",
+        "src": [
+          "xwcosta"
+        ]
+      },
+      {
+        "name": "CCEP 根斯哈根裝瓶廠",
+        "city": "路德維希斯費爾德",
+        "country": "德國",
+        "lat": 52.32,
+        "lng": 13.3,
+        "kind": "生產",
+        "body": "裝瓶商 CCEP 的工廠，三條產線。2024 年換上吹瓶充填一體機，每小時約 3 萬支大瓶裝。",
+        "src": [
+          "xkrones"
+        ]
+      },
+      {
+        "name": "大士濃縮液廠",
+        "city": "新加坡",
+        "country": "新加坡",
+        "lat": 1.3,
+        "lng": 103.63,
+        "kind": "生產",
+        "body": "替 24 個亞太市場做濃縮液，用機械手臂搬原料袋，2021 年以來產出增加 28%。",
+        "src": [
+          "xedb"
+        ]
+      },
+      {
+        "name": "太古可口可樂桃園廠",
+        "city": "桃園",
+        "country": "台灣",
+        "lat": 24.99,
+        "lng": 121.32,
+        "kind": "生產",
+        "body": "獨立裝瓶商太古經營，2025 年投入擴充產能，廠區內設有「可口可樂世界」展館。",
+        "src": [
+          "xswire",
+          "xtvbs"
+        ]
+      },
+      {
+        "name": "東京研發中心",
+        "city": "東京",
+        "country": "日本",
+        "lat": 35.66,
+        "lng": 139.7,
+        "kind": "研發",
+        "body": "全球六大研發據點之一。日本賣得好的 Georgia 咖啡與綾鷹茶，都是可口可樂旗下品牌。",
+        "src": [
+          "xrd",
+          "xk25",
+          "xwco"
+        ]
+      },
+      {
+        "name": "上海研發中心",
+        "city": "上海",
+        "country": "中國",
+        "lat": 31.23,
+        "lng": 121.47,
+        "kind": "研發",
+        "body": "全球六大研發據點之一。中國與墨西哥、巴西、印度同列美國以外四大市場，合占銷量 33%。",
+        "src": [
+          "xrd",
+          "xk25"
+        ]
+      },
+      {
+        "name": "Coca-Cola FEMSA 總公司",
+        "city": "墨西哥城",
+        "country": "墨西哥",
+        "lat": 19.433,
+        "lng": -99.133,
+        "kind": "辦公室",
+        "body": "全球最大可口可樂裝瓶商，旗下 56 座工廠、9.3 萬名員工，服務 2.76 億名消費者。",
+        "src": [
+          "xkof"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "汽水裝瓶線",
+      "tag": "裝瓶製程",
+      "lead": "把小瓶胚吹成瓶子，灌進有氣的可樂，再封蓋貼標，一氣呵成。",
+      "body": "裝瓶線把調配、灌氣、吹瓶、充填與貼標接成一條。濃縮液先加糖或代糖做成糖漿，再和除過氣的水按比例混合，餐廳現調常用 1 份糖漿配 5 份水。接著高壓打入二氧化碳，可樂類約是液體體積的 3.5 倍。另一頭，試管狀的塑膠瓶胚加熱後，用壓縮空氣吹成瓶子，直接送進充填機灌滿、封蓋、貼標。德國一座工廠 2024 年換上的機組，每小時做約 3 萬支大瓶裝。難處在壓力：二氧化碳不易溶於水，壓力一放就變成氣泡跑掉。",
+      "why": "裝瓶線多由獨立裝瓶商投資與經營。可口可樂賣的是最前端的濃縮液，2025 年占營收 59%，毛利率也比成品飲料高。",
+      "diagram": null,
+      "src": [
+        "xkhs",
+        "xfs1",
+        "xwsoft",
+        "xwblow",
+        "xkrones",
+        "xk25"
+      ]
+    },
+    {
+      "name": "微量調配飲料機",
+      "tag": "餐廳現調",
+      "lead": "把香料濃縮進小卡匣，客人點什麼，機器就當場滴幾滴混出來。",
+      "body": "傳統飲料機一種口味配一袋糖漿，一台大約只能放八種。2009 年推出的 Freestyle 把糖漿拆開：水和甜味劑另外供應，香料高度濃縮，裝進約 1.4 公升的小包。客人在觸控螢幕點選，精密幫浦只抽出極少量，這套技術原本用來控制藥物劑量。最難的是不能串味，工程師設計出讓原料在空中相遇的噴嘴，混好才落進杯子。一台能調出一百多種飲料，也會把點單資料傳回亞特蘭大總部。",
+      "why": "同樣的占地能賣更多口味，餐廳不必多擺機器。點單資料也讓公司看出哪些混搭受歡迎，用來開發新配方。",
+      "diagram": {
+        "type": "flow",
+        "title": "一杯飲料怎麼現場調出來",
+        "steps": [
+          {
+            "icon": "phone",
+            "label": "觸控點單",
+            "note": "一百多種飲料可選"
+          },
+          {
+            "icon": "drop",
+            "label": "精密幫浦",
+            "note": "只抽出極少量濃縮香料"
+          },
+          {
+            "icon": "funnel",
+            "label": "空中混合",
+            "note": "原料不碰在一起，避免串味"
+          },
+          {
+            "icon": "cup",
+            "label": "落進杯子",
+            "note": "和水、甜味劑一起完成"
+          },
+          {
+            "icon": "cloud",
+            "label": "回傳資料",
+            "note": "總部知道各地點了什麼"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "xfs1",
+        "xfs2",
+        "xfs3",
+        "xfs5"
+      ]
+    },
+    {
+      "name": "牛奶超過濾",
+      "tag": "乳品加工",
+      "lead": "讓牛奶流過多層濾膜，留住蛋白質，把一半的糖擋在外面。",
+      "body": "一般牛奶的蛋白質和糖是綁在一起賣的。fairlife 先分離奶油，再讓牛奶流過多層濾膜，蛋白質與鈣留下來濃縮，部分乳糖跟著濾掉，最後加入乳糖酶，把剩下的乳糖分解掉。全程不添加蛋白粉，再經加熱、均質後裝瓶。和一般牛奶比，蛋白質多 50%，糖少 50%。限制有兩個：高溫殺菌與高蛋白讓剛開瓶時有點味道；公司主管上市時說，售價會是一般牛奶的兩倍。也有營養師認為，多數美國人的蛋白質本來就吃得夠。",
+      "why": "牛奶本來難賣高價，過濾後成了高蛋白產品線，公司為此蓋新廠、擴產能，2025 年付清最後一筆 61.7 億美元收購尾款。",
+      "diagram": {
+        "type": "compare",
+        "title": "同樣是牛奶，差在哪裡",
+        "left": {
+          "title": "一般牛奶",
+          "icon": "cow",
+          "points": [
+            "加熱、均質後裝瓶",
+            "保留原本的糖",
+            "含乳糖"
+          ]
+        },
+        "right": {
+          "title": "超過濾牛奶",
+          "icon": "funnel",
+          "points": [
+            "蛋白質多 50%",
+            "糖少 50%",
+            "加乳糖酶，去除乳糖"
+          ]
+        }
+      },
+      "src": [
+        "xflw",
+        "xflq",
+        "xwfair",
+        "xk25"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下多適用美國正職員工，取自公司公開的福利網站，2026 年底查閱。其他國家依當地規定與慣例另訂。",
+    "items": [
+      {
+        "cat": "育兒與家庭",
+        "title": "有薪育嬰假",
+        "value": "8 週",
+        "body": "爸爸和媽媽都能請。生產、收養或寄養安置後，最多有 8 週有薪假陪新到的孩子。",
+        "src": [
+          "xlife"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "收養與代孕補助",
+        "value": "1 萬美元",
+        "body": "符合資格的正職員工，每個孩子最多核銷 1 萬美元收養或代孕費用，孩子年齡上限 18 歲。",
+        "src": [
+          "xlife"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "特休隨年資增加",
+        "value": "15–30 天",
+        "body": "年資 1 到 9 年有 15 天，10 年 20 天，20 年 25 天，30 年以上 30 天，每年還可自費多買 5 天。",
+        "src": [
+          "xlife"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "有薪假日自己挑 5 天",
+        "value": "12 天",
+        "body": "每年 12 天有薪假日，其中 7 天全公司統一放，5 天由員工自選日期。",
+        "src": [
+          "xlife"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "401(k) 公司加碼",
+        "value": "3.5%",
+        "body": "員工存下薪水的 6%，公司就補 3.5%，立刻歸員工所有。補助款會先放進可口可樂股票基金。",
+        "src": [
+          "xfin"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "公司全額付的退休金",
+        "value": "5.5%",
+        "body": "現金餘額制，公司每月存入薪資的 5.5%，另加最低 3.8% 年息，做滿一年就歸自己。",
+        "src": [
+          "xfin"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "買自家股票，買一送一",
+        "value": "2,000 美元",
+        "body": "員工購股計畫一比一配股，每年最多送 2,000 美元，買進的股票要抱滿 12 個月才拿得到。",
+        "src": [
+          "xfin"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "免費諮商與教練",
+        "value": "各 8 次",
+        "body": "本人與每位同住家人，每年各有 8 次保密諮商、8 次生活教練課，24 小時都能打電話。",
+        "src": [
+          "xlife"
+        ]
+      },
+      {
+        "cat": "飲食與交通",
+        "title": "總部園區像小鎮",
+        "value": null,
+        "body": "亞特蘭大園區有診所、藥局、健身房、乾洗與信用合作社，餐廳有各國菜色，飲料免費。",
+        "src": [
+          "xloc"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "百事",
+      "country": "美國",
+      "field": "飲料與零食",
+      "body": "營收約是可口可樂兩倍，但 58% 來自洋芋片等食品。2025 年美國飲料零售市占，百事 16%，可口可樂 20%。",
+      "metric": {
+        "label": "2025 年營收",
+        "value": "939 億美元"
+      },
+      "src": [
+        "xpep"
+      ]
+    },
+    {
+      "name": "Keurig Dr Pepper",
+      "country": "美國",
+      "field": "汽水與咖啡",
+      "body": "旗下胡椒博士是美國第二大汽水品牌，2025 年市占 8.8%。部分地區由可口可樂的裝瓶體系代為配送。",
+      "metric": {
+        "label": "2025 年營收",
+        "value": "166 億美元"
+      },
+      "src": [
+        "xkdp",
+        "xrank2",
+        "xk10"
+      ]
+    },
+    {
+      "name": "Red Bull",
+      "country": "奧地利",
+      "field": "能量飲料",
+      "body": "2025 年賣出 139.7 億罐，增加 10%，行銷 178 國。可口可樂在這塊靠持股 21% 的 Monster 應戰。",
+      "metric": {
+        "label": "2025 年營收（歐元換算）",
+        "value": "138 億美元"
+      },
+      "src": [
+        "xrb",
+        "xfx",
+        "xk25"
+      ]
+    },
+    {
+      "name": "農夫山泉",
+      "country": "中國",
+      "field": "瓶裝水與茶",
+      "body": "2025 年營收成長 22.5%，即飲茶與瓶裝水是兩大主力，和可口可樂在中國的水與茶正面競爭。",
+      "metric": {
+        "label": "2025 年營收（人民幣換算）",
+        "value": "73 億美元"
+      },
+      "src": [
+        "xnf",
+        "xfx"
+      ]
+    },
+    {
+      "name": "黑松",
+      "country": "台灣",
+      "field": "汽水與沙士",
+      "body": "1925 年創立，靠黑松汽水與沙士和可口可樂搶貨架。2025 年營收減少逾 7%，正往酒類代理與保健飲品發展。",
+      "metric": {
+        "label": "2025 年營收（台幣換算）",
+        "value": "3.0 億美元"
+      },
+      "src": [
+        "xhs",
+        "xhs2",
+        "xfx"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "只有一種普通股，每股一票，沒有特別投票權。最大股東波克夏 1988 年開始買，1994 年買滿，抱到現在，2026 年 12 月波克夏董事長 Howard G. Buffett 進入可口可樂董事會。不計貝萊德，前十大法人合計約占 35%。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "波克夏",
+        "type": "公司",
+        "pct": 9.3,
+        "note": "4 億股，2021 年以來沒變"
+      },
+      {
+        "name": "先鋒集團",
+        "type": "機構",
+        "pct": 9.28,
+        "note": "五個申報單位合計"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 7.5,
+        "note": "2026-06-30 的申報股數"
+      },
+      {
+        "name": "道富",
+        "type": "機構",
+        "pct": 3.92,
+        "note": null
+      },
+      {
+        "name": "Geode Capital",
+        "type": "機構",
+        "pct": 2.59,
+        "note": null
+      },
+      {
+        "name": "富達（FMR）",
+        "type": "機構",
+        "pct": 2.39,
+        "note": null
+      },
+      {
+        "name": "摩根士丹利",
+        "type": "機構",
+        "pct": 2.05,
+        "note": null
+      },
+      {
+        "name": "嘉信投資管理",
+        "type": "機構",
+        "pct": 1.95,
+        "note": null
+      }
+    ],
+    "src": [
+      "xown",
+      "xpx",
+      "xl88",
+      "xl94",
+      "xhgb"
+    ]
+  },
+  "capital": {
+    "intro": "工廠多半是裝瓶商的，所以可口可樂花在設備上的錢不多，2025 年資本支出約占營收 4%。股利是最大的固定支出，每年超過 70 億美元。公司沒有單獨揭露研發費用；廣告費倒是很大，2025 年 54 億美元，是資本支出的兩倍多。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": null,
+        "capex": 13.7,
+        "buyback": 1.1,
+        "dividend": 72.5
+      },
+      {
+        "fy": "FY2022",
+        "rnd": null,
+        "capex": 14.8,
+        "buyback": 14.2,
+        "dividend": 76.2
+      },
+      {
+        "fy": "FY2023",
+        "rnd": null,
+        "capex": 18.5,
+        "buyback": 22.9,
+        "dividend": 79.5
+      },
+      {
+        "fy": "FY2024",
+        "rnd": null,
+        "capex": 20.6,
+        "buyback": 18.0,
+        "dividend": 83.6
+      },
+      {
+        "fy": "FY2025",
+        "rnd": null,
+        "capex": 21.1,
+        "buyback": 7.5,
+        "dividend": 87.8
+      }
+    ],
+    "note": "曆年制。資本支出是購置不動產、廠房與設備的現金支出。2025 年另付 61.7 億美元 fairlife 尾款，2024 年付 60 億美元給國稅局，都不在表內。",
+    "src": [
+      "xxbrl",
+      "xk25"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2020",
+      "name": "fairlife",
+      "value": 75.3,
+      "body": "買下過濾牛奶公司其餘 57.5% 股權。首付 9.8 億，之後依業績付了三次尾款，合計為自行加總。",
+      "src": [
+        "xk20",
+        "xk21",
+        "xk23",
+        "xk25"
+      ]
+    },
+    {
+      "year": "2010",
+      "name": "CCE 北美裝瓶事業",
+      "value": 68.5,
+      "body": "收回北美主要裝瓶商，另承接約 79 億美元債務。2015 年起又分批賣給獨立業者。",
+      "src": [
+        "xk10",
+        "xsys"
+      ]
+    },
+    {
+      "year": "2021",
+      "name": "BODYARMOR",
+      "value": 56,
+      "body": "買下運動飲料其餘 85% 股權。2024 與 2025 年共提列 17.2 億美元商標減損。",
+      "src": [
+        "xk21",
+        "xk25"
+      ]
+    },
+    {
+      "year": "2019",
+      "name": "Costa 咖啡",
+      "value": 49,
+      "body": "英國咖啡連鎖。報導指 2025 年想以至少 20 億英鎊賣出，沒有談成。",
+      "src": [
+        "xk19",
+        "xcosta"
+      ]
+    },
+    {
+      "year": "2007",
+      "name": "glacéau",
+      "value": 41,
+      "body": "維他命水與 smartwater 的公司。2015 年配合 Monster 交易，停賣旗下能量飲料。",
+      "src": [
+        "xglac",
+        "xk15"
+      ]
+    },
+    {
+      "year": "2017",
+      "name": "非洲裝瓶商 CCBA",
+      "value": 31.5,
+      "body": "從百威英博接手控制權，2026 年 11 月把控制權賣給 Coca-Cola HBC，留下 25%。",
+      "src": [
+        "xk17",
+        "xccba"
+      ]
+    },
+    {
+      "year": "2015",
+      "name": "Monster 約 17% 股權",
+      "value": 21.5,
+      "body": "雙方互換品牌，能量飲料歸 Monster，汽水與茶歸可口可樂。2025 年底持股 21%。",
+      "src": [
+        "xwco",
+        "xk15",
+        "xk25"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "外界最關注的是用水與塑膠瓶。多數裝瓶廠不屬於公司，所以數字分成公司自身與整個體系兩種，目標期限都訂在 2035 年。",
+    "items": [
+      {
+        "label": "每生產 1 公升飲料的用水",
+        "value": "1.77 公升",
+        "note": "2025 年全體系，2015 年是 1.98",
+        "src": [
+          "xenv"
+        ]
+      },
+      {
+        "label": "回補給自然與社區的水量",
+        "value": "160%",
+        "note": "占成品用水比例，公司估算",
+        "src": [
+          "xenv"
+        ]
+      },
+      {
+        "label": "瓶罐回收或重複裝填率",
+        "value": "67%",
+        "note": "2035 年目標 70% 到 75%",
+        "src": [
+          "xenv"
+        ]
+      },
+      {
+        "label": "寶特瓶使用再生塑膠比例",
+        "value": "20%",
+        "note": "2035 年目標 30% 到 35%",
+        "src": [
+          "xenv"
+        ]
+      },
+      {
+        "label": "公司自身排放（範疇一加二）",
+        "value": "111.2 萬公噸",
+        "note": "2025 年，市場基準，年減 14%",
+        "src": [
+          "xenv"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "可口可樂公司自己生產可樂嗎？",
+      "a": "多半沒有。它生產濃縮液，賣給全球約 200 家裝瓶商，由他們加水、加糖、灌氣、裝瓶，2025 年 85% 的銷量來自這種模式。2025 年底公司還有 61 座自營裝瓶廠，2026 年 11 月又把非洲那批賣掉。另外，美國餐廳用的現調糖漿由公司自己做。",
+      "src": [
+        "xk25",
+        "xsys",
+        "xccba"
+      ]
+    },
+    {
+      "q": "祕方真的只有兩個人知道嗎？",
+      "a": "這是流傳多年的說法，公司也常拿祕方當行銷題材。保密的只有天然香料，其他成分都印在瓶身。配方正本從 1925 年起放在亞特蘭大的銀行金庫，2011 年移到亞特蘭大的可口可樂博物館。據維基百科整理，原料送到糖漿廠時只標編號，廠長也不知道內容。",
+      "src": [
+        "xwform",
+        "xwck"
+      ]
+    },
+    {
+      "q": "早期的可口可樂真的含古柯鹼嗎？",
+      "a": "含有。最初的配方用了古柯葉，名字裡的 Coca 就是這樣來的。1903 年起不再用新鮮古柯葉，改用萃取過的葉子；最晚到 1929 年，已改用不含古柯鹼的萃取物。現在還有沒有用，公司以祕方為由，不證實也不否認。",
+      "src": [
+        "xwck",
+        "xwform"
+      ]
+    },
+    {
+      "q": "營收只有百事一半，市值為什麼是兩倍？",
+      "a": "因為生意不同（以下依年報計算）。可口可樂以賣濃縮液為主，2025 年營業利益率 28.7%，淨利 131 億美元。百事 58% 的營收是食品，飲料又多半自己裝瓶，營業利益率 12.2%，淨利 82 億美元。2026 年底兩家市值約是 4,050 億與 1,890 億美元。",
+      "src": [
+        "xk25",
+        "xpep",
+        "xcmc"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "5 美分賣了六十多年",
+      "body": "一杯 5 美分的價格，從 1886 年撐到 1950 年代。當時販賣機只收一枚硬幣，公司 1953 年請美國財政部鑄造 7.5 美分硬幣，沒有成功。",
+      "src": [
+        "xnick"
+      ]
+    },
+    {
+      "title": "一美元賣掉裝瓶權",
+      "body": "1899 年老闆 Asa Candler 不看好瓶裝可樂，只收 1 美元就把裝瓶權交出去，據說連這 1 美元都沒拿到。",
+      "src": [
+        "xwck",
+        "xnick"
+      ]
+    },
+    {
+      "title": "曲線瓶又叫聖誕瓶",
+      "body": "1923 年曲線瓶更新專利，美國專利局固定星期二發證，那天剛好是 12 月 25 日。新日期刻在瓶身，瓶子就多了這個綽號。",
+      "src": [
+        "xbottle"
+      ]
+    },
+    {
+      "title": "進台灣得先答應四件事",
+      "body": "1968 年上市前，政府和它談妥：不追究本土業者侵犯商標、開放四成股份、每分鐘產量不超過 120 瓶、只能設一座裝瓶廠。",
+      "src": [
+        "xtw4"
+      ]
+    },
+    {
+      "title": "紅衣聖誕老人不是它發明的",
+      "body": "可口可樂 1930 年代的廣告讓這個形象深入人心，但它早就存在。另一家飲料商 White Rock 在 1915 年就用聖誕老人賣礦泉水。",
+      "src": [
+        "xwck"
+      ]
+    }
+  ],
+  "sources": {
+    "xk25": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2025",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-010047/ko-20251231.htm",
+      "date": "2026-02-20"
+    },
+    "xxbrl": {
+      "title": "COCA COLA CO XBRL company facts（歷年營收、淨利、現金流）",
+      "publisher": "美國證券交易委員會（SEC）",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021344.json",
+      "date": null
+    },
+    "xbottle": {
+      "title": "The History of the Coca-Cola Contour Bottle",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/about-us/history/the-history-of-the-coca-cola-contour-bottle",
+      "date": null
+    },
+    "xsys": {
+      "title": "The Coca-Cola System",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/about-us/coca-cola-system",
+      "date": null
+    },
+    "xwck": {
+      "title": "Coca-Cola",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+      "date": null
+    },
+    "xwco": {
+      "title": "The Coca-Cola Company",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Coca-Cola_Company",
+      "date": null
+    },
+    "xwfair": {
+      "title": "Fairlife",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fairlife",
+      "date": null
+    },
+    "xwcosta": {
+      "title": "Costa Coffee",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Costa_Coffee",
+      "date": null
+    },
+    "xwform": {
+      "title": "Coca-Cola formula",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Coca-Cola_formula",
+      "date": null
+    },
+    "xcmc": {
+      "title": "Coca-Cola (KO) - Market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/coca-cola/marketcap/",
+      "date": "2026-12-29"
+    },
+    "xl88": {
+      "title": "Chairman's Letter - 1988",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/letters/1988.html",
+      "date": null
+    },
+    "xl94": {
+      "title": "Chairman's Letter - 1994",
+      "publisher": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/letters/1994.html",
+      "date": null
+    },
+    "xglac": {
+      "title": "The Coca-Cola Company to Acquire Glaceau, Maker of Vitaminwater, for $4.1 Billion",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/307/the-coca-cola-company-to-acquire-glaceau-maker-of-vitaminwater-for-4-1-billion",
+      "date": "2007-05-25"
+    },
+    "xk10": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2010",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001047469-11-001506/a2202147z10-k.htm",
+      "date": null
+    },
+    "xk15": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2015",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-16-000050/a2015123110-k.htm",
+      "date": null
+    },
+    "xk17": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2017",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-18-000008/a2017123110-k.htm",
+      "date": null
+    },
+    "xk19": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2019",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-20-000006/a2019123110-k.htm",
+      "date": null
+    },
+    "xk20": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2020",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-21-000008/ko-20201231.htm",
+      "date": null
+    },
+    "xk21": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2021",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-22-000009/ko-20211231.htm",
+      "date": null
+    },
+    "xk23": {
+      "title": "Form 10-K for the fiscal year ended December 31, 2023",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0000021344-24-000009/ko-20231231.htm",
+      "date": null
+    },
+    "xccba": {
+      "title": "The Coca-Cola Company and Gutsche Family Investments Close on Sale of Controlling Interest in Coca-Cola Beverages Africa to Coca-Cola HBC AG",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1179/the-coca-cola-company-and-gutsche-family-investments-close-on-sale-of-controlling-interest-in-coca-cola-beverages-africa-to-coca-cola-hbc-ag",
+      "date": "2026-11-27"
+    },
+    "xhgb": {
+      "title": "Howard G. Buffett to Rejoin Board of Directors of The Coca-Cola Company",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1180/howard-g-buffett-to-rejoin-board-of-directors-of-the-coca-cola-company",
+      "date": "2026-12-09"
+    },
+    "xus140": {
+      "title": "The Coca-Cola System: A 140-Year Legacy That Continues to Deliver for America",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1171/the-coca-cola-system-a-140-year-legacy-that-continues-to-deliver-for-america",
+      "date": "2026-09-15"
+    },
+    "xrank2": {
+      "title": "The Absolute Best-Selling Soda In America Has Been A Fan Favorite Since 1886",
+      "publisher": "Chowhound",
+      "url": "https://www.chowhound.com/2216486/what-is-best-selling-soda-in-america/",
+      "date": null
+    },
+    "xwebster": {
+      "title": "New Fairlife facility building toward full production",
+      "publisher": "Dairy Processing",
+      "url": "https://www.dairyprocessing.com/articles/4352-new-fairlife-facility-building-toward-full-production",
+      "date": "2026-08-26"
+    },
+    "xcosta": {
+      "title": "Coca-Cola abandons Costa Coffee sale",
+      "publisher": "The Telegraph（Yahoo Finance 轉載）",
+      "url": "https://finance.yahoo.com/news/coca-cola-abandons-costa-coffee-123041198.html",
+      "date": "2026-01"
+    },
+    "xfox": {
+      "title": "Coca-Cola planning layoffs at its Atlanta headquarters",
+      "publisher": "FOX 5 Atlanta",
+      "url": "https://www.fox5atlanta.com/news/coca-cola-planning-layoff-its-atlanta-headquarters",
+      "date": null
+    },
+    "xpx": {
+      "title": "2026 Proxy Statement",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://investors.coca-colacompany.com/_assets/cocacolacompany/sec/0001104659-26-028215/0001104659-26-028215.pdf",
+      "date": "2026-03-16"
+    },
+    "xkrones": {
+      "title": "Coca-Cola makes three investments in Germany",
+      "publisher": "Krones",
+      "url": "https://www.krones.com/en/company/press/magazine/reference/coca-cola-makes-three-investments-in-germany.php",
+      "date": null
+    },
+    "xkof": {
+      "title": "Coca-Cola FEMSA Fourth Quarter and Full Year 2025 Results",
+      "publisher": "Coca-Cola FEMSA",
+      "url": "https://investors.coca-colafemsa.com/assets/files/reportes_trimestrales_en/2025/coca-cola-femsa-results-4q25.pdf",
+      "date": "2026-02-24"
+    },
+    "xswire": {
+      "title": "Swire Pacific 2025 Annual Results",
+      "publisher": "太古股份有限公司（香港交易所）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0312/2026031200167.pdf",
+      "date": "2026-03-12"
+    },
+    "xfx": {
+      "title": "Foreign Exchange Rates - G.5A Annual",
+      "publisher": "美國聯邦準備理事會",
+      "url": "https://www.federalreserve.gov/releases/g5a/current/default.htm",
+      "date": null
+    },
+    "xenv": {
+      "title": "2025 Environmental Update",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/content/dam/corporate/us/en/reports/2025-environmental-update/2025-environmental-update.pdf",
+      "date": "2026-08-28"
+    },
+    "xedb": {
+      "title": "AI, 3D printing and a strategic partner: How Singapore manufacturers are building for what's next",
+      "publisher": "新加坡經濟發展局（EDB）",
+      "url": "https://www.edb.gov.sg/en/business-insights/insights/ai-3d-printing-and-a-strategic-partner-how-singapore-manufacturers-are-building-for-whats-next.html",
+      "date": null
+    },
+    "xpep": {
+      "title": "PepsiCo Form 10-K for the fiscal year ended December 27, 2025",
+      "publisher": "PepsiCo",
+      "url": "https://investor.pepsico.com/docs/pepsico-5v9wci20/media/Files/investors/q4-2025-form-10k.pdf",
+      "date": "2026-02-03"
+    },
+    "xloc": {
+      "title": "Career Locations: Atlanta headquarters",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/careers/location",
+      "date": null
+    },
+    "xwworld": {
+      "title": "World of Coca-Cola",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_of_Coca-Cola",
+      "date": null
+    },
+    "xmayo": {
+      "title": "Coca-Cola Ballina Beverages",
+      "publisher": "Mayo County Council（愛爾蘭）",
+      "url": "https://www.mayo.ie/invest/business-success-stories/multinational/coca-cola",
+      "date": null
+    },
+    "xwef": {
+      "title": "Coca-Cola Ballina recognised as advanced manufacturing facility by WEF",
+      "publisher": "The Irish Times",
+      "url": "https://irishtimes.com/business/2023/01/13/coca-cola-ballina-recognised-as-advanced-manufacturing-facility-by-wef/",
+      "date": "2023-01-13"
+    },
+    "xbrx": {
+      "title": "R&D Brussel: één van de grootste Coca-Cola R&D-centers ter wereld",
+      "publisher": "Coca-Cola België",
+      "url": "https://www.coca-cola.com/be/nl/sustainability/coca-cola-in-belgie-luxemburg/research-and-development-center-brussels",
+      "date": null
+    },
+    "xrd": {
+      "title": "Where the magic happens... How Coca-Cola's R&D hub creates the drinks of tomorrow",
+      "publisher": "BeverageDaily",
+      "url": "https://www.beveragedaily.com/Article/2025/11/28/coca-colas-innovation-and-rd-process/",
+      "date": "2025-11-28"
+    },
+    "xtvbs": {
+      "title": "全台最高打卡點！「可口可樂」在台50周年特展 巨型曲線瓶必拍",
+      "publisher": "食尚玩家",
+      "url": "https://supertaste.tvbs.com.tw/travel/310029",
+      "date": null
+    },
+    "xkhs": {
+      "title": "Economical filling systems for soft drinks",
+      "publisher": "KHS Group",
+      "url": "https://www.khs.com/en/products/machines-equipment/detail/filling-systems-for-carbonated-soft-drinks-in-pet-bottles",
+      "date": null
+    },
+    "xwsoft": {
+      "title": "Soft drink",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Soft_drink",
+      "date": null
+    },
+    "xwblow": {
+      "title": "Blow molding",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Blow_molding",
+      "date": null
+    },
+    "xfs1": {
+      "title": "How the Coca-Cola Freestyle Dispenser Came to Be",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-colacompany.com/about-us/history/how-the-coca-cola-freestyle-dispenser-came-to-be",
+      "date": null
+    },
+    "xfs2": {
+      "title": "Overengineering the Soda Machine",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/overengineering-the-soda-machine",
+      "date": null
+    },
+    "xfs3": {
+      "title": "Coca-Cola Freestyle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Coca-Cola_Freestyle",
+      "date": null
+    },
+    "xfs5": {
+      "title": "How Coke Freestyle Machines And AI Personalized Recipes Work: An Exclusive Look Behind The Scenes",
+      "publisher": "Chowhound",
+      "url": "https://www.chowhound.com/1861865/how-do-coca-cola-freestyle-machines-work-exclusive/",
+      "date": null
+    },
+    "xflw": {
+      "title": "Who We Are / FAQ",
+      "publisher": "fairlife",
+      "url": "https://fairlife.com/who-we-are",
+      "date": null
+    },
+    "xflq": {
+      "title": "High Quality Standards: From Supplying Farm to fairlife Bottle",
+      "publisher": "fairlife",
+      "url": "https://fairlife.com/news/high-quality-standards/",
+      "date": null
+    },
+    "xlife": {
+      "title": "Life+ Programs",
+      "publisher": "The Coca-Cola Company Benefits（公開福利網站）",
+      "url": "https://www.welcometotcccbenefits.com/life-programs",
+      "date": null
+    },
+    "xfin": {
+      "title": "Financial Programs",
+      "publisher": "The Coca-Cola Company Benefits（公開福利網站）",
+      "url": "https://www.welcometotcccbenefits.com/financial-programs",
+      "date": null
+    },
+    "xkdp": {
+      "title": "Keurig Dr Pepper XBRL company facts",
+      "publisher": "美國證券交易委員會（SEC）",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001418135.json",
+      "date": null
+    },
+    "xrb": {
+      "title": "Red Bull Company Profile",
+      "publisher": "Red Bull",
+      "url": "https://www.redbull.com/int-en/energydrink/company-profile",
+      "date": null
+    },
+    "xnf": {
+      "title": "Nongfu Spring Annual Results Announcement for the Year Ended December 31, 2025",
+      "publisher": "農夫山泉（香港交易所）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0324/2026032401065.pdf",
+      "date": "2026-03-24"
+    },
+    "xhs": {
+      "title": "黑松張斌堂：2026穩健求成長！啟動保健食養打造第三隻腳",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260114701249-430503",
+      "date": "2026-01-14"
+    },
+    "xhs2": {
+      "title": "黑松擁抱變革邁向下一個百年 3大戰略搶占新世代味蕾【專訪】",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202504140278.aspx",
+      "date": "2025-04-14"
+    },
+    "xown": {
+      "title": "Who Holds Coca-Cola (KO)? Top 13F Holders at Q3 2026",
+      "publisher": "sec-api.io",
+      "url": "https://sec-api.io/insights/who-holds-coca-cola-ko-top-13f-holders-at-q3-2026-berkshire-9-30-vanguard-9-28-top-20-managers-read-42-1-sec-filing-analysis",
+      "date": "2026-12-21"
+    },
+    "xnick": {
+      "title": "Fixed price of Coca-Cola from 1886 to 1959",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fixed_price_of_Coca-Cola_from_1886_to_1959",
+      "date": null
+    },
+    "xtw4": {
+      "title": "百事可樂在台上市與可口可樂「四點協議」（國家檔案）",
+      "publisher": "關鍵評論網",
+      "url": "https://www.thenewslens.com/article/164175",
+      "date": null
+    }
+  }
+}

@@ -1,0 +1,1563 @@
+{
+  "slug": "evergreen",
+  "nameZh": "長榮海運",
+  "nameEn": "Evergreen Marine",
+  "legal": "Evergreen Marine Corp. (Taiwan) Ltd.",
+  "ticker": "TWSE: 2603",
+  "listed": true,
+  "ipo": {
+    "date": "1987-09-21",
+    "note": "在台灣證券交易所掛牌，股票代號 2603"
+  },
+  "founded": "1968-09-01",
+  "founders": [
+    "張榮發"
+  ],
+  "hq": {
+    "zh": "台灣台北市中山區",
+    "lat": 25.058,
+    "lng": 121.535
+  },
+  "ceo": {
+    "name": "吳光輝",
+    "since": "2024-01",
+    "note": "職稱是總經理；董事會已通過 2027 年 2 月 1 日由林文貴接任"
+  },
+  "tagline": "用兩百多艘貨櫃輪載貨跨海，賺每個貨櫃的運費",
+  "summary": "長榮海運是全球第 7 大貨櫃航商，2026 年 9 月有 242 艘船，能裝 204 萬個 20 呎標準貨櫃（TEU）。營收九成以上是運費，獲利跟著運價大起大落：2022 年賺 112 億美元，隔年剩 11 億。2026 年第三季碰上旺季與塞港，淨利翻倍到 14.6 億美元。公司還有 105 億美元的船沒交，2030 年會有 55 艘能燒甲醇或天然氣。",
+  "asOf": "2026-12-30",
+  "facts": [
+    {
+      "label": "2025 年營收",
+      "value": "121.6 億美元",
+      "note": "新台幣 3,790.7 億元，台幣計年減 18.2%",
+      "src": [
+        "fr25",
+        "fx"
+      ]
+    },
+    {
+      "label": "2025 年淨利",
+      "value": "22.0 億美元",
+      "note": "新台幣 685.8 億元；2022 年高峰是 112.2 億美元",
+      "src": [
+        "fr25",
+        "ar22",
+        "fx"
+      ]
+    },
+    {
+      "label": "2026 Q3 淨利",
+      "value": "14.6 億美元",
+      "note": "新台幣 466.2 億元，台幣計年增 114%",
+      "src": [
+        "fr26",
+        "q3",
+        "h10"
+      ]
+    },
+    {
+      "label": "船隊",
+      "value": "242 艘",
+      "note": "合計 204 萬 TEU，全球第 7，市占 5.9%",
+      "src": [
+        "ic10"
+      ]
+    },
+    {
+      "label": "員工",
+      "value": "13,789 人",
+      "note": "2025 年底；陸上 9,973 人，海上 3,816 人",
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "177 億美元",
+      "note": "2026-12-30；新台幣約 5,835 億元，一年增加約四成",
+      "src": [
+        "cap"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "長榮海運從一艘 15 年的舊貨輪起步，1975 年押注貨櫃，十年後成為全球最大的貨櫃船公司，之後排名退到第 7。2021 與 2022 年疫情塞港，兩年賺進 198 億美元。接下來它買回集團裡的其他船隊、投資各地碼頭，也訂下大批能燒低碳燃料的新船。",
+    "eras": [
+      {
+        "years": "1968–1974",
+        "title": "一艘 15 年的舊貨輪，先闖中東",
+        "body": "張榮發跑過 15 年船，兩度與人合夥開船公司都沒走下去。1968 年，他帶著還欠 30 萬美元的舊雜貨船「長信輪」獨資創業，資本額新台幣 200 萬元。隔年在日本丸紅商社支持下買進長島輪，開出遠東到中東的定期航線。台灣工廠做的電器等商品，跟著這條線賣到中東。",
+        "src": [
+          "ct16",
+          "udn10",
+          "prof",
+          "chron"
+        ]
+      },
+      {
+        "years": "1975–1985",
+        "title": "押注貨櫃，十年成為世界第一",
+        "body": "1975 年能源危機，海運蕭條，長榮反而用新造的「長春輪」開出遠東到美國東岸的全貨櫃航線，是台灣第一家。1979 年它跑進歐洲，挑戰由運費同盟（船公司聯手訂價的組織）把持的市場。1984 年開出東、西雙向繞地球一圈的航線，隔年自有船隊超過 50 艘，成為全球最大貨櫃船公司。",
+        "src": [
+          "prof",
+          "udn10",
+          "chron"
+        ]
+      },
+      {
+        "years": "1986–2006",
+        "title": "上市、蓋碼頭，買下義大利老船公司",
+        "body": "1987 年在台灣掛牌。1991 年張榮發另外成立的長榮航空開航。海運這邊，巴拿馬箇朗貨櫃碼頭 1997 年全面營運；1998 年義大利政府把國營事業民營化，集團接手 1836 年就開始跑船的 Lloyd Triestino。2002 年環球航線功成身退，改成在幾個大陸之間往返的航線。",
+        "src": [
+          "chron",
+          "ar05",
+          "udn10",
+          "fw06",
+          "its"
+        ]
+      },
+      {
+        "years": "2007–2019",
+        "title": "合成一個品牌，加入海洋聯盟",
+        "body": "2007 年集團旗下幾家船公司改用同一個品牌 Evergreen Line。全球船太多、運價一路創新低，2015 與 2016 年合計虧損新台幣 110 億元，約 3.4 億美元。創辦人張榮發 2016 年 1 月辭世，享壽 90 歲。2017 年長榮與達飛、中遠、東方海外組成海洋聯盟，互相開放船位，一起排航線。",
+        "src": [
+          "prof",
+          "ar16",
+          "ar17",
+          "bt16",
+          "chron",
+          "fx"
+        ]
+      },
+      {
+        "years": "2020–2026",
+        "title": "疫情大賺之後，換船又買碼頭",
+        "body": "疫情塞港讓運價飆高，2022 年淨利達 112 億美元，隔年掉到 11 億。2021 年 3 月，它租來的長賜輪卡住蘇伊士運河 6 天。2023 年起，公司買回新加坡、義大利的關係企業船隊，高雄第七貨櫃中心啟用，並陸續訂造 55 艘雙燃料船。2026 年第三季旺季加塞港，淨利又比前一年多一倍。",
+        "src": [
+          "ar22",
+          "ar24",
+          "fx",
+          "given",
+          "fr24",
+          "t7",
+          "nov",
+          "q3u"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1968-09-01",
+        "title": "張榮發用一艘舊貨輪創立長榮",
+        "body": "船叫長信輪，船齡 15 年。公司 9 月 25 日完成登記。",
+        "kind": "founding",
+        "src": [
+          "prof",
+          "udn10",
+          "ar05"
+        ]
+      },
+      {
+        "date": "1969",
+        "title": "開闢遠東到中東定期航線",
+        "body": "靠丸紅商社支持買進長島輪，打進外國船公司把持的航線。",
+        "kind": "product",
+        "src": [
+          "udn10",
+          "ar05"
+        ]
+      },
+      {
+        "date": "1975",
+        "title": "台灣第一條全貨櫃定期航線",
+        "body": "新造的長春輪首航遠東到美國東岸。",
+        "kind": "product",
+        "src": [
+          "udn10",
+          "prof"
+        ]
+      },
+      {
+        "date": "1979",
+        "title": "貨櫃航線開進歐洲",
+        "body": "新造的長生輪首航，打破遠東運費同盟長年壟斷。",
+        "kind": "product",
+        "src": [
+          "udn10",
+          "ar05"
+        ]
+      },
+      {
+        "date": "1984",
+        "title": "開出東西雙向環球航線",
+        "body": "先訂造 24 艘 G 型船，再從兩個方向繞地球一圈。",
+        "kind": "product",
+        "src": [
+          "prof",
+          "chron"
+        ]
+      },
+      {
+        "date": "1985",
+        "title": "成為全球最大貨櫃船公司",
+        "body": "從創業算起花了 17 年，貨櫃總承載量約 10 萬 TEU。",
+        "kind": "finance",
+        "src": [
+          "prof",
+          "udn10"
+        ]
+      },
+      {
+        "date": "1987-09-21",
+        "title": "在台灣證券交易所上市",
+        "body": "當時資本額新台幣 100 億元。",
+        "kind": "finance",
+        "src": [
+          "wiki",
+          "ar05"
+        ]
+      },
+      {
+        "date": "1997",
+        "title": "巴拿馬箇朗貨櫃碼頭全面營運",
+        "body": "位在巴拿馬運河大西洋側，替美洲各港轉運貨櫃。",
+        "kind": "infra",
+        "src": [
+          "ar05",
+          "mm"
+        ]
+      },
+      {
+        "date": "1998",
+        "title": "接手義大利船公司 Lloyd Triestino",
+        "body": "2006 年改名 Italia Marittima，中文叫意大利海運。",
+        "kind": "deal",
+        "src": [
+          "fw06"
+        ]
+      },
+      {
+        "date": "2007",
+        "title": "整合成 Evergreen Line 單一品牌",
+        "body": "台灣、義大利、英國、香港的船隊用同一個名字攬貨。",
+        "kind": "policy",
+        "src": [
+          "prof"
+        ]
+      },
+      {
+        "date": "2016-01-20",
+        "title": "創辦人張榮發辭世",
+        "body": "享壽 90 歲。",
+        "kind": "people",
+        "src": [
+          "bt16"
+        ]
+      },
+      {
+        "date": "2017-04",
+        "title": "海洋聯盟開始營運",
+        "body": "成員是長榮、達飛、中遠與東方海外，合作已延到 2032 年 3 月。",
+        "kind": "deal",
+        "src": [
+          "chron",
+          "ar25"
+        ]
+      },
+      {
+        "date": "2021-03-23",
+        "title": "長賜輪卡住蘇伊士運河",
+        "body": "6 天後脫困。船東是日本正榮汽船，由長榮承租營運。",
+        "kind": "infra",
+        "src": [
+          "given",
+          "pbs"
+        ]
+      },
+      {
+        "date": "2021-06-30",
+        "title": "市值首度突破新台幣 1 兆元",
+        "body": "約 372 億美元，是台股第一家破兆的航運公司。",
+        "kind": "finance",
+        "src": [
+          "cap21",
+          "h10"
+        ]
+      },
+      {
+        "date": "2022-07-18",
+        "title": "減資六成，現金還給股東",
+        "body": "退還新台幣 317.5 億元，股數變成原來的四成。",
+        "kind": "finance",
+        "src": [
+          "fr22"
+        ]
+      },
+      {
+        "date": "2023-07-11",
+        "title": "訂造 24 艘甲醇雙燃料船",
+        "body": "總價超過 50 億美元，是它第一次買雙燃料船。",
+        "kind": "deal",
+        "src": [
+          "gc23"
+        ]
+      },
+      {
+        "date": "2023-08-14",
+        "title": "高雄第七貨櫃中心啟用",
+        "body": "台灣第一座自動化貨櫃碼頭，2024 年 7 月全面營運。",
+        "kind": "infra",
+        "src": [
+          "t7",
+          "esg"
+        ]
+      },
+      {
+        "date": "2025-06-19",
+        "title": "貨輪把捕捉到的二氧化碳轉給駁船",
+        "body": "Ever Top 在上海洋山港卸下液態二氧化碳，公司說是全球首次。",
+        "kind": "product",
+        "src": [
+          "esg"
+        ]
+      },
+      {
+        "date": "2025-10",
+        "title": "第一艘甲醇雙燃料船交付",
+        "body": "長生輪（Ever Eco）由三星重工建造，年底前又收到第二艘。",
+        "kind": "product",
+        "src": [
+          "esg",
+          "agm"
+        ]
+      },
+      {
+        "date": "2026-11-08",
+        "title": "相隔近三年重返蘇伊士運河",
+        "body": "長榮的 Ever Eon 從荷蘭開往新加坡，不再繞好望角。",
+        "kind": "infra",
+        "src": [
+          "suez",
+          "me26"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2021-06-30",
+      "value": 0.0372,
+      "note": "台幣市值首度破 1 兆元，登上台股第四",
+      "src": [
+        "cap21",
+        "h10"
+      ]
+    },
+    {
+      "date": "2021-12-30",
+      "value": 0.0272,
+      "note": "塞港讓獲利暴增，台幣市值一年變成 3.8 倍",
+      "src": [
+        "cap",
+        "h10",
+        "ar22"
+      ]
+    },
+    {
+      "date": "2022-12-30",
+      "value": 0.0112,
+      "note": "運價回落，又把現金退給股東，一年少掉近六成",
+      "src": [
+        "cap",
+        "h10"
+      ]
+    },
+    {
+      "date": "2024-12-31",
+      "value": 0.0149,
+      "note": "運價回升，營收增加近七成，市值一年多約五成",
+      "src": [
+        "cap",
+        "h10",
+        "ar24"
+      ]
+    },
+    {
+      "date": "2025-12-31",
+      "value": 0.0131,
+      "note": "運價下跌，獲利腰斬",
+      "src": [
+        "cap",
+        "h10",
+        "fr25"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "value": 0.0177,
+      "note": "新台幣約 5,835 億元，美元計一年增加約 35%",
+      "src": [
+        "cap"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "會計年度為 1 月至 12 月，合併報表，淨利是歸屬母公司業主。公司只公布新台幣數字，這裡按美國聯準會當年平均匯率換算（例：2025 年 1 美元兌 31.17 新台幣），所以與台幣計的增減幅不同。最新一季用 2026 年第三季平均匯率 32.00 換算，美元計年增 41.7%，台幣計年增 51.4%。",
+    "rows": [
+      {
+        "fy": "FY2012",
+        "revenue": 47.7,
+        "netIncome": 0.1
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 46.9,
+        "netIncome": -0.5
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 47.6,
+        "netIncome": 0.4
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 42.2,
+        "netIncome": -1.4
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 38.6,
+        "netIncome": -2.1
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 49.5,
+        "netIncome": 2.3
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 56.2,
+        "netIncome": 0.1
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 61.7,
+        "netIncome": 0.04
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 70.3,
+        "netIncome": 8.3
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 175.2,
+        "netIncome": 85.6
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 210.5,
+        "netIncome": 112.2
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 88.8,
+        "netIncome": 11.3
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 144.4,
+        "netIncome": 43.4
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 121.6,
+        "netIncome": 22.0
+      }
+    ],
+    "src": [
+      "fr25",
+      "ar24",
+      "ar22",
+      "ar17",
+      "ar14",
+      "fx",
+      "h10"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-07 至 09）",
+    "revenue": 45.9,
+    "yoy": 41.7,
+    "netIncome": 14.6,
+    "grossMargin": 38.5,
+    "opMargin": 35.3,
+    "src": [
+      "fr26",
+      "h10"
+    ]
+  },
+  "segments": [
+    {
+      "id": "route",
+      "title": "依航線",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "美洲線",
+          "value": 44.3,
+          "prev": 50.7,
+          "desc": "亞洲到美國東、西岸。貨量占 29%，運費卻占 39%，單價最高。"
+        },
+        {
+          "name": "歐洲線",
+          "value": 31.8,
+          "prev": 46.6,
+          "desc": "亞洲到北歐與地中海。運價回落最多，美元計收入少了 32%。"
+        },
+        {
+          "name": "亞洲線",
+          "value": 20.4,
+          "prev": 19.2,
+          "desc": "亞洲各港之間的短程線，貨量占 36% 最多，也是唯一成長的航線。"
+        },
+        {
+          "name": "其他航線",
+          "value": 17.0,
+          "prev": 20.5,
+          "desc": "中南美、非洲、中東、印度與澳洲等，2026 年又加開東非線。"
+        },
+        {
+          "name": "運費以外的收入",
+          "value": 8.0,
+          "prev": 7.5,
+          "desc": "碼頭裝卸、船務代理、出租船舶與艙位等，約占總營收 7%。"
+        }
+      ],
+      "note": "前四項是財報附註揭露的運費收入，最後一項由總營收減去運費收入推算。金額按各年平均匯率換算成美元。",
+      "src": [
+        "fr25",
+        "fx"
+      ]
+    },
+    {
+      "id": "business",
+      "title": "依事業",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "船舶運送",
+          "value": 117.7,
+          "prev": 140.9,
+          "desc": "自己的船與租來的船載貨收運費，占對外營收 97%。"
+        },
+        {
+          "name": "碼頭",
+          "value": 2.1,
+          "prev": 1.9,
+          "desc": "高雄、美國西岸與巴拿馬等地碼頭替其他船公司裝卸貨櫃。"
+        },
+        {
+          "name": "船務代理",
+          "value": 1.5,
+          "prev": 1.3,
+          "desc": "各國子公司替船隊攬貨、報關與聯絡港口，也接外部生意。"
+        },
+        {
+          "name": "其他",
+          "value": 0.2,
+          "prev": 0.3,
+          "desc": "船舶修理、保全與不動產等，金額很小，2024 年含出租船舶。"
+        }
+      ],
+      "note": "只計對外部客戶的營收，集團內部交易已扣除。碼頭多半在服務自家船隊，所以帳上占比很低。",
+      "src": [
+        "fr25",
+        "fx"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "跨太平洋航線",
+      "tag": "遠洋航線",
+      "body": "最大的收入來源。海洋聯盟在這條線開出 22 組航線，14 組到美國西岸、8 組到東岸。2026 年 8 月全公司平均運價漲到每 TEU 1,577 美元，總經理吳光輝說「美線強、歐線弱」。",
+      "stat": {
+        "value": "44.3 億美元",
+        "label": "2025 年美洲線運費收入"
+      },
+      "src": [
+        "ar25",
+        "ic10",
+        "oct",
+        "fr25",
+        "fx"
+      ]
+    },
+    {
+      "name": "歐洲與地中海航線",
+      "tag": "遠洋航線",
+      "body": "亞洲到北歐 7 組、到地中海 4 組週航線。紅海有船遇襲後，船隊改繞非洲好望角，航程變長、油錢變多。2026 年 11 月起，回程船開始重走蘇伊士運河。",
+      "stat": {
+        "value": "31.8 億美元",
+        "label": "2025 年歐洲線運費收入"
+      },
+      "src": [
+        "ar25",
+        "oct",
+        "suez",
+        "fr25",
+        "fx"
+      ]
+    },
+    {
+      "name": "亞洲區間航線",
+      "tag": "近洋航線",
+      "body": "台灣、中國、日本、東南亞各港之間的短程線，用 1,000 到 3,000 TEU 的小船跑。美國關稅讓供應鏈移往東南亞，帶動區域內的貨量，2025 年收入以美元計成長 7%。",
+      "stat": {
+        "value": "20.4 億美元",
+        "label": "2025 年亞洲線運費收入"
+      },
+      "src": [
+        "ar25",
+        "fr25",
+        "fx",
+        "wiki"
+      ]
+    },
+    {
+      "name": "中南美、非洲與中東航線",
+      "tag": "新興市場",
+      "body": "2026 年陸續開出遠東到南非、祕魯到智利的航線，11 月與 12 月再加兩條直達東非的線，分別從上海與青島出發。公司看好的成長區還有印度與東南亞。",
+      "stat": {
+        "value": "17.0 億美元",
+        "label": "2025 年其他航線運費收入"
+      },
+      "src": [
+        "q3",
+        "fr25",
+        "fx"
+      ]
+    },
+    {
+      "name": "冷凍貨櫃",
+      "tag": "溫控運輸",
+      "body": "船上插電、全程控溫，載生鮮、藥品，近年也載電動車電池。公司替冷凍櫃裝上感測器，貨主能上網看溫度與位置，2026 年 10 月已全數裝完。",
+      "stat": {
+        "value": "57,900 個",
+        "label": "已連網的冷凍櫃"
+      },
+      "src": [
+        "ar25",
+        "ic10",
+        "esg"
+      ]
+    },
+    {
+      "name": "特殊櫃與超大件貨",
+      "tag": "專案運輸",
+      "body": "裝不進一般貨櫃的大型機器，要改用特殊櫃運送。公司說半導體設備在台灣、日本、新加坡、美國與歐洲之間互相出貨的需求強勁，風力機組、重電設備與儲能櫃也在增加。",
+      "stat": null,
+      "src": [
+        "ar25"
+      ]
+    },
+    {
+      "name": "貨櫃碼頭",
+      "tag": "港口",
+      "body": "公司在各地擁有或入股 14 座碼頭，自家船可以優先靠泊。母港高雄第七貨櫃中心的岸邊有 24 台起重機，其中 19 台可以遠端遙控，能同時靠 4 艘 2.4 萬 TEU 的船。",
+      "stat": {
+        "value": "2.1 億美元",
+        "label": "2025 年碼頭對外營收"
+      },
+      "src": [
+        "ic10",
+        "t7",
+        "fr25",
+        "fx"
+      ]
+    },
+    {
+      "name": "ShipmentLink 與 GreenX",
+      "tag": "數位平台",
+      "body": "ShipmentLink 讓貨主上網訂艙、傳電子提單（領貨憑證）、查貨櫃位置。GreenX 可以即時報價並預估碳排，不過用的人變少，占公司營收從 2022 年 1.79% 降到 2025 年 0.43%。",
+      "stat": null,
+      "src": [
+        "prof",
+        "esg"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "2025 年底全球有 13,789 名員工，陸上 9,973 人、海上 3,816 人，在台灣工作或登上國輪的有 3,155 人。人數從 2017 年起一路增加，期間公司陸續把香港、日本、新加坡、義大利等地的關係企業併進來。平均年資 10.8 年。",
+    "headcount": [
+      {
+        "year": "2017",
+        "count": 4814,
+        "src": [
+          "ar18"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 6588,
+        "src": [
+          "ar18"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 6726,
+        "src": [
+          "ar20"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 7179,
+        "src": [
+          "ar20"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 8103,
+        "src": [
+          "ar22"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 10844,
+        "src": [
+          "ar22"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 12354,
+        "src": [
+          "ar24"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 13265,
+        "src": [
+          "ar24"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 13789,
+        "src": [
+          "ar25"
+        ]
+      }
+    ],
+    "headcountNote": "年底人數，含公司與合併子公司的陸勤、海勤員工，取自歷年年報。更早的年份沒有找到同口徑數字。",
+    "points": [
+      {
+        "title": "年終最高發過 52 個月，隔年剩 4 到 6 個月",
+        "body": "公司不公布月數。媒體報導 2022 年最高 52 個月，2023 年 4 到 6 個月，2024 年約 20 個月，2025 年約 10 個月。2026 年業界推估 10 個月起跳，12 月 31 日揭曉。",
+        "src": [
+          "star",
+          "tvbs",
+          "bn26"
+        ]
+      },
+      {
+        "title": "台灣非主管平均年薪 197 萬元，一年少兩成",
+        "body": "2025 年台灣 2,897 名非主管全職員工，平均年薪新台幣 196.7 萬元，中位數 180.7 萬元；前一年是 252.3 萬與 241.5 萬元。公司薪酬最高的人，領的是員工中位數的 5.4 倍。",
+        "src": [
+          "esg"
+        ]
+      },
+      {
+        "title": "大船船長月薪 38 到 40 萬元",
+        "body": "公司說，台籍三副、三管正式任用月薪約新台幣 18 到 21 萬元，大型貨櫃船的船長、輪機長可達 38 到 40 萬元。陸上的大專新人起薪 52,000 元，比基本工資高 82%。",
+        "src": [
+          "esg"
+        ]
+      },
+      {
+        "title": "海勤員工全部適用國際團體協約",
+        "body": "長榮透過船東團體與國際運輸工人聯盟（ITF）協商薪資與工時，海勤員工適用比例 100%。船員住有獨立衛浴的單人房，船隊正陸續裝低軌衛星網路，方便跟家人聯絡。",
+        "src": [
+          "esg"
+        ]
+      },
+      {
+        "title": "自己辦學校訓練船員",
+        "body": "1999 年成立的長榮船員訓練中心有操船與輪機模擬機，2025 年訓練 1,494 人次、23,596 小時。甲醇船加入後，課程加入虛擬實境（VR），練習甲醇主機操作與緊急應變。",
+        "src": [
+          "ar25",
+          "esg",
+          "prof"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "張衍義",
+        "role": "董事長",
+        "note": "2020 年 10 月上任，航海科出身，當過台北港貨櫃碼頭董事長",
+        "src": [
+          "ar25",
+          "board"
+        ]
+      },
+      {
+        "name": "吳光輝",
+        "role": "總經理",
+        "note": "1987 年進公司，財務背景，2024 年 1 月上任，2027 年 2 月退休",
+        "src": [
+          "ceo2",
+          "mgr"
+        ]
+      },
+      {
+        "name": "林文貴",
+        "role": "首席副總經理",
+        "note": "1983 年進公司，派駐過德、美、荷，2027 年 2 月 1 日接任總經理",
+        "src": [
+          "ceo",
+          "mgr"
+        ]
+      },
+      {
+        "name": "陳韋勳",
+        "role": "企劃本部主管",
+        "note": "之前是長榮海運英國公司董事長；企劃本部下設運營部與拉美部等",
+        "src": [
+          "mgr"
+        ]
+      },
+      {
+        "name": "黃崇榮",
+        "role": "船舶本部主管",
+        "note": "海洋大學造船工程系畢業，之前在工務本部擔任造船部協理",
+        "src": [
+          "mgr"
+        ]
+      },
+      {
+        "name": "蔡宜榕",
+        "role": "財務本部主管",
+        "note": "淡江大學會計系畢業，之前在意大利海運擔任財務部協理",
+        "src": [
+          "mgr"
+        ]
+      },
+      {
+        "name": "黃朝國",
+        "role": "電算本部主管",
+        "note": "兼任資訊安全長，之前是長榮國際電算本部副總經理",
+        "src": [
+          "mgr"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "labels": {
+      "title": "船隊與碼頭",
+      "upstream": "誰造船、供櫃、提供碼頭",
+      "downstream": "艙位賣給誰",
+      "customers": "貨主與同業",
+      "local": "在台灣的分量"
+    },
+    "intro": "航運公司的供應鏈是船、貨櫃、燃油和碼頭。船由南韓、中國、日本的船廠製造，也向日本船東長期承租。2025 年營運成本裡，港口與碼頭費占 29%，燃油占 21%。四家同盟公司互相開放船位，等於共用一張航線網。",
+    "upstream": [
+      {
+        "name": "三星重工",
+        "country": "南韓",
+        "tier": "造船廠",
+        "body": "承造 16 艘 16,000 TEU 甲醇船與 7 艘 14,000 TEU 天然氣船，另造過 20 艘 M 型船。",
+        "src": [
+          "chron",
+          "gc23"
+        ]
+      },
+      {
+        "name": "韓華海洋",
+        "country": "南韓",
+        "tier": "造船廠",
+        "body": "承造 6 艘 24,000 TEU 天然氣雙燃料船，2026 年修約後總價估計 16 億到 18 億美元。",
+        "src": [
+          "chron",
+          "riv"
+        ]
+      },
+      {
+        "name": "廣船國際",
+        "country": "中國",
+        "tier": "造船廠",
+        "body": "2025 年第一次接到長榮訂單，承造 5 艘 24,000 TEU 與 7 艘 14,000 TEU 天然氣雙燃料船。",
+        "src": [
+          "chron",
+          "im14"
+        ]
+      },
+      {
+        "name": "黃埔文沖",
+        "country": "中國",
+        "tier": "造船廠",
+        "body": "替區域航線造中小型船，2026 年 1 月接下 16 艘 3,100 TEU，另有 6 艘 2,400 TEU 甲醇船。",
+        "src": [
+          "s4s",
+          "chron"
+        ]
+      },
+      {
+        "name": "日本造船（Nihon Shipyard）",
+        "country": "日本",
+        "tier": "造船廠",
+        "body": "承造 8 艘 16,000 TEU 甲醇雙燃料船，和三星重工承造的 16 艘是同一批訂單。",
+        "src": [
+          "chron",
+          "gc23"
+        ]
+      },
+      {
+        "name": "台灣國際造船",
+        "country": "台灣",
+        "tier": "造船廠",
+        "body": "替長榮造過 10 艘 L 型船與 10 艘 2,800 TEU 的 B 型船，部分船隻得過年度船舶獎。",
+        "src": [
+          "chron"
+        ]
+      },
+      {
+        "name": "正榮汽船",
+        "country": "日本",
+        "tier": "船東與租賃",
+        "body": "把船長期租給長榮，包括 11 艘 20,000 TEU 的 G 型船，卡住蘇伊士運河的長賜輪就是其中一艘。",
+        "src": [
+          "chron",
+          "given"
+        ]
+      },
+      {
+        "name": "中集集團",
+        "country": "中國",
+        "tier": "貨櫃",
+        "body": "2026 年 11 月，長榮向它與另外幾家櫃廠合買 83,300 只新貨櫃，共 2.68 億美元。",
+        "src": [
+          "q3"
+        ]
+      },
+      {
+        "name": "長榮國際儲運",
+        "country": "台灣",
+        "tier": "貨櫃",
+        "body": "長榮海運持股四成的關係企業，旗下立盛企業 2026 年底同意出租 7.9 萬只貨櫃，租期 7 年。",
+        "src": [
+          "rent",
+          "ar25"
+        ]
+      },
+      {
+        "name": "振華重工",
+        "country": "中國",
+        "tier": "碼頭與設備",
+        "body": "替高雄第七貨櫃中心製造 11 台岸邊起重機與 22 台軌道式門式起重機。",
+        "src": [
+          "zpmc"
+        ]
+      },
+      {
+        "name": "PSA 新加坡",
+        "country": "新加坡",
+        "tier": "碼頭與設備",
+        "body": "2024 年和長榮合資成立 Evergreen-PSA 碼頭，長榮持股 49%，換到優先靠泊的權利。",
+        "src": [
+          "fr24",
+          "psa"
+        ]
+      },
+      {
+        "name": "達飛海運",
+        "country": "法國",
+        "tier": "聯盟夥伴",
+        "body": "海洋聯盟成員，和長榮互換艙位。聯盟 2026 年度有 38 條航線、373 艘船，運能 508 萬 TEU。",
+        "src": [
+          "ic10",
+          "ar25"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "製造業與零售商",
+        "country": "全球",
+        "body": "把成品運到歐美賣場的貨主。客戶很分散，沒有任何一家占營收超過 10%。",
+        "src": [
+          "fr25",
+          "ar25"
+        ]
+      },
+      {
+        "name": "貨運承攬業者",
+        "country": "全球",
+        "body": "替中小貨主集貨、訂艙的公司。它們透過數位標準和長榮的系統對接，直接查船期、訂艙位。",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "半導體與風電設備商",
+        "country": "台灣、日本、歐美",
+        "body": "機器太大裝不進一般貨櫃，要用特殊櫃。公司預期 2026 年這類需求會繼續成長。",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "生鮮、藥品與電池貨主",
+        "country": "全球",
+        "body": "需要全程控溫的冷凍櫃。食品安全要求提高、電動車變多，都帶動這塊市場。",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "同業船公司",
+        "country": "中國、法國、台灣等",
+        "body": "中遠、達飛、陽明、萬海等會和長榮交換或租用艙位，艙位收入占 2025 年營收 1.2%。",
+        "src": [
+          "ar25",
+          "ic04"
+        ]
+      },
+      {
+        "name": "借用碼頭的船公司",
+        "country": "巴拿馬等地",
+        "body": "MSC 估計占巴拿馬箇朗碼頭裝卸量一半以上，長榮自己只排第二，約占兩成。",
+        "src": [
+          "mm"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "訂艙",
+        "body": "貨主上網查船期、訂好艙位，領一個空貨櫃回工廠裝貨，裝完封上封條。",
+        "place": "台灣各地工廠"
+      },
+      {
+        "title": "進碼頭",
+        "body": "拖車開進閘門報到，無人的軌道式起重機把貨櫃吊到堆場，等船來。",
+        "place": "高雄第七貨櫃中心"
+      },
+      {
+        "title": "裝船",
+        "body": "岸邊起重機把貨櫃吊上船，放進電腦事先排好的位置，再用鎖具固定。",
+        "place": "高雄第七貨櫃中心"
+      },
+      {
+        "title": "航行",
+        "body": "船往西走，穿過蘇伊士運河到歐洲；紅海不安全時，就得繞過非洲好望角。",
+        "place": "印度洋與紅海"
+      },
+      {
+        "title": "卸船",
+        "body": "到鹿特丹後靠上長榮有股份的 Euromax 碼頭，貨櫃吊下船，進堆場等待領取。",
+        "place": "荷蘭鹿特丹"
+      },
+      {
+        "title": "送達",
+        "body": "收貨人憑提單領櫃，卡車、火車或駁船送進內陸，空櫃再還給長榮。",
+        "place": "歐洲內陸"
+      }
+    ],
+    "stepsProduct": "一個從台灣到歐洲的貨櫃",
+    "taiwan": {
+      "body": "長榮是台灣最大的貨櫃航商，在台灣有 3,155 名員工。母港是高雄第七貨櫃中心，全案花 328 億元台幣，民間出 125 億元，中華電信替它架設 5G 專網。它也持有台北港貨櫃碼頭 33.7%、長榮航空 7.4% 的股份。2025 年在台採購有 99% 以上給本地供應商。",
+      "src": [
+        "ar25",
+        "esg",
+        "t7c",
+        "chn5g"
+      ]
+    },
+    "risk": "船要走的路最脆弱。紅海遇襲讓歐洲線繞了近三年的遠路，2026 年中東情勢又推高油價，長榮每噸燃油成本從 3 月的 427 美元漲到 7 月的 749 美元。塞港則是兩面刃，船卡在外海會拖慢班期，卻也讓艙位變少、運價變貴。"
+  },
+  "strengths": [
+    {
+      "title": "海洋聯盟把四家的船排成一張網",
+      "body": "長榮出一部分船，就能賣 38 條航線的艙位。聯盟有 373 艘船、508 萬 TEU，合作到 2032 年，還可再延 5 年。",
+      "src": [
+        "ic10",
+        "ar25"
+      ]
+    },
+    {
+      "title": "手上現金幾乎夠付剩下的船款",
+      "body": "2026 年 9 月底有現金新台幣 2,238 億元，約 70 億美元；已簽約、還沒付的造船款是 72 億美元。",
+      "src": [
+        "fr26",
+        "h10"
+      ]
+    },
+    {
+      "title": "新船大又省油",
+      "body": "新造的 16,000 TEU 甲醇船，每噸貨走 1 海里的設計碳排是 5.8 克，2,800 TEU 的 B 型船要 18.5 克。",
+      "src": [
+        "esg"
+      ]
+    },
+    {
+      "title": "在重要轉運港都有自己的碼頭",
+      "body": "高雄、新加坡、鹿特丹、美國西岸與巴拿馬都有自營或入股的碼頭。全球塞港時，自家船能優先靠岸。",
+      "src": [
+        "fr24",
+        "fr25"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "運價一跌，獲利就垮",
+      "body": "2022 年賺新台幣 3,342 億元，2023 年剩 353 億元。2025 年平均運價每 TEU 1,056 美元，全年淨利又少了一半。",
+      "src": [
+        "ar22",
+        "ar24",
+        "ar25",
+        "fr25"
+      ]
+    },
+    {
+      "title": "大家都在買船",
+      "body": "公司引用的機構預估，2026 年全球運能成長 3.8%，貨量只成長 2.5%。MSC 還有 305 萬 TEU、達飛有 200 萬 TEU 的新船要交。",
+      "src": [
+        "ar25",
+        "ic10"
+      ]
+    },
+    {
+      "title": "100 多億美元的造船帳單",
+      "body": "2026 年 9 月底，還沒交船的合約總價 104.8 億美元，72 億美元還沒付。公司 3 月預估，2025 到 2029 年資本支出合計 131 億美元。",
+      "src": [
+        "fr26",
+        "ar25"
+      ]
+    },
+    {
+      "title": "海峽與運河的政治風險",
+      "body": "公司在 10 月法說會列出荷莫茲海峽、巴拿馬運河、俄烏戰爭等風險。美國對中國造船舶的港口費也只是暫停到 2027 年 1 月 9 日。",
+      "src": [
+        "ic10",
+        "wwd"
+      ]
+    },
+    {
+      "title": "碳費越收越多",
+      "body": "歐盟 2026 年起要船公司替歐盟航段的全部排碳買配額，全球碳費也在討論。長榮 2025 年直接排碳 1,237 萬公噸，年增 4.7%。",
+      "src": [
+        "ar25",
+        "esg"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-28",
+      "title": "總經理換人，林文貴 2027 年 2 月接任",
+      "body": "吳光輝屆齡退休，由首席副總經理林文貴升任。同一天董事會通過約 2.04 億美元，用來租買貨櫃。",
+      "src": [
+        "ceo",
+        "ceo2"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "11 月營收新台幣 507 億元，年增 84%",
+      "body": "貨量比 10 月略少，月減 5%。前 11 月累計 4,428 億元，年增 27%。2027 年進入新船交付高峰。",
+      "src": [
+        "nov"
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "title": "第三季淨利翻倍，再買 8.3 萬只貨櫃",
+      "body": "淨利新台幣 466 億元，前三季已超過 2025 年全年。董事會也通過 3.21 億美元，續租兩艘大船並買新貨櫃。",
+      "src": [
+        "q3"
+      ]
+    },
+    {
+      "date": "2026-11-08",
+      "title": "Ever Eon 通過蘇伊士運河",
+      "body": "長榮近三年來第一艘回到這條路線的船。運河管理局說，長榮打算陸續增加班次，恢復紅海與中東航線。",
+      "src": [
+        "suez",
+        "me26"
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "title": "法說會：春節前看不出悲觀理由",
+      "body": "吳光輝說旺季提早又延長，第四季可望略優於去年同期。他也說公司在找關鍵碼頭的投資機會。",
+      "src": [
+        "oct"
+      ]
+    },
+    {
+      "date": "2026-08-13",
+      "title": "第二季淨利年增 46%",
+      "body": "淨利新台幣 160 億元，約 5.1 億美元。亞洲到北美、歐洲的貨量與運價因旺季提前而上升。",
+      "src": [
+        "q2",
+        "h10"
+      ]
+    }
+  ],
+  "sources": {
+    "ar25": {
+      "title": "114 年度年報（2025 Annual Report）",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/zh-tw/annualReports/2025AR.pdf",
+      "date": null
+    },
+    "ar24": {
+      "title": "2024 Annual Report",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/annualReports/2024AR.pdf",
+      "date": null
+    },
+    "ar22": {
+      "title": "2022 Annual Report",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/annualReports/2022AR.pdf",
+      "date": null
+    },
+    "ar18": {
+      "title": "2018 Annual Report",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/annualReports/2018AR.pdf",
+      "date": null
+    },
+    "ar20": {
+      "title": "2020 Annual Report",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/annualReports/2020AR.pdf",
+      "date": null
+    },
+    "ar17": {
+      "title": "2017 Annual Report",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/annualReports/2017AR.pdf",
+      "date": null
+    },
+    "ar16": {
+      "title": "2016 Annual Report",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/annualReports/2016AR.pdf",
+      "date": null
+    },
+    "ar14": {
+      "title": "2014 Annual Report",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/annualReports/2014AR.pdf",
+      "date": null
+    },
+    "ar05": {
+      "title": "2005 Annual Report",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/annualReports/2005AR.pdf",
+      "date": null
+    },
+    "fr25": {
+      "title": "Consolidated Financial Statements, December 31, 2025 and 2024",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/financialReports/consolidated/2025-Consolidated_Financial_Report.pdf",
+      "date": null
+    },
+    "fr26": {
+      "title": "Consolidated Financial Statements, September 30, 2026 and 2025",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/financialReports/consolidated/2026H3-Consolidated_Financial_Report.pdf",
+      "date": "2026-11-12"
+    },
+    "fr24": {
+      "title": "Consolidated Financial Statements, December 31, 2024 and 2023",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/financialReports/consolidated/2024-Consolidated_Financial_Report.pdf",
+      "date": null
+    },
+    "fr22": {
+      "title": "Consolidated Financial Statements, December 31, 2022 and 2021",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/financialReports/consolidated/2022-Consolidated_Financial_Report.pdf",
+      "date": null
+    },
+    "ic10": {
+      "title": "2026 Investor Conference（10 月法人說明會簡報）",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/presentation/Presentation-en-2026-10.pdf",
+      "date": "2026-10-08"
+    },
+    "ic04": {
+      "title": "2026 Investor Conference（4 月法人說明會簡報）",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/doc/financial/pdf/en/presentation/Presentation-en-2026-04.pdf",
+      "date": null
+    },
+    "esg": {
+      "title": "2025 永續報告書",
+      "publisher": "長榮海運",
+      "url": "https://csr.evergreen-marine.com/tw/pdf/csr-policy-report/Evergreen_CSR_2025.pdf",
+      "date": null
+    },
+    "prof": {
+      "title": "公司簡介",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/emc/aboutevergreen/jsp/EMC_CorporateProfile.jsp?lang=zh-tw",
+      "date": null
+    },
+    "chron": {
+      "title": "重要紀事",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/emc/aboutevergreen/jsp/EMC_CompanyChronicle.jsp?lang=zh-tw",
+      "date": null
+    },
+    "mgr": {
+      "title": "公司組織與經營團隊",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/emc/aboutevergreen/jsp/EMC_CorporateOrganizationManagerGroup.jsp?lang=zh-tw",
+      "date": null
+    },
+    "board": {
+      "title": "董事會",
+      "publisher": "長榮海運",
+      "url": "https://www.evergreen-marine.com/emc/governance/jsp/EMC_BoardOfDirector.jsp?lang=zh-tw",
+      "date": null
+    },
+    "fx": {
+      "title": "Foreign Exchange Rates -- G.5A Annual",
+      "publisher": "美國聯準會",
+      "url": "https://www.federalreserve.gov/releases/g5a/current/",
+      "date": null
+    },
+    "h10": {
+      "title": "Foreign Exchange Rates - H.10, Historical Rates for the Taiwan Dollar",
+      "publisher": "美國聯準會",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm",
+      "date": "2026-12-28"
+    },
+    "cap": {
+      "title": "Evergreen Marine Corporation (TPE:2603) Market Cap",
+      "publisher": "StockAnalysis",
+      "url": "https://stockanalysis.com/quote/tpe/2603/market-cap/",
+      "date": "2026-12-30"
+    },
+    "cap21": {
+      "title": "航海王股價到底要開去哪？長榮市值破兆衝上台股第四",
+      "publisher": "科技新報",
+      "url": "https://technews.tw/2021/06/30/evergreen/",
+      "date": "2021-06-30"
+    },
+    "wiki": {
+      "title": "長榮海運",
+      "publisher": "維基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E9%95%B7%E6%A6%AE%E6%B5%B7%E9%81%8B",
+      "date": null
+    },
+    "ct16": {
+      "title": "從負債到稱王 張榮發怎麼做到的？",
+      "publisher": "中時新聞網",
+      "url": "https://www.chinatimes.com/realtimenews/20160121001064-260410",
+      "date": "2016-01-21"
+    },
+    "udn10": {
+      "title": "張榮發辭世十周年／張總裁 叱吒海陸空的軌跡",
+      "publisher": "經濟日報",
+      "url": "https://money.udn.com/money/story/5612/9275570",
+      "date": null
+    },
+    "bt16": {
+      "title": "台灣航運霸主 張榮發寫下傳奇",
+      "publisher": "今周刊",
+      "url": "https://www.businesstoday.com.tw/article/category/154769/post/201601280037/",
+      "date": "2016-01-28"
+    },
+    "fw06": {
+      "title": "Evergreen Group to drop Hatsu, ITS brands",
+      "publisher": "FreightWaves",
+      "url": "https://www.freightwaves.com/news/evergreen-group-to-drop-hatsu-its-brands",
+      "date": null
+    },
+    "its": {
+      "title": "Italia Marittima",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Italia_Marittima",
+      "date": null
+    },
+    "given": {
+      "title": "Ever Given",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ever_Given",
+      "date": null
+    },
+    "pbs": {
+      "title": "Suez Canal releases hulking Ever Given vessel after settlement deal",
+      "publisher": "PBS News",
+      "url": "https://www.pbs.org/newshour/world/suez-canal-releases-hulking-ever-given-vessel-after-settlement-deal",
+      "date": "2021-07-07"
+    },
+    "gc23": {
+      "title": "Evergreen Orders 24 Methanol-Fueled Containerships for $5 Billion",
+      "publisher": "gCaptain",
+      "url": "https://gcaptain.com/evergeen-orders-24-methanol-fueled-containerships-for-5-billion/",
+      "date": "2023-07-11"
+    },
+    "t7": {
+      "title": "Evergreen Inaugurates Terminal 7 at Kaohsiung Port",
+      "publisher": "長榮海運 ShipmentLink",
+      "url": "https://www.shipmentlink.com/tuf1/jsp/TUF1_NewsContent.jsp?newsType=G1&newsId=NEWS2023081400016397&lang=en&ctry=NL",
+      "date": "2023-08-14"
+    },
+    "t7c": {
+      "title": "高港第七貨櫃中心落成營運 打造全自動化櫃場",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/aloc/202411150185.aspx",
+      "date": "2024-11-15"
+    },
+    "chn5g": {
+      "title": "中華電信攜手長榮海運 打造全國首座5G自動化貨櫃中心",
+      "publisher": "自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5035770",
+      "date": "2025-05-07"
+    },
+    "riv": {
+      "title": "Correction: Evergreen Marine adjusts pricing for five 24,000-TEU LNG dual-fuel mega box ships",
+      "publisher": "Riviera",
+      "url": "https://www.rivieramm.com/news-content-hub/evergreen-marine-places-us148bn-order-for-five-more-lng-dual-fuel-megamaxes-88812",
+      "date": "2026-05-19"
+    },
+    "im14": {
+      "title": "Evergreen Orders 14 LNG-Powered Container Ships, GSI & Samsung Split $2.87B Contract",
+      "publisher": "iMarine",
+      "url": "https://www.imarinenews.com/29227.html",
+      "date": "2025-11-14"
+    },
+    "s4s": {
+      "title": "Evergreen to expand fleet with $1.47 billion newbuilding order",
+      "publisher": "SAFETY4SEA",
+      "url": "https://safety4sea.com/evergreen-to-expand-fleet-with-1-47-billion-newbuilding-order/",
+      "date": "2026-01-29"
+    },
+    "zpmc": {
+      "title": "Equipment to Evergreen Kaohsiung #7 Container Port Is Shipped",
+      "publisher": "振華重工",
+      "url": "https://www.zpmc.com/content/676c11bb0025677d00000142",
+      "date": null
+    },
+    "psa": {
+      "title": "PSA and Evergreen Marine establish joint terminal in Singapore",
+      "publisher": "Kuehne+Nagel",
+      "url": "https://mykn.kuehne-nagel.com/news/article/psa-and-evergreen-marine-establish-joint-term-28-Nov-2024",
+      "date": "2024-11-28"
+    },
+    "mm": {
+      "title": "Colon Container Terminal 新增兩台岸邊起重機（西班牙文報導）",
+      "publisher": "MundoMaritimo",
+      "url": "https://www.mundomaritimo.cl/noticias/editor/51538",
+      "date": "2024-10-10"
+    },
+    "agm": {
+      "title": "長榮股東會/媲美電影大片！首播「長生輪」影片 股東喊更有信心",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7241/9531825",
+      "date": "2026-05-28"
+    },
+    "star": {
+      "title": "Taiwan shipping giant Evergreen gives up to 52 months' pay as year-end bonuses",
+      "publisher": "The Star",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2023/01/04/taiwan-shipping-giant-evergreen-gives-up-to-52-months-pay-as-year-end-bonuses",
+      "date": "2023-01-04"
+    },
+    "bn26": {
+      "title": "長榮海運年終估10個月起跳！昔狂發40個月，如今成交熱度降9成，為何還有本錢發大紅包？",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/93680/year-end-bonus-2026-evergreen-marine-shipping-airlines",
+      "date": null
+    },
+    "tvbs": {
+      "title": "Evergreen Marine surprises with 20-month bonus payout",
+      "publisher": "TVBS World Taiwan",
+      "url": "https://news.tvbs.com.tw/english/2735133",
+      "date": "2024-12-31"
+    },
+    "ceo": {
+      "title": "長榮海運總經理吳光輝退休　林文貴明年2月接任",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612280277.aspx",
+      "date": "2026-12-28"
+    },
+    "ceo2": {
+      "title": "長榮海運總座 林文貴2027年2月1日接任",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20261229700102-439901",
+      "date": "2026-12-29"
+    },
+    "rent": {
+      "title": "長榮亞洲擬租7.9萬只貨櫃 租期7年總額逾56億元",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7241/9966906",
+      "date": "2026-12-28"
+    },
+    "nov": {
+      "title": "長榮海運11月營收跳高 大增83%達507億元！明年進入新船交付高峰",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7241/9928311",
+      "date": "2026-12-09"
+    },
+    "q3": {
+      "title": "長榮Q3獲利翻倍 前三季EPS 32.77元超越去年全年 再砸百億元擴運能繼續賺",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20261113700095-430503",
+      "date": "2026-11-13"
+    },
+    "q3u": {
+      "title": "長榮海運揚帆啟航 上季大賺逾兩個股本",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7252/9875538",
+      "date": "2026-11-13"
+    },
+    "suez": {
+      "title": "全球大航商重返紅海航道 體現蘇伊士運河戰略地位",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/aopl/202611170314.aspx",
+      "date": "2026-11-17"
+    },
+    "me26": {
+      "title": "Evergreen Joins the Return to Red Sea Shipping",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/evergreen-joins-the-return-to-red-sea-shipping",
+      "date": "2026-11-08"
+    },
+    "oct": {
+      "title": "長榮：旺季拚一路到年底　美國線沒有悲觀理由",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202610080235.aspx",
+      "date": "2026-10-08"
+    },
+    "q2": {
+      "title": "旺季提前發酵 長榮海運第二季獲利年增46.33％、EPS達7.41元",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260813701856-430503",
+      "date": "2026-08-13"
+    },
+    "wwd": {
+      "title": "US and China Extend Pause on Reciprocal Port Fees Into January",
+      "publisher": "Sourcing Journal",
+      "url": "https://wwd.com/sourcing-journal/logistics/us-china-extend-port-fee-pause-january-2027-ustr-two-months-1239407439/",
+      "date": null
+    }
+  }
+}

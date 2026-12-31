@@ -1,0 +1,1803 @@
+{
+ "slug": "nintendo",
+ "nameZh": "任天堂",
+ "nameEn": "Nintendo",
+ "legal": "Nintendo Co., Ltd.（任天堂株式會社）",
+ "ticker": "TYO: 7974",
+ "listed": true,
+ "ipo": {
+  "date": "1962-01",
+  "note": "先在大阪證交所二部與京都證交所掛牌，1983 年 7 月再到東京證交所一部"
+ },
+ "founded": "1889-09",
+ "founders": [
+  "山內房治郎"
+ ],
+ "hq": {
+  "zh": "日本京都市南區",
+  "lat": 34.97,
+  "lng": 135.756
+ },
+ "ceo": {
+  "name": "古川俊太郎（Shuntaro Furukawa）",
+  "since": "2018-06",
+  "note": "1994 年進公司，接替君島達己"
+ },
+ "tagline": "自己設計遊戲機，再靠自家遊戲與角色賺錢",
+ "summary": "任天堂在京都，1889 年靠手工花札起家，現在設計遊戲機，用瑪利歐、薩爾達等自家遊戲帶動銷售。Switch 2 在 2025 年 6 月上市，FY2026 營收 153.5 億美元，以日圓計是歷年最高。2026 年記憶體漲價，公司調高售價，4 到 9 月 Switch 2 銷量年減 37.4%。市值約 699 億美元，2025 年曾超過 1,000 億。",
+ "asOf": "2026-12-30",
+ "facts": [
+  {
+   "label": "FY2026 營收",
+   "value": "153.5 億美元",
+   "note": "2 兆 3,131 億日圓，日圓計年增 98.6%；財年到 2026 年 3 月",
+   "src": [
+    "fy26",
+    "fy26m"
+   ]
+  },
+  {
+   "label": "FY2026 淨利",
+   "value": "28.1 億美元",
+   "note": "4,241 億日圓，日圓計年增 52.1%",
+   "src": [
+    "fy26"
+   ]
+  },
+  {
+   "label": "Switch 2 累計銷量",
+   "value": "2,635 萬台",
+   "note": "2026-09-30；初代 Switch 是 1 億 5,720 萬台",
+   "src": [
+    "hs"
+   ]
+  },
+  {
+   "label": "一年內玩過的帳號",
+   "value": "近 1.3 億個",
+   "note": "Switch 與 Switch 2 合計，公司 2026 年 11 月說明",
+   "src": [
+    "brief"
+   ]
+  },
+  {
+   "label": "日本以外營收占比",
+   "value": "76.9%",
+   "note": "FY2026，光美國就占 34%",
+   "src": [
+    "ar26",
+    "fy26m"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "0.0699 兆美元",
+   "note": "2026-12-30，比一年前少 12.9%",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "任天堂從紙牌做到玩具，再做到電子遊戲，靠新玩法一次次翻身。業績跟著主機換代大起大落：以日圓計，FY2009 到 FY2017 營收少了 73%，Switch 上市後又一路漲回來。2023 年起，它也把自家角色拍成電影。",
+  "eras": [
+   {
+    "years": "1889–1962",
+    "title": "京都的手工花札店，做到股票上市",
+    "body": "1889 年，山內房治郎在京都市下京區正面通開店，手工做花札，也就是畫著四季花草的日本紙牌。1902 年開始做西式撲克牌，公司說是日本第一家。1949 年曾孫山內溥接任社長，1953 年量產塑膠撲克牌，1959 年推出迪士尼角色撲克牌。1962 年 1 月，股票在大阪與京都的證交所掛牌。",
+    "src": [
+     "hist",
+     "shas",
+     "ar26",
+     "yama"
+    ]
+   },
+   {
+    "years": "1963–1982",
+    "title": "做玩具找出路，找到電子遊戲",
+    "body": "1963 年改名任天堂，試過計程車等副業，都沒做起來。負責保養製牌機器的橫井軍平，1966 年做出伸縮手玩具，賣破百萬支，公司因此設立研發部門。他看到上班族在新幹線上玩計算機，想出 1980 年的掌上遊戲機 Game & Watch。1981 年推出大型電玩《大金剛》，主角就是後來的瑪利歐。",
+    "src": [
+     "vice",
+     "ts",
+     "hist",
+     "sega"
+    ]
+   },
+   {
+    "years": "1983–2001",
+    "title": "紅白機打開美國客廳，Game Boy 帶出門",
+    "body": "1983 年 7 月紅白機在日本上市。當時美國電玩市場崩盤，家用遊戲營收從 1983 年約 32 億美元掉到 1985 年約 1 億美元。任天堂 1985 年秋天從紐約試賣海外版，重新打開市場，紅白機全球賣出 6,191 萬台。1989 年的 Game Boy 用便宜的黑白螢幕，賣出 1 億 1,869 萬台。",
+    "src": [
+     "units",
+     "cras",
+     "ny85",
+     "vice"
+    ]
+   },
+   {
+    "years": "2002–2016",
+    "title": "DS 與 Wii 衝上高峰，Wii U 跌到谷底",
+    "body": "2002 年岩田聰接任社長，把目標放在平常不玩遊戲的人。雙螢幕的 DS 賣出 1 億 5,402 萬台，揮動遙控器就能玩的 Wii 賣出 1 億 163 萬台，2007 年 10 月市值突破 10 兆日圓。接班的 Wii U 只賣 1,356 萬台，FY2012 到 2014 虧了兩年。岩田聰 2014 年自砍一半薪水，隔年過世。",
+    "src": [
+     "units",
+     "iw08",
+     "pl",
+     "kha",
+     "cut",
+     "kimi",
+     "yama"
+    ]
+   },
+   {
+    "years": "2017–2026",
+    "title": "Switch 合併主機與掌機，角色走進電影院",
+    "body": "2017 年 3 月推出 Switch，在家接電視，出門拿著玩，原本分開的開發人力也集中到同一平台。它賣出 1 億 5,720 萬台，是任天堂賣得最多的主機。兩部瑪利歐動畫電影全球票房合計超過 20 億美元。2025 年 6 月 Switch 2 上市，4 天賣出 350 萬台，隔年因零件漲價而調高售價。",
+    "src": [
+     "hist",
+     "brief",
+     "hs",
+     "q3m",
+     "l4",
+     "price"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "1889-09",
+    "title": "山內房治郎在京都開花札店",
+    "body": "地點在下京區正面通，花札是手工做的紙牌。",
+    "kind": "founding",
+    "src": [
+     "shas",
+     "hist"
+    ]
+   },
+   {
+    "date": "1902",
+    "title": "開始做西式撲克牌",
+    "body": "公司自述是日本第一家製造撲克牌的業者。",
+    "kind": "product",
+    "src": [
+     "hist"
+    ]
+   },
+   {
+    "date": "1959",
+    "title": "推出迪士尼角色撲克牌",
+    "body": "同年總部搬到京都東山區福稻。",
+    "kind": "deal",
+    "src": [
+     "hist",
+     "ts"
+    ]
+   },
+   {
+    "date": "1962-01",
+    "title": "股票在大阪與京都掛牌",
+    "body": "當時公司名稱還是任天堂骨牌。",
+    "kind": "finance",
+    "src": [
+     "ar26"
+    ]
+   },
+   {
+    "date": "1963-10",
+    "title": "改名為任天堂株式會社",
+    "body": "拿掉「骨牌」兩字，開始做紙牌以外的生意。",
+    "kind": "founding",
+    "src": [
+     "ar26",
+     "ts"
+    ]
+   },
+   {
+    "date": "1966",
+    "title": "伸縮手玩具賣破百萬支",
+    "body": "維修員橫井軍平上班時做著玩的，被社長看到後變成商品。",
+    "kind": "product",
+    "src": [
+     "ts",
+     "vice"
+    ]
+   },
+   {
+    "date": "1980-04",
+    "title": "在紐約設立美國子公司",
+    "body": "同年推出掌上遊戲機 Game & Watch。",
+    "kind": "infra",
+    "src": [
+     "ar26",
+     "hist"
+    ]
+   },
+   {
+    "date": "1981",
+    "title": "大型電玩《大金剛》推出",
+    "body": "主角原名跳人，後來改叫瑪利歐。",
+    "kind": "product",
+    "src": [
+     "hist",
+     "sega"
+    ]
+   },
+   {
+    "date": "1983-07-15",
+    "title": "紅白機在日本上市",
+    "body": "同月股票改在東京證交所一部交易。",
+    "kind": "product",
+    "src": [
+     "units",
+     "ar26"
+    ]
+   },
+   {
+    "date": "1985",
+    "title": "《超級瑪利歐兄弟》發售",
+    "body": "同年秋天，紅白機海外版在紐約試賣。",
+    "kind": "product",
+    "src": [
+     "hist",
+     "ny85"
+    ]
+   },
+   {
+    "date": "1989-04-21",
+    "title": "Game Boy 在日本上市",
+    "body": "累計賣出 1 億 1,869 萬台。",
+    "kind": "product",
+    "src": [
+     "units"
+    ]
+   },
+   {
+    "date": "2004-11-21",
+    "title": "雙螢幕掌機 DS 在美洲首賣",
+    "body": "累計賣出 1 億 5,402 萬台，紀錄保持到 2025 年。",
+    "kind": "product",
+    "src": [
+     "units",
+     "q3m"
+    ]
+   },
+   {
+    "date": "2006-11-19",
+    "title": "Wii 在美洲首賣",
+    "body": "用揮動遙控器來操作，累計賣出 1 億 163 萬台。",
+    "kind": "product",
+    "src": [
+     "units",
+     "qa"
+    ]
+   },
+   {
+    "date": "2012-04-26",
+    "title": "公布淨損 432 億日圓",
+    "body": "官方損益表從 FY1981 列起，這是第一個虧損年度。",
+    "kind": "finance",
+    "src": [
+     "pl",
+     "e12"
+    ]
+   },
+   {
+    "date": "2015-07-11",
+    "title": "社長岩田聰過世，享年 55 歲",
+    "body": "9 月由君島達己接任，2018 年 6 月再交給古川俊太郎。",
+    "kind": "people",
+    "src": [
+     "kimi",
+     "ar26"
+    ]
+   },
+   {
+    "date": "2017-03-03",
+    "title": "Switch 全球同步上市",
+    "body": "掌機與家用主機合成一台。",
+    "kind": "product",
+    "src": [
+     "units"
+    ]
+   },
+   {
+    "date": "2023-04",
+    "title": "首部瑪利歐動畫電影上映",
+    "body": "與照明娛樂（Illumination）共同製作，是任天堂參與的第一部動畫電影。",
+    "kind": "product",
+    "src": [
+     "hist",
+     "shas"
+    ]
+   },
+   {
+    "date": "2024-10-02",
+    "title": "任天堂博物館在宇治開幕",
+    "body": "用 1969 年蓋的紙牌工廠改建。",
+    "kind": "infra",
+    "src": [
+     "mus",
+     "ogura"
+    ]
+   },
+   {
+    "date": "2025-06-05",
+    "title": "Switch 2 全球上市",
+    "body": "4 天賣出 350 萬台，是任天堂主機最快紀錄。",
+    "kind": "product",
+    "src": [
+     "l4"
+    ]
+   },
+   {
+    "date": "2026-05-08",
+    "title": "宣布 Switch 2 全球漲價",
+    "body": "日本 5 月 25 日漲到 59,980 日圓，美國 9 月漲到 499.99 美元。",
+    "kind": "finance",
+    "src": [
+     "price"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2007-10-15",
+   "value": 0.085,
+   "note": "DS 與 Wii 熱賣，市值超過 10 兆日圓",
+   "src": [
+    "kha"
+   ]
+  },
+  {
+   "date": "2014-12-31",
+   "value": 0.0125,
+   "note": "Wii U 滯銷，年底市值的低點",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2017-12-31",
+   "value": 0.0438,
+   "note": "Switch 上市第一年，一年增加 73%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2020-12-31",
+   "value": 0.076,
+   "note": "《動物森友會》大賣那一年，市值增加 58%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2025-05-07",
+   "value": 0.1002,
+   "note": "Switch 2 上市前一個月，首次超過 1,000 億美元",
+   "src": [
+    "ig"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "value": 0.0805,
+   "note": "外界擔心記憶體缺貨漲價，股價從年中高點回落",
+   "src": [
+    "cmc",
+    "nld"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "value": 0.0699,
+   "note": "全球第 349，比一年前少 12.9%",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "財年結束於 3 月 31 日，FY2026 是 2025 年 4 月到 2026 年 3 月。原始數字是日圓，用公司每年公布的平均匯率換算（FY2026 是 1 美元兌 150.72 日圓，FY2009 是 100.54 日圓）。日圓近年貶值，換成美元後 FY2026 比 FY2009 低；以日圓計則是歷年最高。最新一季用上半年平均 159.29 日圓換算，年增率以日圓計。",
+  "rows": [
+   {
+    "fy": "FY2007",
+    "revenue": 82.6,
+    "netIncome": 14.9
+   },
+   {
+    "fy": "FY2008",
+    "revenue": 146.3,
+    "netIncome": 22.5
+   },
+   {
+    "fy": "FY2009",
+    "revenue": 182.9,
+    "netIncome": 27.8
+   },
+   {
+    "fy": "FY2010",
+    "revenue": 154.5,
+    "netIncome": 24.6
+   },
+   {
+    "fy": "FY2011",
+    "revenue": 118.3,
+    "netIncome": 9.1
+   },
+   {
+    "fy": "FY2012",
+    "revenue": 81.9,
+    "netIncome": -5.5
+   },
+   {
+    "fy": "FY2013",
+    "revenue": 76.5,
+    "netIncome": 0.9
+   },
+   {
+    "fy": "FY2014",
+    "revenue": 57.0,
+    "netIncome": -2.3
+   },
+   {
+    "fy": "FY2015",
+    "revenue": 50.0,
+    "netIncome": 3.8
+   },
+   {
+    "fy": "FY2016",
+    "revenue": 42.0,
+    "netIncome": 1.4
+   },
+   {
+    "fy": "FY2017",
+    "revenue": 45.1,
+    "netIncome": 9.5
+   },
+   {
+    "fy": "FY2018",
+    "revenue": 95.2,
+    "netIncome": 12.6
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 108.2,
+    "netIncome": 17.5
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 120.3,
+    "netIncome": 23.8
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 165.9,
+    "netIncome": 45.3
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 150.9,
+    "netIncome": 42.5
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 118.3,
+    "netIncome": 32.0
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 115.7,
+    "netIncome": 33.9
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 76.4,
+    "netIncome": 18.3
+   },
+   {
+    "fy": "FY2026",
+    "revenue": 153.5,
+    "netIncome": 28.1
+   }
+  ],
+  "src": [
+   "pl",
+   "e08",
+   "e10",
+   "e12",
+   "e14",
+   "e16",
+   "e18",
+   "e20",
+   "e22",
+   "e24",
+   "fy26m"
+  ]
+ },
+ "latestQuarter": {
+  "label": "FY2027 Q2（2026-07 至 09）",
+  "revenue": 28.1,
+  "yoy": -15.0,
+  "netIncome": 4.6,
+  "grossMargin": 45.7,
+  "opMargin": 16.5,
+  "src": [
+   "q2r",
+   "q1r",
+   "q1p",
+   "q2m"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依產品別",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "遊戲主機與配件",
+     "value": 99.1,
+     "prev": 31.1,
+     "desc": "Switch 2 上市第一年賣出 1,986 萬台，營收變成三倍。公司說它的利潤率比 Switch 低。"
+    },
+    {
+     "name": "數位遊戲與會員",
+     "value": 27.0,
+     "prev": 21.4,
+     "desc": "下載版遊戲、追加內容與線上會員費，日圓計年增 25%，占軟體銷售 54.6%。"
+    },
+    {
+     "name": "實體遊戲",
+     "value": 22.4,
+     "prev": 18.6,
+     "desc": "裝在遊戲卡裡賣的盒裝遊戲。隨主機同捆的《瑪利歐賽車世界》算在主機營收裡。"
+    },
+    {
+     "name": "電影、手遊與授權",
+     "value": 4.9,
+     "prev": 5.3,
+     "desc": "電影、手機遊戲、授權金與直營店商品。新片 2026 年 4 月才上映，所以這年減少。"
+    }
+   ],
+   "note": "公司只公布專用遊戲平台與 IP 收入的金額。主機與軟體是用公司揭露的主機占比（66.7%、前一年 43.7%）換算，實體遊戲是軟體扣掉數位銷售。平均匯率為 150.72 與 152.48 日圓。",
+   "src": [
+    "fy26m",
+    "ar26"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依地區",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "美洲",
+     "value": 62.1,
+     "prev": 33.8,
+     "desc": "最大市場，其中美國占 52.4 億美元。Switch 2 第一年在美洲賣出 673 萬台。"
+    },
+    {
+     "name": "歐洲",
+     "value": 36.6,
+     "prev": 18.7,
+     "desc": "由設在德國法蘭克福的子公司負責。Switch 2 第一年賣出 440 萬台。"
+    },
+    {
+     "name": "日本",
+     "value": 35.5,
+     "prev": 18.0,
+     "desc": "Switch 2 第一年賣出 566 萬台，公司說普及速度超過以往任何一台主機。"
+    },
+    {
+     "name": "其他地區",
+     "value": 19.3,
+     "prev": 5.8,
+     "desc": "亞洲與澳洲等地，日圓計變成前一年的 3.3 倍。九年前，這裡的遊戲平台營收只有 249 億日圓。"
+    }
+   ],
+   "note": "依客戶所在地劃分，用公司公布的平均匯率換算。",
+   "src": [
+    "fy26m",
+    "ar26",
+    "brief",
+    "qa"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "Nintendo Switch 2",
+   "tag": "家用與掌上兩用主機",
+   "body": "2025 年 6 月上市，7.9 吋螢幕，可接電視、立在桌上或拿在手上玩。左右控制器用磁鐵吸住，還能當滑鼠。截至 2026 年 9 月賣出 2,635 萬台。日本售價 59,980 日圓，美國 499.99 美元，都比上市時貴。",
+   "stat": {
+    "value": "2,635 萬台",
+    "label": "累計銷量，2026-09-30"
+   },
+   "src": [
+    "hs",
+    "spec",
+    "price"
+   ]
+  },
+  {
+   "name": "Nintendo Switch",
+   "tag": "前一代主機",
+   "body": "2017 年上市，有一般版、OLED 版與只能手持的 Lite 版。2025 年底累計 1 億 5,537 萬台，超過 DS，成為任天堂賣最多的主機。2026 年還在賣，4 到 9 月賣出 127 萬台，也還有新遊戲推出。",
+   "stat": {
+    "value": "1 億 5,720 萬台",
+    "label": "累計銷量，2026-09-30"
+   },
+   "src": [
+    "hs",
+    "q3m",
+    "q2m"
+   ]
+  },
+  {
+   "name": "自家遊戲",
+   "tag": "瑪利歐、薩爾達、動物森友會",
+   "body": "FY2026 軟體營收有 74.7% 來自自家遊戲。《瑪利歐賽車 8 豪華版》累計 7,108 萬套，《集合啦！動物森友會》4,991 萬套。2026 年 11 月重製的《薩爾達傳說 時之笛》，4 天賣出 520 萬套。",
+   "stat": {
+    "value": "7,108 萬套",
+    "label": "《瑪利歐賽車 8 豪華版》，2026-03-31"
+   },
+   "src": [
+    "fy26m",
+    "oot"
+   ]
+  },
+  {
+   "name": "eShop 與 Switch Online",
+   "tag": "下載商店與會員",
+   "body": "在主機上直接買下載版遊戲，付會員費可以連線對戰、玩經典舊作。2026 年 4 到 9 月數位營收 2,496 億日圓，年增 60.5%，占軟體銷售 60.7%。2025 年 11 月公布的付費會員有 3,400 萬人。",
+   "stat": {
+    "value": "27.0 億美元",
+    "label": "FY2026 數位營收"
+   },
+   "src": [
+    "q2m",
+    "fy26m",
+    "nso"
+   ]
+  },
+  {
+   "name": "寶可夢",
+   "tag": "持股 32% 的關係企業",
+   "body": "寶可夢公司由任天堂持股 32%，負責寶可夢商品與授權。它在 2026 年 2 月結束的財年賺了 1,200.6 億日圓。《寶可夢傳說 Z-A》兩個版本合計賣出 1,331 萬套，任天堂除了發行遊戲，也按持股認列獲利。",
+   "stat": {
+    "value": "32%",
+    "label": "任天堂持股比例"
+   },
+   "src": [
+    "ar26",
+    "poke",
+    "soft"
+   ]
+  },
+  {
+   "name": "電影與影像",
+   "tag": "與照明娛樂、索尼合作",
+   "body": "《超級瑪利歐銀河電影版》2026 年 4 月上映，前 4 週票房超過 8 億美元。兩部瑪利歐電影合計超過 20 億美元。真人版《薩爾達傳說》預定 2027 年 4 月底上映，任天堂出資一半以上，由索尼影業發行。",
+   "stat": {
+    "value": "逾 20 億美元",
+    "label": "兩部瑪利歐電影票房"
+   },
+   "src": [
+    "fy26m",
+    "brief",
+    "zelda"
+   ]
+  },
+  {
+   "name": "手機遊戲",
+   "tag": "免費下載的入口",
+   "body": "《Fire Emblem Heroes》《Pikmin Bloom》《瑪利歐賽車 巡迴賽》等遊戲在 164 個國家與地區上架，累計下載超過 9.8 億次。公司把它當成讓人認識角色的管道，尤其是主機賣不到的地方。",
+   "stat": {
+    "value": "9.8 億次",
+    "label": "累計下載"
+   },
+   "src": [
+    "brief",
+    "ar26"
+   ]
+  },
+  {
+   "name": "樂園、博物館與直營店",
+   "tag": "看得到摸得到的體驗",
+   "body": "超級任天堂世界由環球影城經營，大阪 2021 年、好萊塢 2023 年、奧蘭多 2025 年 5 月陸續開幕，新加坡還在蓋。京都宇治的任天堂博物館 2024 年 10 月開幕，門票要抽籤，直營店開在日本與美國。",
+   "stat": null,
+   "src": [
+    "snw",
+    "mus",
+    "ogura",
+    "shop"
+   ]
+  },
+  {
+   "name": "花札與撲克牌",
+   "tag": "創業時的老本行",
+   "body": "137 年後仍在賣。2026 年 5 月紙張等材料漲價，花札與撲克牌也跟著調整定價：「大統領」牌花札原本 2,200 日圓，改成由店家自行定價。年報介紹主要產品時，仍把紙牌列在遊戲機後面。",
+   "stat": null,
+   "src": [
+    "price",
+    "ar26"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "2026 年 9 月底集團有 8,964 名員工，京都母公司占 3,200 人，美國與歐洲子公司各約 1,600 人與 1,150 人。人數不多，十年增加約七成，離職率在日本只有 2.3%。產品交給外面的工廠做，自己的人多半在開發與銷售。",
+  "headcount": [
+   {
+    "year": "2007",
+    "count": 3373,
+    "src": [
+     "e08"
+    ]
+   },
+   {
+    "year": "2008",
+    "count": 3768,
+    "src": [
+     "e08"
+    ]
+   },
+   {
+    "year": "2009",
+    "count": 4130,
+    "src": [
+     "e10"
+    ]
+   },
+   {
+    "year": "2010",
+    "count": 4425,
+    "src": [
+     "e10"
+    ]
+   },
+   {
+    "year": "2011",
+    "count": 4712,
+    "src": [
+     "e12"
+    ]
+   },
+   {
+    "year": "2012",
+    "count": 4928,
+    "src": [
+     "e12"
+    ]
+   },
+   {
+    "year": "2013",
+    "count": 5080,
+    "src": [
+     "e14"
+    ]
+   },
+   {
+    "year": "2014",
+    "count": 5222,
+    "src": [
+     "e14"
+    ]
+   },
+   {
+    "year": "2015",
+    "count": 5120,
+    "src": [
+     "e16"
+    ]
+   },
+   {
+    "year": "2016",
+    "count": 5064,
+    "src": [
+     "e16"
+    ]
+   },
+   {
+    "year": "2017",
+    "count": 5166,
+    "src": [
+     "e18"
+    ]
+   },
+   {
+    "year": "2018",
+    "count": 5501,
+    "src": [
+     "e18"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 5944,
+    "src": [
+     "e20"
+    ]
+   },
+   {
+    "year": "2020",
+    "count": 6200,
+    "src": [
+     "e20"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 6574,
+    "src": [
+     "e22"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 6717,
+    "src": [
+     "e22"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 7317,
+    "src": [
+     "e24"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 7724,
+    "src": [
+     "e24"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 8205,
+    "src": [
+     "fy26m"
+    ]
+   },
+   {
+    "year": "2026",
+    "count": 8666,
+    "src": [
+     "fy26m"
+    ]
+   }
+  ],
+  "headcountNote": "連結員工數，各財年底（3 月 31 日）。2026 年 9 月底已增為 8,964 人。",
+  "points": [
+   {
+    "title": "日本離職率 2.3%，平均年資 14.6 年",
+    "body": "這是京都母公司 2025 年 4 月到 2026 年 3 月的數字，員工平均 40.5 歲。同期美國子公司離職率 4.0%，歐洲 5.7%，只有百人左右的澳洲是 16.2%。",
+    "src": [
+     "esg",
+     "recr",
+     "outl"
+    ]
+   },
+   {
+    "title": "平均年薪 982 萬日圓，2023 年全員加薪 10%",
+    "body": "約合 6.5 萬美元，含獎金與加班費。2023 年 4 月日本員工基本薪資一律加 10%，約聘與打工也算在內。2026 年大學畢業起薪是每月 306,300 日圓。",
+    "src": [
+     "recr",
+     "ar26",
+     "raise"
+    ]
+   },
+   {
+    "title": "原則上每天進辦公室",
+    "body": "徵才頁寫明，工作重視面對面溝通，原則上要到公司上班。上下班時間有彈性，10 點到 15 點必須在。一年休假 125 天，另有特休 15 到 20 天。",
+    "src": [
+     "recr"
+    ]
+   },
+   {
+    "title": "社長會讀完每一份員工提案",
+    "body": "年度考核時，員工可以向公司提建議，永續報告說社長全部看過，常見的意見會回覆給員工，有些已經改成制度。",
+    "src": [
+     "emp"
+    ]
+   },
+   {
+    "title": "美國測試部門重整，約聘人員減少",
+    "body": "2024 年 3 月，美國任天堂重組產品測試，公司說部分約聘合約結束，同時新增不少正職。Kotaku 引述現任與前任員工，約聘受影響的超過 100 人。",
+    "src": [
+     "noat"
+    ]
+   },
+   {
+    "title": "女性主管 5.8%，男性育嬰假 82%",
+    "body": "京都母公司 2026 年 3 月底的數字。女性平均薪資是男性的 72.7%，公司說差距來自年資與年齡，薪資制度沒有男女之別。母公司沒有工會，部分子公司有。",
+    "src": [
+     "ar26"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "古川俊太郎（Shuntaro Furukawa）",
+    "role": "社長",
+    "note": "1994 年進公司，做過經營企劃與全球行銷，2018 年 6 月接任，46 歲上任",
+    "src": [
+     "ar26"
+    ]
+   },
+   {
+    "name": "宮本茂（Shigeru Miyamoto）",
+    "role": "代表董事、執行研究員",
+    "note": "1977 年進公司，創造瑪利歐，也是瑪利歐與薩爾達電影的製作人",
+    "src": [
+     "ar26",
+     "zelda",
+     "sega"
+    ]
+   },
+   {
+    "name": "高橋伸也（Shinya Takahashi）",
+    "role": "專務執行董事",
+    "note": "1989 年進公司，統管遊戲企劃開發與技術開發兩個本部",
+    "src": [
+     "ar26"
+    ]
+   },
+   {
+    "name": "柴田聰（Satoru Shibata）",
+    "role": "常務執行董事、美國任天堂執行長",
+    "note": "1985 年進公司，當過歐洲子公司社長，2025 年 11 月起兼管美國",
+    "src": [
+     "ar26"
+    ]
+   },
+   {
+    "name": "鹽田興（Ko Shiota）",
+    "role": "資深執行董事，管硬體技術",
+    "note": "1992 年進公司，2015 年起帶技術開發本部，也監督製造本部",
+    "src": [
+     "ar26"
+    ]
+   },
+   {
+    "name": "別府裕介（Yusuke Beppu）",
+    "role": "資深執行董事，管經營企劃",
+    "note": "2001 年進公司，做過網路服務子公司社長與事業開發本部長",
+    "src": [
+     "ar26"
+    ]
+   },
+   {
+    "name": "Devon Pritchard",
+    "role": "美國任天堂總裁",
+    "note": "2025 年底接替退休的 Doug Bowser，原本負責營收、行銷與消費者體驗",
+    "src": [
+     "noa",
+     "offi"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "intro": "任天堂說主機等主要產品不在自家工廠生產，自己負責設計，零件與組裝交給外面的廠商，也不公開供應商名單。以下多半來自供應商財報、拆機與媒體報導。主機成本裡漲最兇的是記憶體。",
+  "upstream": [
+   {
+    "name": "輝達",
+    "country": "美國",
+    "tier": "晶片",
+    "body": "為 Switch 2 客製主晶片，內含圖形處理器與放大畫面用的 AI 運算單元，官方部落格證實。",
+    "src": [
+     "nv",
+     "spec"
+    ]
+   },
+   {
+    "name": "三星電子",
+    "country": "南韓",
+    "tier": "晶片",
+    "body": "彭博報導，它用 8 奈米製程代工 Switch 2 主晶片，任天堂不評論供應商。",
+    "src": [
+     "eng",
+     "tf"
+    ]
+   },
+   {
+    "name": "SK 海力士",
+    "country": "南韓",
+    "tier": "記憶體",
+    "body": "iFixit 拆機發現，主機裡 256GB 儲存晶片由它製造，用來存放下載的遊戲。",
+    "src": [
+     "ifix"
+    ]
+   },
+   {
+    "name": "聯發科",
+    "country": "台灣",
+    "tier": "晶片",
+    "body": "iFixit 拆機看到，主機的 Wi-Fi 與藍牙晶片、控制器的藍牙晶片都是它的。",
+    "src": [
+     "ifix"
+    ]
+   },
+   {
+    "name": "瑞昱",
+    "country": "台灣",
+    "tier": "晶片",
+    "body": "供應主機裡處理聲音輸入與輸出的音訊晶片，型號 ALC5658。",
+    "src": [
+     "ifix",
+     "tf"
+    ]
+   },
+   {
+    "name": "原相",
+    "country": "台灣",
+    "tier": "感測與連接",
+    "body": "工商時報引述法人，它獨家供應 Joy-Con 2 的影像感測器，讓控制器能當滑鼠。",
+    "src": [
+     "ctee"
+    ]
+   },
+   {
+    "name": "創惟",
+    "country": "台灣",
+    "tier": "感測與連接",
+    "body": "供應 USB 控制晶片，負責主機與底座等周邊的連接，拆機可見它的 GL852G。",
+    "src": [
+     "ctee",
+     "ifix"
+    ]
+   },
+   {
+    "name": "偉詮電",
+    "country": "台灣",
+    "tier": "感測與連接",
+    "body": "經濟日報報導，它供應 USB PD 晶片，管理充電時的電壓與電流。",
+    "src": [
+     "udn"
+    ]
+   },
+   {
+    "name": "旺宏",
+    "country": "台灣",
+    "tier": "遊戲卡",
+    "body": "替 MegaChips 代工遊戲卡用的唯讀記憶體。2026 年 10 月宣布逐步淡出，這項業務只剩營收 5%。",
+    "src": [
+     "auto",
+     "hwb"
+    ]
+   },
+   {
+    "name": "MegaChips",
+    "country": "日本",
+    "tier": "遊戲卡",
+    "body": "依任天堂規格設計遊戲卡晶片，再交給旺宏等廠生產。2025 財年 72% 營收來自任天堂。",
+    "src": [
+     "mega",
+     "hwb"
+    ]
+   },
+   {
+    "name": "鴻海",
+    "country": "台灣",
+    "tier": "組裝",
+    "body": "任天堂說主機不在自家工廠生產。經濟日報引述法人說，鴻海旗下鴻準是獨家組裝廠，任天堂沒有證實。",
+    "src": [
+     "csr",
+     "udn"
+    ]
+   },
+   {
+    "name": "Hosiden",
+    "country": "日本",
+    "tier": "組裝",
+    "body": "2026 財年營收 4,483 億日圓，78% 來自任天堂。海關資料顯示，它從越南出貨主機到美國。",
+    "src": [
+     "hos",
+     "viet"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "各國零售商",
+    "country": "美國、日本、歐洲等",
+    "body": "各地子公司進貨後賣給零售商。2025 年 4 月美國預購，沃爾瑪、Target 等很快賣完。沒有客戶占營收一成以上。",
+    "src": [
+     "ar26",
+     "eur"
+    ]
+   },
+   {
+    "name": "下載玩家",
+    "country": "全球",
+    "body": "在 eShop 直接向任天堂買下載版，不經過店家。2026 年 4 到 9 月，數位占軟體營收 60.7%。",
+    "src": [
+     "q2m"
+    ]
+   },
+   {
+    "name": "其他遊戲公司",
+    "country": "全球",
+    "body": "別家公司在 Switch 平台賣遊戲，任天堂抽佣金。FY2026 約四分之一軟體營收來自這些遊戲。",
+    "src": [
+     "fy26m",
+     "ar26"
+    ]
+   },
+   {
+    "name": "寶可夢公司",
+    "country": "日本",
+    "body": "向任天堂購買產品，在日本自己發行部分寶可夢遊戲；海外由任天堂發行。",
+    "src": [
+     "ar26",
+     "q2m"
+    ]
+   },
+   {
+    "name": "環球影城",
+    "country": "日本、美國",
+    "body": "取得任天堂角色授權，在大阪、好萊塢與奧蘭多經營超級任天堂世界。",
+    "src": [
+     "snw",
+     "ar26"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "設計主機與遊戲",
+    "body": "硬體與軟體人員一起決定規格，再評估零件成本，Switch 2 從 2019 年左右開始規劃。",
+    "place": "京都"
+   },
+   {
+    "title": "做主晶片",
+    "body": "輝達設計客製晶片，彭博報導由三星電子用 8 奈米製程生產。",
+    "place": "美國、南韓"
+   },
+   {
+    "title": "備齊零件",
+    "body": "儲存晶片來自南韓，無線、音訊與感測晶片多來自台灣廠商。2026 年漲最兇的是記憶體。",
+    "place": "南韓、台灣"
+   },
+   {
+    "title": "組裝與測試",
+    "body": "外包工廠把零件組成主機。2025 年起，越南廠的出貨大多送往美國。",
+    "place": "越南、中國等地"
+   },
+   {
+    "title": "海運到各地倉庫",
+    "body": "貨櫃運到港口後轉陸運。歐洲從港口到倉庫主要走鐵路，比卡車少排碳。",
+    "place": "海上、歐美港口"
+   },
+   {
+    "title": "賣給玩家",
+    "body": "由零售店上架，或在官方網站直接賣。之後靠遊戲、會員與配件繼續賺錢。",
+    "place": "各地門市與網路"
+   }
+  ],
+  "stepsProduct": "Switch 2",
+  "taiwan": {
+   "body": "依 iFixit 拆機與台灣媒體報導，Switch 2 用了聯發科、瑞昱、原相、創惟、偉詮電的晶片，由鴻準組裝。旺宏生產遊戲卡記憶體多年，2026 年 10 月宣布淡出。台灣版 eShop 在 2025 年 9 月 9 日開張，Switch 2 售價 2026 年 9 月由 14,380 元調為 15,880 元。",
+   "src": [
+    "ifix",
+    "ctee",
+    "udn",
+    "auto",
+    "twe",
+    "twp"
+   ]
+  },
+  "risk": "最脆弱的是記憶體。AI 資料中心搶貨推升價格，公司估計零件與關稅讓 FY2027 成本增加約 1,000 億日圓，社長說下一財年衝擊會更大。遊戲卡也要用記憶體，旺宏又打算淡出。組裝集中在少數外包廠，任一家停擺都會影響年底旺季。"
+ },
+ "strengths": [
+  {
+   "title": "遊戲賣很久，而且多半是自己的",
+   "body": "FY2026 軟體營收有 74.7% 來自自家遊戲。2017 年的《瑪利歐賽車 8 豪華版》，那一年還賣出 288 萬套。",
+   "src": [
+    "fy26m"
+   ]
+  },
+  {
+   "title": "近 1.3 億個帳號還在玩",
+   "body": "Switch 2 能玩大部分舊遊戲，帳號與購買紀錄也能搬過去。玩家不必從頭來過，換機門檻低。",
+   "src": [
+    "brief",
+    "iv4"
+   ]
+  },
+  {
+   "title": "現金多，撐得過主機換代",
+   "body": "2026 年 9 月底現金與短期證券 1 兆 9,285 億日圓，約 122.8 億美元，自有資本比率 75.8%。擴廠與研發都用自己的錢。",
+   "src": [
+    "q2r",
+    "ar26"
+   ]
+  },
+  {
+   "title": "寶可夢公司分來的獲利變大",
+   "body": "FY2026 關係企業貢獻 828 億日圓獲利，前一年是 351 億，主要來自持股 32% 的寶可夢公司。",
+   "src": [
+    "fy26",
+    "ar26"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "記憶體漲價壓縮主機利潤",
+   "body": "公司把約 1,000 億日圓的零件與關稅成本算進 FY2027 預測。社長古川說，下一財年記憶體漲價的衝擊一定更大。",
+   "src": [
+    "q2m",
+    "mdj2"
+   ]
+  },
+  {
+   "title": "Switch 2 第二年銷量下滑",
+   "body": "2026 年 4 到 9 月賣出 649 萬台，年減 37.4%，全年目標 1,650 萬台還差約 1,000 萬台。社長說要看年底這幾週。",
+   "src": [
+    "q2m",
+    "qa"
+   ]
+  },
+  {
+   "title": "業績隨主機世代大起大落",
+   "body": "以日圓計，營收從 FY2009 的 1 兆 8,386 億跌到 FY2017 的 4,891 億。上一代賣完、下一代沒接上時，公司曾經虧損。",
+   "src": [
+    "pl"
+   ]
+  },
+  {
+   "title": "匯率與關稅左右獲利",
+   "body": "近八成營收在日本以外，日圓升值就會縮水。美國依緊急權力法課徵的關稅後來退回約 3 億美元，讓 2026 年第二季獲利大增。",
+   "src": [
+    "q2m",
+    "fy26m"
+   ]
+  },
+  {
+   "title": "搖桿飄移被法國罰 3,500 萬歐元",
+   "body": "2026 年 6 月，法國主管機關認定任天堂早知初代控制器會飄移卻太晚告知。公司接受和解，否認蓄意欺騙，也說不代表認錯。",
+   "src": [
+    "fine"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-28",
+   "title": "Switch 2 日本週銷量創 7 個月新高",
+   "body": "Famitsu 統計，12 月 14 到 20 日賣出 8 萬 7,138 台，連四週成長。但 11 月整月銷量比前一年少 51%。",
+   "src": [
+    "mdj",
+    "tn"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "title": "影像辨識公司 PUX 將成為子公司",
+   "body": "任天堂出資 2.1 億日圓向 Morpho 買股，持股從 49.22% 增為 70%，預定 2027 年 4 月 1 日完成。",
+   "src": [
+    "pux"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "title": "《薩爾達傳說》真人電影公布正式預告",
+   "body": "2027 年 4 月 28 日起在台灣、法國、南韓等地上映，日本 29 日，美國 30 日。",
+   "src": [
+    "zelda"
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "title": "《時之笛》重製版 4 天賣 520 萬套",
+   "body": "11 月 5 日全球發售，是任天堂 Switch 2 遊戲發售後 4 天的最高紀錄，日本占 81 萬套。",
+   "src": [
+    "oot"
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "title": "上半年獲利增加，主機銷量少近四成",
+   "body": "營業利益 2,165 億日圓，年增 49.1%，靠軟體與美國關稅退款。全年預測不變，低於市場預期，隔天早盤股價跌 7.55%。",
+   "src": [
+    "q2r",
+    "q2m",
+    "mdj2"
+   ]
+  },
+  {
+   "date": "2026-10-27",
+   "title": "旺宏宣布淡出遊戲卡用記憶體",
+   "body": "它長年生產 Switch 遊戲卡晶片，現在把重心轉往快閃記憶體。分析師 David Gibson 說還有別的供應商，實體卡會繼續賣。",
+   "src": [
+    "auto"
+   ]
+  },
+  {
+   "date": "2026-09-01",
+   "title": "Switch 2 在美國、歐洲與台灣漲價",
+   "body": "美國從 449.99 漲到 499.99 美元，歐洲漲到 499.99 歐元，台灣由 14,380 元調為 15,880 元。",
+   "src": [
+    "price",
+    "twp"
+   ]
+  }
+ ],
+ "sources": {
+  "ar26": {
+   "title": "Annual Report 2026（有價證券報告書英文版，2026 年 3 月期）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/annual2603e.pdf",
+   "date": "2026-06-25"
+  },
+  "fy26": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2026",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/260508e.pdf",
+   "date": "2026-05-08"
+  },
+  "fy26m": {
+   "title": "Financial Results Explanatory Material: Fiscal Year Ended March 2026",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/260508_4e.pdf",
+   "date": "2026-05-08"
+  },
+  "q2r": {
+   "title": "Consolidated Financial Highlights: Six Months Ended September 30, 2026",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105e.pdf",
+   "date": "2026-11-05"
+  },
+  "q2m": {
+   "title": "Financial Results Explanatory Material: 2nd Quarter of FY Ending March 2027",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf",
+   "date": "2026-11-05"
+  },
+  "q1r": {
+   "title": "Consolidated Financial Highlights: Three Months Ended June 30, 2026",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/260806e.pdf",
+   "date": "2026-08-06"
+  },
+  "q1p": {
+   "title": "Consolidated Financial Highlights: Three Months Ended June 30, 2025",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2025/250801e.pdf",
+   "date": "2025-08-01"
+  },
+  "brief": {
+   "title": "Corporate Management Policy Briefing（2026 年 11 月，附講稿）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/261106e.pdf",
+   "date": "2026-11-06"
+  },
+  "qa": {
+   "title": "Six Months Financial Results Briefing Q&A Summary",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/261106_2e.pdf",
+   "date": "2026-11-06"
+  },
+  "q3m": {
+   "title": "Financial Results Explanatory Material: 3rd Quarter of FY Ending March 2026",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/260203_3e.pdf",
+   "date": "2026-02-03"
+  },
+  "pl": {
+   "title": "連結損益計算書推移（1981 年 8 月期至 2026 年 3 月期）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/finance/historical_data/xls/consolidated_pl_e2603.xls",
+   "date": "2026-05-08"
+  },
+  "units": {
+   "title": "地域別連結銷售數量推移（紅白機至 Switch 2）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/finance/historical_data/xls/consolidated_sales_e2603.xlsx",
+   "date": "2026-05-08"
+  },
+  "hs": {
+   "title": "Dedicated Video Game Sales Units（截至 2026-09-30）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html",
+   "date": "2026-11-05"
+  },
+  "soft": {
+   "title": "Top Selling Title Sales Units（截至 2026-09-30）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/en/finance/software/index.html",
+   "date": "2026-11-05"
+  },
+  "hist": {
+   "title": "Company History",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/en/history/index.html",
+   "date": null
+  },
+  "outl": {
+   "title": "Company Profile（員工數截至 2026 年 9 月底）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/en/outline/index.html",
+   "date": null
+  },
+  "offi": {
+   "title": "役員一覽",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/officer/index.html",
+   "date": null
+  },
+  "e08": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2008（含平均匯率與員工數）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2008/080424e.pdf",
+   "date": "2008-04-24"
+  },
+  "e10": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2010（含平均匯率與員工數）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2010/100506e.pdf",
+   "date": "2010-05-06"
+  },
+  "e12": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2012（含平均匯率與員工數）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2012/120426e.pdf",
+   "date": "2012-04-26"
+  },
+  "e14": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2014（含平均匯率與員工數）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2014/140507e.pdf",
+   "date": "2014-05-07"
+  },
+  "e16": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2016（含平均匯率與員工數）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2016/160427e.pdf",
+   "date": "2016-04-27"
+  },
+  "e18": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2018（含平均匯率與員工數）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2018/180426e.pdf",
+   "date": "2018-04-26"
+  },
+  "e20": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2020（含平均匯率與員工數）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2020/200507e.pdf",
+   "date": "2020-05-07"
+  },
+  "e22": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2022（含平均匯率與員工數）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2022/220510e.pdf",
+   "date": "2022-05-10"
+  },
+  "e24": {
+   "title": "Consolidated Financial Highlights: Year Ended March 31, 2024（含平均匯率與員工數）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2024/240507e.pdf",
+   "date": "2024-05-07"
+  },
+  "price": {
+   "title": "Notice Regarding Price Revisions for Nintendo Products and Services",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/release/en/2026/260508.html",
+   "date": "2026-05-08"
+  },
+  "l4": {
+   "title": "Nintendo Switch 2 の発売後4日間の世界販売台数が350万台を突破",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/release/2025/250611.html",
+   "date": "2025-06-11"
+  },
+  "oot": {
+   "title": "『ゼルダの伝説 時のオカリナ』の世界累計販売本数が発売後4日間で520万本を突破",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/release/2026/261111.html",
+   "date": "2026-11-11"
+  },
+  "zelda": {
+   "title": "映画『ゼルダの伝説』の「オフィシャルトレーラー」および新たなキャストを公開",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/release/2026/261222.html",
+   "date": "2026-12-22"
+  },
+  "pux": {
+   "title": "当社持分法適用関連会社PUX株式会社の連結子会社化について",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/release/2026/261224.html",
+   "date": "2026-12-24"
+  },
+  "ogura": {
+   "title": "Utilization of the land of the Nintendo Uji Ogura Plant",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/release/en/2021/210602.html",
+   "date": "2021-06-02"
+  },
+  "recr": {
+   "title": "2028 年度新卒採用募集要項（薪資、福利、離職與年資）",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/jobs/recruit/requirements/index.html",
+   "date": null
+  },
+  "esg": {
+   "title": "データ集：環境、社員、治理",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/sustainability/esg_data/index.html",
+   "date": null
+  },
+  "emp": {
+   "title": "サステナビリティ：社員",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/sustainability/report/employees/topics/index.html",
+   "date": null
+  },
+  "csr": {
+   "title": "サステナビリティ：供應鏈",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/sustainability/report/partners/topics/index.html",
+   "date": null
+  },
+  "iw08": {
+   "title": "Financial Results Briefing for the 68th Fiscal Term: Presentation by the President",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/en/events/080425/03.html",
+   "date": "2008-04-25"
+  },
+  "iv4": {
+   "title": "開發人員訪談：Nintendo Switch 2「新標準」",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.com/tw/interview/switch2/04.html",
+   "date": "2025-04-02"
+  },
+  "mus": {
+   "title": "Nintendo Museum",
+   "publisher": "GOOD LUCK TRIP",
+   "url": "https://www.gltjp.com/en/directory/item/14621/",
+   "date": null
+  },
+  "shop": {
+   "title": "Nintendo Retail Store Locations",
+   "publisher": "美國任天堂",
+   "url": "https://www.nintendo.com/us/retail-locations/",
+   "date": null
+  },
+  "hwb": {
+   "title": "Nintendo ROM chip supplier Macronix quits to focus on chips for AI data centers, reports indicate",
+   "publisher": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-rom-chip-supplier-macronix-quits-to-focus-on-chips-for-ai-data-centers-game-key-cards-may-be-more-available-as-large-game-storage-chips-become-more-expensive",
+   "date": "2026-11"
+  },
+  "tn": {
+   "title": "遊戲帶旺 Switch 2 日本銷量飆增 1.7 倍、PS5 翻倍",
+   "publisher": "科技新報",
+   "url": "https://ccc.technews.tw/2026/12/14/games-drive-switch-2-japan-sales-surge-ps5-doubles",
+   "date": "2026-12-14"
+  },
+  "nld": {
+   "title": "Nintendo's Shares Take A Tumble Amid Renewed Chip Shortage Worries",
+   "publisher": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2025/12/nintendos-shares-take-a-tumble-amid-renewed-chip-shortage-worries",
+   "date": "2025-12"
+  },
+  "spec": {
+   "title": "Nintendo Switch 2 功能及規格",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.com/tw/hardware/switch2/specs/index.html",
+   "date": null
+  },
+  "nv": {
+   "title": "Nintendo Switch 2 Leveled Up With NVIDIA AI-Powered DLSS and 4K Gaming",
+   "publisher": "輝達",
+   "url": "https://blogs.nvidia.com/blog/nintendo-switch-2-leveled-up-with-nvidia-ai-powered-dlss-and-4k-gaming/",
+   "date": "2025-04-03"
+  },
+  "eng": {
+   "title": "Nintendo is reportedly using Samsung to build the main Switch 2 chips",
+   "publisher": "Engadget",
+   "url": "https://engadget.com/gaming/nintendo/nintendo-is-reportedly-using-samsung-to-build-the-main-switch-2-chips-120006403.html",
+   "date": "2025-05-20"
+  },
+  "ifix": {
+   "title": "Nintendo Switch 2 Chip ID",
+   "publisher": "iFixit",
+   "url": "https://www.ifixit.com/Guide/Nintendo+Switch+2+Chip+ID/188725",
+   "date": "2025-06"
+  },
+  "tf": {
+   "title": "Taiwanese Tech Firms Poised to Gain from Switch 2 Supply Chain",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/news/2025/05/13/news-taiwanese-tech-firms-poised-to-gain-from-switch-2-supply-chain-with-mediatek-and-realtek-in-the-lead/",
+   "date": "2025-05-13"
+  },
+  "ctee": {
+   "title": "Switch 2再創傳奇？台鏈營運火燙 法人看好「這幾檔」站C位",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20250703700173-439901",
+   "date": "2025-07-03"
+  },
+  "udn": {
+   "title": "任天堂下修財測、銷售 鴻準、偉詮電、旺宏等台鏈壓力大",
+   "publisher": "經濟日報",
+   "url": "https://udn.com/news/story/7240/9496287",
+   "date": "2026-05-12"
+  },
+  "hos": {
+   "title": "ホシデン 有価証券報告書 本文（2026 年 3 月期）",
+   "publisher": "EDINET DB",
+   "url": "https://edinetdb.jp/company/E01815/text?fy=2026",
+   "date": "2026-06-24"
+  },
+  "mega": {
+   "title": "メガチップス 主要販売先（2025 年 3 月期有報）",
+   "publisher": "EDINET DB",
+   "url": "https://edinetdb.jp/company/E02042/main-customers",
+   "date": null
+  },
+  "auto": {
+   "title": "Nintendo Switchの「ゲームカード」製造を支えてきた大手マクロニクス、ROM事業から段階的に撤退へ",
+   "publisher": "AUTOMATON",
+   "url": "https://automaton-media.com/articles/newsjp/20261104-477459/",
+   "date": "2026-11-04"
+  },
+  "viet": {
+   "title": "Vietnam Assembler Shipped More Units to the United States in February Than in the Previous Six Months Combined",
+   "publisher": "Wccftech",
+   "url": "https://wccftech.com/nintendo-switch-2-pricing-shipped-units-more-previous-six-months/",
+   "date": "2025-04-10"
+  },
+  "mdj": {
+   "title": "Switch 2日本銷量續增、7個月高；PS5萎縮",
+   "publisher": "MoneyDJ",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=1fe00a4d-7acf-40fe-8b47-0bc2d74dc385",
+   "date": "2026-12-28"
+  },
+  "mdj2": {
+   "title": "Switch 2銷量暴減4成 任天堂：目前沒考慮追加漲價",
+   "publisher": "MoneyDJ",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=e0c1df84-083f-433e-8c4a-cedc8c55e21a",
+   "date": "2026-11-06"
+  },
+  "cmc": {
+   "title": "Market capitalization of Nintendo",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/nintendo/marketcap/",
+   "date": "2026-12-30"
+  },
+  "kha": {
+   "title": "Nintendo sets $85 bln high score, thanks to Wii, DS",
+   "publisher": "Khaleej Times（路透）",
+   "url": "https://khaleejtimes.com/business/nintendo-sets-85-bln-high-score-thanks-to-wii-ds",
+   "date": "2007-10-16"
+  },
+  "ig": {
+   "title": "For the first time in its history, Nintendo surpasses $100 billion in stock market value",
+   "publisher": "Instant Gaming News",
+   "url": "https://news.instant-gaming.com/en/articles/12313-for-the-first-time-in-its-history-nintendo-surpasses-100-billion-in-stock-market-value",
+   "date": "2025-05-07"
+  },
+  "shas": {
+   "title": "任天堂創業者・山内房治郎氏の経歴",
+   "publisher": "The社史",
+   "url": "https://the-shashi.com/tse/7974/decisions/founding-1889/",
+   "date": "2026-12-24"
+  },
+  "vice": {
+   "title": "How Gunpei Yokoi Reinvented Nintendo",
+   "publisher": "Vice",
+   "url": "https://www.vice.com/en/article/how-gunpei-yokoi-reinvented-nintendo",
+   "date": null
+  },
+  "ts": {
+   "title": "How Nintendo Made It",
+   "publisher": "TechSpot",
+   "url": "https://www.techspot.com/article/2162-how-nintendo-made-it/",
+   "date": null
+  },
+  "sega": {
+   "title": "Mario Segale, namesake of Nintendo's popular mascot, dies at 84",
+   "publisher": "TechSpot",
+   "url": "https://www.techspot.com/news/77235-mario-segale-namesake-nintendo-popular-mascot-dies-84.html",
+   "date": "2018-11"
+  },
+  "cras": {
+   "title": "Video game crash of 1983",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Video_game_crash_of_1983",
+   "date": null
+  },
+  "ny85": {
+   "title": "How Nintendo Conquered Manhattan in 1985",
+   "publisher": "Mental Floss",
+   "url": "https://www.mentalfloss.com/fun/video-games/how-nintendo-conquered-manhattan-1985",
+   "date": null
+  },
+  "yama": {
+   "title": "Obituary: Nintendo president Hiroshi Yamauchi",
+   "publisher": "Game Developer",
+   "url": "https://gamedeveloper.com/business/obituary-nintendo-president-hiroshi-yamauchi",
+   "date": "2013-09-19"
+  },
+  "kimi": {
+   "title": "Nintendo appoints president to replace late Satoru Iwata",
+   "publisher": "Game Developer",
+   "url": "https://gamedeveloper.com/business/nintendo-appoints-president-to-replace-late-satoru-iwata",
+   "date": "2015-09-14"
+  },
+  "cut": {
+   "title": "Nintendo bosses take big pay cuts in penance for Wii U failure",
+   "publisher": "Engadget",
+   "url": "https://www.engadget.com/2014/01/29/nintendo-bosses-pay-cut-penance/",
+   "date": "2014-01-29"
+  },
+  "nso": {
+   "title": "Nintendo Shares Updated Figures For Registered Accounts And Switch Online Members",
+   "publisher": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2025/11/nintendo-shares-updated-figures-for-registered-accounts-and-switch-online-members",
+   "date": "2025-11-05"
+  },
+  "poke": {
+   "title": "株式会社ポケモン、純利益71%増の1200億円──第28期決算公告",
+   "publisher": "GameBusiness.jp",
+   "url": "https://gamebusiness.jp/article/2026/06/01/27087.html",
+   "date": "2026-06-01"
+  },
+  "snw": {
+   "title": "Super Nintendo World",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Super_Nintendo_World",
+   "date": null
+  },
+  "raise": {
+   "title": "任天堂、4月より国内の全従業員の賃金を10％引き上げへ",
+   "publisher": "AUTOMATON",
+   "url": "https://automaton-media.com/articles/newsjp/20230208-236430/",
+   "date": "2023-02-08"
+  },
+  "noat": {
+   "title": "Nintendo Of America Restructuring Testing Department, Over 100 Contractor Jobs Reportedly Eliminated",
+   "publisher": "Nintendo Life",
+   "url": "https://www.nintendolife.com/news/2024/03/nintendo-of-america-restructuring-testing-department-over-100-contractor-jobs-reportedly-eliminated",
+   "date": "2024-03-28"
+  },
+  "noa": {
+   "title": "Nintendo of America President Doug Bowser to retire；Devon Pritchard 接任",
+   "publisher": "Game Informer",
+   "url": "https://gameinformer.com/2025/09/25/doug-bowser-retiring-from-nintendo-of-america-devon-pritchard-named-president-and-coo",
+   "date": "2025-09-25"
+  },
+  "fine": {
+   "title": "Nintendo of Europe Agrees to €35M Settlement Over Joy-Con Drift Defects",
+   "publisher": "God is a Geek",
+   "url": "https://godisageek.com/2026/06/nintendo-europe-35m-fine-joy-con-drift/",
+   "date": "2026-06-10"
+  },
+  "twp": {
+   "title": "任天堂宣布台灣 Switch 2 調漲 1,500 元，九月起新價格 15,880 元",
+   "publisher": "T客邦",
+   "url": "https://www.techbang.com/posts/130644-nintendo-switch-2-taiwan-price-increase",
+   "date": "2026-06-29"
+  },
+  "twe": {
+   "title": "台灣Nintendo Eshop今日開張",
+   "publisher": "4Gamers",
+   "url": "https://www.4gamers.com.tw/news/detail/74035/taiwan-nintendo-eshop-opens-today",
+   "date": "2025-09-09"
+  },
+  "eur": {
+   "title": "Nintendo Switch 2 pre-orders surge as tariff price hike fears loom",
+   "publisher": "Euronews",
+   "url": "https://www.euronews.com/business/2025/04/25/nintendo-switch-2-pre-orders-surge-as-tariff-price-hike-fears-loom",
+   "date": "2025-04-25"
+  }
+ }
+}
