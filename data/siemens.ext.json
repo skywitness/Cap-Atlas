@@ -1,0 +1,1076 @@
+{
+ "slug": "siemens",
+ "sites": {
+  "intro": "慕尼黑與柏林是雙總部，工廠集中在德國南部、中國與美國。埃朗根一帶是重鎮，同時有電子廠、馬達控制與醫療設備。美國正在加蓋配電設備與列車廠，供應機房和鐵路。",
+  "items": [
+   {
+    "name": "西門子全球總部",
+    "city": "慕尼黑",
+    "country": "德國",
+    "lat": 48.142,
+    "lng": 11.577,
+    "kind": "總部",
+    "body": "2016 年啟用，約 1,200 個工作位子。一樓庭院與通道開放民眾穿越。",
+    "src": [
+     "xhq"
+    ]
+   },
+   {
+    "name": "Siemensstadt Square",
+    "city": "柏林",
+    "country": "德國",
+    "lat": 52.541,
+    "lng": 13.262,
+    "kind": "總部",
+    "body": "把百年工業區改成 76 公頃新市區，規劃約 3,750 戶住宅。柏林總部大樓預計 2027 年初完工。",
+    "src": [
+     "xss"
+    ]
+   },
+   {
+    "name": "安貝格電子廠",
+    "city": "安貝格",
+    "country": "德國",
+    "lat": 49.445,
+    "lng": 11.858,
+    "kind": "生產",
+    "body": "1989 年設立，年產約 1,700 萬件 SIMATIC 產品，品質達標率 99.999%。",
+    "src": [
+     "xamb"
+    ]
+   },
+   {
+    "name": "埃朗根電子廠",
+    "city": "埃朗根",
+    "country": "德國",
+    "lat": 49.573,
+    "lng": 10.983,
+    "kind": "生產",
+    "body": "和輝達合作的 AI 工廠樣板，生產力每年提高 7%，一年約有 3,000 組客戶來參觀。",
+    "src": [
+     "xerl"
+    ]
+   },
+   {
+    "name": "福希海姆感測器廠",
+    "city": "福希海姆",
+    "country": "德國",
+    "lat": 49.72,
+    "lng": 11.06,
+    "kind": "生產",
+    "body": "Healthineers 的半導體廠，2026 年 9 月啟用，長出碲化鎘晶體，做電腦斷層的光子計數感測器。",
+    "src": [
+     "xfor"
+    ]
+   },
+   {
+    "name": "克雷費爾德列車廠",
+    "city": "克雷費爾德",
+    "country": "德國",
+    "lat": 51.352,
+    "lng": 6.653,
+    "kind": "生產",
+    "body": "1898 年建廠，1989 年併入西門子。超過 2,000 人，一年約做 600 節車，高速列車也在這裡。",
+    "src": [
+     "xkre"
+    ]
+   },
+   {
+    "name": "阿拉赫機車廠",
+    "city": "慕尼黑",
+    "country": "德國",
+    "lat": 48.193,
+    "lng": 11.47,
+    "kind": "生產",
+    "body": "Vectron 機車 2012 年起都在這裡做。投入約 2.5 億歐元後面積加倍，一年最多做 385 輛。",
+    "src": [
+     "xall"
+    ]
+   },
+   {
+    "name": "南京數位原生工廠",
+    "city": "南京",
+    "country": "中國",
+    "lat": 31.87,
+    "lng": 118.82,
+    "kind": "生產",
+    "body": "先在電腦裡蓋好才動工，7.3 萬平方公尺，做工具機控制器、驅動器與馬達。",
+    "src": [
+     "xnan"
+    ]
+   },
+   {
+    "name": "成都數位工廠",
+    "city": "成都",
+    "country": "中國",
+    "lat": 30.75,
+    "lng": 103.93,
+    "kind": "生產",
+    "body": "做工業自動化設備。2023 年宣布再投資 1.4 億歐元擴建，增加 400 個工作。",
+    "src": [
+     "xche"
+    ]
+   },
+   {
+    "name": "大士新廠（規劃中）",
+    "city": "新加坡",
+    "country": "新加坡",
+    "lat": 1.32,
+    "lng": 103.64,
+    "kind": "生產",
+    "body": "投資 2 億歐元做工業控制器與工業面板電腦，約 400 個工作，預計 2028 年投產。",
+    "src": [
+     "xsin"
+    ]
+   },
+   {
+    "name": "達霍德機車廠",
+    "city": "達霍德",
+    "country": "印度",
+    "lat": 22.835,
+    "lng": 74.255,
+    "kind": "生產",
+    "body": "印度鐵路的工廠，由西門子在這裡做 1,200 輛電力貨運機車，再派駐四個維修廠。",
+    "src": [
+     "xdah"
+    ]
+   },
+   {
+    "name": "沙加緬度列車廠",
+    "city": "沙加緬度",
+    "country": "美國",
+    "lat": 38.46,
+    "lng": -121.42,
+    "kind": "生產",
+    "body": "超過 2,500 人，幾乎全靠太陽能供電，替美加 30 個交通機構做過 3,000 多輛車。",
+    "src": [
+     "xsac"
+    ]
+   },
+   {
+    "name": "萊辛頓客車廠",
+    "city": "萊辛頓",
+    "country": "美國",
+    "lat": 35.8,
+    "lng": -80.26,
+    "kind": "生產",
+    "body": "2026 年 4 月啟用，投資 2.2 億美元，替美鐵 Airo 列車做客車廂，也負責東岸維修。",
+    "src": [
+     "xlex"
+    ]
+   },
+   {
+    "name": "沃斯堡配電設備廠",
+    "city": "沃斯堡",
+    "country": "美國",
+    "lat": 32.755,
+    "lng": -97.33,
+    "kind": "生產",
+    "body": "2025 年 3 月啟用，投資 1.9 億美元，做機房用的低壓配電盤，規劃 800 個工作。",
+    "src": [
+     "xftw"
+    ]
+   },
+   {
+    "name": "彭德格拉斯新廠（興建中）",
+    "city": "彭德格拉斯",
+    "country": "美國",
+    "lat": 34.16,
+    "lng": -83.68,
+    "kind": "生產",
+    "body": "喬治亞州，投資 1.85 億美元、約 5.1 萬平方公尺，2027 年開始招人，供應資料中心。",
+    "src": [
+     "xpen"
+    ]
+   },
+   {
+    "name": "台灣西門子",
+    "city": "台北",
+    "country": "台灣",
+    "lat": 25.058,
+    "lng": 121.616,
+    "kind": "辦公室",
+    "body": "1955 年進入台灣，總部在南港。2021 年時連同醫療與能源公司，共 5 個據點、約 900 人。",
+    "src": [
+     "xtw"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "數位分身：先在電腦裡蓋一座工廠",
+   "tag": "工業模擬",
+   "lead": "動工以前，先在電腦裡蓋一座一模一樣的工廠，讓它跑跑看哪裡會塞車。",
+   "body": "產線蓋好才發現機器排錯，改一次又貴又慢。數位分身把產品、機器與廠房做成 3D 模型，連零件重量、機械手臂速度與控制程式都放進去，在電腦裡試產。蓋好以後，真機器的感測器再把資料傳回模型，模型算出更好的排法，又送回現場。安貝格廠用它找出拖慢的機台，把一件控制器零件從 11 秒縮到 8 秒。南京廠則是整座先在虛擬世界驗證完才動工。限制是模型要夠準，各部門的圖檔與設備資料常散在不同系統，得先整理起來。",
+   "why": "賣出一套分身，會帶動設計軟體、控制器與現場服務一起賣。百事公司初期導入後處理量多 20%，投資省下 10% 至 15%，這些是西門子公布的數字。",
+   "diagram": null,
+   "src": [
+    "xamb",
+    "xnan",
+    "xdtc"
+   ]
+  },
+  {
+   "name": "可程式控制器（PLC）",
+   "tag": "工廠自動化",
+   "lead": "一台不會當機的小電腦，不停重複看一眼、想一下、動手做這三件事。",
+   "body": "早期機器用繼電器控制，線路照每台機器量身接死，改流程就得重接。可程式控制器把線路變成程式：先讀所有感測器與按鈕，存成一張快照；再照程式算出該怎麼做；最後一次更新馬達、閥門與燈號。一輪叫一次掃描，每秒可以跑幾百到上千次，而且順序固定，工程師能預測它多久會反應。程式越長、接的設備越多，一輪就越慢。它也會被盯上：2010 年現身的 Stuxnet 蠕蟲，就是專門改寫西門子控制器的程式。",
+   "why": "市調公司 GMI 估計，西門子 2025 年占全球約 22%，居第一。控制器連動 TIA Portal 程式軟體，2026 年又加賣會寫程式的 AI 代理。",
+   "diagram": {
+    "type": "flow",
+    "title": "控制器一秒重複上百次的迴圈",
+    "steps": [
+     {
+      "icon": "search",
+      "label": "讀感測器",
+      "note": "瓶子到了嗎？溫度多少？"
+     },
+     {
+      "icon": "plc",
+      "label": "照程式判斷",
+      "note": "用剛存下的快照來算"
+     },
+     {
+      "icon": "motor",
+      "label": "送出命令",
+      "note": "馬達、閥門與燈號一起更新"
+     },
+     {
+      "icon": "clock",
+      "label": "重新開始",
+      "note": "一輪通常以毫秒計"
+     }
+    ],
+    "loop": true
+   },
+   "src": [
+    "xplc",
+    "xhw",
+    "xgmi",
+    "xstu",
+    "xeig"
+   ]
+  },
+  {
+   "name": "移動式閉塞列車號誌",
+   "tag": "軌道控制",
+   "lead": "每列車不斷用無線電回報位置，後車就能算準距離，跟得更近也不會撞上。",
+   "body": "傳統號誌把軌道切成固定的一段一段，前車沒離開這一段，後車就不能進來，不管前車其實已經跑了多遠。移動式閉塞改成讓安全距離跟著車走：列車用無線電持續回報位置與速度，地面系統依煞車距離算出後車可以開到哪裡，隨時更新。西門子說班距能縮到 80 至 90 秒，舊線運量可多五成；業界文章的估計較保守，是兩到四成。難處在軟體整合，桃園捷運綠線就是因為號誌程式沒有如期修正，通車延後。",
+   "why": "舊線換上新號誌，不必另挖隧道就能多開班次。號誌和列車常連同維修一起簽約，鐵路部門 2026 財年的服務營收有 23 億歐元。",
+   "diagram": {
+    "type": "compare",
+    "title": "兩列車要隔多遠",
+    "left": {
+     "title": "固定閉塞",
+     "icon": "fence",
+     "points": [
+      "軌道切成固定區段",
+      "一段只准一列車",
+      "班距常要 2 至 4 分鐘"
+     ]
+    },
+    "right": {
+     "title": "移動式閉塞",
+     "icon": "antenna",
+     "points": [
+      "列車用無線電回報位置",
+      "安全距離跟著前車移動",
+      "班距可到 75 至 90 秒"
+     ]
+    }
+   },
+   "src": [
+    "xmb",
+    "xcom",
+    "xty",
+    "xar"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "西門子沒有全球統一的福利表，以下取自 2026 年報與德國、瑞士的徵才頁，各國依當地法規調整。年報沒有公布育嬰假週數與特休天數。",
+  "items": [
+   {
+    "cat": "工作方式",
+    "title": "每週行動辦公",
+    "value": "2–3 天",
+    "body": "列為全球標準，適用約 11.2 萬人、43 國的 125 個據點，由員工和主管商量怎麼排。",
+    "src": [
+     "xjob",
+     "xar"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "買三股送一股",
+    "value": "3 送 1",
+    "body": "員工每月用薪水買西門子股票，抱滿約兩年，每三股多拿一股；中途離職就拿不到。",
+    "src": [
+     "xar"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "德國員工持股補助",
+    "value": null,
+    "body": "德國員工可用固定金額買股，公司出一部分，2026 財年公司為此花了 2,300 萬歐元。",
+    "src": [
+     "xar"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "公司出錢的退休金",
+    "value": null,
+    "body": "德國員工多數參加，公司每年提撥，並保證最低報酬，不必自己承擔全部投資風險。",
+    "src": [
+     "xar"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "年度學習時數",
+    "value": "37.7 小時",
+    "body": "2026 財年每人平均值，目標 2030 年 40 小時。課程平台叫 My Learning World，AI 是核心主題。",
+    "src": [
+     "xar"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "加拿大自選醫療保險",
+    "value": null,
+    "body": "補上公共健保沒有給付的項目，由員工自己挑組合。年報把它列為各地自願加碼福利的例子。",
+    "src": [
+     "xar"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "長假、家庭假與志工假",
+    "value": null,
+    "body": "可申請長期休假、育嬰與家庭照顧假，也有帶薪的志工時間，天數依各國規定。",
+    "src": [
+     "xar"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "兩人分一份工作",
+    "value": null,
+    "body": "德國據點有共享職位、兼職與只上週末班的做法，適合帶小孩或還在念書的員工。",
+    "src": [
+     "xlife"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "施耐德電機",
+   "country": "法國",
+   "field": "配電與大樓管理",
+   "body": "機房配電最直接的對手，營收約是西門子智慧基礎建設部門的 1.6 倍，2025 年首度超過 400 億歐元。",
+   "metric": {
+    "label": "2025 年營收（402 億歐元換算）",
+    "value": "454 億美元"
+   },
+   "src": [
+    "xse",
+    "xfx",
+    "xar"
+   ]
+  },
+  {
+   "name": "ABB",
+   "country": "瑞士",
+   "field": "電力設備、馬達與自動化",
+   "body": "在斷路器、驅動器與製程控制都碰頭。2025 年營收成長 9%，電氣化部門就占一半。",
+   "metric": {
+    "label": "2025 年營收",
+    "value": "332 億美元"
+   },
+   "src": [
+    "xabb"
+   ]
+  },
+  {
+   "name": "洛克威爾自動化",
+   "country": "美國",
+   "field": "工廠控制器",
+   "body": "GMI 把它和西門子、三菱電機同列全球前五大控制器廠。整家公司營收約是西門子自動化業務的六成。",
+   "metric": {
+    "label": "2026 財年營收",
+    "value": "89.9 億美元"
+   },
+   "src": [
+    "xrok",
+    "xgmi"
+   ]
+  },
+  {
+   "name": "阿爾斯通",
+   "country": "法國",
+   "field": "列車與號誌",
+   "body": "在高速列車、捷運與號誌標案常對上。2025/26 財年營收與未交貨訂單都高於西門子的鐵路部門。",
+   "metric": {
+    "label": "2025/26 財年營收（191.7 億歐元換算）",
+    "value": "222 億美元"
+   },
+   "src": [
+    "xals",
+    "xfx",
+    "xar"
+   ]
+  },
+  {
+   "name": "Cadence 與新思",
+   "country": "美國",
+   "field": "晶片設計軟體",
+   "body": "TrendForce 預估 2025 年兩家分占 32% 與 30%，西門子 13% 排第三，強在檢查與驗證工具。",
+   "metric": {
+    "label": "兩家合計市占（2025 年預估）",
+    "value": "62%"
+   },
+   "src": [
+    "xtf"
+   ]
+  },
+  {
+   "name": "GE HealthCare",
+   "country": "美國",
+   "field": "醫療影像",
+   "body": "Healthineers 在磁振造影、電腦斷層的主要對手。還有飛利浦與中國的聯影醫療。",
+   "metric": {
+    "label": "2025 年營收",
+    "value": "206 億美元"
+   },
+   "src": [
+    "xge",
+    "xspr"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "每股一票，沒有控股股東。機構投資人合計 66%，散戶 21%，創辦人家族還有 6%，監事會裡也留有家族代表。德國只要求持股 3% 以上申報，名單因此很短。",
+  "asOf": "2026-09-30",
+  "items": [
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 7.06,
+    "note": "2026-03-03 持股，不含衍生工具"
+   },
+   {
+    "name": "西門子家族",
+    "type": "創辦人",
+    "pct": 6,
+    "note": "2026 年 8 月，含家族基金會"
+   },
+   {
+    "name": "Amundi",
+    "type": "機構",
+    "pct": 3.14,
+    "note": "2026-04-08 持股"
+   },
+   {
+    "name": "庫藏股",
+    "type": "公司",
+    "pct": 2,
+    "note": "2026 年 8 月，沒有投票權"
+   }
+  ],
+  "src": [
+   "xar",
+   "xown",
+   "xagm"
+  ]
+ },
+ "capital": {
+  "intro": "研發最花錢，2026 財年 69 億歐元，占營收 8.3%，是資本支出的將近三倍。買回股票五年來起伏大，2026 財年衝到 38 億歐元。公司說 2027 財年資本支出會明顯增加，用在美國、德國與墨西哥的工廠。",
+  "rows": [
+   {
+    "fy": "FY2022",
+    "rnd": 60.6,
+    "capex": 21.9,
+    "buyback": 17.0,
+    "dividend": 34.9
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 65.3,
+    "capex": 22.9,
+    "buyback": 9.4,
+    "dividend": 35.9
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 68.0,
+    "capex": 22.6,
+    "buyback": 17.6,
+    "dividend": 40.2
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 72.5,
+    "capex": 27.0,
+    "buyback": 25.1,
+    "dividend": 45.2
+   },
+   {
+    "fy": "FY2026",
+    "rnd": 80.3,
+    "capex": 29.9,
+    "buyback": 43.6,
+    "dividend": 48.4
+   }
+  ],
+  "note": "財年到 9 月底，歐元依各財年歐洲央行平均匯率自行換算。資本支出含無形資產與不動產設備，不含併購。FY2022 研發是當年公布值，含後來賣掉的 Innomotics。股利只算付給西門子股東的部分。",
+  "src": [
+   "xar",
+   "xa25",
+   "xa24",
+   "xa23",
+   "xfx"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2021",
+   "name": "Varian",
+   "value": 164,
+   "body": "由 Healthineers 買下，做癌症放射治療設備，後來併進精準治療部門。",
+   "src": [
+    "xrad",
+    "xvar",
+    "xspr"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "Altair",
+   "value": 100,
+   "body": "美國模擬軟體公司，能在電腦裡測受力、散熱與 AI 模型，2025 年 3 月完成。",
+   "src": [
+    "xalt"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "Dotmatics",
+   "value": 51,
+   "body": "藥廠研發用的資料軟體，讓西門子軟體跨進生技業，賣方是基金 Insight Partners。",
+   "src": [
+    "xdot"
+   ]
+  },
+  {
+   "year": "2017",
+   "name": "Mentor Graphics",
+   "value": 45,
+   "body": "晶片與電路板設計軟體，現在的 Calibre 等 EDA 工具就是這樣來的。",
+   "src": [
+    "xmen",
+    "xmew"
+   ]
+  },
+  {
+   "year": "2007",
+   "name": "UGS",
+   "value": 35,
+   "body": "含承接負債。帶來產品設計與資料管理軟體，是西門子數位工廠的起點。",
+   "src": [
+    "xugs",
+    "xtl"
+   ]
+  },
+  {
+   "year": "2022",
+   "name": "Brightly",
+   "value": 15.8,
+   "body": "美國的設施維修管理雲端軟體，學校與醫院用它排修繕，另有達標才付的尾款。",
+   "src": [
+    "xbri"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "Mermec",
+   "value": 11,
+   "body": "義大利鐵路檢測與號誌公司，約 10 億歐元，2026 年 11 月完成。",
+   "src": [
+    "xmer",
+    "xar",
+    "xfx"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "自家工廠與辦公室的排放很小，約 86% 出在客戶使用產品的時候。公司另外計算賣出的產品替客戶少排多少，這套算法由西門子自訂，沒有統一標準。",
+  "items": [
+   {
+    "label": "自家營運排放（範疇一與二）",
+    "value": "32.4 萬公噸",
+    "note": "FY2026，比 2019 年少 65%",
+    "src": [
+     "xar"
+    ]
+   },
+   {
+    "label": "總排放量",
+    "value": "1.78 億公噸",
+    "note": "FY2026，年增 12%，因業務成長",
+    "src": [
+     "xar"
+    ]
+   },
+   {
+    "label": "再生電力比例",
+    "value": "89%",
+    "note": "FY2026，目標 2030 年 100%",
+    "src": [
+     "xar"
+    ]
+   },
+   {
+    "label": "總能源使用量",
+    "value": "29.4 億度",
+    "note": "FY2026，年減 1%，再生占 56%",
+    "src": [
+     "xar"
+    ]
+   },
+   {
+    "label": "替客戶避免的排放",
+    "value": "9.72 億公噸",
+    "note": "FY2023 至 FY2026 累計",
+    "src": [
+     "xar"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "西門子和 Siemens Energy 是同一家公司嗎？",
+   "a": "不是。能源事業 2020 年 9 月 28 日獨立上市，成為 Siemens Energy。西門子陸續賣股，2026 年 9 月底只剩 4.9%，還要再賣。簡單分法是：發電與高壓電網找 Siemens Energy，工廠、大樓與機房裡的中低壓配電找西門子。",
+   "src": [
+    "xtl",
+    "xq4",
+    "xar"
+   ]
+  },
+  {
+   "q": "西門子的冰箱、洗衣機還是西門子做的嗎？",
+   "a": "不是。家電由 BSH 生產，它原本是西門子與 Bosch 各出一半的合資公司。2014 年西門子同意以 30 億歐元把股份賣給 Bosch，BSH 從此完全屬於 Bosch，但可以長期使用西門子品牌，所以店裡還看得到這個名字。",
+   "src": [
+    "xbsh"
+   ]
+  },
+  {
+   "q": "Healthineers 分出去後，股東會拿到什麼？",
+   "a": "每持有兩股西門子，可分到一股 Siemens Healthineers，不必付錢。這次分出 34.1%，西門子剩約 32.6%，不再控制它，中期還打算繼續降低持股。條件是 2027 年 2 月兩家公司的股東會都同意，預計 4 月 30 日生效。",
+   "src": [
+    "xsp",
+    "xspr"
+   ]
+  },
+  {
+   "q": "桃園捷運綠線為什麼要等西門子？",
+   "a": "綠線全自動無人駕駛，號誌系統由西門子負責。單一列車與第一輪多列列車測試都過了，但桃園市捷運工程局說，西門子沒有如期改好程式，最後一輪整合測試做不了，也就不能報請交通部履勘。北段七站改以 2027 年上半年通車為目標。",
+   "src": [
+    "xty",
+    "xt18"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "28 分鐘傳到加爾各答",
+   "body": "1870 年 4 月，William Siemens 從倫敦發電報到 1.1 萬公里外的加爾各答，28 分鐘就到，以前要 30 天。",
+   "src": [
+    "x1865"
+   ]
+  },
+  {
+   "title": "第一列電車像遊園車",
+   "body": "1879 年的電氣火車在柏林展場繞 300 公尺的圈，時速 7 公里，四個月載了 86,398 人。",
+   "src": [
+    "x1879"
+   ]
+  },
+  {
+   "title": "控制器工廠用自己管自己",
+   "body": "安貝格工廠的產線由約 2,800 件 SIMATIC 產品控制，等於用自家控制器生產控制器。",
+   "src": [
+    "xamb"
+   ]
+  },
+  {
+   "title": "第一個數位武器瞄準它",
+   "body": "Stuxnet 蠕蟲專找西門子控制器下手，偷改伊朗離心機的轉速。IEEE Spectrum 說約毀掉 1,000 台。",
+   "src": [
+    "xstu"
+   ]
+  },
+  {
+   "title": "下任監事會主席賣過咖啡",
+   "body": "Mark Schneider 2017 至 2024 年是雀巢執行長，預定 2027 年 2 月 11 日股東會後接任西門子監事會主席。",
+   "src": [
+    "xagm",
+    "xsch"
+   ]
+  }
+ ],
+ "sources": {
+  "xar": {
+   "title": "Siemens Report for fiscal 2026",
+   "publisher": "Siemens",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+   "date": "2026-11-30"
+  },
+  "xa25": {
+   "title": "Siemens Report for fiscal 2025",
+   "publisher": "Siemens",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:428ea18a-e7ab-4f93-a160-33908f1c3540/Siemens-Annual-Report-2025.pdf",
+   "date": "2025-12"
+  },
+  "xa24": {
+   "title": "Siemens Report for fiscal 2024",
+   "publisher": "Siemens",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:344347ec-a1bd-44cb-aaaa-711d1b3ec1b8/Siemens-Annual-Report-2024.pdf",
+   "date": "2024-12"
+  },
+  "xa23": {
+   "title": "Siemens Report for fiscal 2023",
+   "publisher": "Siemens",
+   "url": "https://assets.ctfassets.net/17si5cpawjzf/75NjPd0MkpOq6dkbksOUYX/2d0b2a1263c51e853fcdfc91025dda82/Siemens-Annual-Report-2023.pdf",
+   "date": "2023-12"
+  },
+  "xfx": {
+   "title": "ECB euro reference exchange rate, US dollar/Euro, monthly average",
+   "publisher": "歐洲央行",
+   "url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.M.USD.EUR.SP00.A",
+   "date": "2026-12-31"
+  },
+  "xhq": {
+   "title": "Neue Siemens-Konzernzentrale München",
+   "publisher": "Siemens",
+   "url": "https://press.siemens.com/global/de/feature/neue-siemens-konzernzentrale-muenchen",
+   "date": null
+  },
+  "xss": {
+   "title": "Topping-Out Ceremony for Siemensstadt Square: The Start of a New Chapter",
+   "publisher": "Siemens",
+   "url": "https://www.siemensstadt.siemens.com/en/news/topping-out-ceremony-siemensstadt",
+   "date": "2026-07-06"
+  },
+  "xamb": {
+   "title": "Siemens Electronics Works Amberg",
+   "publisher": "Siemens",
+   "url": "https://www.siemens.com/en-us/company/insights/electronics-digital-enterprise-future-technologies/",
+   "date": null
+  },
+  "xerl": {
+   "title": "Siemens partners with NVIDIA to advance AI-driven, autonomous factories",
+   "publisher": "Siemens",
+   "url": "https://press.siemens.com/global/en/pressrelease/siemens-partners-nvidia-advance-ai-driven-autonomous-factories",
+   "date": "2026-10-19"
+  },
+  "xfor": {
+   "title": "Siemens Healthineers Opens Photon-Counting Sensor Fab in Forchheim",
+   "publisher": "Siemens Healthineers",
+   "url": "https://www.siemens-healthineers.com/press/releases/sensorfab",
+   "date": "2026-09-11"
+  },
+  "xkre": {
+   "title": "125 years of train manufacturing in Krefeld",
+   "publisher": "Siemens Mobility",
+   "url": "https://press.siemens.com/global/en/pressrelease/125-years-train-manufacturing-krefeld",
+   "date": "2023-05-04"
+  },
+  "xall": {
+   "title": "Siemens opens expanded train manufacturing facility in Germany",
+   "publisher": "Railway Technology（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/news/siemens-opens-expanded-train-manufacturing-161052700.html",
+   "date": "2025-07-09"
+  },
+  "xnan": {
+   "title": "Siemens' AI powered Nanjing facility named World Economic Forum Global Lighthouse Factory",
+   "publisher": "Siemens",
+   "url": "https://press.siemens.com/global/en/pressrelease/siemens-ai-powered-nanjing-facility-named-world-economic-forum-global-lighthouse",
+   "date": "2026-01-15"
+  },
+  "xche": {
+   "title": "Siemens to Invest USD154 Million to Expand Chengdu Digital Factory",
+   "publisher": "Yicai Global",
+   "url": "https://yicaiglobal.com/news/20230616-01-siemens-to-invest-usd154-million-to-expand-chengdu-digital-factory",
+   "date": "2023-06-16"
+  },
+  "xsin": {
+   "title": "Competing on value, not cost: Why Singapore appeals to German manufacturers",
+   "publisher": "新加坡經濟發展局",
+   "url": "https://www.edb.gov.sg/en/news-and-insights/competing-on-value-not-cost-why-singapore-appeals-to-german-manufacturers",
+   "date": "2026-05-27"
+  },
+  "xdah": {
+   "title": "Siemens hands over first set of 9000 HP electric locomotives for commercial operations",
+   "publisher": "Siemens India",
+   "url": "https://press.siemens.com/in/en/pressrelease/siemens-hands-over-first-set-9000-hp-electric-locomotives-commercial-operations",
+   "date": "2026-05"
+  },
+  "xsac": {
+   "title": "Siemens in Northern California",
+   "publisher": "Siemens USA",
+   "url": "https://www.siemens.com/en-us/company/about/siemens-usa/northern-california/",
+   "date": null
+  },
+  "xlex": {
+   "title": "Siemens Mobility opens Lexington passenger rolling stock factory",
+   "publisher": "Railway Gazette International",
+   "url": "https://www.railwaygazette.com/business/2026/04/09/siemens-mobility-opens-lexington-passenger-rolling-stock-factory/",
+   "date": "2026-04-09"
+  },
+  "xftw": {
+   "title": "Siemens Opens $190M Fort Worth Manufacturing Hub to Support AI Infrastructure Boom",
+   "publisher": "Siemens",
+   "url": "https://news.siemens.com/en-us/siemens-opens-190m-ft-worth-mfg-hub-ai-infrastructure/",
+   "date": "2025-03-06"
+  },
+  "xpen": {
+   "title": "Siemens announces over $200 million in U.S. manufacturing investments and 1,500 new jobs",
+   "publisher": "ManufacturingTomorrow",
+   "url": "https://www.manufacturingtomorrow.com/news/2026/08/18/siemens-announces-over-200-million-in-us-manufacturing-investments-and-1500-new-jobs-to-expand-electrical-infrastructure-production/28062/",
+   "date": "2026-08-18"
+  },
+  "xtw": {
+   "title": "台灣西門子簡介（2021 年 3 月）",
+   "publisher": "台灣西門子",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:e3689d8c-911b-4408-8e27-29ef21f17a47/slt-company-presentation-zh-202103.pdf",
+   "date": "2021-03"
+  },
+  "xdtc": {
+   "title": "Siemens brings the industrial metaverse to life with Digital Twin Composer",
+   "publisher": "Siemens",
+   "url": "https://news.siemens.com/en-us/digital-twin-composer-ces-2026/",
+   "date": "2026-01-06"
+  },
+  "xplc": {
+   "title": "PLC scan cycle explained: how PLCs process data?",
+   "publisher": "Crouzet",
+   "url": "https://blog.crouzet.com/industry/plc-scan-cycle-explained-how-plcs-process-data/",
+   "date": null
+  },
+  "xgmi": {
+   "title": "Programmable Logic Controller (PLC) Market",
+   "publisher": "Global Market Insights",
+   "url": "https://www.gminsights.com/industry-analysis/programmable-logic-controller-market",
+   "date": "2026"
+  },
+  "xeig": {
+   "title": "Hannover Messe 2026: Siemens presents new AI agent",
+   "publisher": "Computer & Automation",
+   "url": "https://www.computer-automation.de/engineering-en/hannover-messe-2026--siemens-presents-new-ai-agent.htm?thema=plc-830294",
+   "date": "2026-04-20"
+  },
+  "xmb": {
+   "title": "Moving Block vs. Fixed Block: The Battle for Railway Capacity Explained",
+   "publisher": "Railway News",
+   "url": "https://railwaynews.net/wiki/moving-block-vs-fixed-block-the-battle-for-railway-capacity-explained",
+   "date": "2026-03-20"
+  },
+  "xcom": {
+   "title": "Trainguard MT moving block (como 06/2011)",
+   "publisher": "Siemens",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:e35f777d-76f9-4010-adeb-62272d724207/como-edition-06-11-S12-16-en.pdf",
+   "date": "2011-06"
+  },
+  "xty": {
+   "title": "年底通車等不到了！桃捷綠線確認延至明年上半年",
+   "publisher": "TVBS 新聞網",
+   "url": "https://news.tvbs.com.tw/local/4066848",
+   "date": "2026-12-17"
+  },
+  "xt18": {
+   "title": "西門子協助桃園市打造全台最先進的智慧捷運系統",
+   "publisher": "科技新報",
+   "url": "https://technews.tw/2018/07/06/siemens-taoyuan-city-smart-mrt-system/",
+   "date": "2018-07-06"
+  },
+  "xjob": {
+   "title": "Jobs und Karriere",
+   "publisher": "Siemens Schweiz",
+   "url": "https://www.siemens.com/de-ch/company/jobs/",
+   "date": null
+  },
+  "xlife": {
+   "title": "Life at Siemens",
+   "publisher": "Siemens Deutschland",
+   "url": "https://www.siemens.com/de-de/company/jobs/life-at-siemens/",
+   "date": null
+  },
+  "xhw": {
+   "title": "Simatic",
+   "publisher": "HandWiki",
+   "url": "https://handwiki.org/wiki/Simatic",
+   "date": null
+  },
+  "xse": {
+   "title": "Schneider Electric posts record 2025 revenue of €40.2B",
+   "publisher": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/energy/finance/schneider-electric-posts-record-2025-revenue-of-402b/54970",
+   "date": "2026-02-26"
+  },
+  "xabb": {
+   "title": "ABB Q4 2025 press release",
+   "publisher": "ABB",
+   "url": "https://library.e.abb.com/public/17c5f84dedb946478c22ba1e00f5673e/ABB-Q4-2025-press-release-English.pdf",
+   "date": "2026-01"
+  },
+  "xrok": {
+   "title": "Rockwell Automation Reports Fourth Quarter and Full Year 2026 Results",
+   "publisher": "Rockwell Automation（Finviz 轉載）",
+   "url": "https://finviz.com/news/416788/rockwell-automation-reports-fourth-quarter-and-full-year-2026-results-introduces-fiscal-2027-guidance",
+   "date": "2026-11-05"
+  },
+  "xals": {
+   "title": "Alstom's Fiscal Year 2025/26 Results",
+   "publisher": "Alstom",
+   "url": "https://www.alstom.com/press-releases-news/2026/5/alstoms-fiscal-year-202526-results",
+   "date": "2026-05-13"
+  },
+  "xtf": {
+   "title": "Synopsys Reportedly to Slash 10% of Workforce after $35 Billion Ansys Acquisition",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/news/2025/11/13/news-synopsys-reportedly-to-slash-10-of-workforce-after-35-billion-ansys-acquisition/",
+   "date": "2025-11-13"
+  },
+  "xge": {
+   "title": "GE HealthCare reports fourth quarter and full year 2025 financial results",
+   "publisher": "GE HealthCare",
+   "url": "https://www.gehealthcare.com/about/newsroom/press-releases/ge-healthcare-reports-fourth-quarter-and-full-year-2025-financial-results",
+   "date": "2026-02-04"
+  },
+  "xspr": {
+   "title": "Joint Spin-off Report of the Managing Boards of Siemens AG and Siemens Healthineers AG",
+   "publisher": "Siemens",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:ba06174a-abb6-4aa1-ae4c-1c9851b9c062/Gemeinsamer-Spaltungsbericht-ENG-executed.pdf",
+   "date": "2026-12-10"
+  },
+  "xown": {
+   "title": "Siemens AG shareholder structure as of August 2026",
+   "publisher": "Siemens",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:20a19116-4bc9-4f37-93d4-47530969aa3e/Siemens-shareholder-structure-EN.pdf",
+   "date": "2026-08"
+  },
+  "xvar": {
+   "title": "Siemens Healthineers completes acquisition of Varian",
+   "publisher": "Siemens Healthineers",
+   "url": "https://www.siemens-healthineers.com/press/releases/varian-closing",
+   "date": "2021-04-15"
+  },
+  "xrad": {
+   "title": "Siemens Healthineers finalizes $16.4B acquisition of Varian Medical Systems",
+   "publisher": "Radiology Business",
+   "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/siemens-healthineers-acquisition-varian-medical",
+   "date": "2021-04-15"
+  },
+  "xalt": {
+   "title": "Siemens acquires Altair to create most complete AI-powered portfolio of industrial software",
+   "publisher": "Siemens",
+   "url": "https://news.siemens.com/en-us/siemens-altair-engineering-closing/",
+   "date": "2025-03-26"
+  },
+  "xdot": {
+   "title": "Siemens completes acquisition of Dotmatics",
+   "publisher": "Siemens",
+   "url": "https://news.siemens.com/en-us/dotmatics-closing/",
+   "date": "2025-07-01"
+  },
+  "xmen": {
+   "title": "Siemens closes Mentor Graphics acquisition",
+   "publisher": "Siemens",
+   "url": "https://press.siemens.com/global/en/pressrelease/siemens-closes-mentor-graphics-acquisition",
+   "date": "2017-03-30"
+  },
+  "xmew": {
+   "title": "Mentor Graphics",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mentor_Graphics",
+   "date": null
+  },
+  "xugs": {
+   "title": "Surprise! Siemens to acquire UGS",
+   "publisher": "GfxSpeak（Engineering Automation Report）",
+   "url": "https://gfxspeak.com/archives/2007-surprise-siemens-to-acquire-ugs/",
+   "date": "2007-03"
+  },
+  "xbri": {
+   "title": "Siemens acquires Brightly Software",
+   "publisher": "Siemens",
+   "url": "https://www.assetmanagement.siemens.com/en-au/resources/siemens-acquires-brightly-software",
+   "date": "2022-06"
+  },
+  "xmer": {
+   "title": "Siemens completes acquisition of key businesses of MERMEC Group",
+   "publisher": "Siemens Mobility",
+   "url": "https://press.siemens.com/global/en/pressrelease/siemens-completes-acquisition-key-businesses-mermec-group",
+   "date": "2026-11-04"
+  },
+  "xtl": {
+   "title": "How our company has developed",
+   "publisher": "Siemens",
+   "url": "https://www.siemens.com/zh-tw/company/history-heritage/history-timeline/",
+   "date": null
+  },
+  "xbsh": {
+   "title": "Bosch to acquire Siemens' stake in BSH Bosch und Siemens Hausgeräte GmbH",
+   "publisher": "Siemens、Bosch",
+   "url": "https://press.siemens.com/global/en/pressrelease/bosch-acquire-siemens-stake-bsh-bosch-und-siemens-hausgerate-gmbh",
+   "date": "2014-09-22"
+  },
+  "xsp": {
+   "title": "Siemens and Siemens Healthineers conclude spin-off agreement",
+   "publisher": "Siemens",
+   "url": "https://press.siemens.com/global/en/pressrelease/siemens-and-siemens-healthineers-conclude-spin-agreement",
+   "date": "2026-12-10"
+  },
+  "xq4": {
+   "title": "Earnings Release Q4 FY 2026",
+   "publisher": "Siemens",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:11b1a70b-f540-45bb-824f-0b3fbb927e1b/dHQCOPR202611097494EN.pdf",
+   "date": "2026-11-12"
+  },
+  "x1865": {
+   "title": "Triumph of high-voltage engineering and major international projects 1865–1896",
+   "publisher": "Siemens Historical Institute",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:9df15ce1-ab4b-434d-bd4f-91de6a1739a5/background-1865-1896-e.pdf",
+   "date": "2017"
+  },
+  "x1879": {
+   "title": "Siemens locomotive of 1879",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siemens_locomotive_of_1879",
+   "date": null
+  },
+  "xstu": {
+   "title": "The Real Story of Stuxnet",
+   "publisher": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/the-real-story-of-stuxnet",
+   "date": "2013-02-26"
+  },
+  "xagm": {
+   "title": "Siemens issues invitation to 2027 Annual Shareholders' Meeting",
+   "publisher": "Siemens",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:355b4dcf-61cd-4128-882f-b686e4494791/HQCOPR202612087516EN.pdf",
+   "date": "2026-12-10"
+  },
+  "xsch": {
+   "title": "Biography Mark Schneider",
+   "publisher": "Siemens",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:cc1b727c-fd5f-463c-bc97-26258fbf6f71/biography-schneider.pdf",
+   "date": null
+  }
+ }
+}

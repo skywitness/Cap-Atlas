@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2027-01-05",
+  "title": "在 CES 談 AI 怎麼走進工廠",
+  "body": "執行長 Roland Busch 在拉斯維加斯媒體日登場，展覽到 1 月 9 日，主題是工業 AI 代理、數位分身與自動化。",
+  "kind": "活動",
+  "pic": "robotarm",
+  "sure": "確定",
+  "src": {
+   "title": "Siemens at CES 2027: AI moves into the physical world",
+   "publisher": "Siemens",
+   "url": "https://press.siemens.com/global/en/event/siemens-ces-2027-ai-moves-physical-world",
+   "date": "2026-12"
+  }
+ },
+ {
+  "date": "2027-02-11",
+  "title": "公布 2027 財年第一季財報",
+  "body": "第一份把 Healthineers 列為停業單位的財報，和原本相比，營收少約三成。全年目標是可比成長 9% 至 11%。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "確定",
+  "src": {
+   "title": "Investor relations financial calendar",
+   "publisher": "Siemens",
+   "url": "https://www.siemens.com/en-us/company/investor-relations/financial-calendar/",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-02-11",
+  "title": "股東會表決醫療子公司分割",
+  "body": "在慕尼黑奧林匹克體育館舉行。議案是把 34.1% 的 Healthineers 直接分給股東，同場表決每股 5.50 歐元股利。",
+  "kind": "交易",
+  "pic": "scissors",
+  "sure": "確定",
+  "src": {
+   "title": "Siemens issues invitation to 2027 Annual Shareholders' Meeting",
+   "publisher": "Siemens",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:355b4dcf-61cd-4128-882f-b686e4494791/HQCOPR202612087516EN.pdf",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "date": "2027-02-11",
+  "title": "監事會主席換人",
+  "body": "Jim Hagemann Snabe 任期結束，監事會打算選雀巢前執行長 Mark Schneider 接任，會後投票決定。",
+  "kind": "人事",
+  "pic": "person",
+  "sure": "預計",
+  "src": {
+   "title": "Siemens issues invitation to 2027 Annual Shareholders' Meeting",
+   "publisher": "Siemens",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:355b4dcf-61cd-4128-882f-b686e4494791/HQCOPR202612087516EN.pdf",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "date": "2027-04-30",
+  "title": "Healthineers 分割生效",
+  "body": "每兩股西門子配一股 Healthineers，西門子剩約三成三，不再合併它的帳。前提是兩家公司的股東會都通過。",
+  "kind": "交易",
+  "pic": "mri",
+  "sure": "預計",
+  "src": {
+   "title": "Siemens and Siemens Healthineers conclude spin-off agreement",
+   "publisher": "Siemens",
+   "url": "https://press.siemens.com/global/en/pressrelease/siemens-and-siemens-healthineers-conclude-spin-agreement",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "date": "2027-05-13",
+  "title": "公布 2027 財年第二季財報",
+  "body": "看資料中心訂單能否延續。2026 財年這塊接單超過 85 億歐元，翻倍以上，墊高了比較基準。",
+  "kind": "財報",
+  "pic": "datacenter",
+  "sure": "確定",
+  "src": {
+   "title": "Investor relations financial calendar",
+   "publisher": "Siemens",
+   "url": "https://www.siemens.com/en-us/company/investor-relations/financial-calendar/",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-H1",
+  "title": "桃園捷運綠線北段七站通車",
+  "body": "西門子要先改好號誌程式，通過第二輪多列列車測試，才能報交通部履勘。桃園市捷工局以上半年為目標，日期未定。",
+  "kind": "基礎建設",
+  "pic": "monorail",
+  "sure": "預計",
+  "src": {
+   "title": "年底通車等不到了！桃捷綠線確認延至明年上半年",
+   "publisher": "TVBS 新聞網",
+   "url": "https://news.tvbs.com.tw/local/4066848",
+   "date": "2026-12-17"
+  }
+ },
+ {
+  "date": "2027-H1",
+  "title": "買下晶片除錯工具商 Lauterbach",
+  "body": "2026 年 11 月簽約，金額沒公布。它的工具能在真晶片做出來以前先測軟體，還要主管機關核准。",
+  "kind": "交易",
+  "pic": "chip",
+  "sure": "預計",
+  "src": {
+   "title": "Siemens to buy chip debugging specialist Lauterbach to grow its EDA unit",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/siemens-acquires-lauterbach-trace32-eda",
+   "date": "2026-11-10"
+  }
+ },
+ {
+  "date": "2027-11-11",
+  "title": "公布 2027 全年財報",
+  "body": "公司預估不含 Healthineers 的每股盈餘 10.20 至 10.80 歐元，可比基礎是 2026 財年的 9.27 歐元。",
+  "kind": "財報",
+  "pic": "document",
+  "sure": "確定",
+  "src": {
+   "title": "Investor relations financial calendar",
+   "publisher": "Siemens",
+   "url": "https://www.siemens.com/en-us/company/investor-relations/financial-calendar/",
+   "date": null
+  }
+ }
+]

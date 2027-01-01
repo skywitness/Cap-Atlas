@@ -406,6 +406,16 @@ def shaped(R, shape, n=240):
     elif shape == "dpad": g = polar([(-.5, -1.35), (.5, -1.35), (.5, -.5), (1.35, -.5), (1.35, .5), (.5, .5), (.5, 1.35), (-.5, 1.35), (-.5, .5), (-1.35, .5), (-1.35, -.5), (-.5, -.5)], 45)
     elif shape == "star": g = polar([((1.55 if k % 2 == 0 else .92) * math.cos(math.pi / 2 + k * math.pi / 5), (1.55 if k % 2 == 0 else .92) * math.sin(math.pi / 2 + k * math.pi / 5)) for k in range(10)], 45)
     elif shape == "carbody": b_ = polar(rrect(3.1, 1.5, .55), 45); w_ = [polar_rect(x, y, .62, .34, 45) for x in (-.88, .88) for y in (-.78, .78)]; g = lambda t: max(b_(t), *(f(t) for f in w_))
+    elif shape == "track": g = polar(rrect(3.35, 1.95, .97), 45)   # 田徑場跑道
+    elif shape == "soapbar": g = polar([(-1.45, -.75), (-1.2, -.95), (-.6, -.88), (0, -.8), (.6, -.88), (1.2, -.95), (1.45, -.75), (1.58, 0), (1.45, .75), (1.2, .95), (.6, .88), (0, .8), (-.6, .88), (-1.2, .95), (-1.45, .75), (-1.58, 0)], 45)
+    elif shape == "sunray": g = lambda t: 1.06 - .17 * (abs(((t * 14 / (2 * math.pi)) % 1) - .5) * 2)   # 太陽光芒
+    elif shape == "puzzle": g = polar([(-1.3, -1.0), (-.38, -1.0), (-.36, -.68), (-.2, -.52), (.2, -.52), (.36, -.68), (.38, -1.0), (1.3, -1.0), (1.3, -.36), (1.58, -.4), (1.8, -.18), (1.8, .18), (1.58, .4), (1.3, .36), (1.3, 1.0), (.36, 1.0), (.4, 1.3), (.18, 1.5), (-.18, 1.5), (-.4, 1.3), (-.36, 1.0), (-1.3, 1.0), (-1.3, .36), (-.96, .34), (-.82, .18), (-.82, -.18), (-.96, -.34), (-1.3, -.36)], 45)
+    elif shape == "shirt": g = polar([(-.95, -1.15), (.95, -1.15), (.98, -.3), (1.4, -.42), (1.85, .32), (1.1, 1.0), (.42, 1.12), (.24, .9), (-.24, .9), (-.42, 1.12), (-1.1, 1.0), (-1.85, .32), (-1.4, -.42), (-.98, -.3)], 45)
+    elif shape == "australia": g = polar([(-1.75, -.4), (-1.7, .25), (-.95, .85), (-.35, 1.15), (.2, 1.12), (.38, .62), (.66, .62), (.9, 1.42), (1.25, .7), (1.75, 0), (1.62, -.62), (1.12, -1.05), (.66, -.78), (.4, -.56), (-.3, -.42), (-1.3, -.92)], 45)
+    elif shape == "lotus": g = lambda t: .84 + .24 * abs(math.sin(4 * t)) ** .62   # 八瓣蓮花
+    elif shape == "southam": g = polar([(-.75, 1.15), (-.35, 1.42), (.15, 1.45), (.7, 1.08), (1.42, .5), (1.28, -.05), (.95, -.48), (.5, -.88), (.18, -1.45), (.0, -1.75), (-.3, -1.68), (-.5, -.8), (-.66, -.05), (-1.15, .5), (-1.2, .85)], 45)
+    elif shape == "onigiri": g = lambda t: 1.0 + .13 * math.cos(3 * (t - .75 * math.pi))
+    elif shape == "shield": g = polar([(-1.35, .98), (-.6, 1.02), (0, 1.22), (.6, 1.02), (1.35, .98), (1.4, .1), (.95, -.75), (0, -1.45), (-.95, -.75), (-1.4, .1)], 45)
     elif shape == "lens": g = polar([(1.72 * math.cos(q), (.98 if math.sin(q) > 0 else .98) * (abs(math.sin(q)) ** 1.35) * (1 if math.sin(q) > 0 else -1)) for q in [k * math.pi / 24 for k in range(48)]], 45)   # 鏡片側面
     elif shape == "nest": g = lambda t: 1 + .035 * math.sin(9 * t + 1) + .022 * math.sin(17 * t) + .018 * math.sin(29 * t + 2)
     elif shape == "plane": g = polar([(1.95, 0), (1.7, -.2), (.75, -.3), (.1, -1.42), (-.3, -1.42), (-.1, -.34), (-1.1, -.28), (-1.42, -.72), (-1.66, -.72), (-1.56, 0), (-1.66, .72), (-1.42, .72), (-1.1, .28), (-.1, .34), (-.3, 1.42), (.1, 1.42), (.75, .3), (1.7, .2)], 45)   # 飛機俯視，機頭朝右
@@ -420,8 +430,8 @@ def shaped(R, shape, n=240):
     elif shape == "hull": g = polar([(-1.6, -.72), (.7, -.72), (1.25, -.45), (1.75, 0), (1.25, .45), (.7, .72), (-1.6, .72)], 45)   # 船身俯視，船頭朝右
     elif shape == "taiwan": g = polar([((x - 121.02) * .915, y - 23.72) for x, y in TAIWAN][::-1], 45)
     v = [g(2 * math.pi * i / n) for i in range(n)]
-    if shape in ("twin", "bubble", "taiwan", "battery", "drop", "fold", "cloud", "star", "carbody", "hull", "dpad", "gem", "gear", "lens", "plane", "bite", "tri", "qr", "note"):   # 稍微磨圓
-        for _ in range({"bubble": 2, "battery": 2, "fold": 1, "gem": 1, "dpad": 2, "gear": 1, "star": 4, "qr": 1, "note": 2, "tri": 9, "plane": 2, "lens": 2}.get(shape, 3)): v = [(v[i - 1] + 2 * v[i] + v[(i + 1) % n]) / 4 for i in range(n)]
+    if shape in ("twin", "bubble", "taiwan", "battery", "drop", "fold", "cloud", "star", "carbody", "hull", "dpad", "gem", "gear", "lens", "plane", "bite", "tri", "qr", "note", "sunray", "puzzle", "shirt", "australia", "southam", "lotus", "shield"):   # 稍微磨圓
+        for _ in range({"bubble": 2, "battery": 2, "fold": 1, "gem": 1, "dpad": 2, "gear": 1, "star": 4, "qr": 1, "note": 2, "tri": 9, "plane": 2, "lens": 2, "sunray": 1, "puzzle": 2, "shirt": 2, "australia": 3, "southam": 3, "lotus": 2, "shield": 3}.get(shape, 3)): v = [(v[i - 1] + 2 * v[i] + v[(i + 1) % n]) / 4 for i in range(n)]
     ar = sum(x * x for x in v) / n; k = R / math.sqrt(ar) * (.88 if shape == "taiwan" else 1); v = [x * k for x in v]
     return (lambda t: v[round(t / (2 * math.pi) * n) % n]), n
 

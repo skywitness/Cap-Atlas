@@ -1,0 +1,1727 @@
+{
+  "slug": "pcsc",
+  "nameZh": "統一超商",
+  "nameEn": "President Chain Store Corp.",
+  "legal": "President Chain Store Corporation（統一超商股份有限公司）",
+  "ticker": "TWSE: 2912",
+  "listed": true,
+  "ipo": {
+    "date": "1997-08-22",
+    "note": "台灣證券交易所掛牌，股票代號 2912"
+  },
+  "founded": "1978-04",
+  "founders": [
+    "統一企業（高清愿創辦）"
+  ],
+  "hq": {
+    "zh": "台灣台北市信義區",
+    "lat": 25.048,
+    "lng": 121.565
+  },
+  "ceo": {
+    "name": "黃瑞典",
+    "since": "2018-06",
+    "note": "職稱是總經理；董事長羅智先也是母公司統一企業的董事長"
+  },
+  "tagline": "在台灣開 7-ELEVEN，賣便當、咖啡，也代收包裹與帳單",
+  "summary": "統一超商在台灣經營 7-ELEVEN，2026 年 11 月底有 7,396 家，是店數最多的超商。它也擁有菲律賓 7-ELEVEN、康是美、台灣星巴克與黑貓宅急便。2025 年營收約 112.5 億美元，創新高，營業利益三年來卻幾乎沒動，費用把多賺的毛利吃掉。公司靠鮮食、咖啡、包裹與會員拉高每家店的生意，2027 年計畫再加約 700 家店。",
+  "asOf": "2026-12-31",
+  "facts": [
+    {
+      "label": "2025 年營收",
+      "value": "112.5 億美元",
+      "note": "新台幣 3,507.3 億元，年增 3.8%，創新高",
+      "src": [
+        "fs25",
+        "fx"
+      ]
+    },
+    {
+      "label": "2025 年淨利",
+      "value": "3.6 億美元",
+      "note": "新台幣 112.1 億元，年減 2.8%；前一年有出售山東超市等一次性利益",
+      "src": [
+        "fs25",
+        "fx"
+      ]
+    },
+    {
+      "label": "台灣門市",
+      "value": "7,396 家",
+      "note": "2026 年 11 月底；公司統計 2025 年底店數市占 52.2%",
+      "src": [
+        "dec",
+        "ar25"
+      ]
+    },
+    {
+      "label": "菲律賓門市",
+      "value": "5,008 家",
+      "note": "2026 年 11 月底，當地店數最多的超商",
+      "src": [
+        "dec",
+        "fug"
+      ]
+    },
+    {
+      "label": "會員",
+      "value": "逾 2,000 萬人",
+      "note": "2026 年 7 月突破，貢獻超過 55% 的門市營收",
+      "src": [
+        "mem",
+        "fug"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "65 億美元",
+      "note": "2026-12-31 收盤價 207 元，以年底匯率約 33 元換算",
+      "src": [
+        "twse",
+        "fx"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "統一超商先花七年找到台灣人要的超商長什麼樣子，再花十多年把貨車、訂貨和收銀機連起來。店夠多之後，它開始賣服務：繳費、買票、寄包裹。近幾年的重點是會員、物流園區，以及菲律賓。",
+    "eras": [
+      {
+        "years": "1978–1986",
+        "title": "照搬美國與日本的做法，連虧七年",
+        "body": "1979 年 5 月，統一企業的 14 家「統一超級商店」同時開幕，10 月向美國南方公司取得 7-ELEVEN 授權。1980 年 2 月，台北長安店改裝成台灣第一家 7-ELEVEN，早上 7 點開、晚上 11 點關。店開在住宅區、鎖定家庭主婦，價格偏高，1982 年公司被併回母公司。後來改賣茶葉蛋與肉包、搬到顯眼的地點，1986 年才第一次賺錢。",
+        "src": [
+          "tl",
+          "tt",
+          "storm"
+        ]
+      },
+      {
+        "years": "1987–1999",
+        "title": "先把貨車、訂貨和收銀機連起來",
+        "body": "1987 年公司重新獨立。早期廠商各自送貨，1983 年一家店一天要接 52 台車。1990 年成立常溫物流公司捷盟，之後再加上低溫與出版品物流，1999 年降到每天 7 次。1989 年電子訂貨全台連線，1995 年開始裝 POS 系統，記錄什麼東西在什麼時候賣掉。1997 年 8 月股票上市，1999 年開到第 2,000 家，也登上澎湖與金門。",
+        "src": [
+          "tl",
+          "env",
+          "ar21",
+          "fs25"
+        ]
+      },
+      {
+        "years": "2000–2009",
+        "title": "拿到永久授權，把咖啡和 ibon 搬進店裡",
+        "body": "2000 年 7 月，美國 7-Eleven, Inc. 的永久授權生效，10 月取得菲律賓 7-ELEVEN 51% 股權。2002 年，它的便當成為台灣第一個在 18°C 保存、通過 CAS 認證的便當。2004 年推出 CITY CAFE，2007 年鋪到 1,000 家店。2006 年門市擺進 ibon 機台，買票、繳費、列印都能自己來。",
+        "src": [
+          "tl",
+          "ar25",
+          "ar21",
+          "deck"
+        ]
+      },
+      {
+        "years": "2010–2019",
+        "title": "超商變成包裹站，賣掉上海星巴克",
+        "body": "2010 年和露天拍賣推出「交貨便」，讓網拍賣家到店寄件，2013 年一年寄了 4,200 萬件。2014 年開到第 5,000 家。2017 年底，公司把上海星巴克 30% 股權賣給美國星巴克，收進新台幣 256 億元，同時買下台灣星巴克 30% 股權，當年淨利衝到 310 億元。2018 年開出第一家實驗店 X-STORE，自助結帳就是從這裡試出來的。",
+        "src": [
+          "tl",
+          "csr13",
+          "ar17",
+          "x10"
+        ]
+      },
+      {
+        "years": "2020–2026",
+        "title": "會員破 2,000 萬，獲利卻停在原地",
+        "body": "2023 年店開進全台 368 個鄉鎮市區（只缺金門烏坵），家樂福台灣持股也增到 30%。2025 年底，集團投資百億元的新市物流園區啟用。2026 年會員破 2,000 萬、菲律賓開到 5,000 家，也獲准入股日系超市 LOPIA。營收年年創新高，營業利益 2023 到 2025 年卻都在新台幣 138 億到 140 億元之間。",
+        "src": [
+          "tl",
+          "s3",
+          "ar23",
+          "park",
+          "mem",
+          "dec",
+          "lop",
+          "bn"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1978-04",
+        "title": "統一超級商店公司成立",
+        "body": "統一企業集資新台幣 1.9 億元。",
+        "kind": "founding",
+        "src": [
+          "tl"
+        ]
+      },
+      {
+        "date": "1979-05",
+        "title": "14 家統一超級商店同時開幕",
+        "body": "同年 10 月和美國南方公司簽約，引進 7-ELEVEN。",
+        "kind": "product",
+        "src": [
+          "tl"
+        ]
+      },
+      {
+        "date": "1980-02",
+        "title": "台灣第一家 7-ELEVEN「長安門市」開幕",
+        "body": "位在台北市長安東路，由原本的統一超級商店改裝。",
+        "kind": "product",
+        "src": [
+          "tl",
+          "tt",
+          "storm"
+        ]
+      },
+      {
+        "date": "1982-11",
+        "title": "長期虧損，併回統一企業",
+        "body": "變成母公司底下的超商事業部。",
+        "kind": "finance",
+        "src": [
+          "tl"
+        ]
+      },
+      {
+        "date": "1983",
+        "title": "開始 24 小時營業",
+        "body": "1981 年試過一次，半夜沒什麼客人，先改回原本的時間。",
+        "kind": "product",
+        "src": [
+          "tl",
+          "tt"
+        ]
+      },
+      {
+        "date": "1986",
+        "title": "開到 100 家，第一次賺錢",
+        "body": "第 100 家店取名「清愿門市」。",
+        "kind": "finance",
+        "src": [
+          "tl",
+          "tt"
+        ]
+      },
+      {
+        "date": "1987-07",
+        "title": "公司重新獨立",
+        "body": "隔年 4 月開到 200 家。",
+        "kind": "founding",
+        "src": [
+          "tl"
+        ]
+      },
+      {
+        "date": "1990-09",
+        "title": "成立物流公司捷盟行銷",
+        "body": "和日商菱食合作。一家店每天接的車，這一年已從 52 台降到 34 台。",
+        "kind": "infra",
+        "src": [
+          "tl",
+          "env"
+        ]
+      },
+      {
+        "date": "1997-08-22",
+        "title": "在台灣證券交易所上市",
+        "body": "同年 9 月和星巴克合資，把星巴克帶進台灣。",
+        "kind": "finance",
+        "src": [
+          "fs25",
+          "tl"
+        ]
+      },
+      {
+        "date": "2000-07-20",
+        "title": "7-ELEVEN 永久授權生效",
+        "body": "在台灣獨家經營，每個月付權利金給美國 7-Eleven, Inc.。",
+        "kind": "deal",
+        "src": [
+          "ar25",
+          "tl"
+        ]
+      },
+      {
+        "date": "2000-10",
+        "title": "取得菲律賓 7-ELEVEN 51% 股權",
+        "body": "第一次把超商開到海外。",
+        "kind": "deal",
+        "src": [
+          "tl"
+        ]
+      },
+      {
+        "date": "2004",
+        "title": "推出 CITY CAFE 與 icash 儲值卡",
+        "body": "CITY CAFE 2007 年鋪到 1,000 家店。",
+        "kind": "product",
+        "src": [
+          "deck",
+          "tl"
+        ]
+      },
+      {
+        "date": "2006-08",
+        "title": "ibon 便利生活站上線",
+        "body": "一台機器能買票、繳費、列印，一開始有八種功能。",
+        "kind": "product",
+        "src": [
+          "tl"
+        ]
+      },
+      {
+        "date": "2010-01",
+        "title": "推出「交貨便」店到店寄件",
+        "body": "和露天拍賣合作。",
+        "kind": "product",
+        "src": [
+          "tl"
+        ]
+      },
+      {
+        "date": "2014-07",
+        "title": "開到第 5,000 家",
+        "body": "「好鄰居門市」開在高雄內門。",
+        "kind": "infra",
+        "src": [
+          "tl"
+        ]
+      },
+      {
+        "date": "2017-12",
+        "title": "賣掉上海星巴克 30% 股權",
+        "body": "收進新台幣 256 億元，同月再買下台灣星巴克 30%。",
+        "kind": "deal",
+        "src": [
+          "ar17"
+        ]
+      },
+      {
+        "date": "2023-06-30",
+        "title": "家樂福台灣持股增到 30%",
+        "body": "其餘股權由母公司統一企業持有。",
+        "kind": "deal",
+        "src": [
+          "ar23",
+          "tl"
+        ]
+      },
+      {
+        "date": "2024",
+        "title": "台灣開到第 7,000 家",
+        "body": "「首府門市」開幕。",
+        "kind": "infra",
+        "src": [
+          "tl"
+        ]
+      },
+      {
+        "date": "2025-12-29",
+        "title": "台南新市物流園區啟用",
+        "body": "集團投資百億元，常溫、冷藏、冷凍在同一座園區 24 小時運轉。",
+        "kind": "infra",
+        "src": [
+          "park"
+        ]
+      },
+      {
+        "date": "2026-11",
+        "title": "菲律賓門市突破 5,000 家",
+        "body": "月底共 5,008 家，中長期目標是 7,000 家。",
+        "kind": "infra",
+        "src": [
+          "dec",
+          "fug"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2010-12-31",
+      "value": 0.0048,
+      "note": "收盤價 134.5 元，剛進上海一年多",
+      "src": [
+        "tw10",
+        "fx"
+      ]
+    },
+    {
+      "date": "2013-12-31",
+      "value": 0.0072,
+      "note": "獲利成長 36%，股價漲到 206.5 元",
+      "src": [
+        "tw13",
+        "fx",
+        "csr13"
+      ]
+    },
+    {
+      "date": "2018-12-28",
+      "value": 0.0106,
+      "note": "賣掉上海星巴克後一年，股價 311 元",
+      "src": [
+        "tw18",
+        "fx"
+      ]
+    },
+    {
+      "date": "2021-12-31",
+      "value": 0.0103,
+      "note": "疫情第二年，淨利降到 88.6 億元台幣",
+      "src": [
+        "cmc",
+        "sr21"
+      ]
+    },
+    {
+      "date": "2024-12-31",
+      "value": 0.0084,
+      "note": "營收與獲利成長，市值卻連三年縮水",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2025-12-31",
+      "value": 0.0074,
+      "note": "營收創新高，淨利小幅下滑",
+      "src": [
+        "cmc",
+        "fs25"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "value": 0.0065,
+      "note": "收盤價 207 元，以年底匯率約 33 元換算",
+      "src": [
+        "twse",
+        "fx"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "會計年度為 1 月至 12 月，合併報表，淨利是歸屬母公司業主。公司只公布新台幣數字，這裡按美國聯準會 H.10 每日匯率的全年平均換算（例：2025 年 1 美元兌 31.17 元、2021 年 27.94 元），匯率會影響走勢。2017 年淨利含出售上海星巴克的一次性利得。最新一季用 2026 年第三季平均匯率 32.00 元換算，年增率按新台幣計算。",
+    "rows": [
+      {
+        "fy": "FY2012",
+        "revenue": 65.2,
+        "netIncome": 2.0
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 67.6,
+        "netIncome": 2.7
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 66.2,
+        "netIncome": 3.0
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 64.7,
+        "netIncome": 2.6
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 66.8,
+        "netIncome": 3.1
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 72.7,
+        "netIncome": 10.2
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 81.3,
+        "netIncome": 3.4
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 82.9,
+        "netIncome": 3.4
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 87.8,
+        "netIncome": 3.5
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 94.0,
+        "netIncome": 3.2
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 97.5,
+        "netIncome": 3.1
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 101.8,
+        "netIncome": 3.4
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 105.3,
+        "netIncome": 3.6
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 112.5,
+        "netIncome": 3.6
+      }
+    ],
+    "src": [
+      "ar15",
+      "ar17",
+      "ar20",
+      "sr21",
+      "ar23",
+      "sr23",
+      "fs25",
+      "fx"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-07 至 09）",
+    "revenue": 29.7,
+    "yoy": 7.0,
+    "netIncome": 0.95,
+    "grossMargin": 34.4,
+    "opMargin": 3.9,
+    "src": [
+      "q3m",
+      "q3",
+      "fx"
+    ]
+  },
+  "segments": [
+    {
+      "id": "product",
+      "title": "依事業別",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "台灣 7-ELEVEN",
+          "value": 69.9,
+          "prev": 65.0,
+          "desc": "超商本業，占營收六成。店變多、鮮食與咖啡賣得好，台幣計年增 4.4%。"
+        },
+        {
+          "name": "流通事業",
+          "value": 33.4,
+          "prev": 31.6,
+          "desc": "菲律賓 7-ELEVEN、康是美、黑貓宅急便、博客來與加油站，台幣計年增 2.6%。"
+        },
+        {
+          "name": "餐飲、中國與支援事業",
+          "value": 8.3,
+          "prev": 7.8,
+          "desc": "台灣星巴克、上海與浙江的 7-ELEVEN，以及資訊、食品製造等支援公司。"
+        },
+        {
+          "name": "物流",
+          "value": 1.0,
+          "prev": 0.9,
+          "desc": "捷盟、統昶、大智通賣給外部客戶的部分；服務自家門市的收入已抵銷。"
+        }
+      ],
+      "note": "只計外部客戶營收，集團內部交易已扣除，按各年平均匯率換算。物流事業若含內部交易，2025 年是新台幣 230.8 億元，約 7.4 億美元。",
+      "src": [
+        "fs25",
+        "fx"
+      ]
+    },
+    {
+      "id": "service",
+      "title": "依生意類型",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "便利商店",
+          "value": 87.7,
+          "prev": 82.0,
+          "desc": "台灣、菲律賓、上海與浙江的 7-ELEVEN 合計。"
+        },
+        {
+          "name": "日用品零售",
+          "value": 8.4,
+          "prev": 7.9,
+          "desc": "康是美等門市賣的美妝、保健與日用品。"
+        },
+        {
+          "name": "餐廳",
+          "value": 5.8,
+          "prev": 5.4,
+          "desc": "星巴克、21Plus 與酷聖石冰淇淋等，台幣計年增 5.3%。"
+        },
+        {
+          "name": "宅配",
+          "value": 4.4,
+          "prev": 4.2,
+          "desc": "黑貓宅急便的寄件收入。"
+        },
+        {
+          "name": "加油站",
+          "value": 3.4,
+          "prev": 3.3,
+          "desc": "統一精工經營的速邁樂加油站。"
+        },
+        {
+          "name": "其他",
+          "value": 1.7,
+          "prev": 1.6,
+          "desc": "財報沒有再細分的收入。"
+        },
+        {
+          "name": "物流服務",
+          "value": 1.0,
+          "prev": 0.9,
+          "desc": "替集團以外的客戶倉儲與送貨，台幣計年增 15.3%。"
+        }
+      ],
+      "note": "財報附註的產品與服務別，按各年平均匯率換算。",
+      "src": [
+        "fs25",
+        "fx"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依地區",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "台灣",
+          "value": 94.2,
+          "prev": 87.7,
+          "desc": "占營收 84%，台幣計年增 4.3%。"
+        },
+        {
+          "name": "海外",
+          "value": 18.4,
+          "prev": 17.6,
+          "desc": "以菲律賓為主，也包含上海、浙江與日本，台幣計年增 1.3%。"
+        }
+      ],
+      "note": "財報只分台灣與其他地區，按各年平均匯率換算。",
+      "src": [
+        "fs25",
+        "fx"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "鮮食",
+      "tag": "御飯糰、便當、麵食",
+      "body": "自有品牌的便當、飯糰、麵食與沙拉，由專門的鮮食廠製作，再用控溫的貨車送到店。2025 年賣了約新台幣 500 億元，占台灣門市營收超過四分之一。御飯糰 2025 年滿 30 週年，第一個口味是肉鬆，累計推出上百種。",
+      "stat": {
+        "value": "約 16 億美元",
+        "label": "2025 年鮮食銷售額"
+      },
+      "src": [
+        "fug3",
+        "deck",
+        "ar25",
+        "fx"
+      ]
+    },
+    {
+      "name": "CITY CAFE、CITY PRIMA 與 CITY TEA",
+      "tag": "現煮咖啡與茶",
+      "body": "門市裡的現煮咖啡，2004 年開賣，11 年後年營業額超過新台幣 100 億元，2025 年接近 200 億元。CITY PRIMA 賣精品咖啡，超過 7,000 家店有供應。CITY TEA 做現萃茶，公司把它當成第二條成長線。",
+      "stat": {
+        "value": "近 6.4 億美元",
+        "label": "2025 年 CITY 系列營業額"
+      },
+      "src": [
+        "deck",
+        "fug3",
+        "ar25",
+        "fx"
+      ]
+    },
+    {
+      "name": "ibon 便利生活站",
+      "tag": "多媒體機台",
+      "body": "擺在店裡的觸控機台，能列印、買票、繳費和寄件。代收項目裡用得最多的是停車費，超過四成。2026 年 8 月起，部分服務可以直接在機台上付款，不必再拿單子去櫃台，省下店員的時間。",
+      "stat": {
+        "value": "2006 年",
+        "label": "上線年份"
+      },
+      "src": [
+        "tl",
+        "ibon"
+      ]
+    },
+    {
+      "name": "交貨便、賣貨便與 iOPEN Mall",
+      "tag": "寄件與開店",
+      "body": "賣家在店裡寄件，買家到另一家店取貨付款。全台門市一年寄取件達上億件，自營平台占四成以上。iOPEN Mall 是它自己的網路商城，2026 年 5 月有 12 萬家商店。2025 年起也能在 Meta 的 Messenger 上直接結帳。",
+      "stat": {
+        "value": "上億件",
+        "label": "一年寄取件數"
+      },
+      "src": [
+        "parcel",
+        "fug",
+        "iop",
+        "s3"
+      ]
+    },
+    {
+      "name": "OPENPOINT 與 uniopen 會員",
+      "tag": "點數與會員",
+      "body": "結帳報會員就能累積點數，再拿來折抵，可用的特約商店近 70 萬家。2025 年發出與兌換約 40 億點。2025 年推出付費訂閱制與中國信託聯名卡，2026 年 7 月會員突破 2,000 萬人。",
+      "stat": {
+        "value": "逾 2,000 萬人",
+        "label": "2026 年 7 月會員數"
+      },
+      "src": [
+        "mem",
+        "fug",
+        "ar25"
+      ]
+    },
+    {
+      "name": "菲律賓 7-ELEVEN",
+      "tag": "海外超商",
+      "body": "由菲律賓上市公司 Philippine Seven Corp. 經營，統一超商 2025 年底持股 56.88%。店數是當地超商最多，正往民答那峨與維薩亞斯群島開。2026 年前三季營收成長 17.5%，淨利只多 3.2%，電費與物流成本漲得快。",
+      "stat": {
+        "value": "5,008 家",
+        "label": "2026 年 11 月底門市"
+      },
+      "src": [
+        "fs25",
+        "dec",
+        "fug",
+        "bn"
+      ]
+    },
+    {
+      "name": "康是美",
+      "tag": "藥妝店",
+      "body": "1995 年成立的連鎖藥妝店，賣美妝、保健品，也有藥局。2026 年 5 月開到約 600 家，引進韓國 OLIVE YOUNG 的自有品牌。2025 年淨利新台幣 5.2 億元，由統一超商全資持有。",
+      "stat": {
+        "value": "600 家",
+        "label": "2026 年 5 月門市"
+      },
+      "src": [
+        "six",
+        "fs25",
+        "tl"
+      ]
+    },
+    {
+      "name": "台灣星巴克",
+      "tag": "咖啡店",
+      "body": "由悠旅生活經營，統一超商持股 60%，其餘 40% 在統一企業手上。2017 年底買下美方股權後，台灣的星巴克全由統一集團經營。2025 年淨利新台幣 6.8 億元，也和 7-ELEVEN、康是美聯合開店。",
+      "stat": {
+        "value": "601 家",
+        "label": "2025 年底門市"
+      },
+      "src": [
+        "fs25",
+        "ar25",
+        "ar17",
+        "q3",
+        "sbux"
+      ]
+    },
+    {
+      "name": "黑貓宅急便",
+      "tag": "宅配",
+      "body": "1999 年和日本大和運輸簽約成立的統一速達，統一超商持股 70%。從到府收件、冷藏冷凍宅配做起，近年接跨境電商與藥品物流。2025 年淨利新台幣 11 億元，比康是美和星巴克都多。",
+      "stat": {
+        "value": "4.4 億美元",
+        "label": "2025 年宅配營收"
+      },
+      "src": [
+        "tl",
+        "fs25",
+        "ar25",
+        "fx"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "2025 年底集團有 49,278 人，包含菲律賓等子公司，近四成是兼職。台灣總部與直營門市只有 9,727 人，因為超過八成的店是加盟店，店員由加盟主僱用，不算公司員工。",
+    "headcount": [
+      {
+        "year": "2012",
+        "count": 28116,
+        "src": [
+          "ar13"
+        ]
+      },
+      {
+        "year": "2013",
+        "count": 27685,
+        "src": [
+          "ar13"
+        ]
+      },
+      {
+        "year": "2014",
+        "count": 29540,
+        "src": [
+          "ar15"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 32506,
+        "src": [
+          "ar15"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 34385,
+        "src": [
+          "ar17"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 40119,
+        "src": [
+          "ar17"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 39398,
+        "src": [
+          "ar19"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 39341,
+        "src": [
+          "ar19"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 38583,
+        "src": [
+          "ar21"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 38411,
+        "src": [
+          "ar21"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 41607,
+        "src": [
+          "ar23"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 44626,
+        "src": [
+          "ar23"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 46813,
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 49278,
+        "src": [
+          "ar25"
+        ]
+      }
+    ],
+    "headcountNote": "年底人數，含合併子公司與兼職，不含加盟店員工，取自歷年年報。2016 年採 2017 年年報更正後的數字。",
+    "points": [
+      {
+        "title": "加盟店員工是公司員工的七倍",
+        "body": "2025 年 12 月查核勞健保時，加盟門市有 67,477 人，總公司與直營店只有 9,727 人。前一年加盟門市是 43,851 人，報告沒有說明為何差這麼多。加盟主共 3,643 人，平均一人開 2 到 3 家店。",
+        "src": [
+          "s6",
+          "sr24",
+          "deck"
+        ]
+      },
+      {
+        "title": "全職年薪中位數 91.1 萬元",
+        "body": "2025 年台灣非主管全職員工 5,768 人，年薪中位數新台幣 91.1 萬元，約 2.9 萬美元，平均 108.6 萬元。這個數字不含兼職人員，也不含加盟店員工。",
+        "src": [
+          "s6",
+          "fx"
+        ]
+      },
+      {
+        "title": "一年有三分之一的人離職",
+        "body": "2025 年總離職率 35.17%，比 2023 年的 44.08% 低。離開的人約六成五在 30 歲以下。台灣員工有一半是領時薪的兼職。",
+        "src": [
+          "s6",
+          "sadd",
+          "sr23"
+        ]
+      },
+      {
+        "title": "三成員工超過 45 歲",
+        "body": "45 歲以上約三千人，占 30.8%。公司把牛奶箱的進貨重量減半，櫃台放減壓墊，咖啡機螢幕字體加大，也在 2025 年起讓店員坐著結帳。",
+        "src": [
+          "s6",
+          "care"
+        ]
+      },
+      {
+        "title": "店員一個人要做多少事，成了爭論",
+        "body": "公視 2026 年 11 月報導，受訪店員與加盟主說新品與服務愈來愈多，人力卻變少，夜班常只有一人。勞動部同年抽查 1,852 家事業單位，465 家違規，連鎖超商違規數排第二，都是加盟店。報導談的是整個超商業。",
+        "src": [
+          "pts"
+        ]
+      },
+      {
+        "title": "用機器省下店員的時間",
+        "body": "AI 訂貨系統在全台門市上線，公司說每店每年省 365 小時。2026 年 12 月，公司估自助結帳、咖啡機台與自助取貨一年少用近 880 萬小時人力；同年媒體引用的是 100 萬到 200 萬小時，計算範圍不同。",
+        "src": [
+          "care",
+          "x10",
+          "ibon",
+          "self"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "羅智先",
+        "role": "董事長",
+        "note": "UCLA 企管碩士，也是母公司統一企業董事長，統一創辦人高清愿的女婿",
+        "src": [
+          "ar25",
+          "wlo"
+        ]
+      },
+      {
+        "name": "黃瑞典",
+        "role": "總經理",
+        "note": "高雄第一科技大學行銷碩士，2018 年 6 月上任，同時是統一企業派任的董事",
+        "src": [
+          "ar25",
+          "ar25z"
+        ]
+      },
+      {
+        "name": "吳玟琪",
+        "role": "財務長",
+        "note": "美國密蘇里大學會計系，2010 年起任職，也是公司對外發言人",
+        "src": [
+          "ar25z"
+        ]
+      },
+      {
+        "name": "張家華",
+        "role": "協理",
+        "note": "台大管理學院碩士，兼任資訊子公司安源資訊與外送平台 foodomo 董事長",
+        "src": [
+          "ar25z"
+        ]
+      },
+      {
+        "name": "李宗賢",
+        "role": "協理",
+        "note": "東吳大學企管系，兼任首阜企管董事長，這家公司負責稽核門市服務",
+        "src": [
+          "ar25z"
+        ]
+      },
+      {
+        "name": "陸永偉",
+        "role": "協理",
+        "note": "台大畜產學碩士，兼任酷聖石冰淇淋與統一多拿滋董事長",
+        "src": [
+          "ar25z"
+        ]
+      },
+      {
+        "name": "羅文璣",
+        "role": "營運服務群協理",
+        "note": "東海大學法律碩士，2023 年 12 月升任，兼任保險經紀子公司董事長",
+        "src": [
+          "ar25z",
+          "care"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "labels": {
+      "title": "一家店怎麼補貨",
+      "upstream": "誰供貨、誰送貨",
+      "downstream": "誰在用這張店網",
+      "customers": "顧客與夥伴",
+      "local": "在台灣的分量"
+    },
+    "intro": "統一超商有 1,529 家供應商，商品先進到不同溫度的物流中心，再由自家車隊送到店裡。做飯糰的、開卡車的、寫收銀系統的，很多都是同一個集團的公司。一個環節出事，全台的店都受影響。",
+    "upstream": [
+      {
+        "name": "統一企業",
+        "country": "台灣",
+        "tier": "商品",
+        "body": "母公司。2025 年向它進貨新台幣 237 億元，占採購額 10.28%，是唯一超過一成的供應商。",
+        "src": [
+          "ar25",
+          "fs25"
+        ]
+      },
+      {
+        "name": "統一超食代",
+        "country": "台灣",
+        "tier": "鮮食",
+        "body": "統一超商持股 90%，研發並製造門市賣的鮮食。",
+        "src": [
+          "fs25",
+          "tl"
+        ]
+      },
+      {
+        "name": "聯華食品",
+        "country": "台灣",
+        "tier": "鮮食",
+        "body": "代工飯糰、手捲、三明治與便當。2026 年 7 月近 80 款因用到問題油品退費。",
+        "src": [
+          "oil"
+        ]
+      },
+      {
+        "name": "凱亞食品",
+        "country": "台灣",
+        "tier": "鮮食",
+        "body": "統一企業的子公司，專做麵食。產能滿載，2024 年花新台幣 13.4 億元買下大溪的鮮食廠。",
+        "src": [
+          "kaiya"
+        ]
+      },
+      {
+        "name": "7-Eleven, Inc.",
+        "country": "美國",
+        "tier": "品牌授權",
+        "body": "授權統一超商在台灣獨家經營 7-ELEVEN，合約自 2000 年起永久有效，每月收權利金。",
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "name": "捷盟行銷",
+        "country": "台灣",
+        "tier": "物流",
+        "body": "送零食、飲料、日用品等常溫商品，1990 年和日商菱食合作成立。",
+        "src": [
+          "tl",
+          "park"
+        ]
+      },
+      {
+        "name": "統昶行銷",
+        "country": "台灣",
+        "tier": "物流",
+        "body": "負責冷藏、冷凍與鮮食，統一超商持股 60%。2025 年淨利新台幣 5.2 億元。",
+        "src": [
+          "fs25",
+          "park"
+        ]
+      },
+      {
+        "name": "大智通文化行銷",
+        "country": "台灣",
+        "tier": "物流",
+        "body": "從書報雜誌物流起家，也負責網購包裹的店到店配送，百分之百持股。",
+        "src": [
+          "fs25",
+          "env",
+          "park"
+        ]
+      },
+      {
+        "name": "捷盛運輸",
+        "country": "台灣",
+        "tier": "物流",
+        "body": "集團的車隊，把各溫層的貨從物流中心開到每一家門市。",
+        "src": [
+          "park",
+          "fs25"
+        ]
+      },
+      {
+        "name": "統奕包裝",
+        "country": "台灣",
+        "tier": "包材與設備",
+        "body": "統一集團的包裝公司，和統一超商一起做循環杯還杯機與寶特瓶回收機。",
+        "src": [
+          "tl",
+          "fs25"
+        ]
+      },
+      {
+        "name": "工研院",
+        "country": "台灣",
+        "tier": "技術",
+        "body": "提供「拿了就走」的影像辨識技術，也一起開發做咖啡與霜淇淋的機械手臂。",
+        "src": [
+          "ar25",
+          "x10"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "一般消費者",
+        "country": "台灣",
+        "body": "沒有單一大客戶，顧客就是路過的人。會員超過 2,000 萬，貢獻一半以上營收。",
+        "src": [
+          "ar25",
+          "mem",
+          "fug"
+        ]
+      },
+      {
+        "name": "加盟主",
+        "country": "台灣",
+        "body": "3,643 人經營八成以上的店。2025 年集團發給加盟主的獎金共新台幣 280 億元，約 9 億美元。",
+        "src": [
+          "s6",
+          "frov",
+          "fs25",
+          "fx"
+        ]
+      },
+      {
+        "name": "網拍賣家與電商平台",
+        "country": "台灣",
+        "body": "露天、Yahoo 等平台的買家到店取貨；自家 iOPEN Mall 有 12 萬家商店。",
+        "src": [
+          "deck",
+          "iop"
+        ]
+      },
+      {
+        "name": "Meta",
+        "country": "美國",
+        "body": "和統一超商合作，讓臉書賣家在 Messenger 對話裡直接產生交貨便訂單。",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "name": "來台工作者與旅客",
+        "country": "台灣",
+        "body": "自助結帳有七種語言，店裡能寄包裹回家鄉，也設東南亞商品專區。",
+        "src": [
+          "lang"
+        ]
+      },
+      {
+        "name": "菲律賓消費者",
+        "country": "菲律賓",
+        "body": "5,008 家店，鮮食、咖啡與收付款服務照著台灣的做法搬過去。",
+        "src": [
+          "dec",
+          "deck"
+        ]
+      },
+      {
+        "name": "外部物流客戶",
+        "country": "台灣",
+        "body": "物流公司也替別人倉儲與送貨，日本 NX 集團就在新市園區設倉庫。",
+        "src": [
+          "deck",
+          "park"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "契作與採購",
+        "body": "和農民簽約種米，原料先進資料庫登記來源。2025 年在地農產品採購近 90 億元台幣。",
+        "place": "台灣各地農田"
+      },
+      {
+        "title": "鮮食廠捏製",
+        "body": "飯糰、便當在專門的鮮食廠做好，貼上效期，全程控制溫度。",
+        "place": "桃園、高雄等地"
+      },
+      {
+        "title": "低溫物流中心分貨",
+        "body": "統昶按每家店的訂單把貨分好，冷藏、冷凍與鮮食分開放。",
+        "place": "台南新市等地"
+      },
+      {
+        "title": "貨車到店",
+        "body": "捷盛的司機依路線送貨。2018 年光是低溫車，一天就要停靠約 2.3 萬店次。",
+        "place": "全台門市"
+      },
+      {
+        "title": "上架與折價",
+        "body": "店員把飯糰上架。到期前 8 小時開始打 65 折，這個做法叫「i 珍食」。",
+        "place": "門市貨架"
+      },
+      {
+        "title": "結帳",
+        "body": "會員條碼一刷，點數、發票和付款一次完成，銷售紀錄回到總部，決定下次訂多少。",
+        "place": "收銀台"
+      }
+    ],
+    "stepsProduct": "一顆御飯糰",
+    "taiwan": {
+      "body": "公司統計 2025 年底台灣店數市占 52.2%，368 個鄉鎮市區只有金門烏坵沒有它的店。集團營收 84% 來自台灣。2025 年採購在地農產品新台幣 89.6 億元，全台門市用掉約 11.8 億度電。店裡也能領包裹、繳停車費、買車票和上廁所。它還在高速公路、機場與車站等地經營超過 70 座商場。",
+      "src": [
+        "ar25",
+        "s3",
+        "fs25",
+        "s4",
+        "s5",
+        "air"
+      ]
+    },
+    "risk": "最脆弱的是鮮食這條低溫鏈。東西放不久，工廠、冷藏車和司機少一個都不行，公司也把鮮食廠與司機缺工列為風險。2026 年 7 月，一家油廠的大豆沙拉油出問題，近 80 款飯糰、三明治和便當就得退費。"
+  },
+  "strengths": [
+    {
+      "title": "店數比第二名多出近三千家",
+      "body": "2026 年 11 月台灣有 7,396 家，全家 9 月底是 4,536 家。包裹、帳單和票券生意，都靠這張店網才做得起來。",
+      "src": [
+        "dec",
+        "fam"
+      ]
+    },
+    {
+      "title": "鮮食占門市營收四分之一以上",
+      "body": "2025 年賣了約新台幣 500 億元，由自家與協力工廠製作。這類商品毛利較高，公司用它抵銷工資與電費上漲。",
+      "src": [
+        "fug3",
+        "fug"
+      ]
+    },
+    {
+      "title": "物流自己來",
+      "body": "四家物流公司分管常溫、低溫、包裹和車隊，2025 年外部營收年增 15%，開始替別人送貨。",
+      "src": [
+        "fs25",
+        "park"
+      ]
+    },
+    {
+      "title": "一半以上營收來自會員",
+      "body": "會員超過 2,000 萬，貢獻逾 55% 的門市營收，點數在近 70 萬家特約商店都能用。公司用消費紀錄決定推什麼商品與優惠。",
+      "src": [
+        "mem",
+        "fug",
+        "s3"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "營收年年新高，獲利沒跟上",
+      "body": "2026 年前三季毛利多了新台幣 52.3 億元，費用也多了 51.8 億元，營業利益只成長 0.5%。",
+      "src": [
+        "bn"
+      ]
+    },
+    {
+      "title": "最低工資又要漲",
+      "body": "2027 年 1 月起時薪從 196 元漲到 205 元。門市 24 小時營業，人事費由加盟主負擔，公司得設法幫他們省人力。",
+      "src": [
+        "wage",
+        "way",
+        "fug"
+      ]
+    },
+    {
+      "title": "一個原料出事，全台一起退",
+      "body": "2026 年 7 月的油品事件波及近 80 款鮮食。問題出在上游的油廠。公司 2025 年的食品安全管理經費是新台幣 1.39 億元。",
+      "src": [
+        "oil",
+        "s3"
+      ]
+    },
+    {
+      "title": "菲律賓的電費與匯率",
+      "body": "菲律賓電價逐月走高、披索走弱，2026 年前三季當地營收成長 17.5%，淨利只成長 3.2%。",
+      "src": [
+        "fug",
+        "bn"
+      ]
+    },
+    {
+      "title": "包裹多了搶生意的人",
+      "body": "蝦皮自己開的取貨店已有兩千多家，全家也把取貨點推進住家社區。聯合報分析，直接送到管理室可能讓來店的人變少。",
+      "src": [
+        "parcel",
+        "shop"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-25",
+      "title": "第一家火鍋吧在台南開幕",
+      "body": "開在 Fresh 康橋門市裡，六個座位，個人鍋賣 309 到 499 元，用的和牛與豬肉本來就在門市販售。",
+      "src": [
+        "pot"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "法說會：2027 年海內外要加約 700 家店",
+      "body": "台灣 150 到 200 家，菲律賓 400 到 500 家。中國 723 家以改善獲利為先，不急著開。",
+      "src": [
+        "dec"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "公布第 10 家 X-STORE，機械手臂做咖啡",
+      "body": "設在雲林科技大學，和工研院合作，用影像判斷咖啡和霜淇淋做到哪一步，再決定手臂的動作，預計 2027 年第一季開幕。",
+      "src": [
+        "x10"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "11 月營收 311 億元，年增 5.9%",
+      "body": "創同月新高。前 11 月累計新台幣 3,390.6 億元，已接近 2025 年全年的 3,507 億元。",
+      "src": [
+        "nov",
+        "fs25"
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "title": "公平會放行入股 LOPIA",
+      "body": "同意它以約新台幣 20.5 億元取得日系超市 LOPIA 在台零售公司 51%、食品加工公司 49% 股權，沒有附加條件。原訂年底前交割。",
+      "src": [
+        "lop",
+        "lop2"
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "title": "第三季營收年增 7%，本業利益卻減少",
+      "body": "營收新台幣 951.8 億元，淨利 30.3 億元，年增 2.2%。營業利益 37.2 億元，年減 1.8%。",
+      "src": [
+        "q3",
+        "q3m",
+        "bn"
+      ]
+    },
+    {
+      "date": "2026-07-29",
+      "title": "上半年淨利 62.7 億元，會員破 2,000 萬",
+      "body": "營收新台幣 1,807 億元，年增 5.1%。同一週公司宣布會員突破 2,000 萬人。",
+      "src": [
+        "h1",
+        "mem"
+      ]
+    },
+    {
+      "date": "2026-07-11",
+      "title": "近 80 款鮮食因問題油品退費",
+      "body": "代工廠聯華食品用到中聯油脂有疑慮批號的大豆沙拉油。4 月 13 到 23 日買過的人可以退費，會員自動退到錢包。",
+      "src": [
+        "oil"
+      ]
+    }
+  ],
+  "sources": {
+    "tl": {
+      "title": "公司介紹與歷史大事紀",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/aboutus.aspx",
+      "date": null
+    },
+    "tt": {
+      "title": "Taiwan in Time: Feb. 5 to Feb. 11",
+      "publisher": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/feat/archives/2018/02/04/2003687006",
+      "date": "2018-02-04"
+    },
+    "storm": {
+      "title": "台灣最大超商7-11，40年前可是連年虧損！致命傷：將家庭主婦設為目標客群",
+      "publisher": "風傳媒",
+      "url": "https://www.storm.mg/lifestyle/4883275",
+      "date": "2024-10-30"
+    },
+    "env": {
+      "title": "物流配送對策（2004 年環境報告）",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/pcsc/7-11-environment/2004/14.pdf",
+      "date": "2004"
+    },
+    "fs25": {
+      "title": "Consolidated Financial Statements, December 31, 2025 and 2024",
+      "publisher": "統一超商",
+      "url": "https://ir.7-11.com.tw/taiwan/2912/financial/18/EN/20260505092337-4.pdf",
+      "date": "2026-02-25"
+    },
+    "ar25": {
+      "title": "2025 Annual Report",
+      "publisher": "統一超商（CompaniesMarketCap 收錄）",
+      "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2025.pdf",
+      "date": "2026"
+    },
+    "ar25z": {
+      "title": "114 年度年報",
+      "publisher": "統一超商（CompaniesMarketCap 收錄）",
+      "url": "https://companiesmarketcap.com/annual-reports/9965.ar.zh.2025.pdf",
+      "date": "2026"
+    },
+    "ar23": {
+      "title": "2023 Annual Report",
+      "publisher": "統一超商（CompaniesMarketCap 收錄）",
+      "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2023.pdf",
+      "date": "2024"
+    },
+    "ar21": {
+      "title": "2021 Annual Report",
+      "publisher": "統一超商（CompaniesMarketCap 收錄）",
+      "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2021.pdf",
+      "date": "2022"
+    },
+    "ar20": {
+      "title": "2020 Annual Report",
+      "publisher": "統一超商（CompaniesMarketCap 收錄）",
+      "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2020.pdf",
+      "date": "2021"
+    },
+    "ar19": {
+      "title": "2019 Annual Report",
+      "publisher": "統一超商（CompaniesMarketCap 收錄）",
+      "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2019.pdf",
+      "date": "2020"
+    },
+    "ar17": {
+      "title": "2017 Annual Report",
+      "publisher": "統一超商（CompaniesMarketCap 收錄）",
+      "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2017.pdf",
+      "date": "2018"
+    },
+    "ar15": {
+      "title": "2015 Annual Report",
+      "publisher": "統一超商（CompaniesMarketCap 收錄）",
+      "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2015.pdf",
+      "date": "2016"
+    },
+    "ar13": {
+      "title": "2013 Annual Report",
+      "publisher": "統一超商（CompaniesMarketCap 收錄）",
+      "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2013.pdf",
+      "date": "2014"
+    },
+    "csr13": {
+      "title": "2013 企業社會責任報告書：關於統一超商",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/csr/images/report/2013_CH1_CH.pdf",
+      "date": "2014"
+    },
+    "sr21": {
+      "title": "2021 永續報告書",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/images/report/2021_report_all_CH.pdf",
+      "date": "2022"
+    },
+    "sr23": {
+      "title": "2023 永續報告書",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/images/report/2023_report_all_CH.pdf",
+      "date": "2024"
+    },
+    "sr24": {
+      "title": "2024 永續報告書",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/images/report/n2024_report_all_CH.pdf",
+      "date": "2025-08"
+    },
+    "s3": {
+      "title": "2025 永續報告書：護安心（商品與服務）",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/images/report/2025_CH3_CH.pdf",
+      "date": "2026-08"
+    },
+    "s4": {
+      "title": "2025 永續報告書：鏈循環（供應鏈）",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/images/report/2025_CH4_CH.pdf",
+      "date": "2026-08"
+    },
+    "s5": {
+      "title": "2025 永續報告書：愛地球",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/images/report/2025_CH5_CH.pdf",
+      "date": "2026-08"
+    },
+    "s6": {
+      "title": "2025 永續報告書：聚人才",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/images/report/2025_CH6_CH.pdf",
+      "date": "2026-08"
+    },
+    "deck": {
+      "title": "2026Q1 Financial Performance（法人說明會簡報）",
+      "publisher": "統一超商",
+      "url": "https://ir.7-11.com.tw/taiwan/2912/events/261/EN/20260915101838-1.pdf",
+      "date": "2026"
+    },
+    "fx": {
+      "title": "Foreign Exchange Rates - H.10, Historical Rates for the Taiwan Dollar",
+      "publisher": "美國聯準會",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm",
+      "date": "2026-12-28"
+    },
+    "twse": {
+      "title": "115年12月 2912 統一超 各日成交資訊",
+      "publisher": "台灣證券交易所",
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261201&stockNo=2912&response=html",
+      "date": "2026-12-31"
+    },
+    "tw10": {
+      "title": "99年12月 2912 統一超 各日成交資訊",
+      "publisher": "台灣證券交易所",
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20101201&stockNo=2912&response=html",
+      "date": "2010-12-31"
+    },
+    "tw13": {
+      "title": "102年12月 2912 統一超 各日成交資訊",
+      "publisher": "台灣證券交易所",
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20131201&stockNo=2912&response=html",
+      "date": "2013-12-31"
+    },
+    "tw18": {
+      "title": "107年12月 2912 統一超 各日成交資訊",
+      "publisher": "台灣證券交易所",
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20181201&stockNo=2912&response=html",
+      "date": "2018-12-28"
+    },
+    "cmc": {
+      "title": "Market capitalization of President Chain Store (PSCS)",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/president-chain-store-pscs/marketcap/",
+      "date": "2027-01-01"
+    },
+    "q3": {
+      "title": "統一超商2026年度第三季財報",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1142",
+      "date": "2026-10-29"
+    },
+    "q3m": {
+      "title": "統一超前三季獲利年增4%，每股賺8.94元",
+      "publisher": "MoneyDJ 理財網",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5fca751a-d509-4d4b-be31-9d25a325b70e",
+      "date": "2026-10-29"
+    },
+    "dec": {
+      "title": "統一超擴大海內外通路 明年預計展店700家",
+      "publisher": "經濟日報（聯合新聞網）",
+      "url": "https://udn.com/news/story/7252/9942035",
+      "date": "2026-12-15"
+    },
+    "fug": {
+      "title": "統一超法說會重點內容備忘錄 20261215",
+      "publisher": "富果直送",
+      "url": "https://blog.fugle.tw/post/earnings-call-2912-2026-12-15",
+      "date": "2026-12-15"
+    },
+    "fug3": {
+      "title": "統一超法說會重點內容備忘錄 20260327",
+      "publisher": "富果直送",
+      "url": "https://blog.fugle.tw/post/earnings-call-2912-2026-03-27",
+      "date": "2026-03-27"
+    },
+    "bn": {
+      "title": "7-11獲利跟不上營收⋯力推「1個加盟主吃2～3家店」，統一超打什麼算盤？",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/93531/uni-president-retail-7-eleven-franchise-ai-strategy",
+      "date": "2026-12-16"
+    },
+    "nov": {
+      "title": "統一超11月營收創同期高 年節商機後市添財",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20261210702127-430201",
+      "date": "2026-12-10"
+    },
+    "pot": {
+      "title": "7-11為何要開火鍋店？",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/93632/7-eleven-fresh-hot-pot-bar-tainan",
+      "date": "2026-12-23"
+    },
+    "x10": {
+      "title": "X-STORE 10「AI搭班」新零售體驗，年減門市夥伴工時近880萬小時",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1153",
+      "date": "2026-12-14"
+    },
+    "lop": {
+      "title": "統一超商入股LOPIA過關 將取得在台超市公司51%股權",
+      "publisher": "經濟日報（聯合新聞網）",
+      "url": "https://udn.com/news/story/7241/9867137",
+      "date": "2026-11-09"
+    },
+    "lop2": {
+      "title": "統一超20.54億入股LOPIA！一筆投資拆兩家",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/90820/uni-president-lopia-taiwan-strategic-partnership-2026",
+      "date": "2026-04-30"
+    },
+    "h1": {
+      "title": "統一超上半年獲利62.65億元、EPS 6.03元創同期次高",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260729701883-430503",
+      "date": "2026-07-29"
+    },
+    "oil": {
+      "title": "7-ELEVEN近80款飯糰、便當遭中聯油脂波及 聯華食品公布退款方式",
+      "publisher": "自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5501633",
+      "date": "2026-07-11"
+    },
+    "mem": {
+      "title": "「OPENPOINT點數生態系」多元回饋，逾2千萬uniopen會員消費有感",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1129",
+      "date": "2026-07-27"
+    },
+    "six": {
+      "title": "康是美、星巴克共迎雙600",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1116",
+      "date": "2026-05-24"
+    },
+    "iop": {
+      "title": "7-ELEVEN打造自有電商生態系迎戰618購物節",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1118",
+      "date": "2026-06-01"
+    },
+    "park": {
+      "title": "統一企業集團新市物流園區謝土暨開幕啟用",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1095",
+      "date": "2025-12-29"
+    },
+    "parcel": {
+      "title": "超商物流激戰 打進「住家樓下」",
+      "publisher": "聯合報",
+      "url": "https://udn.com/news/story/7241/9964038",
+      "date": "2026-12-27"
+    },
+    "ibon": {
+      "title": "全家、小七掀起超商「工作大重組」！",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/93367/familymart-7-eleven-ai-self-service-store-labor-restructuring",
+      "date": "2026-12-04"
+    },
+    "pts": {
+      "title": "超商服務無所不能！便利背後誰在付出代價？【獨立特派員】",
+      "publisher": "公視新聞網",
+      "url": "https://news.pts.org.tw/article/835380",
+      "date": "2026-11-12"
+    },
+    "care": {
+      "title": "統一超商八連霸獲服務業大評鑑金牌 好的員工提供好的服務",
+      "publisher": "工商時報（旺得富理財網）",
+      "url": "https://wantrich.chinatimes.com/news/20260701900607-420101",
+      "date": "2026-07-01"
+    },
+    "kaiya": {
+      "title": "統一鮮食布局再強化！砸13.4億元買下華福食品大溪廠、6億元增資Foodomo",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/78989/uni-president-",
+      "date": "2024-04-30"
+    },
+    "lang": {
+      "title": "7-ELEVEN領先同業推出多語系自助結帳服務",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1141",
+      "date": "2026-10-14"
+    },
+    "wage": {
+      "title": "2027新制上路！基本工資勞健保扣多少？1月8大新制、實領試算",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/93349/2027-labor-new-rules-salary-calculation",
+      "date": "2026-12"
+    },
+    "shop": {
+      "title": "蝦皮倉儲物流版圖首曝光！2千間店取門市緊追統一、全家",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/83379/shopee-delivery-conveni",
+      "date": "2025-06-02"
+    },
+    "sadd": {
+      "title": "2025 永續報告書：附錄（歷年數據）",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/images/report/2025_add_CH.pdf",
+      "date": "2026-08"
+    },
+    "self": {
+      "title": "超商衝刺自助化 減少工作負擔",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7241/9659415",
+      "date": "2026-07-30"
+    },
+    "wlo": {
+      "title": "羅智先",
+      "publisher": "維基百科",
+      "url": "https://zh.wikipedia.org/zh-tw/%E7%BE%85%E6%99%BA%E5%85%88",
+      "date": null
+    },
+    "frov": {
+      "title": "加盟主概況",
+      "publisher": "統一超商加盟網站",
+      "url": "https://www.7-11.com.tw/fr/overview.asp",
+      "date": null
+    },
+    "way": {
+      "title": "加盟條件方式",
+      "publisher": "統一超商加盟網站",
+      "url": "https://www.7-11.com.tw/fr/way.asp",
+      "date": null
+    },
+    "fam": {
+      "title": "全家超商前三季每股賺6.07元 斥資7.46億元收購全台物流約48％股權",
+      "publisher": "自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5630108",
+      "date": "2026-11-05"
+    },
+    "air": {
+      "title": "搶攻旅運商機！統一超商擴大機場版圖 高雄國際航站商場全新開幕",
+      "publisher": "統一超商",
+      "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1155",
+      "date": "2026-12-16"
+    },
+    "sbux": {
+      "title": "星巴克在中国大陆实现100%直营，花了13亿美元",
+      "publisher": "虎嗅",
+      "url": "https://www.huxiu.com/article/207179.html",
+      "date": "2017-07-27"
+    }
+  }
+}

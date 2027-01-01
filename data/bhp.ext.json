@@ -1,0 +1,993 @@
+{
+ "slug": "bhp",
+ "sites": {
+  "intro": "總部在墨爾本，礦場多在澳洲與智利的沙漠或內陸，離城市幾百公里。西澳和智利的無人機具由遠端中心監控。加拿大與阿根廷的兩座新礦還在建造或剛拍板。",
+  "items": [
+   {
+    "name": "BHP 全球總部",
+    "city": "墨爾本",
+    "country": "澳洲",
+    "lat": -37.817,
+    "lng": 144.962,
+    "kind": "總部",
+    "body": "在 Collins 街 171 號，註冊地與全球總部都設在這裡。",
+    "src": [
+     "x20f"
+    ]
+   },
+   {
+    "name": "柏斯遠端營運中心",
+    "city": "柏斯",
+    "country": "澳洲",
+    "lat": -31.954,
+    "lng": 115.857,
+    "kind": "辦公室",
+    "body": "2012 年底啟用，全天候調度一千公里外的礦車、鑽機、火車與港口。",
+    "src": [
+     "xiroc",
+     "xwaio"
+    ]
+   },
+   {
+    "name": "紐曼礦區",
+    "city": "紐曼",
+    "country": "澳洲",
+    "lat": -23.361,
+    "lng": 119.671,
+    "kind": "生產",
+    "body": "1969 年投產，西澳鐵礦的起點，旁邊的燃氣電廠供應內陸各礦區用電。",
+    "src": [
+     "x20f"
+    ]
+   },
+   {
+    "name": "Jimblebar 鐵礦",
+    "city": "紐曼以東",
+    "country": "澳洲",
+    "lat": -23.378,
+    "lng": 120.129,
+    "kind": "生產",
+    "body": "2017 年起全用無人礦車，2026 年開始測試兩輛電池礦車。",
+    "src": [
+     "xwaio",
+     "x20f"
+    ]
+   },
+   {
+    "name": "South Flank 鐵礦",
+    "city": "皮爾巴拉",
+    "country": "澳洲",
+    "lat": -22.993,
+    "lng": 118.996,
+    "kind": "生產",
+    "body": "2021 年投產，年產能 8,000 萬公噸，41 輛礦車都改成無人駕駛。",
+    "src": [
+     "xar23",
+     "xar24"
+    ]
+   },
+   {
+    "name": "黑德蘭港",
+    "city": "黑德蘭港",
+    "country": "澳洲",
+    "lat": -20.31,
+    "lng": 118.58,
+    "kind": "港口",
+    "body": "西澳鐵礦砂唯一的出海口，有兩座碼頭設施，正在加建第六座翻車機。",
+    "src": [
+     "x20f",
+     "xres26"
+    ]
+   },
+   {
+    "name": "Olympic Dam",
+    "city": "羅克斯比唐斯",
+    "country": "澳洲",
+    "lat": -30.44,
+    "lng": 136.88,
+    "kind": "生產",
+    "body": "地下礦加冶煉廠與精煉廠，產銅、金、銀與鈾，2026 財年銅產量創 20 年新高。",
+    "src": [
+     "x20f"
+    ]
+   },
+   {
+    "name": "Peak Downs 煤礦",
+    "city": "鮑恩盆地",
+    "country": "澳洲",
+    "lat": -22.25,
+    "lng": 148.19,
+    "kind": "生產",
+    "body": "BMA 五座煉鋼煤礦之一，煤用火車運到約 200 公里外的 Hay Point 碼頭。",
+    "src": [
+     "x20f"
+    ]
+   },
+   {
+    "name": "Mt Arthur 煤礦",
+    "city": "馬瑟爾布魯克",
+    "country": "澳洲",
+    "lat": -32.35,
+    "lng": 150.9,
+    "kind": "生產",
+    "body": "新州的動力煤露天礦，計畫 2030 年 6 月停採，正在研究改成抽蓄水力。",
+    "src": [
+     "x20f",
+     "xres26"
+    ]
+   },
+   {
+    "name": "Escondida 銅礦",
+    "city": "安托法加斯塔",
+    "country": "智利",
+    "lat": -24.27,
+    "lng": -69.07,
+    "kind": "生產",
+    "body": "全球最大的銅礦，海拔約 3,100 公尺，1990 年投產，三座選礦廠。",
+    "src": [
+     "x20f",
+     "xim24"
+    ]
+   },
+   {
+    "name": "Coloso 港與海水淡化廠",
+    "city": "安托法加斯塔",
+    "country": "智利",
+    "lat": -23.76,
+    "lng": -70.46,
+    "kind": "港口",
+    "body": "兩座淡化廠供應礦場用水，也把管線送來的銅精礦脫水、裝船。",
+    "src": [
+     "x20f"
+    ]
+   },
+   {
+    "name": "Spence 銅礦",
+    "city": "阿塔卡馬沙漠",
+    "country": "智利",
+    "lat": -22.81,
+    "lng": -69.25,
+    "kind": "生產",
+    "body": "2024 年 3 月改成全無人運礦，共 33 輛礦車，2026 年核准兩項擴建。",
+    "src": [
+     "xar24",
+     "xres26"
+    ]
+   },
+   {
+    "name": "Jansen 鉀肥礦",
+    "city": "薩克其萬省",
+    "country": "加拿大",
+    "lat": 51.9,
+    "lng": -104.72,
+    "kind": "生產",
+    "body": "興建中，兩口豎井深約 1,000 公尺，第一期預計 2027 年年中投產。",
+    "src": [
+     "x20f",
+     "xq1"
+    ]
+   },
+   {
+    "name": "Vicuña 銅金礦",
+    "city": "聖胡安省",
+    "country": "阿根廷",
+    "lat": -28.44,
+    "lng": -69.55,
+    "kind": "生產",
+    "body": "與 Lundin Mining 合資，2026 年 12 月核准第一期，要蓋 3.5 年。",
+    "src": [
+     "xvic"
+    ]
+   },
+   {
+    "name": "Antamina 銅鋅礦",
+    "city": "安卡什大區",
+    "country": "秘魯",
+    "lat": -9.54,
+    "lng": -77.05,
+    "kind": "生產",
+    "body": "持股 33.75% 的合資礦，獨立營運，2026 財年分得 15.2 萬公噸銅。",
+    "src": [
+     "x20f",
+     "xres26"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "無人駕駛礦車",
+   "tag": "自動化採礦",
+   "lead": "礦車裡沒有司機，照著衛星定位與數位地圖自己去裝礦、倒礦，再開回來排隊。",
+   "body": "每輛車存有整座礦場的地圖，用高精度衛星定位抓位置，用雷達和雷射看前方有沒有障礙物。派車系統分配路線；車快到時，挖土機駕駛在螢幕上點出停車位置，它就自己倒車就位，裝滿後開去破碎機或廢石場。遠方控制室的人盯著整個車隊，進場的人都帶著緊急停止器，一按就讓附近的無人車全停。系統仍要靠人修路、操作挖土機。智利 Escondida 的工會 2025 年指出，無人車曾撞上挖土機，也有一輛翻覆；公司說撞上挖土機那次，沒有人暴露在危險中。",
+   "why": "不必換班停車，車子開得更久。BHP 2022 年說，無人車隊的運費比西澳平均低 20%，Jimblebar 的碰撞事件比有人駕駛的礦區少 75%。",
+   "diagram": null,
+   "src": [
+    "xkom",
+    "xcat",
+    "xwaio",
+    "xunion"
+   ]
+  },
+  {
+   "name": "浮選：用泡泡撈出銅",
+   "tag": "選礦",
+   "lead": "礦石磨成粉泡進水裡打氣，銅礦粉黏著氣泡浮上來，石頭粉沉到底下。",
+   "body": "Escondida 的礦石每 100 公斤只有不到 1 公斤銅，直接拿去煉，要燒掉太多燃料。選礦廠先把石頭磨成細粉，加水攪成泥漿，再加一點藥劑，讓含銅的顆粒變得怕水、愛黏氣泡。打進空氣後，氣泡就把它們帶到水面，刮下來的泡沫乾燥後叫銅精礦。剩下的石粉叫尾礦，得長期存放在壩裡，也要用掉大量的水。20 世紀初，BHP 的總經理 Delprat 和 Broken Hill 的幾家礦業公司，就是靠這類方法從廢礦渣撈出鉛和鋅。",
+   "why": "礦石品位逐年下降，回收率多 1 個百分點就是多賣的銅。公司在 2026 年 6 月核准 Spence 的浮選擴建，要把礦粉在槽裡留久一點，多撈一些銅。",
+   "diagram": {
+    "type": "flow",
+    "title": "一堆石頭怎麼變成銅精礦",
+    "steps": [
+     {
+      "icon": "orepile",
+      "label": "壓碎磨細",
+      "note": "石頭磨成像粉一樣的細粒"
+     },
+     {
+      "icon": "flask",
+      "label": "加水與藥劑",
+      "note": "讓含銅顆粒討厭水、愛黏氣泡"
+     },
+     {
+      "icon": "fan",
+      "label": "打進空氣",
+      "note": "氣泡帶著銅礦粉往上浮"
+     },
+     {
+      "icon": "soap",
+      "label": "刮下泡沫",
+      "note": "浮在最上層的就是要的東西"
+     },
+     {
+      "icon": "copper",
+      "label": "脫水成精礦",
+      "note": "送去冶煉廠做成銅板"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "xff",
+    "xres26",
+    "xfund"
+   ]
+  },
+  {
+   "name": "先結冰再挖井",
+   "tag": "開挖工法",
+   "lead": "地下有一層高壓含水砂層，工程師先把它凍成硬塊，再從冰裡挖出千公尺深井。",
+   "body": "加拿大 Jansen 的鉀鹽在地下約 900 公尺，上面壓著一層叫 Blairmore 的高壓含水層，直接挖，水和砂會灌進井裡。BHP 在井的周圍鑽孔，灌低溫鹽水，把地層凍到 650 至 800 公尺深（各來源說法不同）。接著用德國 Herrenknecht 的機器往下削岩石，不用炸藥，經過含水層時裝上鋼環，再補混凝土。兩口井 2018 年挖到約 1,000 公尺，2022 年做完防水內襯。冷凍只是暫時的，回溫後靠鋼和混凝土擋水。",
+   "why": "豎井是進出這座礦的通道，漏水可能毀掉整個礦。公司說 Jansen 全部完工後，一年 850 萬公噸，約占全球鉀肥供給的一成。",
+   "diagram": {
+    "type": "layers",
+    "title": "從地面到鉀鹽層",
+    "layers": [
+     {
+      "icon": "crane2",
+      "label": "井口與廠房",
+      "note": "鉀鹽吊上來後在這裡加工"
+     },
+     {
+      "icon": "snow",
+      "label": "含水砂層",
+      "note": "先冷凍，再裝鋼環和混凝土"
+     },
+     {
+      "icon": "mountain",
+      "label": "低滲水岩層",
+      "note": "壓在鹽層上方，水不易滲下來"
+     },
+     {
+      "icon": "crystal",
+      "label": "鉀鹽層",
+      "note": "深約 900 公尺，厚約 5 公尺"
+     },
+     {
+      "icon": "conveyor",
+      "label": "採礦坑道",
+      "note": "電動採礦機加伸縮輸送帶"
+     }
+    ]
+   },
+   "src": [
+    "xherr",
+    "xjfz",
+    "xaut",
+    "xjan",
+    "x20f",
+    "xsand"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "各國、各礦區的條件不同。休假與育嬰假取自西澳 Mining Area C 與 South Flank 礦區 2026 年勞資協議的說明文件，其餘取自年報與徵才網站。",
+  "items": [
+   {
+    "cat": "育兒與家庭",
+    "title": "全薪育嬰假",
+    "value": "18 週",
+    "body": "主要照顧者 18 週全薪，之後最多再請 34 週無薪假。到職滿三個月就能用，領養 16 歲以下孩子也適用。",
+    "src": [
+     "xmac"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "買一股送一股",
+    "value": "5,000 美元",
+    "body": "叫 Shareplus 的全員計畫，每年最多自費 5,000 美元買公司股票，抱滿三年，公司照股數再送一份。",
+    "src": [
+     "xar26"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "特休，輪班多一週",
+    "value": "4–5 週",
+    "body": "全職每年 4 週，輪班人員 5 週，住在皮爾巴拉當地的員工再多 1 週。",
+    "src": [
+     "xmac"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "病假與照顧假",
+    "value": "10 天",
+    "body": "自己生病或要照顧家人都能請，照樣有薪水，每做滿一年累積 10 天。",
+    "src": [
+     "xmac"
+    ]
+   },
+   {
+    "cat": "飲食與交通",
+    "title": "包機上工，住宿舍村",
+    "value": null,
+    "body": "西澳礦區有自己的機場，公司從柏斯開固定班次的包機，輪班期間住在礦區宿舍。",
+    "src": [
+     "x20f"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "醫療保障含家人",
+    "value": null,
+    "body": "馬來西亞與菲律賓的辦公室，醫療保障涵蓋直系家人，也提供心理健康協助。",
+    "src": [
+     "xsea"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "可以兩人分一份工作",
+    "value": null,
+    "body": "職務分擔、兼職、特別的輪班表、調整上下班時間或部分天數在家工作，都可以和主管談。",
+    "src": [
+     "xrew"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "介紹新人有獎金",
+    "value": "2,000 加幣",
+    "body": "加拿大據點的員工介紹朋友進公司，對方過了試用期就能領，金額要課稅。",
+    "src": [
+     "xcan"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "力拓",
+   "country": "英國、澳洲",
+   "field": "鐵礦砂與銅",
+   "body": "皮爾巴拉的最大對手，也是 Escondida 的第二大股東。鐵礦出貨比 BHP 多，銅產量不到一半。",
+   "metric": {
+    "label": "2025 年皮爾巴拉鐵礦出貨",
+    "value": "3.26 億公噸"
+   },
+   "src": [
+    "xrio",
+    "x20f"
+   ]
+  },
+  {
+   "name": "淡水河谷",
+   "country": "巴西",
+   "field": "鐵礦砂",
+   "body": "與 BHP 各持有 Samarco 一半，潰壩賠償也各付一半。2025 年鐵礦產量年增 2.6%。",
+   "metric": {
+    "label": "2025 年鐵礦產量",
+    "value": "3.36 億公噸"
+   },
+   "src": [
+    "xvale",
+    "x20f"
+   ]
+  },
+  {
+   "name": "Fortescue",
+   "country": "澳洲",
+   "field": "鐵礦砂",
+   "body": "同在皮爾巴拉，2026 財年出貨創新高。BHP 自己算出來的每噸現金成本比它低。",
+   "metric": {
+    "label": "2026 財年鐵礦出貨",
+    "value": "2.01 億公噸"
+   },
+   "src": [
+    "xfmg",
+    "xres26"
+   ]
+  },
+  {
+   "name": "智利國營銅業（Codelco）",
+   "country": "智利",
+   "field": "銅",
+   "body": "礦石變貧，2025 年又發生 El Teniente 礦場死亡事故，產量只比前一年多 4,000 公噸。",
+   "metric": {
+    "label": "2025 年銅產量（媒體報導）",
+    "value": "133 萬公噸"
+   },
+   "src": [
+    "xcod"
+   ]
+  },
+  {
+   "name": "自由港（Freeport）",
+   "country": "美國",
+   "field": "銅",
+   "body": "印尼 Grasberg 礦的產量 2025 年從 18 億磅掉到 10 億磅，全公司跟著減產兩成。",
+   "metric": {
+    "label": "2025 年銅產量（33.8 億磅換算）",
+    "value": "153 萬公噸"
+   },
+   "src": [
+    "xfcx"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "沒有控股股東，一股一票，股東約 60 萬名，另有許多澳洲人透過退休基金間接持有。下面是持有 5% 以上、依澳洲法律申報的機構，日期不同。花旗的股份多半是替美國存託憑證與借券業務保管。",
+  "asOf": "2026-10-07",
+  "items": [
+   {
+    "name": "道富集團",
+    "type": "機構",
+    "pct": 7.13,
+    "note": "2025-01-30 申報"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 6.85,
+    "note": "2022-01-31 申報"
+   },
+   {
+    "name": "花旗集團",
+    "type": "機構",
+    "pct": 6.3,
+    "note": "2026-10 申報，多為保管"
+   },
+   {
+    "name": "先鋒集團",
+    "type": "機構",
+    "pct": 6.0,
+    "note": "2025-04-16 申報"
+   }
+  ],
+  "src": [
+   "x20f",
+   "xciti",
+   "xagm"
+  ]
+ },
+ "capital": {
+  "intro": "發出去的股利跟著礦價走，FY2022 鐵礦砂高價時付了 179 億美元，FY2026 只剩約四成。錢轉去蓋礦，資本支出四年多了近七成。這五年都沒有從市場買回股票。",
+  "rows": [
+   {
+    "fy": "FY2022",
+    "rnd": null,
+    "capex": 58.6,
+    "buyback": 0,
+    "dividend": 178.5
+   },
+   {
+    "fy": "FY2023",
+    "rnd": null,
+    "capex": 67.3,
+    "buyback": 0,
+    "dividend": 132.7
+   },
+   {
+    "fy": "FY2024",
+    "rnd": null,
+    "capex": 88.2,
+    "buyback": 0,
+    "dividend": 76.8
+   },
+   {
+    "fy": "FY2025",
+    "rnd": null,
+    "capex": 94.0,
+    "buyback": 0,
+    "dividend": 64.0
+   },
+   {
+    "fy": "FY2026",
+    "rnd": null,
+    "capex": 98.5,
+    "buyback": 0,
+    "dividend": 67.6
+   }
+  ],
+  "note": "取自現金流量表，財年到 6 月底。資本支出不含探勘費用，也不含 FY2022 已分拆的石油事業（10.5 億美元）。股利是當年實付給母公司股東的現金，FY2022 另有 196 億美元的 Woodside 股票。公司沒有單獨列出研發費用；FY2026 探勘支出是 4.1 億美元。",
+  "src": [
+   "xar22",
+   "xar23",
+   "xar24",
+   "xar26"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2011",
+   "name": "Petrohawk 頁岩油氣",
+   "value": 121,
+   "body": "押注美國頁岩，後來大幅減損，2018 年把相關資產以 105 億美元賣給 BP。",
+   "src": [
+    "xwiki"
+   ]
+  },
+  {
+   "year": "2005",
+   "name": "WMC 資源",
+   "value": 73,
+   "body": "得到南澳 Olympic Dam 與西澳鎳礦。前者成了銅的主力，後者 2024 年停產。",
+   "src": [
+    "xwiki",
+    "xnick"
+   ]
+  },
+  {
+   "year": "2023",
+   "name": "OZ Minerals",
+   "value": 59,
+   "body": "帶來兩座南澳銅礦，和 Olympic Dam 併成一區管理，共用冶煉廠。",
+   "src": [
+    "xar23",
+    "xozl"
+   ]
+  },
+  {
+   "year": "2011",
+   "name": "Fayetteville 頁岩氣",
+   "value": 47.5,
+   "body": "向 Chesapeake 買下阿肯色州的天然氣田，2018 年賣給 Merit Energy。",
+   "src": [
+    "xwiki"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "Filo 與 Josemaria 礦權",
+   "value": 21,
+   "body": "和 Lundin Mining 一起買下兩個礦床，各半成立 Vicuña 合資公司。",
+   "src": [
+    "xar25",
+    "xvic"
+   ]
+  },
+  {
+   "year": "2010",
+   "name": "Athabasca Potash",
+   "value": 3.2,
+   "body": "加拿大鉀鹽探勘公司。同年想買更大的 PotashCorp，被加拿大政府擋下。",
+   "src": [
+    "xwiki",
+    "xpotash"
+   ]
+  },
+  {
+   "year": "2001",
+   "name": "Billiton",
+   "value": null,
+   "body": "和英國上市的 Billiton 換股合併，帶來鋁、鎳與南非的礦，多數已拆給 South32。",
+   "src": [
+    "xwiki",
+    "xfund"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "自家營運排放比 2020 財年少三分之一，主要靠改買再生電力。剩下最大的一塊是礦車燒的柴油，公司預期 2030 年後才會大量換成電動。客戶煉鋼的排放則遠大於它自己的。",
+  "items": [
+   {
+    "label": "營運排放",
+    "value": "940 萬公噸",
+    "note": "2026 財年，比 2020 財年少 33%",
+    "src": [
+     "xres26"
+    ]
+   },
+   {
+    "label": "價值鏈排放",
+    "value": "4.29 億公噸",
+    "note": "85% 來自客戶用礦砂與煤煉鋼",
+    "src": [
+     "xar26"
+    ]
+   },
+   {
+    "label": "再生電力比例",
+    "value": "80%",
+    "note": "2026 財年，憑證計算",
+    "src": [
+     "xres26"
+    ]
+   },
+   {
+    "label": "取水量",
+    "value": "4.6 億立方公尺",
+    "note": "2026 財年，海水占 57%",
+    "src": [
+     "x20f"
+    ]
+   },
+   {
+    "label": "西澳鐵礦柴油用量",
+    "value": "6.3 億公升",
+    "note": "2026 財年，BHP 占比",
+    "src": [
+     "xres26"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "BHP 是什麼的縮寫？",
+   "a": "Broken Hill Proprietary。Broken Hill 是新南威爾斯州內陸的一座山脊，形狀像斷掉一截，1883 年發現銀鉛鋅礦。老礦 1939 年就關了，名字留了下來。2001 年合併後叫 BHP Billiton，2018 年改回 BHP。",
+   "src": [
+    "xfund",
+    "xwiki"
+   ]
+  },
+  {
+   "q": "它挖的東西最後會出現在哪裡？",
+   "a": "鐵礦砂和煉鋼煤變成鋼，用在房子、風力機和電動車。銅變成電線、家電與資料中心的配電設備；公司估計全球銅需求會從一年約 3,400 萬公噸，增加到 2050 年的 5,000 萬公噸以上。鉀肥撒在農田裡。它只賣原料，所以看不到商標。",
+   "src": [
+    "xres26",
+    "xagm"
+   ]
+  },
+  {
+   "q": "2015 年巴西潰壩，公司賠了多少？",
+   "a": "出事的 Samarco 由 BHP 和淡水河谷各持一半，19 人死亡。到 2026 年 6 月，三方已付出約 173 億美元，63.2 萬人領到補償。2024 年和巴西政府簽下 1,700 億里拉協議。英國法院另判 BHP 有責任，金額 2027 年起審理。",
+   "src": [
+    "xres26",
+    "xuk",
+    "x20f"
+   ]
+  },
+  {
+   "q": "中國為什麼一度不買它的鐵礦砂？",
+   "a": "為了議價。國營的中國礦產資源集團代表鋼廠談判，媒體分析它想換定價指標、多用人民幣結算。談不攏後，2025 年 9 月起限購 Jimblebar 粉礦，隔年 3 月擴大到紐曼粉礦。2026 年 4 月談妥，合約到 2027 年 6 月，內容沒有公開。",
+   "src": [
+    "xcmrg",
+    "xgmk"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "史上最重的火車",
+   "body": "2001 年，BHP 把 682 節車廂和 8 輛機車串成 7.35 公里長的列車，總重 9.97 萬公噸，只有一名司機，是金氏紀錄。",
+   "src": [
+    "xguin",
+    "xrgi"
+   ]
+  },
+  {
+   "title": "火車自己跑了 92 公里",
+   "body": "2018 年 11 月，司機下車檢查時煞車鬆開，2.86 公里長的滿載礦砂列車自己開走，跑了約 92 公里，公司只好讓它故意出軌。",
+   "src": [
+    "xatsb"
+   ]
+  },
+  {
+   "title": "Billiton 是一座島",
+   "body": "合併對象 Billiton 1860 年在荷蘭成立，名字來自印尼的勿里洞島，當年去那裡挖錫。BHP 的創辦人在澳洲，也以為自己挖到的是錫。",
+   "src": [
+    "xwiki",
+    "xbhcc"
+   ]
+  },
+  {
+   "title": "雪梨港灣大橋有它的鋼",
+   "body": "大橋八成的鋼材來自英國，其餘約 1.05 萬噸出自 BHP 的 Newcastle 鋼廠。1932 年大橋通車時，鋼廠產量因大蕭條已經減半。",
+   "src": [
+    "xnewc"
+   ]
+  },
+  {
+   "title": "沙漠礦場用的是海水",
+   "body": "Escondida 海拔 3,100 公尺，2020 年起全用淡化海水。海邊兩座工廠處理後，再用約 167 公里的管線一路打上山。",
+   "src": [
+    "x20f"
+   ]
+  }
+ ],
+ "sources": {
+  "xar26": {
+   "title": "Appendix 4E and BHP Annual Report 2026",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vxpfhmy9lfk.pdf",
+   "date": "2026-08-18"
+  },
+  "xres26": {
+   "title": "Financial results for the year ended 30 June 2026",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vxz8zkb38v3.pdf",
+   "date": "2026-08-18"
+  },
+  "x20f": {
+   "title": "2026 US Annual Report (Form 20-F)",
+   "publisher": "BHP（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/bhp-group-limited/annual-report/2026/56526986/",
+   "date": "2026-08-18"
+  },
+  "xq1": {
+   "title": "Operational review for the quarter ended 30 September 2026",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20261020/pdf/075j8fccscmw1c.pdf",
+   "date": "2026-10-20"
+  },
+  "xar25": {
+   "title": "Appendix 4E and BHP Annual Report 2025",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20250819/pdf/06n0rg5dbbgvbl.pdf",
+   "date": "2025-08-19"
+  },
+  "xar24": {
+   "title": "Appendix 4E and BHP Annual Report 2024",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20240827/pdf/0672ff4s6xp877.pdf",
+   "date": "2024-08-27"
+  },
+  "xar23": {
+   "title": "Appendix 4E and BHP Annual Report 2023",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20230822/pdf/05sw6qdr7hxk4n.pdf",
+   "date": "2023-08-22"
+  },
+  "xar22": {
+   "title": "BHP Annual Report 2022",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20220906/pdf/45ds6ss09h77ys.pdf",
+   "date": "2022-09-06"
+  },
+  "xwiki": {
+   "title": "BHP",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/BHP",
+   "date": null
+  },
+  "xfund": {
+   "title": "BHP Billiton History",
+   "publisher": "FundingUniverse",
+   "url": "https://www.fundinguniverse.com/company-histories/bhp-billiton-history/",
+   "date": null
+  },
+  "xbhcc": {
+   "title": "History",
+   "publisher": "Broken Hill City Council",
+   "url": "https://www.brokenhill.nsw.gov.au/Community/About-the-city/History",
+   "date": null
+  },
+  "xnewc": {
+   "title": "BHP Newcastle timeline",
+   "publisher": "Newcastle Herald",
+   "url": "https://newcastleherald.com.au/story/6392875/bhp-newcastle-steelworks-timeline-gallery",
+   "date": "2019-09-20"
+  },
+  "xpotash": {
+   "title": "BHP Billiton abandons Potash bid",
+   "publisher": "Mail & Guardian",
+   "url": "https://mg.co.za/business/2010-11-15-bhp-billiton-abandons-potash-bid/",
+   "date": "2010-11-15"
+  },
+  "xuk": {
+   "title": "BHP Liable for 2015 Brazil Dam Collapse, UK Court Rules",
+   "publisher": "Insurance Journal（路透）",
+   "url": "https://www.insurancejournal.com/news/international/2025/11/14/847624.htm",
+   "date": "2025-11-14"
+  },
+  "xozl": {
+   "title": "Completion of OZ Minerals Acquisition",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20230502/pdf/05p94sp5f63qv1.pdf",
+   "date": "2023-05-02"
+  },
+  "xnick": {
+   "title": "Western Australia Nickel to temporarily suspend operations",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20240711/pdf/065hn98rch3x3y.pdf",
+   "date": "2024-07-11"
+  },
+  "xvic": {
+   "title": "BHP approves Vicuña Stage 1 copper project and investment",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20261203/pdf/077fc7gbllq07j.pdf",
+   "date": "2026-12-03"
+  },
+  "xagm": {
+   "title": "BHP Annual General Meeting 2026 addresses",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20261022/pdf/075mrtd2vkwvmp.pdf",
+   "date": "2026-10-22"
+  },
+  "xjan": {
+   "title": "Jansen Project Update",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20260618/pdf/070s217y15pd80.pdf",
+   "date": "2026-06-18"
+  },
+  "xcmrg": {
+   "title": "必和必拓：與中國就鐵礦砂供應達成協議",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260422702134-430704",
+   "date": "2026-04-22"
+  },
+  "xgmk": {
+   "title": "BHP has signed an agreement with a Chinese state-owned buyer for iron ore supplies",
+   "publisher": "GMK Center",
+   "url": "https://gmk.center/en/news/bhp-has-signed-an-agreement-with-a-chinese-state-owned-buyer-for-iron-ore-supplies/",
+   "date": "2026-04-22"
+  },
+  "xim24": {
+   "title": "BHP on Escondida's pathways for growth - from leaching to Hydrofloat to AHS",
+   "publisher": "International Mining",
+   "url": "https://im-mining.com/2024/11/20/bhp-on-escondidas-pathways-for-growth-from-leaching-to-hydrofloat-to-ahs/",
+   "date": "2024-11-20"
+  },
+  "xsand": {
+   "title": "Sandvik, BHP grow mining systems partnership at Jansen Potash project",
+   "publisher": "International Mining",
+   "url": "https://im-mining.com/?p=104614",
+   "date": "2024-09-03"
+  },
+  "xkom": {
+   "title": "What is a FrontRunner AHS truck, and how do they operate?",
+   "publisher": "Komatsu Australia",
+   "url": "https://komatsu.com.au/innovation/autonomous-haulage-system/frontrunner-ahs-trucks-and-how-they-operate",
+   "date": null
+  },
+  "xcat": {
+   "title": "Cat MineStar Command for hauling",
+   "publisher": "Caterpillar",
+   "url": "https://www.cat.com/en_AU/products/new/technology/command/command/1000029430.html",
+   "date": null
+  },
+  "xwaio": {
+   "title": "BHP opens up on WAIO's autonomous and electric fleet future",
+   "publisher": "International Mining",
+   "url": "https://im-mining.com/?p=90430",
+   "date": "2022-10-03"
+  },
+  "xiroc": {
+   "title": "BHP's WAIO celebrates a decade of its Perth IROC",
+   "publisher": "International Mining",
+   "url": "https://im-mining.com/?p=92917",
+   "date": "2023-01-19"
+  },
+  "xunion": {
+   "title": "Escondida mine union warns of self-driving truck accidents",
+   "publisher": "Kitco（路透）",
+   "url": "https://www.kitco.com/news/off-the-wire/2025-08-28/escondida-mine-union-warns-self-driving-truck-accidents",
+   "date": "2025-08-28"
+  },
+  "xff": {
+   "title": "Froth flotation",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Froth_flotation",
+   "date": null
+  },
+  "xherr": {
+   "title": "Jansen Mine",
+   "publisher": "Herrenknecht",
+   "url": "https://www.herrenknecht.com/en/references/referencesdetail/jansen-mine/",
+   "date": null
+  },
+  "xjfz": {
+   "title": "Jansen reaches milestone with completion of 1000 metre deep shafts",
+   "publisher": "BHP",
+   "url": "https://www.bhp.com/news/articles/2022/10/jansen-reaches-milestone-with-completion-of-1000-metre-deep-shafts",
+   "date": "2022-10-31"
+  },
+  "xaut": {
+   "title": "An Australian mining company drilled 89 holes into Saskatchewan and froze the ground to sink a shaft",
+   "publisher": "Autonocion",
+   "url": "https://www.autonocion.com/us/bhp-jansen-potash-mine-saskatchewan-shafts-headframe/",
+   "date": "2026-08-02"
+  },
+  "xrew": {
+   "title": "Our culture and rewards",
+   "publisher": "BHP",
+   "url": "https://bhp.com/careers/culture-and-rewards",
+   "date": null
+  },
+  "xsea": {
+   "title": "Careers in Malaysia and the Philippines",
+   "publisher": "BHP",
+   "url": "https://www.bhp.com/careers/global-careers/careers-in-malaysia-and-the-philippines",
+   "date": null
+  },
+  "xcan": {
+   "title": "Careers in Canada",
+   "publisher": "BHP",
+   "url": "https://www.bhp.com/careers/global-careers/careers-in-canada",
+   "date": null
+  },
+  "xmac": {
+   "title": "BHP Mining Area C and South Flank Operations Agreement 2026 - Explanation of terms",
+   "publisher": "BHP",
+   "url": "https://www.bhp.com/-/media/documents/business/2026/macsf/mining-area-c--south-flank-operations-agreement-2026---explanation-of-terms.pdf",
+   "date": "2026"
+  },
+  "xrio": {
+   "title": "Rio Tinto 2025 full year results",
+   "publisher": "Rio Tinto（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20260219/pdf/06whs6pphd7pxk.pdf",
+   "date": "2026-02-19"
+  },
+  "xvale": {
+   "title": "Vale increased iron ore production by 2.6% y/y in 2025",
+   "publisher": "GMK Center",
+   "url": "https://gmk.center/en/news/vale-increased-iron-ore-production-by-2-6-y-y-in-2025/",
+   "date": "2026-01-28"
+  },
+  "xfmg": {
+   "title": "Fortescue posts record FY26 shipments and eyes green future",
+   "publisher": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/07/31/fortescue-posts-record-fy26-shipments-and-eyes-green-future/",
+   "date": "2026-07-31"
+  },
+  "xcod": {
+   "title": "Codelco's 2025 copper production hits 1.332 million tons: Chilean media",
+   "publisher": "Kitco（路透）",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-01-06/codelcos-2025-copper-production-hits-1332-million-tons-chilean-media",
+   "date": "2026-01-06"
+  },
+  "xfcx": {
+   "title": "Freeport-McMoRan 2025 Form 10-K",
+   "publisher": "Freeport-McMoRan",
+   "url": "https://s22.q4cdn.com/529358580/files/doc_financials/10-K/10_k2025.pdf",
+   "date": "2026-02"
+  },
+  "xciti": {
+   "title": "Change in substantial holding (Citigroup)",
+   "publisher": "ASX 公告",
+   "url": "https://announcements.asx.com.au/asxpdf/20261007/pdf/07520rbqf40gxx.pdf",
+   "date": "2026-10-07"
+  },
+  "xguin": {
+   "title": "Heaviest freight train",
+   "publisher": "Guinness World Records",
+   "url": "https://www.guinnessworldrecords.com/world-records/62967-heaviest-freight-train",
+   "date": null
+  },
+  "xrgi": {
+   "title": "BHP breaks its own 'heaviest train' record",
+   "publisher": "Railway Gazette",
+   "url": "https://www.railwaygazette.com/news/2001/08/01/bhp-breaks-its-own-heaviest-train-record/",
+   "date": "2001-08-01"
+  },
+  "xatsb": {
+   "title": "Ore train runaway and derailment highlights the importance of change management, risk assessment processes",
+   "publisher": "ATSB",
+   "url": "https://www.atsb.gov.au/node/12119",
+   "date": "2022-03"
+  }
+ }
+}

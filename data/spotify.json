@@ -1,0 +1,1663 @@
+{
+ "slug": "spotify",
+ "nameZh": "Spotify",
+ "nameEn": "Spotify",
+ "legal": "Spotify Technology S.A.",
+ "ticker": "NYSE: SPOT",
+ "listed": true,
+ "ipo": {
+  "date": "2018-04-03",
+  "note": "直接掛牌，不發新股也不募資；參考價 132 美元，開盤 165.90 美元"
+ },
+ "founded": "2006-04",
+ "founders": [
+  "Daniel Ek",
+  "Martin Lorentzon"
+ ],
+ "hq": {
+  "zh": "瑞典斯德哥爾摩",
+  "lat": 59.333,
+  "lng": 18.067
+ },
+ "ceo": {
+  "name": "Alex Norström 與 Gustav Söderström",
+  "since": "2026-01",
+  "note": "兩人共同擔任執行長，接替改任執行董事長的創辦人 Daniel Ek"
+ },
+ "tagline": "收月費與廣告費讓人聽歌，音樂收入約三分之二付給版權方",
+ "summary": "Spotify 是全球最大的音樂串流平台，也播放 Podcast 與有聲書。2026 年 9 月底有 7.88 億人每月使用，其中 3.06 億人付費，月費占營收約九成。它沒有自己的歌，要向唱片公司與詞曲作者付權利金，所以前十幾年多半虧損，2024 年才第一次全年獲利。公司靠漲價、廣告與加購方案提高利潤，2026 年 12 月裁掉約 400 人。",
+ "asOf": "2026-12-31",
+ "facts": [
+  {
+   "label": "2025 年營收",
+   "value": "194.2 億美元",
+   "note": "171.9 億歐元，以歐元計年增 9.7%",
+   "src": [
+    "f20",
+    "ecb"
+   ]
+  },
+  {
+   "label": "2025 年淨利",
+   "value": "25.0 億美元",
+   "note": "22.1 億歐元，2024 年才首次全年獲利",
+   "src": [
+    "f20",
+    "ecb",
+    "m24"
+   ]
+  },
+  {
+   "label": "每月使用人數",
+   "value": "7.88 億人",
+   "note": "2026 年 9 月底，年增 11%",
+   "src": [
+    "k6"
+   ]
+  },
+  {
+   "label": "付費用戶",
+   "value": "3.06 億人",
+   "note": "2026 年 9 月底，含家庭方案的每個成員",
+   "src": [
+    "k6"
+   ]
+  },
+  {
+   "label": "2025 年付給音樂產業",
+   "value": "超過 110 億美元",
+   "note": "公司說歷年累計近 700 億美元",
+   "src": [
+    "lc"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "1,283 億美元",
+   "note": "2026-12-31，全球第 164",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "Spotify 從一間公寓起步，想用合法又好用的服務取代盜版。它先用免費版累積聽眾，再把人帶進付費方案。2019 年起花錢擴張到 Podcast 與有聲書，虧損也跟著變大，經過 2023 年三次裁員與多次漲價才開始穩定賺錢。",
+  "eras": [
+   {
+    "years": "2006–2010",
+    "title": "公寓裡寫出比盜版好用的播放器",
+    "body": "2006 年 4 月，Daniel Ek 與網路廣告公司 Tradedoubler 的共同創辦人 Martin Lorentzon 在斯德哥爾摩創業，第一間辦公室是 Riddargatan 街上的公寓。他們想做出比盜版好用、又付錢給音樂產業的服務。開發兩年後，2008 年 10 月 7 日在歐洲開放，2010 年 10 月有 1,000 萬名註冊用戶，50 萬人付費。",
+    "src": [
+     "hist",
+     "ek",
+     "apt",
+     "qz"
+    ]
+   },
+   {
+    "years": "2011–2014",
+    "title": "進美國、進台灣，用免費版帶出付費用戶",
+    "body": "2011 年 7 月進入美國，新用戶頭六個月可以免費無限聽。2013 年 9 月 24 日登陸台灣，月費 149 元，是亞洲第四個市場。2014 年買下音樂分析公司 The Echo Nest，也停用向其他用戶電腦抓歌的做法，改由自己的伺服器供歌。同年 12 月有 6,000 萬名用戶，1,500 萬人付費。",
+    "src": [
+     "hist",
+     "tw13",
+     "echo",
+     "tcp"
+    ]
+   },
+   {
+    "years": "2015–2018",
+    "title": "每週一張專屬歌單，然後不募資直接掛牌",
+    "body": "2015 年推出 Discover Weekly，每週一送上依個人口味挑的歌單。2016 年把伺服器搬上 Google 雲端，12 月推出年度回顧 Wrapped，Drake 的〈One Dance〉成為第一首破 10 億次播放的歌。2018 年 4 月 3 日在紐約直接掛牌，首日收盤市值 265 億美元。",
+    "src": [
+     "dw",
+     "gc",
+     "wrw",
+     "bc",
+     "hist",
+     "ft18"
+    ]
+   },
+   {
+    "years": "2019–2023",
+    "title": "砸錢做 Podcast 與有聲書，一年裁員三次",
+    "body": "2019 到 2020 年買下 Gimlet、Anchor、The Ringer、Megaphone，並和 Joe Rogan 簽獨家約。2022 年開始賣有聲書，公司當年虧損 4.3 億歐元。平均員工從 2018 年的 3,651 人增加到 2023 年的 9,123 人。2023 年美國月費首次調漲，公司也裁員三次，12 月一次裁掉 17%。",
+    "src": [
+     "f2020",
+     "ith",
+     "sae",
+     "f24",
+     "pr",
+     "alj"
+    ]
+   },
+   {
+    "years": "2024–2026",
+    "title": "開始賺錢，創辦人交棒給兩位執行長",
+    "body": "2024 年首次全年獲利。2026 年起由 Alex Norström 與 Gustav Söderström 共同擔任執行長，創辦人 Ek 改任執行董事長。5 月投資人日訂下 2030 年營業利益率超過 20% 的目標，並和環球音樂簽約做 AI 翻唱工具。8 月付費用戶達到 3 億，12 月又裁員約 400 人。",
+    "src": [
+     "m24",
+     "f20",
+     "eks",
+     "inv",
+     "umg",
+     "q2",
+     "dec"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2006-04",
+    "title": "在斯德哥爾摩成立",
+    "body": "Daniel Ek 與 Martin Lorentzon 創辦。控股公司同年 12 月在盧森堡登記。",
+    "kind": "founding",
+    "src": [
+     "hist",
+     "f20"
+    ]
+   },
+   {
+    "date": "2008-10-07",
+    "title": "服務在歐洲開放",
+    "body": "開發兩年後，先在瑞典與少數歐洲國家上線。",
+    "kind": "product",
+    "src": [
+     "qz"
+    ]
+   },
+   {
+    "date": "2011-07",
+    "title": "進入美國市場",
+    "body": "新用戶頭六個月可以聽廣告、免費無限聽。",
+    "kind": "product",
+    "src": [
+     "hist"
+    ]
+   },
+   {
+    "date": "2013-09-24",
+    "title": "Spotify 登陸台灣",
+    "body": "亞洲第四個市場，當時有 2,000 萬首歌，付費版月費 149 元。",
+    "kind": "product",
+    "src": [
+     "tw13"
+    ]
+   },
+   {
+    "date": "2014-03",
+    "title": "買下音樂分析公司 The Echo Nest",
+    "body": "文件顯示總價 4,970 萬歐元，約 6,600 萬美元。",
+    "kind": "deal",
+    "src": [
+     "hist",
+     "echo"
+    ]
+   },
+   {
+    "date": "2014-04",
+    "title": "停用點對點傳歌",
+    "body": "公司說伺服器已經夠多，不必再向其他用戶的電腦抓歌。",
+    "kind": "infra",
+    "src": [
+     "tcp"
+    ]
+   },
+   {
+    "date": "2015",
+    "title": "推出 Discover Weekly",
+    "body": "每週一更新的專屬歌單，是 Spotify 第一張個人化歌單。",
+    "kind": "product",
+    "src": [
+     "dw"
+    ]
+   },
+   {
+    "date": "2016",
+    "title": "伺服器搬上 Google 雲端",
+    "body": "1,200 項線上服務與每天 2 萬次資料作業離開自家機房。",
+    "kind": "infra",
+    "src": [
+     "gc"
+    ]
+   },
+   {
+    "date": "2016-12",
+    "title": "第一次推出年度回顧 Wrapped",
+    "body": "前身是 2015 年的 Year in Music，之後每年 12 月初前後推出。",
+    "kind": "product",
+    "src": [
+     "wrw"
+    ]
+   },
+   {
+    "date": "2017-12",
+    "title": "和騰訊音樂互相持股",
+    "body": "兩家公司沒有合併，只是交換少數股權。",
+    "kind": "deal",
+    "src": [
+     "hist",
+     "f20"
+    ]
+   },
+   {
+    "date": "2018-04-03",
+    "title": "在紐約證交所直接掛牌",
+    "body": "不發新股、不募資，首日收盤市值 265 億美元。",
+    "kind": "finance",
+    "src": [
+     "hist",
+     "ft18"
+    ]
+   },
+   {
+    "date": "2019-02",
+    "title": "買下 Gimlet 與 Anchor",
+    "body": "對價分別是 1.72 億與 1.36 億歐元，正式進軍 Podcast。",
+    "kind": "deal",
+    "src": [
+     "f2020",
+     "hist"
+    ]
+   },
+   {
+    "date": "2019-03-13",
+    "title": "向歐盟控告蘋果",
+    "body": "指蘋果不讓音樂 App 告訴用戶，在 App 外訂閱更便宜。",
+    "kind": "policy",
+    "src": [
+     "hist",
+     "apl"
+    ]
+   },
+   {
+    "date": "2023-07",
+    "title": "美國月費首次調漲",
+    "body": "2011 年進入美國以來第一次，個人方案從 9.99 美元往上調。",
+    "kind": "finance",
+    "src": [
+     "pr"
+    ]
+   },
+   {
+    "date": "2023-12-04",
+    "title": "裁掉 17% 員工",
+    "body": "約 1,500 人，是 2023 年第三次裁員。",
+    "kind": "people",
+    "src": [
+     "alj"
+    ]
+   },
+   {
+    "date": "2024-03",
+    "title": "歐盟對蘋果開罰 18.4 億歐元",
+    "body": "蘋果上訴，歐盟普通法院 2026 年 12 月開庭，還沒判決。",
+    "kind": "policy",
+    "src": [
+     "f20",
+     "apl"
+    ]
+   },
+   {
+    "date": "2025-02-04",
+    "title": "公布首次全年獲利",
+    "body": "2024 年淨利 11.4 億歐元，當天股價收在 621.77 美元。",
+    "kind": "finance",
+    "src": [
+     "m24",
+     "f20"
+    ]
+   },
+   {
+    "date": "2026-01-01",
+    "title": "兩位執行長上任",
+    "body": "創辦人 Ek 改任執行董事長，繼續管長期策略。",
+    "kind": "people",
+    "src": [
+     "f20",
+     "eks"
+    ]
+   },
+   {
+    "date": "2026-05-21",
+    "title": "和環球音樂簽 AI 翻唱授權",
+    "body": "歌迷可用 AI 改編參與藝人的歌，做成 Premium 的付費加購。",
+    "kind": "deal",
+    "src": [
+     "umg"
+    ]
+   },
+   {
+    "date": "2026-08-04",
+    "title": "付費用戶達到 3 億",
+    "body": "公司說是音訊串流服務第一次達到這個數字。",
+    "kind": "finance",
+    "src": [
+     "q2"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2018-04-03",
+   "value": 0.0265,
+   "note": "掛牌首日收盤",
+   "src": [
+    "ft18"
+   ]
+  },
+  {
+   "date": "2020-12-31",
+   "value": 0.0597,
+   "note": "2020 年底，一年漲 116%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2022-12-31",
+   "value": 0.0152,
+   "note": "虧損擴大，一年跌 66%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2024-12-07",
+   "value": 0.1008,
+   "note": "每週收盤資料中第一次超過 1,000 億美元",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2025-06-28",
+   "value": 0.1584,
+   "note": "每週收盤資料的最高點",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "value": 0.1203,
+   "note": "2025 年底，一年漲 30%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "value": 0.1283,
+   "note": "2026 年 5 月曾跌到 859 億美元，下半年回升",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "曆年制，財報以歐元編製。美元是自行換算，用歐洲央行各年平均匯率，1 歐元兌美元依序為 1.1095、1.1069、1.1297、1.1810、1.1195、1.1422、1.1827、1.0530、1.0813、1.0824、1.1300。歐元在 2025 年升值，所以美元成長率（14.5%）比歐元的 9.7% 高。淨利是歸屬母公司的數字；2025 年因認列遞延所得稅資產，所得稅只有 1,200 萬歐元。最新一季用該季平均匯率 1.1505，年增率以歐元計。頁面上其他歐元金額換成美元時，也用當年或當季平均匯率。",
+  "rows": [
+   {
+    "fy": "FY2015",
+    "revenue": 21.5,
+    "netIncome": -2.6
+   },
+   {
+    "fy": "FY2016",
+    "revenue": 32.7,
+    "netIncome": -6.0
+   },
+   {
+    "fy": "FY2017",
+    "revenue": 46.2,
+    "netIncome": -14.0
+   },
+   {
+    "fy": "FY2018",
+    "revenue": 62.1,
+    "netIncome": -0.9
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 75.7,
+    "netIncome": -2.1
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 90.0,
+    "netIncome": -6.6
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 114.3,
+    "netIncome": -0.4
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 123.5,
+    "netIncome": -4.5
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 143.2,
+    "netIncome": -5.8
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 169.6,
+    "netIncome": 12.3
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 194.2,
+    "netIncome": 25.0
+   }
+  ],
+  "src": [
+   "f1",
+   "f2020",
+   "sa",
+   "f24",
+   "f20",
+   "ecb",
+   "ecbq"
+  ]
+ },
+ "latestQuarter": {
+  "label": "2026 Q3（2026-07 至 09）",
+  "revenue": 57.2,
+  "yoy": 16.3,
+  "netIncome": 6.0,
+  "grossMargin": 33.0,
+  "opMargin": 13.5,
+  "src": [
+   "k6",
+   "mq3",
+   "ecbq"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依收入來源",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "付費訂閱",
+     "value": 173.5,
+     "prev": 149.6,
+     "desc": "個人、雙人、家庭與學生方案。以歐元計成長 11%，主要靠付費用戶多了 2,700 萬人。"
+    },
+    {
+     "name": "廣告",
+     "value": 20.7,
+     "prev": 20.1,
+     "desc": "免費版與 Podcast 裡的廣告。以歐元計少 1%，直接賣給大客戶的廣告與 Podcast 廣告變少。"
+    }
+   ],
+   "note": "兩年各用當年平均匯率換算，歐元升值，美元成長率會比歐元高。2026 年起部分廣告收入改列付費訂閱，和這張表不能直接相比。",
+   "src": [
+    "f20",
+    "ecb"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依地區",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "美國以外",
+     "value": 121.1,
+     "prev": 103.2,
+     "desc": "沒有任何一國占到營收一成。每月使用者有 26% 在歐洲、21% 在拉丁美洲。"
+    },
+    {
+     "name": "美國",
+     "value": 73.1,
+     "prev": 66.4,
+     "desc": "最大單一市場，占 38%。北美只占每月使用者的 16%，但月費與廣告單價高。"
+    }
+   ],
+   "note": "年報只單獨列出美國與註冊地盧森堡（1,300 萬歐元），後者併入美國以外。",
+   "src": [
+    "f20",
+    "ecb"
+   ]
+  },
+  {
+   "id": "spend",
+   "title": "收進來的錢花到哪裡",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "權利金與供歌成本",
+     "value": 132.1,
+     "prev": 118.5,
+     "desc": "付給唱片公司、詞曲作者、Podcast 與書商的錢占大宗，也含雲端與刷卡手續費。"
+    },
+    {
+     "name": "營業利益",
+     "value": 24.8,
+     "prev": 14.8,
+     "desc": "付完所有營運開銷後留下的錢，占營收 12.8%，2024 年是 8.7%。"
+    },
+    {
+     "name": "行銷與銷售",
+     "value": 16.1,
+     "prev": 15.1,
+     "desc": "廣告活動、業務人力，以及免費試用期間仍要付的權利金。"
+    },
+    {
+     "name": "研發",
+     "value": 15.7,
+     "prev": 16.1,
+     "desc": "工程師薪資與開發用的雲端費用，以歐元計少 6%，占營收 8%。"
+    },
+    {
+     "name": "管理費用",
+     "value": 5.4,
+     "prev": 5.2,
+     "desc": "財務、法務、人資等後勤部門的開銷，占營收 3%，和前一年差不多。"
+    }
+   ],
+   "note": "把 2025 年營收拆成成本、三項費用與營業利益，五項相加等於營收。",
+   "src": [
+    "f20",
+    "ecb"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "Spotify Premium",
+   "tag": "付費訂閱",
+   "body": "沒有廣告、能下載離線聽，分個人、雙人、家庭與學生方案。2025 年 9 月起加入無損音質，不另收費。台灣個人方案每月 168 元，2025 年 9 月由 149 元調漲；美國 2026 年初調到 12.99 美元。",
+   "stat": {
+    "value": "3.06 億人",
+    "label": "2026 年 9 月底付費用戶"
+   },
+   "src": [
+    "k6",
+    "loss",
+    "twp",
+    "twb",
+    "pr"
+   ]
+  },
+  {
+   "name": "免費版",
+   "tag": "廣告贊助",
+   "body": "不收月費，靠廣告賺錢，也是付費版的入口：公司說，第一次付費的人有六成以上從免費版開始。2025 年 9 月起，手機免費用戶也能直接點選想聽的歌，不再只能隨機播放。",
+   "stat": {
+    "value": "4.99 億人",
+    "label": "2026 年 9 月底每月使用者"
+   },
+   "src": [
+    "k6",
+    "lcf",
+    "wiki"
+   ]
+  },
+  {
+   "name": "Podcast 與影片",
+   "tag": "Podcast",
+   "body": "2019 年起靠收購進入。2025 年開辦合作夥伴計畫，依付費會員看影片的量分錢給創作者，也分廣告收入。公司 2026 年說 Podcast 進入獲利的第二年。Joe Rogan 在 2026 年 10 月續約，節目不再獨家。",
+   "stat": null,
+   "src": [
+    "inv",
+    "ppp",
+    "f20",
+    "rog"
+   ]
+  },
+  {
+   "name": "有聲書",
+   "tag": "有聲書",
+   "body": "2022 年 9 月先在美國單本販售，後來讓部分國家的付費會員每月免費聽一定時數。2026 年底擴大到 180 個市場，台灣也在名單內；亞洲多半要另外加購 Audiobooks+。掃描紙本書的一頁，就能接著聽。",
+   "stat": {
+    "value": "80 萬本以上",
+    "label": "Premium 可聽的書（2026 年 12 月）"
+   },
+   "src": [
+    "ab",
+    "ith"
+   ]
+  },
+  {
+   "name": "Discover Weekly 等專屬歌單",
+   "tag": "個人化推薦",
+   "body": "Discover Weekly 每週一更新，公司說每週促成 5,600 萬次新藝人探索。2025 年底起測試 Prompted Playlist，打一句話就能排出歌單；2026 年再加上可以自己修改的 Taste Profile。",
+   "stat": {
+    "value": "1,000 億次以上",
+    "label": "Discover Weekly 十年播放次數"
+   },
+   "src": [
+    "dw",
+    "f20",
+    "q3"
+   ]
+  },
+  {
+   "name": "Wrapped 年度回顧",
+   "tag": "年度活動",
+   "body": "每年 12 月初前後，把一整年的聽歌紀錄做成可以分享的動態卡片。2026 年版在 12 月 2 日推出，Bad Bunny 第五度成為全球最多人聽的藝人。台灣的年度歌曲是盧廣仲〈太陽與地球〉。",
+   "stat": {
+    "value": "6.3 億次以上",
+    "label": "2025 年版在社群被分享的次數"
+   },
+   "src": [
+    "q4",
+    "wr26",
+    "wt",
+    "tww"
+   ]
+  },
+  {
+   "name": "Reserved 購票",
+   "tag": "演唱會",
+   "body": "2026 年 6 月在美國上線，替最常聽某位藝人的付費會員先保留兩張巡演門票，再開放一般販售。首家合作對象是 Live Nation。公司說，歷年替演唱會帶動的門票銷售已超過 15 億美元。",
+   "stat": {
+    "value": "2 張",
+    "label": "每位符合資格會員的保留票"
+   },
+   "src": [
+    "inv",
+    "ai",
+    "lc"
+   ]
+  },
+  {
+   "name": "廣告平台",
+   "tag": "廣告",
+   "body": "賣音訊、影片與圖片廣告。2025 年新設程式化交易平台，讓廣告主即時競價，這類競價管道在 2026 年初占廣告生意三分之一以上。2026 年第三季廣告營收年增 10%，直接銷售仍在下滑。",
+   "stat": {
+    "value": "5.5 億美元",
+    "label": "2026 年第三季廣告營收"
+   },
+   "src": [
+    "inv",
+    "k6",
+    "f20",
+    "ecbq"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "2025 年平均有 7,287 名全職員工，52% 在研發部門。美國最多，有 3,466 人，瑞典 1,271 人，英國 887 人。人數比 2023 年的高點少了兩成。",
+  "headcount": [
+   {
+    "year": "2015",
+    "count": 1534,
+    "src": [
+     "sae"
+    ]
+   },
+   {
+    "year": "2016",
+    "count": 2084,
+    "src": [
+     "sae"
+    ]
+   },
+   {
+    "year": "2017",
+    "count": 2960,
+    "src": [
+     "sae"
+    ]
+   },
+   {
+    "year": "2018",
+    "count": 3651,
+    "src": [
+     "sae"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 4405,
+    "src": [
+     "sae"
+    ]
+   },
+   {
+    "year": "2020",
+    "count": 5584,
+    "src": [
+     "sae"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 6617,
+    "src": [
+     "sae"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 8359,
+    "src": [
+     "f24"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 9123,
+    "src": [
+     "f20"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 7691,
+    "src": [
+     "f20"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 7287,
+    "src": [
+     "f20"
+    ]
+   }
+  ],
+  "headcountNote": "全職員工的全年平均人數。2026 年 9 月底是 7,284 人，12 月又宣布裁員約 400 人。",
+  "points": [
+   {
+    "title": "生意好的時候又裁了 400 人",
+    "body": "2026 年 12 月 9 日宣布，約占 5%。兩位執行長說，正因為業務強，才要趁這時調整，讓決策更快。公司還提議關閉荷蘭辦公室、縮小德國工程團隊，2027 年可能再影響約 250 個職位，要先和當地員工代表會協商。",
+    "src": [
+     "dec"
+    ]
+   },
+   {
+    "title": "2023 年一年裁三次",
+    "body": "1 月約 600 人、6 月約 200 人，12 月再裁約 1,500 人，相當於 17% 的員工。前一年平均員工數才剛增加 26%。2023 到 2025 年，研發部門平均少了 932 人。",
+    "src": [
+     "alj",
+     "sae",
+     "f20"
+    ]
+   },
+   {
+    "title": "「在哪工作都行」開始收緊",
+    "body": "2021 年起，多數員工可以自己選擇進辦公室、共享空間或在家。2026 年 12 月的信說，要把人才集中在斯德哥爾摩、倫敦、紐約等城市，並修改這項制度，讓團隊多一點面對面的時間。",
+    "src": [
+     "f20",
+     "dec"
+    ]
+   },
+   {
+    "title": "瑞典總公司沒有團體協約",
+    "body": "瑞典約九成勞工受團體協約保障，Spotify AB 沒有簽。2023 年 8 月，公司結束和三個工會的協商。維基百科引述報導，約 700 名員工加入最大的白領工會 Unionen。美國的 Podcast 子公司則有工會。",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "title": "工程師幾乎都用 AI 寫程式",
+    "body": "公司說，99% 的工程師每週使用 AI，超過 73% 的程式修改有 AI 協助。內部的程式代理 Honk 用 Anthropic 的 Claude 打造，每月有 650 多件修改併入正式系統，主要處理繁瑣的升級工作。",
+    "src": [
+     "inv",
+     "honk"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Daniel Ek",
+    "role": "創辦人暨執行董事長",
+    "note": "2006 到 2025 年擔任執行長，交棒後仍管長期策略與資金配置方向",
+    "src": [
+     "f20",
+     "ek"
+    ]
+   },
+   {
+    "name": "Alex Norström",
+    "role": "共同執行長",
+    "note": "2011 年加入，先前在遊戲公司 King，負責訂閱、廣告與內容等商務",
+    "src": [
+     "f20"
+    ]
+   },
+   {
+    "name": "Gustav Söderström",
+    "role": "共同執行長",
+    "note": "2009 年加入，曾把自己創辦的手機軟體公司賣給雅虎，負責產品與技術",
+    "src": [
+     "f20"
+    ]
+   },
+   {
+    "name": "Christian Luiga",
+    "role": "財務長",
+    "note": "2024 年加入，曾任瑞典國防公司 Saab 副執行長兼財務長",
+    "src": [
+     "f20"
+    ]
+   },
+   {
+    "name": "Anna Lundström",
+    "role": "人資長",
+    "note": "2016 年加入，先前在那斯達克與瑞典廣播網路公司 Teracom 管人資",
+    "src": [
+     "f20"
+    ]
+   },
+   {
+    "name": "Roman Wasenmüller",
+    "role": "Premium 事業主管",
+    "note": "原本管 Podcast，2027 年 1 月起統管方案、定價與訂閱產品",
+    "src": [
+     "dec",
+     "inv"
+    ]
+   },
+   {
+    "name": "Charlie Hellman",
+    "role": "全球音樂主管",
+    "note": "負責和藝人、唱片公司的合作，2026 年宣布環球音樂的 AI 授權",
+    "src": [
+     "inv",
+     "dec"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "labels": {
+   "title": "一首歌怎麼變錢",
+   "upstream": "上游：歌、節目與技術從哪來",
+   "downstream": "下游：誰付錢、在哪裡聽",
+   "customers": "聽眾、廣告主與合作夥伴",
+   "local": "跟台灣的關係"
+  },
+  "intro": "Spotify 幾乎不擁有歌曲，要先向唱片公司、詞曲作者、Podcast 與書商取得授權，放上雲端，再賣給聽眾與廣告主。收來的音樂收入約三分之二付回給版權方。瓶頸在談判桌：三大唱片公司加上獨立廠牌聯盟 Merlin，占了 2025 年唱片類播放量的 72%。",
+  "upstream": [
+   {
+    "name": "環球音樂",
+    "country": "荷蘭",
+    "tier": "唱片公司",
+    "body": "全球三大唱片公司之一。2026 年 5 月簽下 AI 翻唱與混音授權，是第一家同意的大廠。",
+    "src": [
+     "f20",
+     "umg",
+     "ai"
+    ]
+   },
+   {
+    "name": "索尼",
+    "country": "日本",
+    "tier": "唱片公司",
+    "body": "旗下索尼音樂是三大唱片公司之一。《金融時報》2026 年 10 月報導，AI 翻唱授權還在談。",
+    "src": [
+     "f20",
+     "ai"
+    ]
+   },
+   {
+    "name": "華納音樂",
+    "country": "美國",
+    "tier": "唱片公司",
+    "body": "三大唱片公司之一。2024 財年有 18% 的營收來自 Spotify，可見兩邊互相依賴。",
+    "src": [
+     "f20",
+     "wmg"
+    ]
+   },
+   {
+    "name": "Merlin",
+    "country": "英國",
+    "tier": "唱片公司",
+    "body": "替數百家獨立廠牌談數位授權的組織，2026 年 8 月也加入 AI 翻唱工具。",
+    "src": [
+     "f20",
+     "ai"
+    ]
+   },
+   {
+    "name": "DistroKid 等代理發行商",
+    "country": "美國等",
+    "tier": "代理發行",
+    "body": "DistroKid、TuneCore、CD Baby 幫沒有簽約的音樂人上架歌曲，再把權利金轉給他們。",
+    "src": [
+     "f20",
+     "trk"
+    ]
+   },
+   {
+    "name": "The MLC",
+    "country": "美國",
+    "tier": "詞曲版權",
+    "body": "美國法律指定的機構，代收詞曲作者的重製權利金。2024 年起和 Spotify 打官司。",
+    "src": [
+     "f20",
+     "k6"
+    ]
+   },
+   {
+    "name": "Podcast 創作者",
+    "country": "全球",
+    "tier": "節目與書",
+    "body": "自行上傳節目，合作夥伴計畫依會員觀看量與廣告分錢，2026 年 10 月又擴大到 35 個以上新市場。",
+    "src": [
+     "k6",
+     "ppp"
+    ]
+   },
+   {
+    "name": "有聲書出版社與作者",
+    "country": "全球",
+    "tier": "節目與書",
+    "body": "授權有聲書，多半依聽眾實際聽的時數，按月或按季收錢。",
+    "src": [
+     "f20"
+    ]
+   },
+   {
+    "name": "Alphabet",
+    "country": "美國",
+    "tier": "雲端與傳輸",
+    "body": "Google 雲端存放絕大多數的歌曲檔與用戶資料，也負責運算，合約訂有最低消費額。",
+    "src": [
+     "f20",
+     "gc"
+    ]
+   },
+   {
+    "name": "Fastly",
+    "country": "美國",
+    "tier": "雲端與傳輸",
+    "body": "內容傳遞網路業者，把歌曲與圖片存在離聽眾較近的節點，縮短等待時間。",
+    "src": [
+     "cdn"
+    ]
+   },
+   {
+    "name": "輝達",
+    "country": "美國",
+    "tier": "AI 技術",
+    "body": "2026 年和 Spotify 工程師一起改良推論軟體，讓語言模型能即時推薦 Podcast。",
+    "src": [
+     "nv"
+    ]
+   },
+   {
+    "name": "OpenAI",
+    "country": "美國",
+    "tier": "AI 技術",
+    "body": "2023 年推出 AI DJ 時，用它的生成式 AI 幫編輯寫歌曲與藝人介紹。",
+    "src": [
+     "dj"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "付費會員",
+    "country": "全球",
+    "body": "直接刷卡或代扣月費，是最大財源。2026 年第三季，每人平均每月付 4.95 歐元，約 5.7 美元。",
+    "src": [
+     "k6",
+     "ecbq"
+    ]
+   },
+   {
+    "name": "廣告主",
+    "country": "全球",
+    "body": "透過代理商、自助平台或即時競價買廣告，對象是近 5 億名免費版聽眾與 Podcast 聽眾。",
+    "src": [
+     "f20",
+     "k6"
+    ]
+   },
+   {
+    "name": "遠傳等電信業者",
+    "country": "台灣等",
+    "body": "把訂閱和門號一起賣，或代收月費。遠傳 2026 年推出四個月免費優惠，Spotify 也當它的音樂節夥伴。",
+    "src": [
+     "f20",
+     "fet"
+    ]
+   },
+   {
+    "name": "三星電子",
+    "country": "南韓",
+    "body": "和索尼、Bose 等品牌一樣，裝置支援 Spotify Connect，在手機上就能切換到這些喇叭播放。",
+    "src": [
+     "loss"
+    ]
+   },
+   {
+    "name": "Anthropic",
+    "country": "美國",
+    "body": "2026 年 4 月起，使用者可以在 Claude 對話裡找歌、預聽與控制播放。",
+    "src": [
+     "cla"
+    ]
+   },
+   {
+    "name": "Live Nation",
+    "country": "美國",
+    "body": "演唱會主辦商，Reserved 購票功能的首家夥伴，保留部分門票給 Spotify 的鐵粉。",
+    "src": [
+     "inv"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "錄歌、登記版權",
+    "body": "一首歌有兩份權利：錄音歸唱片公司或音樂人，詞曲歸作者與音樂出版社。",
+    "place": "錄音室",
+    "src": [
+     "f20"
+    ]
+   },
+   {
+    "title": "交給發行商上架",
+    "body": "有簽約的由唱片公司送件，獨立音樂人付費請代理發行商上傳。",
+    "place": "唱片公司或網路",
+    "src": [
+     "f20",
+     "trk"
+    ]
+   },
+   {
+    "title": "存上雲端、開始推薦",
+    "body": "檔案放在 Google 雲端，編輯與演算法把它排進首頁、歌單與自動播放。",
+    "place": "Google 機房",
+    "src": [
+     "f20",
+     "gc"
+    ]
+   },
+   {
+    "title": "有人按下播放",
+    "body": "聽滿 30 秒才算一次播放。一年內要累積 1,000 次，才有資格分錢。",
+    "place": "聽眾的手機與音響",
+    "src": [
+     "slp",
+     "trk"
+    ]
+   },
+   {
+    "title": "月底結算",
+    "body": "各國月費與廣告收入分開算。你的歌占全部播放的 1%，就分走那一池錢的 1%。",
+    "place": "各國市場",
+    "src": [
+     "trk",
+     "lcp"
+    ]
+   },
+   {
+    "title": "錢回到音樂人手上",
+    "body": "Spotify 付給唱片公司、發行商與詞曲團體，音樂人拿多少看各自的合約。",
+    "place": "全球",
+    "src": [
+     "lcf",
+     "f20"
+    ]
+   }
+  ],
+  "stepsProduct": "一首歌從錄音到分潤",
+  "taiwan": {
+   "body": "Spotify 在 2013 年 9 月登台，月費 149 元，2025 年 9 月漲到 168 元，台北辦公室在忠孝東路。文策院調查 2022 年付費音樂平台使用率，YouTube Music 43%、Spotify 42%、KKBOX 34%。2026 年台灣十大熱門歌曲有半數出自台灣藝人。它不用台灣的硬體供應鏈，合作對象是遠傳等電信業者。",
+   "src": [
+    "tw13",
+    "twb",
+    "twp",
+    "tpe",
+    "tnl",
+    "tww",
+    "fet"
+   ]
+  },
+  "risk": "歌幾乎都握在別人手上。和唱片公司的合約通常幾年一簽，不會自動續約，部分條款還規定給某家的條件不能比別家差。任何一家大廠抽走曲目，聽眾就有理由改用曲目相近的 Apple Music 或 YouTube Music。"
+ },
+ "strengths": [
+  {
+   "title": "規模是第二名的兩倍多",
+   "body": "研究機構 MIDiA 估計，2025 年底 Spotify 占全球音樂付費用戶 31.4%，第二名騰訊音樂是 13.8%，蘋果 12.6%。",
+   "src": [
+    "mid"
+   ]
+  },
+  {
+   "title": "漲價之後，用戶還在增加",
+   "body": "2026 年第三季，每位付費用戶平均每月付 4.95 歐元，比一年前多 9%，同期間付費用戶仍增加 2,500 萬人。",
+   "src": [
+    "k6"
+   ]
+  },
+  {
+   "title": "不用蓋工廠，現金很多",
+   "body": "2025 年資本支出只有 6,100 萬歐元，自由現金流 28.7 億歐元，約 32.5 億美元。2026 年 9 月底手上有 98.9 億歐元現金與短期投資。",
+   "src": [
+    "f20",
+    "k6",
+    "ecb"
+   ]
+  },
+  {
+   "title": "懂每個人的聽歌習慣",
+   "body": "公司說每天收到 3.4 兆個口味訊號，用來訓練自家的品味模型。2025 年用戶一共聽了 2,110 億小時，年增 11%。",
+   "src": [
+    "inv",
+    "f20"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "詞曲作者團體求償",
+   "body": "美國的 MLC 指 Spotify 把有聲書綁進方案，少付詞曲權利金。2025 年初判 Spotify 贏，後來重啟。公司估計若全輸要付約 5.38 億歐元，不含罰款。",
+   "src": [
+    "k6",
+    "mlc"
+   ]
+  },
+  {
+   "title": "AI 歌曲與洗歌",
+   "body": "AI 讓人大量上傳歌曲騙權利金。公司 2025 年 9 月說一年內刪掉 7,500 萬首垃圾曲目，2026 年又把 5,000 多萬首移出推薦。",
+   "src": [
+    "slop"
+   ]
+  },
+  {
+   "title": "YouTube Music 追得最快",
+   "body": "MIDiA 估計，YouTube Music 的全球付費占比從 2020 年的 7.9% 升到 2025 年的 12.4%，在中東與北非已超過 Spotify。",
+   "src": [
+    "mid"
+   ]
+  },
+  {
+   "title": "當機次數變多",
+   "body": "2026 年 9 月 29 日登入系統故障，歐洲部分地區數小時才恢復。12 月 18 日與聖誕夜又有用戶回報無法播放。",
+   "src": [
+    "out",
+    "dt"
+   ]
+  },
+  {
+   "title": "創辦人握有近七成投票權",
+   "body": "Lorentzon 有 40.5%、Ek 有 28.8%，一般股東很難左右決定。Ek 投資軍用 AI 公司 Helsing，2025 年有樂團下架音樂抗議。",
+   "src": [
+    "f20",
+    "ek"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-24",
+   "title": "聖誕夜當機，用戶回報無法播放",
+   "body": "Downdetector 的回報有七成是播放問題。12 月 18 日也發生過專輯與歌單打不開。",
+   "src": [
+    "dt"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "title": "有聲書開放到 180 個市場，新增家庭加購",
+   "body": "Audiobooks+ 多了家庭版、學生價與每月 30 小時的大份量方案，部分國家還有 1 萬本不計時數。",
+   "src": [
+    "ab"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "裁員約 400 人，提議關閉荷蘭辦公室",
+   "body": "約占員工 5%，平均給七個月資遣費。公司也改組高層，2027 年 1 月成立小型決策會議 LTeam。",
+   "src": [
+    "dec"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Wrapped 2026 推出",
+   "body": "比前一年早一天。Bad Bunny 第五度成為全球最多人聽的藝人；台灣由周杰倫、BTS 與盧廣仲分占三大榜首。",
+   "src": [
+    "wr26",
+    "wt",
+    "tww"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "title": "報導：AI 翻唱工具 2027 年第一季推出",
+   "body": "《金融時報》引述知情人士，月費加購價約 4 到 5 美元。Spotify 不評論，時間與價格都可能變動。",
+   "src": [
+    "ai"
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "title": "第三季營收年增 16%，毛利率 33.0%",
+   "body": "付費用戶 3.06 億。淨利 5.18 億歐元，低於前一年的 8.99 億，因為前一年有債券評價利益與所得稅回沖。",
+   "src": [
+    "k6",
+    "mq3"
+   ]
+  },
+  {
+   "date": "2026-09-01",
+   "title": "法官不准 MLC 提前上訴",
+   "body": "「有聲書加音樂算不算組合方案」先前判 Spotify 贏，這項見解暫時不變，其餘爭點繼續審。",
+   "src": [
+    "mlc",
+    "k6"
+   ]
+  },
+  {
+   "date": "2026-08-04",
+   "title": "付費用戶突破 3 億，第二季毛利率創新高",
+   "body": "營收年增 14%，毛利率 33.4%。公司 8 月 20 日又把買回股票的額度加了 15 億美元。",
+   "src": [
+    "q2",
+    "k6"
+   ]
+  }
+ ],
+ "sources": {
+  "f20": {
+   "title": "Form 20-F 2025 年度年報",
+   "publisher": "Spotify Technology S.A.",
+   "url": "https://s29.q4cdn.com/175625835/files/doc_financials/2025/q4/Spotify-20-F-Filing.pdf",
+   "date": "2026-02-10"
+  },
+  "f24": {
+   "title": "Form 20-F 2024 年度年報（Music Business Worldwide 收錄）",
+   "publisher": "Spotify Technology S.A.",
+   "url": "https://musicbusinessworldwide.com/files/2025/02/8afe1e0f-192e-43ad-b8d1-aa947b389577.pdf",
+   "date": "2025-02-05"
+  },
+  "f1": {
+   "title": "Form F-1 上市登記文件",
+   "publisher": "Spotify Technology S.A.（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000119312518063434/d494294df1.htm",
+   "date": "2018-02-28"
+  },
+  "f2020": {
+   "title": "Form 20-F 2020 年度年報",
+   "publisher": "Spotify Technology S.A.（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000163992021000006/ck0001639920-20201231.htm",
+   "date": null
+  },
+  "sa": {
+   "title": "Spotify Technology (SPOT) Income Statement",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/spot/financials/income-statement/",
+   "date": null
+  },
+  "sae": {
+   "title": "Spotify Technology (SPOT) Number of Employees",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/spot/employees/",
+   "date": null
+  },
+  "k6": {
+   "title": "Form 6-K 2026 年第三季報告",
+   "publisher": "Spotify Technology S.A.",
+   "url": "https://s29.q4cdn.com/175625835/files/content_files/Q3-2026-6K-Filing.pdf",
+   "date": "2026-10-22"
+  },
+  "q3": {
+   "title": "Spotify Reports Third Quarter 2026 Earnings",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/",
+   "date": "2026-10-22"
+  },
+  "q2": {
+   "title": "Spotify Reports Second Quarter 2026 Earnings",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-08-04/spotify-q2-2026-earnings/",
+   "date": "2026-08-04"
+  },
+  "q4": {
+   "title": "Spotify Reports Fourth Quarter 2025 Earnings",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-02-10/spotify-q4-2025-earnings/",
+   "date": "2026-02-10"
+  },
+  "mq3": {
+   "title": "Spotify is on course for $3.3B annual operating profit in 2026 – after adding 6M subscribers in Q3",
+   "publisher": "Music Business Worldwide",
+   "url": "https://musicbusinessworldwide.com/spotify-is-on-course-for-a-3-3b-annual-operating-profit-in-2026-after-adding-6m-subscribers-in-q3",
+   "date": "2026-10-22"
+  },
+  "cmc": {
+   "title": "Spotify (SPOT) - Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/spotify/marketcap/",
+   "date": "2026-12-31"
+  },
+  "ecb": {
+   "title": "Euro foreign exchange reference rates: US dollar, annual average（EXR.A.USD.EUR.SP00.A）",
+   "publisher": "歐洲央行",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.USD.EUR.SP00.A?format=csvdata",
+   "date": null
+  },
+  "ecbq": {
+   "title": "Euro foreign exchange reference rates: US dollar, quarterly average（EXR.Q.USD.EUR.SP00.A）",
+   "publisher": "歐洲央行",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/Q.USD.EUR.SP00.A?format=csvdata",
+   "date": null
+  },
+  "lc": {
+   "title": "As Spotify Turns 20, the Most Global and Diverse Music Industry in History Has Taken Shape（Loud & Clear 2026）",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-03-11/loud-and-clear-music-economics-highlights/",
+   "date": "2026-03-11"
+  },
+  "lcf": {
+   "title": "Loud & Clear: Your Questions, Answered",
+   "publisher": "Spotify",
+   "url": "https://loudandclear.byspotify.com/faq/",
+   "date": "2026-03-11"
+  },
+  "lcp": {
+   "title": "Loud & Clear: The Process",
+   "publisher": "Spotify",
+   "url": "https://loudandclear.byspotify.com/process/",
+   "date": "2026-03-11"
+  },
+  "trk": {
+   "title": "Track monetization eligibility",
+   "publisher": "Spotify for Artists",
+   "url": "https://support.spotify.com/us/artists/article/track-monetization-eligibility/",
+   "date": null
+  },
+  "hist": {
+   "title": "History of Spotify",
+   "publisher": "維基百科",
+   "url": "https://en.wikipedia.org/wiki/History_of_Spotify",
+   "date": null
+  },
+  "wiki": {
+   "title": "Spotify",
+   "publisher": "維基百科",
+   "url": "https://en.wikipedia.org/wiki/Spotify",
+   "date": null
+  },
+  "ek": {
+   "title": "Daniel Ek",
+   "publisher": "維基百科",
+   "url": "https://en.wikipedia.org/wiki/Daniel_Ek",
+   "date": null
+  },
+  "apt": {
+   "title": "Early days of Spotify: Riddargatan（第一間辦公室照片）",
+   "publisher": "Rasmus Andersson，Spotify 首任設計主管（Flickr）",
+   "url": "https://www.flickr.com/photos/rsms/albums/72157636333753366/",
+   "date": null
+  },
+  "qz": {
+   "title": "Europe’s most successful tech startup launched 10 years ago",
+   "publisher": "Quartz",
+   "url": "https://qz.com/1416233/spotify-europes-most-valuable-startup-is-10-years-old",
+   "date": "2018-10-07"
+  },
+  "tw13": {
+   "title": "全球最大的串流音樂服務Spotify正式登台，2000萬首音樂免費聽",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/29416/BN-ARTICLE-29416",
+   "date": "2013-09-24"
+  },
+  "tcp": {
+   "title": "Spotify Removes Peer-To-Peer Technology From Its Desktop Client",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2014/04/17/spotify-removes-peer-to-peer-technology-from-its-desktop-client/",
+   "date": "2014-04-17"
+  },
+  "echo": {
+   "title": "Turns out Spotify acquired The Echo Nest for just €50m",
+   "publisher": "Music Business Worldwide",
+   "url": "https://musicbusinessworldwide.com/spotify-acquired-echo-nest-just-e50m",
+   "date": "2015-05-10"
+  },
+  "dw": {
+   "title": "Discover Weekly Turns 10: Celebrating 100 Billion+ Tracks Streamed and a Decade of Personalized Discovery",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/?p=35014",
+   "date": "2025-06-30"
+  },
+  "gc": {
+   "title": "Spotify case study",
+   "publisher": "Google Cloud",
+   "url": "https://cloud.google.com/customers/spotify",
+   "date": null
+  },
+  "wrw": {
+   "title": "Spotify Wrapped",
+   "publisher": "維基百科",
+   "url": "https://en.wikipedia.org/wiki/Spotify_Wrapped",
+   "date": null
+  },
+  "bc": {
+   "title": "The Billions Club at 10: How the World Listens Now",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-12-16/billions-club-10-years/",
+   "date": "2026-12-16"
+  },
+  "ft18": {
+   "title": "Spotify's First Day of Trading Delivers $26.5 Billion Valuation",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2018/04/03/spotify-trading-market-cap/",
+   "date": "2018-04-03"
+  },
+  "apl": {
+   "title": "Apple calls €1.84bn EU fine 'astonishing, unprecedented' in court",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/apple-eu-fine-general-court-spotify-music-streaming",
+   "date": "2026-12-10"
+  },
+  "pr": {
+   "title": "Spotify Increasing Subscription Prices in the US Again",
+   "publisher": "MacRumors",
+   "url": "https://www.macrumors.com/2026/01/15/spotify-increasing-subscription-prices/",
+   "date": "2026-01-15"
+  },
+  "alj": {
+   "title": "Spotify announces another round of major job cuts",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2023/12/4/spotify-announces-another-round-of-major-job-cuts",
+   "date": "2023-12-04"
+  },
+  "m24": {
+   "title": "Spotify market cap value tops $124bn – as stock price hits record high after posting first full year of profit",
+   "publisher": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/spotify-market-cap-value-tops-124bn-as-stock-price-hits-record-high-after-posting-first-full-year-of-profit1",
+   "date": "2025-02-05"
+  },
+  "eks": {
+   "title": "Spotify's founder and CEO Daniel Ek is stepping down",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2025/09/30/spotifys-founder-and-ceo-daniel-ek-is-stepping-down",
+   "date": "2025-09-30"
+  },
+  "inv": {
+   "title": "Spotify's 2026 Investor Day Recap: Raising Ambition for the Next Era of Media",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-05-21/investor-day-recap/",
+   "date": "2026-05-21"
+  },
+  "umg": {
+   "title": "Spotify and Universal Music Group Announce Landmark Licensing Agreements for Fan-Made Covers and Remixes",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-05-21/universal-music-group-spotify-licensing-agreements-fan-made-covers-remixes/",
+   "date": "2026-05-21"
+  },
+  "ai": {
+   "title": "Spotify plans Q1 2027 launch for AI covers and remixes tool, weighing $4–$5 monthly price (report)",
+   "publisher": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/spotify-plans-q1-2027-launch-for-ai-covers-and-remixes-tool-weighing-4-5-monthly-price-report/",
+   "date": "2026-10-30"
+  },
+  "dec": {
+   "title": "An Update on December 2026 Organizational Changes",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+   "date": "2026-12-09"
+  },
+  "ab": {
+   "title": "Audiobooks+ Expands With New Family Options and More Listening Time",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-12-15/audiobooks-plus-unlimited-listening-updates/",
+   "date": "2026-12-15"
+  },
+  "ith": {
+   "title": "Spotify有聲書服務擴展至180多個市場，臺灣年底前上線",
+   "publisher": "iThome",
+   "url": "https://www.ithome.com.tw/news/179502",
+   "date": "2026-10-08"
+  },
+  "twp": {
+   "title": "Spotify Premium - Spotify (台灣)",
+   "publisher": "Spotify",
+   "url": "https://www.spotify.com/tw/premium/",
+   "date": null
+  },
+  "twb": {
+   "title": "Spotify宣布漲價！台灣貴多少？4大方案價格一次看…和KKBOX、YouTube Music哪個划算？",
+   "publisher": "今周刊",
+   "url": "https://www.businesstoday.com.tw/article/category/183030/post/202508250026/",
+   "date": "2025-08-28"
+  },
+  "tnl": {
+   "title": "【圖表】台灣民眾會花多久時間聽音樂？最愛哪個付費音樂串流平台？",
+   "publisher": "關鍵評論網",
+   "url": "https://www.thenewslens.com/article/189273",
+   "date": "2023-07-27"
+  },
+  "tww": {
+   "title": "Spotify 2026 Wrapped 年度回顧正式登場！盧廣仲、防彈少年團 BTS、周杰倫稱霸台灣三大榜單",
+   "publisher": "XFastest News",
+   "url": "https://news.xfastest.com/171031/spotify/",
+   "date": "2026-12-03"
+  },
+  "fet": {
+   "title": "《通網股》遠傳首辦ID.音樂節 攜Spotify助攻台灣音樂走向國際",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260427700621-430201",
+   "date": "2026-04-27"
+  },
+  "tpe": {
+   "title": "Taipei | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/taipei",
+   "date": null
+  },
+  "loss": {
+   "title": "Lossless Listening Arrives on Spotify Premium With a Richer, More Detailed Listening Experience",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2025-09-10/lossless-listening-arrives-on-spotify-premium-with-a-richer-more-detailed-listening-experience/",
+   "date": "2025-09-10"
+  },
+  "dj": {
+   "title": "Spotify Debuts a New AI DJ, Right in Your Pocket",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/?p=21202",
+   "date": "2023-02-22"
+  },
+  "wr26": {
+   "title": "Spotify Wrapped 2026 is officially here. How to see your playlist",
+   "publisher": "Yahoo Entertainment",
+   "url": "https://www.yahoo.com/entertainment/music/articles/spotify-wrapped-2026-officially-see-122528378.html",
+   "date": "2026-12-02"
+  },
+  "wt": {
+   "title": "Spotify Experts Weigh in on 2026’s Biggest Music, Podcast, and Audiobook Trends",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-12-08/music-podcast-audiobook-trends-2026-wrapped/",
+   "date": "2026-12-08"
+  },
+  "dt": {
+   "title": "Spotify is down ahead of Christmas Eve as thousands report playback and search errors",
+   "publisher": "Digital Trends",
+   "url": "https://www.digitaltrends.com/movies/spotify-is-down-on-christmas-eve/",
+   "date": "2026-12-24"
+  },
+  "out": {
+   "title": "September 29 Outage Incident Report: What we learnt",
+   "publisher": "Spotify Engineering",
+   "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+   "date": "2026-11-27"
+  },
+  "mlc": {
+   "title": "Spotify's potential bill if The MLC wins its 'bundling' lawsuit outright rises to $619M",
+   "publisher": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/spotifys-potential-bill-if-the-mlc-wins-its-bundling-lawsuit-outright-rises-to-619m/",
+   "date": "2026-10-27"
+  },
+  "slop": {
+   "title": "Spotify has pulled more than 50m 'AI slop and spam' tracks out of its recommendations this year",
+   "publisher": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/spotify-has-pulled-more-than-50m-ai-slop-and-spam-tracks-out-of-its-recommendations-this-year/",
+   "date": "2026-10-20"
+  },
+  "mid": {
+   "title": "The music industry is closing in on a billion global subscribers – with Spotify out in front",
+   "publisher": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/the-music-industry-is-closing-in-on-a-billion-global-subscribers-with-spotify-out-in-front/",
+   "date": "2026-06-16"
+  },
+  "wmg": {
+   "title": "Spotify paid Warner Music Group $1.16B in FY 2024",
+   "publisher": "Music Business Worldwide",
+   "url": "https://musicbusinessworldwide.com/spotify-paid-warner-music-group-1-16bn-in-fy-2024-around-the-same-amount-the-streamers-execs-have-cashed-out-in-stock-this-year",
+   "date": "2024-11-27"
+  },
+  "cdn": {
+   "title": "How Spotify Aligned CDN Services for a Lightning Fast Streaming Experience",
+   "publisher": "Spotify Engineering",
+   "url": "https://engineering.atspotify.com/2020/02/how-spotify-aligned-cdn-services-for-a-lightning-fast-streaming-experience",
+   "date": "2020-02-24"
+  },
+  "nv": {
+   "title": "Advancing Generative Recommendation Inference: our collaboration with NVIDIA on TensorRT LLM",
+   "publisher": "Spotify Engineering",
+   "url": "https://engineering.atspotify.com/2026/10/advancing-generative-recommendation-inference-our-collaboration-with-nvidia-on-tensorrt-llm",
+   "date": "2026-10-16"
+  },
+  "honk": {
+   "title": "Spotify Claude Agent SDK case study",
+   "publisher": "Anthropic（客戶案例）",
+   "url": "https://claude.com/customers/spotify",
+   "date": null
+  },
+  "cla": {
+   "title": "Spotify Brings Music and Podcast Recommendations to Claude",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-04-23/claude-integration/",
+   "date": "2026-04-23"
+  },
+  "rog": {
+   "title": "Joe Rogan Renews Nine-Figure Spotify Deal",
+   "publisher": "Variety",
+   "url": "https://au.variety.com/2026/digital/news/joe-rogan-renews-spotify-deal-41122/",
+   "date": "2026-10-08"
+  },
+  "slp": {
+   "title": "Sleepify",
+   "publisher": "維基百科",
+   "url": "https://en.wikipedia.org/wiki/Sleepify",
+   "date": null
+  },
+  "ppp": {
+   "title": "1 Year In: How Creators Are Growing Their Shows and Connecting With Audiences Through the Spotify Partner Program",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-01-08/spotify-partner-program-creator-success-stories/",
+   "date": "2026-01-08"
+  }
+ }
+}

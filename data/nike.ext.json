@@ -1,0 +1,1016 @@
+{
+ "slug": "nike",
+ "sites": {
+  "intro": "總部與研發在奧勒岡州比佛頓，生產集中在越南、印尼與中國，全是代工廠。自有的生產據點只剩氣墊廠。倉庫以美國孟菲斯與比利時 Laakdal 為中心，鞋子從這裡再分送到門市。",
+  "items": [
+   {
+    "name": "Philip H. Knight 園區",
+    "city": "比佛頓",
+    "country": "美國",
+    "lat": 45.509,
+    "lng": -122.828,
+    "kind": "總部",
+    "body": "占地約 400 英畝，有 40 多棟建築、約 1.06 萬名員工，研發、設計、行銷與財務都在這裡。",
+    "src": [
+     "xk26"
+    ]
+   },
+   {
+    "name": "LeBron James 創新中心",
+    "city": "比佛頓",
+    "country": "美國",
+    "lat": 45.511,
+    "lng": -122.834,
+    "kind": "研發",
+    "body": "2021 年啟用，運動研究實驗室有 400 台動作捕捉攝影機、97 片測力板與 200 公尺跑道。",
+    "src": [
+     "xlab"
+    ]
+   },
+   {
+    "name": "Air MI 聖查爾斯廠",
+    "city": "聖查爾斯",
+    "country": "美國",
+    "lat": 38.79,
+    "lng": -90.5,
+    "kind": "生產",
+    "body": "自有的氣墊工廠，屬於子公司 Air Manufacturing Innovation，比佛頓附近也有廠。",
+    "src": [
+     "xk26"
+    ]
+   },
+   {
+    "name": "Converse 總部",
+    "city": "波士頓",
+    "country": "美國",
+    "lat": 42.368,
+    "lng": -71.06,
+    "kind": "辦公室",
+    "body": "2015 年搬進 Lovejoy 碼頭旁的 11 層大樓，約 2.1 萬平方公尺。",
+    "src": [
+     "xabt"
+    ]
+   },
+   {
+    "name": "北美物流園區",
+    "city": "孟菲斯",
+    "country": "美國",
+    "lat": 35.23,
+    "lng": -89.96,
+    "kind": "物流",
+    "body": "約 26 萬平方公尺，2015 年擴建啟用時是耐吉全球最大的倉庫。孟菲斯一帶共有四座。",
+    "src": [
+     "xnalc",
+     "xk26"
+    ]
+   },
+   {
+    "name": "House of Innovation 紐約店",
+    "city": "紐約",
+    "country": "美國",
+    "lat": 40.76,
+    "lng": -73.976,
+    "kind": "門市",
+    "body": "第五大道與 52 街口的六層旗艦店，超過 6,300 平方公尺，2018 年開幕。",
+    "src": [
+     "xnyc"
+    ]
+   },
+   {
+    "name": "歐洲總部",
+    "city": "希爾弗瑟姆",
+    "country": "荷蘭",
+    "lat": 52.235,
+    "lng": 5.19,
+    "kind": "辦公室",
+    "body": "管歐洲、中東與非洲。園區有 10 棟建築、2,000 多名員工，前身是 1928 年奧運馬術場地。",
+    "src": [
+     "xabt",
+     "xk26"
+    ]
+   },
+   {
+    "name": "歐洲物流園區",
+    "city": "拉克達爾",
+    "country": "比利時",
+    "lat": 51.09,
+    "lng": 4.99,
+    "kind": "物流",
+    "body": "一座中心取代原本 32 個倉庫。位在運河邊，一份個案研究說 96% 的進貨走水路駁船。",
+    "src": [
+     "xelc",
+     "xk26"
+    ]
+   },
+   {
+    "name": "大中華區總部",
+    "city": "上海",
+    "country": "中國",
+    "lat": 31.31,
+    "lng": 121.51,
+    "kind": "辦公室",
+    "body": "2013 年在楊浦區啟用，約 5.5 萬平方公尺，設有足球場與室內籃球場。",
+    "src": [
+     "xabt"
+    ]
+   },
+   {
+    "name": "太倉物流中心",
+    "city": "太倉",
+    "country": "中國",
+    "lat": 31.45,
+    "lng": 121.13,
+    "kind": "物流",
+    "body": "年報點名的海外四大自有倉庫之一，另外三座在比利時拉克達爾、日本富里與韓國利川。",
+    "src": [
+     "xk26"
+    ]
+   },
+   {
+    "name": "Air MI 同奈廠",
+    "city": "同奈市",
+    "country": "越南",
+    "lat": 10.95,
+    "lng": 106.82,
+    "kind": "生產",
+    "body": "子公司在海外唯一的氣墊廠。同奈是越南製鞋重鎮，代工大廠泰光 1994 年就在這裡設廠。",
+    "src": [
+     "xk26",
+     "xkib"
+    ]
+   },
+   {
+    "name": "豐泰企業總部",
+    "city": "雲林斗六",
+    "country": "台灣",
+    "lat": 23.69,
+    "lng": 120.57,
+    "kind": "研發",
+    "body": "合作廠商的據點，不屬於耐吉。1992 年，耐吉在亞洲的第一個研發中心就設在豐泰內部。",
+    "src": [
+     "xft",
+     "xsf"
+    ]
+   },
+   {
+    "name": "班加羅爾新園區",
+    "city": "班加羅爾",
+    "country": "印度",
+    "lat": 12.97,
+    "lng": 77.59,
+    "kind": "辦公室",
+    "body": "2026 年 10 月宣布設立，支援 Nike、Jordan 與 Converse，現有印度員工分批搬入，再逐年擴大。",
+    "src": [
+     "xpace"
+    ]
+   },
+   {
+    "name": "Nike 台北 101 體驗店",
+    "city": "台北",
+    "country": "台灣",
+    "lat": 25.033,
+    "lng": 121.565,
+    "kind": "門市",
+    "body": "2026 年 4 月開幕的體驗店，在 101 購物中心地下一樓，可以客製商品，也有許光漢設計的限定款。",
+    "src": [
+     "xbel"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "碳板跑鞋：泡棉加碳纖維板",
+   "tag": "馬拉松鞋",
+   "lead": "厚厚的泡棉負責把力氣彈回來，中間夾一片彎曲的碳板，讓腳踝和腳趾少出一點力。",
+   "body": "以前的比賽鞋追求輕，鞋底越削越薄。耐吉反過來，用一種灌氮氣發泡的 ZoomX 泡棉把鞋底墊厚，又輕又彈，壓下去的能量約有 87% 還給跑者。泡棉裡夾一片湯匙形的碳纖維板，讓鞋子不易彎折，腳趾與小腿少做點工。Alphafly 再於前掌加兩顆氣墊。大學實驗測得，同樣速度平均少耗 4% 的力氣。研究者說多數功勞在泡棉，碳板像「蛋糕上的櫻桃」。世界田徑總會 2020 年起限制鞋底最厚 40 公釐、只能放一片板。",
+   "why": "Vaporfly 在 2017 年開創超級跑鞋這個類別，其他品牌接著跟進。耐吉把它擴成四款，從 145 美元的入門鞋到 350 美元的 Apex。跑步業務到 2026 年 11 月連續成長九季。",
+   "diagram": null,
+   "src": [
+    "xdec",
+    "xcu",
+    "xpmc",
+    "xwva",
+    "xidt",
+    "xsi"
+   ]
+  },
+  {
+   "name": "氣墊（Air-Sole）",
+   "tag": "緩震",
+   "lead": "把兩片塑膠膜熱壓成一個密封的小枕頭，灌進氮氣，踩下去會壓扁，抬腳就彈回來。",
+   "body": "氣墊把密封的氣體當彈簧，又輕又有彈性，1979 年起用在跑鞋。做法是把兩片 TPU 塑膠膜加熱變軟，在模具裡壓出形狀並封邊，修掉多餘的邊，再灌進氮氣。早年灌的六氟化硫會加劇暖化，2006 年起全部換成氮氣。剪下的乾淨邊料有九成以上會磨碎，重新做成膜。限制是傳統做法開發慢，也難精準調整軟硬。2026 年發表的 Tuned Air 改用數位印刷與層壓，在氣墊裡做出像緞帶的支撐結構，預計 2028 年初上市。",
+   "why": "這是耐吉少數自己生產的零件，做法對手不易照抄。公司說氣墊是數十億美元的生意，VaporMax 與 Air Max 270 兩款累計賣了 100 億美元以上。",
+   "diagram": {
+    "type": "flow",
+    "title": "一顆氣墊怎麼做出來",
+    "steps": [
+     {
+      "icon": "fabric",
+      "label": "兩片塑膠膜",
+      "note": "TPU 材質，強韌、可回收"
+     },
+     {
+      "icon": "flame",
+      "label": "加熱成形",
+      "note": "軟化後壓進模具，封住邊緣"
+     },
+     {
+      "icon": "scissors",
+      "label": "修邊",
+      "note": "剪掉多餘的膜，留下備用"
+     },
+     {
+      "icon": "tank",
+      "label": "灌入氮氣",
+      "note": "2006 年起不用六氟化硫"
+     },
+     {
+      "icon": "shoe",
+      "label": "裝進鞋底",
+      "note": "送到代工廠和鞋面組合"
+     },
+     {
+      "icon": "recycle",
+      "label": "邊料回收",
+      "note": "九成以上磨碎再做成新膜"
+     }
+    ],
+    "loop": true
+   },
+   "src": [
+    "xrec",
+    "xair",
+    "xidt"
+   ]
+  },
+  {
+   "name": "Flyknit 針織鞋面",
+   "tag": "製程",
+   "lead": "鞋面以前是一塊塊布縫起來，Flyknit 像織襪子一樣，由機器一次織成一整片。",
+   "body": "傳統鞋子由幾十種材料拼成，鞋面要先裁片再由工人縫合，剪剩的都是廢料。耐吉花了四年，把工廠用的織襪機改造成能織鞋面的機器。電腦決定每一針的位置，需要透氣的地方織鬆，需要支撐的地方織緊。紗線本身軟、又不耐磨，這是它的弱點，所以要把細細的合成繩織進腳背中段，把腳拉住。第一款在 2012 年推出，零件比當時的 Pegasus 少 35 片，公司說廢料比裁縫做法少六成。2018 年再改成整隻腳包覆的立體織法。",
+   "why": "少裁片就少人工、少廢料，鞋子也更輕更貼腳。2017 年挑戰兩小時馬拉松的原型鞋就用 Flyknit 鞋面，之後的 Alphafly 換成新一代的 Atomknit。",
+   "diagram": {
+    "type": "compare",
+    "title": "裁縫鞋面和針織鞋面差在哪",
+    "left": {
+     "title": "裁切縫合",
+     "icon": "sewing",
+     "points": [
+      "由許多裁片拼成",
+      "剪剩的邊角變成廢料",
+      "步驟多，需要較多人工"
+     ]
+    },
+    "right": {
+     "title": "一片織成",
+     "icon": "thread",
+     "points": [
+      "首款少了 35 片零件",
+      "公司說廢料少六成",
+      "鬆緊由電腦逐針控制"
+     ]
+    }
+   },
+   "src": [
+    "xfly",
+    "xsmi",
+    "xdec"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以下多半是美國員工的方案，出自年報、委託書與徵才網站，其他國家依當地規定調整。公司沒有公開完整的天數與金額，2025 年還停掉了每年 8 月的身心健康週。",
+  "items": [
+   {
+    "cat": "股票與退休",
+    "title": "退休金提撥 1:1",
+    "value": "5%",
+    "body": "員工存進 401(k) 的錢，公司照額加碼，最多到薪資的 5%。2026 財年共花 1.39 億美元。",
+    "src": [
+     "xpx",
+     "xk26"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "打折買自家股票",
+    "value": "85 折",
+    "body": "每半年一期，用期初與期末較低的股價再打 85 折，最多可投入薪水的 10%。",
+    "src": [
+     "xpx",
+     "xk26"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "免費心理諮商",
+    "value": null,
+    "body": "全球員工與家人都能透過外部機構，免費且保密地找諮商師。",
+    "src": [
+     "xk26"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "依收入補助托育",
+    "value": null,
+    "body": "收入較低的員工可申請托育補貼，也有臨時托兒、長照協助與生育計畫給付。",
+    "src": [
+     "xk26"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "無限次理財諮詢",
+    "value": null,
+    "body": "美國員工可以免費找外部理財教練，不限次數。符合資格者另有學費補助。",
+    "src": [
+     "xk26"
+    ]
+   },
+   {
+    "cat": "員工優惠",
+    "title": "總部運動中心免費",
+    "value": null,
+    "body": "總部園區的運動中心，全職員工與北美門市員工都能免費用，也有線上課程。",
+    "src": [
+     "xk26"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "長期服務可休長假",
+    "value": null,
+    "body": "徵才網站寫明，除了特休與國定假日，還提供長假（sabbatical），但沒公布年資條件。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "每週四天進辦公室",
+    "value": "4 天",
+    "body": "多數辦公室員工採混合上班。總部從 2024 年 1 月起，把進公司天數從三天改成四天。",
+    "src": [
+     "xk26",
+     "xfour"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "愛迪達",
+   "country": "德國",
+   "field": "運動鞋服",
+   "body": "最大的對手。2025 年不計匯率成長 13%。2026 年第三季大中華區與北美都是兩位數成長，和耐吉走勢相反。",
+   "metric": {
+    "label": "2025 年營收（248.1 億歐元換算）",
+    "value": "281 億美元"
+   },
+   "src": [
+    "xadi",
+    "xfx",
+    "xxmy"
+   ]
+  },
+  {
+   "name": "安踏",
+   "country": "中國",
+   "field": "中國市場、戶外",
+   "body": "旗下有 FILA 與迪桑特，中國運動鞋服市占 21.8%，排在耐吉與愛迪達前面。",
+   "metric": {
+    "label": "2025 年營收（802.2 億人民幣換算）",
+    "value": "112 億美元"
+   },
+   "src": [
+    "xanta",
+    "xfx"
+   ]
+  },
+  {
+   "name": "亞瑟士",
+   "country": "日本",
+   "field": "跑鞋",
+   "body": "前身 Onitsuka 是耐吉創業時代理的鞋廠。2025 年營收成長 19.5%，歐洲多 25.9%，休閒鞋款賣得最好。",
+   "metric": {
+    "label": "2025 年營收（8,109 億日圓換算）",
+    "value": "54 億美元"
+   },
+   "src": [
+    "xasi",
+    "xwpk",
+    "xfx"
+   ]
+  },
+  {
+   "name": "On（昂跑）",
+   "country": "瑞士",
+   "field": "高價跑鞋",
+   "body": "主打高價與原價銷售，2025 年營收成長 30%，首次超過 30 億瑞士法郎。",
+   "metric": {
+    "label": "2025 年營收（30.1 億瑞士法郎換算）",
+    "value": "36 億美元"
+   },
+   "src": [
+    "xon",
+    "xfx"
+   ]
+  },
+  {
+   "name": "HOKA",
+   "country": "美國",
+   "field": "跑鞋",
+   "body": "Deckers 旗下的跑鞋品牌，2026 財年成長 15.9%。愛爾蘭媒體 RTÉ 點名它和 On、安踏搶走耐吉的貨架。",
+   "metric": {
+    "label": "2026 財年營收（到 2026 年 3 月）",
+    "value": "25.9 億美元"
+   },
+   "src": [
+    "xdeck",
+    "xrte"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "Knight 家族說了算。股票分兩種，不公開交易的 A 股可以選出四分之三的董事，2026 年是 11 席中的 8 席，其中 79% 在 Phil Knight 設立的 Swoosh, LLC 手上，兒子 Travis 也參與管理。一般投資人買的是 B 股。",
+  "asOf": "2026-06-30",
+  "items": [
+   {
+    "name": "Swoosh, LLC",
+    "type": "創辦人",
+    "pct": 14.9,
+    "note": "Phil Knight 2015 年設立，持 A 股"
+   },
+   {
+    "name": "先鋒集團（Vanguard Capital）",
+    "type": "機構",
+    "pct": 6.0,
+    "note": "2026-03-31 申報"
+   },
+   {
+    "name": "道富",
+    "type": "機構",
+    "pct": 4.0,
+    "note": "2026-03-31 申報"
+   },
+   {
+    "name": "Phil Knight 個人",
+    "type": "創辦人",
+    "pct": 2.4,
+    "note": "榮譽董事長，A、B 股合計"
+   },
+   {
+    "name": "Travis Knight 家族信託",
+    "type": "內部人",
+    "pct": 1.7,
+    "note": "信託名義持有的 A 股"
+   },
+   {
+    "name": "Travis Knight",
+    "type": "內部人",
+    "pct": 0.6,
+    "note": "董事，Phil Knight 之子"
+   }
+  ],
+  "src": [
+   "xpx",
+   "xk26"
+  ]
+ },
+ "capital": {
+  "intro": "2022 到 2025 財年，每年花 30 億到 55 億美元買回股票，平均每股買在 97.57 美元，是 2026 年底股價的三倍。2026 財年第一季起暫停買回，股利則繼續發。",
+  "rows": [
+   {
+    "fy": "FY2022",
+    "rnd": null,
+    "capex": 7.6,
+    "buyback": 40.1,
+    "dividend": 18.4
+   },
+   {
+    "fy": "FY2023",
+    "rnd": null,
+    "capex": 9.7,
+    "buyback": 54.8,
+    "dividend": 20.1
+   },
+   {
+    "fy": "FY2024",
+    "rnd": null,
+    "capex": 8.1,
+    "buyback": 42.5,
+    "dividend": 21.7
+   },
+   {
+    "fy": "FY2025",
+    "rnd": null,
+    "capex": 4.3,
+    "buyback": 29.9,
+    "dividend": 23.0
+   },
+   {
+    "fy": "FY2026",
+    "rnd": null,
+    "capex": 6.8,
+    "buyback": 1.5,
+    "dividend": 24.1
+   }
+  ],
+  "note": "財年結束於 5 月 31 日，採現金流量表數字。公司把研發費用併在營業費用裡，沒有單獨揭露。平均買回價是 2022 年 6 月啟動的計畫累計值。",
+  "src": [
+   "xk23",
+   "xk26",
+   "xcmc"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2008",
+   "name": "Umbro",
+   "value": 5.8,
+   "body": "總部在曼徹斯特的足球品牌，當時想靠它搶英國市場。四年後以 2.25 億美元賣給 Iconix。",
+   "src": [
+    "xk08",
+    "xk13"
+   ]
+  },
+  {
+   "year": "1995",
+   "name": "Bauer",
+   "value": 4.1,
+   "body": "當時全球最大的冰球裝備商，原名 Canstar。2008 年以約 1.9 億美元賣掉。",
+   "src": [
+    "xk96",
+    "xk08"
+   ]
+  },
+  {
+   "year": "2003",
+   "name": "Converse",
+   "value": 3.1,
+   "body": "帆布鞋老牌，現在是唯一留下的收購品牌，2026 財年營收少了三成。",
+   "src": [
+    "xk04",
+    "xk26"
+   ]
+  },
+  {
+   "year": "1988",
+   "name": "Cole Haan",
+   "value": 0.8,
+   "body": "皮鞋品牌，是耐吉的第一筆收購。2013 年以 5.7 億美元賣給私募基金 Apax。",
+   "src": [
+    "xwk",
+    "xk13"
+   ]
+  },
+  {
+   "year": "2004",
+   "name": "Starter",
+   "value": 0.5,
+   "body": "平價運動服品牌，2007 年底以 6,000 萬美元賣給 Iconix。",
+   "src": [
+    "xk05",
+    "xk08"
+   ]
+  },
+  {
+   "year": "2021",
+   "name": "RTFKT",
+   "value": null,
+   "body": "做虛擬球鞋與 NFT 的新創，價格未公開。熱潮退後，2024 年底宣布收攤。",
+   "src": [
+    "xrt"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "耐吉自己沒有鞋廠，碳排放多半來自材料商與代工廠。2025 財年是一輪五年目標的終點，自有據點全用再生電力，但用水、廢棄物與工廠守則幾項沒有達標。",
+  "items": [
+   {
+    "label": "自有據點溫室氣體減量（比 2020 財年）",
+    "value": "77%",
+    "note": "2025 財年，目標 70%",
+    "src": [
+     "xsus"
+    ]
+   },
+   {
+    "label": "製造與運輸碳排放",
+    "value": "194 萬公噸",
+    "note": "2025 財年，比 2020 年少 47%",
+    "src": [
+     "xsus"
+    ]
+   },
+   {
+    "label": "自有據點再生電力",
+    "value": "100%",
+    "note": "2025 財年，五年前是 48%",
+    "src": [
+     "xsus"
+    ]
+   },
+   {
+    "label": "染整用水量（每公斤布料）",
+    "value": "68 公升",
+    "note": "少 19%，目標是少 25%",
+    "src": [
+     "xsus"
+    ]
+   },
+   {
+    "label": "符合基本守則的供應鏈據點",
+    "value": "90%",
+    "note": "2025 財年，目標 100%",
+    "src": [
+     "xsus"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "耐吉為什麼不自己開鞋廠？",
+   "a": "從賣日本鞋起家，它就習慣把生產交給別人，自己專做設計與行銷。創辦人 Phil Knight 在 1998 年說，如果搬回美國用同樣方法做，一雙 70 到 75 美元的鞋會貴 100 美元。好處是不必養工廠，壞處是品質、勞動條件與關稅都要靠合作廠商一起扛。",
+   "src": [
+    "xst",
+    "xwk",
+    "xk26"
+   ]
+  },
+  {
+   "q": "為什麼鞋標幾乎都寫越南製造？",
+   "a": "三十年前不是這樣。1996 財年，印尼占 38%、中國 34%、南韓 11%、台灣 5%，越南只有 2%。之後豐泰、寶成、泰光等代工廠陸續到越南設廠，產量跟著搬過去。2026 財年越南占 52%，當地有 42 座成品鞋廠替耐吉生產，台灣與南韓已不在主要產地名單上。",
+   "src": [
+    "xk96",
+    "xk26",
+    "xvn"
+   ]
+  },
+  {
+   "q": "穿碳板鞋，一般人也會跑比較快嗎？",
+   "a": "實驗說會省力，但受測的不是一般人。4% 的數字來自 18 位高水準男跑者，最慢的測試時速是 14 公里，平均每公里約 4 分 17 秒。研究者換算，四小時完賽的人可能快將近 10 分鐘，不過那是推算。耐吉自己也把產品分開賣，替第一次參賽的人另做一款 145 美元的碳板鞋。",
+   "src": [
+    "xpmc",
+    "xcu",
+    "xsi"
+   ]
+  },
+  {
+   "q": "耐吉的股價為什麼跌這麼多？",
+   "a": "它曾收縮經銷、押注直營與少數經典款，款式退燒後，2025 財年營收少了一成。之後又碰上關稅與中國市場下滑。2024 年 6 月 28 日預告營收衰退，一天跌近 20%。市值從 2021 年底的 2,636 億美元，掉到 2026 年底的 483 億美元。",
+   "src": [
+    "xbend",
+    "xidt",
+    "xjd",
+    "xk26",
+    "xcmc"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "勾勾只花了 35 美元",
+   "body": "1971 年由學設計的 Carolyn Davidson 畫出，Knight 說他不愛，但也許會看順眼。1983 年公司補送她一枚鑲鑽勾勾戒指與股票。",
+   "src": [
+    "xsw",
+    "xesp"
+   ]
+  },
+  {
+   "title": "一本商學院報告開的頭",
+   "body": "Knight 在史丹佛的作業，題目是日本運動鞋能否像日本相機打敗德國相機那樣，打敗德國運動鞋。他畢業後就飛去神戶談代理。",
+   "src": [
+    "xwpk"
+   ]
+  },
+  {
+   "title": "鬆餅機做出的鞋底",
+   "body": "Bowerman 想讓鞋子不靠釘子也能抓地，吃早餐時想到拿太太的鬆餅機壓橡膠。1972 年那批 Moon Shoe，有一雙在 2019 年拍出 43.75 萬美元。",
+   "src": [
+    "xwk"
+   ]
+  },
+  {
+   "title": "公司名字是夢到的",
+   "body": "第一位正職員工 Jeff Johnson 夢見希臘勝利女神的名字。第一款掛上 Nike 的鞋是足球鞋，一雙賣 16.95 美元。",
+   "src": [
+    "xtl",
+    "xsw"
+   ]
+  },
+  {
+   "title": "和 ASICS 本來是一家人",
+   "body": "耐吉最早代理的 Onitsuka Tiger，就是今天的亞瑟士。對方曾想買下 51% 股權，談不攏，兩家在 1972 年拆夥，從此變對手。",
+   "src": [
+    "xwpk",
+    "xwk"
+   ]
+  }
+ ],
+ "sources": {
+  "xk26": {
+   "title": "2026 Form 10-K",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/_assets/_c1ae3c3b1d1d94e474a36d1f679ed34e/nike/db/950/9550/annual_report/Nike-Inc-2026-10K.pdf",
+   "date": "2026-07-15"
+  },
+  "xk23": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2023",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-23-000039/nke-20230531.htm",
+   "date": "2023-07-20"
+  },
+  "xk13": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2013",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-13-000092/nke-5312013x10k.htm",
+   "date": "2013-07-23"
+  },
+  "xk08": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2008",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-08-159004/d10k.htm",
+   "date": "2008"
+  },
+  "xk04": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2004",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-04-128270/d10k.htm",
+   "date": "2004"
+  },
+  "xpx": {
+   "title": "2026 Proxy Statement（DEF 14A）",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000089/nke-20260715.htm",
+   "date": "2026-07-15"
+  },
+  "xidt": {
+   "title": "Nike (NKE) Transcript: Investor Day 2026",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/nke/transcripts/780743-investor-day-2026/",
+   "date": "2026-11-17"
+  },
+  "xdec": {
+   "title": "A Decade of the Super Shoe: How Nike Redefined Speed",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/magazine/a-decade-of-the-super-shoe-how-nike-redefined-speed",
+   "date": "2026-10-09"
+  },
+  "xair": {
+   "title": "Nike Air Has Scaled Across Sports for Decades. Its Next Era Is Infinite.",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/magazine/how-nike-made-tuned-air",
+   "date": "2026-11-16"
+  },
+  "xfly": {
+   "title": "Nike Launches Next Generation of Flyknit for Footwear",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/newsroom/releases/next-generation-flyknit-footwear-official-images",
+   "date": "2018-03-26"
+  },
+  "xlab": {
+   "title": "Inside the Nike Sport Research Lab, LeBron James Innovation Center",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/newsroom/releases/inside-the-nike-sports-research-lab-lebron-james-innovation-center",
+   "date": "2021-10-04"
+  },
+  "xsus": {
+   "title": "FY25 NIKE, Inc. Sustainability Data",
+   "publisher": "NIKE, Inc.",
+   "url": "https://nmp.about.nike.com/originals/about/prod/20d90bce-6267-41b9-94e9-c6b2b898fc45/FY25_NIKE,-Inc.-Sustainability-Data-1.pdf?s=0c1e7dd731fc605d0a7029c07fca209c3997fdfa9f1fc4ca629c778416ceef75&dl=0",
+   "date": "2026-09"
+  },
+  "xsw": {
+   "title": "The Nike Swoosh Logo: From Humble Beginnings to Global Icon",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/magazine/nike-swoosh-logo-history",
+   "date": null
+  },
+  "xwk": {
+   "title": "Nike, Inc.",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+   "date": null
+  },
+  "xwpk": {
+   "title": "Phil Knight",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Phil_Knight",
+   "date": null
+  },
+  "xwva": {
+   "title": "Nike Vaporfly and Tokyo 2020 Olympics controversy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nike_Vaporfly_and_Tokyo_2020_Olympics_controversy",
+   "date": null
+  },
+  "xvn": {
+   "title": "Vietnam remains Nike's largest global manufacturing base for 4th year in row",
+   "publisher": "The Investor",
+   "url": "https://theinvestor.vn/vietnam-remains-nikes-largest-global-manufacturing-base-for-4th-year-in-row-d19609.html",
+   "date": "2026-07-23"
+  },
+  "xft": {
+   "title": "豐泰企業（公司官網簡介）",
+   "publisher": "豐泰企業",
+   "url": "https://www.fengtay.com/tw/about/nation/3",
+   "date": null
+  },
+  "xadi": {
+   "title": "adidas reports record revenues in 2025 and launches share buyback",
+   "publisher": "adidas（EQS News）",
+   "url": "https://www.eqs-news.com/news/ad-hoc/adidas-reports-record-revenues-in-2025-and-launches-share-buyback/df781302-785e-4a5b-9ac6-e9104be025eb_en",
+   "date": "2026-01"
+  },
+  "xdeck": {
+   "title": "Deckers Brands Reports Fourth Quarter and Full Fiscal Year 2026 Financial Results",
+   "publisher": "Deckers Brands",
+   "url": "https://ir.deckers.com/news-events/press-releases/detail/656/deckers-brands-reports-fourth-quarter-and-full-fiscal-year-2026-financial-results",
+   "date": "2026-05-21"
+  },
+  "xon": {
+   "title": "On Announces Fourth Quarter and Full Year Results",
+   "publisher": "On",
+   "url": "https://press.on-running.com/on-announces-fourth-quarter-and-full-year-results-and-the-filing-of-its-annual-report-on-form-20-f-for-2025",
+   "date": "2026-03-03"
+  },
+  "xnalc": {
+   "title": "Nike opens largest distribution center in Memphis",
+   "publisher": "FreightWaves",
+   "url": "https://www.freightwaves.com/news/nike-opens-largest-distribution-center-in-memphis",
+   "date": "2015-06"
+  },
+  "xfour": {
+   "title": "Nike ups its return-to-office policy from 3 days to 4",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2023/10/20/nike-changes-return-to-office-policy-four-days/",
+   "date": "2023-10-20"
+  },
+  "xbend": {
+   "title": "Nike stock has worst day on record, wiping out $28 billion in value",
+   "publisher": "The Bulletin（轉載 The Oregonian）",
+   "url": "https://bendbulletin.com/?p=446434",
+   "date": "2024-06-28"
+  },
+  "xcmc": {
+   "title": "NIKE (NKE) - Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/nike/marketcap/",
+   "date": "2026-12-31"
+  },
+  "xst": {
+   "title": "The Nike Controversy（Phil Knight 1998 年演講摘錄）",
+   "publisher": "Stanford University",
+   "url": "https://web.stanford.edu/class/e297c/trade_environment/wheeling/hnike.html",
+   "date": null
+  },
+  "xkib": {
+   "title": "Dong Nai woos Korean investors",
+   "publisher": "International Business Times Korea",
+   "url": "https://kr.ibtimes.com/dong-nai-south-korean-investment-vietnam-105104",
+   "date": "2026-11-02"
+  },
+  "xpace": {
+   "title": "NIKE, Inc. Announces Changes to Its Operating Model",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/newsroom/releases/nike-inc-corporate-announcement-october-1-2026",
+   "date": "2026-10-01"
+  },
+  "xrte": {
+   "title": "Nike will cut around 1,400 jobs in efficiency push",
+   "publisher": "RTÉ（Reuters）",
+   "url": "https://www.rte.ie/news/business/2026/0424/1569902-nike-to-cut-1-400-jobs/",
+   "date": "2026-04-24"
+  },
+  "xjd": {
+   "title": "JD Sports Stock: Nike's Slow Turnaround Is Dragging Down the UK Retail Giant",
+   "publisher": "Kalkine",
+   "url": "https://kalkine.co.uk/news/retail/jd-sports-stock-nikes-slow-turnaround-is-dragging-down-the-uk-retail-giant",
+   "date": "2026"
+  },
+  "xk96": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 1996",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-96-000014/10-K.txt",
+   "date": "1996-08"
+  },
+  "xk05": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2005",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000950124-05-004551/v10583e10vk.htm",
+   "date": "2005"
+  },
+  "xcu": {
+   "title": "What makes the world's fastest shoe so fast? New study provides insight",
+   "publisher": "CU Boulder Today",
+   "url": "https://www.colorado.edu/today/node/31245",
+   "date": "2018-11-20"
+  },
+  "xpmc": {
+   "title": "A Comparison of the Energetic Cost of Running in Marathon Racing Shoes",
+   "publisher": "Sports Medicine（PMC）",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856879",
+   "date": "2018"
+  },
+  "xrec": {
+   "title": "Full Circle: How Air Is Reborn With In-House Recycling",
+   "publisher": "Nike",
+   "url": "https://www.nike.com/a/making-nike-air-with-in-house-recycling",
+   "date": null
+  },
+  "xsmi": {
+   "title": "The High-Tech, Minimalist Sock Shoe",
+   "publisher": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/legacy_blog/the-high-tech-minimalist-sock-shoe/",
+   "date": "2012"
+  },
+  "xben": {
+   "title": "Find Your Fit: Benefits",
+   "publisher": "Nike Careers",
+   "url": "https://jobs.nike.com/benefits",
+   "date": null
+  },
+  "xabt": {
+   "title": "About NIKE, Inc.（領導團隊與據點）",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/company",
+   "date": null
+  },
+  "xnyc": {
+   "title": "Nike's New NYC Flagship Is the Face of Living Retail",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/newsroom/releases/nike-nyc-house-of-innovation-000",
+   "date": "2018-11-14"
+  },
+  "xelc": {
+   "title": "Nike European Logistics Campus in Belgium",
+   "publisher": "Port Economics, Management and Policy",
+   "url": "https://porteconomicsmanagement.org/pemp/contents/part12/nike-european-logistics-center-belgium/",
+   "date": null
+  },
+  "xbel": {
+   "title": "Nike台北101旗艦店5重點：許光漢球鞋穿搭藏「這細節」",
+   "publisher": "儂儂 Bella",
+   "url": "https://www.bella.tw/articles/news/57348/greg-hsu-nike-taipei-101-store",
+   "date": "2026-04-16"
+  },
+  "xfx": {
+   "title": "Foreign Exchange Rates - G.5A Annual",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/g5a/current/",
+   "date": "2026-01-05"
+  },
+  "xanta": {
+   "title": "ANTA Sports Releases Full Year 2025 Financial Results with Record Revenue but Lower Profit",
+   "publisher": "Footwear Magazine",
+   "url": "https://footwearmagazine.com/anta-sports-releases-full-year-2025-financial-results-record-revenu-lower-profit/",
+   "date": "2026-03"
+  },
+  "xasi": {
+   "title": "Asics reports strong full year 2025 results",
+   "publisher": "World Footwear",
+   "url": "https://www.worldfootwear.com/news/asics-reports-strong-full-year-2025-results/11279.html",
+   "date": "2026-02"
+  },
+  "xrt": {
+   "title": "Nike-owned NFT wearables startup RTFKT is winding down",
+   "publisher": "The Block",
+   "url": "https://www.theblock.co/post/329097/nike-owned-nft-wearables-startup-rtfkt-is-winding-down",
+   "date": "2024-12-02"
+  },
+  "xesp": {
+   "title": "How college student Carolyn Davidson created the Nike Swoosh",
+   "publisher": "ESPN",
+   "url": "https://www.espn.com/espn/story/_/id/16286876/how-college-student-carolyn-davidson-created-nike-swoosh",
+   "date": "2016"
+  },
+  "xtl": {
+   "title": "Nike Inc. Company Timeline: 50 Years of Innovation",
+   "publisher": "Yahoo（WWD）",
+   "url": "https://news.yahoo.com/nike-inc-company-timeline-50-040112578.html",
+   "date": "2022-05-16"
+  },
+  "xsi": {
+   "title": "Nike's Race-Day System of Speed Is for Every Runner",
+   "publisher": "Sports Illustrated",
+   "url": "https://www.si.com/fannation/sneakers/off-court/nike-race-day-system-of-speed-is-for-every-runner",
+   "date": "2026-09-30"
+  },
+  "xsf": {
+   "title": "豐泰 ( 9910 ) - NIKE 的最佳拍檔",
+   "publisher": "股感 StockFeel",
+   "url": "https://www.stockfeel.com.tw/?p=92295",
+   "date": null
+  },
+  "xxmy": {
+   "title": "台灣運動用品供應鏈 2026：Nike 調整拉長，代工廠誰先回溫？",
+   "publisher": "喵宇宙 xmy.tw",
+   "url": "https://xmy.tw/articles/taiwan-sportswear-supply-chain-2026",
+   "date": "2026-11-18"
+  }
+ }
+}

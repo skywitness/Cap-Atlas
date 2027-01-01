@@ -1,0 +1,1123 @@
+{
+ "slug": "spotify",
+ "sites": {
+  "intro": "營運總部在斯德哥爾摩，員工最多的地方卻是美國。Spotify 沒有工廠，也沒有自己的機房，據點幾乎都是辦公室，有些還附錄音室。2026 年 12 月宣布，人才要集中到斯德哥爾摩、倫敦、聖保羅、紐約、新加坡與洛杉磯。",
+  "items": [
+   {
+    "name": "全球營運總部",
+    "city": "斯德哥爾摩",
+    "country": "瑞典",
+    "lat": 59.334,
+    "lng": 18.066,
+    "kind": "總部",
+    "body": "租了約 4 萬平方公尺，2025 年底實際使用約一半，其餘轉租。會議室用熱門歌單命名，還有卡拉 OK 室。",
+    "src": [
+     "xf20",
+     "xlsto"
+    ]
+   },
+   {
+    "name": "紐約辦公室",
+    "city": "紐約",
+    "country": "美國",
+    "lat": 40.71,
+    "lng": -74.012,
+    "kind": "辦公室",
+    "body": "租用面積約 5.5 萬平方公尺，比總部還大，實際使用約三分之二。美國全境平均有 3,466 名員工。",
+    "src": [
+     "xf20",
+     "xlny"
+    ]
+   },
+   {
+    "name": "倫敦辦公室",
+    "city": "倫敦",
+    "country": "英國",
+    "lat": 51.511,
+    "lng": -0.122,
+    "kind": "研發",
+    "body": "美國與瑞典以外的主要技術據點之一，設有錄音室與藝人休息室。英國平均有 887 名員工。",
+    "src": [
+     "xllon",
+     "xf20"
+    ]
+   },
+   {
+    "name": "哥德堡辦公室",
+    "city": "哥德堡",
+    "country": "瑞典",
+    "lat": 57.706,
+    "lng": 11.965,
+    "kind": "研發",
+    "body": "最早的開發據點之一，規模小，負責開發部分核心的用戶功能。",
+    "src": [
+     "xlgot"
+    ]
+   },
+   {
+    "name": "波士頓研發中心",
+    "city": "波士頓",
+    "country": "美國",
+    "lat": 42.36,
+    "lng": -71.06,
+    "kind": "研發",
+    "body": "美國東岸的研發中心，位在市中心的 Center Plaza，附有舞台與樂團練習室。",
+    "src": [
+     "xlbos"
+    ]
+   },
+   {
+    "name": "洛杉磯園區",
+    "city": "洛杉磯",
+    "country": "美國",
+    "lat": 34.033,
+    "lng": -118.232,
+    "kind": "辦公室",
+    "body": "由藝術區的舊倉庫改建，是和唱片公司、影視與 Podcast 圈往來的主要據點。",
+    "src": [
+     "xlla",
+     "xdec"
+    ]
+   },
+   {
+    "name": "聖保羅辦公室",
+    "city": "聖保羅",
+    "country": "巴西",
+    "lat": -23.57,
+    "lng": -46.69,
+    "kind": "辦公室",
+    "body": "拉丁美洲最大的據點。拉丁美洲占 2025 年底每月使用者的 21%，一年成長 10%。",
+    "src": [
+     "xlsao",
+     "xf20"
+    ]
+   },
+   {
+    "name": "邁阿密辦公室",
+    "city": "邁阿密",
+    "country": "美國",
+    "lat": 25.801,
+    "lng": -80.199,
+    "kind": "辦公室",
+    "body": "位在塗鴉藝術出名的 Wynwood 區，公司把它當成接近拉丁裔音樂人與電子音樂圈的據點。",
+    "src": [
+     "xlmia"
+    ]
+   },
+   {
+    "name": "柏林辦公室",
+    "city": "柏林",
+    "country": "德國",
+    "lat": 52.525,
+    "lng": 13.39,
+    "kind": "研發",
+    "body": "德國最大的辦公室。2026 年 12 月，公司提議縮小在德國的工程團隊，要先和員工代表會協商。",
+    "src": [
+     "xlber",
+     "xdec"
+    ]
+   },
+   {
+    "name": "阿姆斯特丹辦公室",
+    "city": "阿姆斯特丹",
+    "country": "荷蘭",
+    "lat": 52.37,
+    "lng": 4.895,
+    "kind": "辦公室",
+    "body": "2026 年 12 月提議關閉。公司沒有透露當地有多少員工。",
+    "src": [
+     "xnl",
+     "xdec"
+    ]
+   },
+   {
+    "name": "盧森堡註冊地",
+    "city": "盧森堡市",
+    "country": "盧森堡",
+    "lat": 49.609,
+    "lng": 6.126,
+    "kind": "辦公室",
+    "body": "控股公司 Spotify Technology S.A. 登記在這裡，年報說當地沒有不動產與設備。",
+    "src": [
+     "xf20"
+    ]
+   },
+   {
+    "name": "新加坡辦公室",
+    "city": "新加坡",
+    "country": "新加坡",
+    "lat": 1.297,
+    "lng": 103.852,
+    "kind": "辦公室",
+    "body": "2013 年進入新加坡，是亞洲的主要據點，公司網站說約有 90 名員工。",
+    "src": [
+     "xlsin"
+    ]
+   },
+   {
+    "name": "東京辦公室",
+    "city": "東京",
+    "country": "日本",
+    "lat": 35.66,
+    "lng": 139.7,
+    "kind": "辦公室",
+    "body": "在澀谷，服務全球第二大音樂市場。2026 年 12 月辦了兩天演唱會，慶祝進入日本十年。",
+    "src": [
+     "xltyo",
+     "xsost"
+    ]
+   },
+   {
+    "name": "孟買辦公室",
+    "city": "孟買",
+    "country": "印度",
+    "lat": 19.067,
+    "lng": 72.868,
+    "kind": "辦公室",
+    "body": "2019 年進入印度後的總部。公司說印度是使用人數最多的市場之一，付費用戶四年成長為七倍。",
+    "src": [
+     "xlbom",
+     "xinv"
+    ]
+   },
+   {
+    "name": "台北辦公室",
+    "city": "台北",
+    "country": "台灣",
+    "lat": 25.041,
+    "lng": 121.566,
+    "kind": "辦公室",
+    "body": "在忠孝東路，公司說是台灣第八高的大樓，負責華語流行音樂與在地合作。",
+    "src": [
+     "xltpe"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "推薦系統：把歌排成一張星圖",
+   "tag": "推薦演算法",
+   "lead": "把每首歌、每個聽眾變成地圖上的一個點，靠得越近，越可能是你想聽的。",
+   "body": "曲庫有 1 億多首歌，沒有人聽得完。Spotify 先看行為：誰聽了什麼、哪些歌被放進同一張歌單、哪裡被跳過；再分析歌曲本身的特徵。算完之後，每首歌與每位聽眾都換成一長串數字，像座標一樣落在同一個空間裡，相似的會靠在一起。推薦時不必重算整個曲庫，用自家的搜尋工具 Voyager 找出離你最近的一批，再排出先後順序。你收藏、跳過或搜尋，座標就跟著移動。幫小孩放的兒歌也會影響結果，所以 App 可以把某些歌排除在外，熱門歌單也仍有編輯挑選。",
+   "why": "聽得滿意就會更常打開，也更願意付費。公司說，2026 年換上自家訓練的大型品味模型後，自動播放的歌被收藏的次數增加 9%。",
+   "diagram": null,
+   "src": [
+    "xf20",
+    "xtt",
+    "xvoy",
+    "xrec",
+    "xinv"
+   ]
+  },
+  {
+   "name": "按下去就有聲音：邊下載邊播放",
+   "tag": "串流傳輸",
+   "lead": "歌不是整首抓完才播，先拿到開頭一小段就出聲，其餘邊聽邊補。",
+   "body": "按下播放時，App 先查裝置裡有沒有存過這首歌，有就直接播。沒有的話，先向伺服器要開頭一段，一到就開始放，同時下載後面的部分；快播完時，下一首已經在抓。歌曲檔放在離聽眾較近的傳輸節點，少繞遠路。2014 年，Spotify 工程師 Gunnar Kreitz 公開的數字是，從按下到出聲的中位數只要 0.265 秒，過半的資料直接來自裝置暫存。早期為了省伺服器，還會向其他用戶的電腦抓歌，同年停用。代價是暫存會占空間，音質越高，要傳的資料越多。",
+   "why": "Spotify 的創業想法就是比盜版方便，等太久就輸了。供歌也不貴：2025 年總收聽時數多 11%，付費版的供歌傳輸成本只增加 2,300 萬歐元。",
+   "diagram": {
+    "type": "flow",
+    "title": "按下播放後的一瞬間",
+    "steps": [
+     {
+      "icon": "phone",
+      "label": "按下播放",
+      "note": "App 先找裝置裡的暫存"
+     },
+     {
+      "icon": "server",
+      "label": "要開頭一段",
+      "note": "向最近的節點拿第一小塊"
+     },
+     {
+      "icon": "headphones",
+      "label": "立刻出聲",
+      "note": "2014 年中位數 0.265 秒"
+     },
+     {
+      "icon": "conveyor",
+      "label": "補上後面",
+      "note": "邊播邊下載其餘部分"
+     },
+     {
+      "icon": "vinyl",
+      "label": "預抓下一首",
+      "note": "快播完時就先準備好"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "xkth",
+    "xcdn",
+    "xtcp",
+    "xloss",
+    "xf20"
+   ]
+  },
+  {
+   "name": "AI DJ：會講話的私人電台",
+   "tag": "語音合成與生成式 AI",
+   "lead": "AI 幫你挑歌，再用合成的人聲介紹藝人與歌曲，像自己專屬的電台主持人。",
+   "body": "2023 年 2 月推出，把三種技術接在一起。推薦系統先排出適合你的歌；語言模型（推出時用 OpenAI 的技術）協助音樂編輯，把歌曲背景寫成短評；語音合成再把文字唸出來，技術來自 2022 年買下的 Sonantic。最早的聲音取自員工 Xavier Jernigan，他主持過 Spotify 的晨間節目。不喜歡就按一下換曲風。2026 年 11 月又多了九種聲音，也可以關掉旁白。限制是只給付費會員，公布的語言裡沒有中文。",
+   "why": "DJ 是付費版才有的功能，讓免費聽眾多一個升級的理由。公司說它是最受歡迎的付費功能之一，換上新模型後，用戶和 DJ 的互動多了近 20%。",
+   "diagram": {
+    "type": "hub",
+    "title": "一段 DJ 旁白是怎麼來的",
+    "center": {
+     "icon": "mic",
+     "label": "AI DJ"
+    },
+    "spokes": [
+     {
+      "icon": "graph",
+      "label": "推薦系統",
+      "note": "依聽歌紀錄挑出下一批歌"
+     },
+     {
+      "icon": "book",
+      "label": "音樂編輯",
+      "note": "提供歌曲與藝人的背景"
+     },
+     {
+      "icon": "chat",
+      "label": "語言模型",
+      "note": "把資料寫成幾句短評"
+     },
+     {
+      "icon": "radio",
+      "label": "語音合成",
+      "note": "用真人聲線把短評唸出來"
+     }
+    ]
+   },
+   "src": [
+    "xdj",
+    "xdjv",
+    "xtca",
+    "xinv"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以下是 Spotify 徵才網站、年報與 2025 年影響力報告公布的全球福利，細節依各國法規調整。瑞典等國另有法定福利，不列在這裡。",
+  "items": [
+   {
+    "cat": "育兒與家庭",
+    "title": "全薪育嬰假",
+    "value": "6 個月",
+    "body": "全球一致的標準，不分性別。可以拆成幾段，在孩子滿三歲前用完。",
+    "src": [
+     "xben",
+     "xhr",
+     "ximp"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "收養與生育補助",
+    "value": null,
+    "body": "公司補助收養、生育治療與生育力保存，例如先凍卵備用。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "自己選現金或股票",
+    "value": null,
+    "body": "獎酬可以自行分配，在現金、股票選擇權與限制型股票之間調整比例。",
+    "src": [
+     "xben",
+     "xf20"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "自選工作地點",
+    "value": null,
+    "body": "2021 年起，多數員工可以選辦公室、共享空間或在家。2026 年 12 月宣布要修改，增加團隊見面的時間。",
+    "src": [
+     "xf20",
+     "xdec"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "全公司一起休一週",
+    "value": "1 週",
+    "body": "每年底的 Wellness Week，全公司同時停工讓大家休息，2025 年是第五年。另有彈性國定假日。",
+    "src": [
+     "ximp",
+     "xf20"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "志工假",
+    "value": "1 天",
+    "body": "每年一天有薪假，到自己選的非營利組織服務。2025 年員工累計超過 5,600 小時。",
+    "src": [
+     "xf20",
+     "ximp"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "心理健康計畫",
+    "value": null,
+    "body": "內部計畫叫 Heart & Soul，2025 年加入新的心理健康平台，提供諮商與教練。",
+    "src": [
+     "xf20",
+     "xben"
+    ]
+   },
+   {
+    "cat": "員工優惠",
+    "title": "演唱會與健身補助",
+    "value": null,
+    "body": "Live Mix 補助可以拿去買演唱會或音樂祭門票、做 spa、上健身課，另送 Premium 帳號。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "捐款由公司加碼",
+    "value": "1.5 萬美元",
+    "body": "員工捐給非營利組織，公司跟著捐，每人每年加碼上限 1.5 萬美元。",
+    "src": [
+     "xben",
+     "ximp"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "Alphabet 的 YouTube Music",
+   "country": "美國",
+   "field": "音樂串流",
+   "body": "成長最快的對手，在中東與北非已是第一。訂 YouTube Premium 就附贈。",
+   "metric": {
+    "label": "2025 年底全球付費用戶占比（MIDiA 估計）",
+    "value": "12.4%"
+   },
+   "src": [
+    "xmid"
+   ]
+  },
+  {
+   "name": "蘋果的 Apple Music",
+   "country": "美國",
+   "field": "音樂串流",
+   "body": "2020 年底占 18.4%，是當時的第二名。蘋果也掌管 App Store，Spotify 曾到歐盟告它。",
+   "metric": {
+    "label": "2025 年底全球付費用戶占比（MIDiA 估計）",
+    "value": "12.6%"
+   },
+   "src": [
+    "xmid",
+    "xapl"
+   ]
+  },
+  {
+   "name": "騰訊音樂",
+   "country": "中國",
+   "field": "音樂串流",
+   "body": "旗下有 QQ 音樂。全球第二大，用戶幾乎都在中國，而 Spotify 沒有進入中國。兩家公司互相持股。",
+   "metric": {
+    "label": "2025 年底全球付費用戶占比（MIDiA 估計）",
+    "value": "13.8%"
+   },
+   "src": [
+    "xmid",
+    "xwiki",
+    "xf20"
+   ]
+  },
+  {
+   "name": "亞馬遜的 Amazon Music",
+   "country": "美國",
+   "field": "音樂串流與有聲書",
+   "body": "全球第五，2025 年占比下滑。旗下的 Audible 也是 Spotify 做有聲書時要面對的老牌業者。",
+   "metric": {
+    "label": "2025 年底全球付費用戶占比（MIDiA 估計）",
+    "value": "8.5%"
+   },
+   "src": [
+    "xmid",
+    "xf20"
+   ]
+  },
+  {
+   "name": "KKBOX",
+   "country": "台灣",
+   "field": "台灣音樂串流",
+   "body": "台灣本土平台，華語歌曲較齊全。2025 年個人方案每月 149 元，比 Spotify 便宜。",
+   "metric": {
+    "label": "2022 年台灣付費平台使用率（文策院，可複選）",
+    "value": "34%"
+   },
+   "src": [
+    "xtw13",
+    "xtwb",
+    "xtnl"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "兩位創辦人掌控投票權。他們的股票另附不能轉讓、沒有分紅權的受益憑證，Lorentzon 有 40.5% 投票權，Ek 有 28.8%。騰訊的持股也全權委託 Ek 投票，年報因此把它算進 Ek 的 13.9%；下表的 5.8% 是扣掉騰訊後自行計算的經濟持股。",
+  "asOf": "2026-09-30",
+  "items": [
+   {
+    "name": "Martin Lorentzon",
+    "type": "創辦人",
+    "pct": 9.3,
+    "note": "共同創辦人，2025-12-31"
+   },
+   {
+    "name": "騰訊",
+    "type": "公司",
+    "pct": 8.1,
+    "note": "含騰訊音樂持股，2025-12-31"
+   },
+   {
+    "name": "Daniel Ek",
+    "type": "創辦人",
+    "pct": 5.8,
+    "note": "執行董事長，2025-12-31"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 5.29,
+    "note": "2026-09-30"
+   },
+   {
+    "name": "Baillie Gifford",
+    "type": "機構",
+    "pct": 3.67,
+    "note": "蘇格蘭基金公司，2026-09-30"
+   },
+   {
+    "name": "T. Rowe Price",
+    "type": "機構",
+    "pct": 2.79,
+    "note": "2026-09-30"
+   },
+   {
+    "name": "摩根士丹利投資管理",
+    "type": "機構",
+    "pct": 2.35,
+    "note": "2026-09-30"
+   }
+  ],
+  "src": [
+   "xf20",
+   "xown"
+  ]
+ },
+ "capital": {
+  "intro": "Spotify 幾乎不蓋東西，資本支出只花在辦公室與資訊設備，研發才是大筆開銷。2023 年裁員後，研發費用連兩年下降。公司從未發過現金股利，2025 年起才大舉買回自家股票，2026 年前三季又買了 8.65 億歐元。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": 10.8,
+    "capex": 1.0,
+    "buyback": 1.1,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2022",
+    "rnd": 14.6,
+    "capex": 0.3,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 18.7,
+    "capex": 0.1,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 16.1,
+    "capex": 0.2,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 15.7,
+    "capex": 0.7,
+    "buyback": 5.0,
+    "dividend": 0
+   }
+  ],
+  "note": "曆年制，由歐元依歐洲央行當年平均匯率自行換算。2022 年買回 200 萬歐元，四捨五入為 0。2021 年買回金額由計畫累計額扣除其他年度推算。為了發給員工而向子公司買回的股票不計。",
+  "src": [
+   "xf20",
+   "xf24",
+   "xk6",
+   "xsa",
+   "xsacf",
+   "xecb"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2020",
+   "name": "Megaphone",
+   "value": 2.2,
+   "body": "替別家 Podcast 託管節目、插播廣告。當時公布 2.35 億美元，入帳 1.95 億歐元。",
+   "src": [
+    "xf2020",
+    "xf20",
+    "xhist",
+    "xecb"
+   ]
+  },
+  {
+   "year": "2020",
+   "name": "The Ringer",
+   "value": 1.9,
+   "body": "美國體育與流行文化媒體，部分節目有影片版，2026 年起也在美國的 Netflix 播出。",
+   "src": [
+    "xf2020",
+    "xnf",
+    "xecb"
+   ]
+  },
+  {
+   "year": "2019",
+   "name": "Gimlet Media",
+   "value": 1.9,
+   "body": "Podcast 製作公司，和 Anchor 同一天宣布，是 Spotify 進軍 Podcast 的起點。",
+   "src": [
+    "xf2020",
+    "xhist",
+    "xecb"
+   ]
+  },
+  {
+   "year": "2019",
+   "name": "Anchor",
+   "value": 1.5,
+   "body": "讓一般人製作與上架 Podcast 的工具，後來併入 Spotify for Creators。",
+   "src": [
+    "xf2020",
+    "xhist",
+    "xecb"
+   ]
+  },
+  {
+   "year": "2022",
+   "name": "Findaway",
+   "value": 1.2,
+   "body": "有聲書發行商，成為 Spotify 賣有聲書的基礎。",
+   "src": [
+    "xtca",
+    "xhist",
+    "xecb"
+   ]
+  },
+  {
+   "year": "2022",
+   "name": "Sonantic",
+   "value": 1.0,
+   "body": "語音合成公司，曾幫電影《捍衛戰士：獨行俠》重現演員方基墨的聲音，後來用在 AI DJ。",
+   "src": [
+    "xtca",
+    "xdj",
+    "xecb"
+   ]
+  },
+  {
+   "year": "2014",
+   "name": "The Echo Nest",
+   "value": 0.7,
+   "body": "音樂分析公司。當年外傳 1 億美元，盧森堡文件顯示只有 4,970 萬歐元。",
+   "src": [
+    "xecho"
+   ]
+  },
+  {
+   "year": "2017",
+   "name": "騰訊音樂股權",
+   "value": null,
+   "body": "和騰訊音樂交換少數股權。2025 年底仍持有約 9%，帳上價值 21.1 億歐元。",
+   "src": [
+    "xf20",
+    "xhist"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "Spotify 沒有自己的機房與工廠，碳排放幾乎全來自供應商。2021 年喊出 2030 年淨零，年報說這個目標正在重新評估。",
+  "items": [
+   {
+    "label": "2025 年溫室氣體總排放",
+    "value": "20.3 萬公噸",
+    "note": "比 2024 年多 3.9%",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "label": "來自供應鏈的比例",
+    "value": "97.9%",
+    "note": "範疇三，以採購的商品與服務為主",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "label": "雲端運算的排放",
+    "value": "5.6 萬公噸",
+    "note": "約占總排放 27%，自行計算",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "label": "行銷活動的排放",
+    "value": "4.8 萬公噸",
+    "note": "2025 年，比 2024 年多約一成",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "label": "每百萬歐元營收的排放",
+    "value": "12 公噸",
+    "note": "2025 年，和 2024 年持平",
+    "src": [
+     "ximp"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "一首歌被播一次，歌手拿多少錢？",
+   "a": "沒有固定價。Spotify 把音樂收入約三分之二放進一個池子，再看每首歌占總播放量多少來分。公司說，全站每 100 萬次播放裡占到 1 次的藝人，2025 年平均產生 1.1 萬美元以上。錢先付給唱片公司，歌手實拿多少看合約。一年播放不到 1,000 次的歌分不到。",
+   "src": [
+    "xlcf",
+    "xlcp",
+    "xtrk"
+   ]
+  },
+  {
+   "q": "免費版和付費版差在哪？",
+   "a": "免費版會插播廣告，音樂不能下載離線聽。付費版沒有廣告、可以下載，部分市場還有無損音質與 AI DJ。台灣從 2025 年 9 月起，個人方案每月 168 元、學生 88 元、兩人同住的雙人方案 228 元、最多六人的家庭方案 298 元。Podcast 兩種版本都能下載。",
+   "src": [
+    "xf20",
+    "xtwb",
+    "xtwp",
+    "xdj",
+    "xwiki"
+   ]
+  },
+  {
+   "q": "Spotify 是哪一國的公司？",
+   "a": "創辦人是瑞典人，營運總部在斯德哥爾摩；控股公司登記在盧森堡；股票在紐約證交所掛牌。員工最多的是美國，2025 年平均 3,466 人，瑞典 1,271 人，美國也貢獻 38% 的營收。不過兩位瑞典創辦人合計握有近七成投票權，方向還是他們說了算。",
+   "src": [
+    "xf20"
+   ]
+  },
+  {
+   "q": "AI 做的歌會不會塞滿歌單？",
+   "a": "Spotify 不禁止 AI 歌曲，但會把洗版的移出推薦，2026 年到 10 月為止處理了 5,000 多萬首。公司認為身分是 AI 生成的藝人會掛上標章，預設不進推薦。它也在開發正版的 AI 翻唱工具，只能改編同意參加的藝人。公司承認，光靠偵測技術抓不完。",
+   "src": [
+    "xslop",
+    "xai"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "名字是聽錯來的",
+   "body": "Ek 說，這個字源自他聽錯 Lorentzon 講的某個詞。兩人後來才補上解釋：spot（發現）加 identify（辨識）。",
+   "src": [
+    "xhist"
+   ]
+  },
+  {
+   "title": "十首歌全是安靜",
+   "body": "2014 年，樂團 Vulfpeck 上架無聲專輯，請歌迷睡覺時循環播放。專輯後來被下架，樂團仍領到約 2 萬美元，拿去辦免費巡演。",
+   "src": [
+    "xslp"
+   ]
+  },
+  {
+   "title": "太隨機，反而被罵不隨機",
+   "body": "早期的隨機播放是真的隨機，偶爾連放同一位歌手，用戶就抱怨。2014 年改成刻意把同一歌手分開。設定裡後來也放回完全隨機的選項。",
+   "src": [
+    "xshu",
+    "xrec"
+   ]
+  },
+  {
+   "title": "執行長管過 µTorrent",
+   "body": "2006 年，Ek 曾短暫擔任檔案下載軟體 µTorrent 的執行長。軟體作者 Ludvig Strigeus 後來成為 Spotify 工程師。",
+   "src": [
+    "xek"
+   ]
+  },
+  {
+   "title": "老聖誕歌破 10 億次",
+   "body": "1957 年的〈Jingle Bell Rock〉發行 67 年後才累積 10 億次播放，是跨過這道門檻的歌裡最老的一首。",
+   "src": [
+    "xbc"
+   ]
+  }
+ ],
+ "sources": {
+  "xf20": {
+   "title": "Form 20-F 2025 年度年報",
+   "publisher": "Spotify Technology S.A.",
+   "url": "https://s29.q4cdn.com/175625835/files/doc_financials/2025/q4/Spotify-20-F-Filing.pdf",
+   "date": "2026-02-10"
+  },
+  "xf24": {
+   "title": "Form 20-F 2024 年度年報（Music Business Worldwide 收錄）",
+   "publisher": "Spotify Technology S.A.",
+   "url": "https://musicbusinessworldwide.com/files/2025/02/8afe1e0f-192e-43ad-b8d1-aa947b389577.pdf",
+   "date": "2025-02-05"
+  },
+  "xf2020": {
+   "title": "Form 20-F 2020 年度年報",
+   "publisher": "Spotify Technology S.A.（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1639920/000163992021000006/ck0001639920-20201231.htm",
+   "date": null
+  },
+  "xsa": {
+   "title": "Spotify Technology (SPOT) Income Statement",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/spot/financials/income-statement/",
+   "date": null
+  },
+  "xsacf": {
+   "title": "Spotify Technology (SPOT) Cash Flow Statement",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/spot/financials/cash-flow-statement/",
+   "date": null
+  },
+  "xk6": {
+   "title": "Form 6-K 2026 年第三季報告",
+   "publisher": "Spotify Technology S.A.",
+   "url": "https://s29.q4cdn.com/175625835/files/content_files/Q3-2026-6K-Filing.pdf",
+   "date": "2026-10-22"
+  },
+  "xecb": {
+   "title": "Euro foreign exchange reference rates: US dollar, annual average（EXR.A.USD.EUR.SP00.A）",
+   "publisher": "歐洲央行",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.USD.EUR.SP00.A?format=csvdata",
+   "date": null
+  },
+  "xlcf": {
+   "title": "Loud & Clear: Your Questions, Answered",
+   "publisher": "Spotify",
+   "url": "https://loudandclear.byspotify.com/faq/",
+   "date": "2026-03-11"
+  },
+  "xlcp": {
+   "title": "Loud & Clear: The Process",
+   "publisher": "Spotify",
+   "url": "https://loudandclear.byspotify.com/process/",
+   "date": "2026-03-11"
+  },
+  "xtrk": {
+   "title": "Track monetization eligibility",
+   "publisher": "Spotify for Artists",
+   "url": "https://support.spotify.com/us/artists/article/track-monetization-eligibility/",
+   "date": null
+  },
+  "xhist": {
+   "title": "History of Spotify",
+   "publisher": "維基百科",
+   "url": "https://en.wikipedia.org/wiki/History_of_Spotify",
+   "date": null
+  },
+  "xwiki": {
+   "title": "Spotify",
+   "publisher": "維基百科",
+   "url": "https://en.wikipedia.org/wiki/Spotify",
+   "date": null
+  },
+  "xek": {
+   "title": "Daniel Ek",
+   "publisher": "維基百科",
+   "url": "https://en.wikipedia.org/wiki/Daniel_Ek",
+   "date": null
+  },
+  "xtw13": {
+   "title": "全球最大的串流音樂服務Spotify正式登台，2000萬首音樂免費聽",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/29416/BN-ARTICLE-29416",
+   "date": "2013-09-24"
+  },
+  "xtcp": {
+   "title": "Spotify Removes Peer-To-Peer Technology From Its Desktop Client",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2014/04/17/spotify-removes-peer-to-peer-technology-from-its-desktop-client/",
+   "date": "2014-04-17"
+  },
+  "xecho": {
+   "title": "Turns out Spotify acquired The Echo Nest for just €50m",
+   "publisher": "Music Business Worldwide",
+   "url": "https://musicbusinessworldwide.com/spotify-acquired-echo-nest-just-e50m",
+   "date": "2015-05-10"
+  },
+  "xbc": {
+   "title": "The Billions Club at 10: How the World Listens Now",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-12-16/billions-club-10-years/",
+   "date": "2026-12-16"
+  },
+  "xapl": {
+   "title": "Apple calls €1.84bn EU fine 'astonishing, unprecedented' in court",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/apple-eu-fine-general-court-spotify-music-streaming",
+   "date": "2026-12-10"
+  },
+  "xinv": {
+   "title": "Spotify's 2026 Investor Day Recap: Raising Ambition for the Next Era of Media",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-05-21/investor-day-recap/",
+   "date": "2026-05-21"
+  },
+  "xai": {
+   "title": "Spotify plans Q1 2027 launch for AI covers and remixes tool, weighing $4–$5 monthly price (report)",
+   "publisher": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/spotify-plans-q1-2027-launch-for-ai-covers-and-remixes-tool-weighing-4-5-monthly-price-report/",
+   "date": "2026-10-30"
+  },
+  "xdec": {
+   "title": "An Update on December 2026 Organizational Changes",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+   "date": "2026-12-09"
+  },
+  "xtwp": {
+   "title": "Spotify Premium - Spotify (台灣)",
+   "publisher": "Spotify",
+   "url": "https://www.spotify.com/tw/premium/",
+   "date": null
+  },
+  "xtwb": {
+   "title": "Spotify宣布漲價！台灣貴多少？4大方案價格一次看…和KKBOX、YouTube Music哪個划算？",
+   "publisher": "今周刊",
+   "url": "https://www.businesstoday.com.tw/article/category/183030/post/202508250026/",
+   "date": "2025-08-28"
+  },
+  "xtnl": {
+   "title": "【圖表】台灣民眾會花多久時間聽音樂？最愛哪個付費音樂串流平台？",
+   "publisher": "關鍵評論網",
+   "url": "https://www.thenewslens.com/article/189273",
+   "date": "2023-07-27"
+  },
+  "xloss": {
+   "title": "Lossless Listening Arrives on Spotify Premium With a Richer, More Detailed Listening Experience",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2025-09-10/lossless-listening-arrives-on-spotify-premium-with-a-richer-more-detailed-listening-experience/",
+   "date": "2025-09-10"
+  },
+  "xdj": {
+   "title": "Spotify Debuts a New AI DJ, Right in Your Pocket",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/?p=21202",
+   "date": "2023-02-22"
+  },
+  "xslop": {
+   "title": "Spotify has pulled more than 50m 'AI slop and spam' tracks out of its recommendations this year",
+   "publisher": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/spotify-has-pulled-more-than-50m-ai-slop-and-spam-tracks-out-of-its-recommendations-this-year/",
+   "date": "2026-10-20"
+  },
+  "xmid": {
+   "title": "The music industry is closing in on a billion global subscribers – with Spotify out in front",
+   "publisher": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/the-music-industry-is-closing-in-on-a-billion-global-subscribers-with-spotify-out-in-front/",
+   "date": "2026-06-16"
+  },
+  "xcdn": {
+   "title": "How Spotify Aligned CDN Services for a Lightning Fast Streaming Experience",
+   "publisher": "Spotify Engineering",
+   "url": "https://engineering.atspotify.com/2020/02/how-spotify-aligned-cdn-services-for-a-lightning-fast-streaming-experience",
+   "date": "2020-02-24"
+  },
+  "xslp": {
+   "title": "Sleepify",
+   "publisher": "維基百科",
+   "url": "https://en.wikipedia.org/wiki/Sleepify",
+   "date": null
+  },
+  "xlsto": {
+   "title": "Stockholm | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/stockholm",
+   "date": null
+  },
+  "xlny": {
+   "title": "New York | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/new-york",
+   "date": null
+  },
+  "xllon": {
+   "title": "London | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/london",
+   "date": null
+  },
+  "xlgot": {
+   "title": "Gothenburg | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/gothenburg",
+   "date": null
+  },
+  "xlbos": {
+   "title": "Boston | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/boston",
+   "date": null
+  },
+  "xlla": {
+   "title": "Los Angeles | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/los-angeles",
+   "date": null
+  },
+  "xlsao": {
+   "title": "São Paulo | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/sao-paulo",
+   "date": null
+  },
+  "xlmia": {
+   "title": "Miami | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/miami",
+   "date": null
+  },
+  "xlber": {
+   "title": "Berlin | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/berlin",
+   "date": null
+  },
+  "xlsin": {
+   "title": "Singapore | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/singapore",
+   "date": null
+  },
+  "xltyo": {
+   "title": "Tokyo | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/tokyo",
+   "date": null
+  },
+  "xlbom": {
+   "title": "Mumbai | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/mumbai",
+   "date": null
+  },
+  "xltpe": {
+   "title": "Taipei | Life at Spotify",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/locations/taipei",
+   "date": null
+  },
+  "xnl": {
+   "title": "Spotify to cut 400 jobs worldwide and shut down Netherlands office",
+   "publisher": "NL Times",
+   "url": "https://nltimes.nl/2026/12/09/spotify-cut-400-jobs-worldwide-shut-netherlands-office",
+   "date": "2026-12-09"
+  },
+  "xtt": {
+   "title": "Spotify personalizes audio experiences with machine learning",
+   "publisher": "TechTarget",
+   "url": "https://www.techtarget.com/searchenterpriseai/feature/Spotify-personalizes-audio-experiences-with-machine-learning",
+   "date": "2022-04-04"
+  },
+  "xvoy": {
+   "title": "Introducing Voyager: Spotify’s New Nearest-Neighbor Search Library",
+   "publisher": "Spotify Engineering",
+   "url": "https://engineering.atspotify.com/2023/10/introducing-voyager-spotifys-new-nearest-neighbor-search-library",
+   "date": "2023-10-25"
+  },
+  "xrec": {
+   "title": "Understanding recommendations on Spotify",
+   "publisher": "Spotify Safety & Privacy Center",
+   "url": "https://www.spotify.com/us/safetyandprivacy/understanding-recommendations",
+   "date": "2026-10-23"
+  },
+  "xkth": {
+   "title": "Spotify — Behind the Scenes: A Eulogy to P2P (?)",
+   "publisher": "Gunnar Kreitz，Spotify（KTH 皇家理工學院演講投影片）",
+   "url": "https://www.kth.se/social/upload/536a05d8f2765472d425ac0a/kreitzspotify_kth_kista14.pdf",
+   "date": "2014-05-07"
+  },
+  "xdjv": {
+   "title": "Spotify’s AI DJ Gets New English and Spanish Voices",
+   "publisher": "Thurrott",
+   "url": "https://www.thurrott.com/a-i/343711/spotifys-ai-dj-gets-new-english-and-spanish-voices",
+   "date": "2026-11-10"
+  },
+  "xtca": {
+   "title": "Spotify forks out $295M for Findaway, Podsights, Chartable and Sonantic, filing reveals",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2022/07/28/spotify-forks-out-295m-for-findaway-podsights-chartable-and-sonantic-filing-reveals/",
+   "date": "2022-07-28"
+  },
+  "xben": {
+   "title": "Benefits & Perks",
+   "publisher": "Life at Spotify",
+   "url": "https://lifeatspotify.com/the-way-we-play/benefits-and-perks",
+   "date": null
+  },
+  "xhr": {
+   "title": "Navigating Regulatory Challenges in Global Benefits Design",
+   "publisher": "Spotify HR Blog",
+   "url": "https://newsroom.spotify.com/2025-03-05/navigating-regulatory-challenges-in-global-benefits-design/",
+   "date": "2025-03-05"
+  },
+  "ximp": {
+   "title": "Spotify Equity & Impact Report 2025",
+   "publisher": "Spotify",
+   "url": "https://lifeatspotify.com/reports/Spotify-Equity-Impact-Report-2025.pdf",
+   "date": null
+  },
+  "xown": {
+   "title": "Spotify Technology SA (SPOT) Ownership",
+   "publisher": "Investing.com",
+   "url": "https://uk.investing.com/equities/spotify-technology-ownership",
+   "date": "2026-09-30"
+  },
+  "xshu": {
+   "title": "Why Spotify's Shuffle Feature Isn't Truly Random (And How To Fix It)",
+   "publisher": "SlashGear",
+   "url": "https://www.slashgear.com/1546972/how-to-fix-spotify-shuffle-feature/",
+   "date": "2024-03-31"
+  },
+  "xsost": {
+   "title": "Spotify On Stage Tokyo",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-12-21/spotify-on-stage-tokyo/",
+   "date": "2026-12-21"
+  },
+  "xnf": {
+   "title": "Spotify Studios and The Ringer Video Podcasts Are Coming to Netflix",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2025-10-14/netflix-partnership-the-ringer-spotify-studios-video-podcasts/",
+   "date": "2025-10-14"
+  }
+ }
+}

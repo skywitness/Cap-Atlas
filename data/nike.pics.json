@@ -1,0 +1,206 @@
+{
+ "eras": [
+  [
+   "oldcar",
+   "shoe",
+   "hurdle"
+  ],
+  [
+   "waffle",
+   "shoe",
+   "bell"
+  ],
+  [
+   "basketball",
+   "oldtv",
+   "megaphone"
+  ],
+  [
+   "sewing",
+   "newspaper",
+   "soccerball"
+  ],
+  [
+   "medal",
+   "phone",
+   "shelf",
+   "signpost"
+  ]
+ ],
+ "products": [
+  [
+   "shoe",
+   "medal"
+  ],
+  [
+   "shelf",
+   "shoe"
+  ],
+  [
+   "basketball",
+   "shoe"
+  ],
+  [
+   "tshirt",
+   "clothesrack"
+  ],
+  [
+   "soccerball"
+  ],
+  [
+   "trophy",
+   "contract"
+  ],
+  [
+   "fabric",
+   "shoe"
+  ],
+  [
+   "brain"
+  ]
+ ],
+ "milestones": [
+  "oldcar",
+  "store",
+  "palette",
+  "waffle",
+  "balloon",
+  "bell",
+  "basketball",
+  "megaphone",
+  "campus",
+  "sewing",
+  "shoe",
+  "soccerball",
+  "thread",
+  "clock",
+  "medal",
+  "stamp",
+  "broken",
+  "person",
+  "gavel",
+  "newspaper"
+ ],
+ "strengths": [
+  "globe",
+  "medal",
+  "contract",
+  "safe"
+ ],
+ "risks": [
+  "shelf",
+  "shoppingbag",
+  "containership",
+  "hurdle",
+  "sewing"
+ ],
+ "recent": [
+  "chart",
+  "signpost",
+  "medal",
+  "desk",
+  "newspaper",
+  "champagne",
+  "wallet",
+  "phone"
+ ],
+ "points": [
+  "robotarm",
+  "desk",
+  "checkout",
+  "scale",
+  "gavel",
+  "calendar"
+ ],
+ "upstream": [
+  "shoe",
+  "factory",
+  "conveyor",
+  "team",
+  "warehouse",
+  "soccerball",
+  "fabric",
+  "tshirt",
+  "thread",
+  "flask",
+  "tank",
+  "ship"
+ ],
+ "downstream": [
+  "store",
+  "phone",
+  "basketball",
+  "shoppingbag",
+  "mannequin",
+  "parcel"
+ ],
+ "steps": [
+  "camera",
+  "fabric",
+  "sewing",
+  "containership",
+  "conveyor",
+  "checkout"
+ ],
+ "competitors": [
+  "soccerball",
+  "mountain",
+  "shoe",
+  "cloud",
+  "road"
+ ],
+ "deals": [
+  "soccerball",
+  "snow",
+  "shoe",
+  "handbag",
+  "tshirt",
+  "glasses"
+ ],
+ "faq": [
+  "factory",
+  "tag",
+  "medal",
+  "broken"
+ ],
+ "trivia": [
+  "palette",
+  "camera",
+  "waffle",
+  "soccerball",
+  "scissors"
+ ],
+ "footprint": [
+  "leaf",
+  "factory",
+  "solar",
+  "drop",
+  "shield"
+ ],
+ "benefits": [
+  "safe",
+  "tag",
+  "chat",
+  "stroller",
+  "wallet",
+  "basketball",
+  "palm",
+  "desk"
+ ],
+ "sites": [
+  "campus",
+  "camera",
+  "tank",
+  "tower",
+  "conveyor",
+  "store",
+  "desk",
+  "containers",
+  "basketball",
+  "warehouse",
+  "factory",
+  "shoe",
+  "laptop",
+  "shoppingbag"
+ ]
+}

@@ -1,0 +1,1800 @@
+{
+ "slug": "nike",
+ "nameZh": "耐吉",
+ "nameEn": "Nike",
+ "legal": "NIKE, Inc.",
+ "ticker": "NYSE: NKE",
+ "listed": true,
+ "ipo": {
+  "date": "1980-12-02",
+  "note": "每股 22 美元，之後七次一股拆兩股"
+ },
+ "founded": "1964-01-25",
+ "founders": [
+  "Phil Knight",
+  "Bill Bowerman"
+ ],
+ "hq": {
+  "zh": "美國奧勒岡州比佛頓",
+  "lat": 45.509,
+  "lng": -122.828
+ },
+ "ceo": {
+  "name": "Elliott Hill",
+  "since": "2024-10",
+  "note": "1988 年進公司，2020 年退休，四年後回鍋接替 John Donahoe"
+ },
+ "tagline": "設計運動鞋服、交給代工廠生產，靠品牌與球星賣到全球",
+ "summary": "耐吉是全球最大的運動鞋服公司，旗下有 Nike、Jordan 與 Converse，2026 財年營收約 464 億美元。它只管設計與行銷，鞋子幾乎都由越南、印尼與中國的代工廠生產，台灣的豐泰與寶成都是供應商。經典鞋款賣不動、中國市場下滑，市值從 2021 年底的 2,636 億美元跌到 483 億。回鍋的執行長 Elliott Hill 改押跑步與足球。",
+ "asOf": "2026-12-31",
+ "facts": [
+  {
+   "label": "FY2026 營收",
+   "value": "464.0 億美元",
+   "note": "和前一年持平，扣除匯率少 2%；財年到 2026 年 5 月底",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "label": "FY2026 淨利",
+   "value": "31.1 億美元",
+   "note": "年減 3%，其中有一筆 9.9 億美元的關稅退款（稅前）",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "label": "鞋子占營收",
+   "value": "65%",
+   "note": "耐吉品牌的口徑；服飾 30%、裝備 5%",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "label": "越南製的鞋",
+   "value": "52%",
+   "note": "2026 財年；印尼 27%、中國 16%",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "label": "員工",
+   "value": "7.3 萬人",
+   "note": "2026 年 5 月底；供應鏈另有約 129 萬名工人，不是它的員工",
+   "src": [
+    "k26",
+    "sus"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "483 億美元",
+   "note": "2026-12-31，約是 2021 年底的 18%",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "耐吉從進口日本跑鞋起家，1971 年改賣自己的品牌，靠氣墊、喬丹與廣告成為全球最大的運動鞋服公司。它一直把工廠交給別人，自己做設計與行銷。2024 年起營收下滑，公司正回頭修補產品與經銷關係。",
+  "eras": [
+   {
+    "years": "1964–1970",
+    "title": "後車廂賣日本跑鞋，第一年做了 8,000 美元",
+    "body": "1964 年，當會計師的 Phil Knight 和大學田徑教練 Bill Bowerman 各出 500 美元，成立藍帶體育，代理日本 Onitsuka Tiger 跑鞋。Knight 開著綠色的 Plymouth Valiant，到太平洋西北地區的田徑賽場邊賣鞋，第一年賣出 1,300 雙。兩年後才開出第一家店。",
+    "src": [
+     "uo",
+     "wk",
+     "wpk"
+    ]
+   },
+   {
+    "years": "1971–1983",
+    "title": "畫一個勾，改賣自己的鞋",
+    "body": "1971 年第一款掛 Nike 名字的鞋上市，勾勾標誌只付了 35 美元設計費。Bowerman 把橡膠倒進太太的鬆餅機，做出抓地又輕的鞋底。隔年公司和 Onitsuka 拆夥，1979 年推出藏著氣墊的跑鞋。1980 年，它拿下美國運動鞋約一半市場，同年 12 月上市。",
+    "src": [
+     "sw",
+     "uo",
+     "wk",
+     "air"
+    ]
+   },
+   {
+    "years": "1984–1997",
+    "title": "簽下喬丹，用廣告追過 Reebok",
+    "body": "1984 年，耐吉和新秀 Michael Jordan 簽下六年 250 萬美元合約，另給銷售分潤。公司原本希望三年賣 300 萬美元，Air Jordan 一年就賣了 1.26 億。當時 Reebok 靠女性有氧鞋一度超前，耐吉在 1988 年推出「Just Do It」廣告反攻。1990 年搬進比佛頓的新總部。",
+    "src": [
+     "waj",
+     "enc",
+     "wk"
+    ]
+   },
+   {
+    "years": "1998–2016",
+    "title": "血汗工廠爭議後訂標準，也收購又賣掉一批品牌",
+    "body": "1990 年代，外界批評代工廠低薪與超時。1998 年 Knight 在演講中說，耐吉產品已被和低薪、強迫加班畫上等號，並宣布鞋廠最低年齡提高到 18 歲。2003 年花 3.1 億美元買下 Converse，2008 年再買足球品牌 Umbro，四年後虧本脫手。2015 財年營收首度超過 300 億美元。",
+    "src": [
+     "st",
+     "k04",
+     "k08",
+     "k13",
+     "k15"
+    ]
+   },
+   {
+    "years": "2017–2026",
+    "title": "碳板跑鞋領先，卻太依賴經典款",
+    "body": "2017 年的 Vaporfly 把碳板放進厚底泡棉，帶動馬拉松破紀錄。公司同時收縮經銷、重押直營與 Dunk 等經典款，退燒後營收下滑，2024 年 6 月股價一天跌近 20%。老將 Elliott Hill 回鍋，改按運動項目分組，2026 年 10 月宣布組織改造計畫 Pace，11 月提出五年目標。",
+    "src": [
+     "dec",
+     "jd",
+     "idt",
+     "bend",
+     "hill",
+     "pace",
+     "fsa"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "1964-01-25",
+    "title": "藍帶體育成立，代理日本跑鞋",
+    "body": "Knight 與 Bowerman 各出 500 美元，耐吉的前身。",
+    "kind": "founding",
+    "src": [
+     "uo",
+     "wk"
+    ]
+   },
+   {
+    "date": "1966",
+    "title": "第一家店開在聖塔莫尼卡",
+    "body": "在此之前，員工都是開車載著鞋到處賣。",
+    "kind": "infra",
+    "src": [
+     "wk",
+     "enc"
+    ]
+   },
+   {
+    "date": "1971",
+    "title": "勾勾標誌誕生，設計費 35 美元",
+    "body": "波特蘭州立大學學生 Carolyn Davidson 所畫，先用在一款足球鞋上。",
+    "kind": "product",
+    "src": [
+     "sw"
+    ]
+   },
+   {
+    "date": "1972",
+    "title": "和 Onitsuka Tiger 拆夥",
+    "body": "對方曾要求取得 51% 股權。同年推出鬆餅紋鞋底的 Moon Shoe。",
+    "kind": "product",
+    "src": [
+     "wk"
+    ]
+   },
+   {
+    "date": "1979",
+    "title": "第一雙有氣墊的跑鞋上市",
+    "body": "氣墊藏在鞋底裡，1987 年才在鞋側開窗讓人看見。",
+    "kind": "product",
+    "src": [
+     "air"
+    ]
+   },
+   {
+    "date": "1980-12-02",
+    "title": "股票上市，每股 22 美元",
+    "body": "那一年它在美國運動鞋的市占約一半。",
+    "kind": "finance",
+    "src": [
+     "fool",
+     "wk"
+    ]
+   },
+   {
+    "date": "1984-10-26",
+    "title": "簽下 NBA 新秀 Michael Jordan",
+    "body": "六年 250 萬美元，另有銷售分潤。Air Jordan 隔年 4 月開賣。",
+    "kind": "deal",
+    "src": [
+     "waj"
+    ]
+   },
+   {
+    "date": "1988-07-01",
+    "title": "「Just Do It」廣告首播",
+    "body": "口號出自廣告公司 Wieden+Kennedy，主角是跑者 Walt Stack。",
+    "kind": "product",
+    "src": [
+     "wk"
+    ]
+   },
+   {
+    "date": "1990",
+    "title": "搬進比佛頓的總部園區",
+    "body": "最早有八棟建築，同年也在波特蘭開出第一家 Niketown。",
+    "kind": "infra",
+    "src": [
+     "wk"
+    ]
+   },
+   {
+    "date": "1998-05-12",
+    "title": "Knight 公開承諾改善代工廠",
+    "body": "鞋廠最低年齡提高到 18 歲，服飾與裝備廠 16 歲。",
+    "kind": "policy",
+    "src": [
+     "st"
+    ]
+   },
+   {
+    "date": "2003-09-04",
+    "title": "約 3.1 億美元買下 Converse",
+    "body": "1908 年創立的帆布鞋品牌，總部在波士頓。",
+    "kind": "deal",
+    "src": [
+     "k04"
+    ]
+   },
+   {
+    "date": "2008-03-03",
+    "title": "約 5.8 億美元買下 Umbro",
+    "body": "英國足球品牌，2012 年以 2.25 億美元賣掉。",
+    "kind": "deal",
+    "src": [
+     "k08",
+     "k13"
+    ]
+   },
+   {
+    "date": "2012",
+    "title": "一片織成的 Flyknit 鞋面亮相",
+    "body": "在倫敦奧運登場，公司說比裁縫做法少六成廢料。",
+    "kind": "product",
+    "src": [
+     "fly"
+    ]
+   },
+   {
+    "date": "2017-05-06",
+    "title": "挑戰兩小時內跑完馬拉松",
+    "body": "Eliud Kipchoge 在義大利蒙札跑出 2:00:25，穿的是碳板鞋。",
+    "kind": "product",
+    "src": [
+     "dec"
+    ]
+   },
+   {
+    "date": "2019",
+    "title": "Kipchoge 在維也納跑進兩小時",
+    "body": "成績 1:59:40，有配速員輪替，腳上是 Alphafly 原型。",
+    "kind": "product",
+    "src": [
+     "dec"
+    ]
+   },
+   {
+    "date": "2020-01-31",
+    "title": "世界田徑總會替厚底鞋設上限",
+    "body": "鞋底不得超過 40 公釐，而且只能放一片硬板。",
+    "kind": "policy",
+    "src": [
+     "wva"
+    ]
+   },
+   {
+    "date": "2024-06-28",
+    "title": "股價單日跌近 20%，史上最慘",
+    "body": "公司預告新財年營收會下滑，一天蒸發約 280 億美元市值。",
+    "kind": "finance",
+    "src": [
+     "bend"
+    ]
+   },
+   {
+    "date": "2024-10-14",
+    "title": "退休主管 Elliott Hill 回鍋當執行長",
+    "body": "他在耐吉待過 32 年，2020 年退休。",
+    "kind": "people",
+    "src": [
+     "hill"
+    ]
+   },
+   {
+    "date": "2026-02-20",
+    "title": "美國最高法院判定緊急關稅違法",
+    "body": "耐吉認列 9.86 億美元退款，大致抵銷該財年多付的緊急關稅。",
+    "kind": "policy",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "date": "2026-09-21",
+    "title": "被移出標普 100 指數",
+    "body": "路透引述分析師，原因是五年來市值掉了八成。",
+    "kind": "finance",
+    "src": [
+     "bnn"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2008-12-31",
+   "value": 0.0247,
+   "note": "金融海嘯那年底，一年少 23%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2015-12-31",
+   "value": 0.107,
+   "note": "年底市值首次站上 1,000 億美元",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2021-12-31",
+   "value": 0.264,
+   "note": "最高的年底市值",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2024-12-31",
+   "value": 0.114,
+   "note": "營收轉跌、換執行長，一年少 31%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "value": 0.0901,
+   "note": "關稅與中國市場拖累，再少 21%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "value": 0.0483,
+   "note": "約是 2021 年底的 18%",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "財年結束於 5 月 31 日，FY2026 是 2025 年 6 月到 2026 年 5 月。FY2018 淨利大減，主因是美國稅改一次補繳約 19 億美元海外盈餘稅。FY2026 淨利含關稅退款帶來的利益。",
+  "rows": [
+   {
+    "fy": "FY2014",
+    "revenue": 278.0,
+    "netIncome": 26.9
+   },
+   {
+    "fy": "FY2015",
+    "revenue": 306.0,
+    "netIncome": 32.7
+   },
+   {
+    "fy": "FY2016",
+    "revenue": 323.8,
+    "netIncome": 37.6
+   },
+   {
+    "fy": "FY2017",
+    "revenue": 343.5,
+    "netIncome": 42.4
+   },
+   {
+    "fy": "FY2018",
+    "revenue": 364.0,
+    "netIncome": 19.3
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 391.2,
+    "netIncome": 40.3
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 374.0,
+    "netIncome": 25.4
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 445.4,
+    "netIncome": 57.3
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 467.1,
+    "netIncome": 60.5
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 512.2,
+    "netIncome": 50.7
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 513.6,
+    "netIncome": 57.0
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 463.1,
+    "netIncome": 32.2
+   },
+   {
+    "fy": "FY2026",
+    "revenue": 464.0,
+    "netIncome": 31.1
+   }
+  ],
+  "src": [
+   "k15",
+   "k18",
+   "k20",
+   "k23",
+   "k26"
+  ]
+ },
+ "latestQuarter": {
+  "label": "FY2027 Q2（2026-09 至 11）",
+  "revenue": 110.2,
+  "yoy": -11.3,
+  "netIncome": 5.4,
+  "grossMargin": 40.8,
+  "opMargin": 7.4,
+  "src": [
+   "q2"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依產品別",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "耐吉品牌鞋類",
+     "value": 295.3,
+     "prev": 295.1,
+     "desc": "含 Jordan。北美成長 5%，大中華區少 13%，兩邊抵銷。賣出的雙數少 1%。"
+    },
+    {
+     "name": "耐吉品牌服飾",
+     "value": 134.5,
+     "prev": 129.7,
+     "desc": "球衣、運動褲與外套。銷量多 1%，平均單價也略升，四大區只有大中華區下滑。"
+    },
+    {
+     "name": "耐吉品牌裝備",
+     "value": 22.0,
+     "prev": 21.9,
+     "desc": "包包、襪子、球、手套與護具，扣除匯率後少 2%。"
+    },
+    {
+     "name": "Converse",
+     "value": 11.7,
+     "prev": 16.9,
+     "desc": "帆布鞋品牌，各地區都下滑，一年少了三成，正在重整產品與通路。"
+    }
+   ],
+   "note": "不含 0.5 億美元的授權收入與匯率避險項目，所以合計略低於總營收。",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依地區",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "北美",
+     "value": 205.1,
+     "prev": 195.7,
+     "desc": "重新供貨給經銷商，批發多 14%；自家網站與門市少 6%。"
+    },
+    {
+     "name": "歐洲、中東與非洲",
+     "value": 125.7,
+     "prev": 122.6,
+     "desc": "靠匯率帳面成長，扣除後少 3%。折扣打得多，毛利率掉 1.4 個百分點。"
+    },
+    {
+     "name": "亞太與拉丁美洲",
+     "value": 62.4,
+     "prev": 62.5,
+     "desc": "中南美成長，東南亞、印度、日本與韓國下滑。"
+    },
+    {
+     "name": "大中華區",
+     "value": 58.5,
+     "prev": 65.9,
+     "desc": "連續兩年下滑。門市人潮減少、通路庫存高，網路銷售少 29%。"
+    },
+    {
+     "name": "Converse",
+     "value": 11.7,
+     "prev": 16.9,
+     "desc": "全球合計單獨計算，總部在波士頓。"
+    }
+   ],
+   "note": "前四區只算耐吉與 Jordan 品牌。",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "id": "channel",
+   "title": "依通路",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "批發經銷",
+     "value": 274.5,
+     "prev": 258.8,
+     "desc": "賣給運動用品店、百貨與代理商，北美多 14%，是這一年唯一成長的通路。"
+    },
+    {
+     "name": "自家門市",
+     "value": 91.0,
+     "prev": 92.0,
+     "desc": "多數是暢貨中心，同店銷售少 4%。"
+    },
+    {
+     "name": "官網與 App",
+     "value": 86.0,
+     "prev": 96.0,
+     "desc": "刻意減少折扣，流量下滑，扣除匯率後少 12%。"
+    },
+    {
+     "name": "Converse",
+     "value": 11.7,
+     "prev": 16.9,
+     "desc": "自有門市、網站與批發合計。"
+    }
+   ],
+   "note": "前三項是耐吉品牌；自家門市與網路公司只公布到 1 億美元。",
+   "src": [
+    "k26"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "跑鞋",
+   "tag": "Pegasus、Vomero、Alphafly",
+   "body": "耐吉起家的項目，也是 2026 年表現最好的一塊，到 11 月連續九季成長。厚底慢跑鞋 Vomero 是賣最多的公路跑鞋系列。2026 年 11 月，Andreas Almgren 穿還沒上市的 Apex 贏得紐約馬拉松。",
+   "stat": {
+    "value": "10 億美元以上",
+    "label": "Vomero 系列一年營收（公司說法）"
+   },
+   "src": [
+    "idt",
+    "q2t"
+   ]
+  },
+  {
+   "name": "Air Force 1 與 Dunk",
+   "tag": "經典休閒鞋",
+   "body": "Air Force 1 是 1982 年的籃球鞋，後來成了街頭必備。公司把經典款鋪得太多，2026 財年主動減掉 20 多億美元營收。連同 Dunk、Air Jordan 1 與 Chuck Taylor，四款要從高峰減少約 70 億。",
+   "stat": {
+    "value": "130 → 60 億美元",
+    "label": "四款經典鞋的年營收，2024 年高峰到 2027 財年底（公司預估）"
+   },
+   "src": [
+    "waf",
+    "idt",
+    "q4t"
+   ]
+  },
+  {
+   "name": "Jordan",
+   "tag": "籃球與街頭品牌",
+   "body": "1984 年因簽下 Michael Jordan 而生，用飛人標誌。2026 財年營收年減 3%，2026 年 9 到 11 月再少 13%，因為公司刻意減少復刻鞋的供貨。之後要把重心拉回籃球，並往高爾夫與足球延伸。",
+   "stat": {
+    "value": "70.3 億美元",
+    "label": "FY2026 營收"
+   },
+   "src": [
+    "k26",
+    "q2",
+    "q2off",
+    "waj"
+   ]
+  },
+  {
+   "name": "運動服飾",
+   "tag": "Dri-FIT、Aero-FIT、刷毛衣",
+   "body": "第二大的產品線。2026 年世界盃球衣改用降溫布料 Aero-FIT，之後推廣到跑步。休閒線推出 Studio Fleece 刷毛系列，鋪進六千多個銷售點，公司說是史上最大的服飾新品上市。",
+   "stat": {
+    "value": "134.5 億美元",
+    "label": "FY2026 營收"
+   },
+   "src": [
+    "k26",
+    "q4t",
+    "idt"
+   ]
+  },
+  {
+   "name": "足球鞋與國家隊球衣",
+   "tag": "全球足球",
+   "body": "Mercurial、Phantom 與 Tiempo 三個系列的足球鞋，加上各國代表隊球衣。2026 年世界盃球衣賣出 2022 年的兩倍，有些地方太早賣完。2027 年起，德國隊由愛迪達換成耐吉，合約到 2034 年。",
+   "stat": {
+    "value": "2 倍",
+    "label": "2026 世界盃球衣銷量，和 2022 年相比"
+   },
+   "src": [
+    "q1t",
+    "q4t",
+    "idt",
+    "dfb"
+   ]
+  },
+  {
+   "name": "籃球與職業聯盟",
+   "tag": "球鞋、球衣與代言",
+   "body": "2026 年秋天推出 Caitlin Clark 的第一雙簽名鞋，在 5,000 個銷售點開賣；官網買家有三分之一以上，是第一次買耐吉籃球產品。美式足球聯盟 NFL 的球衣合約，也在 2024 年延長十年。",
+   "stat": {
+    "value": "155 億美元",
+    "label": "已簽的代言與贊助合約總額（2026 年 5 月底）"
+   },
+   "src": [
+    "q1t",
+    "q2t",
+    "nfl",
+    "k26"
+   ]
+  },
+  {
+   "name": "Converse",
+   "tag": "帆布鞋",
+   "body": "1908 年創立，代表作是 Chuck Taylor All Star。2026 財年營收少了三成，獲利幾乎歸零。公司把籃球代言人 Shai Gilgeous-Alexander 轉到耐吉，讓 Converse 專做休閒鞋。",
+   "stat": {
+    "value": "11.7 億美元",
+    "label": "FY2026 營收"
+   },
+   "src": [
+    "k26",
+    "q4t"
+   ]
+  },
+  {
+   "name": "Nike Mind",
+   "tag": "感官鞋",
+   "body": "2026 年 1 月開賣的新平台，鞋底有 22 顆各自活動的泡棉凸點，讓腳底感覺地面，主打賽前穿著讓人專注。公司說它很快成為熱賣系列，也預告會有襪子、便鞋與運動鞋款。",
+   "stat": {
+    "value": "22 顆",
+    "label": "每隻鞋底的獨立泡棉凸點"
+   },
+   "src": [
+    "mind",
+    "q1t",
+    "inno"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "2026 年 5 月底約 7.3 萬人，比 2023 年的高點少了約 1.07 萬人。超過一半在門市工作，總部約 1.06 萬人。替它做鞋做衣服的代工廠另有約 129 萬名工人，不是耐吉員工。",
+  "headcount": [
+   {
+    "year": "2010",
+    "count": 34400,
+    "src": [
+     "k10"
+    ]
+   },
+   {
+    "year": "2011",
+    "count": 38000,
+    "src": [
+     "k11"
+    ]
+   },
+   {
+    "year": "2012",
+    "count": 44000,
+    "src": [
+     "k12"
+    ]
+   },
+   {
+    "year": "2013",
+    "count": 48000,
+    "src": [
+     "k13"
+    ]
+   },
+   {
+    "year": "2014",
+    "count": 56500,
+    "src": [
+     "k14"
+    ]
+   },
+   {
+    "year": "2015",
+    "count": 62600,
+    "src": [
+     "k15"
+    ]
+   },
+   {
+    "year": "2016",
+    "count": 70700,
+    "src": [
+     "k16"
+    ]
+   },
+   {
+    "year": "2017",
+    "count": 74400,
+    "src": [
+     "k17"
+    ]
+   },
+   {
+    "year": "2018",
+    "count": 73100,
+    "src": [
+     "k18"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 76700,
+    "src": [
+     "k19"
+    ]
+   },
+   {
+    "year": "2020",
+    "count": 75400,
+    "src": [
+     "k20"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 73300,
+    "src": [
+     "k21"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 79100,
+    "src": [
+     "k22"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 83700,
+    "src": [
+     "k23"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 79400,
+    "src": [
+     "k24"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 77800,
+    "src": [
+     "k25"
+    ]
+   },
+   {
+    "year": "2026",
+    "count": 73000,
+    "src": [
+     "k26"
+    ]
+   }
+  ],
+  "headcountNote": "各財年底（5 月 31 日）的約略人數，含門市與兼職員工，不含代工廠工人。",
+  "points": [
+   {
+    "title": "2026 年上半兩波裁員，約 2,200 人",
+    "body": "1 月裁掉物流中心 775 個職位，改用更多自動化設備；4 月再裁約 1,400 人，多數是技術人員，橫跨北美、亞洲與歐洲，不到全體的 2%。2026 財年的資遣費共 3.85 億美元。",
+    "src": [
+     "rte",
+     "k26"
+    ]
+   },
+   {
+    "title": "Pace 計畫：2027 年起還要減少職位",
+    "body": "2026 年 10 月宣布，要把四大區併成三大區，並在印度班加羅爾設新園區。執行長說職位會變少，但還不知道人數，決定從 2027 年開始。公司預估總費用約 13 億美元，到 2031 財年每年省 25 億美元。",
+    "src": [
+     "pace",
+     "q2"
+    ]
+   },
+   {
+    "title": "超過一半的員工在賣鞋",
+    "body": "委託書揭露，2025 年 5 月的員工有 53% 在門市、49% 在美國，全職占 73%。薪酬排在正中間的那一位，是英國的門市員工，一年約 4.9 萬美元。",
+    "src": [
+     "px"
+    ]
+   },
+   {
+    "title": "執行長薪酬是中位數員工的 746 倍",
+    "body": "Elliott Hill 在 2026 財年的總薪酬約 3,634 萬美元，多數是股票與獎金。其中包含約 50 萬美元的公司專機私人使用費。",
+    "src": [
+     "px"
+    ]
+   },
+   {
+    "title": "兩起歧視爭議，方向相反",
+    "body": "2026 年 7 月，陪審團認定一名前員工因性別被少付薪水，判 1,500 萬美元懲罰性賠償。另外，美國平等就業委員會調查它是否歧視白人員工，8 月撤回傳票訴訟，但沒說調查結束。耐吉否認歧視。",
+    "src": [
+     "clr",
+     "ij"
+    ]
+   },
+   {
+    "title": "每週進辦公室四天，八月休假週取消",
+    "body": "總部員工從 2024 年 1 月起，每週要到辦公室四天，原本是三天。2021 年開始的身心健康週，讓員工在 8 月多休一週，2025 年 11 月宣布停辦，理由是公司處在關鍵時期。",
+    "src": [
+     "four",
+     "sgb"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Mark Parker",
+    "role": "執行董事長",
+    "note": "1979 年加入，做過鞋款研發，2006 到 2020 年擔任執行長",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "Elliott Hill",
+    "role": "執行長",
+    "note": "1988 年加入，管過歐洲與北美業務，2020 年退休，2024 年回鍋",
+    "src": [
+     "k26",
+     "hill"
+    ]
+   },
+   {
+    "name": "Dave Denton",
+    "role": "財務長",
+    "note": "2026 年 8 月上任，做過輝瑞、勞氏與 CVS 的財務長",
+    "src": [
+     "cfo"
+    ]
+   },
+   {
+    "name": "Venkatesh Alagirisamy",
+    "role": "營運長",
+    "note": "2006 年加入，從供應鏈主管升任，2025 年 12 月起也管技術部門",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "Amy Montagne",
+    "role": "Nike 品牌總裁",
+    "note": "2005 年加入，管過亞太拉美與女子業務，先前在 Gap 與沃爾瑪",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "Phil McCartney",
+    "role": "創新、設計與產品長",
+    "note": "前職業運動員，1998 年從產品推廣員做起，2016 年起管全球鞋類",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "Cathy Sparks",
+    "role": "大中華區總經理",
+    "note": "25 年前從波特蘭門市店員做起，管過亞太拉美，2026 年接手中國",
+    "src": [
+     "geo"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "labels": {
+   "title": "一雙鞋的旅程",
+   "upstream": "上游：代工廠與材料商",
+   "downstream": "下游：通路與夥伴",
+   "customers": "通路與客戶",
+   "local": "跟台灣的關係"
+  },
+  "intro": "耐吉自己幾乎不開工廠，只留下做氣墊的子公司。2026 年 5 月底，15 家代工業者用 95 座工廠替它做鞋，64 家業者用 321 座工廠做衣服。鞋子有 95% 來自越南、印尼與中國，四家代工廠就占了六成。",
+  "upstream": [
+   {
+    "name": "豐泰",
+    "country": "台灣",
+    "tier": "鞋類代工",
+    "body": "自稱是耐吉最資深的製鞋夥伴，約占耐吉鞋子出貨的六分之一。2025 年做了 1.2 億雙。",
+    "src": [
+     "ft",
+     "yam"
+    ]
+   },
+   {
+    "name": "寶成",
+    "country": "台灣",
+    "tier": "鞋類代工",
+    "body": "子公司裕元替耐吉、愛迪達等品牌做鞋，2025 年出貨 2.52 億雙，印尼占 54%。",
+    "src": [
+     "pcf"
+    ]
+   },
+   {
+    "name": "泰光（TKG Taekwang）",
+    "country": "南韓",
+    "tier": "鞋類代工",
+    "body": "在越南的耐吉供應商裡人數最多，六座工廠約 5.6 萬人。1994 年就進同奈設廠。",
+    "src": [
+     "vn",
+     "kib"
+    ]
+   },
+   {
+    "name": "昌信（Changshin）",
+    "country": "南韓",
+    "tier": "鞋類代工",
+    "body": "耐吉最大的鞋廠之一，在越南有三個廠區、約 4.3 萬名工人。",
+    "src": [
+     "vn",
+     "ore"
+    ]
+   },
+   {
+    "name": "華利集團",
+    "country": "中國",
+    "tier": "鞋類代工",
+    "body": "在越南替耐吉做鞋的第二大雇主，六個廠區約 5.5 萬人。",
+    "src": [
+     "vn"
+    ]
+   },
+   {
+    "name": "志強-KY",
+    "country": "台灣",
+    "tier": "鞋類代工",
+    "body": "專做足球鞋，也替愛迪達代工。公司估 2027 年的耐吉訂單和 2026 年差不多。",
+    "src": [
+     "mdj"
+    ]
+   },
+   {
+    "name": "儒鴻",
+    "country": "台灣",
+    "tier": "布料與成衣",
+    "body": "做機能布與運動衣，耐吉是最大客戶，約占營收 15%。派團隊到耐吉總部合作開發。",
+    "src": [
+     "ct",
+     "mdj"
+    ]
+   },
+   {
+    "name": "申洲國際",
+    "country": "中國",
+    "tier": "布料與成衣",
+    "body": "針織大廠。2026 年上半年耐吉占營收約 19%，金額比前一年少 36%。",
+    "src": [
+     "uob"
+    ]
+   },
+   {
+    "name": "百和",
+    "country": "台灣",
+    "tier": "鞋材",
+    "body": "供應鞋帶、魔鬼氈與網布，2026 年上半年有 16.1% 營收來自耐吉。",
+    "src": [
+     "dj2"
+    ]
+   },
+   {
+    "name": "Zotefoams",
+    "country": "英國",
+    "tier": "鞋材",
+    "body": "碳板跑鞋 ZoomX 泡棉的技術來源，用高壓氮氣發泡。和耐吉的獨家合約到 2029 年底。",
+    "src": [
+     "zote",
+     "dec"
+    ]
+   },
+   {
+    "name": "Air Manufacturing Innovation",
+    "country": "美國",
+    "tier": "氣墊",
+    "body": "耐吉的子公司，在奧勒岡、密蘇里與越南同奈生產氣墊，是少數自己動手做的零件。",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "雙日（Sojitz）",
+    "country": "日本",
+    "tier": "貿易融資",
+    "body": "1972 年起替耐吉處理進出口融資的商社，至今仍握有它全部的特別股。",
+    "src": [
+     "k26"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "自家門市",
+    "country": "全球",
+    "body": "耐吉與 Converse 在美國有 347 家、海外 641 家，多數是暢貨中心。",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "官網與 App",
+    "country": "40 多國",
+    "body": "2026 財年賣了 86 億美元。公司想讓它少打折，改當原價賣場。",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "Dick's 與 Foot Locker",
+    "country": "美國",
+    "body": "2025 年合併的運動用品商，耐吉占它進貨金額約 31%，是最大供應商。",
+    "src": [
+     "dks"
+    ]
+   },
+   {
+    "name": "JD Sports",
+    "country": "英國",
+    "body": "歐美運動鞋連鎖店，業界估計耐吉占它四成以上的銷售。",
+    "src": [
+     "jd"
+    ]
+   },
+   {
+    "name": "滔搏（Topsports）",
+    "country": "中國",
+    "body": "耐吉在中國大陸最大的經銷商，合作 27 年。2027 年起網路店要收回給耐吉直營。",
+    "src": [
+     "gc"
+    ]
+   },
+   {
+    "name": "Flipkart",
+    "country": "印度",
+    "body": "電商平台，獨家首賣為印度設計的平價跑鞋 Vegam Run，三天賣掉七成五。",
+    "src": [
+     "q2t"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "設計與測試",
+    "body": "實驗室用 400 台攝影機拍下跑者動作，改出原型。從企劃到上架，通常要一年半以上。",
+    "place": "美國比佛頓",
+    "src": [
+     "lab",
+     "idt"
+    ]
+   },
+   {
+    "title": "備料",
+    "body": "205 家策略材料商提供泡棉、橡膠、織布與合成皮，氣墊由自家子公司生產。",
+    "place": "越南、中國、美國",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "title": "組裝",
+    "body": "代工廠裁切、車縫、貼合鞋底。一個廠區可以有上萬人，昌信工人說每天目標超過兩千雙。",
+    "place": "越南同奈等地",
+    "src": [
+     "vn",
+     "ore"
+    ]
+   },
+   {
+    "title": "裝櫃出海",
+    "body": "耐吉多半提早四到五個月下單。2026 年底北美港口壅塞，有些鞋晚到。",
+    "place": "亞洲到北美、歐洲",
+    "src": [
+     "k26",
+     "q2t"
+    ]
+   },
+   {
+    "title": "物流中心",
+    "body": "孟菲斯的倉庫約 26 萬平方公尺，啟用時是公司最大的一座，輸送帶長 53 公里。",
+    "place": "美國孟菲斯",
+    "src": [
+     "nalc"
+    ]
+   },
+   {
+    "title": "門市與網站",
+    "body": "約六成交給經銷商，其餘在自家門市、官網與 App 賣出。",
+    "place": "全球",
+    "src": [
+     "k26"
+    ]
+   }
+  ],
+  "stepsProduct": "一雙耐吉跑鞋",
+  "taiwan": {
+   "body": "台灣廠商替耐吉做鞋、織布，也做配件。豐泰從 1976 年合作至今，2025 年營收有 83% 來自最大客戶；寶成旗下裕元也是主要鞋廠。儒鴻約 15%、百和約 16% 的營收來自耐吉。2026 年 12 月，豐泰說 2027 年耐吉訂單偏弱，儒鴻則仍接到新款急單，有的還得空運。",
+   "src": [
+    "bt",
+    "yam",
+    "pcf",
+    "ct",
+    "dj2",
+    "mdj"
+   ]
+  },
+  "risk": "鞋子過半在越南生產，美國又是最大市場，關稅一變成本就動。2025 年的緊急關稅後來被判違法，耐吉拿回 9.86 億美元；但美國貿易代表署 2026 年 11 月又提議對越南加徵最高 35%，2027 年 1 月 25 日起開聽證會。"
+ },
+ "strengths": [
+  {
+   "title": "規模仍是業界第一",
+   "body": "每年出貨約 13 億件鞋服與配件。公司估計在美國運動鞋服市占約 22%，營收約是愛迪達的 1.7 倍。",
+   "src": [
+    "idt",
+    "k26",
+    "adi"
+   ]
+  },
+  {
+   "title": "專業運動產品還在成長",
+   "body": "跑步、訓練、足球、籃球等合計約 160 億美元，2026 財年有中個位數成長。跑步五季多賣了約 10 億美元。",
+   "src": [
+    "q1t",
+    "q4t"
+   ]
+  },
+  {
+   "title": "手上握有大批運動員與聯盟",
+   "body": "已簽的代言與贊助合約約 155 億美元。NFL 球衣做到 2038 年，德國足球隊 2027 年起加入。",
+   "src": [
+    "k26",
+    "nfl",
+    "dfb"
+   ]
+  },
+  {
+   "title": "帳上現金多，股利沒停",
+   "body": "2026 年 11 月底有 71 億美元現金與短期投資。2026 財年發出 24 億美元股利，買回股票則先暫停。",
+   "src": [
+    "q2",
+    "k26"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "經典鞋款太多，還在退燒",
+   "body": "休閒線與 Jordan 占營收六成多，2026 年 9 到 11 月分別少 16% 與 13%。公司預估整個 2027 財年營收減少高個位數百分比。",
+   "src": [
+    "q2"
+   ]
+  },
+  {
+   "title": "大中華區連兩年下滑後加速",
+   "body": "2026 財年營收 58.5 億美元，比兩年前少 17 億。2026 年 9 到 11 月扣除匯率再少 32%，批發砍掉四成。",
+   "src": [
+    "k26",
+    "q2"
+   ]
+  },
+  {
+   "title": "關稅再起，毛利難回升",
+   "body": "執行長說，北美還有超過 10 億美元的新增關稅壓力。越南若被加徵更高稅率，過半的鞋會受影響。",
+   "src": [
+    "q2off",
+    "fr",
+    "k26"
+   ]
+  },
+  {
+   "title": "新品牌搶走跑鞋貨架",
+   "body": "HOKA 2026 財年營收 25.9 億美元，成長 15.9%；On 在 2025 年成長 30%。耐吉說規模小的品牌動作更快。",
+   "src": [
+    "deck",
+    "on",
+    "idt"
+   ]
+  },
+  {
+   "title": "代工廠勞動條件仍受質疑",
+   "body": "《奧勒岡人報》2026 年 11 月訪問越南與印尼工人，提到產量要求升高、低薪與受傷。耐吉說已有實質進步，也承認還有問題沒解決。",
+   "src": [
+    "ore"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-17",
+   "title": "季營收少 11%，中國少三成",
+   "body": "9 到 11 月營收 110.2 億美元，淨利 5.4 億、年減 31%。批發與直營都下滑，維持全年財測。",
+   "src": [
+    "q2"
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "title": "投資人日：2031 財年前要多 50 億美元營收",
+   "body": "新策略叫 Full Stride Ahead，集中在五項運動與 23 個國家，營業利益率要從約 6% 回到 12% 至 14%。",
+   "src": [
+    "fsa"
+   ]
+  },
+  {
+   "date": "2026-11-01",
+   "title": "還沒上市的 Apex 贏得紐約馬拉松",
+   "body": "Andreas Almgren 第一次跑馬拉松，就以 2:06:01 奪冠。這款鞋 2027 年 1 月才開賣。",
+   "src": [
+    "idt",
+    "race"
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "title": "宣布 Pace 改造計畫，會再減職位",
+   "body": "四大區併成三大區，印度設新園區。當季營收少 4%，並預告整個財年會下滑。",
+   "src": [
+    "pace",
+    "q1t"
+   ]
+  },
+  {
+   "date": "2026-09-21",
+   "title": "被移出標普 100 指數",
+   "body": "股價約 36 美元，是道瓊 30 檔成分股裡最低的。市場也在猜它會不會被道瓊剔除。",
+   "src": [
+    "bnn"
+   ]
+  },
+  {
+   "date": "2026-09-16",
+   "title": "LVMH 的 Alexandre Arnault 進董事會",
+   "body": "他是集團酒類事業酩悅軒尼詩的副執行長，曾在 Tiffany 與 RIMOWA 重整品牌。",
+   "src": [
+    "arn"
+   ]
+  },
+  {
+   "date": "2026-08-17",
+   "title": "輝瑞財務長 Dave Denton 接管財務",
+   "body": "接替任職六年的 Matthew Friend。上任後，公司陸續端出省錢計畫與五年目標。",
+   "src": [
+    "cfo",
+    "q2"
+   ]
+  },
+  {
+   "date": "2026-07-21",
+   "title": "中國網路店 2027 年收回自營",
+   "body": "除了少數授權夥伴，經銷商的網路店要停賣耐吉，改由天貓、京東、抖音官方旗艦店銷售。",
+   "src": [
+    "gc"
+   ]
+  }
+ ],
+ "sources": {
+  "k10": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2010",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-10-161874/d10k.htm",
+   "date": "2010-07-20"
+  },
+  "k11": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2011",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-11-194791/d10k.htm",
+   "date": "2011-07-22"
+  },
+  "k12": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2012",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-12-312306/d341264d10k.htm",
+   "date": "2012-07-24"
+  },
+  "k13": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2013",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-13-000092/nke-5312013x10k.htm",
+   "date": "2013-07-23"
+  },
+  "k14": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2014",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-14-000097/nke-5312014x10k.htm",
+   "date": "2014-07-25"
+  },
+  "k15": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2015",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-15-000113/nke-5312015x10k.htm",
+   "date": "2015-07-23"
+  },
+  "k16": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2016",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-16-000336/nke-5312016x10k.htm",
+   "date": "2016-07-21"
+  },
+  "k17": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2017",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-17-000090/nke-5312017x10k.htm",
+   "date": "2017-07-20"
+  },
+  "k18": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2018",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-18-000142/nke-5312018x10k.htm",
+   "date": "2018-07-25"
+  },
+  "k19": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2019",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-19-000051/nke-531201910k.htm",
+   "date": "2019-07-23"
+  },
+  "k20": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2020",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-20-000047/nke-531202010k.htm",
+   "date": "2020-07-24"
+  },
+  "k21": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2021",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-21-000028/nke-20210531.htm",
+   "date": "2021-07-20"
+  },
+  "k22": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2022",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-22-000038/nke-20220531.htm",
+   "date": "2022-07-21"
+  },
+  "k23": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2023",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-23-000039/nke-20230531.htm",
+   "date": "2023-07-20"
+  },
+  "k24": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2024",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-24-000044/nke-20240531.htm",
+   "date": "2024-07-25"
+  },
+  "k25": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2025",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-25-000047/nke-20250531.htm",
+   "date": "2025-07-17"
+  },
+  "k26": {
+   "title": "2026 Form 10-K",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/_assets/_c1ae3c3b1d1d94e474a36d1f679ed34e/nike/db/950/9550/annual_report/Nike-Inc-2026-10K.pdf",
+   "date": "2026-07-15"
+  },
+  "k08": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2008",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-08-159004/d10k.htm",
+   "date": "2008"
+  },
+  "k04": {
+   "title": "NIKE, Inc. Annual Report on Form 10-K, Fiscal 2004",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0001193125-04-128270/d10k.htm",
+   "date": "2004"
+  },
+  "px": {
+   "title": "2026 Proxy Statement（DEF 14A）",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000089/nke-20260715.htm",
+   "date": "2026-07-15"
+  },
+  "q2": {
+   "title": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results",
+   "date": "2026-12-17"
+  },
+  "q2t": {
+   "title": "Q2 2027 Transcript",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/financial-information/financial-results/transcript/9671/q2-2027-transcript",
+   "date": "2026-12-17"
+  },
+  "q1t": {
+   "title": "Q1 2027 Transcript",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/financial-information/financial-results/transcript/9591/q1-2027-transcript",
+   "date": "2026-10-01"
+  },
+  "q4t": {
+   "title": "FY 2026 Transcript",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/financial-information/financial-results/transcript/9540/fy-2026-transcript",
+   "date": "2026-06-30"
+  },
+  "fsa": {
+   "title": "NIKE, Inc. Announces Full Stride Ahead Strategy and 2031 Financial Framework at Investor Day",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/news-events/press-releases/detail/578/nike-inc-announces-full-stride-ahead-strategy-and-2031-financial-framework-at-investor-day",
+   "date": "2026-11-17"
+  },
+  "idt": {
+   "title": "Nike (NKE) Transcript: Investor Day 2026",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/nke/transcripts/780743-investor-day-2026/",
+   "date": "2026-11-17"
+  },
+  "pace": {
+   "title": "NIKE, Inc. Announces Changes to Its Operating Model",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/newsroom/releases/nike-inc-corporate-announcement-october-1-2026",
+   "date": "2026-10-01"
+  },
+  "cfo": {
+   "title": "NIKE, Inc. Announces Planned CFO Transition",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/news-events/press-releases/detail/570/nike-inc-announces-planned-cfo-transition",
+   "date": "2026-06-23"
+  },
+  "geo": {
+   "title": "NIKE, Inc. Announces New Geography Leadership Appointments",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/news-events/press-releases/detail/560/nike-inc-announces-new-geography-leadership-appointments",
+   "date": "2026-01-20"
+  },
+  "arn": {
+   "title": "Alexandre Arnault Joins NIKE, Inc. Board of Directors",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/news-events/press-releases/detail/574/alexandre-arnault-joins-nike-inc-board-of-directors",
+   "date": "2026-09-16"
+  },
+  "gc": {
+   "title": "How We're Reimagining the Marketplace in Greater China to Better Serve Athletes",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/magazine/how-nike-is-reimagining-the-marketplace-in-greater-china-to-better-serve-athletes",
+   "date": "2026-07-21"
+  },
+  "inno": {
+   "title": "NIKE, Inc. Unveils the Next Generation of Innovation Across Performance Sports and Sportswear",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/news-events/press-releases/detail/577/nike-inc-unveils-the-next-generation-of-innovation-across-performance-sports-and-sportswear",
+   "date": "2026-11-16"
+  },
+  "dec": {
+   "title": "A Decade of the Super Shoe: How Nike Redefined Speed",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/magazine/a-decade-of-the-super-shoe-how-nike-redefined-speed",
+   "date": "2026-10-09"
+  },
+  "race": {
+   "title": "Nike Debuts a Race-Day System of Speed Designed for Every Runner",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/newsroom/releases/nike-debuts-a-race-day-system-of-speed-designed-for-every-runner",
+   "date": "2026-11-17"
+  },
+  "air": {
+   "title": "Nike Air Has Scaled Across Sports for Decades. Its Next Era Is Infinite.",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/magazine/how-nike-made-tuned-air",
+   "date": "2026-11-16"
+  },
+  "fly": {
+   "title": "Nike Launches Next Generation of Flyknit for Footwear",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/newsroom/releases/next-generation-flyknit-footwear-official-images",
+   "date": "2018-03-26"
+  },
+  "nfl": {
+   "title": "NIKE, Inc. and NFL Extend Longstanding Partnership Through 2038",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/newsroom/releases/nike-nfl-partnership-extension",
+   "date": "2024-12-11"
+  },
+  "lab": {
+   "title": "Inside the Nike Sport Research Lab, LeBron James Innovation Center",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/newsroom/releases/inside-the-nike-sports-research-lab-lebron-james-innovation-center",
+   "date": "2021-10-04"
+  },
+  "hill": {
+   "title": "NIKE, Inc. Announces Return of Long-Time Nike Veteran Elliott Hill as President & CEO",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en-GB/newsroom/releases/nike-inc-announces-return-of-long-time-nike-veteran-elliott-hill-as-president-ceo",
+   "date": "2024-09-19"
+  },
+  "sus": {
+   "title": "FY25 NIKE, Inc. Sustainability Data",
+   "publisher": "NIKE, Inc.",
+   "url": "https://nmp.about.nike.com/originals/about/prod/20d90bce-6267-41b9-94e9-c6b2b898fc45/FY25_NIKE,-Inc.-Sustainability-Data-1.pdf?s=0c1e7dd731fc605d0a7029c07fca209c3997fdfa9f1fc4ca629c778416ceef75&dl=0",
+   "date": "2026-09"
+  },
+  "sw": {
+   "title": "The Nike Swoosh Logo: From Humble Beginnings to Global Icon",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/magazine/nike-swoosh-logo-history",
+   "date": null
+  },
+  "uo": {
+   "title": "Bill Bowerman（Leadership and Legacy）",
+   "publisher": "University of Oregon Libraries",
+   "url": "https://expo.uoregon.edu/spotlight/leadership-and-legacy-1de8f553-94c2-42ce-8935-bceaeb0a272b/feature/bill-bowerman",
+   "date": null
+  },
+  "wk": {
+   "title": "Nike, Inc.",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nike,_Inc.",
+   "date": null
+  },
+  "wpk": {
+   "title": "Phil Knight",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Phil_Knight",
+   "date": null
+  },
+  "waj": {
+   "title": "Air Jordan",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Air_Jordan",
+   "date": null
+  },
+  "waf": {
+   "title": "Nike Air Force",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nike_Air_Force_1",
+   "date": null
+  },
+  "wva": {
+   "title": "Nike Vaporfly and Tokyo 2020 Olympics controversy",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nike_Vaporfly_and_Tokyo_2020_Olympics_controversy",
+   "date": null
+  },
+  "enc": {
+   "title": "Nike, Inc.",
+   "publisher": "Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/social-sciences-and-law/economics-business-and-labor/businesses-and-occupations/nike-inc",
+   "date": null
+  },
+  "fool": {
+   "title": "If You Invested $1,000 in Nike's IPO, This Is the Staggering Amount of Money You'd Have Now",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/investing/2020/02/24/if-you-invested-1000-in-nikes-ipo-this-is-the-stag.aspx",
+   "date": "2020-02-24"
+  },
+  "st": {
+   "title": "The Nike Controversy（Phil Knight 1998 年演講摘錄）",
+   "publisher": "Stanford University",
+   "url": "https://web.stanford.edu/class/e297c/trade_environment/wheeling/hnike.html",
+   "date": null
+  },
+  "bend": {
+   "title": "Nike stock has worst day on record, wiping out $28 billion in value",
+   "publisher": "The Bulletin（轉載 The Oregonian）",
+   "url": "https://bendbulletin.com/?p=446434",
+   "date": "2024-06-28"
+  },
+  "bnn": {
+   "title": "Nike's falling share price puts its Dow seat in jeopardy",
+   "publisher": "Reuters（BNN Bloomberg）",
+   "url": "https://www.bnnbloomberg.ca/investing/2026/09/17/nikes-falling-share-price-puts-its-dow-seat-in-jeopardy/",
+   "date": "2026-09-17"
+  },
+  "cmc": {
+   "title": "NIKE (NKE) - Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/nike/marketcap/",
+   "date": "2026-12-31"
+  },
+  "rte": {
+   "title": "Nike will cut around 1,400 jobs in efficiency push",
+   "publisher": "RTÉ（Reuters）",
+   "url": "https://www.rte.ie/news/business/2026/0424/1569902-nike-to-cut-1-400-jobs/",
+   "date": "2026-04-24"
+  },
+  "clr": {
+   "title": "Cahill v. Nike, Inc. 3:18-cv-01477 (D. Or.)",
+   "publisher": "Civil Rights Litigation Clearinghouse",
+   "url": "https://clearinghouse.net/case/46160/",
+   "date": "2026-12-16"
+  },
+  "ij": {
+   "title": "EEOC Says Nike Complied With Subpoena, Drops Lawsuit",
+   "publisher": "Insurance Journal",
+   "url": "https://www.insurancejournal.com/news/national/2026/08/14/881581.htm",
+   "date": "2026-08-14"
+  },
+  "four": {
+   "title": "Nike ups its return-to-office policy from 3 days to 4",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2023/10/20/nike-changes-return-to-office-policy-four-days/",
+   "date": "2023-10-20"
+  },
+  "sgb": {
+   "title": "Nike Ends Perk Giving Employees One Week Off For Wellness",
+   "publisher": "SGB Media",
+   "url": "https://sgbonline.com/nike-ends-perk-that-gave-employees-a-week-off-for-wellness/",
+   "date": "2025-11"
+  },
+  "vn": {
+   "title": "Vietnam remains Nike's largest global manufacturing base for 4th year in row",
+   "publisher": "The Investor",
+   "url": "https://theinvestor.vn/vietnam-remains-nikes-largest-global-manufacturing-base-for-4th-year-in-row-d19609.html",
+   "date": "2026-07-23"
+  },
+  "kib": {
+   "title": "Dong Nai woos Korean investors",
+   "publisher": "International Business Times Korea",
+   "url": "https://kr.ibtimes.com/dong-nai-south-korean-investment-vietnam-105104",
+   "date": "2026-11-02"
+  },
+  "yam": {
+   "title": "Nike鞋營收減12% 豐泰占出貨1/6",
+   "publisher": "蕃新聞",
+   "url": "https://n.yam.com/Article/20261220865696",
+   "date": "2026-12-20"
+  },
+  "ft": {
+   "title": "豐泰企業（公司官網簡介）",
+   "publisher": "豐泰企業",
+   "url": "https://www.fengtay.com/tw/about/nation/3",
+   "date": null
+  },
+  "bt": {
+   "title": "豐泰到印度小鎮預約黃金二十年",
+   "publisher": "今周刊",
+   "url": "https://www.businesstoday.com.tw/article/category/80402/post/200810300014/",
+   "date": "2008-10-30"
+  },
+  "pcf": {
+   "title": "【寶成法說會重點內容備忘錄】20260327",
+   "publisher": "富果",
+   "url": "https://blog.fugle.tw/post/earnings-call-9904-2026-03-27",
+   "date": "2026-03-27"
+  },
+  "mdj": {
+   "title": "《DJ在線》Nike低潮，台廠接單分化 成衣/製鞋不同調",
+   "publisher": "MoneyDJ 理財網",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3776fdcf-6749-4587-a9e7-f279f3c9fed3",
+   "date": "2026-12-18"
+  },
+  "dj2": {
+   "title": "《DJ在線》Nike力拚走出低潮，台廠訂單止穩、真正復甦看後年",
+   "publisher": "MoneyDJ（Yahoo 股市）",
+   "url": "https://tw.stock.yahoo.com/news/dj%E5%9C%A8%E7%B7%9A-nike%E5%8A%9B%E6%8B%9A%E8%B5%B0%E5%87%BA%E4%BD%8E%E6%BD%AE-%E5%8F%B0%E5%BB%A0%E8%A8%82%E5%96%AE%E6%AD%A2%E7%A9%A9-%E7%9C%9F%E6%AD%A3%E5%BE%A9%E7%94%A6%E7%9C%8B%E5%BE%8C%E5%B9%B4-043100979.html",
+   "date": "2026-08-25"
+  },
+  "ct": {
+   "title": "NIKE供應鏈明年訂單趨短急單",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20261222700225-430503",
+   "date": "2026-12-22"
+  },
+  "uob": {
+   "title": "Shenzhou International Group Holdings (2313 HK)",
+   "publisher": "UOB Kay Hian",
+   "url": "https://uobkh.com.hk/strapi-uploads/Shenzhou_International_Group_Holdings_2313_HK_5942bb4b50.pdf",
+   "date": "2026-08-26"
+  },
+  "zote": {
+   "title": "Zotefoams plc Annual Report 2024",
+   "publisher": "Zotefoams",
+   "url": "https://www.zotefoams.com/wp-content/uploads/2025/10/Zotefoams_AR24.pdf",
+   "date": "2025"
+  },
+  "dks": {
+   "title": "DICK'S Sporting Goods Form 10-K, Fiscal 2025",
+   "publisher": "DICK'S Sporting Goods（SEC）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000007/dks-20260131.htm",
+   "date": "2026-03"
+  },
+  "jd": {
+   "title": "JD Sports Stock: Nike's Slow Turnaround Is Dragging Down the UK Retail Giant",
+   "publisher": "Kalkine",
+   "url": "https://kalkine.co.uk/news/retail/jd-sports-stock-nikes-slow-turnaround-is-dragging-down-the-uk-retail-giant",
+   "date": "2026"
+  },
+  "nalc": {
+   "title": "Nike opens largest distribution center in Memphis",
+   "publisher": "FreightWaves",
+   "url": "https://www.freightwaves.com/news/nike-opens-largest-distribution-center-in-memphis",
+   "date": "2015-06"
+  },
+  "ore": {
+   "title": "Nike helped invent modern factory monitoring. Workers, critics say it falls short",
+   "publisher": "The Oregonian",
+   "url": "https://www.oregonlive.com/business/2026/11/nike-helped-invent-modern-factory-monitoring-workers-critics-say-it-falls-short.html",
+   "date": "2026-11-06"
+  },
+  "fr": {
+   "title": "Notice of Determination and Request for Comments: Section 301 Investigation of Vietnam",
+   "publisher": "Federal Register（govinfo）",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24545.htm",
+   "date": "2026-12-03"
+  },
+  "deck": {
+   "title": "Deckers Brands Reports Fourth Quarter and Full Fiscal Year 2026 Financial Results",
+   "publisher": "Deckers Brands",
+   "url": "https://ir.deckers.com/news-events/press-releases/detail/656/deckers-brands-reports-fourth-quarter-and-full-fiscal-year-2026-financial-results",
+   "date": "2026-05-21"
+  },
+  "on": {
+   "title": "On Announces Fourth Quarter and Full Year Results",
+   "publisher": "On",
+   "url": "https://press.on-running.com/on-announces-fourth-quarter-and-full-year-results-and-the-filing-of-its-annual-report-on-form-20-f-for-2025",
+   "date": "2026-03-03"
+  },
+  "dfb": {
+   "title": "Erstes DFB-Heimtrikot von Nike enthüllt",
+   "publisher": "90min",
+   "url": "https://www.90min.de/erstes-dfb-heimtrikot-von-nike-enthullt",
+   "date": "2026-11-12"
+  },
+  "mind": {
+   "title": "On Your MIND? Nike Rules With New High-Tech '001' Mule",
+   "publisher": "Black America Web",
+   "url": "https://blackamericaweb.com/2026/01/08/nike-mind-001-pregame-mule-viral-sold-out/",
+   "date": "2026-01-08"
+  },
+  "adi": {
+   "title": "adidas reports record revenues in 2025 and launches share buyback",
+   "publisher": "adidas（EQS News）",
+   "url": "https://www.eqs-news.com/news/ad-hoc/adidas-reports-record-revenues-in-2025-and-launches-share-buyback/df781302-785e-4a5b-9ac6-e9104be025eb_en",
+   "date": "2026-01"
+  },
+  "q2off": {
+   "title": "Q2 FY27 Official Transcript（含問答）",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/_assets/_0c85e0cc788e25ebc30e2769dfd91612/nike/db/938/9671/webcast_transcript/NIKE_Inc._Q2FY27_OFFICIAL_Transcript_FINAL.pdf",
+   "date": "2026-12-17"
+  }
+ }
+}

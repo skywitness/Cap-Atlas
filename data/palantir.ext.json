@@ -1,0 +1,1049 @@
+{
+ "slug": "palantir",
+ "sites": {
+  "intro": "官網列出二十多個據點，全是辦公室，沒有工廠，也沒有自己的資料中心。總部登記在佛羅里達，但工程師集中在紐約、華盛頓與倫敦：2027 年 1 月 1 日的 315 個職缺，這三地就占 220 個。",
+  "items": [
+   {
+    "name": "總部",
+    "city": "Aventura",
+    "country": "美國",
+    "lat": 25.954,
+    "lng": -80.147,
+    "kind": "總部",
+    "body": "2026 年 2 月從丹佛搬來，位在邁阿密以北約 32 公里。當地職缺很少，只有兩個。",
+    "src": [
+     "xcos",
+     "xcon",
+     "xjob"
+    ]
+   },
+   {
+    "name": "紐約辦公室",
+    "city": "紐約",
+    "country": "美國",
+    "lat": 40.738,
+    "lng": -73.996,
+    "kind": "研發",
+    "body": "徵才最多的據點，2027 年初有 106 個職缺，其中 40 個是開發產品的軟體工程師。",
+    "src": [
+     "xjob",
+     "xcon"
+    ]
+   },
+   {
+    "name": "華盛頓辦公室",
+    "city": "華盛頓",
+    "country": "美國",
+    "lat": 38.903,
+    "lng": -77.061,
+    "kind": "辦公室",
+    "body": "2027 年初有 71 個職缺，包含國防系統工程師、派駐情報單位的部署人員與合約管理。",
+    "src": [
+     "xjob",
+     "xk25",
+     "xcon"
+    ]
+   },
+   {
+    "name": "帕羅奧圖辦公室",
+    "city": "帕羅奧圖",
+    "country": "美國",
+    "lat": 37.443,
+    "lng": -122.163,
+    "kind": "研發",
+    "body": "2003 年的創立地，總部到 2020 年才搬走，仍租有辦公室，工程、財務與法務都在招人。",
+    "src": [
+     "xpal",
+     "xk25",
+     "xjob"
+    ]
+   },
+   {
+    "name": "丹佛辦公室",
+    "city": "丹佛",
+    "country": "美國",
+    "lat": 39.745,
+    "lng": -104.992,
+    "kind": "辦公室",
+    "body": "2020 到 2026 年的總部。科羅拉多州長搬遷時估計，當地直接與間接雇用多達 600 人。",
+    "src": [
+     "xcos",
+     "xk25"
+    ]
+   },
+   {
+    "name": "西雅圖辦公室",
+    "city": "西雅圖",
+    "country": "美國",
+    "lat": 47.606,
+    "lng": -122.335,
+    "kind": "研發",
+    "body": "2027 年初的 11 個職缺有 10 個是軟體工程師，做 Apollo 更新平台與底層系統。",
+    "src": [
+     "xjob",
+     "xcon"
+    ]
+   },
+   {
+    "name": "檀香山據點",
+    "city": "檀香山",
+    "country": "美國",
+    "lat": 21.307,
+    "lng": -157.858,
+    "kind": "辦公室",
+    "body": "五個職缺全標明服務美國政府，工程師直接派駐客戶現場。",
+    "src": [
+     "xjob"
+    ]
+   },
+   {
+    "name": "倫敦辦公室",
+    "city": "倫敦",
+    "country": "英國",
+    "lat": 51.513,
+    "lng": -0.133,
+    "kind": "辦公室",
+    "body": "歐洲國防業務總部。2025 年承諾在英國投資最多 15 億英鎊，新增最多 350 個工作。",
+    "src": [
+     "xuk",
+     "xjob"
+    ]
+   },
+   {
+    "name": "巴黎辦公室",
+    "city": "巴黎",
+    "country": "法國",
+    "lat": 48.87,
+    "lng": 2.33,
+    "kind": "辦公室",
+    "body": "2015 年起支援空中巴士，也服務法國國內情報單位，後者已宣布改用本國軟體。",
+    "src": [
+     "xair2",
+     "xteu",
+     "xcon"
+    ]
+   },
+   {
+    "name": "慕尼黑辦公室",
+    "city": "慕尼黑",
+    "country": "德國",
+    "lat": 48.137,
+    "lng": 11.575,
+    "kind": "辦公室",
+    "body": "德國據點。巴伐利亞等邦的警方使用它的軟體，聯邦層級則在 2023 年喊停。",
+    "src": [
+     "xcon",
+     "xwiki"
+    ]
+   },
+   {
+    "name": "華沙辦公室",
+    "city": "華沙",
+    "country": "波蘭",
+    "lat": 52.23,
+    "lng": 21.01,
+    "kind": "辦公室",
+    "body": "2026 年 11 月拿下波蘭軍方五年約 3 億美元合約，當地正招募派駐工程師。",
+    "src": [
+     "xpol",
+     "xjob",
+     "xcon"
+    ]
+   },
+   {
+    "name": "杜拜合資公司 Aither",
+    "city": "杜拜",
+    "country": "阿拉伯聯合大公國",
+    "lat": 25.205,
+    "lng": 55.27,
+    "kind": "辦公室",
+    "body": "2025 年 11 月與杜拜控股合資成立，先用在房地產、旅館與金融事業。",
+    "src": [
+     "xait"
+    ]
+   },
+   {
+    "name": "首爾辦公室",
+    "city": "首爾",
+    "country": "南韓",
+    "lat": 37.566,
+    "lng": 126.978,
+    "kind": "辦公室",
+    "body": "服務 HD 現代等集團，從煉油用到造船。公司說南韓是美國以外最大的企業市場之一。",
+    "src": [
+     "xsel",
+     "xhd",
+     "xjob"
+    ]
+   },
+   {
+    "name": "東京辦公室",
+    "city": "東京",
+    "country": "日本",
+    "lat": 35.676,
+    "lng": 139.65,
+    "kind": "辦公室",
+    "body": "2019 年與保險集團 SOMPO 合資成立日本公司，2022 年取得控制權，富士通也是夥伴。",
+    "src": [
+     "xs1",
+     "xk22",
+     "xfuj"
+    ]
+   },
+   {
+    "name": "新加坡據點",
+    "city": "新加坡",
+    "country": "新加坡",
+    "lat": 1.283,
+    "lng": 103.852,
+    "kind": "研發",
+    "body": "2027 年初有五個職缺，包含軟體與資料庫維運工程師，官網據點名單還沒列入。",
+    "src": [
+     "xjob",
+     "xcon"
+    ]
+   },
+   {
+    "name": "坎培拉辦公室",
+    "city": "坎培拉",
+    "country": "澳洲",
+    "lat": -35.281,
+    "lng": 149.13,
+    "kind": "辦公室",
+    "body": "服務澳洲政府。澳洲國防軍 2011 年起使用它的軟體，2026 年 2 月再簽新約。",
+    "src": [
+     "xcon",
+     "xwiki",
+     "xjob"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "本體（Ontology）：把散落的資料接成一張圖",
+   "tag": "資料整合",
+   "lead": "把不同系統裡的資料，變成一張由「東西」和「關係」組成的地圖，人和 AI 都看得懂。",
+   "body": "一家公司的資料常散在幾十套系統：訂單在這裡、機台紀錄在那裡，編號還對不起來。本體把這些表格對應成真實的東西，例如一架飛機、一名病人、一張訂單，這叫「物件」；再標出誰屬於誰、誰用到誰，這叫「連結」。它也寫下可以做哪些動作、誰有權限，所以在圖上按下「改派」，結果會寫回原本的系統。難處在一開始：要有人和第一線員工一起把名詞與關係定清楚，資料品質差時，圖也會跟著錯。",
+   "why": "客戶的日常工作一旦跑在這張圖上，換掉就很費事。公司稱它是所有平台的核心，也是讓 AI 進公司動手做事的前提。",
+   "diagram": null,
+   "src": [
+    "xont",
+    "xonc",
+    "xk25",
+    "xwir"
+   ]
+  },
+  {
+   "name": "有權限的 AI 助理（AIP）",
+   "tag": "企業 AI",
+   "lead": "AI 只能看你能看的資料、做你准它做的事，重要的步驟先交給人按同意。",
+   "body": "大型語言模型會講話，但不認識你的公司，也可能編造答案。AIP 讓它先去本體查資料，再從一組事先寫好的工具裡挑一個來用，例如查庫存、算運費、改排程。它讀得到什麼，跟使用者本人的權限一樣；要改資料時，可以設定成自動執行，也可以先排隊等人核准，每一步留下紀錄。公司說，第三方模型商不會保留或拿客戶資料去訓練。限制是：權限只管讀取，AI 寫出來的內容不會自動受管制，文件提醒客戶要另外加標記。",
+   "why": "企業最怕 AI 亂改資料或外洩。能管住權限與留下紀錄，讓銀行、醫院與軍方敢用，美國企業營收 2026 年第三季因此年增 148%。",
+   "diagram": {
+    "type": "flow",
+    "title": "AI 助理怎麼處理一張缺料通知",
+    "steps": [
+     {
+      "icon": "warning",
+      "label": "收到狀況",
+      "note": "供應商來信說零件會晚到"
+     },
+     {
+      "icon": "graph",
+      "label": "查本體",
+      "note": "找出受影響的訂單與工廠"
+     },
+     {
+      "icon": "gear",
+      "label": "挑工具試算",
+      "note": "比較調貨、換料、改排程"
+     },
+     {
+      "icon": "document",
+      "label": "草擬做法",
+      "note": "附上理由，先不動手"
+     },
+     {
+      "icon": "stamp",
+      "label": "人按同意",
+      "note": "主管核准或退回修改"
+     },
+     {
+      "icon": "database",
+      "label": "寫回系統",
+      "note": "更新訂單，留下紀錄"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "xlog",
+    "xagt",
+    "xsec",
+    "xk25",
+    "xbu"
+   ]
+  },
+  {
+   "name": "不連網也能更新的部署系統（Apollo）",
+   "tag": "軟體部署",
+   "lead": "同一套軟體要同時跑在雲端、工廠與斷網的軍事基地，由系統自己判斷何時更新。",
+   "body": "一般雲端軟體只有一個地方要更新。Palantir 的客戶分散在公有雲、自家機房、前線設備與斷網的機密網路，每個環境的規定都不同。傳統做法由工程師排順序，一個一個推送；環境一多，就要花大量人力記住誰能更新、誰不能。Apollo 反過來，讓每個環境訂閱一個版本頻道，例如「搶先」或「穩定」，再自行設定可以更新的時段。系統檢查相依關係都滿足了，才自動安裝，出問題會示警。完全斷網的環境也能管，審核與變更紀錄都留著，方便資安稽核。",
+   "why": "少數工程師就能照顧大量客戶，這是毛利率能有八成的原因之一。它也符合美國軍方的高等級資安規範，讓公司進得了機密網路。",
+   "diagram": {
+    "type": "compare",
+    "title": "更新軟體的兩種做法",
+    "left": {
+     "title": "傳統：由工程師推送",
+     "icon": "person",
+     "points": [
+      "照順序一個一個環境推",
+      "要記得每個環境的限制",
+      "斷網的地方得派人去裝"
+     ]
+    },
+    "right": {
+     "title": "Apollo：環境自己來拿",
+     "icon": "switch",
+     "points": [
+      "各環境訂閱版本頻道",
+      "條件都符合才自動安裝",
+      "斷網環境也納入管理"
+     ]
+    }
+   },
+   "src": [
+    "xapo",
+    "xk25",
+    "xs1"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以下是美國全職職缺頁與官網列出的福利，其他國家依當地規定調整。公司說辦公室歡迎家人、朋友與寵物來訪。",
+  "items": [
+   {
+    "cat": "休假",
+    "title": "年底全公司放假",
+    "value": "2 週",
+    "body": "每年 12 月關閉所有辦公室兩週，可依團隊與業務需要調整。",
+    "src": [
+     "xlif",
+     "xneu"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "特休需要多少請多少",
+    "value": null,
+    "body": "不用逐年累積天數，公司的說法是「拿你需要的」，過節、陪小孩放假都可以。",
+    "src": [
+     "xneu",
+     "xlif"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "帶薪國定假日",
+    "value": "10 天",
+    "body": "一年有十天帶薪國定假日，和特休、年底的兩週假期分開計算。",
+    "src": [
+     "xneu"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "新手父母補助",
+    "value": null,
+    "body": "提供帶薪育嬰假與一筆新生兒津貼，所有家長都能用有補助的臨時托育。",
+    "src": [
+     "xneu",
+     "xlif"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "生育、收養與代孕支援",
+    "value": null,
+    "body": "福利涵蓋生育治療、生育力保存、收養與代孕，不限哪一種家庭。",
+    "src": [
+     "xneu"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "醫療、牙科與視力保險",
+    "value": null,
+    "body": "本人與眷屬可加保，另自動附基本壽險、意外險與失能保險，也有線上諮商與健身。",
+    "src": [
+     "xneu",
+     "xlif"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "股票與退休帳戶",
+    "value": null,
+    "body": "符合資格者可拿限制型股票，也能加入 401(k)。職缺頁沒有寫公司提撥比例。",
+    "src": [
+     "xneu",
+     "xlif"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "多數時間進辦公室",
+    "value": null,
+    "body": "鼓勵到班，許多團隊允許每週一兩天在家。標明 Onsite 的職位必須進辦公室。",
+    "src": [
+     "xneu"
+    ]
+   },
+   {
+    "cat": "飲食與交通",
+    "title": "通勤補助",
+    "value": null,
+    "body": "美國職缺頁把通勤補助列為福利，但沒有公布金額，也沒說明適用哪些城市。",
+    "src": [
+     "xneu"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "Databricks",
+   "country": "美國",
+   "field": "企業資料與 AI 平台",
+   "body": "讓企業整理資料、訓練 AI，逾 2 萬家機構使用，在企業端正面競爭。2025 年 3 月兩家也宣布產品互通。",
+   "metric": {
+    "label": "年化營收（2026 年 8 月）",
+    "value": "逾 70 億美元"
+   },
+   "src": [
+    "xdbx",
+    "xdbp",
+    "xwb"
+   ]
+  },
+  {
+   "name": "Snowflake",
+   "country": "美國",
+   "field": "雲端資料倉儲",
+   "body": "專長是存放與查詢大量資料，2026 年加上 AI 助理。營收略低於 Palantir，仍在虧損。",
+   "metric": {
+    "label": "截至 2026 年 10 月當季產品營收",
+    "value": "16.8 億美元"
+   },
+   "src": [
+    "xsnw"
+   ]
+  },
+  {
+   "name": "微軟",
+   "country": "美國",
+   "field": "企業資料與 AI 平台",
+   "body": "資料平台 Fabric 搭著 Azure 賣，客戶數遠多於 Palantir，同時又是它的雲端供應商。",
+   "metric": {
+    "label": "Fabric 付費客戶（2026 年 7 月）",
+    "value": "逾 4 萬家"
+   },
+   "src": [
+    "xmsf",
+    "xk25"
+   ]
+  },
+  {
+   "name": "OpenAI",
+   "country": "美國",
+   "field": "企業 AI 導入",
+   "body": "2026 年 5 月傳出募資 40 億美元成立導入公司，派工程師進駐客戶，做法和 Palantir 很像。",
+   "metric": {
+    "label": "導入公司估值（媒體報導）",
+    "value": "100 億美元"
+   },
+   "src": [
+    "xtcj"
+   ]
+  },
+  {
+   "name": "ChapsVision",
+   "country": "法國",
+   "field": "政府與情報分析",
+   "body": "2026 年 6 月獲選為法國國內情報單位的新供應商，取代 Palantir。2019 年成立，約 1,100 人。",
+   "metric": {
+    "label": "年營收",
+    "value": "約 2 億歐元"
+   },
+   "src": [
+    "xteu"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "三位創辦人持股合計不到 8%，卻握有最多 49.999999% 的投票權。做法是設一種特別的 F 類股，票數會自動補到這個比例，只要三人合計持有 1 億股以上就有效。另外 B 類股每股 10 票。",
+  "asOf": "2026-04-06",
+  "items": [
+   {
+    "name": "先鋒資本管理（Vanguard）",
+    "type": "機構",
+    "pct": 7.0,
+    "note": "2026-03-31 申報"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 6.6,
+    "note": "2024 年 11 月申報的股數"
+   },
+   {
+    "name": "Peter Thiel",
+    "type": "創辦人",
+    "pct": 4.1,
+    "note": "董事長，含關係企業持股"
+   },
+   {
+    "name": "Alex Karp",
+    "type": "創辦人",
+    "pct": 2.4,
+    "note": "執行長，不含未行使選擇權"
+   },
+   {
+    "name": "Stephen Cohen",
+    "type": "創辦人",
+    "pct": 0.6,
+    "note": "總裁，不含未行使選擇權"
+   },
+   {
+    "name": "Shyam Sankar",
+    "type": "內部人",
+    "pct": 0.2,
+    "note": "技術長，含家族信託"
+   }
+  ],
+  "src": [
+   "xprx",
+   "xvan",
+   "xq10"
+  ]
+ },
+ "capital": {
+  "intro": "軟體公司不太需要蓋東西，五年的資本支出加起來約 1.1 億美元，不到一季營收的一成。研發費用 2025 年是 5.6 億美元，占營收 12%。公司從未發過股利，買回股票只是象徵性，錢多半留在帳上，2026 年 9 月底有 104 億美元。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": 3.9,
+    "capex": 0.13,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2022",
+    "rnd": 3.6,
+    "capex": 0.4,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 4.0,
+    "capex": 0.15,
+    "buyback": 0,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 5.1,
+    "capex": 0.13,
+    "buyback": 0.64,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 5.6,
+    "capex": 0.34,
+    "buyback": 0.75,
+    "dividend": 0
+   }
+  ],
+  "note": "曆年制。研發費用含股票獎酬。10 億美元的買回計畫從 2023 年 8 月開始，到 2025 年底還剩 8.6 億美元沒用。",
+  "src": [
+   "xk25",
+   "xk23",
+   "xk21",
+   "xq10"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2020",
+   "name": "SOMPO 入股",
+   "value": 5.0,
+   "body": "日本保險集團在上市前以每股 4.65 美元買下約 1.08 億股，金額由股數換算。",
+   "src": [
+    "xk21"
+   ]
+  },
+  {
+   "year": "2021",
+   "name": "一批新創與借殼上市公司",
+   "value": 4.5,
+   "body": "兩年內投資 Lilium 等 23 家，對方同時簽約買軟體。這類持股兩年帳上虧約 3.5 億美元。",
+   "src": [
+    "xk21",
+    "xk22"
+   ]
+  },
+  {
+   "year": "2021",
+   "name": "100 盎司金條",
+   "value": 0.5,
+   "body": "買進 5,090 萬美元黃金，放在美國東北部的保管庫，隨時可以提領。",
+   "src": [
+    "xk21"
+   ]
+  },
+  {
+   "year": "2019",
+   "name": "日本合資公司",
+   "value": 0.3,
+   "body": "出資 2,500 萬美元取得一半股權，2022 年 11 月再拿到控制權。",
+   "src": [
+    "xs1",
+    "xk22"
+   ]
+  },
+  {
+   "year": "2016",
+   "name": "Kimono Labs",
+   "value": null,
+   "body": "買下把網頁內容轉成資料的新創，團隊併入後，原本的服務就關閉。",
+   "src": [
+    "xwiki"
+   ]
+  },
+  {
+   "year": "2016",
+   "name": "Silk",
+   "value": null,
+   "body": "做資料視覺化的新創，2016 年 8 月併入，買價沒有公布。",
+   "src": [
+    "xwiki"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "杜拜合資公司 Aither",
+   "value": null,
+   "body": "與杜拜控股合資，是它在阿聯的第一家合資公司，金額沒有公布。",
+   "src": [
+    "xait"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "碳排主要來自員工出差。工程師要長駐客戶現場，2025 年總排放因此增加 18%，沒有跟上公司自訂每年減 4.2% 的目標。剩下的靠買碳權抵銷。",
+  "items": [
+   {
+    "label": "2025 年溫室氣體排放",
+    "value": "27,222 公噸",
+    "note": "比 2024 年多 18%，仍低於 2019 年",
+    "src": [
+     "xem"
+    ]
+   },
+   {
+    "label": "平均每名員工排放",
+    "value": "6 公噸",
+    "note": "2025 年，比 2019 年少 57%",
+    "src": [
+     "xem"
+    ]
+   },
+   {
+    "label": "供應鏈與差旅占比",
+    "value": "93%",
+    "note": "範疇三 25,277 公噸，出差最多",
+    "src": [
+     "xem"
+    ]
+   },
+   {
+    "label": "購買碳權",
+    "value": "30,000 公噸",
+    "note": "2025 年，買在巴西、智利、法國",
+    "src": [
+     "xem"
+    ]
+   },
+   {
+    "label": "自有資料中心",
+    "value": "0 座",
+    "note": "運算都在雲端業者或客戶機房",
+    "src": [
+     "xem"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "Palantir 到底在賣什麼？",
+   "a": "賣軟體，加上派工程師到現場幫忙裝。它把客戶散在各系統的資料接在一起，讓員工在同一個畫面看狀況、做決定，近年再加上 AI 助理。WIRED 訪問的前員工形容它是「超強的檔案櫃」。客戶付錢買使用權，多半簽多年約，2025 年前 20 大客戶平均各付 9,390 萬美元。",
+   "src": [
+    "xwir",
+    "xk25",
+    "xs1"
+   ]
+  },
+  {
+   "q": "它會蒐集我的個資嗎？",
+   "a": "公司說不會：它不蒐集、不探勘、不販賣資料，客戶要自己先有資料。WIRED 查訪後也說，外界常把它誤認成資料掮客。批評者擔心的是另一件事：當政府把各部會資料接在一起，就能更快找到某個人，美國的公民團體因此反對 ICE 用醫療補助資料找人。",
+   "src": [
+    "xk25",
+    "xwir",
+    "xice"
+   ]
+  },
+  {
+   "q": "為什麼有人抗議 Palantir？",
+   "a": "主要有三類：替美國移民執法單位做追蹤工具、軍事用途，以及處理英國病人資料。公司的立場是支持美國與盟國，並說軟體內建權限與稽核，軍用目標由人決定。歐洲另有主權考量，不想讓情報或醫療系統依賴美國公司，法國與英國都宣布要換供應商或重新招標。",
+   "src": [
+    "xice",
+    "xnhs",
+    "xteu",
+    "xwir",
+    "xrt",
+    "xk25"
+   ]
+  },
+  {
+   "q": "股價為什麼這麼貴？",
+   "a": "因為成長快得少見。2026 年第三季營收年增 96%，營業利益率 47%，投資人願意先付未來的錢。2026 年底市值約是近四季營收的 70 倍。摩根大通把它列為 2027 年首選軟體股；Michael Burry 則認為估值過高，押注它下跌。",
+   "src": [
+    "xcmc",
+    "xq10",
+    "xk25",
+    "xeur"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "名字來自《魔戒》水晶球",
+   "body": "palantír 是小說裡能看見遠方的石頭。辦公室也照著取名，帕羅奧圖叫「夏爾」，倫敦叫「灰港」，早期口號是「拯救夏爾」。",
+   "src": [
+    "xwiki",
+    "xfl"
+   ]
+  },
+  {
+   "title": "軟體公司賣工作外套",
+   "body": "2026 年 5 月推出 239 美元的藍色工作服外套，約五小時就賣完。2025 年在首爾辦的兩天快閃店，來了將近 5,000 人。",
+   "src": [
+    "xstr",
+    "xsel"
+   ]
+  },
+  {
+   "title": "金庫裡放著金條",
+   "body": "2021 年買了 5,090 萬美元、每根 100 盎司的金條。公司註明，只要合理時間前通知，隨時可以把實體黃金領走。",
+   "src": [
+    "xk21"
+   ]
+  },
+  {
+   "title": "執行長很常在天上飛",
+   "body": "Karp 2025 年的私人飛機花了 1,720 萬美元，前一年是 770 萬。Jefferies 推算，他一年可能有近三成時間在空中。",
+   "src": [
+    "xjet"
+   ]
+  },
+  {
+   "title": "員工被叫做哈比人",
+   "body": "WIRED 訪問的前員工說，同事有時互稱哈比人。寫信開頭愛用軍中縮寫 BLUF，意思是先講結論，源自最早的軍方客戶。",
+   "src": [
+    "xwir"
+   ]
+  }
+ ],
+ "sources": {
+  "xk25": {
+   "title": "Form 10-K, fiscal year ended December 31, 2025",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://investors.palantir.com/files/2025%20FY%20PLTR%2010-K.pdf",
+   "date": "2026-02-17"
+  },
+  "xk23": {
+   "title": "Form 10-K, fiscal year ended December 31, 2023",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/301c4e7c-bc97-4414-ad8b-3c84568750eb.pdf",
+   "date": "2024-02-20"
+  },
+  "xk22": {
+   "title": "Form 10-K, fiscal year ended December 31, 2022",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/71a5b9c1-b1b9-485e-a7d6-37c5de23cc45.pdf",
+   "date": "2023-02-21"
+  },
+  "xk21": {
+   "title": "Form 10-K, fiscal year ended December 31, 2021",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://investors.palantir.com/files/2021%20Annual%20Report%20on%20Form%2010-K.pdf",
+   "date": "2022-02-24"
+  },
+  "xs1": {
+   "title": "Prospectus (Form 424B4) for the direct listing",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/c4e0299d-7717-4b4c-9e2e-fb55120b5ee1.pdf",
+   "date": "2020-09-30"
+  },
+  "xq10": {
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://investors.palantir.com/files/2026%20Q3%20PLTR%2010-Q.pdf",
+   "date": "2026-11-03"
+  },
+  "xprx": {
+   "title": "2026 Proxy Statement (DEF 14A)",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/c07c708d-35ac-4b40-9efd-3c327f416f89.pdf",
+   "date": "2026-04-24"
+  },
+  "xvan": {
+   "title": "Schedule 13G: Vanguard Capital Management",
+   "publisher": "Vanguard（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/c6b1c2d3-c5d6-4675-9ad1-0206bad5e46c.pdf",
+   "date": "2026-04-30"
+  },
+  "xcon": {
+   "title": "Contact Us: Office Locations",
+   "publisher": "Palantir",
+   "url": "https://www.palantir.com/contact/",
+   "date": null
+  },
+  "xjob": {
+   "title": "Palantir job postings（2027-01-01 的職缺）",
+   "publisher": "Palantir（Lever）",
+   "url": "https://jobs.lever.co/palantir",
+   "date": "2027-01-01"
+  },
+  "xcos": {
+   "title": "Palantir departs Denver, moves headquarters to Miami",
+   "publisher": "The Colorado Sun",
+   "url": "https://coloradosun.com/2026/02/17/palantir-leaving-denver-moving-miami/",
+   "date": "2026-02-17"
+  },
+  "xpal": {
+   "title": "Palantir moves headquarters from Palo Alto to Denver",
+   "publisher": "Palo Alto Online",
+   "url": "https://www.paloaltoonline.com/news/2020/08/20/palantir-moves-headquarters-from-palo-alto-to-denver/",
+   "date": "2020-08-20"
+  },
+  "xuk": {
+   "title": "New strategic partnership to unlock billions and boost military AI and innovation",
+   "publisher": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/new-strategic-partnership-to-unlock-billions-and-boost-military-ai-and-innovation",
+   "date": "2025-09-18"
+  },
+  "xair2": {
+   "title": "Palantir and Airbus Extend Strategic Collaboration",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/Palantir-and-Airbus-Extend-Strategic-Collaboration/",
+   "date": "2026-02-10"
+  },
+  "xwiki": {
+   "title": "Palantir",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palantir",
+   "date": null
+  },
+  "xpol": {
+   "title": "Palantir signs another major government defense deal — Poland picks controversial AI firm",
+   "publisher": "TechRadar",
+   "url": "https://www.techradar.com/pro/palantir-signs-another-major-government-defense-deal-poland-picks-controversial-ai-firm-for-military-decision-making",
+   "date": "2026-12-04"
+  },
+  "xait": {
+   "title": "Dubai Holding and Palantir launch Aither",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2025/Dubai-Holding-and-Palantir-launch-Aither-A-joint-venture-to-lead-AI-transformation/",
+   "date": "2025-11-04"
+  },
+  "xsel": {
+   "title": "Palantir Technologies Announces October Seoul Pop-Up",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/Palantir-Technologies-Announces-October-Seoul-Pop-Up-with-Korea-First-Exclusive-Merchandise-Release/",
+   "date": "2026-10-11"
+  },
+  "xhd": {
+   "title": "HD Hyundai and Palantir Expand Group-Wide Strategic Partnership",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/HD-Hyundai-and-Palantir-Expand-Group-Wide-Strategic-Partnership/",
+   "date": "2026-01-20"
+  },
+  "xfuj": {
+   "title": "Palantir and Fujitsu Deepen Partnership to Advance Enterprise AI Transformation",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/Palantir-and-Fujitsu-Deepen-Partnership-to-Advance-Enterprise-AI-Transformation-with-Fujitsu-Strengthening-as-a-Global-FDE-Partner/",
+   "date": "2026-09-10"
+  },
+  "xont": {
+   "title": "Ontology overview",
+   "publisher": "Palantir Documentation",
+   "url": "https://www.palantir.com/docs/foundry/ontology/overview/",
+   "date": null
+  },
+  "xonc": {
+   "title": "Ontology core concepts",
+   "publisher": "Palantir Documentation",
+   "url": "https://www.palantir.com/docs/foundry/ontology/core-concepts/",
+   "date": null
+  },
+  "xwir": {
+   "title": "What Does Palantir Actually Do?",
+   "publisher": "WIRED",
+   "url": "https://www.wired.com/story/palantir-what-the-company-does/",
+   "date": "2025-08-11"
+  },
+  "xrt": {
+   "title": "Pentagon to adopt Palantir AI as core US military system, memo says",
+   "publisher": "Reuters（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/sectors/technology/articles/exclusive-pentagon-adopt-palantir-ai-232821913.html",
+   "date": "2026-03-20"
+  },
+  "xlog": {
+   "title": "AIP Logic overview",
+   "publisher": "Palantir Documentation",
+   "url": "https://www.palantir.com/docs/foundry/logic/overview/",
+   "date": null
+  },
+  "xagt": {
+   "title": "AIP Chatbot Studio overview",
+   "publisher": "Palantir Documentation",
+   "url": "https://www.palantir.com/docs/foundry/agent-studio/overview/",
+   "date": null
+  },
+  "xsec": {
+   "title": "AIP security and privacy",
+   "publisher": "Palantir Documentation",
+   "url": "https://www.palantir.com/docs/foundry/aip/aip-security/",
+   "date": null
+  },
+  "xbu": {
+   "title": "Q3 2026 Business Update",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf",
+   "date": "2026-11-02"
+  },
+  "xapo": {
+   "title": "Apollo introduction",
+   "publisher": "Palantir Documentation",
+   "url": "https://www.palantir.com/docs/apollo/core/introduction/",
+   "date": null
+  },
+  "xneu": {
+   "title": "Neurodivergent Fellowship（福利與到班規定）",
+   "publisher": "Palantir（Lever）",
+   "url": "https://jobs.lever.co/palantir/61eaa54c-e1b7-4064-afad-f7df3d48d652",
+   "date": null
+  },
+  "xlif": {
+   "title": "Life at Palantir",
+   "publisher": "Palantir",
+   "url": "https://www.palantir.com/careers/life-at-palantir/",
+   "date": null
+  },
+  "xdbx": {
+   "title": "Databricks Grows >80% YoY, Surpasses $7B Revenue Run-Rate",
+   "publisher": "Databricks",
+   "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
+   "date": "2026-08-13"
+  },
+  "xdbp": {
+   "title": "Palantir and Databricks Announce Strategic Product Partnership",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2025/Palantir-and-Databricks-Announce-Strategic-Product-Partnership-to-Deliver-Secure-and-Efficient-AI-to-Customers/",
+   "date": "2025-03-13"
+  },
+  "xsnw": {
+   "title": "Snowflake raises outlook as AI products drive growth",
+   "publisher": "IT Brief UK",
+   "url": "https://itbrief.co.uk/story/snowflake-raises-outlook-as-ai-products-drive-growth",
+   "date": "2026-12-03"
+  },
+  "xmsf": {
+   "title": "FY26 Q4 earnings conference call",
+   "publisher": "Microsoft",
+   "url": "https://microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+   "date": "2026-07"
+  },
+  "xtcj": {
+   "title": "Anthropic and OpenAI are both launching joint ventures for enterprise AI services",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/05/04/anthropic-and-openai-are-both-launching-joint-ventures-for-enterprise-ai-services/",
+   "date": "2026-05-04"
+  },
+  "xwb": {
+   "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html",
+   "date": "2026-12-31"
+  },
+  "xteu": {
+   "title": "\"We are a very different company to Palantir,\" says \"discreet\" French replacement",
+   "publisher": "Tech.eu",
+   "url": "https://tech.eu/2026/07/29/we-are-a-very-different-company-to-palantir-says-its-discreet-french-replacement/",
+   "date": "2026-07-29"
+  },
+  "xem": {
+   "title": "2025 Carbon Emissions Report",
+   "publisher": "Palantir",
+   "url": "https://www.palantir.com/assets/xrfr7uokpv1b/1IwUVV55V1IcofKdk52d3H/745730635b14900afcfc88783fd568e0/-FINAL-_2025_Carbon_Emissions_Report.pdf",
+   "date": "2026"
+  },
+  "xice": {
+   "title": "ICE alleged to use Palantir-developed tool that uses Medicaid data to track arrest targets",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/01/26/ice-allegedly-uses-palantir-tool-tracking-medicaid-data/",
+   "date": "2026-01-26"
+  },
+  "xnhs": {
+   "title": "UK sets 2029 timeline to end Palantir's NHS contract",
+   "publisher": "pharmaphorum",
+   "url": "https://pharmaphorum.com/news/uk-sets-2029-timeline-end-palantirs-nhs-contract",
+   "date": "2026-11-17"
+  },
+  "xcmc": {
+   "title": "Palantir (PLTR) - Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/palantir/marketcap/",
+   "date": "2026-12-31"
+  },
+  "xeur": {
+   "title": "PLTR Stock Nears Record High — Palantir's European AI Ambitions Reportedly Face A Trust Test",
+   "publisher": "Stocktwits（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/technology/ai/articles/pltr-stock-nears-record-high-092610683.html",
+   "date": "2026-12-23"
+  },
+  "xstr": {
+   "title": "Why is US tech firm Palantir entering fashion with workwear drops?",
+   "publisher": "The Star",
+   "url": "https://www.thestar.com.my/lifestyle/style/2026/05/09/why-is-us-tech-firm-palantir-entering-fashion-with-workwear-drops",
+   "date": "2026-05-09"
+  },
+  "xjet": {
+   "title": "High-flier: Palantir CEO Alex Karp spent $17.2 million on private jets in 2025, filing reveals",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/02/18/high-flyer-palantir-ceo-alex-karp-spent-17-million-on-private-jets-in-2025-filing-reveals/",
+   "date": "2026-02-18"
+  },
+  "xfl": {
+   "title": "Palantir Connects the Dots With Big Data",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/longform/palantir-big-data-analysis/",
+   "date": "2016-03-09"
+  }
+ }
+}

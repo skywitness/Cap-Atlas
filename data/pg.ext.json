@@ -1,0 +1,1102 @@
+{
+ "slug": "pg",
+ "sites": {
+  "intro": "總部和最大的研發中心都在辛辛那提一帶，當地員工約 1.1 萬人。自有工廠 96 座，美國 24 座、海外 31 國 72 座。歐洲總部在日內瓦，亞太總部在新加坡。",
+  "items": [
+   {
+    "name": "寶僑全球總部",
+    "city": "辛辛那提",
+    "country": "美國",
+    "lat": 39.104,
+    "lng": -84.506,
+    "kind": "總部",
+    "body": "1837 年創業的城市。2024 年時，大辛辛那提地區約有 1.1 萬名寶僑員工。",
+    "src": [
+     "xhq",
+     "xk26"
+    ]
+   },
+   {
+    "name": "Mason 研發園區",
+    "city": "梅森",
+    "country": "美國",
+    "lat": 39.31,
+    "lng": -84.31,
+    "kind": "研發",
+    "body": "公司最大的研發中心，約 5.6 萬坪。做美容、口腔與保健，尿布與紙品團隊預計 2026 年起遷入。",
+    "src": [
+     "xmas",
+     "xhq"
+    ]
+   },
+   {
+    "name": "Mehoopany 紙品廠",
+    "city": "梅胡帕尼",
+    "country": "美國",
+    "lat": 41.57,
+    "lng": -76.05,
+    "kind": "生產",
+    "body": "生產衛生紙與廚房紙巾。2020 年報導約有 2,200 名員工，是所在小鎮人口的兩倍多。",
+    "src": [
+     "xmeh"
+    ]
+   },
+   {
+    "name": "Lima 洗劑廠",
+    "city": "利馬",
+    "country": "美國",
+    "lat": 40.77,
+    "lng": -84.07,
+    "kind": "生產",
+    "body": "產量最大的洗衣用品廠，做汰漬、Gain 與 Downy，花 5.01 億美元擴建，出貨量能增四成。",
+    "src": [
+     "xlim"
+    ]
+   },
+   {
+    "name": "Alexandria 洗劑廠",
+    "city": "亞歷山大",
+    "country": "美國",
+    "lat": 31.36,
+    "lng": -92.41,
+    "kind": "生產",
+    "body": "1969 年啟用，最早生產洗衣膠囊的廠之一，Tide evo 的新產線也設在這裡。",
+    "src": [
+     "xale",
+     "xtre"
+    ]
+   },
+   {
+    "name": "Andover 刮鬍刀廠",
+    "city": "安多弗",
+    "country": "美國",
+    "lat": 42.66,
+    "lng": -71.2,
+    "kind": "生產",
+    "body": "2025 年動工的新廠，約 5,600 坪，2026 年起分批接手波士頓的刀片與刮鬍刀生產。",
+    "src": [
+     "xbos",
+     "xgil"
+    ]
+   },
+   {
+    "name": "吉列總部",
+    "city": "波士頓",
+    "country": "美國",
+    "lat": 42.346,
+    "lng": -71.055,
+    "kind": "辦公室",
+    "body": "吉列在此生產超過百年。工廠遷走後，會在隔壁花近 10 億美元蓋新總部與創新中心。",
+    "src": [
+     "xbos",
+     "xgil"
+    ]
+   },
+   {
+    "name": "Iowa City 口腔護理廠",
+    "city": "愛荷華市",
+    "country": "美國",
+    "lat": 41.65,
+    "lng": -91.5,
+    "kind": "生產",
+    "body": "Oral-B 生產基地，約 600 人。新建廠房預計 2027 年投產，做原本只在海外生產的品項。",
+    "src": [
+     "xiow"
+    ]
+   },
+   {
+    "name": "歐洲總部",
+    "city": "日內瓦",
+    "country": "瑞士",
+    "lat": 46.19,
+    "lng": 6.12,
+    "kind": "辦公室",
+    "body": "約 2,000 名員工、六十多種國籍，洗衣、嬰兒與美容部門在這裡設全球單位。",
+    "src": [
+     "xgen"
+    ]
+   },
+   {
+    "name": "吉列柏林廠",
+    "city": "柏林",
+    "country": "德國",
+    "lat": 52.46,
+    "lng": 13.39,
+    "kind": "生產",
+    "body": "吉列說全球約一半刀片在這裡生產。2026 年已能在夜班無人狀態下連續運轉四小時。",
+    "src": [
+     "xber",
+     "xsup"
+    ]
+   },
+   {
+    "name": "亞太總部與新加坡創新中心",
+    "city": "新加坡",
+    "country": "新加坡",
+    "lat": 1.303,
+    "lng": 103.79,
+    "kind": "研發",
+    "body": "2023 年約 2,300 人，也是 SK-II 的全球總部。創新中心 2014 年設在生技園區。",
+    "src": [
+     "xsin",
+     "xsi2"
+    ]
+   },
+   {
+    "name": "北京創新中心",
+    "city": "北京",
+    "country": "中國",
+    "lat": 40.1,
+    "lng": 116.55,
+    "kind": "研發",
+    "body": "亞洲最大、全球第二大的寶僑研發中心，研究中國消費者，也和當地科學家與新創合作。",
+    "src": [
+     "xbei"
+    ]
+   },
+   {
+    "name": "大中華區總部",
+    "city": "廣州",
+    "country": "中國",
+    "lat": 23.17,
+    "lng": 113.45,
+    "kind": "辦公室",
+    "body": "1988 年從這裡進入中國。2021 年時全中國有 8,000 多名員工、8 座工廠、11 個配送中心。",
+    "src": [
+     "xgua"
+    ]
+   },
+   {
+    "name": "滋賀工廠",
+    "city": "野洲",
+    "country": "日本",
+    "lat": 35.07,
+    "lng": 136.02,
+    "kind": "生產",
+    "body": "日本媒體 2015 年報導，SK-II 產線全球只有這一處，約 150 名現場員工負責充填與包裝。",
+    "src": [
+     "xshi"
+    ]
+   },
+   {
+    "name": "寶僑家品台灣辦公室",
+    "city": "台北",
+    "country": "台灣",
+    "lat": 25.033,
+    "lng": 121.566,
+    "kind": "辦公室",
+    "body": "在信義路五段，登記約 150 人，負責品牌、業務、供應鏈與財務，每年招收畢業生。",
+    "src": [
+     "xncc"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "高吸水樹脂：把水鎖成果凍",
+   "tag": "尿布吸水核心",
+   "lead": "尿布裡的白色小顆粒碰到水會膨脹成果凍，把水關在裡面，壓到也不容易跑出來。",
+   "body": "棉布和紙漿靠纖維縫隙吸水，一坐下去就擠出來。尿布改用聚丙烯酸鈉顆粒，也叫高吸水樹脂。它是許多長鏈互相扣住的網子，碰到水時，鏈上的電荷互相排斥，把網撐開，水被拉進去變成凝膠。幫寶適說它能吸自身重量 30 倍的液體。上面還有兩層幫忙：表布讓水快速通過，導流層把水攤開，吸水層再鎖住。它怕鹽，在食鹽水裡能吸的量遠少於純水；先吸飽的凝膠也會擋住後來的水，所以顆粒表面要再處理。",
+   "why": "1986 年改用這種材料後，中號尿布平均重量少了一半，也薄得多。嬰兒用品占寶僑 FY2026 營收約 9%，全球市占逾三成。",
+   "diagram": null,
+   "src": [
+    "xpam",
+    "xpwh",
+    "xdia",
+    "xsap",
+    "xwpa",
+    "xk26"
+   ]
+  },
+  {
+   "name": "紡成布片的洗劑（Tide evo）",
+   "tag": "洗衣劑製程",
+   "lead": "把濃縮洗劑紡成細絲，疊成六層小布片，丟進冷水就化開，不用水瓶也不用量杯。",
+   "body": "洗衣精要加水才能流動，也就得用塑膠瓶裝。寶僑把清潔成分濃縮後抽成一根根細絲，再疊成六層、邊長約 9 公分的方片，去漬、增白、除臭的成分分開放在不同層。絲與絲之間有細小通道，水一碰到就鑽進去，冷水也能很快溶解。這套製程花了十多年，有五十多項專利，在科羅拉多州試賣後，2026 年 2 月鋪到全美。缺點是貴：每次約 48 美分，洗衣精約 20 美分，洗衣膠囊約 31 美分，衣服多時還要放兩片。",
+   "why": "每洗一次能收的錢是洗衣精的兩倍多。前一代創新洗衣膠囊，一年已為寶僑帶來 20 億美元營收，主管認為布片會長得更快。",
+   "diagram": {
+    "type": "flow",
+    "title": "一片洗劑怎麼做、怎麼化開",
+    "steps": [
+     {
+      "icon": "flask",
+      "label": "濃縮清潔成分",
+      "note": "不加水，也不加填充粉"
+     },
+     {
+      "icon": "thread",
+      "label": "紡成細絲",
+      "note": "一片有數萬根"
+     },
+     {
+      "icon": "fabric",
+      "label": "疊成六層",
+      "note": "去漬、增白、除臭分開放"
+     },
+     {
+      "icon": "washer",
+      "label": "放進空的洗衣機",
+      "note": "先放洗劑，再放衣服"
+     },
+     {
+      "icon": "drop",
+      "label": "水鑽進縫隙",
+      "note": "接觸面積大，冷水也能化開"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "xevo",
+    "xtre",
+    "xars"
+   ]
+  },
+  {
+   "name": "刮鬍刀片的多層鍍膜",
+   "tag": "精密製造",
+   "lead": "把不鏽鋼磨到極尖，再鍍上好幾層肉眼看不見的薄膜，讓刀片更硬、更滑、更耐鏽。",
+   "body": "鬍鬚比鋼軟 50 倍，刀片卻會越刮越鈍。麻省理工學院用電子顯微鏡觀察，發現鬍鬚彎曲時，刀鋒碰到側邊的地方容易崩出小缺口。吉列的做法是在刀鋒上疊好幾層膜。依它的專利，不鏽鋼先磨到尖端半徑約 20 到 30 奈米，鍍一層鈮讓後面的膜黏得牢，再鍍類鑽碳增加硬度、防止生鏽，外面鍍鉻減少刀尖變鈍，最後塗上和不沾鍋同類的材料減少拉扯。多數膜層只有幾十到一兩百奈米，做得再好，缺口還是會累積，所以刀片仍是消耗品。",
+   "why": "刀片要定期換，新對手得投入精密設備才跟得上。寶僑的刮鬍刀與刀片全球市占逾六成，FY2026 理容部門淨利約 15 億美元。",
+   "diagram": {
+    "type": "layers",
+    "title": "刀鋒由外到內的每一層",
+    "layers": [
+     {
+      "icon": "soap",
+      "label": "不沾塗層",
+      "note": "約 150 到 400 奈米，更滑順"
+     },
+     {
+      "icon": "mirror",
+      "label": "鉻",
+      "note": "約 10 到 50 奈米，護住刀尖"
+     },
+     {
+      "icon": "ring",
+      "label": "類鑽碳",
+      "note": "200 奈米以下，又硬又耐鏽"
+     },
+     {
+      "icon": "copper",
+      "label": "鈮",
+      "note": "約 10 到 50 奈米，當黏著層"
+     },
+     {
+      "icon": "razor",
+      "label": "不鏽鋼刀身",
+      "note": "尖端半徑約 20 到 30 奈米"
+     }
+    ]
+   },
+   "src": [
+    "xmit",
+    "xpat",
+    "xk26"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "寶僑的福利依國家而異。育嬰假有全球最低標準，其餘多半依各國規定，下面註明適用地區。",
+  "items": [
+   {
+    "cat": "育兒與家庭",
+    "title": "全薪育嬰假",
+    "value": "8 週",
+    "body": "全球最低標準，不分性別，領養與同性伴侶也適用，全薪 8 週。",
+    "src": [
+     "xpol"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "產後恢復假",
+    "value": "再加 8 週",
+    "body": "生產的母親除了育嬰假，另有 8 週恢復假，之後還能請無薪假到孩子滿一歲。",
+    "src": [
+     "xpol"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "長假充電",
+    "value": "3 個月",
+    "body": "美國員工每五年可請最多三個月無薪長假，旅行、陪家人或進修都行。",
+    "src": [
+     "xsab"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "公民參與假",
+    "value": "1 天",
+    "body": "美國員工每年多一天有薪假，可以去投票、當選務人員或做志工。",
+    "src": [
+     "xpol"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "公司出錢的退休金",
+    "value": "年薪約 12%",
+    "body": "美國主要退休計畫 FY2026 的平均提撥率，年資越長，公司提撥越多。",
+    "src": [
+     "xk26"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "買自家股票有加碼",
+    "value": null,
+    "body": "海外員工可從薪水撥一部分買寶僑股票，公司再配一份。",
+    "src": [
+     "xfin"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "退休後的醫療補助",
+    "value": null,
+    "body": "多數美國員工達到年齡與年資條件後，退休仍有公司的醫療給付，要自付一部分。",
+    "src": [
+     "xk26"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "每年可在國外工作",
+    "value": null,
+    "body": "部分國家的員工，每年有一定天數能在別的國家遠距工作，平常也能彈性上下班。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "員工優惠",
+    "title": "自家產品折扣",
+    "value": null,
+    "body": "部分國家的員工買寶僑產品有折扣，也能用合作廠商的優惠。",
+    "src": [
+     "xben"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "聯合利華",
+   "country": "英國",
+   "field": "洗劑、體香劑與洗髮精",
+   "body": "多芬與洗劑 Wonder Wash 的母公司。2025 年營收 59% 來自新興市場，寶僑則有一半在北美。",
+   "metric": {
+    "label": "2025 年營收（505 億歐元換算）",
+    "value": "571 億美元"
+   },
+   "src": [
+    "xuni",
+    "xfx"
+   ]
+  },
+  {
+   "name": "金百利克拉克",
+   "country": "美國",
+   "field": "尿布、衛生紙與保健",
+   "body": "好奇尿布與舒潔的母公司。2026 年 11 月買下 Kenvue，多了泰諾止痛藥與李施德霖漱口水。",
+   "metric": {
+    "label": "合併後 2025 年營收（公司估計）",
+    "value": "約 316 億美元"
+   },
+   "src": [
+    "xkmb"
+   ]
+  },
+  {
+   "name": "高露潔",
+   "country": "美國",
+   "field": "牙膏與牙刷",
+   "body": "牙膏與手動牙刷的全球龍頭，手動牙刷市占 32.4%，和 Crest、Oral-B 搶貨架。",
+   "metric": {
+    "label": "2025 年牙膏全球市占",
+    "value": "41.3%"
+   },
+   "src": [
+    "xcol"
+   ]
+  },
+  {
+   "name": "萊雅",
+   "country": "法國",
+   "field": "保養與美髮",
+   "body": "法國美妝集團，在保養品和洗髮精上對上歐蕾、SK-II 與潘婷，2025 年可比營收成長 4.0%。",
+   "metric": {
+    "label": "2025 年營收（440.5 億歐元換算）",
+    "value": "498 億美元"
+   },
+   "src": [
+    "xlor",
+    "xfx"
+   ]
+  },
+  {
+   "name": "嬌聯",
+   "country": "日本",
+   "field": "尿布與衛生棉",
+   "body": "日本的尿布與衛生棉大廠。2025 年中國需求恢復慢、亞洲削價競爭，營收少 4.4%。",
+   "metric": {
+    "label": "2025 年營收（9,453 億日圓換算）",
+    "value": "63 億美元"
+   },
+   "src": [
+    "xucm",
+    "xfx"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "沒有控股股東，普通股一股一票，大股東多是替客戶操作的指數基金公司。先鋒集團 2026 年起分成兩家子公司申報，合計約 9.3%。另外，員工信託持有的特別股若全部轉換，約相當於普通股的 2.9%（自行換算）。",
+  "asOf": "2026-09-30",
+  "items": [
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 8.42,
+    "note": "2026 年第三季 13F 申報"
+   },
+   {
+    "name": "先鋒集團（Capital Management）",
+    "type": "機構",
+    "pct": 6.56,
+    "note": "先鋒旗下兩家之一"
+   },
+   {
+    "name": "道富集團",
+    "type": "機構",
+    "pct": 4.45,
+    "note": null
+   },
+   {
+    "name": "Geode 資本管理",
+    "type": "機構",
+    "pct": 2.94,
+    "note": null
+   },
+   {
+    "name": "先鋒集團（Portfolio Management）",
+    "type": "機構",
+    "pct": 2.75,
+    "note": "先鋒旗下兩家之一"
+   },
+   {
+    "name": "摩根士丹利",
+    "type": "機構",
+    "pct": 1.96,
+    "note": null
+   },
+   {
+    "name": "摩根大通",
+    "type": "機構",
+    "pct": 1.05,
+    "note": null
+   },
+   {
+    "name": "董事與高階主管合計",
+    "type": "內部人",
+    "pct": 0.225,
+    "note": "27 人，2026-06-30"
+   }
+  ],
+  "src": [
+   "xown",
+   "xprx",
+   "xk26"
+  ]
+ },
+ "capital": {
+  "intro": "股利年年增加，五年從 88 億漲到 102 億美元，是花錢的第一順位。買回庫藏股看情況調整，五年合計約 339 億美元。資本支出三年來持續升高，研發費則穩定在 20 億美元上下。",
+  "rows": [
+   {
+    "fy": "FY2022",
+    "rnd": 20.0,
+    "capex": 31.6,
+    "buyback": 100.0,
+    "dividend": 87.7
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 20.0,
+    "capex": 30.6,
+    "buyback": 73.5,
+    "dividend": 90.0
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 20.0,
+    "capex": 33.2,
+    "buyback": 50.1,
+    "dividend": 93.1
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 21.0,
+    "capex": 37.7,
+    "buyback": 65.0,
+    "dividend": 98.7
+   },
+   {
+    "fy": "FY2026",
+    "rnd": 21.0,
+    "capex": 44.1,
+    "buyback": 50.3,
+    "dividend": 102.3
+   }
+  ],
+  "note": "財年結束於 6 月。研發費年報只揭露到億美元。資本支出為現金流量表數字，不含租賃；股利含特別股。",
+  "src": [
+   "xk24",
+   "xk26"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2005",
+   "name": "吉列",
+   "value": 570,
+   "body": "刮鬍刀、百靈、Oral-B 與金頂電池，史上最大收購。電池後來換給波克夏。",
+   "src": [
+    "xwik"
+   ]
+  },
+  {
+   "year": "2003",
+   "name": "威娜（Wella）",
+   "value": 57,
+   "body": "德國專業美髮品牌，取得多數股權，2016 年隨其他美容品牌併入 Coty。",
+   "src": [
+    "xwel"
+   ]
+  },
+  {
+   "year": "2001",
+   "name": "可麗柔（Clairol）",
+   "value": 49.5,
+   "body": "向必治妥施貴寶買下的染髮品牌，後來也轉給 Coty。",
+   "src": [
+    "xcla"
+   ]
+  },
+  {
+   "year": "2018",
+   "name": "德國默克消費保健事業",
+   "value": 42,
+   "body": "德國藥廠默克的非處方保健部門，價金 34 億歐元，2018 年底完成。",
+   "src": [
+    "xwik"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "Thorne",
+   "value": 39,
+   "body": "美國高價保健食品，2026 年 10 月以現金完成，併入個人保健部門。",
+   "src": [
+    "xtho"
+   ]
+  },
+  {
+   "year": "1985",
+   "name": "Richardson-Vicks",
+   "value": 12,
+   "body": "得到 Vicks 感冒藥，在當時是寶僑最大的收購。",
+   "src": [
+    "xenc"
+   ]
+  },
+  {
+   "year": "1957",
+   "name": "Charmin 紙業",
+   "value": null,
+   "body": "從此跨入衛生紙。同年買的漂白水廠高樂氏，十年後被最高法院判決拆出去。",
+   "src": [
+    "xenc"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "DRMTLGY",
+   "value": null,
+   "body": "12 月宣布收購，產品和皮膚科醫師合作開發，價格未公布，等主管機關核准。",
+   "src": [
+    "xdrm"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "自家工廠的排放已大減，外購電力幾乎全是再生能源。包裝塑膠減量落後，目標是 2030 年前每單位減半，到 2025 年 3 月只減了 24%。",
+  "items": [
+   {
+    "label": "範疇一加二溫室氣體",
+    "value": "208 萬公噸",
+    "note": "FY2025，比 FY2010 少 61%",
+    "src": [
+     "xcli"
+    ]
+   },
+   {
+    "label": "再生電力比例",
+    "value": "逾 99%",
+    "note": "FY2025，2030 年目標 100%",
+    "src": [
+     "xcli"
+    ]
+   },
+   {
+    "label": "每單位產品用水效率",
+    "value": "提升 29%",
+    "note": "比 2010 年，目標 35%",
+    "src": [
+     "xwat"
+    ]
+   },
+   {
+    "label": "塑膠包裝用量",
+    "value": "68.1 萬公噸",
+    "note": "FY2025，19% 是再生塑膠",
+    "src": [
+     "xwas"
+    ]
+   },
+   {
+    "label": "每單位包裝原生塑膠",
+    "value": "減 24%",
+    "note": "比 2018 年，目標減 50%",
+    "src": [
+     "xwas"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "為什麼寶僑的品牌會自己打自己？",
+   "a": "這是刻意的。1931 年行銷主管 Neil McElroy 提議，每個品牌交給專人經營，可以和自家品牌競爭。所以有汰漬也有 Gain，有幫寶適也有 Luvs。品牌太多會分散資源，2014 年公司決定砍掉約 100 個，留下的 65 個貢獻約 95% 利潤。",
+   "src": [
+    "xenc",
+    "xwik",
+    "xk26"
+   ]
+  },
+  {
+   "q": "「寶僑」和「寶潔」是同一家公司嗎？",
+   "a": "是，都是 P&G。台灣早年譯作寶鹼，1984 年和南僑化工合資設立「寶僑家品」，1990 年買回全部股權後，仍用寶僑這個名字。中國的合資公司 1988 年在廣州成立，叫「寶潔」。所以兩地的包裝上公司名稱不同，背後是同一家美國母公司。",
+   "src": [
+    "xwzh"
+   ]
+  },
+  {
+   "q": "尿布裡跑出來的果凍顆粒安全嗎？",
+   "a": "那是吸飽水的高吸水樹脂，成分是聚丙烯酸鈉，乾的時候像砂糖。幫寶適官網說它無毒，沾到皮膚輕輕擦掉就好。2010 年有家長投訴幫寶適新款引起紅疹，美國消費品安全委員會調查後，沒有找到尿布造成紅疹的證據。",
+   "src": [
+    "xpwh",
+    "xwpa"
+   ]
+  },
+  {
+   "q": "寶僑一年賺 160 億美元，為什麼還裁員？",
+   "a": "公司說省下的錢主要拿去改良產品和做品牌。FY2026 銷量沒有成長，原物料又漲，2027 財年稅後成本要多約 14 億美元。辦公室減 7,000 人之後，工廠與物流還要在 2030 年前減兩到三成。也有分析師質疑，省下的錢有多少只是拿來抵漲價。",
+   "src": [
+    "xk26",
+    "xq1",
+    "xday"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "會浮的肥皂不是意外",
+   "body": "傳說象牙皂會浮，是工人忘了關攪拌機。2004 年公司檔案員翻到創辦人之子的筆記，證明是他研究出來的。2013 年起新版已不會浮。",
+   "src": [
+    "xivo"
+   ]
+  },
+  {
+   "title": "商標惹上惡魔謠言",
+   "body": "舊商標是月亮人臉配 13 顆星，1981 年起有人謠傳代表惡魔崇拜。寶僑告了四名安麗前經銷商，2007 年陪審團判賠 1,925 萬美元。",
+   "src": [
+    "xsat"
+   ]
+  },
+  {
+   "title": "汰漬是偷偷研發的",
+   "body": "合成洗衣粉研究多年沒有成果，公司下令停止。首席研究員利用空檔私下再做了七年，1946 年上市的就是汰漬。",
+   "src": [
+    "xhis"
+   ]
+  },
+  {
+   "title": "骨灰裝進品客罐",
+   "body": "設計品客洋芋片紙筒的化學家 Fred Baur 2008 年過世，依遺願把部分骨灰裝進原味品客罐下葬。品客當時還是寶僑的產品。",
+   "src": [
+    "xbau",
+    "xwik"
+   ]
+  },
+  {
+   "title": "SK-II 來自釀酒工的手",
+   "body": "1970 年代，日本研究人員注意到清酒廠的年長員工雙手光滑，像年輕人，就從他們長年碰觸的發酵液裡分離出酵母萃取物，命名為 Pitera。",
+   "src": [
+    "xskt"
+   ]
+  }
+ ],
+ "sources": {
+  "xk26": {
+   "title": "2026 Form 10-K（截至 2026-06-30 財年）",
+   "publisher": "P&G",
+   "url": "https://s204.q4cdn.com/332108499/files/doc_financials/2026/ar/2026_form_10k.pdf",
+   "date": "2026-08-04"
+  },
+  "xk24": {
+   "title": "2024 Form 10-K",
+   "publisher": "P&G",
+   "url": "https://s204.q4cdn.com/332108499/files/doc_financials/2024/ar/2024_form_10k.pdf",
+   "date": "2024-08-05"
+  },
+  "xq1": {
+   "title": "P&G Announces Fiscal Year 2027 First Quarter Results",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/",
+   "date": "2026-10-22"
+  },
+  "xhq": {
+   "title": "P&G to move most of its 1,500 Winton Hill workers to Mason",
+   "publisher": "The Cincinnati Enquirer（AOL）",
+   "url": "https://www.aol.com/p-g-plans-move-1-093204892.html",
+   "date": "2024-06-18"
+  },
+  "xmas": {
+   "title": "P&G unveils new $400 million R&D center, the company's largest in the world",
+   "publisher": "The Cincinnati Enquirer（Yahoo News）",
+   "url": "https://news.yahoo.com/p-g-unveils-400-million-201600063.html",
+   "date": "2019"
+  },
+  "xmeh": {
+   "title": "'Flow to the work': Toilet paper manufacturers in Pa. flush with demand",
+   "publisher": "WITF",
+   "url": "https://witf.org/2020/04/20/flow-to-the-work-toilet-paper-manufacturers-in-pa-flush-with-demand",
+   "date": "2020-04-20"
+  },
+  "xlim": {
+   "title": "Cincinnati-based P&G completes $501M expansion of Ohio plant, adding 120 jobs",
+   "publisher": "Local 12 / Cincinnati Business Courier",
+   "url": "https://local12.com/news/local/procter-gamble-501-million-expansion-ohio-plant-add-120-jobs-lima-fabric-care-employment",
+   "date": null
+  },
+  "xale": {
+   "title": "P&G Announces $96 Million Expansion of Central Louisiana Fabric Care Product Manufacturing Facility",
+   "publisher": "Louisiana Economic Development",
+   "url": "https://www.opportunitylouisiana.gov/news/pg-announces-96-million-expansion-of-central-louisiana-fabric-care-product-manufacturing-facility",
+   "date": "2024-09"
+  },
+  "xgil": {
+   "title": "Gillette Anchors Future in South Boston with Major Investment in New Global HQ & Innovation Center",
+   "publisher": "P&G Gillette",
+   "url": "https://www.gillettebostonupdate.com/gillette-anchors-future-in-south-boston-with-major-investment-in-new-global-hq-innovation-center",
+   "date": "2026-03-10"
+  },
+  "xbos": {
+   "title": "Here's what to know about the new $1 billion Gillette headquarters planned for Fort Point",
+   "publisher": "Boston.com",
+   "url": "https://www.boston.com/news/business/2026/03/11/heres-what-to-know-about-the-new-1-billion-gillette-headquarters-planned-for-fort-point/",
+   "date": "2026-03-11"
+  },
+  "xiow": {
+   "title": "P&G to expand in Iowa City with new production line, bringing overseas production to Iowa",
+   "publisher": "KCRG",
+   "url": "https://www.kcrg.com/2025/09/19/pg-expand-iowa-city-with-new-production-line-moving-overseas-production-iowa/",
+   "date": "2025-09-19"
+  },
+  "xgen": {
+   "title": "Jobs in P&G Switzerland",
+   "publisher": "P&G Careers",
+   "url": "https://www.pgcareers.com/location-Switzerland",
+   "date": null
+  },
+  "xber": {
+   "title": "Gillette plant Berlin",
+   "publisher": "Gillette UK",
+   "url": "https://www.gillette.co.uk/blog/shaving-science/gillette-plant-berlin/",
+   "date": null
+  },
+  "xsup": {
+   "title": "The Four Priorities Powering P&G Product Supply",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/blogs/product-supply-four-priorities/",
+   "date": "2026-10-05"
+  },
+  "xsin": {
+   "title": "P&G marks 35th Anniversary in Singapore",
+   "publisher": "Singapore EDB",
+   "url": "https://www.edb.gov.sg/en/news-and-insights/png-marks-35th-anniversary-in-singapore-celebrating-a-journey-of-being-a-force-for-growth-and-a-force-for-good",
+   "date": "2023-06"
+  },
+  "xsi2": {
+   "title": "P&G to invest more than $100m in new manufacturing facility in Singapore",
+   "publisher": "Singapore EDB",
+   "url": "https://www.edb.gov.sg/en/news-and-insights/p-g-to-invest-more-than-100m-in-new-manufacturing-facility-in-singapore",
+   "date": "2023-06"
+  },
+  "xbei": {
+   "title": "P&G 中國總裁徐敏談品牌、AI 與創新（英文報導）",
+   "publisher": "China Daily",
+   "url": "https://global.chinadaily.com.cn/a/202607/31/WS6a6bf868a310986e2b468459.html",
+   "date": "2026-07-31"
+  },
+  "xgua": {
+   "title": "P&G（廣州開發區企業介紹）",
+   "publisher": "China Daily",
+   "url": "https://govt.chinadaily.com.cn/s/202111/11/WS618cb453498e6a12c1207a62/p-g.html",
+   "date": "2021-11-11"
+  },
+  "xshi": {
+   "title": "P＆G「世界最高の工場」をさらに進化させる技",
+   "publisher": "PRESIDENT Online",
+   "url": "https://president.jp/articles/-/14323",
+   "date": "2015-01-20"
+  },
+  "xncc": {
+   "title": "寶僑家品股份有限公司",
+   "publisher": "政大職涯平台",
+   "url": "https://cd.nccu.edu.tw/company/view/218",
+   "date": null
+  },
+  "xpam": {
+   "title": "Absorbent Materials in Diapers: Keeping Your Baby Dry",
+   "publisher": "Pampers",
+   "url": "https://www.pampers.com/en-us/about-us/quality-and-safety/article/absorbent-material-in-diapers",
+   "date": null
+  },
+  "xpwh": {
+   "title": "What's In A Pampers Diaper?",
+   "publisher": "Pampers",
+   "url": "https://www.pampers.com/en-us/about-us/quality-and-safety/article/whats-in-a-pampers-diaper",
+   "date": null
+  },
+  "xdia": {
+   "title": "Disposable Diapers",
+   "publisher": "Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/science/news-wires-white-papers-and-books/disposable-diapers",
+   "date": null
+  },
+  "xsap": {
+   "title": "Superabsorbent polymer",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Superabsorbent_polymer",
+   "date": null
+  },
+  "xwpa": {
+   "title": "Pampers",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pampers",
+   "date": null
+  },
+  "xevo": {
+   "title": "Tide Unveils World-First Laundry Breakthrough: Introducing Tide evo",
+   "publisher": "Tide",
+   "url": "https://tide.com/en-us/our-commitment/tide-evo/press-release",
+   "date": "2026-02-17"
+  },
+  "xtre": {
+   "title": "Inside P&G's waterless version of Tide detergent",
+   "publisher": "Trellis",
+   "url": "https://trellis.net/article/pg-water-plastic-out-of-tide-detergent/",
+   "date": "2026-02"
+  },
+  "xars": {
+   "title": "2026 Annual Report: Superiority to Win with Consumers and Grow Markets",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/annualreport2026/superiority-to-win-with-consumers-and-grow-markets/",
+   "date": "2026-08"
+  },
+  "xpat": {
+   "title": "US6684513B1 - Razor blade technology",
+   "publisher": "Google Patents（專利權人 Gillette）",
+   "url": "https://patents.google.com/patent/US6684513B1/en",
+   "date": "2004-02-03"
+  },
+  "xmit": {
+   "title": "Why shaving dulls even the sharpest of razors",
+   "publisher": "MIT News",
+   "url": "https://news.mit.edu/2020/why-shaving-dulls-razors-0806",
+   "date": "2020-08-06"
+  },
+  "xpol": {
+   "title": "Policies & Practices: Employee Policies",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/policies-and-practices/employee-policies/",
+   "date": null
+  },
+  "xsab": {
+   "title": "The Benefit of Time: How P&G Employees Use Sabbaticals to Support Wellbeing",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/blogs/sabbaticals-support-wellbeing/",
+   "date": null
+  },
+  "xfin": {
+   "title": "How P&G Employees Learn, Plan and Build Financial Wellbeing",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/blogs/financial-wellbeing/",
+   "date": "2026-10-08"
+  },
+  "xben": {
+   "title": "Benefits",
+   "publisher": "P&G Careers",
+   "url": "https://www.pgcareers.com/benefits",
+   "date": null
+  },
+  "xuni": {
+   "title": "Unilever Full Year Results 2025",
+   "publisher": "Unilever",
+   "url": "https://www.unilever.com/news/press-and-media/press-releases/2026/sharper-focus-and-disciplined-execution-driving-competitive-performance/",
+   "date": "2026-02"
+  },
+  "xkmb": {
+   "title": "Kimberly-Clark closes its $48.7 billion Kenvue deal",
+   "publisher": "CEO Economy",
+   "url": "https://ceoeconomy.com/article/kimberly-clark-completes-kenvue-acquisition",
+   "date": "2026-11"
+  },
+  "xcol": {
+   "title": "Colgate-Palmolive reports full-year 2025 sales growth as impairment weighs on GAAP earnings",
+   "publisher": "Global Cosmetics News",
+   "url": "https://www.globalcosmeticsnews.com/colgate-palmolive-reports-full-year-2025-sales-growth-as-impairment-weighs-on-gaap-earnings/",
+   "date": "2026-02"
+  },
+  "xlor": {
+   "title": "L'Oréal: 2025 Annual Results",
+   "publisher": "L'Oréal（FinanzNachrichten 轉載）",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-02/67689568-l-oreal-2025-annual-results-399.htm",
+   "date": "2026-02-12"
+  },
+  "xucm": {
+   "title": "Unicharm Corporation Financial Summary for Fiscal Year Ending December 2025",
+   "publisher": "Japan IR",
+   "url": "https://japanir.jp/en/?p=28562",
+   "date": "2026-02"
+  },
+  "xfx": {
+   "title": "Foreign Exchange Rates - G.5A Annual",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/g5a/current/",
+   "date": "2026-01-05"
+  },
+  "xown": {
+   "title": "PG: Shareholders & Ownership（13F 彙整）",
+   "publisher": "Equibles",
+   "url": "https://equibles.com/stocks/pg/ownership",
+   "date": "2026-09-30"
+  },
+  "xprx": {
+   "title": "2026 Proxy Statement",
+   "publisher": "P&G",
+   "url": "https://s204.q4cdn.com/332108499/files/content_files/ADA-2026-Proxy-Statement.pdf",
+   "date": "2026-08"
+  },
+  "xwik": {
+   "title": "Procter & Gamble",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Procter_%26_Gamble",
+   "date": null
+  },
+  "xwel": {
+   "title": "Wella",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wella",
+   "date": null
+  },
+  "xcla": {
+   "title": "Clairol",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Clairol",
+   "date": null
+  },
+  "xtho": {
+   "title": "P&G closes its $3.9 billion purchase of Summerville supplement maker Thorne",
+   "publisher": "Charleston Business Report",
+   "url": "https://chsbusinessreport.com/stories/procter-gamble-completes-thorne-purchase",
+   "date": "2026-10-23"
+  },
+  "xenc": {
+   "title": "The Procter & Gamble Company",
+   "publisher": "Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/procter-gamble-company-0",
+   "date": null
+  },
+  "xdrm": {
+   "title": "DRMTLGY to Join P&G Beauty Portfolio",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/blogs/drmtlgy-to-join-pg-beauty-portfolio/",
+   "date": "2026-12-16"
+  },
+  "xcli": {
+   "title": "Environmental: Climate",
+   "publisher": "P&G Investor Relations",
+   "url": "https://www.pginvestor.com/esg/environmental/climate/",
+   "date": null
+  },
+  "xwat": {
+   "title": "Environmental: Water",
+   "publisher": "P&G Investor Relations",
+   "url": "https://www.pginvestor.com/esg/environmental/water/",
+   "date": null
+  },
+  "xwas": {
+   "title": "Environmental: Waste",
+   "publisher": "P&G Investor Relations",
+   "url": "https://www.pginvestor.com/esg/environmental/waste/",
+   "date": null
+  },
+  "xwzh": {
+   "title": "寶僑",
+   "publisher": "維基百科",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%AE%9D%E6%B4%81",
+   "date": null
+  },
+  "xday": {
+   "title": "Procter & Gamble Wants $10 Billion in Savings and Fewer Factory Workers",
+   "publisher": "24/7 Wall St.（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-wants-10-billion-160736794.html",
+   "date": "2026-11-20"
+  },
+  "xivo": {
+   "title": "Ivory (soap)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ivory_(soap)",
+   "date": null
+  },
+  "xsat": {
+   "title": "P&G wins $19.25 million in Satanism suit",
+   "publisher": "NBC News",
+   "url": "https://www.nbcnews.com/id/wbna17702748",
+   "date": "2007-03-20"
+  },
+  "xhis": {
+   "title": "P&G History",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/pg-history/",
+   "date": null
+  },
+  "xbau": {
+   "title": "Fred Baur",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fred_Baur",
+   "date": null
+  },
+  "xskt": {
+   "title": "SK-II",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SK-II",
+   "date": null
+  }
+ }
+}

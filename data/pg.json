@@ -1,0 +1,1525 @@
+{
+ "slug": "pg",
+ "nameZh": "寶僑",
+ "nameEn": "Procter & Gamble",
+ "legal": "The Procter & Gamble Company",
+ "ticker": "NYSE: PG",
+ "listed": true,
+ "ipo": null,
+ "founded": "1837-10-31",
+ "founders": [
+  "William Procter",
+  "James Gamble"
+ ],
+ "hq": {
+  "zh": "美國俄亥俄州辛辛那提",
+  "lat": 39.104,
+  "lng": -84.506
+ },
+ "ceo": {
+  "name": "Shailesh Jejurikar",
+  "since": "2026-01",
+  "note": "1989 年進公司，接替 Jon Moeller，2026 年 8 月起兼任董事長"
+ },
+ "tagline": "賣洗衣精、尿布、刮鬍刀與衛生紙，賺每個家庭天天要花的錢",
+ "summary": "寶僑是美國日用品公司，旗下有汰漬、幫寶適、吉列、海倫仙度絲與 Charmin 等品牌，賣到約 180 個國家與地區。2026 財年營收約 870 億美元，洗衣與居家清潔占三成五。這一年銷量沒有成長，原物料又漲價，新任執行長一面裁減最多 7,000 個辦公室職位、推動工廠自動化，一面把錢投進新產品與中國的高價尿布。",
+ "asOf": "2026-12-31",
+ "facts": [
+  {
+   "label": "FY2026 營收",
+   "value": "870.3 億美元",
+   "note": "年增 3%；扣除匯率與併購後成長 1%，全靠漲價",
+   "src": [
+    "k26",
+    "q4"
+   ]
+  },
+  {
+   "label": "FY2026 淨利",
+   "value": "160.5 億美元",
+   "note": "歸屬寶僑股東，和前一年差不多",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "label": "沃爾瑪占營收",
+   "value": "約 16%",
+   "note": "唯一超過一成的客戶，前十大客戶合占約 43%",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "label": "員工",
+   "value": "10.4 萬人",
+   "note": "2026 年 6 月底，一年少 4%",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "label": "連續調高股利",
+   "value": "70 年",
+   "note": "從 1956 年起每年都調高，FY2026 每股配 4.26 美元",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "4,001 億美元",
+   "note": "2026-12-31，股價一年漲約兩成",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "寶僑從蠟燭和肥皂起家，靠實驗室推出合成洗衣粉、含氟牙膏與拋棄式尿布，再用收購補進刮鬍刀和美髮品牌。2014 年起方向反過來，賣掉上百個品牌，只留消費者每天會用、品質差異看得出來的品類。",
+  "eras": [
+   {
+    "years": "1837–1886",
+    "title": "做蠟燭的和做肥皂的，成了連襟合夥人",
+    "body": "英國來的 William Procter 做蠟燭，愛爾蘭來的 James Gamble 做肥皂，兩人娶了一對姊妹。岳父看出兩門生意原料相同，勸他們合夥，1837 年 10 月 31 日成立。店後架一口木鍋熬肥皂，蠟燭是主力。1850 年代末年營業額破 100 萬美元，員工約 80 人。1879 年推出會浮的象牙皂。",
+    "src": [
+     "enc",
+     "his",
+     "wik"
+    ]
+   },
+   {
+    "years": "1887–1945",
+    "title": "分紅給員工，也摸索出品牌經理制度",
+    "body": "1887 年開始分紅，1890 年改組成公司並設立實驗室。1911 年推出植物酥油 Crisco，1924 年成立市場調查部門，1930 年買下英國的 Thomas Hedley。1931 年 Neil McElroy 建議一個品牌交給一組人負責，後來許多公司仿效。1933 年起贊助廣播連續劇，這類節目因此叫肥皂劇。",
+    "src": [
+     "enc",
+     "his",
+     "wik"
+    ]
+   },
+   {
+    "years": "1946–1979",
+    "title": "汰漬、Crest 與幫寶適，從實驗室長出新品類",
+    "body": "1946 年推出合成洗衣粉汰漬，搭上洗衣機普及。1955 年推出含氟牙膏 Crest，五年後獲美國牙醫學會認可。1957 年買下 Charmin 進入紙品。1961 年試賣幫寶適，家長嫌每片 10 美分太貴，降到 6 美分才打開市場。二十年後，美國換尿布超過四分之三用的是拋棄式。",
+    "src": [
+     "enc",
+     "his"
+    ]
+   },
+   {
+    "years": "1980–2013",
+    "title": "走進中國與台灣，用 570 億美元買下吉列",
+    "body": "1980 年美國疾管單位指 Rely 衛生棉條與中毒性休克症候群有關，公司停售。1984 年在台灣設合資公司，隔年買下 Richardson-Vicks，1988 年進入中國。2001、2003 年買進可麗柔和威娜，2005 年以約 570 億美元併入吉列。2012 年把品客洋芋片賣給家樂氏，離開食品業。",
+    "src": [
+     "enc",
+     "wik",
+     "wzh",
+     "wcl",
+     "wwe"
+    ]
+   },
+   {
+    "years": "2014–2026",
+    "title": "賣掉上百個品牌，再減人、上自動化",
+    "body": "2014 年宣布砍掉約 100 個品牌，43 個美容品牌後來併入 Coty。2017 年 Nelson Peltz 發動委託書大戰，進了董事會。2019 年吉列減損 83 億美元。2025 年宣布裁員。2026 年 Shailesh Jejurikar 接任執行長，並說 2030 年前工廠與物流人力要減兩到三成。",
+    "src": [
+     "wik",
+     "cot",
+     "pel",
+     "r19",
+     "k26",
+     "day"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "1837-10-31",
+    "title": "Procter 與 Gamble 在辛辛那提合夥",
+    "body": "資本額約 7,192 美元，店面在 Main 街與第六街口。",
+    "kind": "founding",
+    "src": [
+     "enc"
+    ]
+   },
+   {
+    "date": "1879",
+    "title": "推出象牙皂",
+    "body": "創辦人之子 James N. Gamble 研發，洗衣、洗澡都能用，還會浮在水上。",
+    "kind": "product",
+    "src": [
+     "his",
+     "enc"
+    ]
+   },
+   {
+    "date": "1887",
+    "title": "開始與員工分享利潤",
+    "body": "工人罷工頻繁，創辦人的孫子提議分紅。公司說這是美國延續最久的同類計畫。",
+    "kind": "people",
+    "src": [
+     "enc",
+     "cpg"
+    ]
+   },
+   {
+    "date": "1890",
+    "title": "改組為公司，從此每年配息",
+    "body": "同一年在 Ivorydale 工廠設實驗室，配息到 2026 年已連續 136 年。",
+    "kind": "finance",
+    "src": [
+     "enc",
+     "k26",
+     "his"
+    ]
+   },
+   {
+    "date": "1924",
+    "title": "成立市場調查部門",
+    "body": "請經濟學博士 Paul Smelser 主持，用統計了解顧客。",
+    "kind": "infra",
+    "src": [
+     "his",
+     "enc"
+    ]
+   },
+   {
+    "date": "1930",
+    "title": "買下英國肥皂商 Thomas Hedley",
+    "body": "位在新堡，是寶僑走出北美的第一步。",
+    "kind": "deal",
+    "src": [
+     "wik"
+    ]
+   },
+   {
+    "date": "1931",
+    "title": "品牌經理制度誕生",
+    "body": "Neil McElroy 建議每個品牌像獨立公司一樣經營，可以和自家品牌競爭。",
+    "kind": "people",
+    "src": [
+     "enc"
+    ]
+   },
+   {
+    "date": "1946",
+    "title": "汰漬上市",
+    "body": "第一款能洗重度髒汙的合成洗衣粉，1949 年鋪到全美。",
+    "kind": "product",
+    "src": [
+     "wti",
+     "his"
+    ]
+   },
+   {
+    "date": "1955",
+    "title": "推出含氟牙膏 Crest",
+    "body": "和印第安納大學合作研發，用氟化亞錫預防蛀牙。",
+    "kind": "product",
+    "src": [
+     "enc",
+     "his"
+    ]
+   },
+   {
+    "date": "1961",
+    "title": "試賣幫寶適拋棄式尿布",
+    "body": "研究員 Vic Mills 幫孫子換尿布時起的念頭。同年也推出海倫仙度絲。",
+    "kind": "product",
+    "src": [
+     "enc",
+     "his"
+    ]
+   },
+   {
+    "date": "1985",
+    "title": "12 億美元買下 Richardson-Vicks",
+    "body": "帶來 Vicks 感冒藥，當時是公司最大的收購。",
+    "kind": "deal",
+    "src": [
+     "enc"
+    ]
+   },
+   {
+    "date": "1988",
+    "title": "在廣州設合資公司，進入中國",
+    "body": "第一個產品是海倫仙度絲。中國後來成為第二大市場。",
+    "kind": "infra",
+    "src": [
+     "wzh",
+     "his",
+     "wik"
+    ]
+   },
+   {
+    "date": "2005-10-01",
+    "title": "完成收購吉列",
+    "body": "交易約 570 億美元，帶來吉列、百靈、Oral-B 與金頂電池。",
+    "kind": "deal",
+    "src": [
+     "wik"
+    ]
+   },
+   {
+    "date": "2012",
+    "title": "把品客賣給家樂氏",
+    "body": "售價 27.5 億美元，寶僑從此不做食品。",
+    "kind": "deal",
+    "src": [
+     "wik"
+    ]
+   },
+   {
+    "date": "2016-10-03",
+    "title": "43 個美容品牌併入 Coty",
+    "body": "可麗柔、威娜與 CoverGirl 離開，交易約 125 億美元，是公司最大的一次切割。",
+    "kind": "deal",
+    "src": [
+     "wik",
+     "cot"
+    ]
+   },
+   {
+    "date": "2017-12-15",
+    "title": "Nelson Peltz 進入董事會",
+    "body": "委託書大戰雙方花費估計超過 1 億美元，票數極接近，公司仍讓他加入。",
+    "kind": "people",
+    "src": [
+     "pel"
+    ]
+   },
+   {
+    "date": "2025-06-05",
+    "title": "宣布兩年內最多裁 7,000 個辦公室職位",
+    "body": "同時退出部分品牌與市場，預計花 15 億到 20 億美元重整。",
+    "kind": "people",
+    "src": [
+     "k26",
+     "nbc"
+    ]
+   },
+   {
+    "date": "2026-01-01",
+    "title": "Shailesh Jejurikar 接任執行長",
+    "body": "前營運長，1989 年進公司，8 月再兼任董事長。",
+    "kind": "people",
+    "src": [
+     "prx"
+    ]
+   },
+   {
+    "date": "2026-10-01",
+    "title": "39 億美元買下保健品牌 Thorne",
+    "body": "以現金完成，併入個人保健部門，主要市場是北美。",
+    "kind": "deal",
+    "src": [
+     "q10",
+     "tho"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2005-12-31",
+   "value": 0.1904,
+   "note": "併入吉列那年底，一年多 37%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2008-12-31",
+   "value": 0.1812,
+   "note": "金融海嘯那年底，一年少 20%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2018-12-31",
+   "value": 0.2299,
+   "note": "賣掉上百個品牌之後，市值十年只多兩成七",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2019-12-31",
+   "value": 0.3084,
+   "note": "一年漲 34%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2021-12-31",
+   "value": 0.3921,
+   "note": "連續三年上漲",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "value": 0.3388,
+   "note": "一年少 15%，2008 年以來最大的年跌幅",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "value": 0.4001,
+   "note": "比 2025 年底多約 18%",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "財年結束於 6 月 30 日，FY2026 是 2025 年 7 月到 2026 年 6 月。淨利為歸屬寶僑股東的部分。FY2015 到 FY2018 是扣除已出售的美容與電池事業後的重編數字。FY2017 淨利含美容品牌併入 Coty 的一次性利益，FY2019 淨利被吉列 83 億美元減損拉低。",
+  "rows": [
+   {
+    "fy": "FY2015",
+    "revenue": 707.5,
+    "netIncome": 70.4
+   },
+   {
+    "fy": "FY2016",
+    "revenue": 653.0,
+    "netIncome": 105.1
+   },
+   {
+    "fy": "FY2017",
+    "revenue": 650.6,
+    "netIncome": 153.3
+   },
+   {
+    "fy": "FY2018",
+    "revenue": 668.3,
+    "netIncome": 97.5
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 676.8,
+    "netIncome": 39.0
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 709.5,
+    "netIncome": 130.3
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 761.2,
+    "netIncome": 143.1
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 801.9,
+    "netIncome": 147.4
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 820.1,
+    "netIncome": 146.5
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 840.4,
+    "netIncome": 148.8
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 842.8,
+    "netIncome": 159.7
+   },
+   {
+    "fy": "FY2026",
+    "revenue": 870.3,
+    "netIncome": 160.5
+   }
+  ],
+  "src": [
+   "ar18",
+   "r19",
+   "ar22",
+   "k24",
+   "k26"
+  ]
+ },
+ "latestQuarter": {
+  "label": "FY2027 Q1（2026-07 至 09）",
+  "revenue": 232.8,
+  "yoy": 4.0,
+  "netIncome": 47.3,
+  "grossMargin": 49.8,
+  "opMargin": 25.5,
+  "src": [
+   "q1"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依產品別",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "洗衣與居家清潔",
+     "value": 303.1,
+     "prev": 296.2,
+     "desc": "汰漬、Ariel、蘭諾與 Dawn 洗碗精。銷量持平，靠漲價與匯率成長，歐洲洗衣劑偏弱。"
+    },
+    {
+     "name": "嬰兒、女性與家庭用紙",
+     "value": 204.0,
+     "prev": 202.5,
+     "desc": "幫寶適、好自在、Charmin。中國尿布增兩成，北美紙品降價促銷仍衰退。"
+    },
+    {
+     "name": "美容",
+     "value": 160.2,
+     "prev": 149.6,
+     "desc": "潘婷、海倫仙度絲、Old Spice、SK-II。體香劑與沐浴用品帶頭，是成長最快的一塊。"
+    },
+    {
+     "name": "健康護理",
+     "value": 124.6,
+     "prev": 120.0,
+     "desc": "Crest、Oral-B 與 Vicks。漲價撐住營收，中國口腔產品衰退，感冒藥因病例少賣得少。"
+    },
+    {
+     "name": "刮鬍與理容",
+     "value": 69.2,
+     "prev": 66.6,
+     "desc": "吉列、Venus、百靈。漲價兩個百分點，銷量少 1%，北美刮鬍市場在縮小。"
+    },
+    {
+     "name": "總部與其他",
+     "value": 9.2,
+     "prev": 7.9,
+     "desc": "不歸五大部門的零星業務，由總部直接管理，年增 16%，公司沒有說明內容。"
+    }
+   ],
+   "note": "依年報五個部門，加上未分配到部門的總部項目。",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依地區",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "美國以外",
+     "value": 453.0,
+     "prev": 427.0,
+     "desc": "大中華區、英國、加拿大、日本、德國五個市場合占總營收約 21%。成長一大半來自匯率。"
+    },
+    {
+     "name": "美國",
+     "value": 417.0,
+     "prev": 416.0,
+     "desc": "最大單一市場，占 48%。全年幾乎沒成長，2026 年 7 到 9 月北美有機成長回到 3%。"
+    }
+   ],
+   "note": "公司只公布美國與海外兩個金額，四捨五入到 10 億美元。另依年報，扣除總部項目後，北美占 51%、歐洲 23%、拉丁美洲 7%、大中華區 7%、亞太 7%、印度中東非洲 5%。",
+   "src": [
+    "k26",
+    "arh",
+    "cal"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "汰漬（Tide）",
+   "tag": "洗衣精",
+   "body": "1946 年上市的合成洗衣粉，演變成洗衣精與洗衣膠囊。2026 年在全美推出 Tide evo，一片布狀的洗劑，不含水也不用塑膠瓶，每次約 48 美分，是洗衣精的兩倍多。同年也改良了原版洗衣精，價格不變。",
+   "stat": {
+    "value": "逾 35%",
+    "label": "寶僑洗衣類全球市占（FY2026）"
+   },
+   "src": [
+    "k26",
+    "evo",
+    "ars",
+    "wti"
+   ]
+  },
+  {
+   "name": "幫寶適",
+   "tag": "尿布",
+   "body": "1961 年試賣的拋棄式尿布，同部門還有 Luvs。中國推出含蠶絲的高價款，六季連續兩位數成長，2026 年 7 到 9 月中國嬰兒用品有機營收增逾四成，公司說部分來自對手出狀況。",
+   "stat": {
+    "value": "逾 30%",
+    "label": "寶僑嬰兒用品全球市占（FY2026）"
+   },
+   "src": [
+    "k26",
+    "ars",
+    "q10",
+    "cal"
+   ]
+  },
+  {
+   "name": "吉列與百靈",
+   "tag": "刮鬍刀",
+   "body": "2005 年買進的刮鬍刀品牌，女用款叫 Venus，電鬍刀是百靈。替換刀片是長期生意，但北美刮鬍市場在縮小，FY2026 整個部門銷量少 1%，靠北美與歐洲漲價補上，營收仍增 4%。",
+   "stat": {
+    "value": "逾 60%",
+    "label": "刮鬍刀與刀片全球市占（FY2026）"
+   },
+   "src": [
+    "k26",
+    "wik"
+   ]
+  },
+  {
+   "name": "Crest 與 Oral-B",
+   "tag": "牙膏與電動牙刷",
+   "body": "Crest 是 1955 年推出的含氟牙膏，Oral-B 隨吉列併入，賣牙刷與電動牙刷。高價牙膏和電動牙刷賣得好，但中國市場萎縮加上競爭，FY2026 中國口腔產品有機營收少了約一成五。",
+   "stat": {
+    "value": "近 30%",
+    "label": "口腔護理全球市占（FY2026）"
+   },
+   "src": [
+    "k26",
+    "his"
+   ]
+  },
+  {
+   "name": "海倫仙度絲與潘婷",
+   "tag": "洗髮精",
+   "body": "海倫仙度絲 1961 年上市，用吡硫鎓鋅對付頭皮屑，也是寶僑 1988 年進中國的第一個品牌。FY2026 美髮在拉丁美洲兩位數成長，北美因競爭下滑，全球市占少了 0.5 個百分點。",
+   "stat": {
+    "value": "約 20%",
+    "label": "美髮零售全球市占（FY2026）"
+   },
+   "src": [
+    "k26",
+    "his"
+   ]
+  },
+  {
+   "name": "SK-II 與歐蕾",
+   "tag": "保養品",
+   "body": "SK-II 源自日本，賣點是酵母萃取物 Pitera，1991 年隨 Max Factor 併入，日本媒體 2015 年報導只在滋賀生產。2026 年 7 到 9 月它在中國成長約 12%，歐蕾在中國沒有成長，正重新改版。",
+   "stat": {
+    "value": "約 5%",
+    "label": "歐蕾臉部保養全球市占（FY2026）"
+   },
+   "src": [
+    "wsk",
+    "shi",
+    "cal",
+    "k26"
+   ]
+  },
+  {
+   "name": "好自在與 Tampax",
+   "tag": "女性衛生用品",
+   "body": "衛生棉在歐美叫 Always，在台灣叫好自在，1997 年買進的 Tampax 賣棉條，Always Discreet 做成人失禁用品。FY2026 印度中東非洲與歐洲受競爭影響，銷量下滑。",
+   "stat": {
+    "value": "近 35%",
+    "label": "生理用品全球市占（FY2026）"
+   },
+   "src": [
+    "k26",
+    "ncc",
+    "wta"
+   ]
+  },
+  {
+   "name": "Charmin 與 Bounty",
+   "tag": "衛生紙與廚房紙巾",
+   "body": "幾乎只賣北美，Charmin 是 1957 年買進的衛生紙品牌，Bounty 是廚房紙巾。FY2026 對手競爭激烈，寶僑加碼促銷，營收仍小幅下滑，北美市占少了 0.7 個百分點。",
+   "stat": {
+    "value": "近 40%",
+    "label": "Bounty 在北美的市占（FY2026）"
+   },
+   "src": [
+    "k26",
+    "enc"
+   ]
+  },
+  {
+   "name": "Vicks 與 Thorne",
+   "tag": "感冒藥與保健食品",
+   "body": "Vicks 賣感冒藥與舒緩膏，同部門還有胃藥 Pepto-Bismol。2026 年 10 月以 39 億美元現金買下高價保健品牌 Thorne，補足維他命產品線，主要在北美銷售。",
+   "stat": {
+    "value": "39 億美元",
+    "label": "Thorne 收購價"
+   },
+   "src": [
+    "k26",
+    "q10",
+    "tho"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "2026 年 6 月底約 10.4 萬人，49% 在工廠，28% 在美國。十多年前有 12 萬多人，賣掉品牌時降到 9.2 萬，之後回升，2025 年起又開始減。",
+  "headcount": [
+   {
+    "year": "2013",
+    "count": 121000,
+    "src": [
+     "ar18"
+    ]
+   },
+   {
+    "year": "2014",
+    "count": 118000,
+    "src": [
+     "ar18"
+    ]
+   },
+   {
+    "year": "2015",
+    "count": 110000,
+    "src": [
+     "ar18"
+    ]
+   },
+   {
+    "year": "2016",
+    "count": 105000,
+    "src": [
+     "ar18"
+    ]
+   },
+   {
+    "year": "2017",
+    "count": 95000,
+    "src": [
+     "ar18"
+    ]
+   },
+   {
+    "year": "2018",
+    "count": 92000,
+    "src": [
+     "ar18"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 97000,
+    "src": [
+     "emp"
+    ]
+   },
+   {
+    "year": "2020",
+    "count": 99000,
+    "src": [
+     "emp"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 101000,
+    "src": [
+     "emp"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 106000,
+    "src": [
+     "ar22"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 107000,
+    "src": [
+     "emp"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 108000,
+    "src": [
+     "k24"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 109000,
+    "src": [
+     "emp"
+    ]
+   },
+   {
+    "year": "2026",
+    "count": 104000,
+    "src": [
+     "k26"
+    ]
+   }
+  ],
+  "headcountNote": "各年 6 月 30 日，公司只公布到千位，不含實習生、約聘人員與合資公司員工。",
+  "points": [
+   {
+    "title": "兩年最多裁 7,000 個辦公室職位",
+    "body": "2025 年 6 月宣布，約占非製造人力的 15%，期限是 2027 年 6 月底。到 2026 年 6 月底，全公司已比一年前少約 5,000 人，年報說是重整計畫所致。",
+    "src": [
+     "k26",
+     "day",
+     "emp"
+    ]
+   },
+   {
+    "title": "工廠與物流人力要再減兩到三成",
+    "body": "2026 年 11 月投資人日宣布，期限 2030 年，約聘人員也算在內，沒有公布人數。柏林刮鬍刀廠已能在夜班無人狀態下連續生產四小時。分析師質疑省下的錢有多少只是抵銷漲價。",
+    "src": [
+     "day",
+     "sup"
+    ]
+   },
+   {
+    "title": "1887 年起和員工分享利潤",
+    "body": "美國員工的主要退休計畫由公司出錢，FY2026 提撥額約相當於參加者年薪的 12%，年資越長比例越高。員工信託也持有大量可轉成普通股的特別股。",
+    "src": [
+     "k26",
+     "enc"
+    ]
+   },
+   {
+    "title": "高階主管幾乎都從內部升上來",
+    "body": "年報說公司多數高階職位採內部培養。2026 年列出的執行主管全都在公司超過五年，執行長 Jejurikar 1989 年進公司，待過北美、歐洲、亞洲與非洲。",
+    "src": [
+     "k26",
+     "prx"
+    ]
+   },
+   {
+    "title": "執行長薪酬是員工中位數的 278 倍",
+    "body": "FY2026 員工年薪酬中位數是 68,595 美元，兩任執行長依任期折算合計約 1,903 萬美元。中位數的計算排除了 33 國約 4,900 名員工。",
+    "src": [
+     "prx"
+    ]
+   },
+   {
+    "title": "女性占 42%",
+    "body": "2026 年 6 月底的全球比例，美國員工有 33% 自認屬於多元族裔。嬰兒與女性、刮鬍理容、健康護理三個部門的執行長，都在 2026 年換人。",
+    "src": [
+     "k26"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Shailesh Jejurikar",
+    "role": "董事長兼執行長",
+    "note": "前營運長，2019 到 2021 年管洗衣與居家清潔部門，2026 年 1 月接任",
+    "src": [
+     "prx",
+     "k26"
+    ]
+   },
+   {
+    "name": "Andre Schulten",
+    "role": "財務長",
+    "note": "2021 年起擔任財務長，主導節省成本與裁員計畫的對外說明",
+    "src": [
+     "k26",
+     "day"
+    ]
+   },
+   {
+    "name": "Sundar Raman",
+    "role": "洗衣與居家清潔執行長",
+    "note": "管理公司最大的部門，也是永續事務的負責主管",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "Hesham Tohamy Abd El Hak",
+    "role": "嬰兒與女性護理執行長",
+    "note": "曾任女性護理總裁，2026 年先接嬰兒用品，6 月再合併兩塊業務",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "Juliana Azevedo",
+    "role": "刮鬍與理容執行長",
+    "note": "做過巴西與拉丁美洲主管，2026 年從居家清潔調來管吉列",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "Victor Aguilar",
+    "role": "研發與創新長",
+    "note": "2020 年起任職，掌管每年逾 20 億美元研發經費，推動用 AI 找新分子",
+    "src": [
+     "k26",
+     "inn"
+    ]
+   },
+   {
+    "name": "Marc Pritchard",
+    "role": "品牌長",
+    "note": "2008 年起任高階主管，負責品牌與行銷，FY2026 全公司廣告費 102 億美元",
+    "src": [
+     "k26"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "labels": {
+   "title": "從紙漿到浴室",
+   "upstream": "上游：原料、包材與代工",
+   "downstream": "下游：誰把它賣給你",
+   "customers": "零售與電商通路",
+   "local": "跟台灣的關係"
+  },
+  "intro": "寶僑自己開工廠，美國 24 座、海外 31 國 72 座，原料和包材則幾乎全向外採購，合作夥伴超過 5 萬家。最大的變數是石油和紙漿：塑膠瓶、不織布與清潔成分都來自石化原料，油價一漲，成本跟著漲。",
+  "upstream": [
+   {
+    "name": "日本觸媒",
+    "country": "日本",
+    "tier": "吸水材料",
+    "body": "供應尿布裡的高吸水樹脂。寶僑說它用較環保的製程提升吸水表現，2024 與 2025 年都得獎。",
+    "src": [
+     "a24",
+     "a25"
+    ]
+   },
+   {
+    "name": "Gulsan",
+    "country": "土耳其",
+    "tier": "不織布與薄膜",
+    "body": "供應幫寶適用的薄膜、不織布與膠帶，2024、2025 年連續獲選寶僑優秀供應商。",
+    "src": [
+     "a24",
+     "a25"
+    ]
+   },
+   {
+    "name": "南六企業",
+    "country": "台灣",
+    "tier": "不織布與薄膜",
+    "body": "高雄的不織布廠，把寶僑列為主要客戶，2025 年得到寶僑女性護理類優秀夥伴獎。",
+    "src": [
+     "a25",
+     "nan"
+    ]
+   },
+   {
+    "name": "Sandler",
+    "country": "德國",
+    "tier": "不織布與薄膜",
+    "body": "不織布大廠，配合寶僑投資新設備與線上監測系統，是 2024 年度夥伴之一。",
+    "src": [
+     "a24"
+    ]
+   },
+   {
+    "name": "北美與拉丁美洲紙漿廠",
+    "country": "加拿大、巴西等",
+    "tier": "紙漿",
+    "body": "FY2025 買進 141 萬公噸木漿，拉丁美洲占 39%、加拿大 33%、美國 22%，用來做紙巾與尿布。",
+    "src": [
+     "plp"
+    ]
+   },
+   {
+    "name": "IFF",
+    "country": "美國",
+    "tier": "香料與酵素",
+    "body": "供應洗衣精裡的酵素，用來分解汙漬、保護布料與顏色，也做香料。",
+    "src": [
+     "a24",
+     "a25"
+    ]
+   },
+   {
+    "name": "dsm-firmenich",
+    "country": "瑞士",
+    "tier": "香料與酵素",
+    "body": "寶僑的外部調香夥伴，負責開發產品的香味，2024 年獲供應商影響力獎。",
+    "src": [
+     "a24"
+    ]
+   },
+   {
+    "name": "山東天力藥業",
+    "country": "中國",
+    "tier": "牙膏原料",
+    "body": "供應山梨糖醇，是 Crest 與 Oral-B 牙膏裡用量最大的成分，讓膏體不散開。",
+    "src": [
+     "a24"
+    ]
+   },
+   {
+    "name": "Alpla",
+    "country": "奧地利",
+    "tier": "包材",
+    "body": "生產洗髮精與潤髮乳的瓶子和瓶蓋，2024、2025 年都獲寶僑表揚。",
+    "src": [
+     "a24",
+     "a25"
+    ]
+   },
+   {
+    "name": "Green Bay Packaging",
+    "country": "美國",
+    "tier": "包材",
+    "body": "供應瓦楞紙箱與紙盒，用在 Charmin、Bounty 與衛生棉。",
+    "src": [
+     "a24"
+    ]
+   },
+   {
+    "name": "山田電器工業",
+    "country": "日本",
+    "tier": "代工",
+    "body": "Yamada Electric 替吉列設計並生產刮鬍刀握把，是理容部門的主要代工廠。",
+    "src": [
+     "a24"
+    ]
+   },
+   {
+    "name": "馬士基",
+    "country": "丹麥",
+    "tier": "物流",
+    "body": "除了海運，還幫寶僑處理報關、空運、倉儲與各地陸運。",
+    "src": [
+     "a24"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "沃爾瑪",
+    "country": "美國",
+    "body": "最大客戶，連三個財年都占營收約 16%，沒有其他客戶超過一成。",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "其他大型零售商",
+    "country": "全球",
+    "body": "量販、超市、會員制賣場與藥妝店。前十大客戶合占營收約 43%，議價力集中在少數買家手上。",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "電商與社群購物",
+    "country": "全球",
+    "body": "年報把社群購物一併列進數位通路。寶僑也把供應鏈系統和零售商直接相連，一起看庫存、安排補貨。",
+    "src": [
+     "k26",
+     "sup"
+    ]
+   },
+   {
+    "name": "百貨專櫃、美妝店與機場免稅店",
+    "country": "全球",
+    "body": "SK-II 等高價保養品常見的賣場，年報把機場免稅店列在美妝專門店底下。",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "小型雜貨店與經銷商",
+    "country": "新興市場",
+    "body": "透過經銷商與批發商，把商品送進巷口小店，年報把這類店稱為高頻率商店。",
+    "src": [
+     "k26"
+    ]
+   },
+   {
+    "name": "屈臣氏與家樂福",
+    "country": "台灣",
+    "body": "台灣常見的銷售通路，寶僑和屈臣氏辦公益促銷，也和家樂福推月經友善賣場。",
+    "src": [
+     "ptw"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "備齊紙漿與吸水顆粒",
+    "body": "木材煮成紙漿、打成蓬鬆纖維；化工廠把丙烯酸做成遇水膨脹的顆粒。",
+    "place": "美洲、日本等",
+    "src": [
+     "plp",
+     "a24"
+    ]
+   },
+   {
+    "title": "做不織布與薄膜",
+    "body": "塑膠粒抽成細絲壓成柔軟的布，貼皮膚那面讓水通過，外層薄膜擋水。",
+    "place": "土耳其、德國等",
+    "src": [
+     "a24",
+     "pdi"
+    ]
+   },
+   {
+    "title": "高速組裝",
+    "body": "產線把各層疊合、裁切、貼上腰貼，數千個感測器以毫秒監看數百項參數。",
+    "place": "寶僑自有工廠",
+    "src": [
+     "chd"
+    ]
+   },
+   {
+    "title": "裝箱進物流中心",
+    "body": "多處據點試行無人值守，缺貨會直接流失客人，公司目標是 98% 的上架率。",
+    "place": "各地物流中心",
+    "src": [
+     "sup"
+    ]
+   },
+   {
+    "title": "上架與網購",
+    "body": "量販店、藥妝店與電商同時賣，零售商的銷售資料回傳，決定下一批做什麼。",
+    "place": "各國通路",
+    "src": [
+     "sup",
+     "k26"
+    ]
+   },
+   {
+    "title": "換下來，進垃圾車",
+    "body": "用過的尿布很少回收。美國環保署估計，2018 年美國丟掉約 410 萬短噸。",
+    "place": "家裡",
+    "src": [
+     "epa"
+    ]
+   }
+  ],
+  "stepsProduct": "一片幫寶適尿布",
+  "taiwan": {
+   "body": "1984 年，當時譯作「寶鹼」的 P&G 和南僑化工合資設立寶僑家品，1990 年買回全部股權，中文名仍沿用「寶僑」，在中國則叫「寶潔」。台灣辦公室在台北信義區，賣幫寶適、汰漬、好自在等。高雄的南六企業供應不織布，2025 年底說加拿大寶僑的年訂單要從 800 噸增到 2,500 噸。",
+   "src": [
+    "wzh",
+    "ncc",
+    "nan",
+    "fug"
+   ]
+  },
+  "risk": "部分原料只有一家供應商，部分產品只有一座工廠能做，年報把這點列為風險。油價是另一個缺口：2027 財年原物料成本預計多出約 14 億美元（稅後），比 2026 年 7 月時的估計高，能不能靠漲價與省錢補回來還不確定。"
+ },
+ "strengths": [
+  {
+   "title": "多個品類市占第一",
+   "body": "刮鬍刀與刀片全球市占逾六成、洗衣逾 35%、嬰兒用品逾三成、口腔護理近三成，男用電鬍刀也近三成，Bounty 紙巾在北美近四成。",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "title": "現金流穩定，股利連漲 70 年",
+   "body": "FY2026 營業現金流 196 億美元，付出 102 億美元股利，又買回 50 億美元股票，合計還給股東超過 150 億美元。",
+   "src": [
+    "k26",
+    "q4"
+   ]
+  },
+  {
+   "title": "研發與廣告砸得起",
+   "body": "FY2026 研發費 21 億美元、廣告費 102 億美元。公司說用自建的 AI 工具，半年就替洗衣產品找到五種新分子，過去十年只找到兩種。",
+   "src": [
+    "k26",
+    "inn"
+   ]
+  },
+  {
+   "title": "出生人數少，中國尿布照樣成長",
+   "body": "用含蠶絲的高價款吸引家長，大中華區嬰兒用品六季連續兩位數成長，市占多了近 5 個百分點。",
+   "src": [
+    "ars",
+    "wik"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "營收成長靠漲價，不是賣更多",
+   "body": "FY2026 銷量和前一年持平，有機成長只有 1%。十個品類裡有五個守住或增加市占，北美紙品與美髮都因競爭下滑。",
+   "src": [
+    "q4",
+    "k26",
+    "ari"
+   ]
+  },
+  {
+   "title": "油價推高成本",
+   "body": "2026 年 7 到 9 月毛利率少 1.6 個百分點，其中 1.4 個來自原物料。公司提醒，10 月時的油價代表下半個財年還會再增加壓力。",
+   "src": [
+    "q1",
+    "cal"
+   ]
+  },
+  {
+   "title": "太依賴少數大客戶",
+   "body": "沃爾瑪占 16%、前十大占 43%。這些零售商自己也賣平價自有品牌，同時又是寶僑談判桌對面的買家。",
+   "src": [
+    "k26"
+   ]
+  },
+  {
+   "title": "衛生紙的木漿來源吃上官司",
+   "body": "2025 年起美國多地消費者提告，指 Charmin 的環保說法誤導人，案件併到俄亥俄州聯邦法院。寶僑說木漿全部通過第三方認證，並聲請駁回。",
+   "src": [
+    "mdl",
+    "plp"
+   ]
+  },
+  {
+   "title": "邊裁員邊改造，執行有風險",
+   "body": "辦公室最多減 7,000 人之後，工廠與物流還要再減兩到三成。若自動化不順，可能造成缺貨或品質問題，抵掉省下的錢。",
+   "src": [
+    "day",
+    "k26"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-16",
+   "title": "宣布收購保養品牌 DRMTLGY",
+   "body": "和皮膚科醫師合作起家的美國品牌，價格沒有公布，兩位創辦人留任，還要等主管機關核准。",
+   "src": [
+    "drm"
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "title": "投資人日：2030 年前最多省 100 億美元",
+   "body": "目標涵蓋 2027 到 2030 財年，工廠與物流人力減兩到三成，省下的錢優先投入產品與品牌。",
+   "src": [
+    "day"
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "title": "第一季營收增 4%，銷量回升",
+   "body": "營收 232.8 億美元，銷量多 2%，五個部門都成長。有機成長預測維持 1% 到 3%。",
+   "src": [
+    "q1"
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "title": "完成收購 Thorne",
+   "body": "以 39 億美元現金成交，比 8 月宣布時多 1 億美元，加入公司的維他命與保健產品線。",
+   "src": [
+    "q10",
+    "tho"
+   ]
+  },
+  {
+   "date": "2026-08-01",
+   "title": "Jejurikar 兼任董事長",
+   "body": "前執行長 Jon Moeller 7 月底退休，董事會把執行長與董事長兩個職位合在一起。",
+   "src": [
+    "prx"
+   ]
+  },
+  {
+   "date": "2026-07-29",
+   "title": "2026 財年營收 870 億美元",
+   "body": "全年營收增 3%，但最後一季銷量、價格都沒有貢獻，每股盈餘少 15%。",
+   "src": [
+    "q4"
+   ]
+  }
+ ],
+ "sources": {
+  "k26": {
+   "title": "2026 Form 10-K（截至 2026-06-30 財年）",
+   "publisher": "P&G",
+   "url": "https://s204.q4cdn.com/332108499/files/doc_financials/2026/ar/2026_form_10k.pdf",
+   "date": "2026-08-04"
+  },
+  "q1": {
+   "title": "P&G Announces Fiscal Year 2027 First Quarter Results",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/",
+   "date": "2026-10-22"
+  },
+  "q4": {
+   "title": "P&G Announces Fourth Quarter and Fiscal Year 2026 Results",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/",
+   "date": "2026-07-29"
+  },
+  "q10": {
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "publisher": "P&G（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000256/pg-20260930.htm",
+   "date": "2026-10-22"
+  },
+  "k24": {
+   "title": "2024 Form 10-K",
+   "publisher": "P&G",
+   "url": "https://s204.q4cdn.com/332108499/files/doc_financials/2024/ar/2024_form_10k.pdf",
+   "date": "2024-08-05"
+  },
+  "ar22": {
+   "title": "2022 Annual Report",
+   "publisher": "P&G",
+   "url": "https://s204.q4cdn.com/332108499/files/doc_financials/2022/ar/1a1b8ef0-7de1-4b8e-be29-46b22c2dd110.pdf",
+   "date": "2022-08"
+  },
+  "ar18": {
+   "title": "2018 Annual Report",
+   "publisher": "P&G",
+   "url": "https://s204.q4cdn.com/332108499/files/doc_financials/2018/ar/7185c9ee-94ab-d9fd-a414-8c443b92941c.pdf",
+   "date": "2018-08"
+  },
+  "r19": {
+   "title": "P&G Announces Fourth Quarter and Fiscal Year 2019 Results（Form 8-K）",
+   "publisher": "P&G（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042419000044/fy1819q4amj8-kexhibit991.htm",
+   "date": "2019-07-30"
+  },
+  "emp": {
+   "title": "Procter & Gamble (PG) Number of Employees",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/pg/employees/",
+   "date": "2026-06-30"
+  },
+  "cmc": {
+   "title": "Procter & Gamble (PG) - Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/procter-and-gamble/marketcap/",
+   "date": "2026-12-31"
+  },
+  "prx": {
+   "title": "2026 Proxy Statement",
+   "publisher": "P&G",
+   "url": "https://s204.q4cdn.com/332108499/files/content_files/ADA-2026-Proxy-Statement.pdf",
+   "date": "2026-08"
+  },
+  "arh": {
+   "title": "2026 Annual Report: Financial Highlights",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/annualreport2026/financial-highlights/",
+   "date": "2026-08"
+  },
+  "ars": {
+   "title": "2026 Annual Report: Superiority to Win with Consumers and Grow Markets",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/annualreport2026/superiority-to-win-with-consumers-and-grow-markets/",
+   "date": "2026-08"
+  },
+  "his": {
+   "title": "P&G History",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/pg-history/",
+   "date": null
+  },
+  "enc": {
+   "title": "The Procter & Gamble Company",
+   "publisher": "Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/procter-gamble-company-0",
+   "date": null
+  },
+  "wik": {
+   "title": "Procter & Gamble",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Procter_%26_Gamble",
+   "date": null
+  },
+  "wti": {
+   "title": "Tide (brand)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tide_(brand)",
+   "date": null
+  },
+  "wcl": {
+   "title": "Clairol",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Clairol",
+   "date": null
+  },
+  "wwe": {
+   "title": "Wella",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wella",
+   "date": null
+  },
+  "wsk": {
+   "title": "SK-II",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/SK-II",
+   "date": null
+  },
+  "wzh": {
+   "title": "寶僑",
+   "publisher": "維基百科",
+   "url": "https://zh.wikipedia.org/zh-tw/%E5%AE%9D%E6%B4%81",
+   "date": null
+  },
+  "cot": {
+   "title": "Procter & Gamble selling beauty brands like Clairol, Covergirl to Coty for $12.5 billion",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2015/07/09/procter-gamble-coty/",
+   "date": "2015-07-09"
+  },
+  "pel": {
+   "title": "P&G Appoints Nelson Peltz to Board",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2017/12/15/pg-appoints-nelson-peltz-to-board/",
+   "date": "2017-12-15"
+  },
+  "day": {
+   "title": "Procter & Gamble Wants $10 Billion in Savings and Fewer Factory Workers",
+   "publisher": "24/7 Wall St.（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-wants-10-billion-160736794.html",
+   "date": "2026-11-20"
+  },
+  "sup": {
+   "title": "The Four Priorities Powering P&G Product Supply",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/blogs/product-supply-four-priorities/",
+   "date": "2026-10-05"
+  },
+  "inn": {
+   "title": "Reimagining Innovation: Turning Scientific Mastery into Category Growth",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/blogs/investor-day-reimagining-innovation/",
+   "date": "2026-12-08"
+  },
+  "cpg": {
+   "title": "Creating the CPG Company of the Future",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/blogs/cpg-company-of-the-future/",
+   "date": "2026-11-19"
+  },
+  "wta": {
+   "title": "Tampax",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tampax",
+   "date": null
+  },
+  "pdi": {
+   "title": "What's In A Pampers Diaper?",
+   "publisher": "Pampers",
+   "url": "https://www.pampers.com/en-us/about-us/quality-and-safety/article/whats-in-a-pampers-diaper",
+   "date": null
+  },
+  "ari": {
+   "title": "2026 Annual Report: Introduction",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/annualreport2026/introduction-and-fy-results/",
+   "date": "2026-08"
+  },
+  "nbc": {
+   "title": "Procter & Gamble to cut 7,000 jobs as part of broader restructuring",
+   "publisher": "NBC News",
+   "url": "https://www.nbcnews.com/business/business-news/procter-gamble-cut-7000-jobs-part-broader-restructuring-rcna211263",
+   "date": "2025-06-05"
+  },
+  "drm": {
+   "title": "DRMTLGY to Join P&G Beauty Portfolio",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/blogs/drmtlgy-to-join-pg-beauty-portfolio/",
+   "date": "2026-12-16"
+  },
+  "tho": {
+   "title": "P&G closes its $3.9 billion purchase of Summerville supplement maker Thorne",
+   "publisher": "Charleston Business Report",
+   "url": "https://chsbusinessreport.com/stories/procter-gamble-completes-thorne-purchase",
+   "date": "2026-10-23"
+  },
+  "cal": {
+   "title": "P&G (PG) Q1 2027 Earnings Call Transcript",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/pg-pg-q1-2027-earnings-call-transcript/",
+   "date": "2026-10-22"
+  },
+  "evo": {
+   "title": "Inside P&G's waterless version of Tide detergent",
+   "publisher": "Trellis",
+   "url": "https://trellis.net/article/pg-water-plastic-out-of-tide-detergent/",
+   "date": "2026-02"
+  },
+  "shi": {
+   "title": "P＆G「世界最高の工場」をさらに進化させる技",
+   "publisher": "PRESIDENT Online",
+   "url": "https://president.jp/articles/-/14323",
+   "date": "2015-01-20"
+  },
+  "a25": {
+   "title": "Celebrating Excellence: Honoring P&G's Top-Performing External Business Partners",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/blogs/supplier-excellence-awards/",
+   "date": "2026-01-26"
+  },
+  "a24": {
+   "title": "Key P&G Suppliers Honored with 2024 Partner of the Year Awards",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/blogs/partner-of-the-year",
+   "date": "2024-04-27"
+  },
+  "nan": {
+   "title": "南六企業法人說明會簡報",
+   "publisher": "南六企業",
+   "url": "https://www.nanliugroup.com/upload-files/finance/investor/NANLIU_breiefing__20251207_OPEN_chinese_.pdf",
+   "date": "2025-12"
+  },
+  "fug": {
+   "title": "南六法說會重點內容備忘錄",
+   "publisher": "富果直送",
+   "url": "https://blog.fugle.tw/post/earnings-call-6504-2025-12-11",
+   "date": "2025-12-11"
+  },
+  "plp": {
+   "title": "Nature: Pulp",
+   "publisher": "P&G Investor Relations",
+   "url": "https://www.pginvestor.com/esg/environmental/nature/pulp/default.aspx",
+   "date": null
+  },
+  "chd": {
+   "title": "P&G 中國總裁徐敏談品牌、AI 與創新（英文報導）",
+   "publisher": "China Daily",
+   "url": "https://global.chinadaily.com.cn/a/202607/31/WS6a6bf868a310986e2b468459.html",
+   "date": "2026-07-31"
+  },
+  "epa": {
+   "title": "Nondurable Goods: Product-Specific Data",
+   "publisher": "U.S. EPA",
+   "url": "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/nondurable-goods-product-specific-data",
+   "date": null
+  },
+  "mdl": {
+   "title": "Maggio v. Procter & Gamble Co.",
+   "publisher": "The Climate Litigation Database",
+   "url": "https://www.climatecasechart.com/collections/maggio-v-procter-gamble-co_4c17",
+   "date": null
+  },
+  "ncc": {
+   "title": "寶僑家品股份有限公司",
+   "publisher": "政大職涯平台",
+   "url": "https://cd.nccu.edu.tw/company/view/218",
+   "date": null
+  },
+  "ptw": {
+   "title": "P&G Taiwan：最新消息",
+   "publisher": "P&G 台灣",
+   "url": "https://www.pgtaiwan.com.tw/",
+   "date": null
+  }
+ }
+}

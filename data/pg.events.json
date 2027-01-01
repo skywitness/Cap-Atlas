@@ -1,0 +1,114 @@
+[
+ {
+  "date": "2027-01-22",
+  "title": "公布 2027 財年第二季財報",
+  "body": "看銷量能不能延續上一季 2% 的成長。公司 2026 年 10 月說過，油價高檔拖得久，第二季的成本壓力會明顯變大。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "確定",
+  "src": {
+   "title": "P&G to Webcast Discussion of Second Quarter FY 26/27 Earnings Results on January 22",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/newsroom/news-releases/PG-to-Webcast-Discussion-of-Second-Quarter-FY-2627-Earnings-Results-on-January-22/",
+   "date": "2026-12-18"
+  }
+ },
+ {
+  "date": "2027-04",
+  "title": "宣布是否再調高股利",
+  "body": "寶僑 2026 年在 4 月調高股利 3%，已連漲 70 年。這次若再調，就是第 71 年。月份依往例推估，公司還沒公告。",
+  "kind": "財報",
+  "pic": "coins",
+  "sure": "預計",
+  "src": {
+   "title": "P&G Announces Fourth Quarter and Fiscal Year 2026 Results",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/",
+   "date": "2026-07-29"
+  }
+ },
+ {
+  "date": "2027-04",
+  "title": "公布 2027 財年第三季財報",
+  "body": "公司警告，2026 年 10 月的油價水準會讓第三、第四季成本再往上加。前一年在 4 月 24 日公布，這次日期依往例推估。",
+  "kind": "財報",
+  "pic": "barrel",
+  "sure": "預計",
+  "src": {
+   "title": "P&G (PG) Q1 2027 Earnings Call Transcript",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/pg-pg-q1-2027-earnings-call-transcript/",
+   "date": "2026-10-22"
+  }
+ },
+ {
+  "date": "2027-06",
+  "title": "7,000 個辦公室職位裁減期滿",
+  "body": "2025 年 6 月宣布的重整計畫，期限是 2027 財年結束。到 2026 年 6 月底，全公司員工已比一年前少 4%。",
+  "kind": "人事",
+  "pic": "desk",
+  "sure": "預計",
+  "src": {
+   "title": "2026 Form 10-K（截至 2026-06-30 財年）",
+   "publisher": "P&G",
+   "url": "https://s204.q4cdn.com/332108499/files/doc_financials/2026/ar/2026_form_10k.pdf",
+   "date": "2026-08-04"
+  }
+ },
+ {
+  "date": "2027-07",
+  "title": "公布 2027 全年財報與下年度預測",
+  "body": "檢驗有機成長 1% 到 3% 的目標有沒有做到。前一年在 7 月 29 日公布，這次日期依往例推估，公司還沒公告。",
+  "kind": "財報",
+  "pic": "document",
+  "sure": "預計",
+  "src": {
+   "title": "P&G Announces Fourth Quarter and Fiscal Year 2026 Results",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fourth-Quarter-and-Fiscal-Year-2026-Results/",
+   "date": "2026-07-29"
+  }
+ },
+ {
+  "date": "2027-10-12",
+  "title": "2027 年股東會",
+  "body": "寶僑在 2026 年委託書裡預告的日期，例行要選董事、表決高階主管薪酬。上一年度執行長薪酬是員工中位數的 278 倍。",
+  "kind": "活動",
+  "pic": "megaphone",
+  "sure": "預計",
+  "src": {
+   "title": "2026 Proxy Statement",
+   "publisher": "P&G",
+   "url": "https://s204.q4cdn.com/332108499/files/content_files/ADA-2026-Proxy-Statement.pdf",
+   "date": "2026-08"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "愛荷華 Oral-B 新廠投產",
+  "body": "生產原本只在海外做的口腔護理產品，新增約 100 個職位，海外產線照舊。在美國關稅升高後宣布。",
+  "kind": "基礎建設",
+  "pic": "toothbrush",
+  "sure": "預計",
+  "src": {
+   "title": "P&G to expand in Iowa City with new production line, bringing overseas production to Iowa",
+   "publisher": "KCRG",
+   "url": "https://www.kcrg.com/2025/09/19/pg-expand-iowa-city-with-new-production-line-moving-overseas-production-iowa/",
+   "date": "2025-09-19"
+  }
+ },
+ {
+  "date": "2028-07-14",
+  "title": "洛杉磯奧運開幕",
+  "body": "寶僑從 2010 年起贊助奧運，公布過的合約簽到這一屆。公司會藉奧運打品牌廣告，也和零售商合辦促銷。",
+  "kind": "活動",
+  "pic": "medal",
+  "sure": "確定",
+  "src": {
+   "title": "P&G Announces Extended Olympic Games Partnership",
+   "publisher": "P&G",
+   "url": "https://us.pg.com/blogs/pg-announces-extended-olympic-games-partnership/",
+   "date": "2020-07-22"
+  }
+ }
+]

@@ -1,0 +1,967 @@
+{
+ "slug": "meli",
+ "sites": {
+  "intro": "註冊在美國德拉瓦州，總部在烏拉圭，發源地與大量工程師在阿根廷，最多的員工與倉庫在巴西和墨西哥。2025 年底各國設施合計約 598 萬平方公尺，巴西占 56%，幾乎全是租的。",
+  "items": [
+   {
+    "name": "全球總部",
+    "city": "蒙特維多",
+    "country": "烏拉圭",
+    "lat": -34.904,
+    "lng": -56.135,
+    "kind": "總部",
+    "body": "登記在世貿中心二號樓。2026 年 9 月搬進 COSMOS Tower 新辦公室，全國有 1,800 多人。",
+    "src": [
+     "xk25",
+     "xuru"
+    ]
+   },
+   {
+    "name": "Zetta 辦公大樓",
+    "city": "布宜諾斯艾利斯",
+    "country": "阿根廷",
+    "lat": -34.546,
+    "lng": -58.488,
+    "kind": "辦公室",
+    "body": "2019 年啟用，離創業的停車場兩條街。2026 年 3 月起在旁邊加蓋 1.5 萬平方公尺新大樓。",
+    "src": [
+     "xgar",
+     "xdot"
+    ]
+   },
+   {
+    "name": "中央市場倉庫",
+    "city": "拉馬坦薩",
+    "country": "阿根廷",
+    "lat": -34.71,
+    "lng": -58.49,
+    "kind": "物流",
+    "body": "阿根廷主力倉庫。2025 年 10 月增開 5.6 萬平方公尺，日處理量從 20 萬件增到 40 多萬件。",
+    "src": [
+     "xmat"
+    ]
+   },
+   {
+    "name": "Tres de Febrero 倉庫",
+    "city": "特雷斯德費布雷羅",
+    "country": "阿根廷",
+    "lat": -34.6,
+    "lng": -58.56,
+    "kind": "物流",
+    "body": "5.8 萬平方公尺，專放大件商品，可存 57 萬件、每天處理 10 萬件，帶來 400 多個職缺。",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "name": "Melicidade 園區",
+    "city": "奧薩斯庫",
+    "country": "巴西",
+    "lat": -23.54,
+    "lng": -46.76,
+    "kind": "辦公室",
+    "body": "巴西總部，2016 年啟用，花 1.05 億里拉改建舊廠房，占地 3.3 萬平方公尺，有 140 間會議室。",
+    "src": [
+     "xmeli",
+     "xwiki"
+    ]
+   },
+   {
+    "name": "卡雅馬爾倉庫群",
+    "city": "卡雅馬爾",
+    "country": "巴西",
+    "lat": -23.356,
+    "lng": -46.877,
+    "kind": "物流",
+    "body": "巴西最大的倉庫群，2025 年負責全國約三成配送。搬貨架與分揀的機器人最早都在這裡上線。",
+    "src": [
+     "xnum",
+     "xcanal"
+    ]
+   },
+   {
+    "name": "伊達爾哥機器人倉庫",
+    "city": "特松特佩克",
+    "country": "墨西哥",
+    "lat": 19.88,
+    "lng": -98.82,
+    "kind": "物流",
+    "body": "2026 年 10 月啟用，墨西哥第一座用自走機器人的倉庫，先放 240 台，目標 1,000 台。",
+    "src": [
+     "xhid"
+    ]
+   },
+   {
+    "name": "XEM3 轉運中心",
+    "city": "夸烏蒂特蘭伊斯卡利",
+    "country": "墨西哥",
+    "lat": 19.65,
+    "lng": -99.21,
+    "kind": "物流",
+    "body": "8 萬平方公尺，包裹進來就分走、不存放，每天 55 萬件，自動化完成後目標近 100 萬件。",
+    "src": [
+     "xxem"
+    ]
+   },
+   {
+    "name": "新萊昂州倉庫",
+    "city": "新萊昂州",
+    "country": "墨西哥",
+    "lat": 25.79,
+    "lng": -100.32,
+    "kind": "物流",
+    "body": "投資 1.8 億美元，2025 年啟用，讓當地員工從 1,700 人增加到 3,300 人。",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "name": "埃莫西約倉庫",
+    "city": "埃莫西約",
+    "country": "墨西哥",
+    "lat": 29.07,
+    "lng": -110.96,
+    "kind": "物流",
+    "body": "2025 年啟用，約 1 萬平方公尺，讓墨西哥西北部每天處理數千件包裹，約 100 個職缺。",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "name": "科利納倉庫",
+    "city": "科利納",
+    "country": "智利",
+    "lat": -33.2,
+    "lng": -70.68,
+    "kind": "物流",
+    "body": "2022 年啟用，是智利最大的網購倉庫，10 萬平方公尺、可放 1,500 萬件。同區正加蓋一樣大的第二座。",
+    "src": [
+     "xchi"
+    ]
+   },
+   {
+    "name": "波哥大辦公室",
+    "city": "波哥大",
+    "country": "哥倫比亞",
+    "lat": 4.68,
+    "lng": -74.05,
+    "kind": "辦公室",
+    "body": "2016 年開設，是第四個客服中心。2025 年底哥倫比亞有 5,848 名員工，在各國排第四。",
+    "src": [
+     "xwiki",
+     "xk25"
+    ]
+   },
+   {
+    "name": "聖安東尼奧倉庫",
+    "city": "聖安東尼奧",
+    "country": "美國",
+    "lat": 29.42,
+    "lng": -98.49,
+    "kind": "物流",
+    "body": "在德州。2025 年 12 月宣布引進人形機器人 Digit，先試搬運工作，再評估用在拉美倉庫。",
+    "src": [
+     "xdigit"
+    ]
+   },
+   {
+    "name": "維吉尼亞資料中心",
+    "city": "維吉尼亞州",
+    "country": "美國",
+    "lat": 39.04,
+    "lng": -77.49,
+    "kind": "資料中心",
+    "body": "自有機房只占約 100 平方公尺，主要系統跑在 AWS 與 Google Cloud 上。",
+    "src": [
+     "xk25"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "分揀機器人：把一張訂單湊齊",
+   "tag": "倉庫自動化",
+   "lead": "小車載著商品跑到指定滑道，把貨倒下去，同一張訂單的東西就湊在一起。",
+   "body": "一張訂單買兩樣以上，商品常放在倉庫的不同角落。過去靠員工拿掃描器一件件湊，慢又容易出錯。2025 年 9 月，美客多在巴西卡雅馬爾的倉庫放進 125 台分揀機器人，由印度 Addverb 製造。員工把商品放到車頂的小斗，機器人透過 Wi-Fi 接收指令，開到對應的滑道旁倒下去，另一頭有人包裝。整區只有 670 平方公尺，24 小時運轉，一天能處理 10.5 萬件。它只負責湊單，放貨與包裝還是靠人，當時也沒有其他國家的導入時間表。",
+   "why": "多件訂單的處理時間少了 25%，約省一小時，巴西當日到貨的下單期限因此從下午 1 點延到 2 點。員工每天走的路，也從 8 公里減到 6 公里。",
+   "diagram": null,
+   "src": [
+    "xcanal",
+    "xmob",
+    "xforb",
+    "xaddv",
+    "ximp"
+   ]
+  },
+  {
+   "name": "先代管、再撥款的付款系統",
+   "tag": "支付",
+   "lead": "買家付的錢先放在 Mercado Pago，包裹送到以後，賣家才領得到。",
+   "body": "網路上的陌生人很難互相信任：買家怕付了錢沒收到貨，賣家怕寄出貨收不到錢。2003 年 11 月，美客多在阿根廷推出 Mercado Pago，由平台保管貨款。現在包裹多用自家物流，系統從追蹤紀錄就知道何時送達，再過幾天才撥款；信用好的賣家等得短，新賣家等得久。買家申訴時，款項會扣住到處理完。東西沒到、損壞或和描述不符，都可能全額退款。代價是賣家得等幾天才拿得到錢，遇到爭議還要更久。",
+   "why": "有人保管貨款，陌生人才敢交易。2026 年第三季，Mercado Pago 在站內站外共收款 680 億美元，也成為存款與放款的入口。",
+   "diagram": {
+    "type": "flow",
+    "title": "一筆貨款的旅程",
+    "steps": [
+     {
+      "icon": "cart",
+      "label": "買家付款",
+      "note": "錢進 Mercado Pago"
+     },
+     {
+      "icon": "safe",
+      "label": "平台保管",
+      "note": "賣家看得到，還領不到"
+     },
+     {
+      "icon": "truck",
+      "label": "賣家出貨",
+      "note": "包裹全程有追蹤紀錄"
+     },
+     {
+      "icon": "pin",
+      "label": "確認送達",
+      "note": "等幾天，讓買家檢查申訴"
+     },
+     {
+      "icon": "coins",
+      "label": "撥款",
+      "note": "扣掉手續費後給賣家"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "xk07",
+    "xprazo",
+    "xq3",
+    "xq3pr"
+   ]
+  },
+  {
+   "name": "用購物紀錄算信用分數",
+   "tag": "放款模型",
+   "lead": "從你買過什麼、賣過什麼、有沒有準時還錢，推算該不該借你錢。",
+   "body": "拉美很多人沒有銀行往來紀錄，徵信公司查不到資料，銀行就不借。美客多改用自己平台上的資料。2019 年，信用風險主管受訪時說，模型看 2,500 多個變數，包括逛過的商品、購買金額、賣家的營業額與評價、有沒有準時還款；徵信公司的資料只占決定的不到一成。機器學習算出分數，再決定借多少、收多少利息；準時還完，額度會調高、利率會降。模型也會看錯人，2026 年第三季有 7.0% 的放款逾期 15 到 90 天。",
+   "why": "2025 年放款與信用卡收入 58.6 億美元，占營收兩成，一年成長 63%。賣家的貨款就在平台上，可以直接從銷售收入扣還款。",
+   "diagram": {
+    "type": "hub",
+    "title": "模型看哪些資料",
+    "center": {
+     "icon": "brain",
+     "label": "信用模型"
+    },
+    "spokes": [
+     {
+      "icon": "cart",
+      "label": "購物紀錄",
+      "note": "買什麼、多貴、多常買"
+     },
+     {
+      "icon": "phone",
+      "label": "瀏覽習慣",
+      "note": "看過的商品與使用時間"
+     },
+     {
+      "icon": "store",
+      "label": "賣家表現",
+      "note": "營業額、出貨速度與評價"
+     },
+     {
+      "icon": "calendar",
+      "label": "還款紀錄",
+      "note": "有沒有遲繳、多久補上"
+     },
+     {
+      "icon": "bank",
+      "label": "徵信資料",
+      "note": "占決定不到一成"
+     }
+    ]
+   },
+   "src": [
+    "xcron",
+    "xk25",
+    "xq3pr"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "整理自公司的員工價值主張頁與 2025 年影響力報告，適用拉美各國員工。公司沒有公布各國差異，價值主張頁也沒有標示日期。",
+  "items": [
+   {
+    "cat": "育兒與家庭",
+    "title": "帶薪產假",
+    "value": "5 個月",
+    "body": "母親可以帶薪休五個月，領養子女或同性伴侶家庭也同樣適用。",
+    "src": [
+     "xval"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "陪產假",
+    "value": "15 個工作天",
+    "body": "父親或另一位家長可以休 15 個工作天，約等於三週，領養家庭也適用。",
+    "src": [
+     "xval"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "凍卵補助",
+    "value": "70%",
+    "body": "2018 年開辦，公司出七成費用，自稱是拉美第一家提供這項福利的企業。",
+    "src": [
+     "xval"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "流產假",
+    "value": "20 天",
+    "body": "讓失去胎兒的家庭有時間恢復身心，不分性別與伴侶關係都能請。",
+    "src": [
+     "xval"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "資深主管長假",
+    "value": "8–12 週",
+    "body": "總監以上年資滿 10 年可以休息最多 8 週，滿 20 年還能再休最多 12 週。",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "換個地方上班",
+    "value": "90 天",
+    "body": "工作性質允許的話，每年最多 90 天可以在國內外任何地方遠距工作。",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "cat": "飲食與交通",
+    "title": "餐費折扣",
+    "value": "70%",
+    "body": "用 Mercado Pago 掃碼付款就打三折，除了辦公室，住家附近的超市與店家也能用。",
+    "src": [
+     "xval"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "長期獎金",
+    "value": "6,500 人",
+    "body": "經理級以上與科技部門小組長可領，以美元計價，和美客多股價連動。",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "壽險、醫療與失能險",
+    "value": null,
+    "body": "正職與臨時員工都有人壽保險、醫療照護與失能保障，也能請育嬰假。",
+    "src": [
+     "ximp"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "Shopee",
+   "country": "新加坡",
+   "field": "網購",
+   "body": "冬海集團旗下平台，靠低價小商品搶巴西市場。2025 年在巴西成交額約成長 45%，是美客多最直接的對手。",
+   "metric": {
+    "label": "巴西網購市占（UBS BB，2026 年 3 月）",
+    "value": "19%"
+   },
+   "src": [
+    "xubs"
+   ]
+  },
+  {
+   "name": "亞馬遜",
+   "country": "美國",
+   "field": "網購與物流",
+   "body": "在聖保羅等地對新賣家免抽成，也取消部分物流費。UBS BB 把它排在第三，美客多則有 42%。",
+   "metric": {
+    "label": "巴西網購市占（UBS BB，2026 年 3 月）",
+    "value": "11%"
+   },
+   "src": [
+    "xubs"
+   ]
+  },
+  {
+   "name": "TikTok Shop",
+   "country": "中國",
+   "field": "直播購物",
+   "body": "在短影片裡直接賣東西。年化成交額從 2025 年約 15 億里拉，增加到約 80 億里拉。",
+   "metric": {
+    "label": "巴西網購市占（UBS BB，2026 年 3 月）",
+    "value": "1.6%"
+   },
+   "src": [
+    "xubs"
+   ]
+  },
+  {
+   "name": "Magalu",
+   "country": "巴西",
+   "field": "家電與網購",
+   "body": "巴西老牌連鎖賣場。2026 年第三季線上銷售少了 9.8%，實體店反而成長 10%。",
+   "metric": {
+    "label": "2026 年第三季線上成交額",
+    "value": "93.4 億里拉"
+   },
+   "src": [
+    "xmag"
+   ]
+  },
+  {
+   "name": "Nubank",
+   "country": "巴西",
+   "field": "網路銀行",
+   "body": "Mercado Pago 的主要對手，2026 年第三季淨利 11 億美元，是美客多全公司的兩倍多。",
+   "metric": {
+    "label": "2026 年第三季客戶數",
+    "value": "1.43 億人"
+   },
+   "src": [
+    "xnu",
+    "xq3"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "一股一票，沒有特別投票權的股票。創辦人 Galperin 的家族信託是最大股東之一，持股 7%，沒有單一控制者。",
+  "asOf": "2026-04-14",
+  "items": [
+   {
+    "name": "Galperin 家族信託",
+    "type": "創辦人",
+    "pct": 7.0,
+    "note": "2026-04-14，委託書揭露"
+   },
+   {
+    "name": "柏基投資（Baillie Gifford）",
+    "type": "機構",
+    "pct": 6.38,
+    "note": "2026-03-31 申報"
+   },
+   {
+    "name": "資本集團（全球投資部）",
+    "type": "機構",
+    "pct": 5.4,
+    "note": "2026-03-31 申報"
+   },
+   {
+    "name": "Stelleo Passos Tolda",
+    "type": "內部人",
+    "pct": 0.19,
+    "note": "董事、早期主管，由股數換算"
+   }
+  ],
+  "src": [
+   "xproxy",
+   "xbg",
+   "xcap"
+  ]
+ },
+ "capital": {
+  "intro": "錢主要花在工程師與倉庫。五年來研發費用變成近四倍；2025 年資本支出比前一年多 56%，2026 年前三季又花了 12.2 億美元。公司從 2018 年起不發股利，2024 年後幾乎沒買回股票。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": 5.9,
+    "capex": 5.7,
+    "buyback": 4.9,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2022",
+    "rnd": 11.0,
+    "capex": 4.6,
+    "buyback": 1.5,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 18.3,
+    "capex": 5.1,
+    "buyback": 3.6,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 19.3,
+    "capex": 8.6,
+    "buyback": 0.01,
+    "dividend": 0
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 22.7,
+    "capex": 13.4,
+    "buyback": 0.01,
+    "dividend": 0
+   }
+  ],
+  "note": "研發是財報的「產品與科技開發」費用。資本支出含不動產、設備與無形資產，不含租賃；倉庫多半用租的，租金不在這裡。2025 年另有放款淨增 66.6 億美元，也要占用資金。",
+  "src": [
+   "xfacts",
+   "xk25",
+   "xq3"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2019",
+   "name": "PayPal 入股",
+   "value": 7.5,
+   "body": "PayPal 買進美客多股票，是當年約 18.5 億美元募資的一部分。",
+   "src": [
+    "xpay"
+   ]
+  },
+  {
+   "year": "2021",
+   "name": "Kangu",
+   "value": 0.53,
+   "body": "巴西物流公司，把寵物店、文具行等街角小店變成收件點，當時有 5,000 多處。",
+   "src": [
+    "xk21",
+    "xkan"
+   ]
+  },
+  {
+   "year": "2008",
+   "name": "DeRemate（第二次）",
+   "value": 0.4,
+   "body": "買下對手在阿根廷、智利、墨西哥與哥倫比亞的業務，連同網域與商標。",
+   "src": [
+    "xk08"
+   ]
+  },
+  {
+   "year": "2014",
+   "name": "Portal Inmobiliario",
+   "value": 0.38,
+   "body": "智利與墨西哥的房地產分類廣告網站，兩家一起買。",
+   "src": [
+    "xk15"
+   ]
+  },
+  {
+   "year": "2015",
+   "name": "Metros Cúbicos",
+   "value": 0.3,
+   "body": "墨西哥的房屋買賣廣告網站，加強分類廣告生意。",
+   "src": [
+    "xk15"
+   ]
+  },
+  {
+   "year": "2015",
+   "name": "KPL",
+   "value": 0.23,
+   "body": "巴西的網購營運管理軟體公司，買下後讓賣家更容易上架接單。",
+   "src": [
+    "xk15"
+   ]
+  },
+  {
+   "year": "2005",
+   "name": "DeRemate（第一次）",
+   "value": 0.12,
+   "body": "買下巴西、墨西哥等國的業務，帶進約 130 萬名用戶。",
+   "src": [
+    "xk07"
+   ]
+  },
+  {
+   "year": "2001",
+   "name": "iBazar 巴西",
+   "value": null,
+   "body": "eBay 交出巴西子公司，換得美客多 19.5% 股份，沒有現金作價。",
+   "src": [
+    "xgsb"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "多數排放來自運輸與商品供應鏈，不在自家倉庫。包裹越來越多，總排放量也跟著上升；公司在 2025 年修改策略，除了電動車，也改用乙醇與生質甲烷車。",
+  "items": [
+   {
+    "label": "2025 年總排放量",
+    "value": "407 萬公噸",
+    "note": "二氧化碳當量，98% 屬範疇三",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "label": "2025 年能源用量",
+    "value": "2.6 億度",
+    "note": "比 2024 年多 51%，因新據點增加",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "label": "再生能源比例",
+    "value": "51.1%",
+    "note": "含各國電網中的再生電力",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "label": "低排放配送車",
+    "value": "1.75 萬輛",
+    "note": "其中 1.3 萬輛用替代燃料",
+    "src": [
+     "ximp"
+    ]
+   },
+   {
+    "label": "不加外包裝的包裹",
+    "value": "21.4%",
+    "note": "直接用商品原盒寄出",
+    "src": [
+     "ximp"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "美客多是哪一國的公司？",
+   "a": "要看怎麼算。它 1999 年在阿根廷布宜諾斯艾利斯創業，公司註冊在美國德拉瓦州，總部登記在烏拉圭蒙特維多，股票在美國那斯達克交易，最大市場則是巴西。2025 年底阿根廷有 16,726 名員工，巴西有 61,139 人。",
+   "src": [
+    "xk25",
+    "xgar"
+   ]
+  },
+  {
+   "q": "台灣人可以在美客多買東西嗎？",
+   "a": "它的購物平台只開在拉丁美洲 18 國，沒有台灣站，支付服務也只在其中 8 國。平台上的海外商品主要來自中國與美國賣家，2025 年底起也從中國倉庫直接寄往拉美五大市場。台灣投資人看到的 MELI，是它在那斯達克的股票代號。",
+   "src": [
+    "xk25",
+    "xlet"
+   ]
+  },
+  {
+   "q": "網購公司為什麼跑去當銀行？",
+   "a": "一開始是為了讓買賣雙方敢交易，2003 年做了代管貨款的 Mercado Pago。後來發現很多人根本沒有信用卡：公司說，墨西哥不到兩成、阿根廷只有四成的人有卡。它手上剛好有購物與還款紀錄，就開始放款與發卡。2025 年金融占營收 44%。",
+   "src": [
+    "xk07",
+    "xlet",
+    "xk25"
+   ]
+  },
+  {
+   "q": "它真的有自己的飛機嗎？",
+   "a": "機身漆著 Meli Air 的貨機，由合作的航空公司營運，它自己沒有開航空公司。2020 年從巴西四架開始，2026 年巴西有九架，和 Gol 的貨運部門合作。它和 Gol 簽了十年約，最低採購額 3.78 億美元。卡車與廂型車也多半屬於合作車隊。",
+   "src": [
+    "xair",
+    "xsun",
+    "xk25"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "第一件商品是高爾夫球桿",
+   "body": "早期員工用 Sony Mavica 相機替商品拍照，照片存在磁片裡，再插進電腦上傳。水槍也是最早在平台賣的東西之一。",
+   "src": [
+    "xgar"
+   ]
+  },
+  {
+   "title": "第一天上班就後悔",
+   "body": "現任技術與營運總裁 Rabinovich 報到時，發現公司是停車場裡的無窗小房間，當天打電話跟爸爸說：「我想我搞錯了。」",
+   "src": [
+    "xgar"
+   ]
+  },
+  {
+   "title": "到酒吧領包裹，送兩杯啤酒",
+   "body": "2026 年 10 月，它和海尼根在布宜諾斯艾利斯合作，到指定酒吧取貨，就招待兩份啤酒，一份自己喝，一份請朋友。",
+   "src": [
+    "xhein"
+   ]
+  },
+  {
+   "title": "聖保羅老球場掛它的名字",
+   "body": "2024 年簽下帕卡恩布球場冠名權，最長 30 年、金額逾 10 億里拉，改名叫 Mercado Livre Arena Pacaembu。",
+   "src": [
+    "xpaca"
+   ]
+  },
+  {
+   "title": "一個名字，兩種拼法",
+   "body": "Mercado Libre 是西班牙文的「自由市場」，巴西講葡萄牙文，所以叫 Mercado Livre。員工與股市都簡稱 MELI。",
+   "src": [
+    "xgsb",
+    "xwiki"
+   ]
+  }
+ ],
+ "sources": {
+  "xk25": {
+   "title": "Form 10-K 2025（2025 年度年報）",
+   "publisher": "MercadoLibre（Boardroom Alpha 收錄）",
+   "url": "https://www.boardroomalpha.com/sec/meli-10-k-2026-02-25-0001099590-26-000006/meli-20251231.htm",
+   "date": "2026-02-25"
+  },
+  "xq3": {
+   "title": "Form 10-Q（2026 年第三季季報）",
+   "publisher": "MercadoLibre（Boardroom Alpha 收錄）",
+   "url": "https://www.boardroomalpha.com/sec/meli-10-q-2026-11-05-0001099590-26-000029/meli-20260930.htm",
+   "date": "2026-11-05"
+  },
+  "xq3pr": {
+   "title": "Mercado Libre Revenue Reaches $10.75 Billion in Q3 2026, up 45% Year Over Year",
+   "publisher": "MercadoLibre（Business Wire，FinancialContent 轉載）",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-11-4-mercado-libre-revenue-reaches-1075-billion-in-q3-2026-up-45-year-over-year",
+   "date": "2026-11-04"
+  },
+  "xlet": {
+   "title": "Q4 2025 Letter to Shareholders",
+   "publisher": "MercadoLibre（Boardroom Alpha 收錄）",
+   "url": "https://www.boardroomalpha.com/sec/meli-8-k-2026-02-24-0001099590-26-000003/meli-20260224xex991.htm",
+   "date": "2026-02-24"
+  },
+  "xproxy": {
+   "title": "2026 Proxy Statement（委託書）",
+   "publisher": "MercadoLibre（Boardroom Alpha 收錄）",
+   "url": "https://www.boardroomalpha.com/sec/meli-def-14a-2026-04-23-0001099590-26-000010/meli-20260423.htm",
+   "date": "2026-04-23"
+  },
+  "xfacts": {
+   "title": "MercadoLibre Company Facts（歷年財報數據）",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001099590.json",
+   "date": "2026-11-05"
+  },
+  "ximp": {
+   "title": "2025 Impact Report",
+   "publisher": "Mercado Libre",
+   "url": "https://cdn.sustentabilidadmercadolibre.com/MELI_Reporte_Anual_2025_v10_ingles_df206e7a2f.pdf",
+   "date": "2026"
+  },
+  "xgar": {
+   "title": "Mercado Libre. Así era el garaje donde nació la empresa más valiosa de la Argentina",
+   "publisher": "La Nación",
+   "url": "https://www.lanacion.com.ar/economia/negocios/mercado-libre-asi-era-garaje-donde-nacio-nid2275472/",
+   "date": "2019-08-08"
+  },
+  "xk07": {
+   "title": "Form 10-K 2007",
+   "publisher": "MercadoLibre（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001099590/000119312508070409/d10k.htm",
+   "date": "2008-03-31"
+  },
+  "xk08": {
+   "title": "Form 10-K 2008",
+   "publisher": "MercadoLibre（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099590/000136231009002931/c81635e10vk.htm",
+   "date": "2009-02-27"
+  },
+  "xk15": {
+   "title": "Form 10-K 2015",
+   "publisher": "MercadoLibre（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001099590/000156276216000352/meli-20151231x10k.htm",
+   "date": "2016-02-26"
+  },
+  "xgsb": {
+   "title": "Nicolás Szekasy: You Need to Be Prepared to Capture Opportunity",
+   "publisher": "Stanford Graduate School of Business",
+   "url": "https://www.gsb.stanford.edu/index%2ephp/node/372991",
+   "date": "2008-05-01"
+  },
+  "xcanal": {
+   "title": "Mercado Livre introduz nova geração de robôs para reforçar operação logística",
+   "publisher": "Canaltech",
+   "url": "https://canaltech.com.br/mercado/mercado-livre-introduz-nova-geracao-de-robos-para-reforcar-operacao-logistica/",
+   "date": "2025-09-24"
+  },
+  "xair": {
+   "title": "Mercado Libre Has Own Freighter Fleet in Brazil",
+   "publisher": "The Rio Times",
+   "url": "https://riotimesonline.com/brazil-news/brazil/mercado-libre-has-own-freighter-fleet-in-brazil/",
+   "date": "2020-11-04"
+  },
+  "xhid": {
+   "title": "Mercado Libre México abre su primer centro de distribución con robots autónomos",
+   "publisher": "Mobile Time Latinoamérica",
+   "url": "https://mobiletime.la/noticias/30/10/2026/mercado-libre-robots-autonomos/",
+   "date": "2026-10-30"
+  },
+  "xxem": {
+   "title": "Si creías que tus paquetes de Mercado Libre llegaban rápido, ahora lo harán más",
+   "publisher": "Xataka México",
+   "url": "https://www.xataka.com.mx/comercio-electronico/mercado-libre-quiere-mover-550-000-paquetes-al-dia-para-lograrlo-abrio-mexico-su-centro-logistico-grande",
+   "date": "2026-01-29"
+  },
+  "xmat": {
+   "title": "Se aprobó un acuerdo económico para la continuidad de depósitos de Mercado Libre que Espinoza había clausurado",
+   "publisher": "La Nación",
+   "url": "https://www.lanacion.com.ar/politica/se-aprobo-un-acuerdo-economico-para-la-continuidad-de-depositos-de-mercado-libre-que-espinoza-habia-nid30122026/",
+   "date": "2026-12-30"
+  },
+  "xdigit": {
+   "title": "Mercado Libre and Agility Robotics Announce Commercial Agreement to Deploy Humanoid Robots",
+   "publisher": "Agility Robotics",
+   "url": "https://www.agilityrobotics.com/content/mercado-libre-and-agility-robotics-announce-commercial-agreement",
+   "date": "2025-12-10"
+  },
+  "xubs": {
+   "title": "R$ 450 bilhões em jogo: O que esperar do e-commerce brasileiro em 2026, segundo o UBS BB",
+   "publisher": "Money Times",
+   "url": "https://www.moneytimes.com.br/r-450-bilhoes-em-jogo-o-que-esperar-do-e-commerce-brasileiro-em-2026-segundo-o-ubs-bb-lmrs/",
+   "date": "2026-03-19"
+  },
+  "xpay": {
+   "title": "PayPal to invest $750M, and Dragoneer $100M, into MercadoLibre",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2019/03/12/paypal-to-invest-750m-and-dragoneer-100m-into-mercadolibre-argentinas-e-commerce-powerhouse",
+   "date": "2019-03-12"
+  },
+  "xwiki": {
+   "title": "Mercado Libre",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mercado_Libre",
+   "date": "2026-12-09"
+  },
+  "xsun": {
+   "title": "Mercado Livre amplia entrega no mesmo dia para os domingos em todo o Brasil",
+   "publisher": "Mercado&Consumo",
+   "url": "https://mercadoeconsumo.com.br/15/06/2026/logistica/mercado-livre-amplia-entrega-no-mesmo-dia-para-os-domingos-em-todo-o-brasil/",
+   "date": "2026-06-15"
+  },
+  "xuru": {
+   "title": "Mercado Livre Triplicará Complexo Logístico e Expandirá Escritórios no Uruguai",
+   "publisher": "Forbes Brasil",
+   "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/09/expansao-mercado-livre-uruguai/",
+   "date": "2026-09-03"
+  },
+  "xdot": {
+   "title": "Mercado Libre acelera en CABA: megaobra con IRSA en Polo DOT",
+   "publisher": "El Economista",
+   "url": "https://eleconomista.com.ar/negocios/mercado-libre-acelera-caba-megaobra-irsa-polo-dot-n93608",
+   "date": "2026-03-26"
+  },
+  "xmeli": {
+   "title": "Por dentro da nova cidade do Mercado Livre",
+   "publisher": "Exame",
+   "url": "https://exame.com/negocios/por-dentro-da-nova-cidade-do-mercado-livre/",
+   "date": "2016-08-31"
+  },
+  "xnum": {
+   "title": "Gigantes da Logística: a operação do Mercado Livre em números",
+   "publisher": "MundoLogística",
+   "url": "https://mundologistica.com.br/noticias/gigantes-da-logistica-operacao-mercado-livre-em-numeros",
+   "date": "2025"
+  },
+  "xchi": {
+   "title": "Mercado Libre triplicará su capacidad logística en Chile",
+   "publisher": "Emol",
+   "url": "https://www.emol.com/noticias/Economia/2026/08/27/1209774/mercado-libre-capacidad-logistica.html",
+   "date": "2026-08-27"
+  },
+  "xmob": {
+   "title": "Robôs Mercado Livre consolidam pedidos em Cajamar",
+   "publisher": "Mobile Time",
+   "url": "https://www.mobiletime.com.br/noticias/24/09/2025/robos-mercado-livre-2/",
+   "date": "2025-09-24"
+  },
+  "xforb": {
+   "title": "Mercado Libre usa robots para organizar productos en Brasil",
+   "publisher": "Forbes Colombia（EFE）",
+   "url": "https://forbes.co/2025/09/25/tecnologia/mercado-libre-usa-robots-para-organizar-productos-en-brasil/",
+   "date": "2025-09-25"
+  },
+  "xaddv": {
+   "title": "Sortation Center for Mercado Libre（案例）",
+   "publisher": "Addverb",
+   "url": "https://addverb.com/warehouse-automation-case-studies/sortation-center-for-mercado-libre/",
+   "date": null
+  },
+  "xprazo": {
+   "title": "Prazo de liberação do dinheiro das vendas do Mercado Livre",
+   "publisher": "Mercado Pago",
+   "url": "https://www.mercadopago.com.br/blog/prazo-liberacao-dinheiro-vendas-mercado-livre",
+   "date": "2026-11-10"
+  },
+  "xcron": {
+   "title": "Diez tips sobre cómo MercadoLibre evalúa crediticiamente a los usuarios",
+   "publisher": "El Cronista",
+   "url": "https://www.cronista.com/finanzas-mercados/diez-tips-sobre-como-mercadolibre-evalua-crediticiamente-a-los-usuarios",
+   "date": "2019-08-02"
+  },
+  "xval": {
+   "title": "Value Proposition（員工價值主張）",
+   "publisher": "Mercado Libre",
+   "url": "https://news.mercadolibre.com/en/value-proposition",
+   "date": null
+  },
+  "xmag": {
+   "title": "Vendas do Magalu no terceiro trimestre caem 3,6%",
+   "publisher": "Economic News Brasil",
+   "url": "https://economicnewsbrasil.com.br/2026/11/10/vendas-do-magalu-no-terceiro-trimestre/",
+   "date": "2026-11-10"
+  },
+  "xnu": {
+   "title": "Nubank Earns a Record US$1.1 Billion in the Third Quarter",
+   "publisher": "The Rio Times",
+   "url": "https://www.riotimesonline.com/nubank-record-third-quarter-profit-2026/",
+   "date": "2026-11-13"
+  },
+  "xcap": {
+   "title": "Schedule 13G（Capital Research Global Investors）",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099590/000142284826000061/xslSCHEDULE_13G_X02/primary_doc.xml",
+   "date": "2026-05-14"
+  },
+  "xbg": {
+   "title": "Schedule 13G/A（Baillie Gifford & Co.）",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099590/000108887526000027/xslSCHEDULE_13G_X02/primary_doc.xml",
+   "date": "2026-05-06"
+  },
+  "xpaca": {
+   "title": "Mercado Livre assina maior acordo de naming rights do Brasil",
+   "publisher": "Propmark",
+   "url": "https://propmark.com.br/anunciantes/mercado-livre-assina-maior-acordo-de-naming-rights-do-brasil/",
+   "date": "2024-01-31"
+  },
+  "xhein": {
+   "title": "Mercado Libre y Heineken, una alianza fuera de lo común: cómo funciona el retiro de paquetes en bares",
+   "publisher": "El Economista",
+   "url": "https://eleconomista.com.ar/negocios/mercado-libre-heineken-una-alianza-fuera-lo-comun-como-funciona-retiro-paquetes-bares-n100533",
+   "date": "2026-12-16"
+  },
+  "xkan": {
+   "title": "Mercado Livre announces acquisition of Kangu, a Latin American logistics operator",
+   "publisher": "Mercado Livre（GlobeNewswire，Yahoo Finance 轉載）",
+   "url": "https://it.finance.yahoo.com/news/mercado-livre-announces-acquisition-kangu-114300934.html",
+   "date": "2021-08-25"
+  },
+  "xk21": {
+   "title": "Form 10-K 2021",
+   "publisher": "MercadoLibre（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099590/000156276222000049/meli-20211231x10k.htm",
+   "date": "2022-02-23"
+  }
+ }
+}

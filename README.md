@@ -21,7 +21,7 @@
 | `src/site.css`、`src/site.js` | 樣式與互動 |
 | `build.mjs` | 靜態網站產生器，沒有相依套件 |
 | `scripts/check.mjs`、`check-ext.mjs`、`check-pics.mjs`、`check-events.mjs`、`check-links.mjs` | 檢查資料檔、擴充檔、配圖檔、大事檔與站內連結 |
-| `art/*.py` | 插畫的 Blender 程式：`islands.py`、`islands2.py`、`islands3.py` 島；`scenes.py`、`scenes2.py`、`scenes3.py` 起點、拆解與員工小人；`tech.py`、`tech2.py`、`tech3.py` 技術剖析；`life.py` 生活場景與月曆頁首；`icons.py`、`props.py` 道具；`vignettes.py` 時期小島與產品台（由道具自動組成）；`places.py` 總部、工作現場、各國地標、頁首與硬幣圖；`thumbs.py` 縮圖 |
+| `art/*.py` | 插畫的 Blender 程式：`islands.py`、`islands2.py`～`islands4.py` 島；`scenes.py`、`scenes2.py`～`scenes4.py` 起點、拆解與員工小人；`tech.py`、`tech2.py`～`tech4.py` 技術剖析；`life.py` 生活場景與月曆頁首；`icons.py`、`props.py` 道具；`vignettes.py` 時期小島與產品台（由道具自動組成）；`places.py` 總部、工作現場、各國地標、頁首與硬幣圖；`thumbs.py` 縮圖 |
 | `assets/img/` | 算好的插畫（WebP）與標籤座標（JSON） |
 
 推到 `main`，GitHub Actions 會自動重建並發布。本機預覽：
@@ -34,7 +34,7 @@ node build.mjs && npx http-server dist
 
 首頁島群、排名、產業篩選、比較、供應商名單都會自動更新，不用改版面，也不限產業。
 
-1. `data/_companies.json` 加一筆：`label`（畫在島上的英文名）、`cap`（兆美元；不是美股收盤日就加 `capAsOf`，未上市加 `"private": true`）、`industry`、顏色與 `seed`（任意整數，決定島的外形）。`shape` 可用 `round`、`hex`、`chip`、`window`、`twin`、`bubble`、`battery`、`drop`、`coin`、`pill`、`store`、`taiwan`、`fold`、`gear`、`cloud`、`dimm`、`chiplet`、`drum`、`cap`、`gem`、`card`、`dpad`、`star`、`carbody`、`hull`、`lens`、`nest`、`plane`、`qr`、`blade`、`note`、`bite`、`wave`、`keycap`、`tri`、`potato`，或 `null` 為自然島形。
+1. `data/_companies.json` 加一筆：`label`（畫在島上的英文名）、`cap`（兆美元；不是美股收盤日就加 `capAsOf`，未上市加 `"private": true`）、`industry`、顏色與 `seed`（任意整數，決定島的外形）。`shape` 可用 `round`、`hex`、`chip`、`window`、`twin`、`bubble`、`battery`、`drop`、`coin`、`pill`、`store`、`taiwan`、`fold`、`gear`、`cloud`、`dimm`、`chiplet`、`drum`、`cap`、`gem`、`card`、`dpad`、`star`、`carbody`、`hull`、`lens`、`nest`、`plane`、`qr`、`blade`、`note`、`bite`、`wave`、`keycap`、`tri`、`potato`、`track`、`soapbar`、`sunray`、`puzzle`、`shirt`、`australia`、`lotus`、`southam`、`onigiri`、`shield`，或 `null` 為自然島形。
 2. 新增 `data/{slug}.json`（必要）與 `data/{slug}.ext.json`（擴充，建議）。照著現有檔案寫。`data/{slug}.pics.json` 替每段文字挑道具，網站會自動長出圖片。`data/{slug}.events.json` 是月曆事件（建議）。再檢查：
 
 ```bash
