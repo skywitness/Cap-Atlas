@@ -1,0 +1,1142 @@
+{
+ "slug": "pcsc",
+ "sites": {
+  "intro": "總部在台北東興路，門市散在 368 個鄉鎮市區。錢花得最多的是物流園區：台南新市 2025 年底啟用，台中港與桃園航空城跟著蓋。海外重心在菲律賓，其次是上海與浙江。",
+  "items": [
+   {
+    "name": "統一超商總部",
+    "city": "台北信義",
+    "country": "台灣",
+    "lat": 25.048,
+    "lng": 121.565,
+    "kind": "總部",
+    "body": "在東興路，大樓裡約有 842 名員工。第一家實驗店 X-STORE 1 就開在附近的 67 號。",
+    "src": [
+     "xs0",
+     "xs6",
+     "xx10"
+    ]
+   },
+   {
+    "name": "X-STORE 9",
+    "city": "桃園中壢",
+    "country": "台灣",
+    "lat": 24.968,
+    "lng": 121.194,
+    "kind": "門市",
+    "body": "開在中央大學，140 多支攝影機追蹤拿了什麼，走出店就完成付款。店裡有約 6,000 種商品。",
+    "src": [
+     "xx9",
+     "xar25"
+    ]
+   },
+   {
+    "name": "大溪鮮食廠",
+    "city": "桃園大溪",
+    "country": "台灣",
+    "lat": 24.88,
+    "lng": 121.29,
+    "kind": "生產",
+    "body": "統一企業旗下凱亞食品 2024 年以新台幣 13.4 億元買下，做超商鮮食與冷凍麵糰。",
+    "src": [
+     "xkaiya"
+    ]
+   },
+   {
+    "name": "桃園航空城物流園區",
+    "city": "桃園大園",
+    "country": "台灣",
+    "lat": 25.07,
+    "lng": 121.2,
+    "kind": "物流",
+    "body": "統一集團的第四座園區，投資最高新台幣 235 億元，預計 2029 年啟用。",
+    "src": [
+     "xpark",
+     "xdeck"
+    ]
+   },
+   {
+    "name": "羅浮門市",
+    "city": "桃園復興",
+    "country": "台灣",
+    "lat": 24.795,
+    "lng": 121.365,
+    "kind": "門市",
+    "body": "2023 年開在山區的復興區。這家店開幕後，全台只剩金門烏坵沒有 7-ELEVEN。",
+    "src": [
+     "xtl",
+     "xs3"
+    ]
+   },
+   {
+    "name": "台中港物流園區",
+    "city": "台中梧棲",
+    "country": "台灣",
+    "lat": 24.26,
+    "lng": 120.53,
+    "kind": "物流",
+    "body": "樓地板約 4.3 萬坪，服務大台中約 1,000 家門市。公司說第一期 2026 年啟用、第二期 2029 年。",
+    "src": [
+     "xtcp",
+     "xdeck"
+    ]
+   },
+   {
+    "name": "清水服務區",
+    "city": "台中清水",
+    "country": "台灣",
+    "lat": 24.27,
+    "lng": 120.6,
+    "kind": "門市",
+    "body": "國道 3 號休息站，占地超過 5,000 坪、約 50 個櫃位，2024 年由統一超商接手經營。",
+    "src": [
+     "xqsw"
+    ]
+   },
+   {
+    "name": "阿里山商場",
+    "city": "嘉義阿里山",
+    "country": "台灣",
+    "lat": 23.51,
+    "lng": 120.803,
+    "kind": "門市",
+    "body": "2007 年開幕，海拔 2,170 公尺，7-ELEVEN 與星巴克都說這是全台最高的門市。",
+    "src": [
+     "xtl"
+    ]
+   },
+   {
+    "name": "新市物流園區",
+    "city": "台南新市",
+    "country": "台灣",
+    "lat": 23.08,
+    "lng": 120.295,
+    "kind": "物流",
+    "body": "集團投資新台幣 100 億元，樓地板約 5 萬坪，卡車可沿巨型車塔直接開上各樓層卸貨。",
+    "src": [
+     "xpark"
+    ]
+   },
+   {
+    "name": "亞萬門市",
+    "city": "台南",
+    "country": "台灣",
+    "lat": 22.99,
+    "lng": 120.2,
+    "kind": "門市",
+    "body": "2022 年開幕，是亞洲第 10,000 家 7-ELEVEN，也裝了太陽能板供店裡用電。",
+    "src": [
+     "xtl",
+     "xs5"
+    ]
+   },
+   {
+    "name": "高航門市",
+    "city": "高雄小港",
+    "country": "台灣",
+    "lat": 22.571,
+    "lng": 120.342,
+    "kind": "門市",
+    "body": "2026 年 12 月 15 日在高雄國際機場入境大廳開幕，整個航站商場也由統一超商經營。",
+    "src": [
+     "xair"
+    ]
+   },
+   {
+    "name": "澎湖轉運中心",
+    "city": "澎湖",
+    "country": "台灣",
+    "lat": 23.57,
+    "lng": 119.58,
+    "kind": "物流",
+    "body": "2023 年啟用，是第一座設在離島、能同時處理常溫、冷藏與冷凍的轉運中心。",
+    "src": [
+     "xtl"
+    ]
+   },
+   {
+    "name": "Philippine Seven Corp.",
+    "city": "大馬尼拉",
+    "country": "菲律賓",
+    "lat": 14.59,
+    "lng": 121.05,
+    "kind": "辦公室",
+    "body": "經營菲律賓 5,008 家 7-ELEVEN。2026 年要讓所有門市都能刷卡或用行動支付。",
+    "src": [
+     "xar03",
+     "xdec",
+     "xdeck"
+    ]
+   },
+   {
+    "name": "上海 7-ELEVEN",
+    "city": "上海",
+    "country": "中國",
+    "lat": 31.23,
+    "lng": 121.47,
+    "kind": "門市",
+    "body": "2009 年進入，2026 年 11 月底有 481 家，以改善獲利與推廣加盟為主。",
+    "src": [
+     "xtl",
+     "xdec"
+    ]
+   },
+   {
+    "name": "浙江 7-ELEVEN",
+    "city": "杭州等地",
+    "country": "中國",
+    "lat": 30.27,
+    "lng": 120.16,
+    "kind": "門市",
+    "body": "2017 年取得浙江的經營授權，2026 年 11 月底有 242 家。",
+    "src": [
+     "xtl",
+     "xdec",
+     "xshz"
+    ]
+   },
+   {
+    "name": "統一超商東京行銷",
+    "city": "東京",
+    "country": "日本",
+    "lat": 35.68,
+    "lng": 139.76,
+    "kind": "辦公室",
+    "body": "全資子公司，負責日本商品進出口與設計，替門市找日本零食和聯名商品。",
+    "src": [
+     "xfs25",
+     "xtl"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "多溫層配送",
+   "tag": "物流",
+   "lead": "怕壞的、怕融的、不怕放的商品分開裝車，各自控溫，一天分好幾趟送到店裡。",
+   "body": "超商沒有大倉庫，賣掉多少就要補多少。1983 年由廠商各自送貨，一家店一天要接 52 台車。統一超商改成先集中到物流中心，再按溫度併車：捷盟送常溫零食與飲料，統昶送冷藏、冷凍與鮮食，大智通送包裹和書報，捷盛管車隊。2001 年每天到店降到 8 次。鮮食再分 18°C 和 4°C 兩種溫度送，便當走 18°C，車上全程監測。2021 年起，部分貨車改成一台車兩種溫度，一年少跑 1,460 趟。限制是很吃人力，公司把司機不足列為營運風險。",
+   "why": "店裡不必囤貨，空間拿來賣東西，鮮食也能常換新。這套車隊開始接外部客戶，2025 年物流的外部營收新台幣 31.7 億元，年增 15%。",
+   "diagram": null,
+   "src": [
+    "xenv",
+    "xpark",
+    "xtruck",
+    "xar21",
+    "xsr21",
+    "xs2",
+    "xfs25"
+   ]
+  },
+  {
+   "name": "拿了就走的無人店",
+   "tag": "電腦視覺",
+   "lead": "店裡的鏡頭看你拿了什麼、放回什麼，走出門口時手機就自動結好帳。",
+   "body": "結帳要排隊、掃條碼，也要有店員站在櫃台。X-STORE 9 用工研院的技術，靠 140 多支攝影機和光學雷達（用光測距離）追蹤每個人的位置，再從人體骨架判斷商品是被拿起還是放回。前一代要在貨架裝重量感測器，這一代只靠影像，設備比較便宜，也能賣吊掛的雞胸肉和文具。公司說最快 30 秒買完。限制是還在試驗：九年只開到第十家，前五家有四家搬過地方，最後多半落腳大學校園。",
+   "why": "實驗店試出來的自助結帳和自助取貨，已搬到全台門市。公司估一年少用近 880 萬小時人力，是它應付缺工與加薪的辦法之一。",
+   "diagram": {
+    "type": "hub",
+    "title": "X-STORE 9 怎麼知道你拿了什麼",
+    "center": {
+     "icon": "checkout",
+     "label": "離店自動結帳"
+    },
+    "spokes": [
+     {
+      "icon": "camera",
+      "label": "攝影機",
+      "note": "140 多支，追蹤每個人的位置"
+     },
+     {
+      "icon": "laser",
+      "label": "光學雷達",
+      "note": "量距離，分清楚誰站在哪"
+     },
+     {
+      "icon": "person",
+      "label": "骨架辨識",
+      "note": "判斷手是拿起還是放回"
+     },
+     {
+      "icon": "shelf",
+      "label": "貨架",
+      "note": "不用裝重量感測器"
+     },
+     {
+      "icon": "phone",
+      "label": "手機結帳",
+      "note": "走出店門就完成付款"
+     }
+    ]
+   },
+   "src": [
+    "xar25",
+    "xx9",
+    "xx10",
+    "xbn"
+   ]
+  },
+  {
+   "name": "AI 訂貨與 i 珍食",
+   "tag": "需求預測",
+   "lead": "先讓電腦估明天會賣掉多少，真的估錯了，就在到期前打折把東西賣掉。",
+   "body": "鮮食放不久，訂太多要丟，訂太少沒得賣。全台門市都用 AI 訂貨系統估算銷量，店員再決定補多少，公司說每家店每年省 365 小時。估不準的部分交給 i 珍食：商品標籤記著時間，到期前 8 小時開始打 65 折，消費者用手機地圖就能查哪家店有貨。2025 年少丟 20,472 公噸。限制是店愈開愈多，門市剩食仍從 2024 年的 9,495 公噸增加到 11,049 公噸，公司也沒有公開 AI 用了哪些資料、準不準。",
+   "why": "鮮食一年約新台幣 500 億元，少丟一份就多賺一份，也省下清運費。公司把剩食減量列進高階主管的績效獎金，權重 2.5%。",
+   "diagram": {
+    "type": "flow",
+    "title": "一份便當從訂貨到出清",
+    "steps": [
+     {
+      "icon": "database",
+      "label": "銷售紀錄",
+      "note": "收銀機記下賣了什麼"
+     },
+     {
+      "icon": "brain",
+      "label": "AI 估銷量",
+      "note": "算出建議的數量"
+     },
+     {
+      "icon": "person",
+      "label": "店員訂貨",
+      "note": "參考建議後送出訂單"
+     },
+     {
+      "icon": "bento",
+      "label": "到店上架",
+      "note": "標籤開始計時"
+     },
+     {
+      "icon": "tag",
+      "label": "到期前 8 小時",
+      "note": "打 65 折，地圖上查得到"
+     }
+    ],
+    "loop": true
+   },
+   "src": [
+    "xcare",
+    "xs5",
+    "xsadd",
+    "xfug3",
+    "xs2"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以下適用統一超商自己的員工，也就是總部與直營門市；加盟店店員的薪資與福利由加盟主決定，按勞基法辦理。部分項目依全職或時薪而不同。",
+  "items": [
+   {
+    "cat": "股票與退休",
+    "title": "存錢買自家股票有補貼",
+    "value": "30%",
+    "body": "員工每月從本薪提撥 6% 存入信託買統一超商股票，公司再加碼提撥額的 30%。2025 年底有 3,406 人參加。",
+    "src": [
+     "xs6"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "產檢假加產假",
+    "value": "9 週",
+    "body": "全薪，不限年資。法定產假是 8 週，年資未滿半年的人薪資只有一半。",
+    "src": [
+     "xs6",
+     "xlaw"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "陪產假",
+    "value": "7 天",
+    "body": "全薪，配偶分娩前後可以請。2025 年有 99 人申請育嬰留停，其中 19 人是男性。",
+    "src": [
+     "xs6"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "健康檢查補助",
+    "value": "1.6 萬元",
+    "body": "資深員工每兩年補助新台幣 16,000 元起，約 510 美元。2025 年有 2,290 人可以申請。",
+    "src": [
+     "xs6",
+     "xar25",
+     "xfx"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "免費心理諮商",
+    "value": "3 小時",
+    "body": "每人每年 3 小時，由外部專業人員提供。公司另有員工志工做關懷，每月安排醫師到場。",
+    "src": [
+     "xs6"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "總部可以彈性上班",
+    "value": "07:30–09:00",
+    "body": "後勤人員有四種上班時段可選，有特殊需要時能申請在家工作；外籍同仁返鄉期間也可以遠端。",
+    "src": [
+     "xar25",
+     "xs6"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "特殊照顧假",
+    "value": "3 天",
+    "body": "家裡遇到重大災害、要親自照顧家人時，可請最多 3 天有薪假。",
+    "src": [
+     "xs6"
+    ]
+   },
+   {
+    "cat": "員工優惠",
+    "title": "自選福利與旅遊補助",
+    "value": null,
+    "body": "每年給固定額度，可用在旅遊、進修、餐費或育兒，另有關係企業商品優惠與生日禮金。",
+    "src": [
+     "xben",
+     "xs6"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "員工開店有優惠",
+    "value": null,
+    "body": "想自己當老闆的員工，可以用內部優惠條件加盟一家 7-ELEVEN；在職進修也有獎學金。",
+    "src": [
+     "xben",
+     "xar25",
+     "xs6"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "全家便利商店",
+   "country": "台灣",
+   "field": "便利商店",
+   "body": "台灣第二大超商，2026 年前三季營收新台幣 865 億元，年增 6.5%。同年和全聯結盟，讓全聯的網購包裹到全家取貨。",
+   "metric": {
+    "label": "2026 年 9 月底店數",
+    "value": "4,536 家"
+   },
+   "src": [
+    "xfam",
+    "xally"
+   ]
+  },
+  {
+   "name": "萊爾富",
+   "country": "台灣",
+   "field": "便利商店",
+   "body": "第三大超商，2025 年營收突破新台幣 250 億元，目標 2026 年開到 2,000 家。",
+   "metric": {
+    "label": "2025 年底店數",
+    "value": "逾 1,800 家"
+   },
+   "src": [
+    "xfour"
+   ]
+  },
+  {
+   "name": "全聯",
+   "country": "台灣",
+   "field": "超市與熱便當",
+   "body": "台灣兩大連鎖超市之一，2025 年營業額突破新台幣 2,200 億元，一年賣出 1,200 萬個熱便當，搶三餐生意。",
+   "metric": {
+    "label": "2025 年底門市",
+    "value": "逾 1,250 家"
+   },
+   "src": [
+    "xpx",
+    "xpxb",
+    "xpxc"
+   ]
+  },
+  {
+   "name": "蝦皮店到店",
+   "country": "新加坡",
+   "field": "包裹取貨",
+   "body": "自己開取貨店，七成以上沒有店員，運費比超商取貨便宜。2024 年的調查中，消費者選它的比例已接近全家。",
+   "metric": {
+    "label": "2025 年取貨店",
+    "value": "逾 2,000 家"
+   },
+   "src": [
+    "xshop"
+   ]
+  },
+  {
+   "name": "OK 超商",
+   "country": "台灣",
+   "field": "便利商店",
+   "body": "第四大超商，2026 年初被美廉社的母公司三商家購以新台幣 1.25 億元買下，正在改裝門市。",
+   "metric": {
+    "label": "2026 年店數",
+    "value": "約 370 家"
+   },
+   "src": [
+    "xok"
+   ]
+  },
+  {
+   "name": "Alfamart",
+   "country": "菲律賓",
+   "field": "菲律賓迷你超市",
+   "body": "印尼品牌，由當地 SM 集團經營，開在住宅區賣日用品與生鮮，計畫 2026 年再開最多 250 家。",
+   "metric": {
+    "label": "2026 年 5 月門市",
+    "value": "2,494 家"
+   },
+   "src": [
+    "xalfa",
+    "xalfb"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "最大股東是統一企業，持股 45.4%，九席董事裡有五席是它的代表。董事長羅智先也是統一企業董事長，配偶高秀玲的高權投資則是統一企業最大股東。日本 Seven & i 與美國 7-Eleven 都不在前十大股東裡。",
+  "asOf": "2025-08-06",
+  "items": [
+   {
+    "name": "統一企業",
+    "type": "公司",
+    "pct": 45.4,
+    "note": "母公司，1987 年起擔任董事"
+   },
+   {
+    "name": "元大台灣高股息低波動 ETF",
+    "type": "機構",
+    "pct": 4.13,
+    "note": "追蹤高股息股票的基金"
+   },
+   {
+    "name": "員工福儲信託專戶",
+    "type": "內部人",
+    "pct": 2.55,
+    "note": "員工每月存錢買，公司加碼"
+   },
+   {
+    "name": "新制勞工退休基金",
+    "type": "政府",
+    "pct": 1.97,
+    "note": "政府代管的退休金"
+   },
+   {
+    "name": "中華郵政",
+    "type": "政府",
+    "pct": 1.53,
+    "note": "國營郵局"
+   },
+   {
+    "name": "舊制勞工退休基金",
+    "type": "政府",
+    "pct": 1.41,
+    "note": "政府代管的退休金"
+   },
+   {
+    "name": "新加坡政府",
+    "type": "政府",
+    "pct": 1.4,
+    "note": null
+   },
+   {
+    "name": "國泰人壽",
+    "type": "機構",
+    "pct": 1.36,
+    "note": null
+   }
+  ],
+  "src": [
+   "xar25",
+   "xfs25"
+  ]
+ },
+ "capital": {
+  "intro": "2021 到 2025 年，資本支出從 3.2 億美元增到 5.7 億美元，錢花在開新店、換設備和蓋物流園區。同一段時間每股股利都是新台幣 9 元，沒有因為獲利增加而調高，也沒有買回庫藏股。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": null,
+    "capex": 3.2,
+    "buyback": null,
+    "dividend": 3.3
+   },
+   {
+    "fy": "FY2022",
+    "rnd": 0.05,
+    "capex": 4.0,
+    "buyback": null,
+    "dividend": 3.1
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 0.05,
+    "capex": 4.2,
+    "buyback": null,
+    "dividend": 3.0
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 0.06,
+    "capex": 4.7,
+    "buyback": null,
+    "dividend": 2.9
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 0.07,
+    "capex": 5.7,
+    "buyback": null,
+    "dividend": 3.0
+   }
+  ],
+  "note": "資本支出是合併現金流量表的不動產、廠房及設備加無形資產，不含租約；2024 與 2025 年另有預付房地款新台幣 51 億元與 43 億元未計入。研發是台灣總公司的系統開發與研發費用。新台幣按各年平均匯率換算。",
+  "src": [
+   "xar21",
+   "xar22",
+   "xar23",
+   "xar24",
+   "xfs25",
+   "xsr22",
+   "xsr23",
+   "xsr24",
+   "xs3",
+   "xdeck",
+   "xfx"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2023",
+   "name": "家樂福台灣 10.5% 股權",
+   "value": 1.75,
+   "body": "和統一企業一起買下法方股權，持股增到 30%。2026 年 7 月起不能再用家樂福這個名字。",
+   "src": [
+    "xar23",
+    "xagm"
+   ]
+  },
+  {
+   "year": "2017",
+   "name": "台灣星巴克 30% 股權",
+   "value": 1.06,
+   "body": "花新台幣 32.3 億元，持股變成 60%。同時賣掉上海星巴克 30%，收進 256 億元。",
+   "src": [
+    "xar17",
+    "xfx"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "LOPIA 台灣事業",
+   "value": 0.64,
+   "body": "買日系超市在台零售公司 51%、食品加工公司 49%。11 月獲公平會同意，原訂年底前交割。",
+   "src": [
+    "xlop",
+    "xlop2",
+    "xfx"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "Philippine Seven 增持",
+   "value": 0.17,
+   "body": "6 月與 10 月兩次加碼，持股從 55.32% 增到 56.88%。",
+   "src": [
+    "xfs25",
+    "xfx"
+   ]
+  },
+  {
+   "year": "2021",
+   "name": "外送平台 foodomo",
+   "value": null,
+   "body": "再買 70.87% 股權，變成全資。台灣零售通路第一次買下外送平台，2024 年又增資新台幣 6 億元。",
+   "src": [
+    "xar21",
+    "xkaiya"
+   ]
+  },
+  {
+   "year": "2000",
+   "name": "菲律賓 7-ELEVEN 51% 股權",
+   "value": null,
+   "body": "第一次到海外開超商。2014 年開到 1,000 家，2026 年 11 月已有 5,008 家。",
+   "src": [
+    "xtl",
+    "xdec"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "超商的碳排幾乎都來自店裡的電，冰箱、冷氣和招牌一天開 24 小時。公司承諾 2050 年自身營運淨零，但再生能源占比還非常低。",
+  "items": [
+   {
+    "label": "2025 年用電量",
+    "value": "11.8 億度",
+    "note": "年增 3.4%，99.8% 是門市用的",
+    "src": [
+     "xsadd",
+     "xs5"
+    ]
+   },
+   {
+    "label": "2025 年碳排（範疇一加二）",
+    "value": "60.6 萬公噸",
+    "note": "另有供應鏈等範疇三 597 萬公噸",
+    "src": [
+     "xs5"
+    ]
+   },
+   {
+    "label": "再生能源占比",
+    "value": "0.03%",
+    "note": "主要來自台中物流中心的屋頂太陽能",
+    "src": [
+     "xs5"
+    ]
+   },
+   {
+    "label": "i 珍食減少的剩食",
+    "value": "20,472 公噸",
+    "note": "2025 年，年增 14.6%",
+    "src": [
+     "xs5"
+    ]
+   },
+   {
+    "label": "剩食再利用比例",
+    "value": "69.48%",
+    "note": "做成飼料、堆肥或有機肥料",
+    "src": [
+     "xs0",
+     "xsadd"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "台灣的 7-ELEVEN 是日本公司嗎？",
+   "a": "經營者統一超商是台灣上市公司，最大股東是統一企業，持股 45.4%。它拿的是美國 7-Eleven, Inc. 的永久授權，每個月付權利金，只能在台灣經營，到海外開店要另外取得同意。7-Eleven, Inc. 則是日本 Seven & i 集團旗下的公司，所以品牌源頭和日本有關，台灣的店則由統一超商自己經營。",
+   "src": [
+    "xar25",
+    "xfs25",
+    "xwiki7"
+   ]
+  },
+  {
+   "q": "一家店一天要來幾台貨車？",
+   "a": "公司公布過的完整數字是 2001 年的 8 次，1983 年則是 52 次。2018 年的報告提到，低溫車每天停靠約 22,904 店次，除以當年 5,369 家店，等於光是低溫車就來四次左右（本站換算），常溫貨和網購包裹還要另外算。",
+   "src": [
+    "xenv",
+    "xcsr18"
+   ]
+  },
+  {
+   "q": "加盟一家 7-ELEVEN 要什麼條件？",
+   "a": "加盟金新台幣 30 萬元起，另付 60 萬元現金擔保。自備店面的分得 63.5% 的毛利，合約 10 年；用公司店面的依毛利分段，約 33.5% 到 51.5%，合約 5 年。薪資由加盟主付，公司補一半電費，也保證每年最低毛收入 270 萬到 310 萬元。以上是公司加盟網站列的條件。",
+   "src": [
+    "xway"
+   ]
+  },
+  {
+   "q": "開超商的公司為什麼也有加油站、宅配和藥妝店？",
+   "a": "它把店網當成基礎，再加上顧客會順便用的服務。2025 年便利商店以外的生意約占營收 22%：日用品零售 7%、餐飲 5%、宅配 4%、加油站 3%。這些事業共用 2,000 多萬名會員的點數，也共用物流車隊，黑貓宅急便 2025 年就賺了新台幣 11 億元。",
+   "src": [
+    "xfs25",
+    "xmem",
+    "xpark"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "貨車一天繞台灣 215 圈",
+   "body": "2013 年左右，公司算過1,311 台物流車、1,634 位司機一天跑 1,500 多條路線，里程加起來等於環島 215 圈。當時店數才 4,850 多家。",
+   "src": [
+    "xtruck"
+   ]
+  },
+  {
+   "title": "御飯糰一年賣 2 億顆",
+   "body": "等於全台每人一年吃八、九顆。老口味鮪魚和肉鬆，各自一年還能賣破新台幣 1 億元。",
+   "src": [
+    "xoni"
+   ]
+  },
+  {
+   "title": "收銀機會喵喵叫",
+   "body": "2026 年 2 月的貓之日活動，結帳時收銀機會發出貓叫聲，還有貓咪主題店和聯名甜點。",
+   "src": [
+    "xcatday"
+   ]
+  },
+  {
+   "title": "第 100 家店和創辦人同名",
+   "body": "1986 年的第 100 家店叫「清愿門市」，和統一創辦人高清愿同名。2026 年康是美與星巴克慶祝 600 店，新店取名「愿秀」。",
+   "src": [
+    "xtl",
+    "xsix"
+   ]
+  },
+  {
+   "title": "第一個 18°C 的便當",
+   "body": "2002 年，7-ELEVEN 的便當成為台灣第一個在 18°C 保存、並通過 CAS 食品認證的便當。",
+   "src": [
+    "xar21"
+   ]
+  }
+ ],
+ "sources": {
+  "xs0": {
+   "title": "2025 永續報告書：前言",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/2025_CH0_CH.pdf",
+   "date": "2026-08"
+  },
+  "xs6": {
+   "title": "2025 永續報告書：聚人才",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/2025_CH6_CH.pdf",
+   "date": "2026-08"
+  },
+  "xx10": {
+   "title": "X-STORE 10「AI搭班」新零售體驗，年減門市夥伴工時近880萬小時",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1153",
+   "date": "2026-12-14"
+  },
+  "xx9": {
+   "title": "7-ELEVEN X-STORE中央大學開第9店 攜手工研院打造AI影像追蹤",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20251113701007-430503",
+   "date": "2025-11-13"
+  },
+  "xar25": {
+   "title": "2025 Annual Report",
+   "publisher": "統一超商（CompaniesMarketCap 收錄）",
+   "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2025.pdf",
+   "date": "2026"
+  },
+  "xkaiya": {
+   "title": "統一鮮食布局再強化！砸13.4億元買下華福食品大溪廠、6億元增資Foodomo",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/78989/uni-president-",
+   "date": "2024-04-30"
+  },
+  "xpark": {
+   "title": "統一企業集團新市物流園區謝土暨開幕啟用",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1095",
+   "date": "2025-12-29"
+  },
+  "xdeck": {
+   "title": "2026Q1 Financial Performance（法人說明會簡報）",
+   "publisher": "統一超商",
+   "url": "https://ir.7-11.com.tw/taiwan/2912/events/261/EN/20260915101838-1.pdf",
+   "date": "2026"
+  },
+  "xtl": {
+   "title": "公司介紹與歷史大事紀",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/aboutus.aspx",
+   "date": null
+  },
+  "xs3": {
+   "title": "2025 永續報告書：護安心（商品與服務）",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/2025_CH3_CH.pdf",
+   "date": "2026-08"
+  },
+  "xtcp": {
+   "title": "物流業務再推進 統一企業集團台中港物流園區今動土",
+   "publisher": "鉅亨網",
+   "url": "https://news.cnyes.com/news/id/5400117",
+   "date": "2023-12-05"
+  },
+  "xqsw": {
+   "title": "統一超商經營清水服務區1週年慶",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1096",
+   "date": "2026-01-02"
+  },
+  "xs5": {
+   "title": "2025 永續報告書：愛地球",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/2025_CH5_CH.pdf",
+   "date": "2026-08"
+  },
+  "xair": {
+   "title": "搶攻旅運商機！統一超商擴大機場版圖 高雄國際航站商場全新開幕",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1155",
+   "date": "2026-12-16"
+  },
+  "xar03": {
+   "title": "2003 Annual Report",
+   "publisher": "統一超商（CompaniesMarketCap 收錄）",
+   "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2003.pdf",
+   "date": "2004"
+  },
+  "xdec": {
+   "title": "統一超擴大海內外通路 明年預計展店700家",
+   "publisher": "經濟日報（聯合新聞網）",
+   "url": "https://udn.com/news/story/7252/9942035",
+   "date": "2026-12-15"
+  },
+  "xshz": {
+   "title": "品牌介紹",
+   "publisher": "上海、浙江 7-ELEVEN",
+   "url": "https://www.7eleven-shzj.com/brand_introduction.html",
+   "date": null
+  },
+  "xfs25": {
+   "title": "Consolidated Financial Statements, December 31, 2025 and 2024",
+   "publisher": "統一超商",
+   "url": "https://ir.7-11.com.tw/taiwan/2912/financial/18/EN/20260505092337-4.pdf",
+   "date": "2026-02-25"
+  },
+  "xenv": {
+   "title": "物流配送對策（2004 年環境報告）",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/pcsc/7-11-environment/2004/14.pdf",
+   "date": "2004"
+  },
+  "xtruck": {
+   "title": "7-ELEVEN衝刺物流軟實力，1,300多台物流車導入綠色物流系統",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=394",
+   "date": "2013"
+  },
+  "xar21": {
+   "title": "2021 Annual Report",
+   "publisher": "統一超商（CompaniesMarketCap 收錄）",
+   "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2021.pdf",
+   "date": "2022"
+  },
+  "xsr21": {
+   "title": "2021 永續報告書",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/2021_report_all_CH.pdf",
+   "date": "2022"
+  },
+  "xs2": {
+   "title": "2025 永續報告書：築治理",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/2025_CH2_CH.pdf",
+   "date": "2026-08"
+  },
+  "xbn": {
+   "title": "7-11獲利跟不上營收⋯力推「1個加盟主吃2～3家店」，統一超打什麼算盤？",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/93531/uni-president-retail-7-eleven-franchise-ai-strategy",
+   "date": "2026-12-16"
+  },
+  "xcare": {
+   "title": "統一超商八連霸獲服務業大評鑑金牌 好的員工提供好的服務",
+   "publisher": "工商時報（旺得富理財網）",
+   "url": "https://wantrich.chinatimes.com/news/20260701900607-420101",
+   "date": "2026-07-01"
+  },
+  "xsadd": {
+   "title": "2025 永續報告書：附錄（歷年數據）",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/2025_add_CH.pdf",
+   "date": "2026-08"
+  },
+  "xfug3": {
+   "title": "統一超法說會重點內容備忘錄 20260327",
+   "publisher": "富果直送",
+   "url": "https://blog.fugle.tw/post/earnings-call-2912-2026-03-27",
+   "date": "2026-03-27"
+  },
+  "xlaw": {
+   "title": "勞動基準法第 50 條",
+   "publisher": "全國法規資料庫",
+   "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=50",
+   "date": null
+  },
+  "xfx": {
+   "title": "Foreign Exchange Rates - H.10, Historical Rates for the Taiwan Dollar",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm",
+   "date": "2026-12-28"
+  },
+  "xben": {
+   "title": "薪資福利",
+   "publisher": "統一超商人力資源網",
+   "url": "https://www.7-11.com.tw/careers/about/Benefit.asp",
+   "date": null
+  },
+  "xfam": {
+   "title": "全家超商前三季每股賺6.07元 斥資7.46億元收購全台物流約48％股權",
+   "publisher": "自由財經",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5630108",
+   "date": "2026-11-05"
+  },
+  "xally": {
+   "title": "全電商進駐4,400間全家門市，「雙全」聯軍能贏蝦皮、對抗統一全通路體系？",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/90780/pxmart-familymart-alliance-logistics",
+   "date": "2026-04"
+  },
+  "xfour": {
+   "title": "統一超、全家、萊爾富、OK強打升級戰 超商明年營收衝5,000億",
+   "publisher": "經濟日報",
+   "url": "https://money.udn.com/money/story/10871/9782032",
+   "date": "2026-09-29"
+  },
+  "xpx": {
+   "title": "全聯2026年業績拚2,300億元、店數目標1,280店",
+   "publisher": "經濟日報",
+   "url": "https://money.udn.com/money/story/5612/9433606",
+   "date": "2026-04-10"
+  },
+  "xpxb": {
+   "title": "全聯林敏雄的兩場賭注：40億電子標籤挽回消費者，線上百億業績搶下數據主導權",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/90600/pxmart-2026-annual",
+   "date": "2026-04"
+  },
+  "xpxc": {
+   "title": "全聯進擊 年營收衝2,300億 主打餐食化、量販整合、深化 OMO",
+   "publisher": "經濟日報",
+   "url": "https://money.udn.com/money/story/5612/9434735",
+   "date": "2026-04-11"
+  },
+  "xshop": {
+   "title": "蝦皮倉儲物流版圖首曝光！2千間店取門市緊追統一、全家",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/83379/shopee-delivery-conveni",
+   "date": "2025-06-02"
+  },
+  "xok": {
+   "title": "OK超商換新Logo只是開始！三商家購砸4.5億元改造門市",
+   "publisher": "聯合新聞網",
+   "url": "https://udn.com/news/story/7270/9786196",
+   "date": "2026-09"
+  },
+  "xalfa": {
+   "title": "Alfamart expands nationwide operations",
+   "publisher": "Daily Tribune",
+   "url": "https://tribune.net.ph/2026/05/12/alfamart-expands-nationwide-operations",
+   "date": "2026-05-12"
+  },
+  "xalfb": {
+   "title": "SM keen on Alfamart expansion",
+   "publisher": "The Philippine Star",
+   "url": "https://www.philstar.com/business/2025/12/15/2494234/sm-keen-alfamart-expansion",
+   "date": "2025-12-15"
+  },
+  "xar22": {
+   "title": "2022 Annual Report",
+   "publisher": "統一超商（CompaniesMarketCap 收錄）",
+   "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2022.pdf",
+   "date": "2023"
+  },
+  "xar23": {
+   "title": "2023 Annual Report",
+   "publisher": "統一超商（CompaniesMarketCap 收錄）",
+   "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2023.pdf",
+   "date": "2024"
+  },
+  "xar24": {
+   "title": "2024 Annual Report",
+   "publisher": "統一超商（CompaniesMarketCap 收錄）",
+   "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2024.pdf",
+   "date": "2025"
+  },
+  "xsr22": {
+   "title": "2022 永續報告書",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/2022_report_all_CH.pdf",
+   "date": "2023"
+  },
+  "xsr23": {
+   "title": "2023 永續報告書",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/2023_report_all_CH.pdf",
+   "date": "2024"
+  },
+  "xsr24": {
+   "title": "2024 永續報告書",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/n2024_report_all_CH.pdf",
+   "date": "2025-08"
+  },
+  "xagm": {
+   "title": "統一超股東會/入股LOPIA後怎麼走？羅智先解析超市競局",
+   "publisher": "經濟日報（聯合新聞網）",
+   "url": "https://udn.com/news/story/7252/9514156",
+   "date": "2026-05-20"
+  },
+  "xar17": {
+   "title": "2017 Annual Report",
+   "publisher": "統一超商（CompaniesMarketCap 收錄）",
+   "url": "https://companiesmarketcap.com/annual-reports/9965.ar.en.2017.pdf",
+   "date": "2018"
+  },
+  "xlop": {
+   "title": "統一超商入股LOPIA過關 將取得在台超市公司51%股權",
+   "publisher": "經濟日報（聯合新聞網）",
+   "url": "https://udn.com/news/story/7241/9867137",
+   "date": "2026-11-09"
+  },
+  "xlop2": {
+   "title": "統一超20.54億入股LOPIA！一筆投資拆兩家",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/90820/uni-president-lopia-taiwan-strategic-partnership-2026",
+   "date": "2026-04-30"
+  },
+  "xwiki7": {
+   "title": "7-Eleven",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/7-Eleven",
+   "date": null
+  },
+  "xcsr18": {
+   "title": "2018 企業社會責任報告書",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/images/report/2018_report_all_CH.pdf",
+   "date": "2019"
+  },
+  "xway": {
+   "title": "加盟條件方式",
+   "publisher": "統一超商加盟網站",
+   "url": "https://www.7-11.com.tw/fr/way.asp",
+   "date": null
+  },
+  "xmem": {
+   "title": "「OPENPOINT點數生態系」多元回饋，逾2千萬uniopen會員消費有感",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1129",
+   "date": "2026-07-27"
+  },
+  "xoni": {
+   "title": "7-ELEVEN御飯糰30周年推4新品 年貢獻60-70億元",
+   "publisher": "時報資訊（旺得富理財網）",
+   "url": "https://wantrich.chinatimes.com/news/20250722900627-420101",
+   "date": "2025-07-22"
+  },
+  "xcatday": {
+   "title": "統一超商2026年2月份合併營收公告",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1104",
+   "date": "2026-03-11"
+  },
+  "xsix": {
+   "title": "康是美、星巴克共迎雙600",
+   "publisher": "統一超商",
+   "url": "https://www.7-11.com.tw/company/esg/news_detail.aspx?id=1116",
+   "date": "2026-05-24"
+  }
+ }
+}

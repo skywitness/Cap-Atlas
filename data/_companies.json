@@ -50,6 +50,6 @@
     "spotify": {"capAsOf": "2026-12-31", "label": "Spotify", "cap": 0.1283, "industry": "娛樂與音樂", "seed": 449, "zoom": 1.06, "shape": "round", "lo": "#39434E", "hi": "#1D232B", "mark": "#15803D", "wash": "#EEF8F1", "bands": ["#1D232B", "#414C58"]},
     "meli": {"capAsOf": "2026-12-31", "label": "Mercado Libre", "cap": 0.075, "industry": "零售與電商", "seed": 457, "zoom": 1.05, "shape": "southam", "lo": "#FFF6C2", "hi": "#F4CD25", "mark": "#8F7200", "wash": "#FFFBE8"},
     "nike": {"capAsOf": "2026-12-31", "label": "Nike", "cap": 0.0483, "industry": "服飾與精品", "seed": 461, "zoom": 1.05, "shape": "track", "lo": "#FBEFE6", "hi": "#DB5A34", "mark": "#C4441F", "wash": "#FDF3EE", "bands": ["#DB5A34", "#FBEFE6"]},
-    "pcsc": {"capAsOf": "2026-12-31", "label": "7-ELEVEN", "cap": 0.0067, "industry": "零售與電商", "seed": 463, "zoom": 1.05, "shape": "onigiri", "lo": "#FFFFFF", "hi": "#F6F3EA", "mark": "#1F7A4D", "wash": "#F3F9F5"}
+    "pcsc": {"capAsOf": "2026-12-31", "label": "7-ELEVEN", "cap": 0.0065, "industry": "零售與電商", "seed": 463, "zoom": 1.05, "shape": "onigiri", "lo": "#FFFFFF", "hi": "#F6F3EA", "mark": "#1F7A4D", "wash": "#F3F9F5"}
   }
 }
