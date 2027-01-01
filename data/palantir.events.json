@@ -1,0 +1,114 @@
+[
+ {
+  "date": "2027-01",
+  "title": "英國醫療新資料平台開始寫規格",
+  "body": "Palantir 的合約只延到 2029 年 3 月。國民保健署 1 月起和病人、醫院一起訂需求，會影響它能不能再投標。",
+  "kind": "政策",
+  "pic": "hospital",
+  "sure": "預計",
+  "src": {
+   "title": "UK sets 2029 timeline to end Palantir's NHS contract",
+   "publisher": "pharmaphorum",
+   "url": "https://pharmaphorum.com/news/uk-sets-2029-timeline-end-palantirs-nhs-contract",
+   "date": "2026-11-17"
+  }
+ },
+ {
+  "date": "2027-01-15",
+  "title": "前 AIG 執行長接掌金融事業",
+  "body": "Peter Zaffino 出任全球金融服務主管。AIG 本來就是客戶，他要負責開拓銀行、保險與私募基金。",
+  "kind": "人事",
+  "pic": "handshake",
+  "sure": "確定",
+  "src": {
+   "title": "Peter Zaffino to Join Palantir Technologies as Global Head of Financial Services",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/Peter-Zaffino-to-Join-Palantir-Technologies-as-Global-Head-of-Financial-Services/",
+   "date": "2026-09-02"
+  }
+ },
+ {
+  "date": "2027-02-01",
+  "title": "公布 2026 第四季與全年財報",
+  "body": "公司預估單季營收約 26.5 億美元。過去兩年都在這一天給出新年度財測。日期是 Yahoo 財經的預估，公司還沒公告。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "預計",
+  "src": {
+   "title": "Palantir Technologies Inc. (PLTR)",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/PLTR/",
+   "date": "2026-12-31"
+  }
+ },
+ {
+  "date": "2027-03",
+  "title": "美軍 Maven 系統臨時預算到期",
+  "body": "William Blair 說，12 月通過的臨時預算給 Maven 最多 5.68 億美元，用到 3 月，之後要看國會的正式撥款。",
+  "kind": "政策",
+  "pic": "satellite",
+  "sure": "報導",
+  "src": {
+   "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html",
+   "date": "2026-12-31"
+  }
+ },
+ {
+  "date": "2027-05",
+  "title": "公布 2027 第一季財報",
+  "body": "2025 與 2026 年都在 5 月第一個星期一公布。看美國企業營收能否守住倍數成長，2026 年同季的基期已經墊高。",
+  "kind": "財報",
+  "pic": "coins",
+  "sure": "預計",
+  "src": {
+   "title": "Palantir Announces Date of First Quarter 2026 Earnings Release and Webcast",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/Palantir-Announces-Date-of-First-Quarter-2026-Earnings-Release-and-Webcast/",
+   "date": "2026-04-13"
+  }
+ },
+ {
+  "date": "2027-06",
+  "title": "年度股東大會",
+  "body": "前一年在 6 月 3 日線上舉行，教會與修女團體提案要求調查客戶是否侵犯人權，都遭否決。2027 年日期還沒公告。",
+  "kind": "活動",
+  "pic": "megaphone",
+  "sure": "預計",
+  "src": {
+   "title": "Form 8-K: voting results of the 2026 annual meeting",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/a036558e-ed79-4f4f-adad-d94d52b23b2c.pdf",
+   "date": "2026-06-09"
+  }
+ },
+ {
+  "date": "2027-H2",
+  "title": "英國醫療資料平台重新招標",
+  "body": "3.3 億英鎊的舊合約 2029 年 3 月結束，新標案要選出接手的平台。政府想讓英國公司有機會，沒說 Palantir 能不能參加。",
+  "kind": "政策",
+  "pic": "contract",
+  "sure": "預計",
+  "src": {
+   "title": "UK sets 2029 timeline to end Palantir's NHS contract",
+   "publisher": "pharmaphorum",
+   "url": "https://pharmaphorum.com/news/uk-sets-2029-timeline-end-palantirs-nhs-contract",
+   "date": "2026-11-17"
+  }
+ },
+ {
+  "date": "2028-Q1",
+  "title": "八輛 TITAN 情報車預計交齊",
+  "body": "2026 年 9 月下單時說十八個月內交車。陸軍計畫在 2027 財年再下新單，交車順不順會影響後續數量。",
+  "kind": "產品",
+  "pic": "truck",
+  "sure": "預計",
+  "src": {
+   "title": "US Army awards $192M to Palantir, Anduril for TITAN production",
+   "publisher": "Military Times",
+   "url": "https://militarytimes.com/industry/techwatch/2026/09/02/us-army-awards-192m-to-palantir-anduril-for-titan-production",
+   "date": "2026-09-02"
+  }
+ }
+]

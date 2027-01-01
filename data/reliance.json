@@ -1,0 +1,1559 @@
+{
+ "slug": "reliance",
+ "nameZh": "信實工業",
+ "nameEn": "Reliance Industries",
+ "legal": "Reliance Industries Limited",
+ "ticker": "NSE: RELIANCE",
+ "listed": true,
+ "ipo": {
+  "date": "1977-11",
+  "note": "面額 10 盧比，近 5.8 萬名散戶認購，超額認購約 7 倍"
+ },
+ "founded": "1958",
+ "founders": [
+  "Dhirubhai Ambani"
+ ],
+ "hq": {
+  "zh": "印度孟買",
+  "lat": 18.926,
+  "lng": 72.824
+ },
+ "ceo": {
+  "name": "Mukesh Ambani",
+  "since": "2002",
+  "note": "董事長兼總經理，創辦人長子，任期到 2029 年 4 月"
+ },
+ "tagline": "靠煉油與塑料起家，現在也賺手機月租費和超市的錢",
+ "summary": "信實工業是印度市值最大的公司，由安巴尼家族控股，和弟弟 Anil Ambani 的 Reliance Group 在 2005 年就已分家。它在古吉拉特邦煉油，做塑膠與聚酯，也有 5.4 億用戶的電信商 Jio 和近 2 萬家門市。2026 財年營收約 1,331 億美元。Jio 在 2026 年 10 月獨立上市；母公司同年市值以美元計少了約 24%，錢正投進太陽能、電池與 AI 資料中心。",
+ "asOf": "2026-12-31",
+ "facts": [
+  {
+   "label": "FY2026 營收",
+   "value": "1,330.9 億美元",
+   "note": "11.76 兆盧比，年增 9.8%；財年到 2026 年 3 月",
+   "src": [
+    "ar26",
+    "fx"
+   ]
+  },
+  {
+   "label": "FY2026 淨利",
+   "value": "91.4 億美元",
+   "note": "歸屬母公司 8,078 億盧比，年增 16.0%",
+   "src": [
+    "ar26",
+    "fx"
+   ]
+  },
+  {
+   "label": "Jio 用戶",
+   "value": "5.42 億",
+   "note": "2026 年 9 月，其中 3 億人用 5G",
+   "src": [
+    "q2mr"
+   ]
+  },
+  {
+   "label": "零售門市",
+   "value": "19,947 家",
+   "note": "2026 年 9 月，總面積 7,750 萬平方英尺",
+   "src": [
+    "q2mr"
+   ]
+  },
+  {
+   "label": "煉油產能",
+   "value": "每天 140 萬桶",
+   "note": "賈姆納格爾，公司稱是全球最大單一廠區",
+   "src": [
+    "refm"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "1,780 億美元",
+   "note": "2026-12-31，全球第 102",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "信實從一間紗線貿易行開始，每一步都往上游走：賣布的去織布，織布的去抽絲，抽絲的去煉油。第二代接手後再從工廠走向一般人，開超市、做電信。",
+  "eras": [
+   {
+    "years": "1958–1976",
+    "title": "一張桌子三張椅子的貿易行，後來蓋了紡織廠",
+    "body": "Dhirubhai Ambani 在葉門亞丁當過貿易行職員、管過加油站，1958 年回孟買創業（公司官網寫 1957 年）。第一間辦公室約 10 坪，一支電話、一張桌子、三張椅子，出口香料、進口聚酯紗。1966 年他到古吉拉特邦的納羅達設紡織廠，布料品牌 Vimal 用家人的名字命名。",
+    "src": [
+     "wdh",
+     "hist",
+     "bio",
+     "bt2",
+     "wril"
+    ]
+   },
+   {
+    "years": "1977–1990",
+    "title": "向 5.8 萬名散戶募資，從織布做到抽絲",
+    "body": "據報導，國營銀行不願借錢擴廠，公司 1977 年改向大眾賣股票，近 5.8 萬人認購。股東愈來愈多，1985 年的股東會得借足球場開。1982 年帕塔甘加的聚酯絲廠投產，技術來自美國杜邦，紗從進口改成自己做。1985 年公司改名信實工業。",
+    "src": [
+     "bt1",
+     "wril",
+     "hist"
+    ]
+   },
+   {
+    "years": "1991–2005",
+    "title": "蓋出全球最大煉油廠，兄弟分家",
+    "body": "1991 年哈吉拉石化廠投產，自製聚酯原料。1999 年賈姆納格爾煉油廠啟用，起初每天煉 66.8 萬桶，後來擴成全球最大的單一廠區。2002 年在孟加拉灣找到大氣田，同年創辦人過世，沒有留遺囑。兩兄弟爭產，2005 年由母親調解：Mukesh 拿石油與石化，Anil 拿電信、電力與金融。",
+    "src": [
+     "hist",
+     "wjam",
+     "wril",
+     "succ"
+    ]
+   },
+   {
+    "years": "2006–2019",
+    "title": "開超市、賣油田股份，再用 4G 殺進電信",
+    "body": "2006 年在海德拉巴開出第一家 Reliance Fresh 超市。2011 年 bp 付 72 億美元，買下 23 個油氣區塊的三成股權。2010 年信實買下一家標到全國 4G 頻譜的小公司，花六年建網路，2016 年 9 月推出 Jio。語音免費，數據價格約是對手的五分之一，同業被迫跟著降價。",
+    "src": [
+     "wrr",
+     "bp",
+     "wril",
+     "wjio",
+     "dawn",
+     "btj"
+    ]
+   },
+   {
+    "years": "2020–2026",
+    "title": "Meta、Google 入股，Jio 上市",
+    "body": "2020 年 Jio 引進 Meta、Google 等股東，隔年公司宣布投資新能源。2024 年和迪士尼合併印度媒體事業。2026 年中東戰事推高煉油利潤，7 至 9 月獲利創新高；10 月 Jio 上市，是印度史上最大的首次公開發行。12 月公司同意付 1,637 億盧比，和政府了結打了十年的天然氣官司。",
+    "src": [
+     "wjio",
+     "hist",
+     "tc",
+     "q2mr",
+     "dec11"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "1958",
+    "title": "在孟買創立信實商業公司",
+    "body": "出口香料、進口聚酯紗，起初只有兩名助手。",
+    "kind": "founding",
+    "src": [
+     "wdh",
+     "wril"
+    ]
+   },
+   {
+    "date": "1966",
+    "title": "第一座紡織廠設在納羅達",
+    "body": "開始自己織布，後來做出全國知名的布料品牌 Vimal。",
+    "kind": "infra",
+    "src": [
+     "bt2",
+     "wril"
+    ]
+   },
+   {
+    "date": "1977-11",
+    "title": "首次公開發行，近 5.8 萬人認購",
+    "body": "籌得約 2,820 萬盧比，超額認購 7.19 倍。",
+    "kind": "finance",
+    "src": [
+     "bt1"
+    ]
+   },
+   {
+    "date": "1982",
+    "title": "帕塔甘加聚酯絲廠投產",
+    "body": "和美國杜邦技術合作，第一次自己做聚酯絲。",
+    "kind": "infra",
+    "src": [
+     "hist",
+     "wril"
+    ]
+   },
+   {
+    "date": "1991",
+    "title": "哈吉拉石化廠啟用",
+    "body": "往上游做聚酯與塑膠的原料。",
+    "kind": "infra",
+    "src": [
+     "hist"
+    ]
+   },
+   {
+    "date": "1999-07",
+    "title": "賈姆納格爾煉油廠啟用",
+    "body": "起初每天煉 66.8 萬桶，後來擴到約 140 萬桶。",
+    "kind": "infra",
+    "src": [
+     "wjam",
+     "refm"
+    ]
+   },
+   {
+    "date": "2002-07-06",
+    "title": "創辦人 Dhirubhai Ambani 過世",
+    "body": "享年 69 歲，兩個兒子 Mukesh 與 Anil 一起接手。",
+    "kind": "people",
+    "src": [
+     "wdh",
+     "wril"
+    ]
+   },
+   {
+    "date": "2005-10",
+    "title": "安巴尼兄弟正式分家",
+    "body": "Anil 帶走電信、電力與金融，另成一個 Reliance 集團。",
+    "kind": "deal",
+    "src": [
+     "wril"
+    ]
+   },
+   {
+    "date": "2006-11",
+    "title": "第一家 Reliance Fresh 開幕",
+    "body": "從海德拉巴的社區超市開始做零售。",
+    "kind": "product",
+    "src": [
+     "wrr"
+    ]
+   },
+   {
+    "date": "2007-09-10",
+    "title": "簽約買下馬來西亞華隆的資產",
+    "body": "每年 50 萬噸聚酯產能，原由台灣華隆家族的翁有銘創立。",
+    "kind": "deal",
+    "src": [
+     "hual",
+     "wong"
+    ]
+   },
+   {
+    "date": "2011-02-21",
+    "title": "bp 以 72 億美元入股油氣區塊",
+    "body": "買下 23 個區塊的三成權益，包括 KG-D6 氣田。",
+    "kind": "deal",
+    "src": [
+     "bp"
+    ]
+   },
+   {
+    "date": "2016-09-05",
+    "title": "Jio 4G 網路對外開放",
+    "body": "語音通話免費，數據便宜，引發全國價格戰。",
+    "kind": "product",
+    "src": [
+     "wjio",
+     "dawn"
+    ]
+   },
+   {
+    "date": "2020-04",
+    "title": "Facebook 入股 Jio Platforms 9.99%",
+    "body": "付 4,357 億盧比；之後 Google 等多家投資人跟進。",
+    "kind": "deal",
+    "src": [
+     "wjio"
+    ]
+   },
+   {
+    "date": "2022",
+    "title": "推出 Jio True 5G",
+    "body": "採獨立組網，不依附原本的 4G 核心網路。",
+    "kind": "product",
+    "src": [
+     "hist",
+     "ubr"
+    ]
+   },
+   {
+    "date": "2024-11-14",
+    "title": "和迪士尼合併印度媒體事業",
+    "body": "合資公司估值 85 億美元，信實一方持有 63%。",
+    "kind": "deal",
+    "src": [
+     "tc"
+    ]
+   },
+   {
+    "date": "2026-06-10",
+    "title": "替 Meta 在賈姆納格爾蓋資料中心",
+    "body": "容量 168 MW，兩年內交付，由 Meta 承租。",
+    "kind": "infra",
+    "src": [
+     "metadc"
+    ]
+   },
+   {
+    "date": "2026-10-28",
+    "title": "Jio Platforms 在孟買上市",
+    "body": "募得 3,019 億盧比，首日成為印度市值第二大公司。",
+    "kind": "finance",
+    "src": [
+     "q2mr",
+     "etv"
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "title": "KG-D6 天然氣糾紛和解",
+    "body": "信實付 1,637 億盧比，協議寫明不代表承認責任。",
+    "kind": "policy",
+    "src": [
+     "dec11"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2007-12-31",
+   "value": 0.102,
+   "note": "一年漲 155%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2008-12-31",
+   "value": 0.0373,
+   "note": "金融海嘯，一年少 64%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2017-12-31",
+   "value": 0.0911,
+   "note": "Jio 開台隔年，一年漲 94%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2020-09-10",
+   "value": 0.201,
+   "note": "第一家超過 2,000 億美元的印度公司（盤中）",
+   "src": [
+    "ys"
+   ]
+  },
+  {
+   "date": "2024-12-31",
+   "value": 0.194,
+   "note": "一年少 8%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "value": 0.235,
+   "note": "一年漲 21%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "value": 0.178,
+   "note": "比一年前少約 24%",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "財年到 3 月 31 日，FY2026 是 2025 年 4 月到 2026 年 3 月。財報以盧比編製，美元是自行換算，用美國聯準會每日匯率算出的財年平均值，FY2017 起 1 美元依序兌 67.01、64.46、69.87、70.89、74.25、74.50、80.30、82.78、84.53、88.35 盧比。公司年報自己用期末匯率 94.84 換算，FY2026 營收是 1,240 億美元，口徑不同。營收含代收的商品服務稅；淨利是歸屬母公司股東的部分，媒體常引用的 9,575 億盧比（約 108 億美元）含少數股東。FY2023 不含已分拆的金融事業。最新一季用該季平均匯率 95.61 換算，年增率以盧比計。",
+  "rows": [
+   {
+    "fy": "FY2017",
+    "revenue": 492.7,
+    "netIncome": 44.6
+   },
+   {
+    "fy": "FY2018",
+    "revenue": 668.2,
+    "netIncome": 56.0
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 894.8,
+    "netIncome": 56.7
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 931.0,
+    "netIncome": 55.5
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 726.3,
+    "netIncome": 66.2
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 1058.7,
+    "netIncome": 81.5
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 1214.0,
+    "netIncome": 83.1
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 1208.2,
+    "netIncome": 84.1
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 1267.2,
+    "netIncome": 82.4
+   },
+   {
+    "fy": "FY2026",
+    "revenue": 1330.9,
+    "netIncome": 91.4
+   }
+  ],
+  "src": [
+   "ar26",
+   "ar25",
+   "ar24",
+   "ar23",
+   "ar22",
+   "ar21",
+   "ar20",
+   "ar19",
+   "ar18",
+   "ar17",
+   "fx"
+  ]
+ },
+ "latestQuarter": {
+  "label": "FY2027 Q2（2026-07 至 09）",
+  "revenue": 378.9,
+  "yoy": 27.8,
+  "netIncome": 26.7,
+  "grossMargin": null,
+  "opMargin": 11.4,
+  "src": [
+   "q2mr",
+   "fx"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依事業別",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "油品與石化",
+     "value": 745.9,
+     "prev": 740.5,
+     "desc": "煉油、塑膠、聚酯與加油站。盧比營收成長 5%，柴油、汽油利差變大，但石化利潤仍弱。"
+    },
+    {
+     "name": "零售",
+     "value": 414.0,
+     "prev": 386.7,
+     "desc": "超市、3C、服飾與網購，也代銷 Jio 門號。一年新開 1,564 家店，盧比營收成長 12%。"
+    },
+    {
+     "name": "其他（媒體、消費品等）",
+     "value": 81.9,
+     "prev": 56.9,
+     "desc": "JioStar 電視與串流、Campa 汽水與新能源。媒體合併後第一次計入整年，金額大增。"
+    },
+    {
+     "name": "數位服務（Jio）",
+     "value": 67.7,
+     "prev": 59.5,
+     "desc": "手機與家用寬頻月租。只算集團外收入；連同集團內交易是 199 億美元。"
+    },
+    {
+     "name": "油氣開採",
+     "value": 21.5,
+     "prev": 23.6,
+     "desc": "KG-D6 深海氣田與煤層氣。產量自然下滑，氣價與油價也較低。"
+    }
+   ],
+   "note": "用財報分部的集團外營收，兩年分別以 88.35 與 84.53 盧比換算；盧比貶值，美元成長率會比盧比低。獲利結構不同：Jio 所在的數位服務占集團 EBITDA（扣利息、稅與折舊前的獲利）約 37%，高於油品石化的 29% 與零售的 13%。",
+   "src": [
+    "ar26",
+    "fx"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依地區",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "印度",
+     "value": 846.8,
+     "prev": 812.2,
+     "desc": "零售、電信與國內油品，盧比營收年增 9%。"
+    },
+    {
+     "name": "印度以外",
+     "value": 484.1,
+     "prev": 455.0,
+     "desc": "主要是出口柴油、航空燃油與石化品，盧比營收年增 11%。"
+    }
+   ],
+   "note": "年報只分印度境內與境外。",
+   "src": [
+    "ar26",
+    "fx"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "油品",
+   "tag": "煉油與加油站",
+   "body": "賈姆納格爾的兩座煉油廠每天能煉 140 萬桶，2026 財年產出柴油 2,680 萬噸、汽油 1,490 萬噸。和 bp 合資的加油站 Jio-bp 有 2,304 座，另有約 5,900 個電動車充電樁。",
+   "stat": {
+    "value": "749.7 億美元",
+    "label": "FY2026 油品與石化營收（含集團內）"
+   },
+   "src": [
+    "refm",
+    "ar26",
+    "q2mr",
+    "fx"
+   ]
+  },
+  {
+   "name": "聚酯與塑膠",
+   "tag": "石化",
+   "body": "Recron 聚酯纖維用在衣服、枕頭與家飾，Relpet 做成寶特瓶，聚乙烯與聚丙烯做包裝與家具。公司說自己是全球最大的聚酯纖維與紗線廠之一，2026 年 7 至 9 月聚酯鏈利潤年增 33%。",
+   "stat": {
+    "value": "250 萬噸",
+    "label": "聚酯纖維與紗線年產能"
+   },
+   "src": [
+    "poly",
+    "ar26",
+    "q2mr"
+   ]
+  },
+  {
+   "name": "Jio 行動網路",
+   "tag": "電信",
+   "body": "2016 年開台，2026 年 9 月有 5.42 億用戶。每人每月平均用 44.2 GB，帳單約 219 盧比，折合 2.3 美元。10 月的手機用戶市占是 39.3%，略高於巴帝電信（Airtel）的 38.1%。",
+   "stat": {
+    "value": "5.42 億",
+    "label": "2026 年 9 月用戶數"
+   },
+   "src": [
+    "q2mr",
+    "tt10",
+    "fx"
+   ]
+  },
+  {
+   "name": "JioAirFiber 家用寬頻",
+   "tag": "固網",
+   "body": "把網路用無線電送到屋頂天線，再接進家裡，不必拉光纖。Jio 有 3,000 萬戶固網用戶，其中 1,510 萬戶用 AirFiber。過去一年新增的用戶，超過四分之三來自這項服務。",
+   "stat": {
+    "value": "3,000 萬戶",
+    "label": "2026 年 9 月固網寬頻用戶"
+   },
+   "src": [
+    "q2mr"
+   ]
+  },
+  {
+   "name": "信實零售",
+   "tag": "門市與電商",
+   "body": "賣雜貨、手機家電、服飾與珠寶，網購有 AJIO 與 JioMart，註冊顧客超過 3.8 億。2026 年 7 至 9 月關掉不賺錢的店，淨減 222 家；在網購砸錢，EBITDA 年減 8.6%。",
+   "stat": {
+    "value": "420.0 億美元",
+    "label": "FY2026 營收（含集團內）"
+   },
+   "src": [
+    "ar26",
+    "q2mr",
+    "fx"
+   ]
+  },
+  {
+   "name": "JioHotstar",
+   "tag": "影音串流",
+   "body": "和迪士尼合併媒體事業後的串流平台，轉播 IPL 板球，也播影集與實境秀。2026 財年平均每月 4.51 億人使用，T20 世界盃決賽同時有 7,250 萬個串流，公司說是全球紀錄。",
+   "stat": {
+    "value": "4.51 億人",
+    "label": "FY2026 平均月活躍用戶"
+   },
+   "src": [
+    "ar26"
+   ]
+  },
+  {
+   "name": "Campa 汽水",
+   "tag": "飲料",
+   "body": "印度的老牌子，2022 年以 2.2 億盧比買下，隔年重新上市，200 毫升賣 10 盧比，約是當時對手的半價。公司說它已是印度第四大汽水品牌，2026 年 4 至 9 月賣了 525 億盧比。",
+   "stat": {
+    "value": "5.3 億美元",
+    "label": "FY2026 銷售額（470 億盧比以上）"
+   },
+   "src": [
+    "wcam",
+    "lab",
+    "ar26",
+    "call",
+    "fx"
+   ]
+  },
+  {
+   "name": "KG-D6 天然氣",
+   "tag": "油氣開採",
+   "body": "孟加拉灣的深海氣田，信實占 66.67%，bp 占 33.33%。公司說旗下氣田供應印度約三成的國產天然氣。氣田逐漸老化，2026 年 7 至 9 月產量年減 9%，公司打算加鑽四口井。",
+   "stat": {
+    "value": "約 30%",
+    "label": "占印度國產天然氣比重（FY2026）"
+   },
+   "src": [
+    "ar26",
+    "q2mr"
+   ]
+  },
+  {
+   "name": "太陽能板與儲能電池",
+   "tag": "新能源",
+   "body": "賈姆納格爾的新能源基地占地 5,000 英畝。2026 年 10 月太陽能板年產能超過 6 GW，目標 2027 年初到 20 GW。電池先組裝 40 GWh 的儲能櫃，自製電芯要到 2027 年下半年。",
+   "stat": {
+    "value": "20 GW",
+    "label": "2027 年初的太陽能板目標年產能"
+   },
+   "src": [
+    "call",
+    "ar26"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "2026 年 3 月底有 41.99 萬人，多數在零售門市與電信。人員流動很大，一年內到職超過 10 萬人。2024 財年曾經一年少了 4.2 萬人，之後又補回來。",
+  "headcount": [
+   {
+    "year": "FY2016",
+    "count": 122032,
+    "src": [
+     "ar17"
+    ]
+   },
+   {
+    "year": "FY2017",
+    "count": 140483,
+    "src": [
+     "ar17"
+    ]
+   },
+   {
+    "year": "FY2018",
+    "count": 187729,
+    "src": [
+     "ar18"
+    ]
+   },
+   {
+    "year": "FY2019",
+    "count": 194056,
+    "src": [
+     "ar19"
+    ]
+   },
+   {
+    "year": "FY2020",
+    "count": 195618,
+    "src": [
+     "ar20"
+    ]
+   },
+   {
+    "year": "FY2021",
+    "count": 236334,
+    "src": [
+     "ar21"
+    ]
+   },
+   {
+    "year": "FY2022",
+    "count": 342982,
+    "src": [
+     "ar22"
+    ]
+   },
+   {
+    "year": "FY2023",
+    "count": 389414,
+    "src": [
+     "ar23"
+    ]
+   },
+   {
+    "year": "FY2024",
+    "count": 347362,
+    "src": [
+     "ar24"
+    ]
+   },
+   {
+    "year": "FY2025",
+    "count": 403303,
+    "src": [
+     "ar25"
+    ]
+   },
+   {
+    "year": "FY2026",
+    "count": 419911,
+    "src": [
+     "ar26"
+    ]
+   }
+  ],
+  "headcountNote": "集團人數，各財年底（3 月 31 日）。2021 與 2022 財年大增，主要來自零售與 Jio 擴編。",
+  "points": [
+   {
+    "title": "2024 財年少了 4.2 萬人，九成在零售",
+    "body": "集團人數從 38.9 萬降到 34.7 萬，零售就少了 3.8 萬人。公司說零售業流動率本來就高，自願離職的人數其實比前一年低；同年新進人員也有 17 萬人。",
+    "src": [
+     "bt42",
+     "ar24"
+    ]
+   },
+   {
+    "title": "老闆連六年不領薪水",
+    "body": "Mukesh Ambani 從 2020 年疫情開始放棄薪水與分紅，2026 財年也是零。他的收入主要來自股利，家族控股公司那一年約可分到 399 億盧比。兩位堂表兄弟主管各領 2.5 億盧比。",
+    "src": [
+     "dh"
+    ]
+   },
+   {
+    "title": "三名子女各管一塊，2029 年前交棒",
+    "body": "Akash 管電信與科技，Isha 管零售與消費品，Anant 管能源。Mukesh 在 2026 年 6 月股東會說，日常管理的移交「幾乎完成」，他自己的任期到 2029 年 4 月。",
+    "src": [
+     "succ"
+    ]
+   },
+   {
+    "title": "母公司員工年薪中位數約 9,700 美元",
+    "body": "2026 財年揭露，男性員工 85.8 萬盧比，女性 90.0 萬盧比。這只算母公司，也就是煉油、石化與總部，不含零售與 Jio。",
+    "src": [
+     "brsr",
+     "fx"
+    ]
+   },
+   {
+    "title": "主管只有 14.7% 是女性",
+    "body": "這是集團 2026 財年的數字，比前一年多 0.5 個百分點；直接帶營收的職位，女性占 30.6%。以煉油石化為主的母公司，正職員工只有 7% 是女性。",
+    "src": [
+     "ar26",
+     "ar25",
+     "brsr"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Mukesh Ambani",
+    "role": "董事長兼總經理",
+    "note": "創辦人長子，化工系畢業，1977 年 20 歲進董事會，2002 年接班",
+    "src": [
+     "ar26",
+     "succ"
+    ]
+   },
+   {
+    "name": "Akash Ambani",
+    "role": "Jio Platforms 總經理",
+    "note": "長子，帶領 Jio 上市，也是母公司非執行董事",
+    "src": [
+     "q2mr",
+     "ar26"
+    ]
+   },
+   {
+    "name": "Isha Ambani",
+    "role": "信實零售執行董事",
+    "note": "長女，負責門市、網購與自有消費品牌，也是母公司董事",
+    "src": [
+     "q2mr",
+     "succ"
+    ]
+   },
+   {
+    "name": "Anant Ambani",
+    "role": "執行董事（能源）",
+    "note": "次子，2025 年 5 月起全職，負責煉油石化與新能源",
+    "src": [
+     "ar26",
+     "q2mr",
+     "succ"
+    ]
+   },
+   {
+    "name": "Srikanth Venkatachari",
+    "role": "財務長",
+    "note": "2023 年董事會指派為財務長，負責對投資人說明財報",
+    "src": [
+     "ar23",
+     "ar26",
+     "call"
+    ]
+   },
+   {
+    "name": "Nikhil Meswani",
+    "role": "執行董事",
+    "note": "1986 年進董事會，Mukesh 的堂表兄弟，在公司將近四十年",
+    "src": [
+     "ar26",
+     "dh"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "labels": {
+   "title": "從原油到門市",
+   "upstream": "上游：原油、設備與技術",
+   "downstream": "下游：油、布與門號賣給誰",
+   "customers": "客戶與通路",
+   "local": "跟台灣的關係"
+  },
+  "intro": "一頭是油輪，一頭是手機與超市。原油進賈姆納格爾，變成柴油、塑膠粒與聚酯絲，賣到國內外；電信與零售另有一條設備與品牌的供應鏈。最大的變數是原油從哪裡來：制裁、戰爭與運費都會改變答案。",
+  "upstream": [
+   {
+    "name": "俄羅斯原油",
+    "country": "俄羅斯",
+    "tier": "原油",
+    "body": "CREA 估計，2026 年 9 至 11 月占賈姆納格爾進口原油的三成。公司的出口專用廠已停用俄油。",
+    "src": [
+     "crea",
+     "sez"
+    ]
+   },
+   {
+    "name": "委內瑞拉國營石油（PDVSA）",
+    "country": "委內瑞拉",
+    "tier": "原油",
+    "body": "2026 年 12 月簽約，和印度 ONGC Videsh、西班牙 Repsol 合作開發油田，各占三分之一。",
+    "src": [
+     "dec16"
+    ]
+   },
+   {
+    "name": "bp",
+    "country": "英國",
+    "tier": "油氣夥伴",
+    "body": "KG-D6 氣田的夥伴，占 33.33%；也和信實合資經營 Jio-bp 加油站。",
+    "src": [
+     "ar26",
+     "dec11"
+    ]
+   },
+   {
+    "name": "愛立信",
+    "country": "瑞典",
+    "tier": "電信設備",
+    "body": "2022 年簽約，供應 5G 基地台與微波傳輸設備。",
+    "src": [
+     "rcr"
+    ]
+   },
+   {
+    "name": "諾基亞",
+    "country": "芬蘭",
+    "tier": "電信設備",
+    "body": "2022 年簽多年約，供應 5G 基地台、多天線設備與遠端射頻單元。",
+    "src": [
+     "rcr"
+    ]
+   },
+   {
+    "name": "聯發科",
+    "country": "台灣",
+    "tier": "晶片",
+    "body": "供應 JioFiber、AirFiber 家用路由器與機上盒的晶片，2024 年再合作機車儀表板。",
+    "src": [
+     "mtk"
+    ]
+   },
+   {
+    "name": "輝達",
+    "country": "美國",
+    "tier": "晶片",
+    "body": "賈姆納格爾 AI 資料中心首批採用 GB300，公司說推論能力相當於 7.5 萬顆 H100。",
+    "src": [
+     "agm"
+    ]
+   },
+   {
+    "name": "Alphabet",
+    "country": "美國",
+    "tier": "雲端與 AI",
+    "body": "Google 是 Jio 股東，在賈姆納格爾設雲端專區，也讓 Jio 用戶免費用 18 個月的 Gemini 方案。",
+    "src": [
+     "ar26",
+     "wjio"
+    ]
+   },
+   {
+    "name": "Nel",
+    "country": "挪威",
+    "tier": "新能源技術",
+    "body": "授權鹼性電解槽技術，信實在印度有獨家製造權，用來生產綠氫。",
+    "src": [
+     "ar26"
+    ]
+   },
+   {
+    "name": "迪士尼",
+    "country": "美國",
+    "tier": "內容",
+    "body": "JioStar 的合資夥伴，2024 年併入 Star 電視頻道與 Hotstar，持股約 37%。",
+    "src": [
+     "tc"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "海外油品買家",
+    "country": "歐洲、非洲、拉美等",
+    "body": "2026 財年集團出口 2.79 兆盧比，占印度商品出口 6.7%。柴油與航空燃油多賣到歐洲、非洲與拉美。",
+    "src": [
+     "ar26",
+     "agm",
+     "q2mr"
+    ]
+   },
+   {
+    "name": "Jio-bp 加油站與駕駛人",
+    "country": "印度",
+    "body": "2,304 座加油站，2026 年 7 至 9 月柴油市占 5.46%、汽油 3.86%。",
+    "src": [
+     "q2mr"
+    ]
+   },
+   {
+    "name": "紡織廠與塑膠加工廠",
+    "country": "印度與出口",
+    "body": "買聚酯絲、聚酯棉與塑膠粒，做成布、地毯、瓶子、包裝與水管。",
+    "src": [
+     "poly",
+     "ar26"
+    ]
+   },
+   {
+    "name": "Jio 用戶",
+    "country": "印度",
+    "body": "5.42 億人，每月平均付 219 盧比，另有 3,000 萬戶固網寬頻。",
+    "src": [
+     "q2mr"
+    ]
+   },
+   {
+    "name": "信實零售顧客",
+    "country": "印度",
+    "body": "2026 年 3 月有 3.87 億名註冊顧客，一年交易超過 19 億筆。",
+    "src": [
+     "ar26"
+    ]
+   },
+   {
+    "name": "Meta",
+    "country": "美國",
+    "body": "承租賈姆納格爾 168 MW 的資料中心，信實負責蓋、供電與代管。",
+    "src": [
+     "metadc"
+    ]
+   },
+   {
+    "name": "三星物產（Samsung C&T）",
+    "country": "南韓",
+    "body": "簽下 15 年綠氨採購約，總值超過 30 億美元，預計 2029 財年下半年開始供貨。",
+    "src": [
+     "nh3"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "油輪卸油",
+    "body": "超大型油輪把原油送到西岸的專用碼頭。煉油廠處理過 216 種以上的原油。",
+    "place": "賈姆納格爾",
+    "src": [
+     "refm"
+    ]
+   },
+   {
+    "title": "煉油取原料",
+    "body": "原油分餾成汽柴油與石腦油，再取出做聚酯要用的對二甲苯。",
+    "place": "賈姆納格爾",
+    "src": [
+     "refm",
+     "ar26"
+    ]
+   },
+   {
+    "title": "做成聚酯原料",
+    "body": "對二甲苯變成白色粉末 PTA，和乙二醇一起送去聚合。",
+    "place": "達黑、哈吉拉",
+    "src": [
+     "fint",
+     "agm"
+    ]
+   },
+   {
+    "title": "熔融抽絲",
+    "body": "聚酯熔化後擠過噴絲板，冷卻、拉伸，捲成一筒筒的紗。",
+    "place": "哈吉拉、錫爾瓦薩",
+    "src": [
+     "mh",
+     "poly"
+    ]
+   },
+   {
+    "title": "織布染整",
+    "body": "紗織成布，再染色整理。Vimal 的工廠每月能處理 180 萬公尺。",
+    "place": "納羅達",
+    "src": [
+     "tex"
+    ]
+   },
+   {
+    "title": "縫製上架",
+    "body": "成衣送進信實自己的服飾店與 AJIO 網站，新款每週上架。",
+    "place": "印度各地門市",
+    "src": [
+     "ar26",
+     "q2mr"
+    ]
+   }
+  ],
+  "stepsProduct": "一件聚酯襯衫（依公司公開的產品與據點整理，各件衣服的實際料源不同）",
+  "taiwan": {
+   "body": "聯發科供應 Jio 家用路由器與機上盒的晶片。更早的淵源在馬來西亞：華隆集團翁有銘創立的馬來西亞華隆，2006 年遭接管，信實 2007 年簽約買下它的聚酯與織布廠，改由子公司 Recron Malaysia 經營至今。2026 財年信實的日圓聯貸，也有台灣的銀行參加。",
+   "src": [
+    "mtk",
+    "wong",
+    "hual",
+    "soc",
+    "ar26"
+   ]
+  },
+  "risk": "原油來源最脆弱。2026 年荷莫茲海峽受阻，運費一度漲 15 至 20 倍，公司得改從拉美、北美調油。俄油雖便宜，用了就可能賣不進歐盟。電池也卡在技術，自製電芯要等到 2027 年下半年。"
+ },
+ "strengths": [
+  {
+   "title": "一門生意差，另一門補上",
+   "body": "2026 財年 EBITDA 約 235 億美元，Jio 所在的數位服務占 37%，油品石化 29%，零售 13%。隔年 7 至 9 月零售下滑，煉油卻年增 68%。",
+   "src": [
+    "ar26",
+    "q2mr",
+    "fx"
+   ]
+  },
+  {
+   "title": "什麼原油都能煉",
+   "body": "賈姆納格爾的複雜度指數 21.1，公司說是全球最高，能把便宜的重油變成柴油。油源一斷，就換別的產地。",
+   "src": [
+    "refm",
+    "q2mr"
+   ]
+  },
+  {
+   "title": "電信、網路與門市互相帶客",
+   "body": "5.42 億 Jio 用戶、近 2 萬家門市與 JioHotstar 都在同一集團。門市賣門號，手機方案送影音。",
+   "src": [
+    "q2mr",
+    "ar26"
+   ]
+  },
+  {
+   "title": "負債壓力不大",
+   "body": "2026 年 9 月淨負債 1.17 兆盧比，約 122 億美元，是一年 EBITDA 的 0.47 倍。Jio 上市又募到約 32 億美元，多數拿去還債。",
+   "src": [
+    "q2mr"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "俄油與制裁讓出口變複雜",
+   "body": "歐盟 2026 年 1 月起禁止俄油煉成的油品，信實改用非俄油供應出口廠。CREA 說，11 月賈姆納格爾對歐盟出貨仍創禁令後新高。",
+   "src": [
+    "crea",
+    "sez"
+   ]
+  },
+  {
+   "title": "零售成長放慢，獲利下滑",
+   "body": "2026 年 7 至 9 月零售 EBITDA 年減 8.6%，利潤率掉到 7.8%。對手用 10 分鐘外送搶雜貨生意，光是 Blinkit 就占前三大平台訂單的 46.6%。",
+   "src": [
+    "q2mr",
+    "sf"
+   ]
+  },
+  {
+   "title": "新能源時程往後延",
+   "body": "2026 年 6 月股東會說電池廠當年投產，10 月法說會改稱儲能櫃還要半年，自製電芯要到 2027 年下半年。獲利貢獻從 2028 財年算起。",
+   "src": [
+    "agm",
+    "call"
+   ]
+  },
+  {
+   "title": "老氣田減產，bp 那份官司未了",
+   "body": "KG-D6 產量 2026 年 7 至 9 月年減 9%。信實已和政府和解，bp 對自己 33.33% 的部分仍在另外談。",
+   "src": [
+    "q2mr",
+    "dec11"
+   ]
+  },
+  {
+   "title": "2007 年的股票交易案還在最高法院",
+   "body": "證券主管機關 2017 年認定信實在子公司股票交易中違規，命它吐出 44.7 億盧比加利息。公司上訴，最高法院已受理，尚未判決。",
+   "src": [
+    "ar26"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-16",
+   "title": "和委內瑞拉簽約開發油田",
+   "body": "信實、ONGC Videsh 與 Repsol 各占三分之一，目標把日產量從約 7,000 桶拉到 21 萬桶。",
+   "src": [
+    "dec16"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "title": "付 1,637 億盧比，和政府和解氣田糾紛",
+   "body": "約 17.7 億美元，分 2026 年 12 月與 2027 年 4 月兩期付。政府原本主張，信實抽走了隔壁國營公司的天然氣。",
+   "src": [
+    "dec11",
+    "fx",
+    "ar26"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "title": "單季獲利創新高，煉油是主力",
+   "body": "7 至 9 月營收年增 27.8%，歸屬母公司淨利年增 41%。中東供應中斷，柴油利差漲到前一年的三倍多。",
+   "src": [
+    "q2mr"
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "title": "Jio 上市，首日市值逾 1,300 億美元",
+   "body": "發行價 1,119 盧比，開盤漲 21%，認購超過 22 倍。信實的持股從 66.4% 稀釋到約 64.5%。",
+   "src": [
+    "etv",
+    "chit",
+    "q2mr"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "title": "印度 7-Eleven 全數關店",
+   "body": "信實零售經營了五年，最後 31 家在孟買與浦那。公司為此認列 10.8 億盧比損失。",
+   "src": [
+    "to7",
+    "q2mr",
+    "call"
+   ]
+  },
+  {
+   "date": "2026-08-14",
+   "title": "和勞斯萊斯談造戰機引擎",
+   "body": "雙方宣布有意合作，替印度新一代戰機 AMCA 開發引擎，並研究設立燃氣渦輪機園區。",
+   "src": [
+    "rr"
+   ]
+  },
+  {
+   "date": "2026-07-17",
+   "title": "4 至 6 月營收年增 24.5%",
+   "body": "油品石化 EBITDA 年增 17%，Jio 年增 15%；集團淨利則比前一年少，因為前一年有賣股票的一次性收益。",
+   "src": [
+    "q1mr"
+   ]
+  }
+ ],
+ "sources": {
+  "ar26": {
+   "title": "Integrated Annual Report 2025-26",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/reports/RIL-Integrated-Annual-Report-2025-26.pdf",
+   "date": "2026-05-27"
+  },
+  "ar25": {
+   "title": "Integrated Annual Report 2024-25",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2025-08/RIL-Integrated-Annual-Report-2024-25.pdf",
+   "date": "2025-08"
+  },
+  "ar24": {
+   "title": "Integrated Annual Report 2023-24",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2024-08/RIL-Integrated-Annual-Report-2023-24.pdf",
+   "date": "2024-08"
+  },
+  "ar23": {
+   "title": "Integrated Annual Report 2022-23",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2023-08/RIL-Integrated-Annual-Report-2022-23.pdf",
+   "date": "2023-08"
+  },
+  "ar22": {
+   "title": "Integrated Annual Report 2021-22",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2022-12/AR_2021-22.pdf",
+   "date": "2022"
+  },
+  "ar21": {
+   "title": "Integrated Annual Report 2020-21",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2022-12/RIL-AR-2021.pdf",
+   "date": "2021"
+  },
+  "ar20": {
+   "title": "Integrated Annual Report 2019-20",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2022-12/RIL_Integrated-Annual-Report-2019-2020.pdf",
+   "date": "2020"
+  },
+  "ar19": {
+   "title": "Integrated Annual Report 2018-19",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2022-12/ril-annual-report-2019.pdf",
+   "date": "2019"
+  },
+  "ar18": {
+   "title": "Integrated Annual Report 2017-18",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2022-12/RIL-AR-2018.pdf",
+   "date": "2018"
+  },
+  "ar17": {
+   "title": "Integrated Annual Report 2016-17",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2022-12/RIL-Integrated-AR-2016-17HRF.pdf",
+   "date": "2017"
+  },
+  "brsr": {
+   "title": "Business Responsibility & Sustainability Report 2025-26",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/ar2025-26/pdf/BRSR202526.pdf",
+   "date": "2026-04-24"
+  },
+  "agm": {
+   "title": "49th Annual General Meeting Transcript",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/sites/default/files/2026-07/49thAGM_Transcript.pdf",
+   "date": "2026-06-19"
+  },
+  "q2mr": {
+   "title": "Consolidated Results for Quarter Ended 30th September, 2026",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf",
+   "date": "2026-10-30"
+  },
+  "q1mr": {
+   "title": "Consolidated Results for Quarter Ended 30th June, 2026",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-07/Media_Release_RIL_Q1_FY2026-27_Financial_and_Operational_Performance.pdf",
+   "date": "2026-07-17"
+  },
+  "call": {
+   "title": "Reliance Industries Q2 2027 Earnings Call Transcript",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/quote/nse/RELIANCE/transcripts/707594-q2-26-27/",
+   "date": "2026-10-30"
+  },
+  "dec11": {
+   "title": "Gas Migration Dispute Settlement Agreement with RIL",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-12/11122026_MEDIA_RELEASE.pdf",
+   "date": "2026-12-11"
+  },
+  "dec16": {
+   "title": "Reliance in partnership with ONGC Videsh and Repsol signs agreement with PDVSA",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-12/16122026_MEDIA_RELEASE.pdf",
+   "date": "2026-12-16"
+  },
+  "metadc": {
+   "title": "Reliance and Meta to Develop AI-Enabled Data Centre in Jamnagar, Gujarat",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-06/10062026_MR_Reliance_and_Meta_to_Develop_AI-Enabled_Data_Centre_in_Jamnagar_Gujarat.pdf",
+   "date": "2026-06-10"
+  },
+  "nh3": {
+   "title": "Reliance Industries Signs Landmark Green Ammonia Binding Long-Term Offtake Agreement with Samsung C&T",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-03/16032026-MR-RIL_SAMSUNG_CnT_GNH3_SPA.pdf",
+   "date": "2026-03-16"
+  },
+  "rr": {
+   "title": "Reliance Industries and Rolls-Royce announce strategic intent to partner for the AMCA programme",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-08/14082026_MR_Reliance_Industries_Rolls-Royce_AMCA.pdf",
+   "date": "2026-08-14"
+  },
+  "hual": {
+   "title": "Reliance signs agreement to acquire assets in Malaysia",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/sites/default/files/2023-02/PR10092007.pdf",
+   "date": "2007-09-10"
+  },
+  "hist": {
+   "title": "Our History",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/about/our-history",
+   "date": null
+  },
+  "refm": {
+   "title": "Refining & Marketing",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/businesses/energy/refining-marketing",
+   "date": null
+  },
+  "poly": {
+   "title": "Polyesters",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/businesses/petrochemicals/polyesters",
+   "date": null
+  },
+  "fint": {
+   "title": "Fibre Intermediates",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/businesses/petrochemicals/fibre-intermediates",
+   "date": null
+  },
+  "tex": {
+   "title": "Textiles",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/businesses/petrochemicals/textiles",
+   "date": null
+  },
+  "fx": {
+   "title": "Foreign Exchange Rates - H.10, India（每日匯率）",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_in.htm",
+   "date": null
+  },
+  "cmc": {
+   "title": "Reliance Industries (RELIANCE.NS) - Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/reliance-industries/marketcap/",
+   "date": "2026-12-31"
+  },
+  "ys": {
+   "title": "Reliance Industries' market cap crosses $200B; first Indian firm to get there",
+   "publisher": "YourStory",
+   "url": "https://yourstory.com/2020/09/reliance-industries-market-cap-200-billion-first-indian-firm",
+   "date": "2020-09-10"
+  },
+  "wdh": {
+   "title": "Dhirubhai Ambani",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dhirubhai_Ambani",
+   "date": null
+  },
+  "wril": {
+   "title": "Reliance Industries",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reliance_Industries",
+   "date": null
+  },
+  "wjam": {
+   "title": "Jamnagar refinery",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jamnagar_refinery",
+   "date": null
+  },
+  "wrr": {
+   "title": "Reliance Retail",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reliance_Retail",
+   "date": null
+  },
+  "wjio": {
+   "title": "Jio Platforms",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jio_Platforms",
+   "date": null
+  },
+  "wcam": {
+   "title": "Campa Cola",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Campa_Cola",
+   "date": null
+  },
+  "wong": {
+   "title": "翁有銘",
+   "publisher": "維基百科",
+   "url": "https://zh.wikipedia.org/zh-tw/%E7%BF%81%E6%9C%89%E9%8A%98",
+   "date": null
+  },
+  "bio": {
+   "title": "Dhirubhai Ambani: Short Biography",
+   "publisher": "DA-IICT",
+   "url": "https://www.daiict.ac.in/themes/daiict/images/short-biography.pdf",
+   "date": null
+  },
+  "bt1": {
+   "title": "Dhirubhai Ambani's 1977 IPO revolution: How dividends and bonus shares created India's equity cult",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/latest/corporate/story/dhirubhai-ambanis-1977-ipo-revolution-how-dividends-and-bonus-shares-created-indias-equity-cult-575951-2026-12-28",
+   "date": "2026-12-28"
+  },
+  "bt2": {
+   "title": "The road from Aden to Jamnagar: How Dhirubhai Ambani built the Reliance empire",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/latest/corporate/story/the-road-from-aden-to-jamnagar-how-dhirubhai-ambani-built-the-reliance-empire-537929-2026-06-19",
+   "date": "2026-06-19"
+  },
+  "btj": {
+   "title": "From Rs 228 per GB to mass-market 5G: How Jio transformed India's data economy",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/technology/news/story/from-rs-228-per-gb-to-mass-market-5g-how-jio-transformed-indias-data-economy-561850-2026-10-15",
+   "date": "2026-10-15"
+  },
+  "dawn": {
+   "title": "Mukesh Ambani launches cheap 4G 'Reliance Jio' service in India",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1283069",
+   "date": "2016-09-05"
+  },
+  "succ": {
+   "title": "'RIL's future is in safe hands': Mukesh Ambani's BIG announcement on succession plan",
+   "publisher": "Business Today",
+   "url": "https://businesstoday.in/latest/corporate/story/rils-future-is-in-safe-hands-mukesh-ambanis-big-announcement-on-succession-plan-538227-2026-06-20",
+   "date": "2026-06-20"
+  },
+  "dh": {
+   "title": "Ambani draws no salary for sixth year in row",
+   "publisher": "Deccan Herald",
+   "url": "https://www.deccanherald.com/business/ambani-draws-no-salary-for-sixth-year-in-row-4019211",
+   "date": "2026-05-28"
+  },
+  "bt42": {
+   "title": "Reliance cut 38,000 people in its retail arm in FY24, annual report shows",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/latest/corporate/story/reliance-cut-38000-people-in-its-retail-arm-in-fy24-annual-report-shows-441200-2024-08-12",
+   "date": "2024-08-12"
+  },
+  "etv": {
+   "title": "Grand Debut For Jio Platforms: Shares Up Nearly 23 Pc; Becomes 2nd Most Valuable Indian Firm By Mcap",
+   "publisher": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/business/stock-market-debut-jio-ipo-listing-price-on-stock-exchanges-jio-platforms-shares-prices-enn26102801431",
+   "date": "2026-10-28"
+  },
+  "chit": {
+   "title": "Jio Platforms IPO Date, Price, Review, Details",
+   "publisher": "Chittorgarh",
+   "url": "https://www.chittorgarh.com/ipo/jio-platforms-ipo/3152/",
+   "date": "2026-12-30"
+  },
+  "tt10": {
+   "title": "Jio, Airtel, Vi and BSNL Add Wireless Mobile Users in Oct 2026: TRAI",
+   "publisher": "TelecomTalk",
+   "url": "https://telecomtalk.info/jio-airtel-vi-bsnl-users-oct2026-trai/1014648/",
+   "date": "2026-12-02"
+  },
+  "ubr": {
+   "title": "Jio Claims Its UBR-Based Technology Is Better Than Fiber Due to Multiple Advantages",
+   "publisher": "TelecomTalk",
+   "url": "https://telecomtalk.info/jio-ubr-internet-service-better-than-fiber/997718/",
+   "date": "2025-08-10"
+  },
+  "tc": {
+   "title": "Reliance, Disney complete India media merger valued at $8.5 billion",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2024/11/14/reliance-disney-complete-india-media-merger-valued-at-8-5-billion",
+   "date": "2024-11-14"
+  },
+  "mtk": {
+   "title": "Jio partners with Taiwan's MediaTek to tap into two-wheeler EV market",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2024/07/25/jio-partners-with-taiwans-mediatek-to-tap-into-two-wheeler-ev-market",
+   "date": "2024-07-25"
+  },
+  "rcr": {
+   "title": "Reliance Jio selects Ericsson and Nokia for 5G deployment",
+   "publisher": "RCR Wireless News",
+   "url": "https://rcrwireless.com/20221017/5g/reliance-jio-selects-ericsson-nokia-5g-deployment",
+   "date": "2022-10-17"
+  },
+  "to7": {
+   "title": "7-Eleven closes all India stores after partnership with Reliance Retail ends",
+   "publisher": "Time Out India",
+   "url": "https://www.timeout.com/india/news/7-eleven-closes-all-india-stores-after-partnership-with-reliance-retail-ends-100826",
+   "date": "2026-10-08"
+  },
+  "crea": {
+   "title": "November 2026 — Monthly analysis of Russian fossil fuel exports and sanctions",
+   "publisher": "CREA（能源與潔淨空氣研究中心）",
+   "url": "https://energyandcleanair.org/november-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/",
+   "date": "2026-12-11"
+  },
+  "sez": {
+   "title": "Reliance Halts Russian Oil Imports At Its Jamnagar Export Refinery",
+   "publisher": "IREF",
+   "url": "https://iref.net/news/reliance-halts-russian-oil-imports-at-its-jamnagar",
+   "date": "2025-11-21"
+  },
+  "soc": {
+   "title": "Malaysia: Multinational Hualon taken into receivership",
+   "publisher": "Socialist World",
+   "url": "https://www.socialistworld.net/2008/09/22/malaysia-multinational-hualon-taken-into-receivership/",
+   "date": "2008-09-22"
+  },
+  "lab": {
+   "title": "Campa Cola's Comeback: How Reliance Restarted India's Cola War on Price",
+   "publisher": "LabsNMX",
+   "url": "https://labsnmx.com/blog/campa-cola-comeback-price-war/",
+   "date": "2026-11-18"
+  },
+  "sf": {
+   "title": "Blinkit Market Share Hits 46.6% as Zepto Passes Instamart",
+   "publisher": "StartupFeed",
+   "url": "https://startupfeed.in/quick-commerce-war-2026-blinkit-zepto-instamart-amazon-flipkart/",
+   "date": "2026-06-07"
+  },
+  "mh": {
+   "title": "How polyester is made",
+   "publisher": "How Products Are Made",
+   "url": "http://www.madehow.com/Volume-2/Polyester.html",
+   "date": null
+  },
+  "bp": {
+   "title": "BP, Reliance team up in India",
+   "publisher": "Offshore Magazine",
+   "url": "https://www.offshore-mag.com/business-briefs/company-news/article/16777448/bp-reliance-team-up-in-india",
+   "date": "2011-02-21"
+  }
+ }
+}

@@ -1,0 +1,1551 @@
+{
+ "slug": "bhp",
+ "nameZh": "必和必拓",
+ "nameEn": "BHP",
+ "legal": "BHP Group Limited",
+ "ticker": "ASX: BHP",
+ "listed": true,
+ "ipo": {
+  "date": "1885-08",
+  "note": "1885 年 8 月募股成立；2022 年 1 月起以澳洲為唯一主要上市地，紐約、倫敦、約翰尼斯堡也有掛牌"
+ },
+ "founded": "1885-08-13",
+ "founders": [
+  "Charles Rasp",
+  "George McCulloch",
+  "David James",
+  "James Poole",
+  "Philip Charley",
+  "George Urquhart",
+  "George Lind"
+ ],
+ "hq": {
+  "zh": "澳洲墨爾本",
+  "lat": -37.817,
+  "lng": 144.962
+ },
+ "ceo": {
+  "name": "Brandon Craig",
+  "since": "2026-07",
+  "note": "1999 年加入，帶過西澳鐵礦與美洲事業，接替 Mike Henry"
+ },
+ "tagline": "在澳洲與智利挖銅、鐵礦砂和煤，賣給鋼廠與冶煉廠",
+ "summary": "必和必拓（BHP）是總部在墨爾本的礦業公司，一年挖出約 195 萬公噸銅與 2.65 億公噸鐵礦砂，2026 財年營收 588 億美元，58% 來自中國。這一年銅首次貢獻過半獲利。它正在加拿大蓋鉀肥礦、在阿根廷開新銅礦，同時要面對單一中國買家的議價，以及 2015 年巴西潰壩的英國求償官司。",
+ "asOf": "2026-12-31",
+ "facts": [
+  {
+   "label": "FY2026 營收",
+   "value": "588 億美元",
+   "note": "年增 15%，財年結束於 2026 年 6 月",
+   "src": [
+    "res26"
+   ]
+  },
+  {
+   "label": "FY2026 淨利",
+   "value": "98.3 億美元",
+   "note": "年增 9%，已扣除加拿大鉀肥礦 23 億美元減損",
+   "src": [
+    "res26"
+   ]
+  },
+  {
+   "label": "銅的產量",
+   "value": "195 萬公噸",
+   "note": "FY2026，公司說是全球產銅最多的公司",
+   "src": [
+    "res26"
+   ]
+  },
+  {
+   "label": "銅占獲利",
+   "value": "54%",
+   "note": "占 FY2026 基礎 EBITDA（未計利息、稅與折舊的獲利），首次過半",
+   "src": [
+    "res26"
+   ]
+  },
+  {
+   "label": "鐵礦砂產量",
+   "value": "2.65 億公噸",
+   "note": "FY2026，97% 來自西澳皮爾巴拉",
+   "src": [
+    "res26"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "1,923 億美元",
+   "note": "2026-12-31，全球第 88",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "BHP 由一座銀鉛礦起家，礦快挖完時改行煉鋼，再靠鐵礦、石油與智利的銅礦長成全球礦業巨頭。2015 年潰壩之後，它把石油與一部分煤礦脫手，把錢集中到銅與鉀肥。",
+  "eras": [
+   {
+    "years": "1883–1914",
+    "title": "巡籬笆的牧場工人，圈到一座銀鉛礦",
+    "body": "1883 年 9 月，牧場圍籬巡邏工 Charles Rasp 把新南威爾斯州一座山脊圈成礦權，以為底下是錫。七個人合夥開挖，1885 年 8 月成立公司，第一批 48 噸礦石煉出 35,605 盎司的銀。淺層礦挖完後，總經理 Delprat 在 1902 年想出用氣泡撈鉛鋅的方法，廢礦渣又值錢了。",
+    "src": [
+     "rasp",
+     "bhcc",
+     "fund",
+     "wiki"
+    ]
+   },
+   {
+    "years": "1915–1983",
+    "title": "礦快挖完，改行煉鋼，再找到石油與鐵礦",
+    "body": "公司 1915 年在 Newcastle 煉出鋼，1935 年併下國內唯一對手，1939 年關掉 Broken Hill 的老礦。1960 年代有兩個大發現：和 Esso 在巴斯海峽鑽到油氣，以及在皮爾巴拉的 Newman 開出鐵礦，1969 年起全數外銷。澳洲人叫它「The Big Australian」。",
+    "src": [
+     "fund",
+     "newc",
+     "20f",
+     "wiki"
+    ]
+   },
+   {
+    "years": "1984–2014",
+    "title": "拿到智利大銅礦，與 Billiton 合併後到處出手",
+    "body": "1984 年買下美國的 Utah，拿到智利 Escondida，1990 年投產。2001 年與英國上市的 Billiton 合併，2005 年花 73 億美元買 WMC，得到 Olympic Dam。收購力拓在 2008 年放棄，併加拿大鉀肥公司在 2010 年被政府擋下，2011 年再砸 121 億美元買頁岩油氣。",
+    "src": [
+     "20f",
+     "fund",
+     "wiki",
+     "potash"
+    ]
+   },
+   {
+    "years": "2015–2022",
+    "title": "巴西潰壩，公司一路瘦身",
+    "body": "2015 年 5 月，公司把鋁、錳等事業拆成 South32。同年 11 月，它與淡水河谷合資的巴西鐵礦 Samarco 尾礦壩潰決，19 人死亡。之後公司收攏戰線：2018 年把美國頁岩資產以 105 億美元賣給 BP，2022 年取消雙重上市，石油事業併入 Woodside，股東分到約 196 億美元的股票。",
+    "src": [
+     "ar16",
+     "uk",
+     "wiki",
+     "ar22"
+    ]
+   },
+   {
+    "years": "2023–2026",
+    "title": "把錢押在銅與鉀肥",
+    "body": "2023 年花 59 億美元買下 OZ Minerals，把南澳的銅礦湊成一區。兩度想併英美資源都沒成，改走自己蓋礦與合資。2026 財年銅首次貢獻過半獲利。加拿大 Jansen 鉀肥礦預計 2027 年年中投產，阿根廷的 Vicuña 銅礦也在 2026 年 12 月拍板。",
+    "src": [
+     "ar23",
+     "anglo24",
+     "anglo",
+     "res26",
+     "vic"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "1883-09",
+    "title": "牧場工人圈下 Broken Hill",
+    "body": "Charles Rasp 負責巡圍籬，以為挖到錫，結果是大型銀鉛鋅礦。",
+    "kind": "founding",
+    "src": [
+     "rasp",
+     "bhcc"
+    ]
+   },
+   {
+    "date": "1885-08-13",
+    "title": "BHP 在 Broken Hill 成立",
+    "body": "全名是 Broken Hill Proprietary，第一批礦石煉出銀之後股價大漲。",
+    "kind": "founding",
+    "src": [
+     "wiki",
+     "fund"
+    ]
+   },
+   {
+    "date": "1902",
+    "title": "總經理 Delprat 推出浮選法",
+    "body": "用氣泡把細碎的鉛鋅礦帶到水面，原本當廢料的礦渣能再賣錢。",
+    "kind": "product",
+    "src": [
+     "fund"
+    ]
+   },
+   {
+    "date": "1915",
+    "title": "Newcastle 鋼廠開爐",
+    "body": "老礦快挖完，公司改做鋼鐵，第一批鋼軌同年軋出。",
+    "kind": "infra",
+    "src": [
+     "fund",
+     "newc"
+    ]
+   },
+   {
+    "date": "1935",
+    "title": "併下國內唯一的鋼鐵對手",
+    "body": "買進 Australian Iron & Steel，拿到 Port Kembla 鋼廠。",
+    "kind": "deal",
+    "src": [
+     "fund"
+    ]
+   },
+   {
+    "date": "1969",
+    "title": "Newman 鐵礦投產外銷",
+    "body": "Mount Whaleback 礦床，今天西澳鐵礦事業的起點。",
+    "kind": "infra",
+    "src": [
+     "20f"
+    ]
+   },
+   {
+    "date": "1984",
+    "title": "買下 Utah，取得 Escondida",
+    "body": "隔年改成合資，BHP 持有 57.5%，力拓 30%。",
+    "kind": "deal",
+    "src": [
+     "20f",
+     "fund"
+    ]
+   },
+   {
+    "date": "1990",
+    "title": "智利 Escondida 銅礦投產",
+    "body": "後來成為全球最大的銅礦。",
+    "kind": "infra",
+    "src": [
+     "20f"
+    ]
+   },
+   {
+    "date": "1999",
+    "title": "關閉 Newcastle 鋼廠",
+    "body": "84 年的鋼鐵生產結束，之後鋼鐵事業陸續分拆出去。",
+    "kind": "infra",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2001-06-29",
+    "title": "與 Billiton 合併",
+    "body": "變成澳洲、英國雙重上市的 BHP Billiton。",
+    "kind": "deal",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2005-08-02",
+    "title": "完成收購 WMC",
+    "body": "73 億美元，買到南澳的 Olympic Dam 銅金鈾礦。",
+    "kind": "deal",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2008-11-25",
+    "title": "放棄收購力拓",
+    "body": "金融海嘯讓商品價格大跌，公司說風險升到不能接受。",
+    "kind": "deal",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2010-11-14",
+    "title": "加拿大擋下鉀肥併購",
+    "body": "對 PotashCorp 出價約 390 億美元，加拿大政府認為對國家沒有淨利益。",
+    "kind": "policy",
+    "src": [
+     "potash",
+     "wiki"
+    ]
+   },
+   {
+    "date": "2011-07-14",
+    "title": "121 億美元買 Petrohawk",
+    "body": "押注美國頁岩油氣，2018 年把相關資產以 105 億美元賣給 BP。",
+    "kind": "deal",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2015-11-05",
+    "title": "巴西 Samarco 尾礦壩潰決",
+    "body": "19 人死亡，泥漿沖毀村落並流進多西河。",
+    "kind": "infra",
+    "src": [
+     "ar26",
+     "uk"
+    ]
+   },
+   {
+    "date": "2022-06-01",
+    "title": "石油事業併入 Woodside",
+    "body": "股東按持股分到約 196 億美元的 Woodside 股票，公司退出油氣。",
+    "kind": "deal",
+    "src": [
+     "ar22"
+    ]
+   },
+   {
+    "date": "2023-05-02",
+    "title": "買下 OZ Minerals",
+    "body": "淨支付 59 億美元，得到 Prominent Hill 與 Carrapateena 兩座銅礦。",
+    "kind": "deal",
+    "src": [
+     "ozl",
+     "ar23"
+    ]
+   },
+   {
+    "date": "2024-10-25",
+    "title": "與巴西簽署潰壩賠償協議",
+    "body": "總額 1,700 億里拉，由 Samarco、BHP 與淡水河谷分年支付。",
+    "kind": "policy",
+    "src": [
+     "sam24",
+     "res26"
+    ]
+   },
+   {
+    "date": "2025-11-14",
+    "title": "英國法院判 BHP 須負潰壩責任",
+    "body": "賠多少要等第二階段審理，從 2027 年 4 月開始。",
+    "kind": "policy",
+    "src": [
+     "uk",
+     "20f"
+    ]
+   },
+   {
+    "date": "2026-07-01",
+    "title": "Brandon Craig 接任執行長",
+    "body": "前任 Mike Henry 當了六年半，把公司轉向銅與鉀肥。",
+    "kind": "people",
+    "src": [
+     "20f"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2008-12-31",
+   "value": 0.118,
+   "note": "金融海嘯，一年少掉 41%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2010-12-31",
+   "value": 0.256,
+   "note": "之後十多年，年底市值都沒有再回到這個高度",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2015-12-31",
+   "value": 0.0692,
+   "note": "礦價崩跌，加上拆出 South32 與巴西潰壩，一年少 46%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2021-12-31",
+   "value": 0.152,
+   "note": "宣布退出石油、取消雙重上市的那一年底",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2024-12-31",
+   "value": 0.125,
+   "note": "鐵礦砂跌價，一年少 28%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "value": 0.159,
+   "note": "銅價走高，一年漲 28%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "value": 0.1923,
+   "note": "比 2025 年底再多約兩成",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "財年結束於 6 月 30 日，例如 FY2026 是 2025 年 7 月到 2026 年 6 月。公司直接用美元編報表，不必換算。各年都用當年第一次公布的數字：FY2018 起不含已出售的美國頁岩油氣，FY2022 起不含石油事業（FY2021 若扣掉石油是 569 億美元）。淨利是歸屬母公司股東、含一次性項目；FY2016 虧損來自頁岩減損與潰壩，FY2022 有併出石油事業的利益。公司半年才公布一次獲利，下半年數字由全年減去上半年得出。",
+  "rows": [
+   {
+    "fy": "FY2015",
+    "revenue": 446.4,
+    "netIncome": 19.1
+   },
+   {
+    "fy": "FY2016",
+    "revenue": 309.1,
+    "netIncome": -63.9
+   },
+   {
+    "fy": "FY2017",
+    "revenue": 382.9,
+    "netIncome": 58.9
+   },
+   {
+    "fy": "FY2018",
+    "revenue": 436.4,
+    "netIncome": 37.1
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 442.9,
+    "netIncome": 83.1
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 429.3,
+    "netIncome": 79.6
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 608.2,
+    "netIncome": 113.0
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 651.0,
+    "netIncome": 309.0
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 538.2,
+    "netIncome": 129.2
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 556.6,
+    "netIncome": 79.0
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 512.6,
+    "netIncome": 90.2
+   },
+   {
+    "fy": "FY2026",
+    "revenue": 587.6,
+    "netIncome": 98.3
+   }
+  ],
+  "src": [
+   "ar16",
+   "ar17",
+   "ar18",
+   "ar20",
+   "ar21",
+   "ar22",
+   "ar23",
+   "ar24",
+   "ar25",
+   "ar26"
+  ]
+ },
+ "latestQuarter": {
+  "label": "FY2026 下半年（2026-01 至 06）",
+  "revenue": 308.6,
+  "yoy": 18.3,
+  "netIncome": 41.9,
+  "grossMargin": null,
+  "opMargin": 37.6,
+  "src": [
+   "res26",
+   "h1"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依產品別",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "銅",
+     "value": 244.9,
+     "prev": 194.0,
+     "desc": "精礦與銅板。產量少 3%，但平均售價漲 35%，到每磅 5.74 美元。"
+    },
+    {
+     "name": "鐵礦砂",
+     "value": 238.8,
+     "prev": 229.2,
+     "desc": "幾乎都來自西澳。產量持平在高點，平均售價每噸 84.56 美元，漲 3%。"
+    },
+    {
+     "name": "金、銀、鈾等副產品",
+     "value": 45.5,
+     "prev": 31.3,
+     "desc": "和銅混在同一堆礦石裡。金銀大漲，讓南澳銅礦的單位成本降了 73%。"
+    },
+    {
+     "name": "煉鋼煤",
+     "value": 38.0,
+     "prev": 33.9,
+     "desc": "昆士蘭的煉焦煤，鋼廠用來燒焦炭。平均售價每噸 210 美元，漲 8%。"
+    },
+    {
+     "name": "動力煤",
+     "value": 17.9,
+     "prev": 16.5,
+     "desc": "發電用煤，主要來自新州 Mt Arthur，公司計畫 2030 年 6 月停採。"
+    },
+    {
+     "name": "其他（含鎳）",
+     "value": 2.6,
+     "prev": 7.7,
+     "desc": "西澳鎳礦 2024 年 12 月起停產，只剩零星收入，公司在評估要不要賣。"
+    }
+   ],
+   "note": "取自年報附註。銅的數字含代銷其他公司的銅。",
+   "src": [
+    "ar26",
+    "res26"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依客戶所在地",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "中國",
+     "value": 342.1,
+     "prev": 320.8,
+     "desc": "占營收 58%，年增 7%。鐵礦砂由國營的中國礦產資源集團代表鋼廠統一議價。"
+    },
+    {
+     "name": "南韓與其他亞洲",
+     "value": 68.5,
+     "prev": 60.0,
+     "desc": "南韓 32.2 億美元，其餘 36.3 億美元，台灣包含在後者，沒有單獨列出。"
+    },
+    {
+     "name": "日本",
+     "value": 58.1,
+     "prev": 41.8,
+     "desc": "年增 39%。三菱、三井物產與伊藤忠，也是它在澳洲的合資夥伴。"
+    },
+    {
+     "name": "印度",
+     "value": 36.6,
+     "prev": 26.6,
+     "desc": "全球最大的海運煉鋼煤進口國，鋼廠擴產，年增 38%。"
+    },
+    {
+     "name": "美洲",
+     "value": 32.0,
+     "prev": 26.8,
+     "desc": "北美 27.1 億美元，年增 20%；南美只有 4.9 億美元，礦石多半運到別處賣。"
+    },
+    {
+     "name": "澳洲",
+     "value": 28.6,
+     "prev": 25.5,
+     "desc": "本國客戶只占 5%，不過公司四分之三的員工與近六成的長期資產都在這裡。"
+    },
+    {
+     "name": "歐洲",
+     "value": 21.8,
+     "prev": 11.2,
+     "desc": "一年多出近一倍，增幅是各地最大，年報沒有說明原因。"
+    }
+   ],
+   "note": "取自年報地區附註；南韓與其他亞洲、北美與南美為合併計算。",
+   "src": [
+    "ar26"
+   ]
+  },
+  {
+   "id": "asset",
+   "title": "依礦區",
+   "period": "FY2026",
+   "prevPeriod": "FY2025",
+   "items": [
+    {
+     "name": "西澳鐵礦",
+     "value": 237.3,
+     "prev": 227.7,
+     "desc": "5 座礦區、1,000 多公里鐵路與一個港口，基礎 EBITDA 147 億美元。"
+    },
+    {
+     "name": "Escondida（智利）",
+     "value": 170.5,
+     "prev": 131.8,
+     "desc": "全球最大銅礦，產量 126 萬公噸，基礎 EBITDA 124 億美元，年增 45%。"
+    },
+    {
+     "name": "南澳銅礦",
+     "value": 60.1,
+     "prev": 46.6,
+     "desc": "Olympic Dam 等三座地下礦，同時產銅、金與鈾。"
+    },
+    {
+     "name": "昆士蘭煤礦（BMA）",
+     "value": 38.8,
+     "prev": 34.2,
+     "desc": "與三菱各半的煉鋼煤事業，基礎 EBITDA 7 億美元，公司抱怨州政府權利金太高。"
+    },
+    {
+     "name": "代銷別家的礦",
+     "value": 30.2,
+     "prev": 18.7,
+     "desc": "買進其他公司的銅再賣出，利潤只有 0.7 億美元。"
+    },
+    {
+     "name": "Pampa Norte（智利）",
+     "value": 28.6,
+     "prev": 27.3,
+     "desc": "以 Spence 礦為主，礦石變難處理，產量少 21%。"
+    },
+    {
+     "name": "其他",
+     "value": 22.2,
+     "prev": 26.4,
+     "desc": "主要是新州動力煤 17.1 億美元，其餘是停產的西澳鎳礦與運費等收入。"
+    }
+   ],
+   "note": "子公司以 100% 計，BMA 以 BHP 的一半計。Antamina 與 Samarco 是合資公司，不計入營收。",
+   "src": [
+    "ar26",
+    "res26"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "西澳鐵礦砂",
+   "tag": "煉鋼原料",
+   "body": "皮爾巴拉的礦石含鐵約六成，壓碎、篩過就能直接賣。2026 財年出產 2.57 億公噸，每噸成本 19.66 美元，公司說已連續七年是主要業者裡最低。目標是 2028 財年底，年產能超過 3.05 億公噸。",
+   "stat": {
+    "value": "237 億美元",
+    "label": "FY2026 營收"
+   },
+   "src": [
+    "res26",
+    "20f"
+   ]
+  },
+  {
+   "name": "Escondida 銅礦",
+   "tag": "銅",
+   "body": "在智利北部阿塔卡馬沙漠、海拔約 3,100 公尺，是全球最大的銅礦，BHP 持有 57.5%。礦石越挖越貧，2026 財年送進選礦廠的礦石含銅 0.90%，2027 財年預估降到 0.70% 左右，所以產量會先少掉一截。",
+   "stat": {
+    "value": "126 萬公噸",
+    "label": "FY2026 產量"
+   },
+   "src": [
+    "res26",
+    "20f"
+   ]
+  },
+  {
+   "name": "南澳銅礦",
+   "tag": "銅、金與鈾",
+   "body": "Olympic Dam 等三座地下礦，從挖礦、冶煉到做成銅板都在當地完成。公司說這裡有全球最大的鈾資源、第二大的金資源，計畫 2040 年前把銅產量從 32 萬公噸拉高到 65 萬公噸。",
+   "stat": {
+    "value": "32.1 萬公噸",
+    "label": "FY2026 銅產量"
+   },
+   "src": [
+    "sa",
+    "res26"
+   ]
+  },
+  {
+   "name": "昆士蘭煉鋼煤",
+   "tag": "煤",
+   "body": "與三菱各半的 BMA 在鮑恩盆地有五座礦，把高品質煉焦煤送到 Hay Point 碼頭出口。BHP 2022 到 2024 年已賣掉另外幾座煤礦。公司說州政府的權利金太高，不利於再投資長期項目。",
+   "stat": {
+    "value": "1,860 萬公噸",
+    "label": "FY2026 產量（BHP 的一半）"
+   },
+   "src": [
+    "res26",
+    "20f",
+    "ar24",
+    "ar22"
+   ]
+  },
+  {
+   "name": "Jansen 鉀肥",
+   "tag": "肥料",
+   "body": "加拿大薩克其萬省地下約 900 公尺的鉀鹽礦，用來做肥料，補回土壤流失的鉀。第一期到 2026 年 9 月底完成 87%，預計 2027 年年中投產。兩期全開後一年 850 萬公噸，約占全球供給 10%。",
+   "stat": {
+    "value": "153 億美元",
+    "label": "兩期投資估計"
+   },
+   "src": [
+    "q1",
+    "jan",
+    "res26"
+   ]
+  },
+  {
+   "name": "Vicuña 銅金礦",
+   "tag": "開發中",
+   "body": "在阿根廷與智利邊界的安地斯山區，和加拿大 Lundin Mining 各持一半。2026 年 12 月拍板第一期，總額 87 億美元，預計 2030 年下半年投產。公司說三期都蓋完的話，有機會擠進全球銅礦與金礦的前五名。",
+   "stat": {
+    "value": "43 億美元",
+    "label": "BHP 第一期出資"
+   },
+   "src": [
+    "vic"
+   ]
+  },
+  {
+   "name": "金、銀與鈾",
+   "tag": "副產品",
+   "body": "和銅一起挖出來的金屬，不必另外開礦。2026 財年產出 57.1 萬盎司金與 1,790 萬盎司銀。公司把秘魯 Antamina 礦未來的白銀先賣給 Wheaton，一次收進 43 億美元現金。",
+   "stat": {
+    "value": "45 億美元",
+    "label": "FY2026 副產品營收"
+   },
+   "src": [
+    "res26",
+    "20f"
+   ]
+  },
+  {
+   "name": "西澳鎳礦",
+   "tag": "停產中",
+   "body": "原本供應電動車電池用的鎳，因為低成本的新產能湧出、鎳價大跌，2024 年 10 月起停採，12 月完成停工。公司預計 2027 年 2 月前檢討要重開、續停、關閉還是賣掉，停工期間每年仍要花錢維護。",
+   "stat": {
+    "value": "2027 年 2 月前",
+    "label": "檢討去留的期限"
+   },
+   "src": [
+    "nick",
+    "20f"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "2026 年 6 月底有 40,863 名員工，四分之三在澳洲，另外平均有 43,446 名承包商。智利等南美據點以承包商為主，人數是員工的三倍。女性占 41.5%，公司說它是唯一做到性別平衡的全球上市礦業公司。",
+  "headcount": [
+   {
+    "year": "2015",
+    "count": 29670,
+    "src": [
+     "ar16"
+    ]
+   },
+   {
+    "year": "2016",
+    "count": 26827,
+    "src": [
+     "ar16"
+    ]
+   },
+   {
+    "year": "2017",
+    "count": 26146,
+    "src": [
+     "ar18"
+    ]
+   },
+   {
+    "year": "2018",
+    "count": 27161,
+    "src": [
+     "ar18"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 28926,
+    "src": [
+     "ar20"
+    ]
+   },
+   {
+    "year": "2020",
+    "count": 31589,
+    "src": [
+     "ar20"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 34478,
+    "src": [
+     "ar21"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 39210,
+    "src": [
+     "ar22"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 42319,
+    "src": [
+     "ar23"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 40872,
+    "src": [
+     "ar24"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 41463,
+    "src": [
+     "ar25"
+    ]
+   },
+   {
+    "year": "2026",
+    "count": 40863,
+    "src": [
+     "ar26"
+    ]
+   }
+  ],
+  "headcountNote": "不含承包商。2015 到 2021 年是財年內 10 個月的平均人數，2022 年起是 6 月底的人數，前後不完全可比。2015 年已扣除拆出去的 South32。",
+  "points": [
+   {
+    "title": "女性從 17.6% 增加到 41.5%",
+    "body": "2016 年公司訂下男女都至少占四成的目標，2025 年 4 月達標，自稱是第一家做到的全球上市礦業公司。主管裡女性占 39.3%，澳洲礦區主管只有 32.5%。",
+    "src": [
+     "dca",
+     "ar26",
+     "20f"
+    ]
+   },
+   {
+    "title": "2026 年有兩名同事在工作中喪生",
+    "body": "7 月在昆士蘭 Peak Downs 煤礦，一名承包商死亡；9 月 23 日在智利 Escondida，一名維修員工死亡。兩座礦都曾停工，調查還在進行。公司說目標是零死亡。",
+    "src": [
+     "q1",
+     "agm",
+     "20f"
+    ]
+   },
+   {
+    "title": "派遣工要領和正職一樣的薪資",
+    "body": "澳洲公平工作委員會裁定，BHP 旗下的派遣公司 Operations Services，在三座昆士蘭煤礦要付不低於正職協議的薪資。公司打官司到最高法院，2026 年 4 月遭駁回。",
+    "src": [
+     "20f"
+    ]
+   },
+   {
+    "title": "面對女性員工的集體訴訟",
+    "body": "2024 年 12 月，有人代表 2003 到 2024 年間在 BHP 澳洲職場工作的女性，向聯邦法院提出性騷擾與性別歧視的集體訴訟。年報說案件還在初期，求償金額沒有寫明。",
+    "src": [
+     "20f"
+    ]
+   },
+   {
+    "title": "搭飛機上工的礦工",
+    "body": "西澳礦區偏遠，員工主要住在柏斯等地，搭公司包機到礦場的專用機場，輪班期間住在礦區宿舍村，做完一輪再飛回家。這種方式在澳洲叫 FIFO。",
+    "src": [
+     "20f"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Ross McEwan",
+    "role": "董事長",
+    "note": "銀行家出身，當過澳洲國民銀行與蘇格蘭皇家銀行執行長，2025 年 3 月接任",
+    "src": [
+     "20f"
+    ]
+   },
+   {
+    "name": "Brandon Craig",
+    "role": "執行長",
+    "note": "在公司 27 年，帶過西澳鐵礦與美洲事業，2026 年 7 月上任",
+    "src": [
+     "20f"
+    ]
+   },
+   {
+    "name": "Vandita Pant",
+    "role": "財務長",
+    "note": "2016 年加入，管過資金與商務，2027 年 2 月交棒給 Adrian Wood",
+    "src": [
+     "cfo"
+    ]
+   },
+   {
+    "name": "Geraldine Slattery",
+    "role": "澳洲總裁",
+    "note": "1994 年加入，曾帶石油事業完成分拆，2026 年 9 月起也管南澳銅礦",
+    "src": [
+     "20f",
+     "elt"
+    ]
+   },
+   {
+    "name": "Jessica Farrell",
+    "role": "北美總裁",
+    "note": "在力拓待過，帶過西澳鎳礦與創新部門，也暫代南美總裁",
+    "src": [
+     "20f",
+     "elt"
+    ]
+   },
+   {
+    "name": "Edgar Basto",
+    "role": "企業績效長",
+    "note": "1989 年加入，當過 Escondida 與西澳鐵礦主管，負責安全與作業制度",
+    "src": [
+     "20f",
+     "elt"
+    ]
+   },
+   {
+    "name": "Rag Udd",
+    "role": "商務長",
+    "note": "1997 年加入，負責銷售、採購與船運，曾任美洲總裁",
+    "src": [
+     "20f"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "labels": {
+   "title": "從礦坑到鋼廠",
+   "upstream": "上游：機具、電力與夥伴",
+   "downstream": "下游：誰買走礦石",
+   "customers": "鋼廠與其他買家",
+   "local": "跟台灣的關係"
+  },
+  "intro": "BHP 自己就在供應鏈最上游，它向外買的是礦車、電力、船運與工程。賣出去的礦石多半運到亞洲，中國一國就占營收 58%。西澳鐵礦靠自家鐵路與黑德蘭港出貨，任何一段停擺都會卡住整條線。",
+  "upstream": [
+   {
+    "name": "Caterpillar",
+    "country": "美國",
+    "tier": "礦山機具",
+    "body": "替 Escondida 把 141 輛礦車換成 798 AC 型並改成無人駕駛，也在西澳試跑電動礦車。",
+    "src": [
+     "im24",
+     "20f"
+    ]
+   },
+   {
+    "name": "小松（Komatsu）",
+    "country": "日本",
+    "tier": "礦山機具",
+    "body": "供應西澳 South Flank 的 41 輛無人礦車，以及智利 Spence 礦的 33 輛。",
+    "src": [
+     "ar23",
+     "im24"
+    ]
+   },
+   {
+    "name": "Sandvik",
+    "country": "瑞典",
+    "tier": "礦山機具",
+    "body": "為 Jansen 鉀肥礦打造 7 套地下連續採礦系統，和 BHP 合作研發超過 15 年。",
+    "src": [
+     "sand"
+    ]
+   },
+   {
+    "name": "Wabtec",
+    "country": "美國",
+    "tier": "鐵路設備",
+    "body": "提供兩輛電池機車，2026 年起在黑德蘭港試跑，要和另一家 Progress Rail 的車型比較。",
+    "src": [
+     "20f"
+    ]
+   },
+   {
+    "name": "Colbún",
+    "country": "智利",
+    "tier": "電力",
+    "body": "供應 Escondida 再生電力，礦場一年可用 60 億度。",
+    "src": [
+     "20f"
+    ]
+   },
+   {
+    "name": "Neoen",
+    "country": "法國",
+    "tier": "電力",
+    "body": "與 Olympic Dam 簽有購電合約，補充南澳電網的供電。",
+    "src": [
+     "20f"
+    ]
+   },
+   {
+    "name": "中遠海運",
+    "country": "中國",
+    "tier": "海運",
+    "body": "租給 BHP 兩艘能燒氨的大型礦砂船，2028 年起交船，租期五年。",
+    "src": [
+     "cosco"
+    ]
+   },
+   {
+    "name": "中國瑞林工程",
+    "country": "中國",
+    "tier": "工程",
+    "body": "拿下 Olympic Dam 煉銅廠擴建的核心設備設計與供應合約，是否動工 2027 年決定。",
+    "src": [
+     "res26"
+    ]
+   },
+   {
+    "name": "三菱商事",
+    "country": "日本",
+    "tier": "合資夥伴",
+    "body": "2001 年起與 BHP 各持一半，共同經營昆士蘭的煉鋼煤礦。",
+    "src": [
+     "20f"
+    ]
+   },
+   {
+    "name": "三井物產與伊藤忠",
+    "country": "日本",
+    "tier": "合資夥伴",
+    "body": "在西澳四個主要鐵礦合資案裡合計持有 15%，BHP 持有 85%。",
+    "src": [
+     "20f",
+     "ar23"
+    ]
+   },
+   {
+    "name": "Global Infrastructure Partners",
+    "country": "美國",
+    "tier": "資金",
+    "body": "2026 年 8 月出資 20 億美元，換取西澳礦區供電收益合夥事業的 49%。",
+    "src": [
+     "res26"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "中國礦產資源集團",
+    "country": "中國",
+    "body": "代表中國鋼廠集中採購的國營公司。2025 年 9 月起限購 BHP 部分礦砂，2026 年 4 月才談妥新合約。",
+    "src": [
+     "cmrg",
+     "gmk"
+    ]
+   },
+   {
+    "name": "中國寶武",
+    "country": "中國",
+    "body": "中國最大的鋼廠，與 BHP 合作減碳煉鋼。路透 2026 年 9 月報導，它想買下 Jimblebar 礦的少數股權。",
+    "src": [
+     "20f",
+     "baowu"
+    ]
+   },
+   {
+    "name": "JFE 鋼鐵",
+    "country": "日本",
+    "body": "日本大型鋼廠，買 BHP 的原料，也一起測試能減少排放的煉鋼方法。",
+    "src": [
+     "20f"
+    ]
+   },
+   {
+    "name": "浦項鋼鐵（POSCO）",
+    "country": "南韓",
+    "body": "1990 年代起合資開採 Mining Area C 的一部分礦床，BHP 占 65%。",
+    "src": [
+     "20f"
+    ]
+   },
+   {
+    "name": "JSW 鋼鐵",
+    "country": "印度",
+    "body": "印度民營大鋼廠，也是減碳合作對象。印度市場 2026 財年營收年增 38%。",
+    "src": [
+     "20f",
+     "ar26"
+    ]
+   },
+   {
+    "name": "中鋼",
+    "country": "台灣",
+    "body": "《工商時報》2011 年報導，中鋼約三成鐵礦砂向 BHP 採購，簽的是季度調價的長約。",
+    "src": [
+     "csc"
+    ]
+   },
+   {
+    "name": "Wheaton Precious Metals",
+    "country": "加拿大",
+    "body": "付 43 億美元，買下 Antamina 礦未來歸 BHP 的白銀，用帳面交割，不必實際運銀。",
+    "src": [
+     "20f"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "鑽孔與爆破",
+    "body": "無人鑽機打孔、裝炸藥，把含鐵岩層炸鬆。西澳全是露天礦。",
+    "place": "皮爾巴拉內陸"
+   },
+   {
+    "title": "挖裝與運礦",
+    "body": "挖土機把礦石裝上礦車，一車兩百多噸，不少車上沒有司機。",
+    "place": "Jimblebar、South Flank 等礦區"
+   },
+   {
+    "title": "破碎與篩分",
+    "body": "壓碎後分成塊礦與粉礦，不同礦坑的礦石混到客戶要的成分。",
+    "place": "紐曼、Mining Area C"
+   },
+   {
+    "title": "鐵路運輸",
+    "body": "一列車兩百多節、接近 3 公里長，從內陸一路下坡開到海邊。",
+    "place": "紐曼到黑德蘭港，426 公里"
+   },
+   {
+    "title": "翻車與裝船",
+    "body": "翻車機把車廂整節倒空，輸送帶把礦砂送上海岬型貨輪。",
+    "place": "黑德蘭港"
+   },
+   {
+    "title": "進高爐煉鋼",
+    "body": "礦砂和煉焦煤一起送進高爐，還原成鐵水，再煉成一卷卷鋼材。",
+    "place": "中國、日本、南韓、印度"
+   }
+  ],
+  "stepsProduct": "一船鐵礦砂",
+  "taiwan": {
+   "body": "BHP 在台灣沒有礦場或工廠，關係在原料。《工商時報》2011 年報導，中鋼每年約三成鐵礦砂向它採購，簽的是季度調價的長約；近年的比例查不到公開數字。年報把台灣併在「其他亞洲」，這一區 2026 財年營收 36.3 億美元，年增 9%。",
+   "src": [
+    "csc",
+    "ar26"
+   ]
+  },
+  "risk": "買家太集中。中國占營收 58%，鐵礦砂又由一家國營公司議價，2025 到 2026 年的限購就讓部分礦砂堆在港口。出貨端也集中：西澳礦砂全靠一套鐵路和一個港口，2018 年火車失控出軌，鐵路曾經停駛。"
+ },
+ "strengths": [
+  {
+   "title": "挖鐵礦的成本最低",
+   "body": "西澳鐵礦每噸現金成本 16.40 美元，公司說已連續七年是主要業者最低，比皮爾巴拉最接近的對手少 10 美元以上，礦價大跌時也撐得住。",
+   "src": [
+    "res26",
+    "20f"
+   ]
+  },
+  {
+   "title": "產銅最多，又趕上銅價",
+   "body": "一年約 195 萬公噸，公司說是全球最多。2026 年第三季平均售價每磅 7.01 美元，比前一年同期高 53%，用在電網、電動車與資料中心。",
+   "src": [
+    "res26",
+    "q1"
+   ]
+  },
+  {
+   "title": "賺來的錢夠蓋新礦",
+   "body": "2026 財年營業現金流 218 億美元，發完股利、蓋新礦之後，淨負債還從 129 億降到 87 億美元，低於公司自訂的 100 億到 200 億美元區間。",
+   "src": [
+    "res26"
+   ]
+  },
+  {
+   "title": "礦可以挖好幾十年",
+   "body": "Escondida 估計還能挖 65 年以上，南澳銅礦約 80 年，Jansen 鉀肥礦超過 60 年。擴產多半在既有礦區旁邊，不必從零開始。",
+   "src": [
+    "im24",
+    "sa",
+    "res26"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "一個國家買走近六成",
+   "body": "中國占營收 58%。國營買家 2025 年 9 月起限購部分礦砂，2026 年 4 月和解，合約只到 2027 年 6 月，之後又要重談。",
+   "src": [
+    "ar26",
+    "cmrg"
+   ]
+  },
+  {
+   "title": "巴西潰壩還沒賠完",
+   "body": "公司仍提列 52 億美元準備金。英國第二階段審理從 2027 年 4 月排到 2028 年 3 月，原告律師先前估值最高 360 億英鎊。",
+   "src": [
+    "res26",
+    "20f",
+    "uk"
+   ]
+  },
+  {
+   "title": "礦石越挖越貧",
+   "body": "Escondida 礦石含銅量一年從 1.02% 掉到 0.90%，2027 財年再降到約 0.70%。公司預估集團銅產量降到 165 萬至 180 萬公噸。",
+   "src": [
+    "res26"
+   ]
+  },
+  {
+   "title": "蓋新礦一再超支",
+   "body": "Jansen 第一期從 57 億美元增加到 84 億，第二期從 49 億增加到 69 億，2026 財年認列 23 億美元減損。Vicuña 也多出 16 億。",
+   "src": [
+    "ar23",
+    "res26",
+    "vic"
+   ]
+  },
+  {
+   "title": "煤和鋼的排放壓力",
+   "body": "客戶用它的鐵礦與煤煉鋼，讓價值鏈排放達 4.29 億公噸，是自家營運的 45 倍。鋼廠若改用低碳製程，煉鋼煤的需求會提早下滑。",
+   "src": [
+    "ar26"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-03",
+   "title": "拍板阿根廷 Vicuña 銅金礦",
+   "body": "與 Lundin Mining 各半，第一期 87 億美元，BHP 出 43 億，預計 2030 年下半年投產。",
+   "src": [
+    "vic"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "title": "公布南澳銅礦擴產路線",
+   "body": "帶投資人參觀 Olympic Dam，說明 2035 年做到約 50 萬公噸、2040 年 65 萬公噸的計畫。",
+   "src": [
+    "sa",
+    "q1"
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "title": "宣布更換財務長",
+   "body": "Vandita Pant 在半年報公布後卸任，2027 年 2 月 17 日由 Adrian Wood 接手，他目前負責澳洲的工程專案。",
+   "src": [
+    "cfo"
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "title": "第一季銅產量少 19%",
+   "body": "礦石品位下降，加上智利惡劣天候、Escondida 死亡事故停工與南澳輸送帶斷裂。全年產量目標不變。",
+   "src": [
+    "q1"
+   ]
+  },
+  {
+   "date": "2026-09-04",
+   "title": "路透報導寶武想入股 Jimblebar 鐵礦",
+   "body": "報導說寶武考慮買 15% 到 25%。BHP 當天回應，會持續研究各種合作，但西澳鐵礦仍是核心。",
+   "src": [
+    "baowu",
+    "spec"
+   ]
+  },
+  {
+   "date": "2026-08-18",
+   "title": "全年獲利大增，銅首次過半",
+   "body": "基礎淨利 132 億美元，年增 30%。全年股利每股 1.72 美元，是四年來最高，合計 87 億美元。",
+   "src": [
+    "res26"
+   ]
+  },
+  {
+   "date": "2026-07-01",
+   "title": "新執行長上任，美洲拆成兩區",
+   "body": "Brandon Craig 接手，把美洲總裁一職拆成北美與南美，澳洲全部礦區改由同一人負責。",
+   "src": [
+    "elt",
+    "20f"
+   ]
+  }
+ ],
+ "sources": {
+  "ar26": {
+   "title": "Appendix 4E and BHP Annual Report 2026",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vxpfhmy9lfk.pdf",
+   "date": "2026-08-18"
+  },
+  "res26": {
+   "title": "Financial results for the year ended 30 June 2026",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vxz8zkb38v3.pdf",
+   "date": "2026-08-18"
+  },
+  "20f": {
+   "title": "2026 US Annual Report (Form 20-F)",
+   "publisher": "BHP（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/bhp-group-limited/annual-report/2026/56526986/",
+   "date": "2026-08-18"
+  },
+  "h1": {
+   "title": "Results for the half year ended 31 December 2025",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20260217/pdf/06wd01vd90vn4f.pdf",
+   "date": "2026-02-17"
+  },
+  "q1": {
+   "title": "Operational review for the quarter ended 30 September 2026",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20261020/pdf/075j8fccscmw1c.pdf",
+   "date": "2026-10-20"
+  },
+  "ar25": {
+   "title": "Appendix 4E and BHP Annual Report 2025",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20250819/pdf/06n0rg5dbbgvbl.pdf",
+   "date": "2025-08-19"
+  },
+  "ar24": {
+   "title": "Appendix 4E and BHP Annual Report 2024",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20240827/pdf/0672ff4s6xp877.pdf",
+   "date": "2024-08-27"
+  },
+  "ar23": {
+   "title": "Appendix 4E and BHP Annual Report 2023",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20230822/pdf/05sw6qdr7hxk4n.pdf",
+   "date": "2023-08-22"
+  },
+  "ar22": {
+   "title": "BHP Annual Report 2022",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20220906/pdf/45ds6ss09h77ys.pdf",
+   "date": "2022-09-06"
+  },
+  "ar21": {
+   "title": "BHP Annual Report 2021",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20210914/pdf/450g8tmkky2q42.pdf",
+   "date": "2021-09-14"
+  },
+  "ar20": {
+   "title": "BHP Annual Report 2020",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20200915/pdf/44mmrsbvht5kvh.pdf",
+   "date": "2020-09-15"
+  },
+  "ar18": {
+   "title": "BHP Annual Report 2018",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20180918/pdf/43ydvdpxlpqmpv.pdf",
+   "date": "2018-09-18"
+  },
+  "ar17": {
+   "title": "BHP Annual Report 2017",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20170920/pdf/43mgjn20x0kmtv.pdf",
+   "date": "2017-09-20"
+  },
+  "ar16": {
+   "title": "BHP Billiton Annual Report 2016",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20160921/pdf/43bb7y2c5d351b.pdf",
+   "date": "2016-09-21"
+  },
+  "wiki": {
+   "title": "BHP",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/BHP",
+   "date": null
+  },
+  "fund": {
+   "title": "BHP Billiton History",
+   "publisher": "FundingUniverse",
+   "url": "https://www.fundinguniverse.com/company-histories/bhp-billiton-history/",
+   "date": null
+  },
+  "rasp": {
+   "title": "The Boundary Rider Who Founded BHP",
+   "publisher": "Storyplace（Museums & Galleries of NSW）",
+   "url": "https://storyplace.org.au/story/the-boundary-rider-who-founded-bhp/",
+   "date": null
+  },
+  "bhcc": {
+   "title": "History",
+   "publisher": "Broken Hill City Council",
+   "url": "https://www.brokenhill.nsw.gov.au/Community/About-the-city/History",
+   "date": null
+  },
+  "newc": {
+   "title": "BHP Newcastle timeline",
+   "publisher": "Newcastle Herald",
+   "url": "https://newcastleherald.com.au/story/6392875/bhp-newcastle-steelworks-timeline-gallery",
+   "date": "2019-09-20"
+  },
+  "cmc": {
+   "title": "Market capitalization of BHP Group (BHP)",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/bhp-group/marketcap/",
+   "date": "2026-12-31"
+  },
+  "potash": {
+   "title": "BHP Billiton abandons Potash bid",
+   "publisher": "Mail & Guardian",
+   "url": "https://mg.co.za/business/2010-11-15-bhp-billiton-abandons-potash-bid/",
+   "date": "2010-11-15"
+  },
+  "uk": {
+   "title": "BHP Liable for 2015 Brazil Dam Collapse, UK Court Rules",
+   "publisher": "Insurance Journal（路透）",
+   "url": "https://www.insurancejournal.com/news/international/2025/11/14/847624.htm",
+   "date": "2025-11-14"
+  },
+  "ozl": {
+   "title": "Completion of OZ Minerals Acquisition",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20230502/pdf/05p94sp5f63qv1.pdf",
+   "date": "2023-05-02"
+  },
+  "anglo": {
+   "title": "Statement regarding proposal for Anglo American plc",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20251124/pdf/06sd90q9527h47.pdf",
+   "date": "2025-11-24"
+  },
+  "anglo24": {
+   "title": "Statement regarding proposal for Anglo American plc",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20240530/pdf/06425mlrptx66p.pdf",
+   "date": "2024-05-30"
+  },
+  "sam24": {
+   "title": "Samarco: final agreement with Brazilian public authorities",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20241028/pdf/069mhfgvzsqq8m.pdf",
+   "date": "2024-10-25"
+  },
+  "nick": {
+   "title": "Western Australia Nickel to temporarily suspend operations",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20240711/pdf/065hn98rch3x3y.pdf",
+   "date": "2024-07-11"
+  },
+  "vic": {
+   "title": "BHP approves Vicuña Stage 1 copper project and investment",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20261203/pdf/077fc7gbllq07j.pdf",
+   "date": "2026-12-03"
+  },
+  "sa": {
+   "title": "BHP Copper South Australia Investor Site Tour",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20261123/pdf/076x9x43t5bjwz.pdf",
+   "date": "2026-11-23"
+  },
+  "cfo": {
+   "title": "BHP Chief Financial Officer",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20261112/pdf/076hy5fmh1yn9w.pdf",
+   "date": "2026-11-12"
+  },
+  "agm": {
+   "title": "BHP Annual General Meeting 2026 addresses",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20261022/pdf/075mrtd2vkwvmp.pdf",
+   "date": "2026-10-22"
+  },
+  "spec": {
+   "title": "Response to media speculation regarding Western Australia Iron Ore",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20260904/pdf/073rjwdhyjttkb.pdf",
+   "date": "2026-09-04"
+  },
+  "baowu": {
+   "title": "Top China steelmaker Baowu eyes stake in BHP iron ore mine, sources say",
+   "publisher": "Mining Weekly（路透）",
+   "url": "https://www.miningweekly.com/article/top-china-steelmaker-baowu-eyes-stake-in-bhp-iron-ore-mine-sources-say-2026-09-04",
+   "date": "2026-09-04"
+  },
+  "elt": {
+   "title": "BHP Executive leadership team update",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20260626/pdf/07112gh9682dfd.pdf",
+   "date": "2026-06-26"
+  },
+  "jan": {
+   "title": "Jansen Project Update",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20260618/pdf/070s217y15pd80.pdf",
+   "date": "2026-06-18"
+  },
+  "cmrg": {
+   "title": "必和必拓：與中國就鐵礦砂供應達成協議",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260422702134-430704",
+   "date": "2026-04-22"
+  },
+  "gmk": {
+   "title": "BHP has signed an agreement with a Chinese state-owned buyer for iron ore supplies",
+   "publisher": "GMK Center",
+   "url": "https://gmk.center/en/news/bhp-has-signed-an-agreement-with-a-chinese-state-owned-buyer-for-iron-ore-supplies/",
+   "date": "2026-04-22"
+  },
+  "csc": {
+   "title": "中鋼：必和維持季盤合約",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20110118700130-439901",
+   "date": "2011-01-18"
+  },
+  "dca": {
+   "title": "Case Study: Achieving global gender balance at BHP",
+   "publisher": "Diversity Council Australia",
+   "url": "https://www.dca.org.au/?p=166985",
+   "date": null
+  },
+  "im24": {
+   "title": "BHP on Escondida's pathways for growth - from leaching to Hydrofloat to AHS",
+   "publisher": "International Mining",
+   "url": "https://im-mining.com/2024/11/20/bhp-on-escondidas-pathways-for-growth-from-leaching-to-hydrofloat-to-ahs/",
+   "date": "2024-11-20"
+  },
+  "sand": {
+   "title": "Sandvik, BHP grow mining systems partnership at Jansen Potash project",
+   "publisher": "International Mining",
+   "url": "https://im-mining.com/?p=104614",
+   "date": "2024-09-03"
+  },
+  "cosco": {
+   "title": "BHP awards charter contracts for two ammonia dual-fuelled vessels",
+   "publisher": "Hellenic Shipping News",
+   "url": "https://www.hellenicshippingnews.com/?p=1095977",
+   "date": "2025-07-03"
+  }
+ }
+}

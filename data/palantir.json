@@ -1,0 +1,1493 @@
+{
+ "slug": "palantir",
+ "nameZh": "Palantir",
+ "nameEn": "Palantir",
+ "legal": "Palantir Technologies Inc.",
+ "ticker": "NASDAQ: PLTR",
+ "listed": true,
+ "ipo": {
+  "date": "2020-09-30",
+  "note": "在紐約證交所直接上市，沒有發行新股，首日開盤 10 美元；2024 年 11 月轉到那斯達克"
+ },
+ "founded": "2003-05-06",
+ "founders": [
+  "Peter Thiel",
+  "Alex Karp",
+  "Stephen Cohen",
+  "Joe Lonsdale",
+  "Nathan Gettings"
+ ],
+ "hq": {
+  "zh": "美國佛羅里達州邁阿密郊區 Aventura",
+  "lat": 25.954,
+  "lng": -80.147
+ },
+ "ceo": {
+  "name": "Alex Karp",
+  "since": "2005",
+  "note": "共同創辦人，法蘭克福大學社會理論博士"
+ },
+ "tagline": "賣軟體給政府與企業，把散落的資料接起來，幫人做決定",
+ "summary": "Palantir 做資料整合軟體，先幫美國情報單位與軍方找線索，後來賣給飛機廠、醫院與銀行。2023 年推出 AI 平台 AIP 後成長加速，2025 年營收 44.8 億美元，2026 年第三季年增 96%，美國企業客戶的營收首度超過美國政府。它同時替軍方與移民執法單位做系統，在美國與歐洲引發隱私與人權爭議。",
+ "asOf": "2026-12-31",
+ "facts": [
+  {
+   "label": "2025 年營收",
+   "value": "44.8 億美元",
+   "note": "年增 56%；政府客戶占 54%，企業占 46%",
+   "src": [
+    "k25"
+   ]
+  },
+  {
+   "label": "2026 Q3 營收",
+   "value": "23.1 億美元",
+   "note": "年增 96%，單季首度超過 20 億美元",
+   "src": [
+    "q3"
+   ]
+  },
+  {
+   "label": "2026 Q3 美國企業營收",
+   "value": "9.8 億美元",
+   "note": "年增 148%，首度超過美國政府的 9.5 億美元",
+   "src": [
+    "q3"
+   ]
+  },
+  {
+   "label": "2026 Q3 營業利益率",
+   "value": "47%",
+   "note": "依會計準則計算，一年前是 33%",
+   "src": [
+    "q10"
+   ]
+  },
+  {
+   "label": "員工",
+   "value": "4,634 人",
+   "note": "2026 年 9 月底；2025 年底為 4,429 人",
+   "src": [
+    "q10",
+    "k25"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "5,073 億美元",
+   "note": "2026-12-31，全球第 28",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "Palantir 從抓恐怖份子的軟體起家，花了二十年才第一次單季獲利。它先靠美國情報與軍方撐住，再把同一套做法搬進工廠與醫院。大型語言模型出現後，客戶需要把 AI 接上自己的資料，成長才突然加快。",
+  "eras": [
+   {
+    "years": "2003–2007",
+    "title": "把 PayPal 抓詐騙的做法拿來找線索",
+    "body": "九一一事件後，PayPal 共同創辦人 Peter Thiel 想用抓盜刷的方法找恐怖份子。2004 年，PayPal 工程師與兩名史丹佛校友做出原型。創投興趣不大，美國中情局的創投 In-Q-Tel 出了約 200 萬美元，並牽線讓情報分析師試用。",
+    "src": [
+     "wiki",
+     "let",
+     "fl"
+    ]
+   },
+   {
+    "years": "2008–2015",
+    "title": "Gotham 進了軍方與情報單位",
+    "body": "2008 年推出第一套產品 Gotham，在阿富汗與伊拉克用來找路邊炸彈的線索。美國政府也用它查紓困款詐領，副總統拜登 2010 年公開稱讚。2014 年移民及海關執法局（ICE）採用它的辦案系統。未上市估值 2015 年底到了 200 億美元，但公司一直虧錢。",
+    "src": [
+     "s1",
+     "wiki"
+    ]
+   },
+   {
+    "years": "2016–2019",
+    "title": "Foundry 進工廠，打贏與陸軍的官司",
+    "body": "2016 年推出給企業用的 Foundry，隔年與空中巴士做出航空平台 Skywise。它也告贏美國陸軍，法院要求軍方先考慮現成的商用軟體。Google 退出後，它 2019 年接手國防部的 Project Maven，用 AI 辨識空拍影像。2019 年營收 7.4 億美元，淨損 5.8 億美元。",
+    "src": [
+     "s1",
+     "air",
+     "wiki"
+    ]
+   },
+   {
+    "years": "2020–2022",
+    "title": "搬離矽谷、直接上市，股價大起大落",
+    "body": "2020 年 8 月把總部從矽谷遷到丹佛，9 月在紐約證交所直接上市。疫情期間，美國用它分配疫苗，英國用它管理防疫物資。公司也投資 4.5 億美元到一批借殼上市等新創，換對方買軟體，兩年的股票投資在帳上虧掉 3.5 億美元。2022 年底市值剩 134 億美元，一年少六成。",
+    "src": [
+     "wiki",
+     "s1",
+     "k21",
+     "k22",
+     "cmc"
+    ]
+   },
+   {
+    "years": "2023–2026",
+    "title": "AIP 帶來訂單，市值四年漲到 5,000 億美元",
+    "body": "2022 年第四季首度單季獲利，2023 年 4 月推出 AIP，把大型語言模型接上客戶資料。2024 年納入標普 500，2025 年與美國陸軍簽下十年、最高 100 億美元的框架合約。2026 年總部遷到邁阿密，第三季美國企業營收首度超過美國政府。歐洲則有客戶開始找替代品。",
+    "src": [
+     "wiki",
+     "cmc",
+     "q3",
+     "cos",
+     "dg"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "2003-05-06",
+    "title": "公司在加州帕羅奧圖成立",
+    "body": "名稱取自《魔戒》裡能看見遠方的水晶球 palantír。",
+    "kind": "founding",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2004",
+    "title": "Thiel 出錢，三個人做出原型",
+    "body": "據說只花八週。Alex Karp 隨後加入，成為執行長。",
+    "kind": "product",
+    "src": [
+     "wiki",
+     "let"
+    ]
+   },
+   {
+    "date": "2008",
+    "title": "推出第一套產品 Gotham",
+    "body": "給情報分析師用，能從報告與通訊紀錄裡找出關聯。",
+    "kind": "product",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "date": "2010-06-18",
+    "title": "白宮公開稱讚它抓到紓困款詐領",
+    "body": "副總統拜登宣布，同一套系統要擴大用在聯邦醫療保險。",
+    "kind": "policy",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2014",
+    "title": "ICE 簽下 4,100 萬美元合約",
+    "body": "為美國移民及海關執法局建置辦案系統，日後成為爭議焦點。",
+    "kind": "deal",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2015-12",
+    "title": "未上市估值到 200 億美元",
+    "body": "當年募資 8.8 億美元，是矽谷最貴的未上市公司之一。",
+    "kind": "finance",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2016",
+    "title": "推出企業用的 Foundry",
+    "body": "主打大型公司，工廠、藥廠與車廠都能用。",
+    "kind": "product",
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "date": "2016",
+    "title": "告贏美國陸軍",
+    "body": "法院要求陸軍先考慮現成的商用軟體。2018 年上訴維持原判，隔年它拿到合約。",
+    "kind": "policy",
+    "src": [
+     "wiki",
+     "s1"
+    ]
+   },
+   {
+    "date": "2017",
+    "title": "與空中巴士推出 Skywise",
+    "body": "從 A350 產線開始，擴大成航空公司共用的資料平台。",
+    "kind": "product",
+    "src": [
+     "air",
+     "s1"
+    ]
+   },
+   {
+    "date": "2019",
+    "title": "接手國防部的 Project Maven",
+    "body": "Google 不再續約後由它承接，用 AI 分析空拍影像。",
+    "kind": "deal",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2020-08",
+    "title": "總部從矽谷遷到丹佛",
+    "body": "Karp 說公司與矽谷的價值觀越來越不同。",
+    "kind": "infra",
+    "src": [
+     "wiki",
+     "s1"
+    ]
+   },
+   {
+    "date": "2020-09-30",
+    "title": "在紐約證交所直接上市",
+    "body": "參考價 7.25 美元，開盤 10 美元，收盤 9.5 美元。",
+    "kind": "finance",
+    "src": [
+     "bbg"
+    ]
+   },
+   {
+    "date": "2023-02",
+    "title": "公布史上第一個獲利的季度",
+    "body": "2022 年第四季淨利 3,100 萬美元，距離成立約二十年。",
+    "kind": "finance",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2023-04",
+    "title": "推出人工智慧平台 AIP",
+    "body": "讓大型語言模型在客戶自己的網路裡，讀客戶自己的資料。",
+    "kind": "product",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2023-11",
+    "title": "拿下英國國民保健署 3.3 億英鎊合約",
+    "body": "為期七年，替英格蘭各醫院串接資料，簽約當下就有醫師團體反對。",
+    "kind": "deal",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2024-09-06",
+    "title": "宣布納入標普 500 指數",
+    "body": "隔一個交易日股價漲 14%，11 月改到那斯達克掛牌。",
+    "kind": "finance",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2025-07-31",
+    "title": "美國陸軍簽下最高 100 億美元框架合約",
+    "body": "為期十年，把 75 份舊合約併成一份。上限不等於保證營收。",
+    "kind": "deal",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2026-02-17",
+    "title": "總部從丹佛搬到邁阿密",
+    "body": "只在社群平台發一則貼文，沒有說明原因。",
+    "kind": "infra",
+    "src": [
+     "cos"
+    ]
+   },
+   {
+    "date": "2026-03-09",
+    "title": "Maven 定為美軍常設專案",
+    "body": "國防部副部長發函，給它長期穩定的預算。路透 3 月 20 日揭露。",
+    "kind": "policy",
+    "src": [
+     "rtm"
+    ]
+   },
+   {
+    "date": "2026-11-02",
+    "title": "美國企業營收首度超過美國政府",
+    "body": "第三季企業 9.84 億美元，政府 9.53 億美元。",
+    "kind": "finance",
+    "src": [
+     "q3"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2015-12-31",
+   "value": 0.02,
+   "note": "未上市估值 200 億美元",
+   "src": [
+    "wiki"
+   ]
+  },
+  {
+   "date": "2020-09-30",
+   "value": 0.0157,
+   "note": "上市首日收盤，以掛牌股數計；含未行使的股票約 210 億美元",
+   "src": [
+    "bbg"
+   ]
+  },
+  {
+   "date": "2020-12-31",
+   "value": 0.0442,
+   "note": "上市三個月，市值將近三倍",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2022-12-31",
+   "value": 0.0134,
+   "note": "一年少 63%，成長股全面下跌",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2024-12-31",
+   "value": 0.18,
+   "note": "一年變 4.8 倍，同年納入標普 500",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "value": 0.45,
+   "note": "一年再多 150%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "value": 0.507,
+   "note": "前一天股價創新高",
+   "src": [
+    "cmc",
+    "wb"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "曆年制，依美國會計準則。淨利指歸屬於普通股股東的部分，2018 與 2019 年為公司整體淨損。2020 年虧損擴大，主因是上市時一次認列 7.7 億美元的股票獎酬。",
+  "rows": [
+   {
+    "fy": "FY2018",
+    "revenue": 6.0,
+    "netIncome": -5.8
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 7.4,
+    "netIncome": -5.8
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 10.9,
+    "netIncome": -11.7
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 15.4,
+    "netIncome": -5.2
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 19.1,
+    "netIncome": -3.7
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 22.3,
+    "netIncome": 2.1
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 28.7,
+    "netIncome": 4.6
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 44.8,
+    "netIncome": 16.3
+   }
+  ],
+  "src": [
+   "s1",
+   "k20",
+   "k21",
+   "k23",
+   "k25"
+  ]
+ },
+ "latestQuarter": {
+  "label": "2026 Q3（2026-07 至 09）",
+  "revenue": 23.1,
+  "yoy": 95.9,
+  "netIncome": 11.3,
+  "grossMargin": 83.4,
+  "opMargin": 46.9,
+  "src": [
+   "q3",
+   "q10"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依客戶類型",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "美國政府",
+     "value": 18.6,
+     "prev": 12.0,
+     "desc": "國防部、情報單位與各部會。年增 55%，軍方的 Maven 系統是其中最大的合約。"
+    },
+    {
+     "name": "美國企業",
+     "value": 14.7,
+     "prev": 7.0,
+     "desc": "銀行、醫院、製造業等。AIP 上市後需求大增，一年翻倍，是成長最快的一塊。"
+    },
+    {
+     "name": "海外企業",
+     "value": 6.1,
+     "prev": 5.9,
+     "desc": "空中巴士、HD 現代等。只比前一年多 2%，和美國企業的翻倍成長差很多。"
+    },
+    {
+     "name": "海外政府",
+     "value": 5.5,
+     "prev": 3.7,
+     "desc": "英國國防部與國民保健署是大客戶，法國、北約也在內，年增近五成。"
+    }
+   ],
+   "note": "公司不揭露各產品營收。這裡用政府與企業兩個部門，減去公司公布的美國政府、美國企業營收，自行算出海外部分；四捨五入後合計略有出入。",
+   "src": [
+    "k25",
+    "k24",
+    "q425"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依客戶所在地",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "美國",
+     "value": 33.2,
+     "prev": 19.0,
+     "desc": "占 74%，前一年是 66%。2026 年第三季更升到 84%，成長幾乎都來自這裡。"
+    },
+    {
+     "name": "其他國家",
+     "value": 7.3,
+     "prev": 6.6,
+     "desc": "法國、南韓、日本、德國等。沒有單一國家占到營收一成，年增約一成。"
+    },
+    {
+     "name": "英國",
+     "value": 4.3,
+     "prev": 3.0,
+     "desc": "美國以外最大市場，客戶包括國防部與國民保健署，年增四成。"
+    }
+   ],
+   "note": "依客戶總部或機關所在地計算。",
+   "src": [
+    "k25",
+    "q10"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "Foundry",
+   "tag": "資料營運平台",
+   "body": "把一家公司散在各系統的資料接到同一個地方，再做成員工每天用的工具，例如排班、補貨、查缺料。工廠、醫院、銀行都在用，公司說所有企業客戶都用它，許多政府客戶也用。",
+   "stat": {
+    "value": "954 家",
+    "label": "2025 年底客戶數（各產品合計）"
+   },
+   "src": [
+    "k25"
+   ]
+  },
+  {
+   "name": "AIP",
+   "tag": "人工智慧平台",
+   "body": "2023 年推出，讓大型語言模型讀懂客戶的資料，並在授權範圍內動手做事，例如改排程。模型可選 OpenAI、Anthropic、Google、Meta 與 xAI。公司辦幾天的訓練營，讓客戶拿真資料試做。",
+   "stat": {
+    "value": "9.8 億美元",
+    "label": "2026 Q3 美國企業營收，公司說由 AIP 帶動"
+   },
+   "src": [
+    "k25",
+    "llm",
+    "bu"
+   ]
+  },
+  {
+   "name": "Gotham",
+   "tag": "國防與情報分析",
+   "body": "2008 年的第一套產品，把人、地點、車輛、通聯紀錄連成關係圖，讓分析師找線索、規畫任務。美國情報單位、軍方與歐洲部分警察使用。公民團體批評它助長大規模監控，德國法院曾在 2023 年認定相關法規違憲。",
+   "stat": null,
+   "src": [
+    "k25",
+    "wired",
+    "wiki"
+   ]
+  },
+  {
+   "name": "Apollo",
+   "tag": "軟體更新平台",
+   "body": "負責把 Palantir 的軟體送到各種環境並持續更新，包括雲端、客戶機房，以及完全不連網的機密網路。工程師寫一次程式，它自動判斷哪個環境何時能更新。後來也賣給客戶，用來部署自己的軟體。",
+   "stat": {
+    "value": "4.1 萬次",
+    "label": "2020 Q2 每週代為升級次數"
+   },
+   "src": [
+    "apo",
+    "s1",
+    "k25"
+   ]
+  },
+  {
+   "name": "Maven 智慧系統",
+   "tag": "軍用指揮系統",
+   "body": "彙整衛星、無人機與雷達資料，用 AI 標出可能的目標，再交給人核准。美軍定為常設專案，北約、英國與波蘭也採用。聯合國專家警告，AI 選目標若沒有人介入會有倫理與安全風險；公司說決定權在人。",
+   "stat": {
+    "value": "11 億美元",
+    "label": "年化營收，投資銀行 William Blair 估計"
+   },
+   "src": [
+    "rtm",
+    "wb",
+    "pol"
+   ]
+  },
+  {
+   "name": "TITAN",
+   "tag": "陸軍情報車",
+   "body": "裝在卡車上的行動情報站，接收太空、高空與地面感測器的資料，替長程武器找目標。由 Palantir 帶頭，Anduril、L3Harris 等公司供應硬體。2026 年 9 月從原型轉入量產，八輛預計十八個月內交車。",
+   "stat": {
+    "value": "1.27 億美元",
+    "label": "2026 年 9 月量產合約"
+   },
+   "src": [
+    "tit",
+    "tit2"
+   ]
+  },
+  {
+   "name": "Skywise",
+   "tag": "航空資料平台",
+   "body": "與空中巴士合作，讓航空公司共享飛行、維修與零件資料，提早發現快壞的零件。起點是 2015 年的 A350 產線，公司說交機速度因此快了 33%。2026 年 2 月續約多年，並可搬到主權雲端。",
+   "stat": {
+    "value": "9,000 架",
+    "label": "2020 年連上平台的飛機，來自逾百家航空公司"
+   },
+   "src": [
+    "air",
+    "air2",
+    "s1"
+   ]
+  },
+  {
+   "name": "ShipOS",
+   "tag": "造船供應鏈",
+   "body": "美國海軍 2025 年 12 月採用，把 Foundry 與 AIP 放進造船廠與供應商，追蹤零件、工時與進度。海軍部長說，造船業長年受官僚、延誤與短缺拖累，需要即時看到整條供應鏈。",
+   "stat": {
+    "value": "4.48 億美元",
+    "label": "海軍授權金額上限"
+   },
+   "src": [
+    "shp"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "2026 年 9 月底有 4,634 人，以軟體公司的營收規模來看很精簡：2025 年平均每人約帶進 101 萬美元營收。約 28% 的人在美國以外。許多工程師長駐客戶現場，公司叫他們「前線派駐工程師」。",
+  "headcount": [
+   {
+    "year": "2010",
+    "count": 313,
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 2391,
+    "src": [
+     "s1"
+    ]
+   },
+   {
+    "year": "2020",
+    "count": 2439,
+    "src": [
+     "k20"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 2920,
+    "src": [
+     "k21"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 3838,
+    "src": [
+     "k22"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 3735,
+    "src": [
+     "k23"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 3936,
+    "src": [
+     "k24"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 4429,
+    "src": [
+     "k25"
+    ]
+   },
+   {
+    "year": "2026",
+    "count": 4634,
+    "src": [
+     "q10"
+    ]
+   }
+  ],
+  "headcountNote": "各年底的全職員工；2026 年是 9 月底。",
+  "points": [
+   {
+    "title": "說要減到 3,600 人，結果變多",
+    "body": "2025 年 8 月 Karp 對 CNBC 說，目標是營收成長十倍、員工從 4,100 人減到 3,600 人，方法是停止招人，不大規模裁員。結果 2025 年全年人數反而多 13%，2026 年前三季又多約 200 人。",
+    "src": [
+     "job",
+     "jet",
+     "q10"
+    ]
+   },
+   {
+    "title": "三種角色：Echo、Delta、Dev",
+    "body": "Echo 找出客戶真正的問題，Delta 到現場把系統做出來，Dev 回總部把做法變成產品。WIRED 報導，這些代號借自軍用無線電的字母代碼，公司內部也常用軍中縮寫。",
+    "src": [
+     "car",
+     "wired"
+    ]
+   },
+   {
+    "title": "收不想念大學的高中畢業生",
+    "body": "「功績獎學金」計畫招收高中畢業、沒有念大學的人。前五週讀經典、談西方文明，之後進工程團隊做正職工作，表現好就留用。招募頁寫著：「跳過學貸，拿真正的教育。」",
+    "src": [
+     "mer",
+     "car"
+    ]
+   },
+   {
+    "title": "中位數員工一年 23.5 萬美元",
+    "body": "2025 年員工薪酬中位數是 235,115 美元，含股票。執行長 Karp 的年度薪酬為 862 萬美元，是中位數的 37 倍，其中約 450 萬美元是保全與私人飛機等費用。",
+    "src": [
+     "prx"
+    ]
+   },
+   {
+    "title": "鼓勵進辦公室",
+    "body": "公司說大家「在一起比較好」，鼓勵到辦公室上班，許多團隊允許每週一兩天在家，完全遠端屬於例外。徵才頁標明「Onsite」的職位必須到班。",
+    "src": [
+     "neu"
+    ]
+   },
+   {
+    "title": "前員工公開反對移民執法合約",
+    "body": "2025 年 5 月，13 名前員工連署公開信，批評公司與川普政府合作。公司發言人對 WIRED 說，連署者只占約 8,000 名現任與前任員工的一小部分，內部一向鼓勵激烈辯論。",
+    "src": [
+     "wired"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Alex Karp",
+    "role": "執行長",
+    "note": "共同創辦人，Thiel 在史丹佛法學院的同學，2005 年起擔任執行長",
+    "src": [
+     "prx",
+     "wiki"
+    ]
+   },
+   {
+    "name": "Peter Thiel",
+    "role": "董事長",
+    "note": "PayPal 共同創辦人，2003 年起任董事長，曾任 Meta 董事 17 年",
+    "src": [
+     "prx"
+    ]
+   },
+   {
+    "name": "Stephen Cohen",
+    "role": "總裁兼祕書",
+    "note": "共同創辦人，史丹佛電腦科學系畢業，早期原型的作者之一",
+    "src": [
+     "prx",
+     "wiki"
+    ]
+   },
+   {
+    "name": "Shyam Sankar",
+    "role": "技術長",
+    "note": "2006 年加入，康乃爾電機系、史丹佛管理科學碩士，兼任執行副總裁",
+    "src": [
+     "prx"
+    ]
+   },
+   {
+    "name": "David Glazer",
+    "role": "財務長",
+    "note": "2013 年加入，念歷史與法律出身，兼任公司司庫",
+    "src": [
+     "prx"
+    ]
+   },
+   {
+    "name": "Ryan Taylor",
+    "role": "營收長兼法務長",
+    "note": "2010 年加入，念過電腦科學與哈佛法學院，同時管業務與法務",
+    "src": [
+     "prx"
+    ]
+   },
+   {
+    "name": "Akash Jain",
+    "role": "美國政府事業總裁兼技術長",
+    "note": "帶領子公司 Palantir USG，陸軍的 TITAN 情報車合約由這家公司簽下",
+    "src": [
+     "tit"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "labels": {
+   "title": "怎麼進到客戶現場",
+   "upstream": "上游：雲端、晶片、模型與夥伴",
+   "downstream": "下游：誰在用",
+   "customers": "客戶",
+   "local": "跟台灣的關係"
+  },
+  "intro": "Palantir 沒有工廠，也沒有自己的資料中心。軟體跑在別人的雲端或客戶機房裡，AI 模型向各家取用，真正的工作在客戶現場：派工程師接資料、做工具、訓練人。營業成本增加的主因是雲端代管費，2026 年第三季比一年前多出 1.35 億美元。",
+  "upstream": [
+   {
+    "name": "亞馬遜",
+    "country": "美國",
+    "tier": "雲端",
+    "body": "AWS 代管部分平台與雲端服務。公司在年報寫明依賴 AWS，出狀況會直接影響客戶。",
+    "src": [
+     "k25"
+    ]
+   },
+   {
+    "name": "微軟",
+    "country": "美國",
+    "tier": "雲端",
+    "body": "部分功能放在 Azure 上。微軟自己也賣資料平台 Fabric，既是供應商也是對手。",
+    "src": [
+     "k25"
+    ]
+   },
+   {
+    "name": "Alphabet",
+    "country": "美國",
+    "tier": "雲端",
+    "body": "2026 年 6 月起在 Google Cloud 市集上架，Foundry 可直接讀 BigQuery 的資料。",
+    "src": [
+     "goo"
+    ]
+   },
+   {
+    "name": "甲骨文",
+    "country": "美國",
+    "tier": "雲端",
+    "body": "Foundry 與 AIP 可放在甲骨文雲端，包括限定國境內的主權雲與客戶自己的機房。",
+    "src": [
+     "orc"
+    ]
+   },
+   {
+    "name": "Nebius",
+    "country": "荷蘭",
+    "tier": "雲端",
+    "body": "2026 年 9 月成為首選的主權 AI 算力夥伴，讓企業客戶租用運算來跑自己的模型。",
+    "src": [
+     "neb"
+    ]
+   },
+   {
+    "name": "輝達",
+    "country": "美國",
+    "tier": "晶片與模型",
+    "body": "提供開放模型 Nemotron 與運算的參考架構，讓客戶訓練自己的模型。輝達也是客戶。",
+    "src": [
+     "nv",
+     "bu"
+    ]
+   },
+   {
+    "name": "Anthropic",
+    "country": "美國",
+    "tier": "晶片與模型",
+    "body": "Claude 是 AIP 可選的模型之一，路透報導軍用的 Maven 系統也用到它。",
+    "src": [
+     "llm",
+     "rtm"
+    ]
+   },
+   {
+    "name": "OpenAI",
+    "country": "美國",
+    "tier": "晶片與模型",
+    "body": "GPT 系列是 AIP 可選的模型之一。公司說，第三方模型商不會保留客戶的資料。",
+    "src": [
+     "llm",
+     "sec"
+    ]
+   },
+   {
+    "name": "Anduril",
+    "country": "美國",
+    "tier": "硬體與導入夥伴",
+    "body": "國防新創，替 TITAN 情報車製造車載系統，拿到 6,500 萬美元的量產合約。",
+    "src": [
+     "tit2"
+    ]
+   },
+   {
+    "name": "埃森哲",
+    "country": "愛爾蘭",
+    "tier": "硬體與導入夥伴",
+    "body": "全球顧問公司，2025 年 12 月成立專責的 Palantir 事業群，幫企業客戶導入。",
+    "src": [
+     "acc"
+    ]
+   },
+   {
+    "name": "富士通",
+    "country": "日本",
+    "tier": "硬體與導入夥伴",
+    "body": "2020 年起合作，在日本與海外替客戶導入，也培養自己的派駐工程師。",
+    "src": [
+     "fuj"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "美國陸軍與國防部",
+    "country": "美國",
+    "body": "Maven 是公司最大的合約，由陸軍負責採購。2025 年另簽十年、最高 100 億美元的框架合約。",
+    "src": [
+     "wiki",
+     "rtm",
+     "wb"
+    ]
+   },
+   {
+    "name": "美國移民及海關執法局",
+    "country": "美國",
+    "body": "2014 年起用它的辦案系統，2025 年再簽 3,000 萬美元的 ImmigrationOS，追蹤待遣返的人。",
+    "src": [
+     "wiki",
+     "ice"
+    ]
+   },
+   {
+    "name": "英國國民保健署",
+    "country": "英國",
+    "body": "用聯邦資料平台串接英格蘭各醫院的資料，也管理候診名單。合約延到 2029 年 3 月。",
+    "src": [
+     "nhs",
+     "wiki"
+    ]
+   },
+   {
+    "name": "空中巴士",
+    "country": "法國",
+    "body": "2015 年起的老客戶，從 A350 產線用到航空公司共用的 Skywise。",
+    "src": [
+     "air",
+     "air2"
+    ]
+   },
+   {
+    "name": "HD 現代",
+    "country": "南韓",
+    "body": "2021 年從煉油廠開始，擴大到造船與工程機械，公司稱是它在南韓最大、最久的合作。",
+    "src": [
+     "hd"
+    ]
+   },
+   {
+    "name": "坦帕綜合醫院",
+    "country": "美國",
+    "body": "即時監看約 1,000 名病人的數據，抓出敗血症早期徵兆。院方統計早期死亡少了 68%。",
+    "src": [
+     "sep"
+    ]
+   },
+   {
+    "name": "波蘭國防部",
+    "country": "波蘭",
+    "body": "2026 年 11 月簽下五年、約 3 億美元的 Maven 合約，金鑰與伺服器由軍方自己保管。",
+    "src": [
+     "pol",
+     "wiki"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "拿真資料試做",
+    "body": "客戶帶著真正的問題來上幾天訓練營，工程師陪著做出第一個能用的工具。",
+    "place": "訓練營"
+   },
+   {
+    "title": "接上各種系統",
+    "body": "派駐工程師把訂單、機台、病歷、排班等系統接進來，原本的系統不必打掉重做。",
+    "place": "客戶現場"
+   },
+   {
+    "title": "建立本體",
+    "body": "把資料對應成工廠、飛機、病人這些真實的東西，標出彼此關係與誰能看。",
+    "place": "客戶現場"
+   },
+   {
+    "title": "做成工具與 AI 助理",
+    "body": "第一線人員有自己的畫面，AI 助理讀同一份資料，草擬下一步該做什麼。",
+    "place": "客戶現場"
+   },
+   {
+    "title": "人核准，寫回系統",
+    "body": "主管確認後，結果寫回原本的訂單或排程系統，每一步都留下紀錄。",
+    "place": "客戶辦公室"
+   },
+   {
+    "title": "持續更新",
+    "body": "Apollo 在背後送出新版本，連不上網的機密環境也能更新。",
+    "place": "雲端或客戶機房"
+   }
+  ],
+  "stepsProduct": "一套 Foundry 加 AIP",
+  "taiwan": {
+   "body": "2025 年 7 月，Palantir 派顧問到台北的 AWS 雲端高峰會演講，說想和台灣的製造業與醫院合作。《數位時代》當時報導它在台灣設有辦公室，但官網的據點名單沒有台灣，公司新聞稿也沒公布過台灣客戶。意外的是周邊商品：主管 2026 年說台灣是第六大市場，並宣布要賣台灣國旗臂章。",
+   "src": [
+    "bn",
+    "con",
+    "ltn"
+   ]
+  },
+  "risk": "雲端代管是最難換掉的一環。2026 年 3 月公司與一家雲端商改約，承諾十年至少花 56 億美元，用不到也要付差額。AI 模型也來自別人：路透報導，國防部曾把 Anthropic 列為供應鏈風險，而 Maven 正好用到 Claude。"
+ },
+ "strengths": [
+  {
+   "title": "老客戶越買越多",
+   "body": "到 2026 年第三季為止的一年，同一批客戶貢獻的營收是前一年的 165%。2025 年前 20 大客戶平均各付 9,390 萬美元，年增 45%。",
+   "src": [
+    "bu",
+    "k25"
+   ]
+  },
+  {
+   "title": "進得了機密網路",
+   "body": "Apollo 能在不連網的環境部署與更新，並符合美國軍方的高等級資安規範。新對手要進同一批客戶，得先通過一樣的審查。",
+   "src": [
+    "apo",
+    "k25"
+   ]
+  },
+  {
+   "title": "利潤率高，沒有借款",
+   "body": "2026 年第三季毛利率 83%、營業利益率 47%。手上有 104 億美元現金與美國公債，5 億美元的信用額度完全沒動用。",
+   "src": [
+    "q3",
+    "q10"
+   ]
+  },
+  {
+   "title": "美軍把它變成常設系統",
+   "body": "Maven 在 2026 年定為常設專案，有固定預算。投資銀行 William Blair 估計，它的年化營收一年成長 158%，到 11 億美元。",
+   "src": [
+    "rtm",
+    "wb"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "股價已經反映很多年的成長",
+   "body": "以 2026 年底市值計算，約是近四季營收的 70 倍、淨利的 138 倍。放空者 Michael Burry 12 月再度押注它下跌，理由是估值。",
+   "src": [
+    "cmc",
+    "q10",
+    "k25",
+    "eur"
+   ]
+  },
+  {
+   "title": "一半靠政府，預算說變就變",
+   "body": "2026 年第三季政府客戶仍占營收約一半。多數合約可以提前終止，簽約總額常含未行使的選項，不可取消的只有 49 億美元。",
+   "src": [
+    "q10",
+    "k25"
+   ]
+  },
+  {
+   "title": "隱私與人權爭議",
+   "body": "公民團體指它的 ELITE 工具用醫療補助資料幫 ICE 找人，挪威投資機構 Storebrand 也因它與以軍合作而撤資。公司說自己只賣工具，資料由客戶掌管。",
+   "src": [
+    "ice",
+    "aclu",
+    "wiki",
+    "k25"
+   ]
+  },
+  {
+   "title": "歐洲想減少依賴美國軟體",
+   "body": "法國情報單位 2026 年選了本國的 ChapsVision，英國要在 2029 年結束醫療合約。德國挑選軍用 AI 時，沒有納入美國公司。",
+   "src": [
+    "dg",
+    "nhs",
+    "eur"
+   ]
+  },
+  {
+   "title": "AI 公司直接搶客戶",
+   "body": "William Blair 認為，它在政府的護城河比企業端寬得多，企業端面對 Anthropic、OpenAI 與 Databricks 的競爭。",
+   "src": [
+    "wb"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "title": "股價創新高，Maven 年化營收估 11 億美元",
+   "body": "William Blair 報告估計，美軍 Maven 的年化營收一年成長 158%，2027 年可能再翻倍。12 月單月漲 24%。",
+   "src": [
+    "wb"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "title": "客戶大會推出自己訓練模型的做法",
+   "body": "與 Thinking Machines Lab 合作，企業可用自己的決策紀錄微調開放模型，權重歸客戶所有。",
+   "src": [
+    "tml",
+    "aipc"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "title": "波蘭軍方買下 Maven",
+   "body": "五年約 3 億美元，系統代號「土星」。國防部長說，伺服器、金鑰與資料都由波蘭軍方自己保管。",
+   "src": [
+    "pol",
+    "wiki"
+   ],
+   "date": "2026-11-27"
+  },
+  {
+   "title": "英國醫療合約延到 2029 年，之後重新招標",
+   "body": "衛生部次長 James Frith 稱延約是「橋，不是終點」，要讓英國廠商有時間準備。醫師與人權團體反對。",
+   "src": [
+    "nhs"
+   ],
+   "date": "2026-11-16"
+  },
+  {
+   "title": "第三季營收年增 96%，第三度上調財測",
+   "body": "全年營收預估調高到 85.3 億美元，年增 91%。新簽合約總額只多 6%，前一年同期是多 151%。",
+   "src": [
+    "q3",
+    "sa"
+   ],
+   "date": "2026-11-02"
+  },
+  {
+   "title": "輝達用它管理自己的供應鏈",
+   "body": "一座 Vera Rubin 機櫃有 130 萬個零件，輝達把供應資料接進本體，再用自家開放模型找出瓶頸。",
+   "src": [
+    "nv"
+   ],
+   "date": "2026-09-10"
+  },
+  {
+   "title": "陸軍下單八輛 TITAN 情報車",
+   "body": "從原型進入量產，Palantir 拿到 1.27 億美元，預計十八個月內交車。現有九輛原型車繼續使用。",
+   "src": [
+    "tit",
+    "tit2"
+   ],
+   "date": "2026-09-01"
+  }
+ ],
+ "sources": {
+  "k25": {
+   "title": "Form 10-K, fiscal year ended December 31, 2025",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://investors.palantir.com/files/2025%20FY%20PLTR%2010-K.pdf",
+   "date": "2026-02-17"
+  },
+  "k24": {
+   "title": "Form 10-K, fiscal year ended December 31, 2024",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://investors.palantir.com/files/2024%20FY%20PLTR%2010-K.pdf",
+   "date": "2025-02-18"
+  },
+  "k23": {
+   "title": "Form 10-K, fiscal year ended December 31, 2023",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/301c4e7c-bc97-4414-ad8b-3c84568750eb.pdf",
+   "date": "2024-02-20"
+  },
+  "k22": {
+   "title": "Form 10-K, fiscal year ended December 31, 2022",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/71a5b9c1-b1b9-485e-a7d6-37c5de23cc45.pdf",
+   "date": "2023-02-21"
+  },
+  "k21": {
+   "title": "Form 10-K, fiscal year ended December 31, 2021",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://investors.palantir.com/files/2021%20Annual%20Report%20on%20Form%2010-K.pdf",
+   "date": "2022-02-24"
+  },
+  "k20": {
+   "title": "Form 10-K, fiscal year ended December 31, 2020",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/97b89af1-0ad9-4daf-a411-6ca576744e7e.pdf",
+   "date": "2021-02-26"
+  },
+  "s1": {
+   "title": "Prospectus (Form 424B4) for the direct listing",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/c4e0299d-7717-4b4c-9e2e-fb55120b5ee1.pdf",
+   "date": "2020-09-30"
+  },
+  "q3": {
+   "title": "Palantir Reports Q3 2026 Results (Form 8-K, Exhibit 99.1)",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/069e43cb-d0a7-4deb-8cd2-bd543c65d6a4.pdf",
+   "date": "2026-11-02"
+  },
+  "q10": {
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://investors.palantir.com/files/2026%20Q3%20PLTR%2010-Q.pdf",
+   "date": "2026-11-03"
+  },
+  "bu": {
+   "title": "Q3 2026 Business Update",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf",
+   "date": "2026-11-02"
+  },
+  "q425": {
+   "title": "Palantir Reports Q4 and FY 2025 Results (Form 8-K, Exhibit 99.1)",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/405605b8-3029-4abd-8c33-ae35ebebfb8c.pdf",
+   "date": "2026-02-02"
+  },
+  "prx": {
+   "title": "2026 Proxy Statement (DEF 14A)",
+   "publisher": "Palantir（SEC 申報）",
+   "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/c07c708d-35ac-4b40-9efd-3c327f416f89.pdf",
+   "date": "2026-04-24"
+  },
+  "cmc": {
+   "title": "Palantir (PLTR) - Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/palantir/marketcap/",
+   "date": "2026-12-31"
+  },
+  "wiki": {
+   "title": "Palantir",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Palantir",
+   "date": null
+  },
+  "let": {
+   "title": "Letters #28/29: Joe Philleo and Joe Lonsdale",
+   "publisher": "A Letter a Day",
+   "url": "https://aletteraday.substack.com/p/letters-2930-palantir",
+   "date": "2020-08-19"
+  },
+  "fl": {
+   "title": "Palantir Connects the Dots With Big Data",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/longform/palantir-big-data-analysis/",
+   "date": "2016-03-09"
+  },
+  "bbg": {
+   "title": "Palantir Slips on First Day After Long-Awaited Listing",
+   "publisher": "Bloomberg（Yahoo Finance）",
+   "url": "https://ca.finance.yahoo.com/news/palantir-debuts-17-billion-value-175812288.html",
+   "date": "2020-09-30"
+  },
+  "wired": {
+   "title": "What Does Palantir Actually Do?",
+   "publisher": "WIRED",
+   "url": "https://www.wired.com/story/palantir-what-the-company-does/",
+   "date": "2025-08-11"
+  },
+  "rtm": {
+   "title": "Pentagon to adopt Palantir AI as core US military system, memo says",
+   "publisher": "Reuters（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/sectors/technology/articles/exclusive-pentagon-adopt-palantir-ai-232821913.html",
+   "date": "2026-03-20"
+  },
+  "wb": {
+   "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html",
+   "date": "2026-12-31"
+  },
+  "eur": {
+   "title": "PLTR Stock Nears Record High — Palantir's European AI Ambitions Reportedly Face A Trust Test",
+   "publisher": "Stocktwits（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/technology/ai/articles/pltr-stock-nears-record-high-092610683.html",
+   "date": "2026-12-23"
+  },
+  "pol": {
+   "title": "Palantir signs another major government defense deal — Poland picks controversial AI firm",
+   "publisher": "TechRadar",
+   "url": "https://www.techradar.com/pro/palantir-signs-another-major-government-defense-deal-poland-picks-controversial-ai-firm-for-military-decision-making",
+   "date": "2026-12-04"
+  },
+  "nhs": {
+   "title": "UK sets 2029 timeline to end Palantir's NHS contract",
+   "publisher": "pharmaphorum",
+   "url": "https://pharmaphorum.com/news/uk-sets-2029-timeline-end-palantirs-nhs-contract",
+   "date": "2026-11-17"
+  },
+  "dg": {
+   "title": "French spy service drops Palantir in favour of French company, says Lecornu",
+   "publisher": "Euronews",
+   "url": "https://www.euronews.com/business/2026/06/16/dgsi-drops-palantir-for-french-firm-says-sebastien-lecornu",
+   "date": "2026-06-16"
+  },
+  "ice": {
+   "title": "ICE alleged to use Palantir-developed tool that uses Medicaid data to track arrest targets",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/01/26/ice-allegedly-uses-palantir-tool-tracking-medicaid-data/",
+   "date": "2026-01-26"
+  },
+  "aclu": {
+   "title": "All the Ways Palantir is Assisting Trump's Abusive Removal Campaign",
+   "publisher": "ACLU",
+   "url": "https://www.aclu.org/news/privacy-technology/palantir-deportation-roundup",
+   "date": "2026-03-25"
+  },
+  "cos": {
+   "title": "Palantir departs Denver, moves headquarters to Miami",
+   "publisher": "The Colorado Sun",
+   "url": "https://coloradosun.com/2026/02/17/palantir-leaving-denver-moving-miami/",
+   "date": "2026-02-17"
+  },
+  "jet": {
+   "title": "High-flier: Palantir CEO Alex Karp spent $17.2 million on private jets in 2025, filing reveals",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/02/18/high-flyer-palantir-ceo-alex-karp-spent-17-million-on-private-jets-in-2025-filing-reveals/",
+   "date": "2026-02-18"
+  },
+  "job": {
+   "title": "Palantir CEO warns of America's AI danger zone as he plans to bring superpowers to blue-collar workers",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2025/08/05/palantir-second-quarter-earnings-crazy-efficient-revolution-ai-job-cuts-alex-karp/",
+   "date": "2025-08-05"
+  },
+  "car": {
+   "title": "Careers",
+   "publisher": "Palantir",
+   "url": "https://www.palantir.com/careers/",
+   "date": null
+  },
+  "mer": {
+   "title": "Meritocracy Fellowship",
+   "publisher": "Palantir（Lever）",
+   "url": "https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3",
+   "date": null
+  },
+  "neu": {
+   "title": "Neurodivergent Fellowship（薪資範圍、福利與到班規定）",
+   "publisher": "Palantir（Lever）",
+   "url": "https://jobs.lever.co/palantir/61eaa54c-e1b7-4064-afad-f7df3d48d652",
+   "date": null
+  },
+  "sec": {
+   "title": "AIP security and privacy",
+   "publisher": "Palantir Documentation",
+   "url": "https://www.palantir.com/docs/foundry/aip/aip-security/",
+   "date": null
+  },
+  "sa": {
+   "title": "Palantir beats Q3 forecasts as US commercial revenue overtakes government for first time",
+   "publisher": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/11/02/palantir-beats-q3-forecasts-as-us-commercial-revenue-overtakes-government-for-first-time/",
+   "date": "2026-11-02"
+  },
+  "llm": {
+   "title": "Supported LLMs",
+   "publisher": "Palantir Documentation",
+   "url": "https://www.palantir.com/docs/foundry/aip/supported-llms/",
+   "date": null
+  },
+  "apo": {
+   "title": "Apollo introduction",
+   "publisher": "Palantir Documentation",
+   "url": "https://www.palantir.com/docs/apollo/core/introduction/",
+   "date": null
+  },
+  "tit": {
+   "title": "Palantir to Deliver Eight TITAN Systems to the U.S. Army",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/Palantir-to-Deliver-Eight-TITAN-Systems-to-the-U-S--Army/",
+   "date": "2026-09-01"
+  },
+  "tit2": {
+   "title": "US Army awards $192M to Palantir, Anduril for TITAN production",
+   "publisher": "Military Times",
+   "url": "https://militarytimes.com/industry/techwatch/2026/09/02/us-army-awards-192m-to-palantir-anduril-for-titan-production",
+   "date": "2026-09-02"
+  },
+  "air": {
+   "title": "Airbus impact study",
+   "publisher": "Palantir",
+   "url": "https://www.palantir.com/impact/airbus/",
+   "date": null
+  },
+  "air2": {
+   "title": "Palantir and Airbus Extend Strategic Collaboration",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/Palantir-and-Airbus-Extend-Strategic-Collaboration/",
+   "date": "2026-02-10"
+  },
+  "shp": {
+   "title": "U.S. Navy Partners with Palantir to Modernize Shipbuilding Supply Chain",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2025/U-S--Navy-Partners-with-Palantir-to-Modernize-Shipbuilding-Supply-Chain-and-Accelerate-Shipbuilding/",
+   "date": "2025-12-10"
+  },
+  "nv": {
+   "title": "NVIDIA and Palantir Bring Sovereign Intelligence to Critical Supply Chains",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/NVIDIA-and-Palantir-Bring-Sovereign-Intelligence-to-Critical-Supply-Chains/",
+   "date": "2026-09-10"
+  },
+  "tml": {
+   "title": "Palantir and Thinking Machines Lab Partner to Enable Commercial Customers to Train and Own Their AI Models",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/Palantir-and-Thinking-Machines-Lab-Partner-to-Enable-Commercial-Customers-to-Train-and-Own-Their-AI-Models/",
+   "date": "2026-12-10"
+  },
+  "aipc": {
+   "title": "A New Surge of Customers Deliver Sovereign AI at Palantir AIPCon 12",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/A-New-Surge-of-Customers-Deliver-Sovereign-AI-at-Palantir-AIPCon-12/",
+   "date": "2026-12-10"
+  },
+  "goo": {
+   "title": "Palantir Announces Availability on Google Cloud Marketplace",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/Palantir-Announces-Availability-on-Google-Cloud-Marketplace-Including-Two-Way-Integrations-between-BigQuery-and-Foundry-and-Deep-Connectivity-between-Gemini-and-AIP/",
+   "date": "2026-06-04"
+  },
+  "neb": {
+   "title": "Palantir and Nebius Partner to Deliver a Complete Sovereign AI Stack",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/Palantir-and-Nebius-Partner-to-Deliver-a-Complete-Sovereign-AI-Stack-to-Palantir-Customers/",
+   "date": "2026-09-08"
+  },
+  "orc": {
+   "title": "Oracle Strategic Partner—Palantir",
+   "publisher": "Oracle",
+   "url": "https://www.oracle.com/partner/palantir/",
+   "date": null
+  },
+  "fuj": {
+   "title": "Palantir and Fujitsu Deepen Partnership to Advance Enterprise AI Transformation",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/Palantir-and-Fujitsu-Deepen-Partnership-to-Advance-Enterprise-AI-Transformation-with-Fujitsu-Strengthening-as-a-Global-FDE-Partner/",
+   "date": "2026-09-10"
+  },
+  "acc": {
+   "title": "Accenture and Palantir Expand Global Strategic Partnership to Drive AI Reinvention",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2025/Accenture-and-Palantir-Expand-Global-Strategic-Partnership-to-Drive-AI-Reinvention/",
+   "date": "2025-12-16"
+  },
+  "hd": {
+   "title": "HD Hyundai and Palantir Expand Group-Wide Strategic Partnership",
+   "publisher": "Palantir",
+   "url": "https://investors.palantir.com/news-details/2026/HD-Hyundai-and-Palantir-Expand-Group-Wide-Strategic-Partnership/",
+   "date": "2026-01-20"
+  },
+  "sep": {
+   "title": "A Florida hospital is using Palantir to catch sepsis earlier",
+   "publisher": "TechSpot",
+   "url": "https://techspot.com/news/112709-palantir-system-helps-florida-hospital-save-886-lives.html",
+   "date": "2026-06-10"
+  },
+  "bn": {
+   "title": "Palantir來台找合作？國防AI巨獸市值衝上3,750億美元，為何這次盯上台灣產業鏈？",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/84048/what-does-palantir-want-to-do-in-taiwan",
+   "date": "2025-07-31"
+  },
+  "con": {
+   "title": "Contact Us: Office Locations",
+   "publisher": "Palantir",
+   "url": "https://www.palantir.com/contact/",
+   "date": null
+  },
+  "ltn": {
+   "title": "你沒看錯！AI軍工巨獸Palantir賣「台灣國旗臂章」",
+   "publisher": "自由財經",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5487740",
+   "date": "2026-06-29"
+  }
+ }
+}

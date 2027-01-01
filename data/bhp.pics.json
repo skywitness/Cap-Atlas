@@ -1,0 +1,207 @@
+{
+ "eras": [
+  [
+   "minecart",
+   "shed",
+   "fence"
+  ],
+  [
+   "factory",
+   "offshore",
+   "train"
+  ],
+  [
+   "handshake",
+   "copper",
+   "crane"
+  ],
+  [
+   "pipeline",
+   "barrel",
+   "newspaper"
+  ],
+  [
+   "haultruck",
+   "copper",
+   "tractor"
+  ]
+ ],
+ "products": [
+  [
+   "orepile",
+   "train"
+  ],
+  [
+   "copper",
+   "haultruck"
+  ],
+  [
+   "minecart",
+   "excavator"
+  ],
+  [
+   "flame",
+   "ship"
+  ],
+  [
+   "tractor",
+   "plant"
+  ],
+  [
+   "mountain",
+   "llama"
+  ],
+  [
+   "goldbar",
+   "coins"
+  ],
+  [
+   "battery",
+   "lock"
+  ]
+ ],
+ "milestones": [
+  "fence",
+  "minecart",
+  "flask",
+  "factory",
+  "handshake",
+  "train",
+  "map",
+  "copper",
+  "lock",
+  "globe",
+  "goldbar",
+  "scissors",
+  "stamp",
+  "oilwell",
+  "newspaper",
+  "pipeline",
+  "excavator",
+  "contract",
+  "gavel",
+  "person"
+ ],
+ "strengths": [
+  "orepile",
+  "copper",
+  "safe",
+  "hourglass"
+ ],
+ "risks": [
+  "ship",
+  "gavel",
+  "scale",
+  "crane2",
+  "factory"
+ ],
+ "recent": [
+  "mountain",
+  "map",
+  "desk",
+  "snow",
+  "handshake",
+  "chart",
+  "person"
+ ],
+ "points": [
+  "team",
+  "hardhat",
+  "scale",
+  "gavel",
+  "plane"
+ ],
+ "upstream": [
+  "haultruck",
+  "excavator",
+  "conveyor",
+  "train",
+  "solar",
+  "wind",
+  "ship",
+  "refinery",
+  "handshake",
+  "contract",
+  "banknote"
+ ],
+ "downstream": [
+  "contract",
+  "factory",
+  "flame",
+  "handshake",
+  "elephant",
+  "crane",
+  "coins"
+ ],
+ "steps": [
+  "hammer",
+  "haultruck",
+  "gear",
+  "train",
+  "ship",
+  "factory"
+ ],
+ "competitors": [
+  "haultruck",
+  "orepile",
+  "kangaroo",
+  "copper",
+  "mountain"
+ ],
+ "deals": [
+  "oilwell",
+  "goldbar",
+  "minecart",
+  "gas",
+  "mountain",
+  "tractor",
+  "island"
+ ],
+ "faq": [
+  "map",
+  "cable",
+  "newspaper",
+  "ship"
+ ],
+ "trivia": [
+  "train",
+  "warning",
+  "island",
+  "crane2",
+  "waterpipe"
+ ],
+ "footprint": [
+  "thermometer",
+  "factory",
+  "solar",
+  "drop",
+  "gas"
+ ],
+ "benefits": [
+  "stroller",
+  "chart",
+  "sun",
+  "heart",
+  "plane",
+  "hospital",
+  "puzzle",
+  "coins"
+ ],
+ "sites": [
+  "tower",
+  "monitor",
+  "kangaroo",
+  "haultruck",
+  "excavator",
+  "crane",
+  "refinery",
+  "train",
+  "flame",
+  "copper",
+  "waterpipe",
+  "minecart",
+  "tractor",
+  "mountain",
+  "llama"
+ ]
+}

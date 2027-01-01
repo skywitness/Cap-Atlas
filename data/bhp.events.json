@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2027-01",
+  "title": "公布 2027 財年上半年產量",
+  "body": "前一季銅產量少 19%，看 Escondida 與南澳銅礦有沒有追回來。媒體列的日期是 1 月 21 日，公司還沒公告。",
+  "kind": "財報",
+  "pic": "orepile",
+  "sure": "報導",
+  "src": {
+   "title": "Key dates for ASX investors in 2027",
+   "publisher": "Motley Fool Australia",
+   "url": "https://www.fool.com.au/2026/12/31/key-dates-for-asx-investors-in-2027/",
+   "date": "2026-12-31"
+  }
+ },
+ {
+  "date": "2027-02-16",
+  "title": "公布 2027 財年上半年財報",
+  "body": "銅價比前一年高約五成，但產量下降。也要看期中股利，前一年同期是每股 0.73 美元。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "確定",
+  "src": {
+   "title": "BHP Chief Financial Officer",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20261112/pdf/076hy5fmh1yn9w.pdf",
+   "date": "2026-11-12"
+  }
+ },
+ {
+  "date": "2027-02-17",
+  "title": "Adrian Wood 接任財務長",
+  "body": "他目前管澳洲的工程專案，當過投資人關係主管。前任 Vandita Pant 協助交接到 3 月 29 日。",
+  "kind": "人事",
+  "pic": "desk",
+  "sure": "確定",
+  "src": {
+   "title": "BHP Chief Financial Officer",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20261112/pdf/076hy5fmh1yn9w.pdf",
+   "date": "2026-11-12"
+  }
+ },
+ {
+  "date": "2027-02",
+  "title": "檢討西澳鎳礦的去留",
+  "body": "2024 年底起停產。公司要在重開、續停、關閉與賣掉之間做選擇，已表明在評估出售。",
+  "kind": "基礎建設",
+  "pic": "battery",
+  "sure": "預計",
+  "src": {
+   "title": "2026 US Annual Report (Form 20-F)",
+   "publisher": "BHP（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/bhp-group-limited/annual-report/2026/56526986/",
+   "date": "2026-08-18"
+  }
+ },
+ {
+  "date": "2027-04",
+  "title": "巴西潰壩案在倫敦開審第二階段",
+  "body": "法院 2025 年已判 BHP 有責任，這次要認定損失怎麼算，預計審到 2028 年 3 月。",
+  "kind": "法律",
+  "pic": "gavel",
+  "sure": "確定",
+  "src": {
+   "title": "2026 US Annual Report (Form 20-F)",
+   "publisher": "BHP（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/bhp-group-limited/annual-report/2026/56526986/",
+   "date": "2026-08-18"
+  }
+ },
+ {
+  "date": "2027-06",
+  "title": "與中國的鐵礦砂合約到期",
+  "body": "2026 年 4 月才結束七個月的限購僵局。買家是代表中國鋼廠的國營集團，中國占 BHP 營收 58%。",
+  "kind": "交易",
+  "pic": "contract",
+  "sure": "報導",
+  "src": {
+   "title": "必和必拓：與中國就鐵礦砂供應達成協議",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260422702134-430704",
+   "date": "2026-04-22"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "加拿大 Jansen 鉀肥礦投產（年中）",
+  "body": "公司說是 2027 年年中，第一期花 84 億美元，之後兩年才會做到滿載。這是它第一次賣鉀肥。",
+  "kind": "基礎建設",
+  "pic": "tractor",
+  "sure": "預計",
+  "src": {
+   "title": "Operational review for the quarter ended 30 September 2026",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20261020/pdf/075j8fccscmw1c.pdf",
+   "date": "2026-10-20"
+  }
+ },
+ {
+  "date": "2027-08",
+  "title": "公布 2027 財年全年財報",
+  "body": "前兩年都在 8 月 18、19 日公布，這次日期還沒公告。公司預估銅產量 165 萬到 180 萬公噸。",
+  "kind": "財報",
+  "pic": "document",
+  "sure": "預計",
+  "src": {
+   "title": "Financial results for the year ended 30 June 2026",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vxz8zkb38v3.pdf",
+   "date": "2026-08-18"
+  }
+ },
+ {
+  "date": "2027-H2",
+  "title": "Olympic Dam 冶煉廠停工大修",
+  "body": "距離上次大修約六年，開工前先囤銅陽極撐供貨。公司也打算 2027 年決定要不要擴建冶煉廠。",
+  "kind": "基礎建設",
+  "pic": "factory",
+  "sure": "預計",
+  "src": {
+   "title": "Financial results for the year ended 30 June 2026",
+   "publisher": "BHP（ASX 公告）",
+   "url": "https://announcements.asx.com.au/asxpdf/20260818/pdf/072vxz8zkb38v3.pdf",
+   "date": "2026-08-18"
+  }
+ }
+]

@@ -1,0 +1,1787 @@
+{
+ "slug": "inditex",
+ "nameZh": "Inditex",
+ "nameEn": "Inditex",
+ "legal": "Industria de Diseño Textil, S.A.",
+ "ticker": "BME: ITX",
+ "listed": true,
+ "ipo": {
+  "date": "2001-05-23",
+  "note": "每股 14.7 歐元，在馬德里上市，首日上漲 22%；釋出約 26% 股權"
+ },
+ "founded": "1963",
+ "founders": [
+  "Amancio Ortega",
+  "Rosalía Mera"
+ ],
+ "hq": {
+  "zh": "西班牙阿爾泰修",
+  "lat": 43.305,
+  "lng": -8.51
+ },
+ "ceo": {
+  "name": "Óscar García Maceiras",
+  "since": "2021-11",
+  "note": "律師出身，當過桑坦德銀行集團法務主管，接替 Carlos Crespo"
+ },
+ "tagline": "Zara 的母公司，靠少量多款、快速補貨的時裝賺錢",
+ "summary": "Inditex 是 Zara 的母公司，旗下還有 Bershka、Stradivarius、Massimo Dutti 等品牌，一共八個，2025 財年營收約 451 億美元。它在西班牙設計與發貨，賣得好的款式季中追加，毛利率將近六成。2026 年中東戰事推高運費，前三季庫存與費用都增加得比營收快；公司同時在美國開新店，也把低價品牌 Lefties 帶進英國。",
+ "asOf": "2026-12-31",
+ "facts": [
+  {
+   "label": "2025 財年營收",
+   "value": "450.7 億美元",
+   "note": "398.6 億歐元，年增 3.2%；扣除匯率後成長 7.0%",
+   "src": [
+    "fy25",
+    "fx"
+   ]
+  },
+  {
+   "label": "2025 財年淨利",
+   "value": "70.3 億美元",
+   "note": "62.2 億歐元，年增 6.0%",
+   "src": [
+    "fy25",
+    "fx"
+   ]
+  },
+  {
+   "label": "線上占營收",
+   "value": "26.8%",
+   "note": "2025 財年約 107 億歐元，年增 4.8%",
+   "src": [
+    "fy25"
+   ]
+  },
+  {
+   "label": "門市",
+   "value": "5,463 家",
+   "note": "2026 年 10 月底，一年少 64 家，總坪數仍在增加",
+   "src": [
+    "r9m",
+    "fy25"
+   ]
+  },
+  {
+   "label": "員工",
+   "value": "16.3 萬人",
+   "note": "2026 年 1 月底，86% 在門市",
+   "src": [
+    "aa25"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "1,950 億美元",
+   "note": "2026-12-31，全球第 87",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "Inditex 從一間縫睡袍的工坊，長成全球最大的時裝零售集團。它靠兩件事拉開差距：把設計到上架縮到幾週，再用電腦與晶片掌握每件衣服在哪裡。2018 財年之後店數減少，營收照樣成長。",
+  "eras": [
+   {
+    "years": "1963–1984",
+    "title": "一件睡袍起家，1975 年開出第一家 Zara",
+    "body": "Amancio Ortega 十幾歲就在拉科魯尼亞的襯衫店送貨。他用便宜布料仿做一款昂貴的睡袍，和兄姊在廚房餐桌上縫，頭一個客戶就是老東家。1963 年他成立工廠 Confecciones GOA，替別家店做衣服。1975 年 5 月，第一家 Zara 在市中心開幕，原本想叫 Zorba，名字已經被別人登記走。",
+    "src": [
+     "fu",
+     "ara",
+     "hist"
+    ]
+   },
+   {
+    "years": "1985–2000",
+    "title": "成立 Inditex，用電腦把上架時間縮到兩週",
+    "body": "電腦專家 José María Castellano 在 1984 年加入，建起連接門市與工廠的庫存系統，新款從設計到上架只要 10 到 15 天。1985 年，控股公司 Inditex 成立。1988 年在葡萄牙波多開出第一家海外店，接著進紐約與巴黎。1990 年代創立 Pull&Bear 與 Bershka，並買進 Massimo Dutti 與 Stradivarius。",
+    "src": [
+     "fu",
+     "hist",
+     "wiki"
+    ]
+   },
+   {
+    "years": "2001–2010",
+    "title": "股票上市，店數衝到 5,000 家",
+    "body": "2001 年 5 月在馬德里上市，每股 14.7 歐元，首日漲 22%。2003 年推出 Zara Home，2004 年在香港開出第 2,000 家店，2010 年第 5,000 家店落腳羅馬。Pablo Isla 從 2005 年起掌管公司。Zara 到 2010 年 9 月才開網路商店，先賣西班牙、英國、葡萄牙、義大利、德國與法國。",
+    "src": [
+     "ipo",
+     "wiki",
+     "hist"
+    ]
+   },
+   {
+    "years": "2011–2021",
+    "title": "替衣服裝上晶片，關小店、開大店",
+    "body": "2014 年起，Zara 把 RFID 晶片裝進防盜扣，2020 財年推到所有品牌，門市與網購從此共用一份庫存。店數在 2018 財年底有 7,490 家，之後關小留大。2020 年遇上疫情停業，那個財年營收少 28%、淨利少七成，線上卻成長 77%。公司兩年內收掉約 1,300 家店。",
+    "src": [
+     "rfid",
+     "fy20",
+     "fy18",
+     "fy21"
+    ]
+   },
+   {
+    "years": "2022–2026",
+    "title": "第二代接班，獲利連四年創新高",
+    "body": "創辦人的女兒 Marta Ortega 在 2022 年 4 月接任董事長。公司退出俄羅斯，把五百多家店的生意賣給阿聯的 Daher 集團，再拿 18 億歐元擴建物流中心。2025 財年淨利 62.2 億歐元，連續四年新高。2026 年 8 月，Bershka 開出美國第一家店，Lefties 也在英國開張。",
+    "src": [
+     "gov",
+     "rus",
+     "rec",
+     "log",
+     "bus",
+     "leftuk"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "1963",
+    "title": "成立 Confecciones GOA，做女用睡袍",
+    "body": "GOA 是創辦人姓名縮寫倒過來寫。早期產品還有家居服與內衣，賣給當地服飾店。",
+    "kind": "founding",
+    "src": [
+     "hist",
+     "ara",
+     "fu"
+    ]
+   },
+   {
+    "date": "1975-05",
+    "title": "第一家 Zara 在拉科魯尼亞開幕",
+    "body": "地點在 Juan Flórez 街 64 至 66 號，離他少年時送貨的襯衫店約 200 公尺。",
+    "kind": "founding",
+    "src": [
+     "ara",
+     "hist"
+    ]
+   },
+   {
+    "date": "1985",
+    "title": "Inditex 成立，統整旗下公司",
+    "body": "全名的意思是「紡織設計工業」，把 Zara 與各家工廠收進同一個集團。",
+    "kind": "founding",
+    "src": [
+     "wiki",
+     "hist"
+    ]
+   },
+   {
+    "date": "1988",
+    "title": "在葡萄牙波多開出第一家海外店",
+    "body": "隔年進美國，1990 年進法國。",
+    "kind": "infra",
+    "src": [
+     "hist",
+     "fu"
+    ]
+   },
+   {
+    "date": "1991",
+    "title": "創立 Pull&Bear，買進 Massimo Dutti",
+    "body": "先買下 Massimo Dutti 的 65%，1995 年取得全部股權。",
+    "kind": "deal",
+    "src": [
+     "wiki",
+     "fu"
+    ]
+   },
+   {
+    "date": "1998",
+    "title": "推出年輕品牌 Bershka",
+    "body": "後來成為集團第二大品牌，2025 財年營收 32.9 億歐元。",
+    "kind": "product",
+    "src": [
+     "wiki",
+     "fy25"
+    ]
+   },
+   {
+    "date": "1999-11-12",
+    "title": "1.08 億歐元買下 Stradivarius 九成股權",
+    "body": "賣方是加泰隆尼亞的 Triquell 家族，當時約有一百家店。",
+    "kind": "deal",
+    "src": [
+     "strad"
+    ]
+   },
+   {
+    "date": "2001-05-23",
+    "title": "在馬德里證交所上市",
+    "body": "每股 14.7 歐元，首日上漲 22%。同年推出內衣品牌 Oysho。",
+    "kind": "finance",
+    "src": [
+     "ipo",
+     "hist"
+    ]
+   },
+   {
+    "date": "2003",
+    "title": "推出 Zara Home",
+    "body": "賣寢具、餐具與家飾，把 Zara 的換貨節奏搬到居家用品。",
+    "kind": "product",
+    "src": [
+     "hist",
+     "wiki"
+    ]
+   },
+   {
+    "date": "2005",
+    "title": "Pablo Isla 接任執行長",
+    "body": "他掌管公司到 2021 年底，後來轉任雀巢董事長。",
+    "kind": "people",
+    "src": [
+     "wiki",
+     "comm"
+    ]
+   },
+   {
+    "date": "2010-09",
+    "title": "Zara 開始在網路上賣衣服",
+    "body": "首批是歐洲六國，隔年擴到美國。",
+    "kind": "product",
+    "src": [
+     "wiki"
+    ]
+   },
+   {
+    "date": "2011",
+    "title": "進入台灣、澳洲與南非",
+    "body": "台灣首間旗艦店在台北 101。澳洲店開張後，版圖橫跨五大洲。",
+    "kind": "infra",
+    "src": [
+     "wz",
+     "wiki",
+     "tw"
+    ]
+   },
+   {
+    "date": "2014-07",
+    "title": "宣布所有 Zara 門市改用 RFID",
+    "body": "當時已有 22 國、700 多家店使用，之後每年增加約 500 家。",
+    "kind": "infra",
+    "src": [
+     "rfid"
+    ]
+   },
+   {
+    "date": "2020",
+    "title": "疫情停業，淨利少掉七成",
+    "body": "2020 財年營收 204 億歐元，年減 28%，第一季還虧損 4.09 億歐元。",
+    "kind": "finance",
+    "src": [
+     "fy20"
+    ]
+   },
+   {
+    "date": "2021-11-29",
+    "title": "Óscar García Maceiras 出任執行長",
+    "body": "他同年稍早才以法務長身分加入。Marta Ortega 則在隔年 4 月接任董事長。",
+    "kind": "people",
+    "src": [
+     "gov"
+    ]
+   },
+   {
+    "date": "2022-10-25",
+    "title": "同意把俄羅斯事業賣給 Daher 集團",
+    "body": "俄烏戰爭爆發後停業，提列 2.16 億歐元準備。買方旗下的 Azadea 是中東加盟夥伴。",
+    "kind": "deal",
+    "src": [
+     "rus"
+    ]
+   },
+   {
+    "date": "2024-03",
+    "title": "兩年 18 億歐元，擴建四座物流設施",
+    "body": "包括薩拉戈薩的新中心，以及荷蘭 Lelystad 的擴建。",
+    "kind": "infra",
+    "src": [
+     "log"
+    ]
+   },
+   {
+    "date": "2025-08",
+    "title": "薩拉戈薩第二座物流中心開始出貨",
+    "body": "總投資約 6 億歐元，有六座自動倉與 113 個卡車碼頭。",
+    "kind": "infra",
+    "src": [
+     "zar"
+    ]
+   },
+   {
+    "date": "2026-03-11",
+    "title": "年度淨利首度超過 60 億歐元",
+    "body": "2025 財年淨利 62.2 億歐元，每股發 1.75 歐元股利。",
+    "kind": "finance",
+    "src": [
+     "fy25",
+     "rec"
+    ]
+   },
+   {
+    "date": "2026-08-07",
+    "title": "Bershka 在美國開出第一家店",
+    "body": "地點在邁阿密的 Aventura 購物中心，同年 3 月也進了巴西。",
+    "kind": "infra",
+    "src": [
+     "bus",
+     "h1"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2008-12-31",
+   "value": 0.038,
+   "note": "金融海嘯那年底，和前一年幾乎持平",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2012-12-31",
+   "value": 0.087,
+   "note": "一年漲 70%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2015-12-31",
+   "value": 0.118,
+   "note": "年底市值首度超過 1,100 億美元",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2022-12-31",
+   "value": 0.083,
+   "note": "退出俄羅斯那年底，一年少 27%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2023-12-31",
+   "value": 0.136,
+   "note": "獲利創新高，一年漲 63%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2026-08-22",
+   "value": 0.212,
+   "note": "每週資料裡的最高點",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "value": 0.195,
+   "note": "比 2025 年底少約 5%",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "財年從 2 月 1 日到隔年 1 月 31 日，FY2025 是 2025 年 2 月到 2026 年 1 月。財報以歐元編製，美元是自行換算，用美國聯準會 G.5A 的當年平均匯率，1 歐元兌美元依序為 1.1096、1.1072、1.1301、1.1817、1.1194、1.1410、1.1830、1.0534、1.0817、1.0820、1.1306。淨利是歸屬母公司的數字。2025 年歐元升值，美元成長率比歐元高；說明文字裡的年增率一律以歐元計。最新一季用 2026 年 8 至 10 月的日平均匯率 1.1432 換算。",
+  "rows": [
+   {
+    "fy": "FY2015",
+    "revenue": 231.9,
+    "netIncome": 31.9
+   },
+   {
+    "fy": "FY2016",
+    "revenue": 258.1,
+    "netIncome": 35.0
+   },
+   {
+    "fy": "FY2017",
+    "revenue": 286.3,
+    "netIncome": 38.1
+   },
+   {
+    "fy": "FY2018",
+    "revenue": 309.0,
+    "netIncome": 40.7
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 316.6,
+    "netIncome": 40.7
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 232.8,
+    "netIncome": 12.6
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 327.9,
+    "netIncome": 38.4
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 343.1,
+    "netIncome": 43.5
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 388.8,
+    "netIncome": 58.2
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 418.0,
+    "netIncome": 63.5
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 450.7,
+    "netIncome": 70.3
+   }
+  ],
+  "src": [
+   "ar15",
+   "fy17",
+   "fy18",
+   "aa19",
+   "fy20",
+   "aa21",
+   "aa23",
+   "fy24",
+   "fy25",
+   "fx",
+   "fx2",
+   "fx3"
+  ]
+ },
+ "latestQuarter": {
+  "label": "FY2026 Q3（2026-08 至 10）",
+  "revenue": 123.1,
+  "yoy": 9.7,
+  "netIncome": 22.9,
+  "grossMargin": 62.2,
+  "opMargin": 24.0,
+  "src": [
+   "r9m",
+   "fx4"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依品牌",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "Zara、Zara Home 與 Lefties",
+     "value": 317.1,
+     "prev": 300.6,
+     "desc": "公司把三個品牌合併公布。以歐元計只成長 1.0%，占營收七成，店數也減少。"
+    },
+    {
+     "name": "Bershka",
+     "value": 37.2,
+     "prev": 31.7,
+     "desc": "賣給十幾、二十歲的客人，以歐元計成長 12.2%，是第二大品牌。"
+    },
+    {
+     "name": "Stradivarius",
+     "value": 33.9,
+     "prev": 28.8,
+     "desc": "年輕女裝，以歐元計成長 12.7%，稅前獲利率 23.6%，是各品牌最高。"
+    },
+    {
+     "name": "Pull&Bear",
+     "value": 28.8,
+     "prev": 26.7,
+     "desc": "街頭休閒服，以歐元計成長 3.1%，稅前獲利從 4.58 億降到 4.22 億歐元。"
+    },
+    {
+     "name": "Massimo Dutti",
+     "value": 22.8,
+     "prev": 21.2,
+     "desc": "價位較高的上班與休閒服，以歐元計成長 3.0%，店數少了 17 家。"
+    },
+    {
+     "name": "Oysho",
+     "value": 10.9,
+     "prev": 9.0,
+     "desc": "從內衣轉做運動服，以歐元計成長 15.5%，是 2025 財年成長最快的品牌。"
+    }
+   ],
+   "note": "兩年分別以 1.1306 與 1.0820 美元兌 1 歐元換算。",
+   "src": [
+    "fy25",
+    "fx"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依客戶所在地",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "歐洲（西班牙以外）",
+     "value": 243.2,
+     "prev": 223.5,
+     "desc": "占營收一半以上，以歐元計成長 4.1%，法國、義大利與波蘭的店最多。"
+    },
+    {
+     "name": "美洲",
+     "value": 78.8,
+     "prev": 76.2,
+     "desc": "以歐元計少 1.0%，被匯率拖累。美國從 2021 年起是西班牙以外最大的市場。"
+    },
+    {
+     "name": "西班牙",
+     "value": 76.4,
+     "prev": 67.4,
+     "desc": "以歐元計成長 8.4%，是最大的單一市場，2026 年 1 月底有 1,025 家店。"
+    },
+    {
+     "name": "亞洲與其他地區",
+     "value": 52.3,
+     "prev": 50.9,
+     "desc": "以歐元計少 1.7%。扣除匯率後，公司說各地區都成長。中國大陸有 111 家店。"
+    }
+   ],
+   "note": "用年報的地區營收換算；公司簡報另有一組含加盟店零售額的占比，數字略有不同。",
+   "src": [
+    "aa25",
+    "fy25",
+    "tfy",
+    "fy21",
+    "fx"
+   ]
+  },
+  {
+   "id": "channel",
+   "title": "依通路",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "門市與加盟",
+     "value": 329.7,
+     "prev": 307.6,
+     "desc": "總營收扣掉線上得出。店數少 103 家，賣場面積反而增加 1.5%。"
+    },
+    {
+     "name": "線上",
+     "value": 121.0,
+     "prev": 110.4,
+     "desc": "以歐元計成長 4.8%，占 26.8%。2018 財年只占 12%。"
+    }
+   ],
+   "note": "線上營收公司只公布到一位小數（107 億與 102 億歐元），換算後為約數。",
+   "src": [
+    "fy25",
+    "fy24",
+    "fy18",
+    "fx"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "Zara",
+   "tag": "主力品牌",
+   "body": "1975 年創立，女裝、男裝、童裝都做，也賣鞋包與美妝。2026 年 10 月底有 1,489 家店，一年少 39 家。2025 年 12 月推出 AI 試穿，客人用自拍照生成分身，看衣服穿起來的樣子，兩個多月用了 700 萬次。",
+   "stat": {
+    "value": "317.1 億美元",
+    "label": "2025 財年營收（含 Zara Home 與 Lefties）"
+   },
+   "src": [
+    "r9m",
+    "fy25",
+    "hist",
+    "fx"
+   ]
+  },
+  {
+   "name": "Bershka",
+   "tag": "年輕潮流",
+   "body": "1998 年創立，店內用音樂、螢幕與燈光營造氣氛。會員計畫 MMBRS 在 18 個市場有超過 4,000 萬人。2026 年先後進入巴西與美國，上半年營收以歐元計成長 16.7%。",
+   "stat": {
+    "value": "37.2 億美元",
+    "label": "2025 財年營收"
+   },
+   "src": [
+    "wiki",
+    "agm",
+    "chain",
+    "fy25",
+    "fx"
+   ]
+  },
+  {
+   "name": "Stradivarius",
+   "tag": "年輕女裝",
+   "body": "原是加泰隆尼亞的家族品牌，1999 年被 Inditex 買下，第二代 Jordi Triquell 仍在帶領。2026 年 10 月底有 842 家店，上半年營收以歐元計成長 18.5%，2025 財年資本報酬率 72%，居各品牌之首。",
+   "stat": {
+    "value": "33.9 億美元",
+    "label": "2025 財年營收"
+   },
+   "src": [
+    "strad",
+    "gov",
+    "r9m",
+    "chain",
+    "fy25",
+    "fx"
+   ]
+  },
+  {
+   "name": "Pull&Bear",
+   "tag": "街頭休閒",
+   "body": "1991 年創立，賣 T 恤、牛仔褲與連帽衣這類街頭穿搭。2026 年 10 月底有 786 家店，同年進丹麥。2025 財年稅前獲利少了 8%，2026 上半年營收以歐元計成長 8.9%。",
+   "stat": {
+    "value": "28.8 億美元",
+    "label": "2025 財年營收"
+   },
+   "src": [
+    "wiki",
+    "r9m",
+    "fy25",
+    "h1",
+    "agm",
+    "fx"
+   ]
+  },
+  {
+   "name": "Massimo Dutti",
+   "tag": "質感男女裝",
+   "body": "名字聽起來像義大利人，其實是西班牙品牌，1991 年起併入集團。走較高價位的西裝、大衣與針織。2026 年 11 月前後在紐約 SoHo 開旗艦店，是美國第二家，也首度進入丹麥與挪威。",
+   "stat": {
+    "value": "22.8 億美元",
+    "label": "2025 財年營收"
+   },
+   "src": [
+    "wiki",
+    "t9m",
+    "fy25",
+    "agm",
+    "fx"
+   ]
+  },
+  {
+   "name": "Oysho",
+   "tag": "運動與居家服",
+   "body": "2001 年以內衣起家，近年改以瑜伽、跑步等運動服為主，並經營跑團與課程社群。2025 年在德國與荷蘭開出首店。2026 上半年營收以歐元計成長 21.3%，是集團最快，規模仍最小。",
+   "stat": {
+    "value": "10.9 億美元",
+    "label": "2025 財年營收"
+   },
+   "src": [
+    "hist",
+    "tfy",
+    "agm",
+    "chain",
+    "fy25",
+    "fx"
+   ]
+  },
+  {
+   "name": "Zara Home",
+   "tag": "居家用品",
+   "body": "2003 年創立，賣寢具、餐具、家具與香氛。公司把營收併在 Zara 裡，不單獨公布。2026 年在愛爾蘭與挪威開出首店，都柏林是其中一家。台灣有 2 家。",
+   "stat": {
+    "value": "372 家",
+    "label": "2026 年 10 月底門市"
+   },
+   "src": [
+    "hist",
+    "r9m",
+    "t9m",
+    "fy25"
+   ]
+  },
+  {
+   "name": "Lefties",
+   "tag": "低價品牌",
+   "body": "早年是 Zara 的出清店，名字取自「剩貨」，現在有自己的設計與居家線。一年內多開 18 家，是集團唯一店數增加的品牌。2026 年 8 月進英國，首店在利物浦，正面對上 Primark。",
+   "stat": {
+    "value": "8.1 億美元",
+    "label": "2025 財年營收（旗下公司帳上 7.18 億歐元）"
+   },
+   "src": [
+    "left",
+    "lefth",
+    "leftuk",
+    "r9m",
+    "wiki",
+    "fx"
+   ]
+  },
+  {
+   "name": "網路商店與 App",
+   "tag": "電商",
+   "body": "賣到 215 個市場，比有實體店的國家多一倍以上。網購可到店取貨，有些門市設自動取貨倉，兩小時內就能領。App 也能查某件衣服掛在店裡哪一區，或預約試衣間。",
+   "stat": {
+    "value": "121.0 億美元",
+    "label": "2025 財年線上營收"
+   },
+   "src": [
+    "fy25",
+    "r9m",
+    "fifth",
+    "tw",
+    "fx"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "2026 年 1 月底有 163,047 人，其中 14 萬人在門市，1.2 萬人在總部與各品牌辦公室，1.1 萬人在工廠與物流。約三分之一在西班牙。店數比 2018 財年少四分之一，員工只少 6%。",
+  "headcount": [
+   {
+    "year": "2011",
+    "count": 109512,
+    "src": [
+     "ar15"
+    ]
+   },
+   {
+    "year": "2012",
+    "count": 120314,
+    "src": [
+     "ar15"
+    ]
+   },
+   {
+    "year": "2013",
+    "count": 128313,
+    "src": [
+     "ar15"
+    ]
+   },
+   {
+    "year": "2014",
+    "count": 137054,
+    "src": [
+     "ar15"
+    ]
+   },
+   {
+    "year": "2015",
+    "count": 152854,
+    "src": [
+     "ar15"
+    ]
+   },
+   {
+    "year": "2016",
+    "count": 162450,
+    "src": [
+     "fy17"
+    ]
+   },
+   {
+    "year": "2017",
+    "count": 171839,
+    "src": [
+     "fy17"
+    ]
+   },
+   {
+    "year": "2018",
+    "count": 174386,
+    "src": [
+     "aa19"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 176611,
+    "src": [
+     "aa19"
+    ]
+   },
+   {
+    "year": "2020",
+    "count": 144116,
+    "src": [
+     "aa21"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 165042,
+    "src": [
+     "aa21"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 164997,
+    "src": [
+     "aa23"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 161281,
+    "src": [
+     "aa23"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 162083,
+    "src": [
+     "aa25"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 163047,
+    "src": [
+     "aa25"
+    ]
+   }
+  ],
+  "headcountNote": "各財年底（隔年 1 月 31 日）人數，含共同控制公司。2020 財年底正值各國封城，人數明顯較低。",
+  "points": [
+   {
+    "title": "西班牙店員三年加薪約 12%",
+    "body": "2026 年 6 月和工會 CCOO、UGT 簽約，2026 到 2028 年每年調 4%，追溯到 1 月。全職店員的保障年薪 2026 年是 19,841 到 27,005 歐元，依年資與職級分四級。",
+    "src": [
+     "wage"
+    ]
+   },
+   {
+    "title": "業績獎金最高 1,500 歐元",
+    "body": "2026 年 2 月，西班牙近 3 萬名店員都領到獎金，全職 530 到 1,500 歐元。工會認為應該改成固定的分紅，不要只看業績達標率。",
+    "src": [
+     "bon"
+    ]
+   },
+   {
+    "title": "黑色星期五在歐洲各地抗議",
+    "body": "2025 年 11 月，歐洲職工委員會的工會在十多個城市示威，要求把獲利分給基層。西班牙工會說店裡人手變少，許多人每週只排 12 到 16 小時。",
+    "src": [
+     "ara"
+    ]
+   },
+   {
+    "title": "73% 是女性，高層只有四分之一",
+    "body": "女性占員工 73%，占管理職 76%。到了最高層，23 位高階主管只有 6 位是女性，占 26%，2019 年時是 19%。董事會則是男女各半。",
+    "src": [
+     "drv",
+     "gov",
+     "agm2"
+    ]
+   },
+   {
+    "title": "八成職缺由內部升任",
+    "body": "2025 財年有 9,100 人升遷，補上 80% 的職缺。公司一年辦了 340 萬小時訓練。平均年薪是 31,750 歐元，員工來自 174 個國籍。",
+    "src": [
+     "fy25",
+     "drv"
+    ]
+   },
+   {
+    "title": "Zara 女裝兩個月換了兩次主管",
+    "body": "在公司四十多年的女裝總監 Beatriz Padín 於 2026 年 7 月離開，由 Alfredo Ferro 接手設計。9 月又傳出主力線 Zara Woman 改由 Marta Andreia Rodrigues 帶領。",
+    "src": [
+     "zw"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Marta Ortega Pérez",
+    "role": "董事長（非執行）",
+    "note": "創辦人的女兒，2007 年加入，做過 Zara 女裝設計，2022 年 4 月接任",
+    "src": [
+     "gov"
+    ]
+   },
+   {
+    "name": "Óscar García Maceiras",
+    "role": "執行長",
+    "note": "西班牙國家律師出身，待過桑坦德銀行，2021 年以法務長身分加入",
+    "src": [
+     "gov"
+    ]
+   },
+   {
+    "name": "Andrés Sánchez Iglesias",
+    "role": "財務長",
+    "note": "2025 年 5 月接任，主持季度法說會，向分析師說明運費與庫存",
+    "src": [
+     "gov",
+     "t9m"
+    ]
+   },
+   {
+    "name": "Ignacio Fernández Fernández",
+    "role": "企業長",
+    "note": "做過稅務稽查官，2001 年加入，當了十多年財務長，2025 年 5 月轉任",
+    "src": [
+     "gov",
+     "comm"
+    ]
+   },
+   {
+    "name": "Óscar Pérez Marcote",
+    "role": "Zara 總監",
+    "note": "1988 年加入，帶過 Bershka，2011 年起管 Zara，是創辦人妻子的弟兄",
+    "src": [
+     "comm",
+     "gov"
+    ]
+   },
+   {
+    "name": "Antonio Flórez de la Fuente",
+    "role": "Bershka 總監",
+    "note": "管理委員會成員，負責集團第二大品牌，2026 年帶它進美國與巴西",
+    "src": [
+     "gov",
+     "bus"
+    ]
+   },
+   {
+    "name": "Amancio Ortega",
+    "role": "創辦人、董事",
+    "note": "1936 年生，透過兩家控股公司持有 59.3% 股份，2011 年交出董事長",
+    "src": [
+     "gov",
+     "ara",
+     "wiki"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "labels": {
+   "title": "一件衣服的路",
+   "upstream": "上游：工廠、布料與技術",
+   "downstream": "下游：賣到誰手上",
+   "customers": "通路與合作夥伴",
+   "local": "跟台灣的關係"
+  },
+  "intro": "Inditex 自家只有少數工廠，多數衣服由 49 個市場的 6,684 座外部工廠製作，六成在亞洲。流行款找西班牙附近的工廠趕工，基本款提早半年在亞洲下單。成品集中送到西班牙與荷蘭的物流中心，再發往各國。最大的變數是運輸。",
+  "upstream": [
+   {
+    "name": "土耳其的成衣廠",
+    "country": "土耳其",
+    "tier": "近岸成衣",
+    "body": "2023 年有 186 家供應商、847 座成衣廠，約 33 萬名工人，在近岸產地裡規模最大。",
+    "src": [
+     "src23"
+    ]
+   },
+   {
+    "name": "摩洛哥的成衣廠",
+    "country": "摩洛哥",
+    "tier": "近岸成衣",
+    "body": "2023 年有 216 家供應商，比前一年多 18%，共 348 座成衣廠，負責要趕時間的款式。",
+    "src": [
+     "src23",
+     "hbs"
+    ]
+   },
+   {
+    "name": "西班牙與葡萄牙的成衣廠",
+    "country": "西班牙、葡萄牙",
+    "tier": "近岸成衣",
+    "body": "離總部最近，2023 年分別有 138 家與 114 家供應商，西班牙的工廠數一年少了 17%。",
+    "src": [
+     "src23"
+    ]
+   },
+   {
+    "name": "Inditex 自家工廠",
+    "country": "西班牙",
+    "tier": "近岸成衣",
+    "body": "年報列出八家紡織製造子公司，都在拉科魯尼亞，創業時的 Confecciones Goa 也在名單上。",
+    "src": [
+     "aa25"
+    ]
+   },
+   {
+    "name": "中國的成衣廠",
+    "country": "中國",
+    "tier": "亞洲成衣",
+    "body": "2023 年有 367 家供應商、1,304 座成衣廠，約 58 萬名工人，是亞洲供應商最多的國家。",
+    "src": [
+     "src23"
+    ]
+   },
+   {
+    "name": "孟加拉的成衣廠",
+    "country": "孟加拉",
+    "tier": "亞洲成衣",
+    "body": "2023 年有 150 家供應商、273 座成衣廠，廠內工人合計約 97 萬人，多做大量的基本款。",
+    "src": [
+     "src23"
+    ]
+   },
+   {
+    "name": "Tempe",
+    "country": "西班牙",
+    "tier": "鞋類",
+    "body": "各品牌的鞋子都由它設計與供貨，Inditex 持有一半股份。2025 財年營收約 17.8 億美元。",
+    "src": [
+     "aa25",
+     "tempe",
+     "fx"
+    ]
+   },
+   {
+    "name": "Sensormatic（泰科）",
+    "country": "美國",
+    "tier": "晶片與系統",
+    "body": "供應結合防盜與 RFID 的硬標籤，2014 年起用在 Zara，拆下後清潔、測試再送回工廠使用。",
+    "src": [
+     "rfid2"
+    ]
+   },
+   {
+    "name": "巴斯夫（BASF）",
+    "country": "德國",
+    "tier": "回收材料",
+    "body": "和 Inditex 推出全用廢棄紡織品做成的尼龍 loopamid，2024 年 Zara 拿來做外套。",
+    "src": [
+     "basf"
+    ]
+   },
+   {
+    "name": "Infinited Fiber",
+    "country": "芬蘭",
+    "tier": "回收材料",
+    "body": "把舊棉布變成類似棉花的新纖維。Inditex 在 2024 年初取得 11% 股份，也承諾採購。",
+    "src": [
+     "galy",
+     "next"
+    ]
+   },
+   {
+    "name": "Ambercycle",
+    "country": "美國",
+    "tier": "回收材料",
+    "body": "用舊聚酯衣物做成新聚酯 Cycora。2023 年簽三年採購約，金額超過 7,000 萬歐元。",
+    "src": [
+     "amb"
+    ]
+   },
+   {
+    "name": "聚陽",
+    "country": "台灣",
+    "tier": "亞洲成衣",
+    "body": "1111 人力銀行引用的公司資料，把 Zara 列為主要客戶之一；工廠在越南、印尼、柬埔寨與菲律賓。",
+    "src": [
+     "mk"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "自營門市",
+    "country": "全球",
+    "body": "2026 年 1 月底有 4,310 家。自營通路占門市營收的 86%，其餘是加盟店。",
+    "src": [
+     "fy25"
+    ]
+   },
+   {
+    "name": "網路商店",
+    "country": "215 個市場",
+    "body": "2025 財年約 121 億美元，占營收 26.8%，和門市共用同一份庫存。",
+    "src": [
+     "fy25",
+     "aa25",
+     "r9m",
+     "fx"
+    ]
+   },
+   {
+    "name": "Azadea",
+    "country": "黎巴嫩",
+    "body": "中東加盟夥伴，1998 年起合作，2026 年 2 月一起進伊拉克。沙烏地阿拉伯店最多，有 163 家。",
+    "src": [
+     "rus",
+     "rte",
+     "iraq"
+    ]
+   },
+   {
+    "name": "Trent",
+    "country": "印度",
+    "body": "持有 Zara 與 Massimo Dutti 印度公司各兩成股份，印度共有 25 家 Inditex 門市。",
+    "src": [
+     "aa25",
+     "fy25"
+    ]
+   },
+   {
+    "name": "樂天購物",
+    "country": "南韓",
+    "body": "持有 Zara 南韓公司兩成股份。南韓有 30 家 Zara，連同其他品牌共 45 家店。",
+    "src": [
+     "aa25",
+     "fy25"
+    ]
+   },
+   {
+    "name": "二手平台 Zara Pre-Owned",
+    "country": "17 個市場",
+    "body": "客人可以轉賣、捐出或送修舊的 Zara，2022 年從英國開始，2024 年進美國。",
+    "src": [
+     "drv",
+     "wz"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "設計",
+    "body": "集團有 700 多名設計師，看門市回報與銷售數字決定新款，季中也一直出新圖。",
+    "place": "阿爾泰修",
+    "src": [
+     "agm",
+     "aa25",
+     "hbs"
+    ]
+   },
+   {
+    "title": "備布與染色",
+    "body": "白胚布先織好備著，等款式確定才染色，省下織布這段最花時間的工。",
+    "place": "西班牙與鄰近國家",
+    "src": [
+     "hbs2"
+    ]
+   },
+   {
+    "title": "裁剪與縫製",
+    "body": "急單交給西班牙、葡萄牙、摩洛哥與土耳其的工廠，先做小批量試水溫。",
+    "place": "近岸產地",
+    "src": [
+     "hbs",
+     "aa25"
+    ]
+   },
+   {
+    "title": "物流中心分貨",
+    "body": "每件衣服的標籤寫入編號，掛裝與摺裝分開，用自動倉與輸送線分給各店。",
+    "place": "薩拉戈薩、阿爾泰修等",
+    "src": [
+     "rfid2",
+     "zar"
+    ]
+   },
+   {
+    "title": "上架",
+    "body": "店長每週下單兩次，貨兩天內送到。店員拿讀取器掃過紙箱就點收完畢。",
+    "place": "各國門市",
+    "src": [
+     "hbs2",
+     "rfid"
+    ]
+   },
+   {
+    "title": "回報與追加",
+    "body": "客人的反應每天傳回總部，賣得好的款式追加，賣不動的就停做。",
+    "place": "門市到總部",
+    "src": [
+     "aa25",
+     "wz"
+    ]
+   }
+  ],
+  "stepsProduct": "一件季中追加的 Zara 洋裝",
+  "taiwan": {
+   "body": "Zara 在 2011 年進台灣，首間旗艦店在台北 101，2022 年改裝成兩層樓、約 500 坪，加入自助結帳與智慧更衣室。2026 年 1 月底，Inditex 在台灣有 19 家店：Zara 9 家，Pull&Bear 與 Massimo Dutti 各 3 家，Bershka 與 Zara Home 各 2 家。供應端則有成衣廠聚陽，公司資料把 Zara 列為客戶。",
+   "src": [
+    "tw",
+    "bt",
+    "fy25",
+    "mk"
+   ]
+  },
+  "risk": "衣服從亞洲工廠到歐洲物流中心，路上最容易出狀況。2026 年中東戰事打亂運輸，公司改用多種運輸方式確保門市不缺貨，代價是前三季營業費用成長 9.1%，快過營收的 8.4%。公司預告第四季的成本還會受影響。"
+ },
+ "strengths": [
+  {
+   "title": "獲利率遠高於同業",
+   "body": "2025 財年營業利益率 20.1%，毛利率 58.3%。H&M 同期的營業利益率是 8.1%。衣服多以原價賣掉，折扣少。",
+   "src": [
+    "fy25",
+    "hm",
+    "tfy"
+   ]
+  },
+  {
+   "title": "沒有銀行借款，現金充裕",
+   "body": "2026 年 10 月底淨現金 115 億歐元，約 132 億美元。2025 財年發出 52 億歐元股利，仍靠營運現金付清投資。",
+   "src": [
+    "r9m",
+    "fy25",
+    "fx4"
+   ]
+  },
+  {
+   "title": "店少了，賣得更多",
+   "body": "到 2025 財年為止的三年，店數少 6%，營收多 22%，賣場面積多 6%。關小店、開大店，再用網路補上。",
+   "src": [
+    "fy25"
+   ]
+  },
+  {
+   "title": "年輕品牌接棒成長",
+   "body": "2026 上半年 Oysho 成長 21%，Stradivarius 18.5%，Bershka 16.7%，都比 Zara 的 4.8% 快，各自只占營收不到一成。",
+   "src": [
+    "chain",
+    "h1"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "Zara 自己變慢了",
+   "body": "Zara 加上 Zara Home、Lefties 占營收七成，2025 財年以歐元計只成長 1.0%，2026 上半年 4.8%，是各品牌最慢。",
+   "src": [
+    "fy25",
+    "chain"
+   ]
+  },
+  {
+   "title": "運費與庫存一起上升",
+   "body": "2026 年 10 月底庫存比一年前多 13%，高於營收的 8.4%。分析師在法說會追問是否要加大折扣，公司說庫存品質良好。",
+   "src": [
+    "r9m",
+    "t9m"
+   ]
+  },
+  {
+   "title": "空運讓減碳更難",
+   "body": "瑞士團體 Public Eye 整理年報，說 2024 財年運輸排放增加 10%，約 260 萬公噸，多半來自空運。公司目標是 2030 年總排放減 53%。",
+   "src": [
+    "air",
+    "drv"
+   ]
+  },
+  {
+   "title": "供應鏈的勞動爭議",
+   "body": "Inditex 不公開完整供應商名單。法國檢方 2021 年曾調查它是否得利於維吾爾人強迫勞動，2023 年以沒有管轄權停辦；公司否認指控。",
+   "src": [
+    "nolist",
+    "uy"
+   ]
+  },
+  {
+   "title": "客戶資料從外包商外洩",
+   "body": "2026 年 4 月，前技術供應商遭駭，約 19.7 萬個 Zara 客戶信箱連同購買與客服紀錄流出。公司說不含姓名、密碼與付款資料。",
+   "src": [
+    "leak"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-09",
+   "title": "工會反對把兩座新物流中心賣掉外包",
+   "body": "CCOO 說 Inditex 要把薩貢托替 Bershka 與 Tempe 蓋的兩座中心賣給第三方經營，擔心波及其他 13 座。",
+   "src": [
+    "sag"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "前三季營收首度超過 300 億歐元",
+   "body": "營收 305.3 億歐元，年增 8.4%；淨利 49.8 億歐元。單季淨利第一次超過 20 億歐元，費用增加得比營收快。",
+   "src": [
+    "r9m"
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "title": "紐約第五大道旗艦店整修後重開",
+   "body": "整修七個月，由 Zara 自家的建築團隊設計。這是美國第一家裝上自動辨識與分揀系統的 Zara。",
+   "src": [
+    "fifth"
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "title": "投入 5,000 萬美元，幫供應商減碳",
+   "body": "和世界銀行旗下的國際金融公司合作，基金目標 4 億美元，借錢給紡織廠換設備、裝再生能源與省水。",
+   "src": [
+    "dtafs"
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "title": "John Galliano 首個 Zara 系列開賣",
+   "body": "兩年合作的第一波，拿 Zara 的舊款重新剪裁，售價 29.99 到 999.99 美元。",
+   "src": [
+    "gal",
+    "gal2"
+   ]
+  },
+  {
+   "date": "2026-09-09",
+   "title": "上半年獲利不如預期，股價跌 3.6%",
+   "body": "營收成長 7.6%，淨利成長 6.8%，第二季成本上升。執行長隔天說，2027 年底前在美國再做 20 個開店與改裝案。",
+   "src": [
+    "h1",
+    "us"
+   ]
+  },
+  {
+   "date": "2026-08-07",
+   "title": "Bershka 進美國，Lefties 進英國",
+   "body": "Bershka 首店在邁阿密的 Aventura 購物中心。同月 Lefties 在利物浦開張，10 月底前又在艾塞克斯開第二家。",
+   "src": [
+    "bus",
+    "leftuk",
+    "t9m"
+   ]
+  },
+  {
+   "date": "2026-07-07",
+   "title": "股東會通過新董事與高層加薪",
+   "body": "CaixaBank 前董事長 José Ignacio Goirigolzarri 進入董事會。執行長固定年薪從 2027 年起調到 295 萬歐元。",
+   "src": [
+    "agm2"
+   ]
+  }
+ ],
+ "sources": {
+  "r9m": {
+   "title": "Resultados Consolidados Nueve Meses 2026",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/fb224834-13f9-4a47-8315-5b862d7aba08/INDITEXResultados9M2026.pdf?t=1796191996920",
+   "date": "2026-12-02"
+  },
+  "t9m": {
+   "title": "Interim Nine Months 2026 – Conference Call Script",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/63c8ccd0-6da0-4b71-9605-02acd078a233/TranscriptQ32026.pdf?t=1796376052576",
+   "date": "2026-12-02"
+  },
+  "h1": {
+   "title": "Interim Half Year 2026 Results",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/cca26fd1-a685-41d6-82d4-10b3f30428f4/1H2026Results.pdf?t=1789724070914",
+   "date": "2026-09-09"
+  },
+  "fy25": {
+   "title": "FY2025 Results",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/1da2c9d1-dbca-49fb-9563-982a8a27fae6/INDITEXFullYear2025.pdf?t=1778165179176",
+   "date": "2026-03-11"
+  },
+  "tfy": {
+   "title": "Consolidated Results 2025 – Conference Call Script",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/1b357fb3-53ea-4844-b041-f17ec0e8b748/TranscriptMarch2026.pdf?t=1774267129609",
+   "date": "2026-03-11"
+  },
+  "aa25": {
+   "title": "Inditex Group Annual Report 2025 – Consolidated Annual Accounts",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/50ba1fc0-3862-4408-8da2-4f973f1be18e/AnnualAccountsDirectorsReportandAuditReportconsolidated.pdf?t=1785169856929",
+   "date": "2026-03-11"
+  },
+  "gov": {
+   "title": "Annual Corporate Governance Report 2025",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/bc056846-807b-4924-b11c-c85797226a7f/IAGC2025_ENG.pdf?t=1773251265953",
+   "date": "2026-03-11"
+  },
+  "fy24": {
+   "title": "FY2024 Results",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/16843322-c524-4f36-b84f-133989e4e569/INDITEXFullYear2024Results.pdf?t=1741760450878",
+   "date": "2025-03-12"
+  },
+  "aa23": {
+   "title": "Consolidated Annual Accounts Inditex Group 2023",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/d6fe6dfd-6e68-4fa7-a540-b187f3b582ba/Consolidated_Annual_Accounts_Inditex_Group%202023.pdf?t=1710505956773",
+   "date": "2024-03-13"
+  },
+  "aa21": {
+   "title": "2021 Inditex Consolidated Annual Accounts",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/5d3b3aec-3d72-41a0-9abd-275f2ac4a14c/2021%20Inditex%20Consolidated%20Annual%20Accounts.pdf?t=1682612310257",
+   "date": "2022-03-16"
+  },
+  "fy21": {
+   "title": "FY2021 Results",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/93666757-f5a8-462f-b08b-984998091ff1/full_results_2021.pdf?t=1655306476151",
+   "date": "2022-03-16"
+  },
+  "fy20": {
+   "title": "FY2020 Results",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/c262ff83-1c78-46fa-bacd-db62ac6c3c09/full_year_results_2020.pdf?t=1655306452218",
+   "date": "2021-03-10"
+  },
+  "aa19": {
+   "title": "2019 Annual Accounts, Management Report and Auditors Report of Inditex Group",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/884971c4-5be8-4442-b73f-c50e703be45f/2019_annual_accounts__management_report_and_auditors_report_of_inditex_group.pdf?t=1655305840304",
+   "date": "2020-03-18"
+  },
+  "fy18": {
+   "title": "FY2018 Results",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/97c5de11-791d-4b0a-ab21-edee58d08dd7/full_year_results_2018.pdf?t=1655306407238",
+   "date": "2019-03-13"
+  },
+  "fy17": {
+   "title": "FY2017 Results",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/87e8c61d-03ac-49e5-b81a-1f39424585ec/Full_year_2017_Results.pdf?t=1656930270922",
+   "date": "2018-03-14"
+  },
+  "ar15": {
+   "title": "Inditex Annual Report 2015",
+   "publisher": "Inditex（AnnualReports.com 收錄）",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/i/inditex_2015.pdf",
+   "date": null
+  },
+  "fx": {
+   "title": "Foreign Exchange Rates - G.5A Annual",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/g5a/current/",
+   "date": null
+  },
+  "fx2": {
+   "title": "Foreign Exchange Rates - G.5A Annual（2022 年 1 月版）",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/g5a/20220103/",
+   "date": "2022-01-03"
+  },
+  "fx3": {
+   "title": "Foreign Exchange Rates - G.5A Annual（2019 年 1 月版）",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/g5a/20190102/",
+   "date": "2019-01-02"
+  },
+  "fx4": {
+   "title": "Foreign Exchange Rates - H.10（歐元每日匯率）",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+   "date": null
+  },
+  "cmc": {
+   "title": "Inditex (ITX.MC) - Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/inditex/marketcap/",
+   "date": "2026-12-31"
+  },
+  "hist": {
+   "title": "History",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/es/en/group/history",
+   "date": null
+  },
+  "ara": {
+   "title": "Fifty years of Zara, the fashion juggernaut",
+   "publisher": "Ara",
+   "url": "https://en.ara.cat/business/fifty-years-of-zara-the-fashion-juggernaut_130_5578215.html",
+   "date": "2025-11-29"
+  },
+  "fu": {
+   "title": "Industria de Diseño Textil S.A. History",
+   "publisher": "FundingUniverse",
+   "url": "https://www.fundinguniverse.com/company-histories/industria-de-dise%C3%B1o-textil-s-a-history/",
+   "date": null
+  },
+  "wiki": {
+   "title": "Inditex",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Inditex",
+   "date": null
+  },
+  "wz": {
+   "title": "Zara (retailer)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zara_(retailer)",
+   "date": null
+  },
+  "ipo": {
+   "title": "Inditex multiplica por once su valor en 20 años en bolsa y corona el Ibex35",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresa/inditex-multiplica-por-once-su-valor-en-20-anos-en-bolsa-y-corona-el-ibex35",
+   "date": "2021-05-23"
+  },
+  "strad": {
+   "title": "Stradivarius, veinte años en manos de Inditex: la cadena que más crece desde 2000",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresas/stradivarius-veinte-anos-en-manos-de-inditex-la-cadena-que-mas-crece-desde-2000-es",
+   "date": "2019-08-26"
+  },
+  "rfid": {
+   "title": "Inditex CEO Announces RFID Expansion Plans",
+   "publisher": "RFID Journal",
+   "url": "https://www.rfidjournal.com/inditex-ceo-announces-rfid-expansion-plans",
+   "date": "2014-07"
+  },
+  "rfid2": {
+   "title": "Tyco Wins Chain-wide Contract From Inditex",
+   "publisher": "RFID Journal",
+   "url": "https://www.rfidjournal.com/?p=74077",
+   "date": "2014-07"
+  },
+  "rus": {
+   "title": "Zara owner Inditex sells Russian stores as it makes permanent exit",
+   "publisher": "Retail Gazette",
+   "url": "https://www.retailgazette.co.uk/blog/2022/10/zara-inditex-russian-stores/",
+   "date": "2022-10"
+  },
+  "log": {
+   "title": "Inside Inditex’s $2 Billion Logistics Expansion",
+   "publisher": "Yahoo（Sourcing Journal）",
+   "url": "https://www.yahoo.com/lifestyle/inside-inditex-2-billion-logistics-165426177.html",
+   "date": "2024-03"
+  },
+  "zar": {
+   "title": "Inditex culminará la construcción de su centro logístico de Zaragoza en verano de 2026",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresas/inditex-culminara-la-construccion-de-su-centro-logistico-de-zaragoza-en-verano-de-2026",
+   "date": "2025-10-23"
+  },
+  "rec": {
+   "title": "Inditex achieves record profits in 2025, exceeding 6 billion euros",
+   "publisher": "Ara",
+   "url": "https://en.ara.cat/economy/inditex-achieves-record-profits-in-2025-exceeding-6-billion-euros_1_5674873.html",
+   "date": "2026-03-11"
+  },
+  "drv": {
+   "title": "Annual Report 2025 – Our drivers",
+   "publisher": "Inditex",
+   "url": "https://annualreport.inditex.com/anrpxxvui/en/our-drivers",
+   "date": "2026-03"
+  },
+  "chain": {
+   "title": "Inditex’s First Half, Chain by Chain: Oysho Out Front as Zara Lags",
+   "publisher": "Modaes Global",
+   "url": "https://www.modaes.com/global/companies/zara-at-the-bottom-oysho-at-the-top-inditex-in-the-first-half-of-the-year-chain-by-chain",
+   "date": "2026-09-09"
+  },
+  "left": {
+   "title": "Lefties (Inditex) crece a doble dígito y presiona el precio de la ropa low cost frente a Shein y Primark",
+   "publisher": "Merca2",
+   "url": "https://www.merca2.es/2026/12/26/lefties-inditex-precio-moda-low-cost-2591013/",
+   "date": "2026-12-26"
+  },
+  "leftuk": {
+   "title": "Lefties se afianza en Reino Unido: aterriza en Essex con su segunda tienda",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresas/lefties-se-afianza-en-reino-unido-aterriza-en-essex-con-su-segunda-tienda",
+   "date": "2026-11-04"
+  },
+  "lefth": {
+   "title": "Inditex destapa Lefties y pone cifras a su octava cadena",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresas/inditex-destapa-lefties-y-pone-cifras-a-su-octava-cadena",
+   "date": "2025-09-10"
+  },
+  "bus": {
+   "title": "Inditex boosts Bershka in the US with its first store opening",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.com/news/retail/inditex-boosts-bershka-in-the-us-with-its-first-store-opening/2026081174020",
+   "date": "2026-08-11"
+  },
+  "agm": {
+   "title": "La Junta de Inditex, al detalle: de sus 10 pilares para el crecimiento, a la puesta en valor de Marta Ortega",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.es/noticias/empresas/la-junta-de-inditex-al-detalle-de-sus-10-pilares-para-el-crecimiento-a-la-puesta-en-valor-de-marta-ortega-y-la-intervencion-de-sus-dependientas/2026070949979",
+   "date": "2026-07-09"
+  },
+  "agm2": {
+   "title": "Inditex: entrada de Goirigolzarri en el consejo y alza de sueldos de Marta Ortega y Maceiras",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresas/inditex-entrada-de-goirigolzarri-en-el-consejo-y-alza-de-sueldos-de-marta-ortega-y-maceiras",
+   "date": "2026-07-07"
+  },
+  "wage": {
+   "title": "Inditex sube los salarios a sus dependientas un +4 por ciento anual, hasta 2028",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.es/noticias/empresas/inditex-sube-los-salarios-a-sus-dependientas-un-4-por-ciento-anual-hasta-2028/2026061749728",
+   "date": "2026-06-17"
+  },
+  "bon": {
+   "title": "Inditex “socializa” sus beneficios: reparte entre el personal de tienda un incentivo de 318 a 1.500 euros",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.es/noticias/empresas/inditex-socializa-sus-beneficios-reparte-entre-el-personal-de-tienda-un-incentivo-de-318-a-1-500-euros/2026022048435",
+   "date": "2026-02-20"
+  },
+  "comm": {
+   "title": "Quién es quién en el nuevo comité de dirección de Inditex",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresa/quien-es-quien-en-el-nuevo-comite-de-direccion-de-inditex",
+   "date": "2021-11-30"
+  },
+  "src23": {
+   "title": "Inditex (Zara, Massimo Dutti,...) abandons China for Morocco",
+   "publisher": "Bladi.net（引述 Modaes）",
+   "url": "https://en.bladi.net/inditex-zara-massimo-dutti-abandons-china-morocco,107428.html",
+   "date": "2024-03-19"
+  },
+  "tempe": {
+   "title": "Inditex’s Footwear Fumbles: Tempe Faces Sales Decline and Profit Plateau in 2025",
+   "publisher": "Modaes Global",
+   "url": "https://www.modaes.com/global/companies/inditexs-footwear-division-stumbles-tempe-sees-sales-decline-and-profits-stagnate-in-2025",
+   "date": "2026-09-07"
+  },
+  "basf": {
+   "title": "BASF and Inditex make a breakthrough in textile-to-textile recycling with loopamid",
+   "publisher": "BASF",
+   "url": "https://www.basf.com/cn/en/media/news-releases/global/2024/02/p-24-109",
+   "date": "2024-02-06"
+  },
+  "next": {
+   "title": "De Nilit a Infinited Fiber: las fibras next gen apadrinadas por Inditex",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/equipamiento/de-nilit-a-infinited-fiber-las-fibras-next-gen-apadrinadas-por-inditex",
+   "date": "2024-03-18"
+  },
+  "galy": {
+   "title": "Inditex suma otra inversión next gen: entra en el capital de la estadounidense Galy",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresa/inditex-suma-otra-inversion-next-gen-entra-en-el-capital-de-la-estadounidense-galy",
+   "date": "2024-07-09"
+  },
+  "amb": {
+   "title": "Inditex to buy recycled polyester in a 70-million-euro deal",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.com/news/business/inditex-to-buy-recycled-polyester-in-a-70-million-euro-deal/2023102656530",
+   "date": "2023-10-26"
+  },
+  "mk": {
+   "title": "聚陽實業 供應Gap、Zara等國際名牌 揭秘成衣供應鏈實力",
+   "publisher": "1111 產經新聞網",
+   "url": "https://www.1111.com.tw/news/jobns/167836",
+   "date": null
+  },
+  "tw": {
+   "title": "Zara進駐台灣11年！台北101旗艦店首次大改裝",
+   "publisher": "Bella 儂儂",
+   "url": "https://www.bella.tw/articles/news/36832",
+   "date": "2022"
+  },
+  "bt": {
+   "title": "UNIQLO 與 ZARA 進駐忠孝東路（2011 年平價時尚報導）",
+   "publisher": "今周刊",
+   "url": "https://www.businesstoday.com.tw/article/category/80408/post/201110060005/",
+   "date": "2011-10-06"
+  },
+  "rte": {
+   "title": "Zara owner Inditex posts record profit in 2025",
+   "publisher": "RTÉ",
+   "url": "https://www.rte.ie/news/business/2026/0311/1562752-zara-owner-inditex-posts-record-profit-in-2025",
+   "date": "2026-03-11"
+  },
+  "iraq": {
+   "title": "Inditex enters Iraq amid surging regional tensions",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.com/news/retail/inditex-enters-iraq-amid-surging-regional-tensions/2026030270881",
+   "date": "2026-03-02"
+  },
+  "hbs": {
+   "title": "Zara: Upscale, on-demand fashion",
+   "publisher": "哈佛商學院學生案例（D^3）",
+   "url": "https://d3.harvard.edu/platform-rctom/submission/zara-upscale-on-demand-fashion/",
+   "date": null
+  },
+  "hbs2": {
+   "title": "ZARA: Sprinting past traditional retail",
+   "publisher": "哈佛商學院學生案例（D^3）",
+   "url": "https://d3.harvard.edu/platform-rctom/submission/zara-sprinting-past-traditional-retail/",
+   "date": null
+  },
+  "air": {
+   "title": "Inditex ignores all criticism and increases climate damaging transport emissions",
+   "publisher": "Public Eye",
+   "url": "https://www.publiceye.ch/en/topics/fashion/inditex-ignores-all-criticism-and-increases-climate-damaging-transport-emissions",
+   "date": "2025"
+  },
+  "uy": {
+   "title": "France drops fashion group probe over Uyghur labour",
+   "publisher": "FashionUnited（AFP）",
+   "url": "https://fashionunited.com/news/business/france-drops-fashion-group-probe-over-uyghur-labour/2023050553743",
+   "date": "2023-05-05"
+  },
+  "nolist": {
+   "title": "Why Doesn’t Inditex Publish a Supplier List?",
+   "publisher": "Yahoo（Sourcing Journal）",
+   "url": "https://www.yahoo.com/lifestyle/why-doesn-t-inditex-publish-160844468.html",
+   "date": "2024"
+  },
+  "hm": {
+   "title": "H & M Hennes & Mauritz AB Full-year report 2025",
+   "publisher": "H&M Group",
+   "url": "https://hmgroup.com/news/h-m-hennes-mauritz-ab-full-year-report-2025/",
+   "date": "2026-01-29"
+  },
+  "leak": {
+   "title": "Zara Data Breach: 197,000 Customers Exposed in Third-Party Security Incident",
+   "publisher": "Security Affairs",
+   "url": "https://securityaffairs.com/191859/cyber-crime/zara-data-breach-197000-customers-exposed-in-third-party-security-incident.html",
+   "date": "2026-05-08"
+  },
+  "sag": {
+   "title": "CCOO denuncia y buscará bloquear la venta de las plataformas logísticas de Inditex en Sagunto",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.es/noticias/empresas/ccoo-denuncia-y-buscara-bloquear-la-venta-de-las-plataformas-logisticas-de-inditex-en-sagunto/2026120951507",
+   "date": "2026-12-09"
+  },
+  "dtafs": {
+   "title": "Inditex backs $400m fund to cut fashion supply chain emissions",
+   "publisher": "TheIndustry.fashion",
+   "url": "https://www.theindustry.fashion/inditex-backs-400m-fund-to-cut-fashion-supply-chain-emissions/",
+   "date": "2026-11-11"
+  },
+  "fifth": {
+   "title": "Zara reopens New York Fifth Avenue store",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.com/news/retail/zara-reopens-new-york-fifth-avenue-store/2026111975874",
+   "date": "2026-11-19"
+  },
+  "gal": {
+   "title": "Zara to launch its first collection with John Galliano on October 1",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.com/news/fashion/zara-to-launch-its-first-collection-with-john-galliano-on-october-1/2026092874867",
+   "date": "2026-09-28"
+  },
+  "gal2": {
+   "title": "Zara × John Galliano Re{form} Collection",
+   "publisher": "W Magazine",
+   "url": "https://www.wmagazine.com/fashion/zara-john-galliano-reform-collection-release",
+   "date": "2026-09"
+  },
+  "zw": {
+   "title": "Inditex Continues Zara Shake-Up: Marta Andreia Rodrigues Named Zara Woman Director",
+   "publisher": "Modaes Global",
+   "url": "https://www.modaes.com/global/companies/inditex-continues-changes-at-zara-marta-andreia-rodrigues-named-new-head-of-zara-woman",
+   "date": "2026-09-15"
+  },
+  "us": {
+   "title": "Inditex details its US roadmap: 20 projects, including a first Bershka store in New York",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.uk/news/business/inditex-details-its-us-roadmap-20-projects-including-a-first-bershka-store-in-new-york/2026091490317",
+   "date": "2026-09-14"
+  }
+ }
+}
