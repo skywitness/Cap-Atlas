@@ -1,0 +1,19 @@
+{
+  "eras": [["cloud", "team", "contract"], ["server", "chart", "container"], ["tank", "factory", "bell"], ["brain", "coins", "gavel"], ["datacenter", "truck", "flag", "bolt"]],
+  "products": [["chip", "server"], ["datacenter", "gpu"], ["cores"], ["cloud"], ["ssd"], ["bolt", "cable"], ["monitor", "drop"], ["crane2", "solar"]],
+  "milestones": ["stamp", "handshake", "chart", "factory", "bell", "tank", "medal", "wallet", "drop", "crane2", "person", "desk", "coins", "gavel", "tower", "truck", "snow", "banknote", "cards", "flag"],
+  "strengths": ["globe", "chip", "map", "scale"],
+  "risks": ["team", "tag", "wallet", "cards", "hourglass"],
+  "recent": ["calendar", "chart", "coins", "fiber", "flag", "hardhat", "puzzle", "bolt"],
+  "points": ["globe", "wallet", "megaphone", "house", "clock"],
+  "upstream": ["gpu", "cores", "chip", "package", "laser", "server", "module", "shelf", "bolt", "cable", "thermometer"],
+  "downstream": ["parcel", "cloud", "chat", "database", "antenna"],
+  "steps": ["document", "chip", "datacenter", "thermometer", "truck"],
+  "competitors": ["datacenter", "robotarm", "server", "switch", "gpu"],
+  "deals": ["factory", "tank", "gpu", "solar", "fiber", "sun", "drop"],
+  "faq": ["puzzle", "cards", "wallet", "tank"],
+  "trivia": ["trophy", "truck", "chocolate", "code", "fish"],
+  "footprint": ["leaf", "solar", "flame", "factory", "recycle"],
+  "benefits": ["stroller", "blocks", "calendar", "heart", "umbrella", "hospital", "chart", "bus", "ticket"],
+  "sites": ["tower", "crane2", "chip", "waterpipe", "solar", "datacenter", "flag", "gear", "laptop", "cloud", "tulip", "contract"]
+}

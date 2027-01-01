@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2027-01-28",
+  "title": "搜尋壟斷案上訴開庭",
+  "body": "Google 要推翻壟斷認定與補救措施，司法部則要求考慮禁止付費當預設搜尋。",
+  "kind": "法律",
+  "pic": "gavel",
+  "sure": "確定",
+  "src": {
+   "title": "Google Paid $26.3B for Defaults. The Real Prize Was Your Clicks",
+   "publisher": "bisibility",
+   "url": "https://bisibility.com/blog/google-default-search-deals-and-clicks",
+   "date": "2026-12-28"
+  }
+ },
+ {
+  "date": "2027-02-03",
+  "title": "公布 2026 年第四季財報",
+  "body": "日期是 StockAnalysis 估的。公司已預告 2027 年資本支出大增，要看給多少數字。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "報導",
+  "src": {
+   "title": "Alphabet Inc. (GOOGL) Stock Price & Overview",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/googl/",
+   "date": "2027-01-01"
+  }
+ },
+ {
+  "date": "2027-Q1",
+  "title": "法院敲定搜尋資料的授權條款",
+  "body": "對手拿 Google 搜尋索引與使用者資料要照什麼條件，地方法院預計年初定案。",
+  "kind": "法律",
+  "pic": "database",
+  "sure": "預計",
+  "src": {
+   "title": "U.S. v. Google (Search) case: status and timeline",
+   "publisher": "TopDisputes",
+   "url": "https://topdisputes.com/disputes/us-v-google-search",
+   "date": "2026-12-15"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "Waymo 進軍東京載客",
+  "body": "與日本交通、GO 合作推無人叫車，車隊逐步增到約 100 輛，仍須主管機關核准。",
+  "kind": "產品",
+  "pic": "car",
+  "sure": "預計",
+  "src": {
+   "title": "Opening our doors to Tokyo riders in 2027 with Nihon Kotsu and GO",
+   "publisher": "Waymo",
+   "url": "https://waymo.com/blog/2026/09/opening-tokyo-in-2027-with-nihon-kotsu-go/",
+   "date": "2026-09-14"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "法院決定對手取用搜尋結果的價格",
+  "body": "競爭者要付多少錢才能授權使用 Google 搜尋結果，決定這道補救措施有沒有人用得起。",
+  "kind": "法律",
+  "pic": "scale",
+  "sure": "預計",
+  "src": {
+   "title": "U.S. v. Google (Search) case: status and timeline",
+   "publisher": "TopDisputes",
+   "url": "https://topdisputes.com/disputes/us-v-google-search",
+   "date": "2026-12-15"
+  }
+ }
+]

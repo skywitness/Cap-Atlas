@@ -1,0 +1,58 @@
+[
+ {
+  "date": "2027-01-09",
+  "title": "美國對中國造船港口費暫停期滿",
+  "body": "長榮法說會與年報關注的風險之一。若不再延長，停靠美國的中國造船舶可能重新被收費。",
+  "kind": "政策",
+  "pic": "anchor",
+  "sure": "確定",
+  "src": {
+   "title": "US and China Extend Pause on Reciprocal Port Fees Into January",
+   "publisher": "Sourcing Journal",
+   "url": "https://wwd.com/sourcing-journal/logistics/us-china-extend-port-fee-pause-january-2027-ustr-two-months-1239407439/",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-02-01",
+  "title": "林文貴接任總經理",
+  "body": "吳光輝屆齡退休，由首席副總經理林文貴升任並兼發言人。",
+  "kind": "人事",
+  "pic": "helm",
+  "sure": "確定",
+  "src": {
+   "title": "長榮海運總經理吳光輝退休　林文貴明年2月接任",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202612280277.aspx",
+   "date": "2026-12-28"
+  }
+ },
+ {
+  "date": "2027-03",
+  "title": "公布 2026 全年財報與股利",
+  "body": "去年 3 月 13 日公布並配息 16 元。GuruFocus 推估今年是 3 月 18 日。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "預計",
+  "src": {
+   "title": "Evergreen Marine Corp Taiwan (TPE:2603)",
+   "publisher": "GuruFocus",
+   "url": "https://www.gurufocus.com/stock/TPE:2603",
+   "date": "2027-01-01"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "新船進入交船高峰",
+  "body": "2023 到 2025 年訂的 55 艘雙燃料貨櫃輪陸續交付，2030 年交完。運力增加也考驗運價。",
+  "kind": "基礎建設",
+  "pic": "containership",
+  "sure": "預計",
+  "src": {
+   "title": "長榮海運11月營收跳高 大增83%達507億元！明年進入新船交付高峰",
+   "publisher": "聯合新聞網",
+   "url": "https://udn.com/news/story/7241/9928311",
+   "date": "2026-12-09"
+  }
+ }
+]

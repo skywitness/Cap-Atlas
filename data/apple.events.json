@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2027-01-11",
+  "title": "最高法院辯論 App Store 藐視法庭案",
+  "body": "蘋果上訴要推翻與 Epic 訴訟中的藐視法庭認定，結果牽動它對站外付款能抽多少。",
+  "kind": "法律",
+  "pic": "gavel",
+  "sure": "確定",
+  "src": {
+   "title": "Docket for 25-1311, Apple Inc. v. Epic Games, Inc.",
+   "publisher": "Supreme Court of the United States",
+   "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1311.html",
+   "date": "2026-11-02"
+  }
+ },
+ {
+  "date": "2027-01-28",
+  "title": "公布 2027 財年第一季財報",
+  "body": "日期是 StockAnalysis 估的。看記憶體漲價吃掉多少毛利，公司預估 45% 至 46%。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "報導",
+  "src": {
+   "title": "Apple Inc. (AAPL) Stock Price & Overview",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/aapl/",
+   "date": "2027-01-01"
+  }
+ },
+ {
+  "date": "2027-Q1",
+  "title": "iPhone 18 與 18e 上市",
+  "body": "標準版沒有跟 Pro 一起在秋天推出，外界預期 3 月底前補上，是蘋果首次這樣拆開發表。",
+  "kind": "產品",
+  "pic": "phone",
+  "sure": "報導",
+  "src": {
+   "title": "iPhone 18",
+   "publisher": "MacRumors",
+   "url": "https://www.macrumors.com/roundup/iphone-18/",
+   "date": "2026-12-30"
+  }
+ },
+ {
+  "date": "2027-06",
+  "title": "WWDC 可能亮相首款智慧眼鏡",
+  "body": "彭博記者 Gurman 說眼鏡有相機和喇叭、沒有螢幕，6 月發表、年底開賣。",
+  "kind": "產品",
+  "pic": "glasses",
+  "sure": "報導",
+  "src": {
+   "title": "Apple plans six iPhones and smart glasses for 2027, Bloomberg reports",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/apple-smart-glasses-2027-six-iphones-gurman",
+   "date": "2026-12-14"
+  }
+ },
+ {
+  "date": "2027-H2",
+  "title": "iPhone 20 Pro 與第二代摺疊機",
+  "body": "Gurman 預期秋天推出 iPhone 20 Pro、Pro Max 與 iPhone Duo 2，時間仍可能更動。",
+  "kind": "產品",
+  "pic": "foldphone",
+  "sure": "報導",
+  "src": {
+   "title": "Apple plans six iPhones and smart glasses for 2027, Bloomberg reports",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/apple-smart-glasses-2027-six-iphones-gurman",
+   "date": "2026-12-14"
+  }
+ }
+]

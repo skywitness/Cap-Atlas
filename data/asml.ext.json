@@ -1,0 +1,1088 @@
+{
+ "slug": "asml",
+ "sites": {
+  "intro": "在三大洲有 60 多個據點。設計與最後組裝集中在荷蘭東南部，光源、光學與模組分散在美國和德國，維修人員則跟著客戶駐在台灣、南韓與中國的晶圓廠旁。",
+  "items": [
+   {
+    "name": "費爾德霍芬總部園區",
+    "city": "費爾德霍芬",
+    "country": "荷蘭",
+    "lat": 51.404,
+    "lng": 5.417,
+    "kind": "總部",
+    "body": "總部、主要研發與 EUV 組裝都在這裡。荷蘭員工占全球一半以上。",
+    "src": [
+     "x1",
+     "x8"
+    ]
+   },
+   {
+    "name": "恩荷芬新園區（BIC 北區）",
+    "city": "恩荷芬",
+    "country": "荷蘭",
+    "lat": 51.49,
+    "lng": 5.4,
+    "kind": "生產",
+    "body": "2026 年 9 月動土，總面積 35 萬平方公尺，第一期預計 2029 年完工，容納至少 3,000 人。",
+    "src": [
+     "x12"
+    ]
+   },
+   {
+    "name": "奧爾斯霍特廠",
+    "city": "奧爾斯霍特",
+    "country": "荷蘭",
+    "lat": 51.5,
+    "lng": 5.31,
+    "kind": "生產",
+    "body": "設計與組裝驅動晶圓台的馬達，讓晶圓能快速又精準地移動。",
+    "src": [
+     "x8",
+     "x1",
+     "x13"
+    ]
+   },
+   {
+    "name": "台夫特辦公室",
+    "city": "台夫特",
+    "country": "荷蘭",
+    "lat": 51.992,
+    "lng": 4.377,
+    "kind": "研發",
+    "body": "專做量測與檢測方案。荷蘭其他據點都在總部附近，只有它在北邊的台夫特。",
+    "src": [
+     "x8",
+     "x7"
+    ]
+   },
+   {
+    "name": "柏林廠",
+    "city": "柏林",
+    "country": "德國",
+    "lat": 52.435,
+    "lng": 13.452,
+    "kind": "生產",
+    "body": "前身是 2020 年併購的 Berliner Glas，替 EUV 機台生產光學零件。",
+    "src": [
+     "x38",
+     "x1",
+     "x37"
+    ]
+   },
+   {
+    "name": "威爾頓廠",
+    "city": "康乃狄克州威爾頓",
+    "country": "美國",
+    "lat": 41.196,
+    "lng": -73.434,
+    "kind": "生產",
+    "body": "美國最大據點，也是全公司第二大研發中心，做光學、對準與感測模組。",
+    "src": [
+     "x9",
+     "x1"
+    ]
+   },
+   {
+    "name": "聖地牙哥廠",
+    "city": "加州聖地牙哥",
+    "country": "美國",
+    "lat": 33.018,
+    "lng": -117.085,
+    "kind": "生產",
+    "body": "開發並製造 EUV 光源，也是子公司 Cymer 的主要據點，做 DUV 光源。",
+    "src": [
+     "x9"
+    ]
+   },
+   {
+    "name": "矽谷辦公室",
+    "city": "加州聖荷西",
+    "country": "美國",
+    "lat": 37.42,
+    "lng": -121.955,
+    "kind": "研發",
+    "body": "寫計算微影軟體，也開發電子束量測技術，幫晶片廠提高良率。",
+    "src": [
+     "x9"
+    ]
+   },
+   {
+    "name": "希爾斯伯勒客服中心",
+    "city": "奧勒岡州希爾斯伯勒",
+    "country": "美國",
+    "lat": 45.54,
+    "lng": -122.93,
+    "kind": "辦公室",
+    "body": "美國最大的客服據點，也是客服工程師的主要訓練場，英特爾的 High-NA 機台就裝在這座城市。",
+    "src": [
+     "x9",
+     "x51"
+    ]
+   },
+   {
+    "name": "鳳凰城訓練學院",
+    "city": "亞利桑那州鳳凰城",
+    "country": "美國",
+    "lat": 33.7,
+    "lng": -112.11,
+    "kind": "辦公室",
+    "body": "2025 年啟用的技術訓練中心，培養維修機台的工程師。",
+    "src": [
+     "x1",
+     "x7"
+    ]
+   },
+   {
+    "name": "台灣總部",
+    "city": "新竹",
+    "country": "台灣",
+    "lat": 24.8,
+    "lng": 121.02,
+    "kind": "辦公室",
+    "body": "全台逾 4,700 名員工的總部。每天有超過 2,000 名工程師駐在客戶晶圓廠。",
+    "src": [
+     "x11",
+     "x7"
+    ]
+   },
+   {
+    "name": "林口廠",
+    "city": "桃園龜山",
+    "country": "台灣",
+    "lat": 25.045,
+    "lng": 121.385,
+    "kind": "生產",
+    "body": "翻修舊機台、製造 DUV 用的光罩傳送模組，也設 EUV 集光鏡清潔中心。",
+    "src": [
+     "x10",
+     "x7"
+    ]
+   },
+   {
+    "name": "台南廠",
+    "city": "台南新市",
+    "country": "台灣",
+    "lat": 23.1,
+    "lng": 120.28,
+    "kind": "生產",
+    "body": "與林口並列台灣兩座工廠，2026 年兩廠要再補 300 至 400 名組裝、測試與後勤人員。",
+    "src": [
+     "x11",
+     "x7"
+    ]
+   },
+   {
+    "name": "新北園區",
+    "city": "新北林口",
+    "country": "台灣",
+    "lat": 25.08,
+    "lng": 121.37,
+    "kind": "生產",
+    "body": "台灣第三座廠，2026 年 8 月仍在興建。2022 年公布首期投資 300 億台幣，約 2,000 人進駐。",
+    "src": [
+     "x11",
+     "x53",
+     "x7"
+    ]
+   },
+   {
+    "name": "華城園區",
+    "city": "京畿道華城",
+    "country": "南韓",
+    "lat": 37.2,
+    "lng": 127.1,
+    "kind": "辦公室",
+    "body": "南韓總部與全球訓練中心，2025 年新辦公室啟用。另在平澤設有製造據點。",
+    "src": [
+     "x1",
+     "x7"
+    ]
+   },
+   {
+    "name": "上海辦公室",
+    "city": "上海",
+    "country": "中國",
+    "lat": 31.204,
+    "lng": 121.6,
+    "kind": "辦公室",
+    "body": "中國總部。在大陸另有北京、武漢、無錫等十多個服務據點。",
+    "src": [
+     "x7"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "雙晶圓平台（TWINSCAN）",
+   "tag": "精密機械",
+   "lead": "一片晶圓在曝光，另一片先在旁邊量好，量完交換位置，機器不用停下來等。",
+   "body": "晶片是一層疊一層印出來的，新的一層要對準舊的一層，誤差得壓在幾奈米內。所以曝光前要先量：晶圓放得正不正、表面哪裡高哪裡低。只有一座平台時，量測和曝光得輪流做。TWINSCAN 放了兩座晶圓台：一號在鏡頭下曝光，二號同時量測下一片，做完就對調。晶圓台靠磁力懸浮，最高加速度 7 g，感測器每秒量位置約 2 萬次。難處在於台子猛加速又急停，機身卻不能跟著晃。",
+   "why": "每小時印得越多，晶圓廠越划算，也越願意付高價。這個架構從 2001 年用到今天的 EUV，讓它在 2000 年代超越日本對手。",
+   "diagram": null,
+   "src": [
+    "x13",
+    "x14",
+    "x37"
+   ]
+  },
+  {
+   "name": "錫滴光源",
+   "tag": "EUV 光源",
+   "lead": "用雷射每秒打中 5 萬顆錫珠，讓錫變成高溫電漿，放出波長極短的極紫外光。",
+   "body": "極紫外光的波長只有 13.5 奈米，不到深紫外光的十四分之一，所以能印出更細的線。麻煩的是沒有燈泡能發出這種光。機器每秒噴出約 5 萬顆熔化的錫珠，第一發雷射把錫珠打扁，第二發更強的雷射把它變成電漿，這時才會發光。空氣和玻璃都會吸掉這種光，光路得抽成真空，改用反射鏡導光。2010 年的原型機只有 1 瓦，2018 年做到 250 瓦才撐得起量產，2025 年已展示 1,000 瓦。",
+   "why": "光越強，每片曝光越快，機器越好賣。2025 年 EUV 機台帶來約 131 億美元營收，而且沒有第二家供應商。",
+   "diagram": {
+    "type": "flow",
+    "title": "一顆錫珠怎麼變成光",
+    "steps": [
+     {
+      "icon": "drop",
+      "label": "噴出錫珠",
+      "note": "直徑約 25 微米，每秒 5 萬顆"
+     },
+     {
+      "icon": "laser",
+      "label": "第一發雷射",
+      "note": "把錫珠打成扁圓餅"
+     },
+     {
+      "icon": "bolt",
+      "label": "第二發雷射",
+      "note": "更強，把錫變成電漿"
+     },
+     {
+      "icon": "bulb",
+      "label": "放出 EUV 光",
+      "note": "波長 13.5 奈米"
+     },
+     {
+      "icon": "mirror",
+      "label": "鏡子接力",
+      "note": "每面鏡有上百層鍍膜"
+     },
+     {
+      "icon": "wafer",
+      "label": "照到晶圓",
+      "note": "全程都在真空裡"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "x15",
+    "x16",
+    "x17",
+    "x4"
+   ]
+  },
+  {
+   "name": "計算微影",
+   "tag": "軟體",
+   "lead": "線路太細，照原圖印會變形。電腦先算出怎麼歪，把光罩反著改，印出來才會對。",
+   "body": "線路比光的波長還細時，光會繞射，感光材料也會起反應，印出來的圖案就走樣。公司打的比方是拿粗水彩筆畫細線，邊緣會暈開。計算微影先建立整個製程的模型，用機台和測試晶圓的資料校正，再回頭把光罩上的圖案故意畫歪，讓變形互相抵銷。一顆晶片有數百億個圖形要算，得在一天內算完，要動用幾萬個運算核心。軟體算得準，硬體不換也能印得更細。",
+   "why": "這套軟體讓既有機台印得更細，客戶能用得更久。2007 年併購 Brion 後，它和曝光機、量測機組成整套方案一起賣。",
+   "diagram": {
+    "type": "compare",
+    "title": "光罩照原圖畫，還是故意畫歪",
+    "left": {
+     "title": "照原圖畫",
+     "icon": "document",
+     "points": [
+      "光會繞射，細線暈開",
+      "感光材料讓圖案再走樣",
+      "印到晶圓上可能出現瑕疵"
+     ]
+    },
+    "right": {
+     "title": "先算再畫",
+     "icon": "code",
+     "points": [
+      "用模型預測會怎麼變形",
+      "故意改光罩圖案來抵銷",
+      "印出來接近原本的設計"
+     ]
+    }
+   },
+   "src": [
+    "x18",
+    "x19",
+    "x9",
+    "x38",
+    "x51"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以下以荷蘭員工為主，取自官方的薪酬說明頁，部分項目依職級而異；最後一項是台灣。加薪依產業團體協約，再加個人表現。",
+  "items": [
+   {
+    "cat": "休假",
+    "title": "有薪假",
+    "value": "40 天",
+    "body": "27 天特休，加上 13 天荷蘭特有的縮減工時假（ADV）。不夠還能用薪水加買，每年最多 80 小時。",
+    "src": [
+     "x20"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "買自家股票有加碼",
+    "value": "20%",
+    "body": "員工可用薪水或賣掉假期來買公司股票，只要放滿一年，公司再發一次相當於 20% 的獎金。",
+    "src": [
+     "x20"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "第 13 個月薪水",
+    "value": "8.33%",
+    "body": "每年 12 月多發年薪的 8.33%，6 月另有 8% 的度假津貼，還有公司分紅。",
+    "src": [
+     "x20"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "在家工作",
+    "value": "每週 2 天",
+    "body": "工作性質允許就能在家上班，每週最多兩天。符合條件的人，一年可在荷蘭以外工作 20 天。",
+    "src": [
+     "x20"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "生病照領全薪",
+    "value": "最長 2 年",
+    "body": "長期生病的人最多可領兩年全薪，條件是配合復健與復職。公司也替員工與家人付一半的附加醫療險。",
+    "src": [
+     "x20"
+    ]
+   },
+   {
+    "cat": "飲食與交通",
+    "title": "騎車走路有獎金",
+    "value": "20 公里內",
+    "body": "住得近的人，只要不開車、不搭公司補助的大眾運輸，依每天通勤的公里數領獎金，滑板車也算。",
+    "src": [
+     "x20"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "產業退休基金",
+    "value": null,
+    "body": "參加金屬與電機業的退休基金，再加公司的補充方案。員工過世時，家人也能領到一份年金。",
+    "src": [
+     "x20"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "進修補助",
+    "value": null,
+    "body": "全球訓練與進修計畫補助員工念書，另有輪調到其他國家工作的機會。",
+    "src": [
+     "x20",
+     "x10"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "台灣的待遇",
+    "value": "14 個月",
+    "body": "台灣官網列出第 13、14 個月薪資、績效獎金與員工認股，團體保險由公司全額負擔，還有免費午餐與健身房。",
+    "src": [
+     "x10"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "尼康",
+   "country": "日本",
+   "field": "DUV 曝光機",
+   "body": "曾爭奪世界第一。2026 年 3 月止的財年沒賣出任何浸潤式機台，所屬部門虧損 45 億日圓，正開發相容艾司摩爾的機型。",
+   "metric": {
+    "label": "2026 年 3 月止財年曝光機銷量",
+    "value": "27 台"
+   },
+   "src": [
+    "x21"
+   ]
+  },
+  {
+   "name": "佳能",
+   "country": "日本",
+   "field": "i-line 與 KrF 曝光機",
+   "body": "在較成熟的 i-line 機台居首，客戶多做記憶體與功率晶片。日媒報導，2027 年產量要拉高到 1.5 至 2 倍。",
+   "metric": {
+    "label": "2026 年曝光機銷量預估",
+    "value": "227 台"
+   },
+   "src": [
+    "x22"
+   ]
+  },
+  {
+   "name": "科磊",
+   "country": "美國",
+   "field": "晶圓量測與檢測",
+   "body": "年報點名的對手，同樣賣晶圓量測與檢測設備。TechInsights 排名，2025 年是全球第五大設備商。",
+   "metric": null,
+   "src": [
+    "x1",
+    "x23"
+   ]
+  },
+  {
+   "name": "應用材料",
+   "country": "美國",
+   "field": "圖案化方案",
+   "body": "年報點名的對手，提供輔助或強化圖案化的方案。TechInsights 排名全球第二大設備商，僅次於艾司摩爾。",
+   "metric": null,
+   "src": [
+    "x1",
+    "x23"
+   ]
+  },
+  {
+   "name": "上海微電子",
+   "country": "中國",
+   "field": "國產曝光機",
+   "body": "路透報導，它入股的國營公司 2026 年要交出中國首批國產浸潤式機台，中芯國際等先試用，精度與速度仍落後。",
+   "metric": {
+    "label": "2026 年首批國產浸潤式機台",
+    "value": "5 台"
+   },
+   "src": [
+    "x24"
+   ]
+  },
+  {
+   "name": "Substrate",
+   "country": "美國",
+   "field": "X 光微影",
+   "body": "舊金山新創，募得 1 億美元，想用粒子加速器產生 X 光印線路。它宣稱能做到 2 奈米等級，成本低得多。",
+   "metric": null,
+   "src": [
+    "x25"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "一股一票，沒有控制股東。創辦的飛利浦早已賣光持股，兩個董事會的成員合計只有 0.01%。另有一個獨立基金會，遇到敵意收購時可以認購特別股來擋。比例取自 Simply Wall St；年報依 2025 年申報，貝萊德是 6.83%。",
+  "asOf": "2026-12-31",
+  "items": [
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 7.22,
+    "note": "最大股東"
+   },
+   {
+    "name": "先鋒集團",
+    "type": "機構",
+    "pct": 4.04,
+    "note": "美國指數基金公司"
+   },
+   {
+    "name": "挪威央行投資管理",
+    "type": "政府",
+    "pct": 2.36,
+    "note": "挪威的政府退休基金"
+   },
+   {
+    "name": "富達（FMR）",
+    "type": "機構",
+    "pct": 2.23,
+    "note": null
+   },
+   {
+    "name": "東方匯理",
+    "type": "機構",
+    "pct": 1.7,
+    "note": "法國資產管理公司"
+   },
+   {
+    "name": "資本研究與管理",
+    "type": "機構",
+    "pct": 1.62,
+    "note": "2025 年申報投票權 5.09%"
+   },
+   {
+    "name": "Fisher Asset Management",
+    "type": "機構",
+    "pct": 1.33,
+    "note": null
+   },
+   {
+    "name": "普信集團",
+    "type": "機構",
+    "pct": 1.09,
+    "note": null
+   }
+  ],
+  "src": [
+   "x26",
+   "x2",
+   "x38"
+  ]
+ },
+ "capital": {
+  "intro": "從 2021 到 2025 年，研發支出以歐元計增加逾八成，占 2025 年營收 14%。買回庫藏股忽多忽少：2021 年花掉 101 億美元，2024 年只有 5 億，2025 年又回到 67 億。2022 年起股利每年約 25 億至 29 億美元。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": 30.1,
+    "capex": 10.7,
+    "buyback": 101.3,
+    "dividend": 16.2
+   },
+   {
+    "fy": "FY2022",
+    "rnd": 34.3,
+    "capex": 13.5,
+    "buyback": 48.9,
+    "dividend": 27.0
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 43.1,
+    "capex": 23.3,
+    "buyback": 10.8,
+    "dividend": 25.4
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 46.6,
+    "capex": 22.4,
+    "buyback": 5.4,
+    "dividend": 26.5
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 53.1,
+    "capex": 17.8,
+    "buyback": 67.3,
+    "dividend": 28.8
+   }
+  ],
+  "note": "財年為曆年，用聯準會當年平均匯率換成美元。資本支出是購置不動產、廠房與設備的現金支出，不含無形資產。買回與股利是實際付出的現金；2026 年前三季另花了約 61 億歐元買回股票。",
+  "src": [
+   "x52",
+   "x3",
+   "x27",
+   "x28",
+   "x29",
+   "x30",
+   "x31"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2013",
+   "name": "Cymer",
+   "value": 41.1,
+   "body": "美國光源廠，現金加換股，完成時入帳約 31 億歐元。EUV 光源從此由自家開發。",
+   "src": [
+    "x32",
+    "x38"
+   ]
+  },
+  {
+   "year": "2016",
+   "name": "漢微科",
+   "value": 33.2,
+   "body": "台灣電子束檢測設備商，每股 1,410 元、總額約 1,000 億台幣，併入後負責揪出奈米級瑕疵。",
+   "src": [
+    "x32",
+    "x39"
+   ]
+  },
+  {
+   "year": "2001",
+   "name": "Silicon Valley Group",
+   "value": 16,
+   "body": "美國微影設備同業，全數以股票支付。金額是 2000 年 10 月宣布時的估值。",
+   "src": [
+    "x33",
+    "x38"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "Mistral AI（約 11%）",
+   "value": 14.7,
+   "body": "領投法國 AI 公司。2026 年 9 月再投約 4 億歐元維持比例，估值一年漲逾一倍。",
+   "src": [
+    "x34",
+    "x1"
+   ]
+  },
+  {
+   "year": "2017",
+   "name": "蔡司半導體 24.9%",
+   "value": 11.3,
+   "body": "10 億歐元入股唯一的光學供應商，另出 7.6 億歐元研發與設備費，合作開發 High-NA。",
+   "src": [
+    "x35",
+    "x5"
+   ]
+  },
+  {
+   "year": "2020",
+   "name": "Berliner Glas",
+   "value": 2.9,
+   "body": "德國光學玻璃廠，供應 EUV 機台零件。非半導體的玻璃業務隔年就賣掉。",
+   "src": [
+    "x36",
+    "x38",
+    "x37"
+   ]
+  },
+  {
+   "year": "2007",
+   "name": "Brion",
+   "value": 2.7,
+   "body": "計算微影軟體公司，用電腦模擬修正光罩圖案，是「整體微影」策略的起點。",
+   "src": [
+    "x37",
+    "x38"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "自己工廠的碳排很少，絕大部分來自供應鏈與客戶使用機器時的用電。年報承認 EUV 耗電是長期難題，目標是五到十年內每片晶圓的用電再降三到四成。",
+  "items": [
+   {
+    "label": "EUV 每片曝光用電，較 2018 年",
+    "value": "少 57%",
+    "note": "從首款量產機型出貨起算",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "label": "2025 年供應鏈與使用排放（範疇三）",
+    "value": "1,150 萬公噸",
+    "note": "前一年 1,200 萬公噸",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "label": "2025 年自身淨排放（範疇一加二）",
+    "value": "0",
+    "note": "剩餘排放用碳抵換補足",
+    "src": [
+     "x1"
+    ]
+   },
+   {
+    "label": "2025 年能源用量",
+    "value": "約 6.4 億度",
+    "note": "由 230 萬 GJ 換算，再生能源占 82.5%",
+    "src": [
+     "x40"
+    ]
+   },
+   {
+    "label": "退回零件再使用比例",
+    "value": "90%",
+    "note": "來自客戶與工廠，前一年 88%",
+    "src": [
+     "x1"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "為什麼別家做不出 EUV 曝光機？",
+   "a": "要同時湊齊三樣東西：夠亮的錫滴光源、平到原子等級的反射鏡，以及在真空裡精準移動的晶圓台。艾司摩爾從 1997 年研究到 2018 年才交出量產機，中間靠客戶出錢、併購光源廠、入股蔡司。尼康與佳能目前只賣波長較長的機台。",
+   "src": [
+    "x48",
+    "x17",
+    "x16",
+    "x1"
+   ]
+  },
+  {
+   "q": "一台曝光機要多少錢？",
+   "a": "CNBC 2025 年報導，EUV 從 2.2 億美元起跳，最新的 High-NA 超過 4 億美元；較舊的 DUV 從 500 萬到 9,000 萬美元都有。拿 2025 年營收除以台數，主力 EUV 機型平均約 2.7 億美元一台（自行換算）。",
+   "src": [
+    "x41",
+    "x4",
+    "x31"
+   ]
+  },
+  {
+   "q": "荷蘭公司為什麼要聽美國的出口規定？",
+   "a": "部分機台用到美國技術，美國法規就管得到，荷蘭 2023 年起也有自己的許可制度。路透報導，美國從 2018 年起施壓，EUV 從未賣到中國。2026 年底通過的 MATCH Act 更進一步：盟國若不跟進，美國可以直接管制外國廠商的機台。",
+   "src": [
+    "x43",
+    "x49",
+    "x42",
+    "x44"
+   ]
+  },
+  {
+   "q": "艾司摩爾會搬離荷蘭嗎？",
+   "a": "目前是在荷蘭加碼。2024 年 3 月荷蘭政府宣布投入 25.1 億歐元，改善恩荷芬一帶的教育、住宅與交通，並表示期待它把投資與總部留在荷蘭。2026 年 9 月新園區動土，最多可容納 2 萬人，第一期預計 2029 年完工。",
+   "src": [
+    "x45",
+    "x12"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "油泵太吵，關進貨櫃",
+   "body": "第一台機器靠油壓推動，油泵吵得讓人受不了。工程師把它搬到工棚外的貨櫃裡，大家才能專心工作。",
+   "src": [
+    "x46"
+   ]
+  },
+  {
+   "title": "公司最早叫 ALS",
+   "body": "原名「先進微影系統」，縮寫 ALS。後來發現這也是一種神經疾病的縮寫，才改成 ASM Lithography，再簡化成 ASML。",
+   "src": [
+    "x47",
+    "x38"
+   ]
+  },
+  {
+   "title": "鏡子放大到德國那麼大",
+   "body": "EUV 反射鏡磨得比一顆原子的厚度還平。如果把它放大成德國的面積，最高的「山」只有 1 公釐。",
+   "src": [
+    "x16"
+   ]
+  },
+  {
+   "title": "三十多年前的機器還在上班",
+   "body": "1990 年代初的 PAS 5500 幾乎都還在用，公司打算維護到至少 2035 年。新手機裡約三分之二的元件，靠這類老機型製造。",
+   "src": [
+    "x1"
+   ]
+  },
+  {
+   "title": "平安夜亮起第一道光",
+   "body": "第一台預量產 EUV 機裝在三星的研究廠，2010 年聖誕夜首次成功發出光，離研究起步已經 13 年。",
+   "src": [
+    "x48"
+   ]
+  }
+ ],
+ "sources": {
+  "x1": {
+   "title": "ASML Annual Report 2025 – Strategic report section",
+   "publisher": "ASML",
+   "url": "https://ourbrand.asml.com/m/8ab959d4926657b/original/asml-2025-annual-report-strategic-report-section.pdf",
+   "date": "2026-02-25"
+  },
+  "x2": {
+   "title": "ASML Annual Report 2025 – Corporate governance section",
+   "publisher": "ASML",
+   "url": "https://ourbrand.asml.com/m/24fb6cd4a43aa039/original/asml-2025-annual-report-corporate-governance-section.pdf",
+   "date": "2026-02-25"
+  },
+  "x3": {
+   "title": "ASML Annual Report 2025 – Financial performance section",
+   "publisher": "ASML",
+   "url": "https://ourbrand.asml.com/m/419103cb23dfeaa4/original/asml-2025-annual-report-financial-performance-section.pdf",
+   "date": "2026-02-25"
+  },
+  "x4": {
+   "title": "ASML Form 20-F 2025 – Revenue from contracts with customers (Tables)",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R42.htm",
+   "date": "2026-02-25"
+  },
+  "x5": {
+   "title": "ASML Form 20-F 2025 – Related parties and variable interest entities",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R37.htm",
+   "date": "2026-02-25"
+  },
+  "x7": {
+   "title": "ASML locations",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/company/about-asml/locations",
+   "date": null
+  },
+  "x8": {
+   "title": "Working at ASML: The Netherlands",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/careers/working-at-asml/netherlands",
+   "date": null
+  },
+  "x9": {
+   "title": "Working at ASML: United States",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/careers/working-at-asml/united-states",
+   "date": null
+  },
+  "x10": {
+   "title": "Working at ASML: Taiwan",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/careers/working-at-asml/taiwan",
+   "date": null
+  },
+  "x11": {
+   "title": "晶圓廠趕工掀徵才狂潮 ASML在台招募逾千人【專訪】",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202608090046.aspx",
+   "date": "2026-08-09"
+  },
+  "x12": {
+   "title": "ASML breaks ground on a 20,000-worker Eindhoven campus",
+   "publisher": "IO+",
+   "url": "https://ioplus.nl/en/posts/asml-breaks-ground-on-a-20000-worker-eindhoven-campus",
+   "date": "2026-09-09"
+  },
+  "x13": {
+   "title": "Mechanics & mechatronics",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/technology/lithography-principles/mechanics-and-mechatronics",
+   "date": null
+  },
+  "x14": {
+   "title": "TWINSCAN: 20 years of lithography innovation",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/news/stories/2021/twinscan-20-years-innovation",
+   "date": "2021-08-18"
+  },
+  "x15": {
+   "title": "Light & lasers",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers",
+   "date": null
+  },
+  "x16": {
+   "title": "Lenses & mirrors",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors",
+   "date": null
+  },
+  "x17": {
+   "title": "Without TRUMPF's lasers, there would be no ASML EUV machines",
+   "publisher": "IO+",
+   "url": "https://ioplus.nl/en/posts/without-trumpfs-lasers-there-would-be-no-asml-euv-machines",
+   "date": "2026-12"
+  },
+  "x18": {
+   "title": "Computational lithography",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/products/computational-lithography",
+   "date": null
+  },
+  "x19": {
+   "title": "Pushing k1 further",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/technology/lithography-principles/pushing-k1-further",
+   "date": null
+  },
+  "x20": {
+   "title": "Your ASML rewards guide",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/careers/compensation-and-benefits",
+   "date": null
+  },
+  "x21": {
+   "title": "半導体露光機3社の決算まとめ",
+   "publisher": "TECH+（マイナビニュース）",
+   "url": "https://news.mynavi.jp/techplus/article/20260515-4461438/",
+   "date": "2026-05-15"
+  },
+  "x22": {
+   "title": "Japan's Canon plans up to twofold rise in chipmaking equipment output",
+   "publisher": "The Nation",
+   "url": "https://www.nationthailand.com/news/world/40072631",
+   "date": "2026-10"
+  },
+  "x23": {
+   "title": "Top IC Manufacturing Equipment Suppliers in 2025",
+   "publisher": "TechInsights",
+   "url": "https://www.techinsights.com/blog/top-ic-manufacturing-equipment-suppliers-2025",
+   "date": "2026-07-17"
+  },
+  "x24": {
+   "title": "Shanghai Aishengna named as the maker of China's first domestic immersion DUV chipmaking tools",
+   "publisher": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/shanghai-aishengna-named-as-the-maker-of-chinas-first-domestic-immersion-duv-scanners",
+   "date": "2026-07"
+  },
+  "x25": {
+   "title": "ASML becomes Europe's most valuable company ever as analysts bet on higher EUV output",
+   "publisher": "Tom's Hardware",
+   "url": "https://tomshardware.com/tech-industry/asml-beocmes-europes-most-valuable-company-ever-as-analysts-bet-on-higher-euv-output",
+   "date": "2026-06"
+  },
+  "x26": {
+   "title": "ASML Holding (AMS: ASML) Ownership",
+   "publisher": "Simply Wall St（S&P Global Market Intelligence）",
+   "url": "https://simplywall.st/stocks/nl/semiconductors/ams-asml/asml-holding-shares/ownership",
+   "date": "2026-12-31"
+  },
+  "x27": {
+   "title": "ASML XBRL company concept: Research and development expense",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000937966/us-gaap/ResearchAndDevelopmentExpense.json",
+   "date": null
+  },
+  "x28": {
+   "title": "ASML XBRL company concept: Payments to acquire property, plant and equipment",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000937966/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json",
+   "date": null
+  },
+  "x29": {
+   "title": "ASML XBRL company concept: Payments for repurchase of common stock",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000937966/us-gaap/PaymentsForRepurchaseOfCommonStock.json",
+   "date": null
+  },
+  "x30": {
+   "title": "ASML Holding (AMS:ASML) Cash Flow Statement",
+   "publisher": "Stock Analysis",
+   "url": "https://stockanalysis.com/quote/ams/ASML/financials/cash-flow-statement/",
+   "date": null
+  },
+  "x31": {
+   "title": "Foreign Exchange Rates – G.5A Annual（EUR/USD 年平均）",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/g5a/current/",
+   "date": null
+  },
+  "x32": {
+   "title": "ASML XBRL company concept: Business combination, consideration transferred",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000937966/us-gaap/BusinessCombinationConsiderationTransferred1.json",
+   "date": null
+  },
+  "x33": {
+   "title": "ASM Lithography Holding N.V. to acquire Silicon Valley Group, Inc.",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/712752/000109581100003895/f66216ex99-1.txt",
+   "date": "2000-10-02"
+  },
+  "x34": {
+   "title": "ASML maintains stake in Mistral with 400 million",
+   "publisher": "Techzine",
+   "url": "https://www.techzine.eu/news/applications/144205/asml-maintains-stake-in-mistral-with-400-million/",
+   "date": "2026-09-10"
+  },
+  "x35": {
+   "title": "ASML invests €1 billion in Zeiss to boost EUV lithography",
+   "publisher": "Electro Optics",
+   "url": "https://www.electrooptics.com/news/asml-invests-1-billion-zeiss-boost-euv-lithography",
+   "date": "2016-11"
+  },
+  "x36": {
+   "title": "ASML Annual Report 2020 (Form 20-F)",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796621000007/asml-20201231.htm",
+   "date": "2021-02"
+  },
+  "x37": {
+   "title": "ASML Holding",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/ASML_Holding",
+   "date": null
+  },
+  "x38": {
+   "title": "Our history",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/company/about-asml/history",
+   "date": null
+  },
+  "x39": {
+   "title": "漢微科將以每股 1,410 元出售給 ASML，總交易金額 1,000 億元",
+   "publisher": "科技新報",
+   "url": "https://finance.technews.tw/2016/06/16/asml/",
+   "date": "2016-06-16"
+  },
+  "x40": {
+   "title": "ASML Holding – Energy Profile",
+   "publisher": "Tracenable",
+   "url": "https://tracenable.com/company/asml-holding/energy-management",
+   "date": null
+  },
+  "x41": {
+   "title": "Exclusive look at the making of High NA, ASML's new $400 million chipmaking colossus",
+   "publisher": "CNBC（NBC Washington）",
+   "url": "https://www.nbcwashington.com/news/business/money-report/exclusive-look-at-the-making-of-high-na-asmls-new-400-million-chipmaking-colossus/3919541/",
+   "date": "2025-05"
+  },
+  "x42": {
+   "title": "How China built its 'Manhattan Project' to rival the West in AI chips",
+   "publisher": "Reuters（VnExpress）",
+   "url": "https://e.vnexpress.net/news/tech/tech-news/how-china-built-its-manhattan-project-to-rival-the-west-in-ai-chips-4995515.html",
+   "date": "2025-12"
+  },
+  "x43": {
+   "title": "Dutch government retakes export control over ASML's fab tools",
+   "publisher": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/dutch-government-retakes-export-control-over-asmls-fab-tools",
+   "date": "2024-09"
+  },
+  "x44": {
+   "title": "S. 6088 Export Controls Modernization Act of 2026 (Enrolled Bill)",
+   "publisher": "美國政府出版局（GovInfo）",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+   "date": "2026-12"
+  },
+  "x45": {
+   "title": "The Netherlands to invest €2.5 billion to strengthen business climate for chip industry in Brainport Eindhoven",
+   "publisher": "荷蘭政府",
+   "url": "https://www.government.nl/latest/news/2024/03/28/the-netherlands-to-invest--euro-2.5-billion-to-strengthen-business-climate-for-chip-industry-in-brainport-eindhoven",
+   "date": "2024-03-28"
+  },
+  "x46": {
+   "title": "ASML recalls its humble origins in a 'leaky shed' in Eindhoven, circa 1984",
+   "publisher": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-recalls-its-humble-origins-in-a-leaky-shed-in-eindhoven-circa-1984-it-now-makes-the-most-cutting-edge-chipmaking-tools-on-the-planet",
+   "date": null
+  },
+  "x47": {
+   "title": "ASML 20 year history, Chapter 2: 1984–1988",
+   "publisher": "ASML（chiphistory.org 收藏）",
+   "url": "https://www.chiphistory.org/exhibits/ex_se_asml_20yr_history/chapter2.pdf",
+   "date": "2004"
+  },
+  "x48": {
+   "title": "Making EUV: from lab to fab",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab",
+   "date": "2022-03-30"
+  },
+  "x49": {
+   "title": "Netherlands joins US blockade of Chinese chip industry",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/on-prem/2023/03/10/netherlands-joins-us-blockade-of-chinese-chip-industry/576876",
+   "date": "2023-03-10"
+  },
+  "x51": {
+   "title": "ASML's roadmap for chipmaking lithography tools examined",
+   "publisher": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-lithograpy-roadmap-examined-from-duv-to-hyper-na",
+   "date": "2026"
+  },
+  "x52": {
+   "title": "ASML Stock Hub: news, EUV orders, earnings and China rules",
+   "publisher": "Merlintrader",
+   "url": "https://www.merlintrader.com/asml-holding-asml-stock-hub/",
+   "date": "2026-12-30"
+  },
+  "x53": {
+   "title": "侯友宜：艾司摩爾新北投資300億 進駐2000名員工",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202211160422.aspx",
+   "date": "2022-11-16"
+  }
+ }
+}

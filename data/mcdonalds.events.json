@@ -1,0 +1,128 @@
+[
+  {
+    "date": "2027-02",
+    "title": "公布 2026 年第四季與全年財報",
+    "body": "看美國來客有沒有回升。公司還沒公告日期，Trendlyne 列 2 月 11 日，去年也是 2 月 11 日。",
+    "kind": "財報",
+    "pic": "chart",
+    "sure": "報導",
+    "src": {
+      "title": "McDonald's - past and upcoming board meetings",
+      "publisher": "Trendlyne",
+      "url": "https://us.trendlyne.com/us/equity/board-meeting/MCD/1404130/mcdonald-s-corp-board_meeting/",
+      "date": null
+    }
+  },
+  {
+    "date": "2027-Q1",
+    "title": "服務訓練教到 1.8 萬多家店",
+    "body": "Make It Golden 從 2026 年 10 月先訓練主管，第一季輪到店員，重點是餐點品質與待客。",
+    "kind": "活動",
+    "pic": "medal",
+    "sure": "預計",
+    "src": {
+      "title": "McDonald's Corporation (MCD) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Singju Post",
+      "url": "https://singjupost.com/mcdonalds-corporation-mcd-q3-2026-earnings-call-transcript/",
+      "date": "2026-11-04"
+    }
+  },
+  {
+    "date": "2027-H1",
+    "title": "美國推出全國低價菜單",
+    "body": "公司說是年初。1,900 家店已試過自由搭配與固定組合兩種賣法，要挑出能帶回客人的那一種。",
+    "kind": "產品",
+    "pic": "tag",
+    "sure": "預計",
+    "src": {
+      "title": "McDonald's tests value menu bundles ahead of 2027 national launch",
+      "publisher": "Fox Business",
+      "url": "https://www.foxbusiness.com/markets/mcdonalds-plans-new-value-menu-offerings-next-year-us-traffic-declines",
+      "date": "2026-11-05"
+    }
+  },
+  {
+    "date": "2027-H1",
+    "title": "手工裹粉雞肉在愛爾蘭全國開賣",
+    "body": "公司說是年初，同時在美國兩、三個城市約 100 家店打廣告試賣，要看廚房忙不忙得過來。",
+    "kind": "產品",
+    "pic": "food",
+    "sure": "預計",
+    "src": {
+      "title": "McDonald's Corporation (MCD) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Singju Post",
+      "url": "https://singjupost.com/mcdonalds-corporation-mcd-q3-2026-earnings-call-transcript/",
+      "date": "2026-11-04"
+    }
+  },
+  {
+    "date": "2027-H1",
+    "title": "特調飲料進軍歐洲 7,000 多家店",
+    "body": "預計年中前完成。美、德、加、澳已有近 1.8 萬家店在賣，公司說帶來新的客人。",
+    "kind": "產品",
+    "pic": "cup",
+    "sure": "預計",
+    "src": {
+      "title": "McDonald's Corporation (MCD) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Singju Post",
+      "url": "https://singjupost.com/mcdonalds-corporation-mcd-q3-2026-earnings-call-transcript/",
+      "date": "2026-11-04"
+    }
+  },
+  {
+    "date": "2027-H1",
+    "title": "召開 2027 年股東常會",
+    "body": "改選董事、表決主管薪酬。日期還沒公告，2026 年是 5 月 20 日，股東要提案得在 2 月 18 日前通知公司。",
+    "kind": "人事",
+    "pic": "team",
+    "sure": "預計",
+    "src": {
+      "title": "2026 Notice of Annual Shareholders' Meeting and Proxy Statement",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm",
+      "date": "2026-04-07"
+    }
+  },
+  {
+    "date": "2027",
+    "title": "美國多數得來速改由 AI 聽單",
+    "body": "目標是年底前讓語音助理 Archy 進到過半美國餐廳。公司說準確率超過九成，2024 年停掉過舊版。",
+    "kind": "產品",
+    "pic": "robot",
+    "sure": "預計",
+    "src": {
+      "title": "McDonald's Corporation (MCD) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Singju Post",
+      "url": "https://singjupost.com/mcdonalds-corporation-mcd-q3-2026-earnings-call-transcript/",
+      "date": "2026-11-04"
+    }
+  },
+  {
+    "date": "2027",
+    "title": "數百家美國餐廳換新廚房",
+    "body": "依 NEXT 計畫改配置與設備，每家約多花 80 萬美元。2028 年起全球一年要改 5,000 多家。",
+    "kind": "基礎建設",
+    "pic": "hammer",
+    "sure": "預計",
+    "src": {
+      "title": "McDonald's Corporation (MCD) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Singju Post",
+      "url": "https://singjupost.com/mcdonalds-corporation-mcd-q3-2026-earnings-call-transcript/",
+      "date": "2026-11-04"
+    }
+  },
+  {
+    "date": "2027",
+    "title": "全球餐廳目標達到 5 萬家",
+    "body": "期限是年底。2026 年 9 月底有 46,554 家，要達標得再淨增約 3,400 家，比近年一年約 2,000 家快。",
+    "kind": "基礎建設",
+    "pic": "globe",
+    "sure": "預計",
+    "src": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2025",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+      "date": "2026-02-24"
+    }
+  }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2027-01-05",
+  "title": "第二批閉鎖股可以賣出",
+  "body": "上市後分批解禁，1 月 19 日和 2 月 2 日還有兩批，賣壓是股價變數。",
+  "kind": "交易",
+  "pic": "lock",
+  "sure": "確定",
+  "src": {
+   "title": "Anthropic Stock: 9 Dates to Watch Into 2027",
+   "publisher": "Leverage Shares",
+   "url": "https://leverageshares.com/us/anthropic-stock-news/anthropic-stock-dates-to-watch/",
+   "date": "2026-11-26"
+  }
+ },
+ {
+  "date": "2027-Q1",
+  "title": "上市後第一份財報",
+  "body": "公司還沒公告日期，年報最晚 3 月 31 日要交。公布後再有一大批股份解禁。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "報導",
+  "src": {
+   "title": "Anthropic Stock: 9 Dates to Watch Into 2027",
+   "publisher": "Leverage Shares",
+   "url": "https://leverageshares.com/us/anthropic-stock-news/anthropic-stock-dates-to-watch/",
+   "date": "2026-11-26"
+  }
+ },
+ {
+  "date": "2027-05-17",
+  "title": "主要閉鎖期最晚在這天結束",
+  "body": "上市滿 180 天；第一季財報若較早公布，就提前解禁。",
+  "kind": "交易",
+  "pic": "calendar",
+  "sure": "預計",
+  "src": {
+   "title": "Anthropic Lockup Expiration: Every Unlock Date to Nov 2027",
+   "publisher": "Everything-PR",
+   "url": "https://everything-pr.com/anthropic-lockup-calendar",
+   "date": "2026-12-30"
+  }
+ },
+ {
+  "date": "2027-H2",
+  "title": "TeraWulf 機房分期啟用",
+  "body": "向 TeraWulf 租 20 年、401 MW，約 190 億美元，下半年起陸續上線。",
+  "kind": "基礎建設",
+  "pic": "datacenter",
+  "sure": "預計",
+  "src": {
+   "title": "TeraWulf signs 20-year data center lease with Anthropic expected to generate $19 billion in revenue",
+   "publisher": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-07-06-terawulf-data-center-lease-anthropic-19-billion-revenue-407282",
+   "date": "2026-07-06"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "加拿大首座機房啟用",
+  "body": "新斯科細亞首期 95 MW 預計年底上線，全部完工後 420 MW。",
+  "kind": "基礎建設",
+  "pic": "powerplant",
+  "sure": "預計",
+  "src": {
+   "title": "Anthropic signs lease for $10-billion Nova Scotia data centre",
+   "publisher": "BetaKit",
+   "url": "https://betakit.com/anthropic-signs-lease-for-10-billion-nova-scotia-data-centre/",
+   "date": "2026-10"
+  }
+ }
+]

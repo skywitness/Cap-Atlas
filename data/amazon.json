@@ -24,7 +24,7 @@
     "note": "接替創辦人 Jeff Bezos，先前掌管 AWS"
   },
   "tagline": "電商衝出營收，雲端 AWS 賺走過半獲利",
-  "summary": "亞馬遜 2025 年營收 7,169 億美元，多數來自網購與平台抽成，但營業利益有 57% 出自只占營收 18% 的雲端 AWS。2026 年第三季 AWS 成長 39%，為近五年最快。公司今年預計花約 2,200 億美元擴充算力，近 12 個月自由現金流因此轉為負 424 億美元，靠發債補足；它同時是 Anthropic 與 OpenAI 的投資人和算力供應商。",
+  "summary": "亞馬遜 2025 年營收 7,169 億美元，多數來自網購與平台抽成，但營業利益有 57% 出自只占營收 18% 的雲端 AWS。2026 年第三季 AWS 成長 39%，為近五年最快。公司 2026 年預計花約 2,200 億美元擴充算力，近 12 個月自由現金流因此轉為負 424 億美元，靠發債補足；它同時是 Anthropic 與 OpenAI 的投資人和算力供應商。",
   "asOf": "2026-12-24",
   "facts": [
     {
@@ -756,7 +756,7 @@
     {
       "name": "Amazon Leo",
       "tag": "衛星網路",
-      "body": "原名 Project Kuiper 的低軌衛星寬頻，與 SpaceX 的 Starlink 競爭。公司目標 2026 年底前開始初步服務。2026 年 4 月同意收購衛星電信商 Globalstar，合約估值約 109 億美元，預計 2027 年完成。",
+      "body": "原名 Project Kuiper 的低軌衛星寬頻，與 SpaceX 的 Starlink 競爭。公司原訂 2026 年底前開始初步服務，截至 2026 年底沒有查到已開始的消息。2026 年 4 月同意收購衛星電信商 Globalstar，合約估值約 109 億美元，預計 2027 年完成。",
       "stat": {
         "value": "逾 450 顆",
         "label": "在軌衛星，2026 年 12 月"
@@ -764,7 +764,8 @@
       "src": [
         "s2",
         "s3",
-        "s26"
+        "s26",
+        "leo27"
       ]
     }
   ],
@@ -1297,10 +1298,11 @@
     {
       "date": "2026-12-19",
       "title": "Leo 衛星突破 450 顆",
-      "body": "SpaceX 的 Falcon 9 送上 24 顆新衛星，是整個計畫第 17 次發射。公司目標年底前開始初步服務。",
+      "body": "SpaceX 的 Falcon 9 送上 24 顆新衛星，是整個計畫第 17 次發射。公司原訂 2026 年底前開始初步服務，尚未查到已開始。",
       "src": [
         "s26",
-        "s2"
+        "s2",
+        "leo27"
       ]
     },
     {
@@ -1613,6 +1615,12 @@
       "publisher": "Amazon",
       "url": "https://press.aboutamazon.com/2017/6/amazon-to-acquire-whole-foods-market",
       "date": "2017-06-16"
+    },
+    "leo27": {
+      "title": "Amazon’s Starlink rival is running late. Its next ride is a SpaceX rocket",
+      "publisher": "Investing.com",
+      "url": "https://in.investing.com/news/stock-market-news/amazons-starlink-rival-is-running-late-its-next-ride-is-a-spacex-rocket-5777395",
+      "date": "2027-01-01"
     }
   }
 }

@@ -1,0 +1,1024 @@
+{
+  "slug": "wiwynn",
+  "sites": {
+    "intro": "總部在新北汐止，內湖新大樓正在蓋。工廠分三塊：台灣與馬來西亞做主機板和機櫃，墨西哥與德州就近供應美國，捷克供應歐洲。人最多的是墨西哥，約 6,800 人。",
+    "items": [
+      {
+        "name": "汐止總部",
+        "city": "新北汐止",
+        "country": "台灣",
+        "lat": 25.062,
+        "lng": 121.648,
+        "kind": "總部",
+        "body": "全球總部，位在新台五路一段的辦公大樓 8 樓，內湖新大樓完工前都在這裡。",
+        "src": [
+          "xcon",
+          "xhq"
+        ]
+      },
+      {
+        "name": "內湖新總部",
+        "city": "台北內湖",
+        "country": "台灣",
+        "lat": 25.058,
+        "lng": 121.592,
+        "kind": "總部",
+        "body": "2025 年 10 月動土，預計 2029 年完工，樓地板面積約 4.4 萬平方公尺，會放研發中心。",
+        "src": [
+          "xhq"
+        ]
+      },
+      {
+        "name": "台南廠",
+        "city": "台南南科",
+        "country": "台灣",
+        "lat": 23.1,
+        "lng": 120.28,
+        "kind": "生產",
+        "body": "2019 年投產的第一座自有工廠，做主機板與產品驗證。2025 年 5 月分割成子公司緯穎智造。",
+        "src": [
+          "xbn24",
+          "xmt19",
+          "xar26"
+        ]
+      },
+      {
+        "name": "路竹廠",
+        "city": "高雄路竹",
+        "country": "台灣",
+        "lat": 22.85,
+        "lng": 120.27,
+        "kind": "生產",
+        "body": "台灣第二個生產據點。楊忠禮集團曾派人來這裡學習安裝 GB200 液冷設備。",
+        "src": [
+          "xops",
+          "xcw25"
+        ]
+      },
+      {
+        "name": "柔佛士乃廠",
+        "city": "柔佛士乃",
+        "country": "馬來西亞",
+        "lat": 1.63,
+        "lng": 103.67,
+        "kind": "生產",
+        "body": "從主機板做到整櫃，兩座廠已量產，三廠在蓋。2025 年自發自用的電占該廠 26.5%。",
+        "src": [
+          "xcw25",
+          "xct7",
+          "xeco"
+        ]
+      },
+      {
+        "name": "華雷斯廠",
+        "city": "華雷斯城",
+        "country": "墨西哥",
+        "lat": 31.69,
+        "lng": -106.42,
+        "kind": "生產",
+        "body": "三座廠，負責系統整合，2025 年底約 6,800 人，是人最多的據點。",
+        "src": [
+          "xops",
+          "xudn2",
+          "xbn24",
+          "xsr26"
+        ]
+      },
+      {
+        "name": "德州索科羅廠",
+        "city": "索科羅",
+        "country": "美國",
+        "lat": 31.65,
+        "lng": -106.3,
+        "kind": "生產",
+        "body": "2026 年 9 月開幕，投資逾 16 億美元，滿載時會有 4,000 人，替亞馬遜生產機櫃。",
+        "src": [
+          "xtx",
+          "xamz"
+        ]
+      },
+      {
+        "name": "布爾諾廠",
+        "city": "布爾諾",
+        "country": "捷克",
+        "lat": 49.19,
+        "lng": 16.61,
+        "kind": "生產",
+        "body": "歐洲的生產據點。創業初期曾和母公司緯創共用捷克的廠區。",
+        "src": [
+          "xops",
+          "xcw25"
+        ]
+      },
+      {
+        "name": "聖荷西辦公室",
+        "city": "聖荷西",
+        "country": "美國",
+        "lat": 37.37,
+        "lng": -121.92,
+        "kind": "辦公室",
+        "body": "在矽谷，靠近 Meta、輝達等客戶與晶片夥伴的總部。",
+        "src": [
+          "xcon"
+        ]
+      },
+      {
+        "name": "貝爾維尤辦公室",
+        "city": "貝爾維尤",
+        "country": "美國",
+        "lat": 47.63,
+        "lng": -122.13,
+        "kind": "辦公室",
+        "body": "在西雅圖近郊，微軟與亞馬遜的總部都在附近。",
+        "src": [
+          "xcon",
+          "xops"
+        ]
+      },
+      {
+        "name": "阿姆斯特丹辦公室",
+        "city": "阿姆斯特丹",
+        "country": "荷蘭",
+        "lat": 52.37,
+        "lng": 4.9,
+        "kind": "辦公室",
+        "body": "歐洲辦公室，和捷克廠一起服務歐洲的資料中心客戶。",
+        "src": [
+          "xops"
+        ]
+      },
+      {
+        "name": "昆山子公司",
+        "city": "昆山",
+        "country": "中國",
+        "lat": 31.39,
+        "lng": 120.98,
+        "kind": "辦公室",
+        "body": "2014 年設立，只做資料中心產品買賣，不負責生產。",
+        "src": [
+          "xsr26",
+          "xfs26"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "浸沒式液冷",
+      "tag": "散熱",
+      "lead": "把整台伺服器泡進不導電的液體裡，液體沸騰冒泡，就把晶片的熱帶走。",
+      "body": "晶片愈來愈耗電，風扇吹不走那麼多熱。緯穎的槽裡裝滿不導電的液體，伺服器整台泡著照常運作。液體約 50°C 就沸騰，氣泡帶著熱往上升，碰到上方的冷凝管又變回液體滴回槽裡，循環不用風扇。2021 年第一座槽在微軟昆西機房上線，微軟測得伺服器用電少 5% 到 15%。難處是液體貴、會蒸散，修機器得先停機，3M 又停產這類液體。現在液冷機房以冷板為主，讓水流過貼在晶片上的金屬板。",
+      "why": "緯穎 2021 年就把液冷產品送進微軟機房，累積處理液體、冷凝與漏液的經驗。現在出貨的 AI 機櫃則以冷板液冷為主。",
+      "diagram": null,
+      "src": [
+        "xtpi",
+        "xms",
+        "xdcd",
+        "xse",
+        "xgtc"
+      ]
+    },
+    {
+      "name": "整櫃組裝與測試",
+      "tag": "系統整合",
+      "lead": "先在工廠把幾十台機器裝成一整櫃，接好電、網路和水管並測過，運到機房就能開機。",
+      "body": "雲端業者一次要開大量機器，到現場才組裝太慢。緯穎在廠內把伺服器、交換器與電源裝進同一座櫃子，業界叫 L11；單台整機是 L10，把很多櫃串成叢集是 L12。2019 年它已有九成以上用整櫃出貨，一櫃要價 25 到 30 萬美元。運送也很講究：一組重達兩公噸，斜坡太陡會翻；貨車要記錄行駛路線，封條沒貼好，客戶就退貨。",
+      "why": "客戶收到就能上線，省下現場組裝與檢查的時間。緯穎也從賣機櫃，跨到替馬來西亞楊忠禮集團規劃整座 AI 機房。",
+      "diagram": {
+        "type": "flow",
+        "title": "一座機櫃從零件到上線",
+        "steps": [
+          {
+            "icon": "chip",
+            "label": "做主機板",
+            "note": "晶片與零件打到電路板上"
+          },
+          {
+            "icon": "server",
+            "label": "裝成整機",
+            "note": "L10：一台能開機的伺服器"
+          },
+          {
+            "icon": "datacenter",
+            "label": "裝成整櫃",
+            "note": "L11：接好電、網路與水管"
+          },
+          {
+            "icon": "thermometer",
+            "label": "廠內測試",
+            "note": "氣冷、液冷都先測過"
+          },
+          {
+            "icon": "truck",
+            "label": "整櫃運送",
+            "note": "一組約兩公噸，路線要記錄"
+          },
+          {
+            "icon": "cloud",
+            "label": "串成叢集",
+            "note": "L12：很多櫃像一台電腦"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "xinfo",
+        "xbn19b",
+        "xmt19",
+        "xmt21",
+        "xcw25",
+        "xtx"
+      ]
+    },
+    {
+      "name": "共同封裝光學機櫃",
+      "tag": "高速連線",
+      "lead": "把光引擎貼到晶片旁邊，用光纖取代銅線，讓一千多顆 AI 晶片像一台機器合作。",
+      "body": "訓練大型 AI 要很多晶片一直交換資料，銅線在速度、距離與耗電上都快到極限。緯穎和 Ayar Labs、創意把光引擎和客製晶片封裝在一起，訊號一出晶片就變成光，再經光纖送到別的機櫃。目標是串起 1,024 顆以上的加速器，每顆連線超過每秒 100 兆位元。2026 年 10 月三家首次實機展示，用的是外接雷射光源。光纖怎麼排、雷射怎麼散熱、壞了怎麼換，都還在驗證，還沒大量出貨。",
+      "why": "機櫃改用光連接後，佈線、散熱與維修都要重新設計。緯穎入股 Ayar Labs，先把樣機做出來，協助雲端業者提早導入。",
+      "diagram": {
+        "type": "compare",
+        "title": "機櫃裡的資料怎麼傳",
+        "left": {
+          "title": "銅線",
+          "icon": "cable",
+          "points": [
+            "訊號用電傳送",
+            "速度愈快，能拉的距離愈短",
+            "適合同一座機櫃內"
+          ]
+        },
+        "right": {
+          "title": "光纖到晶片旁",
+          "icon": "fiber",
+          "points": [
+            "光引擎和晶片封裝在一起",
+            "可以跨好幾座機櫃",
+            "雷射外接，壞了能更換"
+          ]
+        }
+      },
+      "src": [
+        "xayar",
+        "xocp",
+        "xcx",
+        "xguc"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以台灣員工為主，取自官網徵才頁與 2025 永續報告書，海外廠依當地規定另有制度。新台幣金額以 32 元換算美元。",
+    "items": [
+      {
+        "cat": "育兒與家庭",
+        "title": "生育獎勵",
+        "value": "2,250–3,000 美元",
+        "body": "每胎新台幣 7.2 萬到 9.6 萬元，依胎次遞增。2025 年是每胎 6 萬元，台灣有 157 人申請。",
+        "src": [
+          "xcar",
+          "xsr26"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "墨西哥廠兒童照顧區",
+        "value": null,
+        "body": "員工交接班時可使用廠內的兒童照顧區，由父母協調接手。公司也和外部托育機構簽約，提供優惠。",
+        "src": [
+          "xsr26"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "活力假",
+        "value": "每年 6 天",
+        "body": "特休之外另給的有薪假。官網目前寫 6 天，2025 永續報告書記載台灣是 4 天。",
+        "src": [
+          "xcar",
+          "xsr26"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "有薪志工假",
+        "value": "每年 8 小時",
+        "body": "2024 年起讓員工帶薪參與公益，2025 年使用比例從 1.6% 升到 3%。",
+        "src": [
+          "xar26",
+          "xsr26"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "團體保險全額補助",
+        "value": null,
+        "body": "含壽險、意外、醫療、重大疾病與癌症險，保費由公司付，家人可用較優惠的價格加保。",
+        "src": [
+          "xcar",
+          "xsr26"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "每年免費健檢",
+        "value": "3,426 人",
+        "body": "台灣員工每年一次，比法規要求的頻率高，公司另有醫師駐診。數字是 2025 年受檢人數。",
+        "src": [
+          "xsr26",
+          "xcar"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "持股信託與酬勞",
+        "value": "獲利至少 5%",
+        "body": "公司章程規定，年度獲利至少提撥 5% 當員工酬勞。員工也能自願參加持股信託，長期累積自家股票。",
+        "src": [
+          "xfs26",
+          "xsr26"
+        ]
+      },
+      {
+        "cat": "飲食與交通",
+        "title": "免費交通車",
+        "value": null,
+        "body": "行駛北北基桃竹，也提供機車位。台南、墨西哥與馬來西亞廠另有團膳補助。",
+        "src": [
+          "xcar",
+          "xsr26"
+        ]
+      },
+      {
+        "cat": "員工優惠",
+        "title": "電影票與旅遊補助",
+        "value": null,
+        "body": "有免費電影票、國內外旅遊補助，三節與生日發福利點數。新人和壽星可免費用公司健身房。",
+        "src": [
+          "xcar"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "廣達",
+      "country": "台灣",
+      "field": "雲端與 AI 伺服器",
+      "body": "同樣直供雲端業者，輝達機櫃與客製晶片伺服器都做。營收約是緯穎的 2.6 倍，營業利益率 2.9% 較低。",
+      "metric": {
+        "label": "2026 Q3 營收",
+        "value": "348.7 億美元"
+      },
+      "src": [
+        "xsaq",
+        "xtf",
+        "xfed"
+      ]
+    },
+    {
+      "name": "鴻海",
+      "country": "台灣",
+      "field": "AI 伺服器",
+      "body": "全球最大代工廠。集邦預估，它和廣達、緯創三家 2026 年合計拿下輝達 AI 機櫃近九成。",
+      "metric": {
+        "label": "2026 Q3 集團營收",
+        "value": "942.5 億美元"
+      },
+      "src": [
+        "xsaf",
+        "xtf",
+        "xfed"
+      ]
+    },
+    {
+      "name": "英業達",
+      "country": "台灣",
+      "field": "雲端伺服器",
+      "body": "《工商時報》指出，它手上大型雲端業者的客製晶片伺服器訂單，2026 年下半年起逐步放量。",
+      "metric": {
+        "label": "2026 Q3 營收",
+        "value": "85.0 億美元"
+      },
+      "src": [
+        "xiec",
+        "xtf",
+        "xfed"
+      ]
+    },
+    {
+      "name": "Celestica",
+      "country": "加拿大",
+      "field": "雲端交換器與 AI 硬體",
+      "body": "替大型雲端業者與 AI 實驗室做運算和網路設備，第三季營收增加 83%，預估 2027 年全年 400 億美元。",
+      "metric": {
+        "label": "2026 Q3 營收",
+        "value": "58.3 億美元"
+      },
+      "src": [
+        "xcls"
+      ]
+    },
+    {
+      "name": "美超微",
+      "country": "美國",
+      "field": "AI 伺服器",
+      "body": "掛自己的品牌賣 AI 伺服器，也搶楊忠禮集團這類案子。2026 年 7 到 9 月營收約是一年前的四倍。",
+      "metric": {
+        "label": "2026 年 7–9 月營收",
+        "value": "199 億美元"
+      },
+      "src": [
+        "xsmc",
+        "xcw25"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "緯創是最終控制者，2026 年 9 月底直接持有 33.71%，旗下兩家投資公司另有約 4.7%（3 月數字）。公司沒有發行特別股。九席董事中五席是獨立董事。",
+    "asOf": "2026-03-26",
+    "items": [
+      {
+        "name": "緯創",
+        "type": "公司",
+        "pct": 33.71,
+        "note": "2026-09；3 月為 35.46%"
+      },
+      {
+        "name": "理本投資",
+        "type": "公司",
+        "pct": 2.72,
+        "note": "緯創的轉投資公司"
+      },
+      {
+        "name": "鼎創",
+        "type": "公司",
+        "pct": 1.96,
+        "note": "緯創的轉投資公司"
+      },
+      {
+        "name": "林憲銘",
+        "type": "創辦人",
+        "pct": 1.81,
+        "note": "緯創董事長，緯穎首任董事長"
+      },
+      {
+        "name": "新制勞工退休基金",
+        "type": "政府",
+        "pct": 1.62,
+        "note": "台灣勞工的退休金"
+      },
+      {
+        "name": "富邦人壽",
+        "type": "機構",
+        "pct": 1.47,
+        "note": null
+      },
+      {
+        "name": "洪麗寗",
+        "type": "創辦人",
+        "pct": 1.3,
+        "note": "現任董事長"
+      },
+      {
+        "name": "新加坡政府投資專戶",
+        "type": "政府",
+        "pct": 1.17,
+        "note": "由花旗託管"
+      }
+    ],
+    "src": [
+      "xfs26",
+      "xtop",
+      "xar26",
+      "xagm"
+    ]
+  },
+  "capital": {
+    "intro": "錢主要花在蓋廠與買設備，2025 年資本支出約 3.7 億美元，是前一年的三倍多。研發約 3 億美元，占營收 1%。公司沒有買回自家股票，2025 年發的現金股利約是前一年獲利的六成。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": 0.88,
+        "capex": 0.12,
+        "buyback": 0,
+        "dividend": 2.0
+      },
+      {
+        "fy": "FY2022",
+        "rnd": 1.18,
+        "capex": 0.43,
+        "buyback": 0,
+        "dividend": 1.47
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 1.29,
+        "capex": 1.18,
+        "buyback": 0,
+        "dividend": 2.81
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 1.88,
+        "capex": 1.13,
+        "buyback": 0,
+        "dividend": 2.29
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 3.02,
+        "capex": 3.71,
+        "buyback": 0,
+        "dividend": 4.41
+      }
+    ],
+    "note": "由新台幣按各年平均匯率換算。資本支出是取得不動產、廠房及設備的現金支出，不含預付設備款；股利是當年實際付出的現金，對應前一年獲利。2026 年前三季資本支出約 3.5 億美元，下半年預算為 9.42 億美元。",
+    "src": [
+      "xfs25",
+      "xfs24",
+      "xfs23",
+      "xar22",
+      "xfs26",
+      "xq2",
+      "xfed"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2025",
+      "name": "德州索科羅廠房",
+      "value": 0.71,
+      "body": "原本租用，後來以約新台幣 22 億元買下。設備投資太大，不想受制於房東。",
+      "src": [
+        "xbn25",
+        "xfed"
+      ]
+    },
+    {
+      "year": "2021",
+      "name": "LiquidStack（20%）",
+      "value": 0.1,
+      "body": "浸沒式液冷公司，以 1,000 萬美元入股。2026 年 3 月賣掉，拿回約 1,500 萬美元。",
+      "src": [
+        "xlsq",
+        "xfs24",
+        "xfs26",
+        "xfed"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "Lambda（0.24%）",
+      "value": 0.09,
+      "body": "美國 GPU 雲端公司，買價由現金流量表推得。2026 年 9 月底帳面約 2,145 萬美元。",
+      "src": [
+        "xfs25",
+        "xfs26",
+        "xfed"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "泰陽光電（15%）",
+      "value": 0.09,
+      "body": "再生能源發電與售電公司，5 月以新台幣 2.97 億元買進 15% 股權。",
+      "src": [
+        "xfs26",
+        "xfed"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Ayar Labs（0.21%）",
+      "value": 0.06,
+      "body": "光連接晶片新創，雙方一起做光纖機櫃。金額是 9 月底的帳面價值，買價沒有公開。",
+      "src": [
+        "xfs26",
+        "xocp",
+        "xfed"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "向陽萬金光電（38%）",
+      "value": 0.02,
+      "body": "再生能源發電與售電公司，8 月以新台幣 7,600 萬元取得 38%。",
+      "src": [
+        "xfs26",
+        "xfed"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "ZutaCore（5.73%）",
+      "value": null,
+      "body": "做晶片直接液冷的新創，用不導電液體在冷板裡沸騰散熱。持股比例是 2026 年 9 月底。",
+      "src": [
+        "xfs26",
+        "xzut"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "產能擴大讓用電一路增加，緯穎靠買綠電與屋頂太陽能壓低排放。目標是 2030 年 100% 使用再生電力，2040 年淨零。",
+    "items": [
+      {
+        "label": "2025 年再生電力使用率",
+        "value": "80.9%",
+        "note": "目標 2030 年達 100%",
+        "src": [
+          "xsr26"
+        ]
+      },
+      {
+        "label": "2025 年再生電力用量",
+        "value": "1.72 億度",
+        "note": "是 2024 年的兩倍多",
+        "src": [
+          "xsr26"
+        ]
+      },
+      {
+        "label": "2025 年自身碳排",
+        "value": "1.84 萬公噸",
+        "note": "範疇一加二，已扣除綠電",
+        "src": [
+          "xsr26"
+        ]
+      },
+      {
+        "label": "不算綠電的碳排",
+        "value": "9.32 萬公噸",
+        "note": "比 2024 年多 67%",
+        "src": [
+          "xsr26"
+        ]
+      },
+      {
+        "label": "木箱與棧板重複使用",
+        "value": "平均 5 次",
+        "note": "墨西哥廠，2025 年省約 2,565 公噸廢棄物",
+        "src": [
+          "xsr26"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "緯穎跟緯創差在哪裡？",
+      "a": "洪麗寗的說法是：緯穎做的是客戶買去用的，緯創做的是客戶買去賣的。緯創替品牌商代工伺服器，緯穎直接賣給雲端業者。緯創是母公司，2026 年 9 月底持股 33.71%，也供應零件給緯穎。",
+      "src": [
+        "xbn19",
+        "xmt21",
+        "xfs26"
+      ]
+    },
+    {
+      "q": "為什麼一張股票會變成近三張？",
+      "a": "除權前股價新台幣 7,800 元，買一張要 780 萬元。2026 年 9 月每千股配發 1,983 股，股價參考價降到 2,615 元，股數變多，總價值不變。董事長說，股東和員工都反映股價太貴，配股也能把現金留下來擴產。",
+      "src": [
+        "xbn26",
+        "xudn2"
+      ]
+    },
+    {
+      "q": "營收 9,507 億元，為什麼只賺 511 億？",
+      "a": "晶片、記憶體這些貴重零件的錢也算進營收。2025 年每收 100 元，材料與製造就花掉約 92 元，扣掉費用與稅剩 5.4 元。2026 年 4 月起，部分客戶的記憶體改成代買，不再計入營收與成本，毛利率因此變高。",
+      "src": [
+        "xfs25",
+        "xq2"
+      ]
+    },
+    {
+      "q": "伺服器泡在液體裡，不會短路嗎？",
+      "a": "不會，用的是不導電的液體。微軟機房裡的槽用 3M 調配的液體，約 50°C 就沸騰，比水低 50°C，伺服器泡著照常運作，還能避開灰塵和震動。不過液體是熱的，操作人員要戴手套，開槽時也會有蒸氣跑掉。",
+      "src": [
+        "xms",
+        "xtpi",
+        "xdcd"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "唸起來就是 We Win",
+      "body": "官網說公司的目標是和客戶達成雙贏，句子後面特別註明英文「We Win」，發音和 Wiwynn 幾乎一樣。",
+      "src": [
+        "xcar"
+      ]
+    },
+    {
+      "title": "封條沒貼好，貨全部銷毀",
+      "body": "機櫃過美墨邊境時，曾因封條沒貼好、簽名不清楚被客戶退貨，價值幾百萬美元的貨就此報廢。",
+      "src": [
+        "xmt19"
+      ]
+    },
+    {
+      "title": "蓋廠時鄰居只有巧克力工廠",
+      "body": "緯穎在柔佛挑地時，工業區裡只有 Hershey's 一家工廠。疫情期間出不了國，就請馬來西亞同事的家人去現場看地。",
+      "src": [
+        "xcw25"
+      ]
+    },
+    {
+      "title": "財務人員自己寫機器人結帳",
+      "body": "以前主管每天花三、四小時彙整各國帳務，財務同事參加黑客松寫出程式後，約 20 分鐘就做完。",
+      "src": [
+        "xins"
+      ]
+    },
+    {
+      "title": "基金會在基隆種珊瑚",
+      "body": "緯穎在和平島復育珊瑚，培育 7 種珊瑚，存活率 96%，並用 AI 監測附近海域。",
+      "src": [
+        "xsr26"
+      ]
+    }
+  ],
+  "sources": {
+    "xfs25": {
+      "title": "2025 年度合併財務報告",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/hubfs/Investors/Financial_Report/2025Q4_WYHQ_FS_CH.pdf",
+      "date": "2026-02-26"
+    },
+    "xfs24": {
+      "title": "2024 年度合併財務報告",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/hubfs/Investors/Financial_Report/2024Q4_WYHQ_FS_CH.pdf",
+      "date": "2025-02-27"
+    },
+    "xfs26": {
+      "title": "2026 年第三季合併財務報告",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/hubfs/Investors/Financial_Report/2026Q3_WYHQ_FS_CH.pdf",
+      "date": "2026-11-06"
+    },
+    "xar26": {
+      "title": "2025 年度年報",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/hubfs/Investors/Shareholders_Services/2026_Annual_Report_CN.pdf",
+      "date": "2026-03-31"
+    },
+    "xar22": {
+      "title": "2021 年度年報",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/hubfs/Investors/Shareholders_Services/2022_Annual_Report_CN.pdf",
+      "date": "2022"
+    },
+    "xsr26": {
+      "title": "2025 永續報告書",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/hubfs/ESG/2026/files/Wiwynn_Sustainability_Report_ZH.pdf",
+      "date": "2026"
+    },
+    "xq2": {
+      "title": "Wiwynn Reports Second Quarter 2026 Financial Results",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/wiwynn-reports-second-quarter-2026-financial-results",
+      "date": "2026-08-07"
+    },
+    "xtx": {
+      "title": "Wiwynn Strengthens Global Supply Chain Resilience with Grand Opening of Advanced Manufacturing Facility in Texas",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/wiwynn-strengthens-global-supply-chain-resilience-with-grand-opening-of-advanced-manufacturing-facility-in-texas",
+      "date": "2026-09-15"
+    },
+    "xamz": {
+      "title": "Amazon and Wiwynn announce expansion of advanced manufacturing facility in Texas",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/amazon-wiwynn-data-center-manufacturing-jobs-texas",
+      "date": "2026-09-10"
+    },
+    "xhq": {
+      "title": "Wiwynn Holds Groundbreaking Ceremony for New Headquarters",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/wiwynn-holds-groundbreaking-ceremony-for-new-headquarters",
+      "date": "2025-10-02"
+    },
+    "xocp": {
+      "title": "Wiwynn, Ayar Labs, and GUC Advance Co-Packaged Optics with Live Demonstration at OCP Global Summit 2026",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/wiwynn-ayar-labs-and-guc-advance-co-packaged-optics-with-live-demonstration-of-integrated-optical-compute-system-at-ocp-global-summit-2026",
+      "date": "2026-10-13"
+    },
+    "xgtc": {
+      "title": "Wiwynn Showcases NVIDIA Vera Rubin NVL72 AI Factory Infrastructure at NVIDIA GTC 2026",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/wiwynn-showcases-nvidia-vera-rubin-nvl72-ai-factory-infrastructure-at-nvidia-gtc-2026",
+      "date": "2026-03-16"
+    },
+    "xcx": {
+      "title": "Wiwynn Advances Datacenter Design at Computex 2026 with High-Power and Optical Interconnect",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/wiwynn-advances-datacenter-design-at-computex-2026-with-high-power-and-optical-interconnect",
+      "date": "2026-05-26"
+    },
+    "xguc": {
+      "title": "GUC Collaborate with Wiwynn to Advance Silicon-to-System Infrastructure",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/guc-collaborate-with-wiwynn-to-advance-silicon-to-system-infrastructure-for-next-generation-hyperscale-ai",
+      "date": "2026-05-05"
+    },
+    "xlsq": {
+      "title": "Wiwynn Boosts Two-phase Immersion Cooling Development by Investing in Technology Leader LiquidStack",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/press/wiwynn-boosts-two-phase-immersion-cooling-development-by-investing-in-technology-leader-liquidstack",
+      "date": "2021-03-25"
+    },
+    "xops": {
+      "title": "Global Operations",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/about-wiwynn/global-operations/",
+      "date": null
+    },
+    "xinfo": {
+      "title": "Company Info",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/about-wiwynn/company-info/",
+      "date": null
+    },
+    "xms": {
+      "title": "To cool datacenter servers, Microsoft turns to boiling liquid",
+      "publisher": "微軟",
+      "url": "https://news.microsoft.com/source/features/innovation/datacenter-liquid-cooling/",
+      "date": "2021-04-06"
+    },
+    "xbn26": {
+      "title": "緯穎除權1張變3張怎麼算？畸零股爭議一次看",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/92119/wiwynn-stock-dividend-1-to-3",
+      "date": "2026-09-10"
+    },
+    "xbn25": {
+      "title": "緯穎訂單能見度已達2027！董座洪麗寗喊「地不夠用」",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/84675/wiwynn-aiserver-industry-2025-2027forecast",
+      "date": "2025-10-02"
+    },
+    "xbn24": {
+      "title": "AI伺服器占比上看5成！緯穎GB200有望Q4出貨，董座親揭總經理換將原因",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/79202/wiwynn-shareholders-meeting",
+      "date": "2024-05-24"
+    },
+    "xbn19": {
+      "title": "微軟、Facebook都是客戶！緯穎營收衝破2,000億元後的獨立三部曲",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/52238/wiwynn-facebook-amazon-twitter-wistron-datacenter-microsoft",
+      "date": "2019-02"
+    },
+    "xbn19b": {
+      "title": "雲端大咖都到場！緯穎回應投資人三個關鍵提問",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/52342/datacenter-intel-wiwynn-server-ocp-linkedin",
+      "date": "2019-02-23"
+    },
+    "xmt19": {
+      "title": "緯穎股價飆上580！為何營收能 3 年翻 5 倍？專訪 CEO 洪麗甯",
+      "publisher": "經理人",
+      "url": "https://www.managertoday.com.tw/articles/view/58848",
+      "date": "2019-12-05"
+    },
+    "xmt21": {
+      "title": "緯穎營收 7 年暴漲 40 倍，EPS 僅次大立光！CEO 洪麗甯",
+      "publisher": "經理人",
+      "url": "https://www.managertoday.com.tw/articles/view/63353",
+      "date": "2021-07-19"
+    },
+    "xins": {
+      "title": "專訪緯穎 CEO：擁抱科技創新是 Day 1 就建立的 DNA",
+      "publisher": "INSIDE",
+      "url": "https://www.inside.com.tw/article/28178-wiwynn-ceo",
+      "date": "2022-07-04"
+    },
+    "xcw25": {
+      "title": "緯穎赴馬搶AI大單，蓋出輝達認證資料中心",
+      "publisher": "經濟日報（天下雜誌）",
+      "url": "https://money.udn.com/money/story/5612/9102941",
+      "date": "2025-10-28"
+    },
+    "xudn2": {
+      "title": "千金股第一家！緯穎股東除權一張變三張 洪麗甯：我們做一件勇敢的事",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7253/9524048",
+      "date": "2026-05-25"
+    },
+    "xct7": {
+      "title": "緯穎斥資6.79億 持續強化馬來西亞產能",
+      "publisher": "旺得富理財網",
+      "url": "https://wantrich.chinatimes.com/news/20260715900618-420101",
+      "date": "2026-07-15"
+    },
+    "xfed": {
+      "title": "Foreign Exchange Rates H.10: Taiwan, Historical Rates",
+      "publisher": "美國聯準會",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm",
+      "date": "2026-12-28"
+    },
+    "xagm": {
+      "title": "Wiwynn Corporation 2026 Annual Shareholders Meeting",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/wiwynn-corporation-2026-annual-shareholders-meeting",
+      "date": "2026-05-25"
+    },
+    "xsaq": {
+      "title": "Quanta Computer (TPE:2382) Income Statement, Quarterly",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/tpe/2382/financials/?p=quarterly",
+      "date": "2026-11"
+    },
+    "xsaf": {
+      "title": "Hon Hai Precision Industry (TPE:2317) Income Statement, Quarterly",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/tpe/2317/financials/?p=quarterly",
+      "date": "2026-11"
+    },
+    "xcar": {
+      "title": "職涯機會",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/zh/careers",
+      "date": null
+    },
+    "xtpi": {
+      "title": "Two-Phase Immersion Cooling",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/technology/advanced-cooling/two-phase-immersion-cooling",
+      "date": null
+    },
+    "xcon": {
+      "title": "聯絡緯穎",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/zh/contact-us",
+      "date": null
+    },
+    "xdcd": {
+      "title": "Interest in two-phase cooling warms up",
+      "publisher": "Data Center Dynamics（Uptime Institute）",
+      "url": "https://www.datacenterdynamics.com/en/opinions/interest-in-two-phase-cooling-warms-up",
+      "date": "2024-08-19"
+    },
+    "xse": {
+      "title": "PFAS phase-out and liquid cooling: What US data center operators must do now",
+      "publisher": "Schneider Electric",
+      "url": "https://blog.se.com/datacenter/2026/05/22/pfas-phase-out-liquid-cooling-us-data-center-operators-must-do/",
+      "date": "2026-05-22"
+    },
+    "xayar": {
+      "title": "Ayar Labs and Wiwynn Partner to Bring Co-Packaged Optics to Rack-Scale AI Systems",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/ayar-labs-and-wiwynn-partner-to-bring-co-packaged-optics-to-rack-scale-ai-systems",
+      "date": "2026-03-11"
+    },
+    "xtop": {
+      "title": "2026 年股東常會：持股比例占前十名之股東",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/hubfs/Investors/Shareholders_Services/2026_Top10_Shareholders_CN.pdf",
+      "date": "2026-03-26"
+    },
+    "xiec": {
+      "title": "Inventec (2356) Q3 2026 earnings summary",
+      "publisher": "Quartr",
+      "url": "https://quartr.com/events/inventec-corporation-2356-q3-2026_FMHs7QJu",
+      "date": "2026-11"
+    },
+    "xcls": {
+      "title": "Celestica Fiscal 3Q26 Financial Results",
+      "publisher": "StorageNewsletter",
+      "url": "https://www.storagenewsletter.com/2026/10/28/celestica-fiscal-3q26-financial-results/",
+      "date": "2026-10-28"
+    },
+    "xsmc": {
+      "title": "Supermicro: Fiscal 1Q27 Financial Results",
+      "publisher": "StorageNewsletter",
+      "url": "https://www.storagenewsletter.com/2026/12/15/supermicro-fiscal-1q27-financial-results/",
+      "date": "2026-12-15"
+    },
+    "xtf": {
+      "title": "集邦曝3家ODM業者吞近9成市占率",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260625700192-430502",
+      "date": "2026-06-25"
+    },
+    "xeco": {
+      "title": "環境友善營運",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/zh/esg/eco-friendly-operation",
+      "date": null
+    },
+    "xfs23": {
+      "title": "2023 年度合併財務報告",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/hubfs/Investors/Financial_Report/2023Q4_WYHQ_FS_CH.pdf",
+      "date": "2024-02-26"
+    },
+    "xzut": {
+      "title": "Wiwynn invests in liquid cooling provider ZutaCore",
+      "publisher": "Data Center Dynamics",
+      "url": "https://www.datacenterdynamics.com/en/news/wiwynn-invests-in-liquid-cooling-provider-zutacore",
+      "date": "2024-06"
+    }
+  }
+}

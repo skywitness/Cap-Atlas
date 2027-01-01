@@ -1,0 +1,1680 @@
+{
+  "slug": "mcdonalds",
+  "nameZh": "麥當勞",
+  "nameEn": "McDonald's",
+  "legal": "McDonald's Corporation",
+  "ticker": "NYSE: MCD",
+  "listed": true,
+  "ipo": {
+    "date": "1965-04-21",
+    "note": "每股 22.5 美元，之後拆股 12 次，當年 1 股變成 729 股"
+  },
+  "founded": "1940-05-15",
+  "founders": [
+    "Richard McDonald",
+    "Maurice McDonald",
+    "Ray Kroc"
+  ],
+  "hq": {
+    "zh": "美國伊利諾州芝加哥",
+    "lat": 41.884,
+    "lng": -87.653
+  },
+  "ceo": {
+    "name": "Chris Kempczinski",
+    "since": "2019-11",
+    "note": "2024 年 5 月起兼任董事長"
+  },
+  "tagline": "把店面、招牌與做法交給加盟主，收租金和抽成",
+  "summary": "麥當勞在全球 100 多國有 46,554 家餐廳，95% 由加盟主或授權商經營。2025 年顧客在各店花掉 1,394 億美元，公司自己入帳 268.9 億美元，最大一筆是向加盟主收的租金。2026 年第三季美國同店銷售少 0.2%，來客變少。公司 9 月提出 NEXT 計畫，要拿出約 85 億美元支持加盟主改裝餐廳、換廚房設備、導入 AI 點餐。",
+  "asOf": "2026-12-31",
+  "facts": [
+    {
+      "label": "2025 年營收",
+      "value": "268.9 億美元",
+      "note": "年增 4%；曆年制，12 月底結帳",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "label": "全系統銷售",
+      "value": "1,394 億美元",
+      "note": "2025 年顧客在所有餐廳的消費，年增 7%",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "label": "2025 年淨利",
+      "value": "85.6 億美元",
+      "note": "年增 4%；營業利益率 46.1%",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "label": "餐廳",
+      "value": "46,554 家",
+      "note": "2026 年 9 月底，直營只有 1,924 家",
+      "src": [
+        "q3q"
+      ]
+    },
+    {
+      "label": "公司員工",
+      "value": "逾 15 萬人",
+      "note": "2025 年底；加盟店另有 200 多萬人",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "2,040 億美元",
+      "note": "2026-12-31，全球第 84，比 2025 年底少約 8%",
+      "src": [
+        "cmc"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "麥當勞從加州一家漢堡店起步。兩兄弟想出像生產線的廚房，業務員 Ray Kroc 把它帶到全美國，財務主管則想出當房東收租的辦法。2015 年後公司把大部分直營店交給加盟主，自己專心管品牌、店面與系統。",
+    "eras": [
+      {
+        "years": "1940–1960",
+        "title": "兩兄弟把廚房改成生產線，業務員帶它走出加州",
+        "body": "1940 年 5 月，Richard 與 Maurice McDonald 在加州聖貝納迪諾開烤肉店，服務生把餐送到車旁。1948 年他們停業三個月，菜單砍到 9 樣，漢堡賣 15 美分，客人改到窗口自己點。1954 年，賣奶昔機的 Ray Kroc 看到排隊人潮，談下全美加盟權，隔年 4 月 15 日在伊利諾州開出第一家店。公司把這天當作生日。",
+        "src": [
+          "pbs",
+          "wbro",
+          "whist"
+        ]
+      },
+      {
+        "years": "1961–1974",
+        "title": "270 萬美元買斷創辦人，靠店面收租上市",
+        "body": "財務主管 Harry Sonneborn 在 1956 年提議由公司買下或租下店面，再轉租給加盟主，這套做法沿用到今天。1961 年 Kroc 借錢湊出 270 萬美元，買斷兩兄弟的權利。1965 年公司上市，每股 22.5 美元。加盟主發明的大麥克 1968 年進了全美菜單，1971 年日本、荷蘭與澳洲首店相繼開張。",
+        "src": [
+          "whist",
+          "ipo",
+          "wbig"
+        ]
+      },
+      {
+        "years": "1975–2002",
+        "title": "得來速、麥克雞塊上路，店開到台北與莫斯科",
+        "body": "1975 年亞利桑那州出現第一條得來速。1979 年推出快樂兒童餐，1983 年麥克雞塊賣到全美。1984 年 1 月台北民生東路開出台灣第一家，1990 年莫斯科首店開幕日約有 3.8 萬人排隊。公司也買進 Chipotle 與 Boston Market 等其他連鎖。2002 年底市值跌到 203.9 億美元，比三年前少了六成。",
+        "src": [
+          "wmcd",
+          "whm",
+          "wnug",
+          "zhtw",
+          "wrus",
+          "cmc"
+        ]
+      },
+      {
+        "years": "2003–2018",
+        "title": "賣掉副業，把數千家直營店交出去",
+        "body": "2006 年出清 Chipotle，隔年賣掉 Boston Market。2015 年美國開始全天賣早餐。接著公司把 4,000 家直營店轉給加盟主，2017 年台灣、中國與香港的經營權先後易主，中國與香港作價 20.8 億美元。員工從 2015 年底的 42 萬人降到三年後的 21 萬人，總部搬回芝加哥市區。",
+        "src": [
+          "wmcd",
+          "whist",
+          "zhtw",
+          "k15",
+          "k16",
+          "k18"
+        ]
+      },
+      {
+        "years": "2019–2026",
+        "title": "換執行長、退出俄羅斯，押注 App 與改裝",
+        "body": "2019 年 11 月，董事會因執行長與員工交往違反規定而換人，Chris Kempczinski 接手。2022 年賣掉俄羅斯 800 多家店，認列 12.8 億美元損失。2024 年把中國業務持股加到 48%。會員一年消費 410 億美元，美國來客卻變少，2026 年 9 月推出 NEXT 計畫改裝餐廳。",
+        "src": [
+          "wmcd",
+          "k22",
+          "k25",
+          "q3",
+          "inv"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1940-05-15",
+        "title": "第一家麥當勞在聖貝納迪諾開幕",
+        "body": "地點是加州 E 街與 14 街口，主打烤肉，由服務生送餐到車邊。",
+        "kind": "founding",
+        "src": [
+          "wmcd",
+          "whist"
+        ]
+      },
+      {
+        "date": "1948",
+        "title": "停業三個月，改成窗口自助點餐",
+        "body": "服務生全部離職，菜單剩 9 樣，漢堡 15 美分，餐具換成紙包。",
+        "kind": "product",
+        "src": [
+          "pbs",
+          "wbro"
+        ]
+      },
+      {
+        "date": "1953-05",
+        "title": "第一家加盟店在鳳凰城開張",
+        "body": "加盟金 1,000 美元，也是第一家有金色拱門的店。",
+        "kind": "deal",
+        "src": [
+          "whist"
+        ]
+      },
+      {
+        "date": "1955-04-15",
+        "title": "Ray Kroc 在伊利諾州開出第一家店",
+        "body": "現在的公司以這天為創立日，這家店算來是第 9 家麥當勞。",
+        "kind": "founding",
+        "src": [
+          "wmcd",
+          "wlist"
+        ]
+      },
+      {
+        "date": "1961",
+        "title": "Kroc 花 270 萬美元買斷創辦兄弟",
+        "body": "兄弟把創始店留給老員工，店名不能再叫麥當勞。",
+        "kind": "deal",
+        "src": [
+          "whist",
+          "wbro"
+        ]
+      },
+      {
+        "date": "1965-04-21",
+        "title": "股票上市，每股 22.5 美元",
+        "body": "60 年拆股 12 次，當年 1 股現在是 729 股。",
+        "kind": "finance",
+        "src": [
+          "ipo",
+          "stock"
+        ]
+      },
+      {
+        "date": "1967-04-22",
+        "title": "大麥克在賓州尤寧敦開賣",
+        "body": "加盟主 Jim Delligatti 想出來的，一個 45 美分，隔年全美都有。",
+        "kind": "product",
+        "src": [
+          "wbig"
+        ]
+      },
+      {
+        "date": "1971-07",
+        "title": "東京銀座開出亞洲第一家店",
+        "body": "開在三越百貨裡，由藤田田引進。",
+        "kind": "infra",
+        "src": [
+          "whist",
+          "wjp"
+        ]
+      },
+      {
+        "date": "1975",
+        "title": "亞利桑那州出現第一條得來速",
+        "body": "地點在 Sierra Vista，現在全球近 2.9 萬家店有得來速。",
+        "kind": "infra",
+        "src": [
+          "wmcd",
+          "k25"
+        ]
+      },
+      {
+        "date": "1979-06",
+        "title": "快樂兒童餐上市",
+        "body": "同年 12 月第一次跟電影合作，主題是《星艦奇航記》。",
+        "kind": "product",
+        "src": [
+          "whm"
+        ]
+      },
+      {
+        "date": "1981",
+        "title": "麥克雞塊在部分市場試賣",
+        "body": "雞肉供應跟不上，1983 年才賣到全美。",
+        "kind": "product",
+        "src": [
+          "wnug"
+        ]
+      },
+      {
+        "date": "1984-01-28",
+        "title": "台灣第一家店在台北民生東路開幕",
+        "body": "由孫大強家族與美國總公司各出資一半。",
+        "kind": "infra",
+        "src": [
+          "zhtw"
+        ]
+      },
+      {
+        "date": "1990-01-31",
+        "title": "莫斯科普希金廣場店開幕",
+        "body": "約 3.8 萬人排隊，打破公司當時的紀錄。",
+        "kind": "infra",
+        "src": [
+          "wrus"
+        ]
+      },
+      {
+        "date": "2006-10",
+        "title": "出清 Chipotle 持股",
+        "body": "用換股方式把股份分給股東，專心經營自家品牌。",
+        "kind": "deal",
+        "src": [
+          "wmcd"
+        ]
+      },
+      {
+        "date": "2017-07-31",
+        "title": "中國與香港業務賣出八成股權",
+        "body": "買方是中信與凱雷，作價 20.8 億美元，自己留 20%。",
+        "kind": "deal",
+        "src": [
+          "wmcd"
+        ]
+      },
+      {
+        "date": "2018-06-04",
+        "title": "總部從郊區橡溪鎮搬回芝加哥市區",
+        "body": "蓋在歐普拉以前的攝影棚原址。",
+        "kind": "infra",
+        "src": [
+          "wmcd"
+        ]
+      },
+      {
+        "date": "2019-11",
+        "title": "Chris Kempczinski 接任執行長",
+        "body": "前任 Steve Easterbrook 因與員工交往違反公司規定離職。",
+        "kind": "people",
+        "src": [
+          "wmcd",
+          "k25"
+        ]
+      },
+      {
+        "date": "2022-05",
+        "title": "宣布退出俄羅斯，餐廳賣給當地業者",
+        "body": "約 850 家店改名重開，全年相關損失 12.8 億美元。",
+        "kind": "policy",
+        "src": [
+          "wmcd",
+          "k22"
+        ]
+      },
+      {
+        "date": "2023-11-20",
+        "title": "同意買下凱雷手上的中國業務股權",
+        "body": "持股從 20% 升到 48%，中信集團仍握有 52%。",
+        "kind": "deal",
+        "src": [
+          "carl",
+          "k25"
+        ]
+      },
+      {
+        "date": "2026-09-23",
+        "title": "發表 NEXT 計畫，約 85 億美元支持加盟主",
+        "body": "用租金減免與資金補助，在 2036 年前換廚房設備與店面設計。",
+        "kind": "finance",
+        "src": [
+          "inv"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "1999-12-31",
+      "value": 0.0545,
+      "note": "上市 34 年，年底市值 545 億美元",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2002-12-31",
+      "value": 0.0204,
+      "note": "三年少掉六成，1996 年以來最低的年底市值",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2011-12-31",
+      "value": 0.1027,
+      "note": "年底市值首次站上 1,000 億美元",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2017-12-31",
+      "value": 0.1372,
+      "note": "大量轉為加盟的一年，市值增加 36%",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2021-12-31",
+      "value": 0.2003,
+      "note": "年底市值首次站上 2,000 億美元",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2025-12-31",
+      "value": 0.2217,
+      "note": "年底市值新高",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "value": 0.204,
+      "note": "全球第 84，美國來客減少，比 2025 年底少約 8%",
+      "src": [
+        "cmc"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "曆年制，12 月 31 日結帳。2018、2019 年採公司後來重編的數字（原先公布 210.3 與 210.8 億美元）。2015 到 2018 年營收下降，主因是把直營店轉給加盟主：店還在，但只剩租金與抽成入帳。",
+    "rows": [
+      {
+        "fy": "FY2010",
+        "revenue": 240.7,
+        "netIncome": 49.5
+      },
+      {
+        "fy": "FY2011",
+        "revenue": 270.1,
+        "netIncome": 55.0
+      },
+      {
+        "fy": "FY2012",
+        "revenue": 275.7,
+        "netIncome": 54.6
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 281.1,
+        "netIncome": 55.9
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 274.4,
+        "netIncome": 47.6
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 254.1,
+        "netIncome": 45.3
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 246.2,
+        "netIncome": 46.9
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 228.2,
+        "netIncome": 51.9
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 212.6,
+        "netIncome": 59.2
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 213.6,
+        "netIncome": 60.3
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 192.1,
+        "netIncome": 47.3
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 232.2,
+        "netIncome": 75.5
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 231.8,
+        "netIncome": 61.8
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 254.9,
+        "netIncome": 84.7
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 259.2,
+        "netIncome": 82.2
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 268.9,
+        "netIncome": 85.6
+      }
+    ],
+    "src": [
+      "xbrl",
+      "k25"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-07 至 09）",
+    "revenue": 71.6,
+    "yoy": 1.1,
+    "netIncome": 24.9,
+    "grossMargin": null,
+    "opMargin": 50.2,
+    "src": [
+      "q3"
+    ]
+  },
+  "segments": [
+    {
+      "id": "type",
+      "title": "依收入類型",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "加盟店租金",
+          "value": 104.4,
+          "prev": 100.2,
+          "desc": "公司買下或長租店面，再租給加盟主，租金多按營業額計算，另有最低租金。"
+        },
+        {
+          "name": "直營店餐飲銷售",
+          "value": 96.9,
+          "prev": 97.8,
+          "desc": "公司自己經營的 2,039 家店。賣掉南韓業務、美國生意下滑，營收少 1%。"
+        },
+        {
+          "name": "權利金",
+          "value": 60.2,
+          "prev": 56.1,
+          "desc": "使用品牌與系統的抽成，按營業額計算。海外授權市場銷售長得快，增加 7%。"
+        },
+        {
+          "name": "科技平台與品牌授權",
+          "value": 6.5,
+          "prev": 4.2,
+          "desc": "向加盟主分攤 App 與系統費用，加上超市賣的麥當勞品牌食品，一年增加 53%。"
+        },
+        {
+          "name": "開店費",
+          "value": 0.9,
+          "prev": 0.9,
+          "desc": "新店開張或發給新加盟資格時，一次收取的費用。"
+        }
+      ],
+      "note": "五項相加為總營收 268.9 億美元。顧客在加盟店的消費 1,296.8 億美元不算公司營收，公司只認列租金與抽成。",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依市場",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "國際直營與加盟市場",
+          "value": 136.3,
+          "prev": 126.3,
+          "desc": "英、法、德、義、西、波蘭、加拿大與澳洲，直營店比例最高，匯率也幫了忙。"
+        },
+        {
+          "name": "美國",
+          "value": 108.3,
+          "prev": 106.3,
+          "desc": "13,706 家店，95% 加盟。同店銷售增加 2.1%，靠客單價變高撐起來。"
+        },
+        {
+          "name": "國際授權市場與總部",
+          "value": 24.3,
+          "prev": 26.6,
+          "desc": "中國、日本、台灣等 75 國以上，店最多但只收權利金。2024 年賣掉南韓業務。"
+        }
+      ],
+      "note": "三項相加為總營收 268.9 億美元。同一年顧客消費依序約為 486、551 與 357 億美元（加盟店銷售加直營店銷售，自行加總）。",
+      "src": [
+        "k25"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "大麥克與牛肉漢堡",
+      "tag": "牛肉",
+      "body": "大麥克、四盎司牛肉堡與 McDouble 都是年銷十億美元以上的品項。公司估計自己占全球 500 億美元牛肉漢堡市場四成多。2026 年 3 月美國推出最大的 Big Arch，重 395 公克、1,020 大卡。",
+      "stat": {
+        "value": "逾 40%",
+        "label": "公司自估的全球牛肉漢堡市占"
+      },
+      "src": [
+        "menu",
+        "warch"
+      ]
+    },
+    {
+      "name": "麥克雞塊與雞肉堡",
+      "tag": "雞肉",
+      "body": "麥克雞塊五年來增加 40%，麥香雞一年賣約 40 億美元，McCrispy 脆雞堡約 25 億。公司要在 2030 年前把雞肉市占再拉高 1.5 個百分點，正在試賣店裡手工裹粉的雞柳與雞肉堡。",
+      "stat": {
+        "value": "約 150 億美元",
+        "label": "麥克雞塊全球年銷售"
+      },
+      "src": [
+        "menu",
+        "cnbc"
+      ]
+    },
+    {
+      "name": "薯條",
+      "tag": "配餐",
+      "body": "在工廠削皮、切條、半炸、冷凍，到店裡再炸一次。美國主要用四種容易炸得外酥內軟的馬鈴薯。J.R. Simplot、McCain 與 Lamb Weston 是三家主要供應商。",
+      "stat": {
+        "value": "4 種",
+        "label": "美國薯條主要用的馬鈴薯品種"
+      },
+      "src": [
+        "fries",
+        "sup"
+      ]
+    },
+    {
+      "name": "飲料與 McCafé",
+      "tag": "飲料",
+      "body": "McCafé 1993 年從澳洲墨爾本開始，公司現在自稱全球第二大咖啡業者。2026 年 5 月起美國賣水果冷飲與特調汽水，8 月加入第一款能量飲料，和 Red Bull 合作。德國、加拿大、澳洲也已上架。",
+      "stat": {
+        "value": "近 1.8 萬家",
+        "label": "已賣特調飲料的餐廳"
+      },
+      "src": [
+        "call",
+        "menu",
+        "fwd",
+        "rb",
+        "wmcd"
+      ]
+    },
+    {
+      "name": "滿福堡與早餐",
+      "tag": "早餐",
+      "body": "1972 年加州加盟主 Herb Peterson 照著班尼迪克蛋的樣子，做出可以拿著吃的滿福堡。2015 年美國一度全天賣早餐。2026 年美國用 5 美元的豬肉滿福堡加蛋套餐，拉早上的客人回來。",
+      "stat": null,
+      "src": [
+        "wegg",
+        "whist",
+        "call"
+      ]
+    },
+    {
+      "name": "快樂兒童餐",
+      "tag": "兒童套餐",
+      "body": "1979 年 6 月推出，附玩具或小書，盒子上印著笑臉。第一次電影合作是 1979 年底的《星艦奇航記》。舊金山等地立法限制高熱量兒童餐送玩具，智利則完全禁止。",
+      "stat": null,
+      "src": [
+        "whm"
+      ]
+    },
+    {
+      "name": "得來速與外送",
+      "tag": "取餐方式",
+      "body": "全球近 2.9 萬家店有得來速，美國 95% 以上的店都有。外送開到約 100 個市場、近 4.1 萬家店，公司希望 2027 年底前，外送銷售有三成來自自家 App。",
+      "stat": {
+        "value": "近 2.9 萬家",
+        "label": "有得來速的餐廳"
+      },
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "name": "App 與點數會員",
+      "tag": "數位",
+      "body": "會員制度在 70 個市場上線，90 天內有消費的會員近 2.2 億人，目標是 2027 年底 2.5 億。美國會員超過 4,500 萬。客人快到店時系統會通知廚房先做，這項功能 2025 年底已用在前六大市場。",
+      "stat": {
+        "value": "410 億美元",
+        "label": "會員 12 個月消費（到 2026 年 9 月）"
+      },
+      "src": [
+        "q3",
+        "q2",
+        "call",
+        "k25"
+      ]
+    },
+    {
+      "name": "加盟店",
+      "tag": "出租店面",
+      "body": "合約多為 20 年。在美國開一家傳統店，要準備 147 萬到 281 萬美元，權利金是營業額 4% 或 5%，另付租金與至少 4% 廣告費。2025 年美國加盟店平均一家賣 406 萬美元。",
+      "stat": {
+        "value": "104.4 億美元",
+        "label": "2025 年租金收入"
+      },
+      "src": [
+        "k25",
+        "fdd"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "公司自己的員工有 15 萬多人，七成在美國以外，多數在直營店兼職。另外 200 多萬人在加盟店工作，老闆是當地加盟主，薪水與福利也由他們決定。",
+    "headcount": [
+      {
+        "year": "2010",
+        "count": 400000,
+        "src": [
+          "k10"
+        ]
+      },
+      {
+        "year": "2013",
+        "count": 440000,
+        "src": [
+          "k13"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 420000,
+        "src": [
+          "k15"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 375000,
+        "src": [
+          "k16"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 235000,
+        "src": [
+          "k17"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 210000,
+        "src": [
+          "k18"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 205000,
+        "src": [
+          "k19"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 200000,
+        "src": [
+          "k20"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 200000,
+        "src": [
+          "k21"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 150000,
+        "src": [
+          "k22"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 150000,
+        "src": [
+          "k23"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 150000,
+        "src": [
+          "k24"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 150000,
+        "src": [
+          "k25"
+        ]
+      }
+    ],
+    "headcountNote": "年底約數，取自歷年 10-K，含總部與直營店，不含加盟店。2022 年起公司只寫「逾 15 萬人」。",
+    "points": [
+      {
+        "title": "十年少了 27 萬人，多半換了老闆",
+        "body": "2015 年底有 42 萬名員工，2025 年底剩 15 萬多人。公司把 4,000 家店轉給加盟主，2017 年又賣出中國與香港業務，光那裡就有 1,750 多家直營店。2022 年退出俄羅斯，再少掉當地 6.2 萬人。",
+        "src": [
+          "k15",
+          "k16",
+          "k25",
+          "wrus"
+        ]
+      },
+      {
+        "title": "年薪中位數 19,020 美元，那個人在波蘭",
+        "body": "2025 年的中位數員工是波蘭的餐廳服務員。執行長 Kempczinski 同年薪酬 2,057 萬美元，是中位數的 1,082 倍。公司說，多數員工是彈性的兼職，拉低了中位數。",
+        "src": [
+          "px"
+        ]
+      },
+      {
+        "title": "2023 年總部裁員，通知期間關閉辦公室",
+        "body": "2023 年 4 月，公司要美國辦公室員工在家上班，用視訊通知裁員。媒體引述知情人士說有數百人。這項內部重整從 2023 年到 2026 年 9 月，累計認列 8.5 億美元費用。",
+        "src": [
+          "abc7",
+          "q3q"
+        ]
+      },
+      {
+        "title": "英國延長反性騷擾協議",
+        "body": "BBC 2023 年報導 100 多名員工的騷擾與霸凌指控。英國平等與人權委員會 2025 年 11 月延長和麥當勞的法律協議，要求加強主管訓練。另有 700 多名年輕員工集體提告。公司說已和加盟主推動多項改善措施。",
+        "src": [
+          "ehrc"
+        ]
+      },
+      {
+        "title": "幫店員出大學學費",
+        "body": "美國的 Archways to Opportunity 從 2015 年開始，店員一年最多領 2,500 美元學費。十年來投入 2.4 億多美元，7 萬多人拿過補助，2,200 多人完成高中學歷。加盟店可自行決定是否參加。",
+        "src": [
+          "arch"
+        ]
+      },
+      {
+        "title": "4.6 萬家店重新上服務課",
+        "body": "2026 年 10 月 5 日起推行 Make It Golden，從總部到店員都要重新受訓，重點是餐點品質與待客。執行長說，2027 年第一季會先教到 1.8 萬多家店。",
+        "src": [
+          "inv",
+          "cnbc",
+          "call"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "Chris Kempczinski",
+        "role": "董事長暨執行長",
+        "note": "2019 年 11 月上任，之前管美國業務，2024 年 5 月起兼任董事長",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Ian Borden",
+        "role": "財務長",
+        "note": "2022 年 9 月起任職，在公司超過 30 年，之前管國際市場",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Skye Anderson",
+        "role": "美國總裁",
+        "note": "2026 年 8 月接替 Joe Erlinger，在公司超過 26 年，做過澳洲財務主管",
+        "src": [
+          "skye"
+        ]
+      },
+      {
+        "name": "Jill McDonald",
+        "role": "餐廳體驗長",
+        "note": "2025 年 5 月起任職，之前管國際市場，也當過 Costa 咖啡執行長",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Manu Steijaert",
+        "role": "國際直營與加盟市場總裁",
+        "note": "2025 年 5 月回任，之前是顧客長，在公司超過 23 年",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Dario Baroni",
+        "role": "國際授權市場總裁",
+        "note": "2025 年 6 月上任，管中國、日本等 75 國以上，之前是義大利總經理",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "Brian Rice",
+        "role": "資訊長",
+        "note": "2022 年 8 月加入，負責餐廳系統與 AI 點餐，來自醫療公司 Cardinal Health",
+        "src": [
+          "k25",
+          "tnw"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "labels": {
+      "title": "從農場到點餐台",
+      "upstream": "上游：食材、設備與物流",
+      "downstream": "下游：加盟主與授權商",
+      "customers": "加盟主與授權商",
+      "local": "跟台灣的關係"
+    },
+    "intro": "麥當勞基本上不賣食材給加盟店。它訂規格、挑供應商，由各店向核可的廠商進貨。有些廠商合作超過 50 年，起初只憑一次握手。牛肉、薯條與冰淇淋機集中在少數幾家，是比較緊的環節。",
+    "upstream": [
+      {
+        "name": "可口可樂",
+        "country": "美國",
+        "tier": "飲料",
+        "body": "1955 年 Kroc 開第一家店就合作。糖漿用不鏽鋼桶送，其他餐廳多用塑膠袋。",
+        "src": [
+          "coke"
+        ]
+      },
+      {
+        "name": "J.R. Simplot",
+        "country": "美國",
+        "tier": "食材",
+        "body": "冷凍薯條的老夥伴，1960 年代創辦人和 Kroc 握手成交，曾是獨家供應商。加拿大的 McCain 後來也加入。",
+        "src": [
+          "sup",
+          "fries"
+        ]
+      },
+      {
+        "name": "Lamb Weston",
+        "country": "美國",
+        "tier": "食材",
+        "body": "冷凍馬鈴薯大廠，麥當勞是它最大的客戶，2026 財年占營收 15%。",
+        "src": [
+          "lw",
+          "sup"
+        ]
+      },
+      {
+        "name": "Lopez Dorada",
+        "country": "美國",
+        "tier": "食材",
+        "body": "1968 年起做牛肉餅，老闆是西語裔美國人，美國生鮮與冷凍肉餅的主要來源之一。",
+        "src": [
+          "sup"
+        ]
+      },
+      {
+        "name": "Golden State Foods",
+        "country": "美國",
+        "tier": "食材",
+        "body": "供應牛肉餅、醬料與配送，曾幫忙調出大麥克醬。2000 年以前只有麥當勞一個客戶。",
+        "src": [
+          "gsf"
+        ]
+      },
+      {
+        "name": "泰森食品",
+        "country": "美國",
+        "tier": "食材",
+        "body": "2018 年買下做麥克雞塊的 Keystone Foods。麥當勞 2024 年控告它與另三家肉商聯手抬高牛肉價格。",
+        "src": [
+          "wty",
+          "wnug",
+          "beef"
+        ]
+      },
+      {
+        "name": "Aspire Bakeries",
+        "country": "美國",
+        "tier": "食材",
+        "body": "原名 Aryzta 北美，做漢堡麵包，旗下 Fresh Start 供應滿福堡用的英式瑪芬。",
+        "src": [
+          "sup"
+        ]
+      },
+      {
+        "name": "Martin Brower",
+        "country": "美國",
+        "tier": "物流",
+        "body": "麥當勞最大的配送商，在 18 國有 77 座倉庫，替 2.5 萬多家餐廳送食材與用品。",
+        "src": [
+          "mb"
+        ]
+      },
+      {
+        "name": "Taylor",
+        "country": "美國",
+        "tier": "設備",
+        "body": "美國九成以上的店用它的冰淇淋機，一台約 1.8 萬美元，故障多半得找原廠認證技師。",
+        "src": [
+          "ice"
+        ]
+      },
+      {
+        "name": "Alphabet",
+        "country": "美國",
+        "tier": "科技",
+        "body": "Google Cloud 2023 年起合作，把小型伺服器裝進餐廳，AI 點餐就在店裡運算。",
+        "src": [
+          "gcp",
+          "tnw"
+        ]
+      },
+      {
+        "name": "碁富食品",
+        "country": "台灣",
+        "tier": "食材",
+        "body": "1987 年由前麥當勞主管李長基創立，供應台灣的大麥克肉餅與麥克雞塊，也研發出先煮熟再冷凍的麥脆雞。",
+        "src": [
+          "kf"
+        ]
+      },
+      {
+        "name": "大成",
+        "country": "台灣",
+        "tier": "食材",
+        "body": "白肉雞大廠，把雞肉賣給碁富加工。2019 年報導說，它為麥當勞 2027 年的規定試養少用抗生素的雞。",
+        "src": [
+          "dc"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "一般加盟主",
+        "country": "美國等",
+        "body": "2025 年底經營 22,570 家店。公司提供店面，加盟主出設備、招牌與裝潢的錢，付租金與權利金。",
+        "src": [
+          "k25"
+        ]
+      },
+      {
+        "name": "金拱門（中國）",
+        "country": "中國",
+        "body": "中信集團持股 52%，麥當勞 48%。中國內地有 7,700 多家店，目標 2028 年到 1 萬家。",
+        "src": [
+          "carl",
+          "k25",
+          "wlist",
+          "chn"
+        ]
+      },
+      {
+        "name": "日本麥當勞",
+        "country": "日本",
+        "body": "在東京上市，麥當勞持股 35%。2025 年底有 3,025 家店，同店銷售連續 44 季成長。",
+        "src": [
+          "k25",
+          "jp",
+          "call"
+        ]
+      },
+      {
+        "name": "Arcos Dorados",
+        "country": "烏拉圭",
+        "body": "全球最大的獨立授權商，在拉丁美洲與加勒比海 21 個國家與地區有 2,500 多家店。",
+        "src": [
+          "arcos"
+        ]
+      },
+      {
+        "name": "和德昌",
+        "country": "台灣",
+        "body": "台灣的授權經營者，董事長李昌霖 2017 年接手，2025 年底有 430 家店。",
+        "src": [
+          "zhtw",
+          "tw104"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "農場收成",
+        "body": "馬鈴薯、牛肉、生菜照公司訂的規格生產，供應商要接受不預告的稽核。",
+        "place": "各國農場"
+      },
+      {
+        "title": "工廠加工",
+        "body": "牛肉壓成肉餅急速冷凍，馬鈴薯切條、半炸後送進冷凍隧道。",
+        "place": "供應商工廠"
+      },
+      {
+        "title": "送到餐廳",
+        "body": "配送商把食材與用品送到各店，最大的 Martin Brower 一年送 7.3 億箱。",
+        "place": "配送中心"
+      },
+      {
+        "title": "點餐",
+        "body": "客人在櫃台、機台、得來速或 App 下單，內容直接跳到廚房螢幕。",
+        "place": "餐廳"
+      },
+      {
+        "title": "煎、炸、組裝",
+        "body": "上下兩面同時加熱的煎台，42 秒煎好一般肉餅，再送到組裝台夾進麵包。",
+        "place": "餐廳廚房"
+      },
+      {
+        "title": "交到客人手上",
+        "body": "一個漢堡從點餐到做好，平均約 112 秒。一萬多家店出餐前會秤重核對。",
+        "place": "出餐口"
+      }
+    ],
+    "stepsProduct": "一份大麥克套餐",
+    "taiwan": {
+      "body": "台灣麥當勞不歸美國總公司直營。2017 年 6 月，李昌霖的德昱公司用新台幣 51 億元買下經營權，公司改名和德昌，向美方付權利金。2025 年底有 430 家店，台積電與聯發科廠區裡也有。剛開店時一週就用掉一個月庫存，原料得靠空運，碁富因此在 1987 年成立，專做肉餅與雞塊，大成供應雞肉。",
+      "src": [
+        "zhtw",
+        "tw104",
+        "kf",
+        "dc",
+        "k25"
+      ]
+    },
+    "risk": "漢堡配方全球相近，供應商又集中，一種食材出問題就會牽動很多店。2026 年 8 月台灣的進口蝦排驗出不得檢出的抗生素，新品開賣一天就下架。成本也難壓，公司預估 2027 年食材與包材還會漲 5% 上下，加盟主調價又怕趕走客人。"
+  },
+  "strengths": [
+    {
+      "title": "收租金讓利潤穩，營業利益率 46%",
+      "body": "2025 年租金收入 104.4 億美元，比權利金多七成。加盟店的收入占餐廳利潤約九成，人工與食材漲價先由加盟主承擔。",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "title": "開新店多半花別人的錢",
+      "body": "2025 年開出 2,276 家。2026 年原訂開 2,600 家，其中 1,800 多家由海外授權商出資，公司自己負擔約 750 家。",
+      "src": [
+        "k25"
+      ]
+    },
+    {
+      "title": "會員近 2.2 億，知道誰常來",
+      "body": "70 個市場的會員一年消費 410 億美元，換算近全系統銷售的三成。店家可以只對常客發優惠，不必全面降價。",
+      "src": [
+        "q3",
+        "q2",
+        "k25"
+      ]
+    },
+    {
+      "title": "連續 50 年發股利，年年調高",
+      "body": "2025 年付出 51.2 億美元股利。2026 年第四季起每股季配 1.93 美元，比前一年多 4%。",
+      "src": [
+        "k25",
+        "q3"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "美國客人變少",
+      "body": "2026 年第三季美國同店銷售少 0.2%，來客數下降，靠每單金額變高補回大半。執行長 8 月說，只有六成店家照建議賣 3 美元以下的品項。",
+      "src": [
+        "q3",
+        "ksl"
+      ]
+    },
+    {
+      "title": "改裝一家店要多花 80 萬美元",
+      "body": "彭博報導，部分加盟主對 NEXT 的花費感到意外，擔心再借錢。公司說會分攤一部分，並照原本的改裝週期分期進行。",
+      "src": [
+        "push",
+        "cnbc"
+      ]
+    },
+    {
+      "title": "AI 定價工具挨告",
+      "body": "2026 年 10 月有兩件集體訴訟，指公司用共用的定價系統協調各店價格。公司說加盟主自己決定售價，建議價不強制，會全力抗辯。",
+      "src": [
+        "suit",
+        "ksl"
+      ]
+    },
+    {
+      "title": "食材漲價擠壓加盟主",
+      "body": "公司預期食材與包材成本 2027 年仍以約 5% 上下的速度上漲。美國加盟店平均一年現金流約 50 萬美元，漲價空間有限。",
+      "src": [
+        "call",
+        "cnbc"
+      ]
+    },
+    {
+      "title": "借款 400 億美元，帳上淨值是負的",
+      "body": "公司長年借錢發股利與買回股票，2025 年底負債 400 億美元，股東權益為負 17.9 億美元，當年利息支出 15.8 億美元。",
+      "src": [
+        "k25"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-01",
+      "title": "推出《小鬼當家》大人版快樂餐",
+      "body": "美國限量販售，附四款聖誕襪，和迪士尼合作。前一年聖誕節的主題是《鬼靈精》。",
+      "src": [
+        "ha"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "title": "發行 12 億美元公司債",
+      "body": "分成 2031 年與 2036 年到期兩批，各 6 億美元，利率分別是 5.2% 與 5.6%。",
+      "src": [
+        "note"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "title": "美國行銷長離職，由全球行銷長代管",
+      "body": "Alyssa Buetikofer 待到 12 月 18 日。全球行銷長 Morgan Flatley 兼管美國創意，公司正在找接任人選。",
+      "src": [
+        "cmo"
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "title": "第三季營收 71.6 億美元，美國小幅下滑",
+      "body": "全球同店銷售增加 1.5%，日本與德國較好，法國與中國較弱。公司同時在 1,900 家美國餐廳測試低價組合。",
+      "src": [
+        "q3",
+        "val",
+        "call"
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "title": "消費者控告 AI 定價工具違反反托拉斯法",
+      "body": "案件在芝加哥聯邦法院。原告說工具收集各店非公開資料再建議售價，麥當勞說內容多有不實。",
+      "src": [
+        "suit",
+        "ksl"
+      ]
+    },
+    {
+      "date": "2026-09-23",
+      "title": "NEXT 計畫公布，股價當天跌約 6%",
+      "body": "約 85 億美元支持加盟主到 2036 年，其中 50 億在 2030 年前投入。目標是營業利益率拉到五成以上。",
+      "src": [
+        "inv",
+        "cnbc"
+      ]
+    },
+    {
+      "date": "2026-08-13",
+      "title": "台灣兩款蝦堡開賣一天就下架",
+      "body": "進口蝦排自主抽驗出硝基呋喃代謝物 0.7 ppb，這種抗生素在食品中不得檢出。公司全面停售，並安排退款。",
+      "src": [
+        "pts"
+      ]
+    },
+    {
+      "date": "2026-08-04",
+      "title": "Skye Anderson 接任美國總裁",
+      "body": "她原本是美國營運長，負責近 1.4 萬家店。前任 Joe Erlinger 留任顧問到 2027 年初。",
+      "src": [
+        "skye"
+      ]
+    }
+  ],
+  "sources": {
+    "k25": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2025",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+      "date": "2026-02-24"
+    },
+    "xbrl": {
+      "title": "MCDONALDS CORP XBRL company facts（歷年營收、淨利、現金流）",
+      "publisher": "美國證券交易委員會（SEC）",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "date": null
+    },
+    "q3": {
+      "title": "McDonald's Reports Third Quarter 2026 Results（8-K 附件）",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000063908/000006390826000080/exhibit991-9302026.htm",
+      "date": "2026-11-04"
+    },
+    "q3q": {
+      "title": "Form 10-Q for the quarter ended September 30, 2026",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm",
+      "date": "2026-11-06"
+    },
+    "q2": {
+      "title": "McDonald's Reports Second Quarter 2026 Results（8-K 附件）",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000063908/000006390826000067/exhibit991-6302026.htm",
+      "date": "2026-08-04"
+    },
+    "call": {
+      "title": "McDonald's Corporation (MCD) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Singju Post",
+      "url": "https://singjupost.com/mcdonalds-corporation-mcd-q3-2026-earnings-call-transcript/",
+      "date": "2026-11-04"
+    },
+    "inv": {
+      "title": "McDonald's > NEXT Investor Update（8-K 附件）",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000076/exhibit991-investorupdate2.htm",
+      "date": "2026-09-23"
+    },
+    "cnbc": {
+      "title": "McDonald's stock falls as it unveils plan to spend big on restaurant upgrades",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/23/mcdonalds-investor-day-remodels-training-chicken-growth-plans.html",
+      "date": "2026-09-23"
+    },
+    "menu": {
+      "title": "McDonald's is designing bigger burgers, chicken bowls and new beverages",
+      "publisher": "Restaurant Dive",
+      "url": "https://www.restaurantdive.com/news/mcdonalds-chicken-beef-beverage-menu-innovation-investor-day/831190/",
+      "date": "2026-09-24"
+    },
+    "push": {
+      "title": "McDonald's navigates pushback over Next initiatives",
+      "publisher": "Restaurant Dive",
+      "url": "https://www.restaurantdive.com/news/mcdonalds-faces-pushback-next-initiatives/832430/",
+      "date": "2026-10-08"
+    },
+    "skye": {
+      "title": "McDonald's Appoints Skye Anderson as President of McDonald's USA（8-K 附件）",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000063908/000006390826000069/exhibitpressrelease.htm",
+      "date": "2026-08-04"
+    },
+    "px": {
+      "title": "2026 Notice of Annual Shareholders' Meeting and Proxy Statement",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm",
+      "date": "2026-04-07"
+    },
+    "cmc": {
+      "title": "McDonald (MCD) - Market capitalization",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/mcdonald/marketcap/",
+      "date": "2026-12-31"
+    },
+    "whist": {
+      "title": "History of McDonald's",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_McDonald%27s",
+      "date": null
+    },
+    "wmcd": {
+      "title": "McDonald's",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonald%27s",
+      "date": null
+    },
+    "wbro": {
+      "title": "Richard and Maurice McDonald",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Richard_and_Maurice_McDonald",
+      "date": null
+    },
+    "wlist": {
+      "title": "List of countries with McDonald's restaurants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_with_McDonald%27s_restaurants",
+      "date": null
+    },
+    "pbs": {
+      "title": "The Real McDonald's: The San Bernardino Origins of a Fast Food Empire",
+      "publisher": "PBS SoCal",
+      "url": "https://www.pbssocal.org/food-living/the-real-mcdonalds-the-san-bernardino-origins-of-a-fast-food-empire",
+      "date": "2016-08-05"
+    },
+    "ipo": {
+      "title": "If You Bought 1 Share of McDonald's at Its IPO, Here's How Many Shares You Would Own Now",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2025/01/15/if-you-bought-1-share-of-mcdonalds-at-its-ipo-here",
+      "date": "2025-01-15"
+    },
+    "stock": {
+      "title": "McDonald's Stock Information",
+      "publisher": "McDonald's Corporation",
+      "url": "https://corporate.mcdonalds.com/content/mcdonalds/corpmcd/investors/stock-information.html",
+      "date": null
+    },
+    "wbig": {
+      "title": "Big Mac",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Big_Mac",
+      "date": null
+    },
+    "warch": {
+      "title": "Big Arch (hamburger)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Big_Arch_(hamburger)",
+      "date": null
+    },
+    "whm": {
+      "title": "Happy Meal",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Happy_Meal",
+      "date": null
+    },
+    "wnug": {
+      "title": "Chicken McNuggets",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chicken_McNuggets",
+      "date": null
+    },
+    "wegg": {
+      "title": "McMuffin",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Egg_McMuffin",
+      "date": null
+    },
+    "wrus": {
+      "title": "McDonald's in Russia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonald%27s_in_Russia",
+      "date": null
+    },
+    "zhtw": {
+      "title": "和德昌（台灣麥當勞）",
+      "publisher": "維基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%BA%A5%E7%95%B6%E5%8B%9E",
+      "date": null
+    },
+    "k22": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2022",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000012/mcd-20221231.htm",
+      "date": "2023-02-24"
+    },
+    "k21": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2021",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390822000011/mcd-20211231.htm",
+      "date": "2022-02-24"
+    },
+    "k20": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2020",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390821000013/mcd-20201231.htm",
+      "date": "2021-02-23"
+    },
+    "k19": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2019",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390820000022/mcd-12312019x10k.htm",
+      "date": "2020-02-26"
+    },
+    "k18": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2018",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390819000010/mcd-12312018x10k.htm",
+      "date": "2019-02-22"
+    },
+    "k17": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2017",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390818000010/mcd-12312017x10k.htm",
+      "date": "2018-02-23"
+    },
+    "k16": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2016",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390817000017/mcd-12312016x10k.htm",
+      "date": "2017-03-01"
+    },
+    "k15": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2015",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390816000103/mcd-12312015x10k.htm",
+      "date": "2016-02-25"
+    },
+    "k13": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2013",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390814000019/mcd-12312013x10k.htm",
+      "date": "2014-02-24"
+    },
+    "k10": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2010",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312511046701/d10k.htm",
+      "date": "2011-02-25"
+    },
+    "k23": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2023",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000072/mcd-20231231.htm",
+      "date": "2024-02-22"
+    },
+    "k24": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2024",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/mcd-20241231.htm",
+      "date": "2025-02-25"
+    },
+    "abc7": {
+      "title": "McDonald's to lay off hundreds as burger giant restructures company, source says",
+      "publisher": "ABC7 Los Angeles（CNN）",
+      "url": "https://abc7.com/post/mcdonalds-layoffs-2023-mcdonalds-closing-offices-hq/13102804/",
+      "date": "2023-04"
+    },
+    "ehrc": {
+      "title": "McDonald's to introduce further measures to protect staff from sexual harassment",
+      "publisher": "Restaurant Online",
+      "url": "https://www.restaurantonline.co.uk/Article/2025/11/07/mcdonalds-to-introduce-further-measures-to-protect-staff-from-sexual-harassment",
+      "date": "2025-11-07"
+    },
+    "arch": {
+      "title": "Archways to Opportunity 10 Year Anniversary Report",
+      "publisher": "McDonald's USA（刊於聖塔克拉拉郡教育局網站）",
+      "url": "https://www.shcoe.org/wp-content/uploads/sites/4/2025/05/McDArchways10YearAnniversaryReport-2.pdf",
+      "date": "2025-05"
+    },
+    "fdd": {
+      "title": "McDonald's Franchise Review 2026: Costs, Fees, News, Average Revenues and/or Profits",
+      "publisher": "Franchise Chatter",
+      "url": "https://www.franchisechatter.com/2026/10/11/mcdonalds-franchise-review-2026-costs-fees-news-average-revenues-and-or-profits/",
+      "date": "2026-10-11"
+    },
+    "coke": {
+      "title": "McDonald's, Coca-Cola built their firm bond on handshake",
+      "publisher": "Toledo Blade（紐約時報稿）",
+      "url": "https://www.toledoblade.com/Retail/2014/06/01/McDonald-s-Coke-built-firm-bond-on-handshake.print",
+      "date": "2014-06-01"
+    },
+    "fries": {
+      "title": "McDonald's French Fries Are Made With Technology That Feels Like A Sci-Fi Movie",
+      "publisher": "Tasting Table",
+      "url": "https://www.tastingtable.com/2163034/how-make-mcdonalds-french-fries/",
+      "date": "2026-05-07"
+    },
+    "sup": {
+      "title": "Who Supplies McDonald's With Its Signature Fast Food Items?",
+      "publisher": "Mashed",
+      "url": "https://www.mashed.com/2252003/who-supplies-mcdonalds-fast-food-items/",
+      "date": "2026-09-12"
+    },
+    "lw": {
+      "title": "Lamb Weston Holdings, Inc. 2026 Annual Report（摘要）",
+      "publisher": "Minichart",
+      "url": "https://www.minichart.com.sg/2026/07/25/lamb-weston-holdings-inc-2026-annual-report-leading-global-frozen-potato-supplier-strategies-risks-and-financial-insights/",
+      "date": "2026-07-25"
+    },
+    "gsf": {
+      "title": "Golden State Foods",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Golden_State_Foods",
+      "date": null
+    },
+    "wty": {
+      "title": "Tyson Foods",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tyson_Foods",
+      "date": null
+    },
+    "beef": {
+      "title": "McDonald's sues top meat packers for allegedly colluding to inflate the price of beef",
+      "publisher": "KSL（美聯社）",
+      "url": "https://www.ksl.com/article/51151036",
+      "date": "2024-10-08"
+    },
+    "mb": {
+      "title": "Reyes Holdings（Martin Brower）",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Martin-Brower",
+      "date": null
+    },
+    "ice": {
+      "title": "Fighting for the right to repair McDonald's ice cream machines",
+      "publisher": "Freethink",
+      "url": "https://www.freethink.com/technology/mcdonalds-ice-cream-right-to-repair",
+      "date": null
+    },
+    "tnw": {
+      "title": "McDonald's tests Archy, an AI drive-thru voice for English and Spanish",
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/mcdonalds-archy-ai-drive-thru-english-spanish",
+      "date": "2026-09-26"
+    },
+    "gcp": {
+      "title": "McDonald's and Google Cloud Announce Strategic Partnership",
+      "publisher": "PR Newswire（McDonald's 與 Google）",
+      "url": "https://www.prnewswire.com/news-releases/mcdonalds-and-google-cloud-announce-strategic-partnership-to-connect-latest-cloud-technology-and-apply-generative-ai-solutions-across-its-restaurants-worldwide-302006915.html",
+      "date": "2023-12-06"
+    },
+    "kf": {
+      "title": "你在麥當勞吃的肉都來自它！台灣速食業最大肉品加工廠：碁富",
+      "publisher": "食力 foodNEXT",
+      "url": "https://www.foodnext.net/life/placemaking/paper/5234628103",
+      "date": null
+    },
+    "dc": {
+      "title": "你吃的5隻雞就有1隻它負責！大成的「100－1＝0」哲學",
+      "publisher": "食力 foodNEXT",
+      "url": "https://www.foodnext.net/news/industry/paper/5234673308",
+      "date": null
+    },
+    "tw104": {
+      "title": "速食四雄展店 喊增雙位數",
+      "publisher": "104 職場力（經濟日報）",
+      "url": "https://blog.104.com.tw/store-expansion-plans-of-4-major-fast-food-brands-2026/",
+      "date": "2026-03-26"
+    },
+    "fwd": {
+      "title": "McDonald's to start selling refreshers and crafted sodas nationwide in May",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/mcdonalds-refreshers-crafted-soda-beverage-menu",
+      "date": "2026-04-13"
+    },
+    "wjp": {
+      "title": "Den Fujita",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonald%27s_Japan",
+      "date": null
+    },
+    "jp": {
+      "title": "日本マクドナルドのKPI｜全店売上高・店舗数等の推移",
+      "publisher": "The社史",
+      "url": "https://the-shashi.com/tse/2702/kpi/",
+      "date": null
+    },
+    "arcos": {
+      "title": "Arcos Dorados Reports Fourth Quarter and Full Year 2025 Financial Results",
+      "publisher": "Business Wire（Arcos Dorados）",
+      "url": "https://www.businesswire.com/news/home/20260319704934/en/",
+      "date": "2026-03-19"
+    },
+    "chn": {
+      "title": "McDonald's China eyes 10,000 outlets",
+      "publisher": "The Star（中國日報）",
+      "url": "https://www.thestar.com.my/business/business-news/2025/08/06/mcdonald039s-china-eyes-10000-outlets",
+      "date": "2025-08-06"
+    },
+    "carl": {
+      "title": "McDonald's increases its minority stake in China business with Carlyle deal",
+      "publisher": "NBC Chicago（CNBC）",
+      "url": "https://www.nbcchicago.com/news/national-international/mcdonalds-increases-its-minority-stake-in-china-business/3282939/",
+      "date": "2023-11-20"
+    },
+    "ha": {
+      "title": "McDonald's Reveals New Home Alone Christmas Adult Happy Meal for 2026",
+      "publisher": "Yahoo（Mickey Visit）",
+      "url": "https://www.yahoo.com/entertainment/articles/mcdonalds-reveals-home-alone-christmas-225225585.html",
+      "date": "2026-11-21"
+    },
+    "note": {
+      "title": "Form 8-K（2026-11-17，中期票據發行）",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000110465926129050/tm2630018d1_8k.htm",
+      "date": "2026-11-17"
+    },
+    "cmo": {
+      "title": "McDonald's names interim marketing leaders amid CMO search",
+      "publisher": "Meat+Poultry",
+      "url": "https://www.meatpoultry.com/articles/34291-mcdonalds-names-interim-marketing-leaders-amid-cmo-search",
+      "date": "2026-11-06"
+    },
+    "suit": {
+      "title": "McDonald's Facing Algorithmic Pricing Antitrust Test",
+      "publisher": "The National Law Review",
+      "url": "https://natlawreview.com/article/when-does-burger-chains-pricing-tool-become-price-fixing",
+      "date": null
+    },
+    "ksl": {
+      "title": "McDonald's sued over AI tool that recommends prices to US franchisees",
+      "publisher": "KSL（美聯社）",
+      "url": "https://www.ksl.com/article/51633144/mcdonalds-sued-over-ai-tool-that-recommends-prices-to-us-franchisees",
+      "date": "2026-10-06"
+    },
+    "pts": {
+      "title": "麥當勞2蝦堡人工合成抗生素超標 開賣1天宣布全面停售",
+      "publisher": "公視新聞網",
+      "url": "https://news.pts.org.tw/article/822201",
+      "date": "2026-08-13"
+    },
+    "rb": {
+      "title": "McDonald's Introduces Its First Energy Drink",
+      "publisher": "Food Network",
+      "url": "https://www.foodnetwork.com/fn-dish/news/mcdonalds-introduces-red-bull-energy-drink",
+      "date": "2026-08-14"
+    },
+    "val": {
+      "title": "McDonald's tests value menu bundles ahead of 2027 national launch",
+      "publisher": "Fox Business",
+      "url": "https://www.foxbusiness.com/markets/mcdonalds-plans-new-value-menu-offerings-next-year-us-traffic-declines",
+      "date": "2026-11-05"
+    }
+  }
+}

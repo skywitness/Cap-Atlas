@@ -1,0 +1,1694 @@
+{
+ "slug": "jpmorgan",
+ "nameZh": "摩根大通",
+ "nameEn": "JPMorgan Chase",
+ "legal": "JPMorgan Chase & Co.",
+ "ticker": "NYSE: JPM",
+ "listed": true,
+ "ipo": null,
+ "founded": "1799",
+ "founders": [
+  "Aaron Burr（1799 年曼哈頓公司）",
+  "J. Pierpont Morgan（1871 年摩根商行）",
+  "John Thompson（1877 年大通國民銀行）"
+ ],
+ "hq": {
+  "zh": "美國紐約曼哈頓",
+  "lat": 40.7556,
+  "lng": -73.9754
+ },
+ "ceo": {
+  "name": "Jamie Dimon",
+  "since": "2005-12",
+  "note": "2006 年 12 月起兼任董事長；2026 年 6 月已任命兩位共同總裁，準備接班"
+ },
+ "tagline": "低利收存款、較高利放貸賺價差，再收刷卡、承銷與理財手續費",
+ "summary": "摩根大通是美國最大的銀行，分行掛 Chase 招牌，投資銀行用 J.P. Morgan 的名字。2025 年營收 1,824 億美元，一半以上是利息收入，淨利 570 億美元。2026 年 9 月底總資產 5.09 兆美元。眼前三件事：70 歲的執行長 Jamie Dimon 準備交棒，2027 年費用還要增加，AI 代理可能幫客戶把存款搬到高利帳戶。",
+ "asOf": "2026-12-31",
+ "facts": [
+  {
+   "label": "2025 年營收",
+   "value": "1,824 億美元",
+   "note": "年增 3%；2024 年含 79 億美元 Visa 股票收益",
+   "src": [
+    "k25"
+   ]
+  },
+  {
+   "label": "2025 年淨利",
+   "value": "570 億美元",
+   "note": "年減 2%，每收 100 美元約賺 31 美元",
+   "src": [
+    "k25"
+   ]
+  },
+  {
+   "label": "總資產",
+   "value": "5.09 兆美元",
+   "note": "2026-09-30，一年增加 12%",
+   "src": [
+    "q3q"
+   ]
+  },
+  {
+   "label": "存款",
+   "value": "2.78 兆美元",
+   "note": "2026-09-30，其中約 57% 借了出去",
+   "src": [
+    "q3q"
+   ]
+  },
+  {
+   "label": "員工",
+   "value": "32.3 萬人",
+   "note": "2026-09-30，一年多出約 4,800 人",
+   "src": [
+    "q3q"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "8,110 億美元",
+   "note": "2026-12-31，約是美國銀行的 2.5 倍",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "摩根大通是一長串銀行合併出來的，官方歷史從 1799 年一家供水公司算起，檔案室收著 1,200 多家前身機構的紀錄。1907 年它出錢擋住恐慌，2008 年與 2023 年接手倒下的銀行。光是 2008 年，員工就多了 4.4 萬人。",
+  "eras": [
+   {
+    "years": "1799–1870",
+    "title": "賣水的公司，用剩下的錢開了銀行",
+    "body": "1799 年，曼哈頓公司取得州政府章程，要替紐約供應乾淨的水。Aaron Burr 在章程裡加了一條：用不完的資本可以拿去開銀行。同年 9 月 1 日，銀行在華爾街 40 號的房子裡開門。公司第一年鋪了約 10 公里的木頭水管，供應 400 戶，供水到 1842 年停止，銀行留了下來。",
+    "src": [
+     "hist",
+     "wmc"
+    ]
+   },
+   {
+    "years": "1871–1954",
+    "title": "摩根出錢蓋鐵路與鋼廠，也出面擋金融恐慌",
+    "body": "1871 年，J. P. Morgan 與費城銀行家 Anthony Drexel 合開商行，替鐵路籌錢，後來也促成美國鋼鐵公司。1907 年擠兌蔓延，美國還沒有中央銀行，摩根找各家銀行一起出錢穩住市場。1933 年新法要求存放款與承銷分家，它留下存放款，合夥人 1935 年另組摩根士丹利。",
+    "src": [
+     "hist",
+     "wjpm",
+     "wjpmco"
+    ]
+   },
+   {
+    "years": "1955–2003",
+    "title": "紐約幾家大銀行接連併成一家",
+    "body": "1955 年，曼哈頓公司的銀行與大通國民銀行合併成大通曼哈頓。1969 年，化學銀行在長島裝了美國第一台自動提款機。化學銀行 1991 年與漢華實業合併，1996 年再買下大通，沿用大通的名字。2000 年 9 月，大通宣布以約 309 億美元的股票併入 J.P. Morgan，公司改名 JPMorgan Chase。",
+    "src": [
+     "wchase",
+     "wjpm",
+     "atm",
+     "ma"
+    ]
+   },
+   {
+    "years": "2004–2012",
+    "title": "Dimon 接手，金融海嘯時買下兩家倒下的公司",
+    "body": "2004 年併入芝加哥的第一銀行（Bank One），Jamie Dimon 跟著進來，2005 年底當上執行長。2008 年 3 月，美國政府請它接手投資銀行貝爾斯登，總價 15 億美元；9 月再以 19 億美元買下倒閉的華盛頓互惠銀行，分行一路開到加州。2012 年倫敦交易員押錯部位，7 月公布的損失達 44 億美元。",
+    "src": [
+     "ar04",
+     "ar09",
+     "k25",
+     "wjpm"
+    ]
+   },
+   {
+    "years": "2013–2026",
+    "title": "付出鉅額和解金，又接下第一共和，資產衝破 5 兆美元",
+    "body": "2013 年就房貸證券與美國司法部達成 130 億美元和解。2023 年 5 月，第一共和銀行被政府接管，由它買下大部分資產並承接存款。2025 年 10 月搬進 60 層樓的新總部。2026 年 1 月宣布接手 Apple Card，6 月任命兩位共同總裁，第二季底總資產首次超過 5 兆美元。",
+    "src": [
+     "wjpm",
+     "ar24",
+     "hq",
+     "apple",
+     "copres",
+     "q3q"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "1799-04",
+    "title": "曼哈頓公司取得供水章程",
+    "body": "Aaron Burr 與 Alexander Hamilton 一起送交州長。五年後兩人決鬥，Hamilton 身亡。",
+    "kind": "founding",
+    "src": [
+     "hist"
+    ]
+   },
+   {
+    "date": "1799-09-01",
+    "title": "銀行在華爾街 40 號開門",
+    "body": "地點是一棟房子，離供水公司成立不到六個月。",
+    "kind": "founding",
+    "src": [
+     "wmc",
+     "hist"
+    ]
+   },
+   {
+    "date": "1824",
+    "title": "化學工廠改章程，兼營銀行",
+    "body": "紐約化學製造公司 1823 年成立，隔年設立化學銀行，是另一條前身。",
+    "kind": "founding",
+    "src": [
+     "wjpm"
+    ]
+   },
+   {
+    "date": "1871",
+    "title": "Morgan 與 Drexel 合開商行",
+    "body": "後來改名 J.P. Morgan & Co.，替鐵路、鋼鐵與公用事業籌錢。",
+    "kind": "founding",
+    "src": [
+     "hist"
+    ]
+   },
+   {
+    "date": "1907",
+    "title": "摩根帶頭集資，擋下擠兌",
+    "body": "他花了約兩週協調各家銀行，也拿出自己的錢。六年後，聯準會成立。",
+    "kind": "finance",
+    "src": [
+     "hist"
+    ]
+   },
+   {
+    "date": "1935-09-16",
+    "title": "合夥人另組摩根士丹利",
+    "body": "新法不准同一家銀行又收存款又承銷證券，承銷的人只好離開。",
+    "kind": "policy",
+    "src": [
+     "wjpmco"
+    ]
+   },
+   {
+    "date": "1955",
+    "title": "大通國民銀行與曼哈頓公司合併",
+    "body": "新名字叫大通曼哈頓銀行，1960 年啟用八角形標誌。",
+    "kind": "deal",
+    "src": [
+     "hist",
+     "wchase"
+    ]
+   },
+   {
+    "date": "1969-09-02",
+    "title": "化學銀行裝上美國第一台提款機",
+    "body": "在紐約州羅克維爾中心，當時只能領錢，不能查餘額。",
+    "kind": "infra",
+    "src": [
+     "atm"
+    ]
+   },
+   {
+    "date": "1996",
+    "title": "化學銀行買下大通曼哈頓",
+    "body": "買方留下對方比較有名的名字，股價紀錄則沿用化學銀行的。",
+    "kind": "deal",
+    "src": [
+     "wjpm"
+    ]
+   },
+   {
+    "date": "2000-12",
+    "title": "大通併入 J.P. Morgan",
+    "body": "以約 309 億美元股票換股，今天的公司名稱從這時開始。",
+    "kind": "deal",
+    "src": [
+     "ma",
+     "wmc"
+    ]
+   },
+   {
+    "date": "2004-07-01",
+    "title": "併入第一銀行（Bank One）",
+    "body": "總價 585 億美元，帶來中西部分行網與 Jamie Dimon。",
+    "kind": "deal",
+    "src": [
+     "ar04",
+     "wjpm"
+    ]
+   },
+   {
+    "date": "2005-12",
+    "title": "Jamie Dimon 接任執行長",
+    "body": "隔年 12 月再兼董事長，任期至今滿 21 年。",
+    "kind": "people",
+    "src": [
+     "k25"
+    ]
+   },
+   {
+    "date": "2008-03-16",
+    "title": "宣布收購貝爾斯登",
+    "body": "應美國政府要求接手，最後總價 15 億美元，5 月底完成。",
+    "kind": "deal",
+    "src": [
+     "ar09"
+    ]
+   },
+   {
+    "date": "2008-09-25",
+    "title": "買下倒閉的華盛頓互惠銀行",
+    "body": "付 19 億美元，分行進入加州、佛州與華盛頓州。",
+    "kind": "deal",
+    "src": [
+     "ar09"
+    ]
+   },
+   {
+    "date": "2012-07-13",
+    "title": "「倫敦鯨」交易虧損增至 44 億美元",
+    "body": "一名倫敦交易員押了太大的信用衍生品部位，5 月原本只報 20 億。",
+    "kind": "finance",
+    "src": [
+     "wjpm"
+    ]
+   },
+   {
+    "date": "2013-11-19",
+    "title": "與司法部達成 130 億美元和解",
+    "body": "起因是金融海嘯前賣出的房貸證券，其中 40 億用來幫助屋主。",
+    "kind": "policy",
+    "src": [
+     "wjpm"
+    ]
+   },
+   {
+    "date": "2021-09",
+    "title": "在英國推出純手機銀行 Chase",
+    "body": "合併成今天的公司後，第一次到美國以外開個人銀行。",
+    "kind": "product",
+    "src": [
+     "wjpm"
+    ]
+   },
+   {
+    "date": "2023-05-01",
+    "title": "接手第一共和銀行",
+    "body": "買下 1,532 億美元貸款，承接 876 億美元存款。",
+    "kind": "deal",
+    "src": [
+     "ar24",
+     "wjpm"
+    ]
+   },
+   {
+    "date": "2025-10-21",
+    "title": "新總部 270 Park Avenue 啟用",
+    "body": "高 423 公尺，能容納 1 萬名員工，是紐約最大的全電力大樓。",
+    "kind": "infra",
+    "src": [
+     "hq"
+    ]
+   },
+   {
+    "date": "2026-01-07",
+    "title": "宣布接手 Apple Card",
+    "body": "從高盛手上接過來，估計帶來 200 多億美元卡片餘額，約兩年後交接。",
+    "kind": "deal",
+    "src": [
+     "apple"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2000-12-31",
+   "value": 0.0876,
+   "note": "大通與 J.P. Morgan 剛合併完成",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2008-12-31",
+   "value": 0.1177,
+   "note": "金融海嘯，一年減少 20%",
+   "src": [
+    "ar10"
+   ]
+  },
+  {
+   "date": "2016-12-31",
+   "value": 0.3073,
+   "note": "第一次在年底站上 3,000 億美元",
+   "src": [
+    "fh16"
+   ]
+  },
+  {
+   "date": "2020-12-31",
+   "value": 0.3875,
+   "note": "疫情爆發那年減少 10%",
+   "src": [
+    "fh20"
+   ]
+  },
+  {
+   "date": "2024-12-31",
+   "value": 0.6706,
+   "note": "一年增加 37%",
+   "src": [
+    "k25"
+   ]
+  },
+  {
+   "date": "2025-12-31",
+   "value": 0.8688,
+   "note": "一年增加 30%",
+   "src": [
+    "k25"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "value": 0.811,
+   "note": "比前一年底少約 7%",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "財年就是曆年。營收是扣掉利息支出後的淨營收，採財報數字（reported），不含稅務調整。2016 至 2020 年採後來年報修正過的數字。2024 年含 79 億美元 Visa 股票收益；2021 年淨利大增，主因是把前一年多提的呆帳準備沖回。",
+  "rows": [
+   {
+    "fy": "FY2008",
+    "revenue": 672.5,
+    "netIncome": 56.1
+   },
+   {
+    "fy": "FY2009",
+    "revenue": 1004.3,
+    "netIncome": 117.3
+   },
+   {
+    "fy": "FY2010",
+    "revenue": 1026.9,
+    "netIncome": 173.7
+   },
+   {
+    "fy": "FY2011",
+    "revenue": 972.3,
+    "netIncome": 189.8
+   },
+   {
+    "fy": "FY2012",
+    "revenue": 970.3,
+    "netIncome": 212.8
+   },
+   {
+    "fy": "FY2013",
+    "revenue": 966.1,
+    "netIncome": 179.2
+   },
+   {
+    "fy": "FY2014",
+    "revenue": 951.1,
+    "netIncome": 217.5
+   },
+   {
+    "fy": "FY2015",
+    "revenue": 935.4,
+    "netIncome": 244.4
+   },
+   {
+    "fy": "FY2016",
+    "revenue": 965.7,
+    "netIncome": 247.3
+   },
+   {
+    "fy": "FY2017",
+    "revenue": 1007.1,
+    "netIncome": 244.4
+   },
+   {
+    "fy": "FY2018",
+    "revenue": 1087.8,
+    "netIncome": 324.7
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 1157.2,
+    "netIncome": 364.3
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 1199.5,
+    "netIncome": 291.3
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 1216.5,
+    "netIncome": 483.3
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 1287.0,
+    "netIncome": 376.8
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 1581.0,
+    "netIncome": 495.5
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 1775.6,
+    "netIncome": 584.7
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 1824.5,
+    "netIncome": 570.5
+   }
+  ],
+  "src": [
+   "ar10",
+   "fh11",
+   "fh13",
+   "fh16",
+   "fh18",
+   "fh20",
+   "fh21",
+   "fh23",
+   "k25",
+   "ceo25"
+  ]
+ },
+ "latestQuarter": {
+  "label": "2026 Q3（2026-07 至 09）",
+  "revenue": 501.7,
+  "yoy": 8.1,
+  "netIncome": 153.1,
+  "grossMargin": null,
+  "opMargin": null,
+  "src": [
+   "q3er",
+   "q3q"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依業務別",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "存款與個人理財",
+     "value": 428.6,
+     "prev": 409.4,
+     "desc": "Chase 分行、支票帳戶與理財顧問。利差變寬，理財手續費也增加。"
+    },
+    {
+     "name": "市場交易與證券託管",
+     "value": 413.2,
+     "prev": 348.5,
+     "desc": "替大型投資人買賣股票、債券並保管資產。市場波動大，股票交易收入增加 33%。"
+    },
+    {
+     "name": "企業金融與收付款",
+     "value": 371.4,
+     "prev": 352.7,
+     "desc": "投資銀行、企業放款與跨國收付款。投資銀行手續費增加 7%。"
+    },
+    {
+     "name": "信用卡與車貸",
+     "value": 282.0,
+     "prev": 254.7,
+     "desc": "刷卡循環餘額變多、利息收得多，加上汽車租賃成長。"
+    },
+    {
+     "name": "資產與財富管理",
+     "value": 240.7,
+     "prev": 215.8,
+     "desc": "基金、ETF 與私人銀行。資金流入加上股市上漲，管理費增加。"
+    },
+    {
+     "name": "總公司資金調度",
+     "value": 70.3,
+     "prev": 173.9,
+     "desc": "管理全公司現金與債券。2024 年含 79 億美元 Visa 股票收益，所以 2025 年大減。"
+    },
+    {
+     "name": "房貸",
+     "value": 49.7,
+     "prev": 51.0,
+     "desc": "承作與代收房貸。美國房貸市場仍冷，收入略減。"
+    }
+   ],
+   "note": "部門數字採公司的管理口徑，把免稅收入換算成稅前，合計 1,856 億美元，比財報營收多 31 億美元。",
+   "src": [
+    "k25"
+   ]
+  },
+  {
+   "id": "kind",
+   "title": "依收入性質",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "淨利息收入",
+     "value": 954.4,
+     "prev": 925.8,
+     "desc": "放款與債券的利息，減掉付給存戶與債權人的利息，占營收 52%。"
+    },
+    {
+     "name": "交易收入",
+     "value": 272.1,
+     "prev": 247.9,
+     "desc": "替客戶撮合股票、債券、外匯與商品，賺買賣價差。"
+    },
+    {
+     "name": "資產管理費",
+     "value": 203.3,
+     "prev": 178.0,
+     "desc": "按代管資產的規模收費，股市漲就跟著多收。"
+    },
+    {
+     "name": "其他",
+     "value": 122.2,
+     "prev": 183.4,
+     "desc": "刷卡、房貸、汽車租賃與投資損益等。2024 年含 Visa 股票收益。"
+    },
+    {
+     "name": "投資銀行手續費",
+     "value": 96.2,
+     "prev": 89.1,
+     "desc": "幫企業上市、發債與併購的顧問費和承銷費。"
+    },
+    {
+     "name": "存放款手續費",
+     "value": 90.9,
+     "prev": 76.1,
+     "desc": "帳戶管理、匯款與授信額度的費用。"
+    },
+    {
+     "name": "佣金與其他費用",
+     "value": 85.4,
+     "prev": 75.3,
+     "desc": "證券經紀、託管與基金銷售的佣金。"
+    }
+   ],
+   "note": "合計等於財報營收 1,824 億美元。「其他」由刷卡收入、房貸費用、證券損益與其他收入四項相加。",
+   "src": [
+    "k25"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依地區",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "北美",
+     "value": 1396.9,
+     "prev": 1393.2,
+     "desc": "幾乎都在美國。個人存款、信用卡與房貸集中在這裡。"
+    },
+    {
+     "name": "歐洲、中東與非洲",
+     "value": 244.8,
+     "prev": 223.5,
+     "desc": "以企業金融與交易為主，增加近一成。"
+    },
+    {
+     "name": "亞太",
+     "value": 140.7,
+     "prev": 120.0,
+     "desc": "成長最快，增加 17%，主要服務企業與投資機構。"
+    },
+    {
+     "name": "拉丁美洲與加勒比海",
+     "value": 42.2,
+     "prev": 38.9,
+     "desc": "增加 8%，以企業與高資產客戶為主。"
+    }
+   ],
+   "note": "依客戶所在地與交易地點估算，合計 1,824 億美元。",
+   "src": [
+    "k25"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "Chase 帳戶與分行",
+   "tag": "個人與小型企業存款",
+   "body": "支票、儲蓄帳戶加上手機 App。2025 年底有 5,083 家分行，遍布美國本土 48 州；每季至少用一次數位服務的客戶有 7,460 萬人。約八成存戶把它當主要往來銀行，全美零售存款每 9 元就有 1 元在這裡。",
+   "stat": {
+    "value": "11.1%",
+    "label": "2025 年全美零售存款市占，第一名"
+   },
+   "src": [
+    "k25",
+    "lob"
+   ]
+  },
+  {
+   "name": "Chase 信用卡",
+   "tag": "先刷後付",
+   "body": "自有的 Sapphire、Freedom 系列，加上跟亞馬遜、聯合航空等合作的聯名卡。2025 年底有 1.165 億張卡流通，新開戶 1,040 萬個。沒繳清的餘額，扣掉資金成本還有約一成的利息收益，呆帳率也高過其他放款。",
+   "stat": {
+    "value": "1.35 兆美元",
+    "label": "2025 年刷卡金額，不含商務卡"
+   },
+   "src": [
+    "k25",
+    "lob"
+   ]
+  },
+  {
+   "name": "房貸與車貸",
+   "tag": "長期分期貸款",
+   "body": "2025 年承作 634 億美元房貸，另外替別人代收 6,619 億美元房貸的月付款。車貸與租車一年承作 448 億美元，也替車廠掛牌做分期。利率高、換屋的人少，房貸收入連兩年在 50 億美元上下。",
+   "stat": {
+    "value": "3,113 億美元",
+    "label": "2025 年底房貸加車貸餘額"
+   },
+   "src": [
+    "k25"
+   ]
+  },
+  {
+   "name": "J.P. Morgan 投資銀行",
+   "tag": "上市、發債與併購",
+   "body": "幫企業找錢、估價與談併購，按成交金額抽費用。依 Dealogic 統計，2025 年全球投資銀行手續費它排第一，占 8.4%。2026 年 11 月 Anthropic 上市時，它承銷一成，《財星》估計可分到約 5,500 萬美元。",
+   "stat": {
+    "value": "96.2 億美元",
+    "label": "2025 年投資銀行手續費"
+   },
+   "src": [
+    "k25",
+    "antipo"
+   ]
+  },
+  {
+   "name": "市場交易與證券託管",
+   "tag": "服務大型投資人",
+   "body": "替基金、保險公司與企業買賣股票、債券、外匯和商品，也借錢給避險基金操作。另一塊是託管：代為保管 41 兆美元的證券，處理交割與配息。2026 年第三季股票交易收入增加 49%。",
+   "stat": {
+    "value": "358 億美元",
+    "label": "2025 年市場交易收入"
+   },
+   "src": [
+    "k25",
+    "q3er"
+   ]
+  },
+  {
+   "name": "J.P. Morgan Payments",
+   "tag": "企業收付款",
+   "body": "幫企業收貨款、發薪水、跨國匯款與調度現金，涵蓋 120 種貨幣、160 多國。每天處理約 6,500 萬筆、近 12 兆美元。企業把營運資金放在這裡，銀行也多了便宜的存款來源。",
+   "stat": {
+    "value": "193 億美元",
+    "label": "2025 年收付款收入"
+   },
+   "src": [
+    "k25",
+    "lob",
+    "ceo25"
+   ]
+  },
+  {
+   "name": "摩根資產管理",
+   "tag": "基金與 ETF",
+   "body": "替退休基金、保險公司與一般人操作股票、債券與另類投資，在台灣由摩根投信銷售。管理資產 2026 年 9 月底達 5.2 兆美元，一年增加 13%。客戶資產第三季淨流入 2,630 億美元。",
+   "stat": {
+    "value": "5.2 兆美元",
+    "label": "2026 年 9 月底管理資產"
+   },
+   "src": [
+    "q3er",
+    "amtw"
+   ]
+  },
+  {
+   "name": "私人銀行與財富管理",
+   "tag": "有錢人的理財",
+   "body": "私人銀行服務高資產家族，J.P. Morgan Wealth Management 則在分行服務一般投資人。2025 年底兩者合計代管 4.5 兆美元，有 10,150 名顧問，一年多了 620 人。有錢客戶常拿股票抵押借錢，貸款也跟著成長。",
+   "stat": {
+    "value": "10,150 名",
+    "label": "2025 年底理財顧問"
+   },
+   "src": [
+    "k25",
+    "cu"
+   ]
+  },
+  {
+   "name": "Chase 英國與德國",
+   "tag": "純手機銀行",
+   "body": "沒有分行，只用 App。2021 年從英國開始，到 2026 年 5 月有 300 多萬名客戶。5 月在柏林推出免費儲蓄帳戶，前四個月年息 4%，之後 2%，用高利搶客。公司打算在 2028 年前補上活期帳戶、投資與貸款。",
+   "stat": {
+    "value": "300 萬以上",
+    "label": "2026 年 5 月英國客戶數"
+   },
+   "src": [
+    "de",
+    "lob"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "2026 年 9 月底有 322,964 名員工，比一年前多 1.5%。人力加在理財顧問、銀行家等第一線，作業與後勤部門縮減。58% 在美國，亞太占三成，多半在印度與菲律賓做科技與後勤。",
+  "headcount": [
+   {
+    "year": "2008",
+    "count": 224961,
+    "src": [
+     "ar10"
+    ]
+   },
+   {
+    "year": "2009",
+    "count": 222316,
+    "src": [
+     "ar10"
+    ]
+   },
+   {
+    "year": "2010",
+    "count": 239831,
+    "src": [
+     "ar10"
+    ]
+   },
+   {
+    "year": "2011",
+    "count": 260157,
+    "src": [
+     "fh11"
+    ]
+   },
+   {
+    "year": "2012",
+    "count": 258753,
+    "src": [
+     "fh13"
+    ]
+   },
+   {
+    "year": "2013",
+    "count": 251196,
+    "src": [
+     "fh13"
+    ]
+   },
+   {
+    "year": "2014",
+    "count": 241359,
+    "src": [
+     "fh16"
+    ]
+   },
+   {
+    "year": "2015",
+    "count": 234598,
+    "src": [
+     "fh16"
+    ]
+   },
+   {
+    "year": "2016",
+    "count": 243355,
+    "src": [
+     "fh18"
+    ]
+   },
+   {
+    "year": "2017",
+    "count": 252539,
+    "src": [
+     "fh18"
+    ]
+   },
+   {
+    "year": "2018",
+    "count": 256105,
+    "src": [
+     "fh18"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 256981,
+    "src": [
+     "fh20"
+    ]
+   },
+   {
+    "year": "2020",
+    "count": 255351,
+    "src": [
+     "fh20"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 271025,
+    "src": [
+     "fh21"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 293723,
+    "src": [
+     "fh23"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 309926,
+    "src": [
+     "fh23"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 317233,
+    "src": [
+     "k25"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 318512,
+    "src": [
+     "k25"
+    ]
+   }
+  ],
+  "headcountNote": "年底人數，含全職與兼職，不含外包。2008 年併入貝爾斯登與華盛頓互惠，2023 年併入第一共和。",
+  "points": [
+   {
+    "title": "一週五天都要進辦公室",
+    "body": "2025 年 3 月起，多數員工取消混合辦公。當時約四成員工每週只進公司三天，逾 1,200 人連署反對。Dimon 在內部大會上說，多少人簽名他都不在乎，也不會讓主管自行決定。",
+    "src": [
+     "rto",
+     "rto2"
+    ]
+   },
+   {
+    "title": "AI 讓部分單位少三到四成人",
+    "body": "Dimon 在 2026 年 7 月的法說會上說，AI 已讓幾個單位減少三到四成人力，受影響的人多半獲得轉調機會。全公司人數仍在增加，約 15 萬名員工每週使用內部 AI 平台。",
+    "src": [
+     "aijob",
+     "q3q"
+    ]
+   },
+   {
+    "title": "員工薪酬中位數 11.2 萬美元",
+    "body": "2025 年全球員工年度總薪酬中位數是 111,905 美元，含公司負擔的福利。執行長是 4,064 萬美元，相差 363 倍。董事會另外公布，他 2025 年績效對應的核定薪酬是 4,300 萬美元。",
+    "src": [
+     "proxy"
+    ]
+   },
+   {
+    "title": "四成二員工不在美國",
+    "body": "員工分布在 66 個國家，亞太有 96,499 人。印度辦公室面積 660 萬平方英尺，占全球近一成，2023 年就有 5 萬多名員工，做科技與作業支援。",
+    "src": [
+     "k25",
+     "india"
+    ]
+   },
+   {
+    "title": "兩位共同總裁等著接班",
+    "body": "2026 年 6 月，Doug Petno 與 Troy Rohrbaugh 升任共同總裁，各拿 3,000 萬美元留任股票；管個人金融的 Marianne Lake 退休。路透引述消息人士，Dimon 打算最多再當三年執行長。",
+    "src": [
+     "copres",
+     "succ"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Jamie Dimon",
+    "role": "董事長暨執行長",
+    "note": "2004 年隨第一銀行併入，2005 年底接任執行長，經歷金融海嘯至今",
+    "src": [
+     "k25",
+     "wjpm"
+    ]
+   },
+   {
+    "name": "Doug Petno",
+    "role": "共同總裁、企業與投資銀行執行長",
+    "note": "2012 年起管商業銀行多年，2026 年 6 月獨自掌管企業與投資銀行",
+    "src": [
+     "copres",
+     "k25"
+    ]
+   },
+   {
+    "name": "Troy Rohrbaugh",
+    "role": "共同總裁、個人金融執行長",
+    "note": "交易部門出身，2026 年 6 月改管分行與信用卡，路透稱他在內部呼聲較高",
+    "src": [
+     "copres",
+     "succ"
+    ]
+   },
+   {
+    "name": "Mary Callahan Erdoes",
+    "role": "資產與財富管理執行長",
+    "note": "2009 年 9 月接任至今，管理資產已超過 5 兆美元",
+    "src": [
+     "k25",
+     "q3er"
+    ]
+   },
+   {
+    "name": "Jennifer Piepszak",
+    "role": "營運長",
+    "note": "2025 年 1 月接任，當過財務長，也當過個人金融與投資銀行的共同執行長",
+    "src": [
+     "k25"
+    ]
+   },
+   {
+    "name": "Lori Beer",
+    "role": "全球資訊長",
+    "note": "2017 年 9 月起管科技部門，2026 年科技預算約 198 億美元",
+    "src": [
+     "k25",
+     "lob"
+    ]
+   },
+   {
+    "name": "Jeremy Barnum",
+    "role": "財務長",
+    "note": "2021 年接任，2027 年第一季財報後交給 Bregje de Best，轉任副董事長",
+    "src": [
+     "k25",
+     "cfo"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "labels": {
+   "title": "錢進來、錢出去",
+   "upstream": "錢與工具從哪裡來",
+   "downstream": "錢借給誰、投到哪裡",
+   "customers": "借款人與投資去處",
+   "local": "跟台灣的關係"
+  },
+  "intro": "銀行的原料是別人的錢。摩根大通從存戶、債券投資人與股東手上拿到錢，再借給刷卡、買房與做生意的人，剩下的買國債或存在央行。瓶頸在信任：存戶一起來領錢，再大的銀行也撐不久。",
+  "upstream": [
+   {
+    "name": "一般存戶",
+    "country": "美國",
+    "tier": "資金來源",
+    "body": "個人與小型企業存款 2026 年第三季平均 1.10 兆美元，是最便宜也最穩定的資金。",
+    "src": [
+     "q3er",
+     "q3q"
+    ]
+   },
+   {
+    "name": "企業與投資機構",
+    "country": "全球",
+    "tier": "資金來源",
+    "body": "企業的營運資金與基金的待投資現金，2026 年第三季平均 1.22 兆美元，一年增加 10%。",
+    "src": [
+     "q3er",
+     "q3q"
+    ]
+   },
+   {
+    "name": "債券投資人",
+    "country": "全球",
+    "tier": "資金來源",
+    "body": "買下它發行的長期債券，2026 年 9 月底餘額 4,602 億美元。利息比存款貴，但不會突然被領走。",
+    "src": [
+     "q3q"
+    ]
+   },
+   {
+    "name": "股東",
+    "country": "全球",
+    "tier": "資金來源",
+    "body": "股東權益 3,724 億美元，虧損時先賠這一塊，法規規定要留足夠的量。",
+    "src": [
+     "q3q"
+    ]
+   },
+   {
+    "name": "Visa",
+    "country": "美國",
+    "tier": "卡片網路",
+    "body": "2013 年簽下可續約的 10 年合作。摩根大通早年持有的 Visa 股票已換股賣光，2026 年第二季認列 46 億美元收益。",
+    "src": [
+     "visa13",
+     "q3q"
+    ]
+   },
+   {
+    "name": "萬事達卡",
+    "country": "美國",
+    "tier": "卡片網路",
+    "body": "Apple Card 轉到 Chase 之後，仍走萬事達卡的網路。",
+    "src": [
+     "apple"
+    ]
+   },
+   {
+    "name": "亞馬遜",
+    "country": "美國",
+    "tier": "雲端與 AI",
+    "body": "在 AWS 上使用 OpenAI 的模型。兩家也合發 Prime 會員信用卡，2022 年續約多年。",
+    "src": [
+     "aws",
+     "prime"
+    ]
+   },
+   {
+    "name": "OpenAI",
+    "country": "美國",
+    "tier": "雲端與 AI",
+    "body": "內部 AI 平台 LLM Suite 2024 年上線時，第一個接上的就是 OpenAI 的模型。",
+    "src": [
+     "nbc"
+    ]
+   },
+   {
+    "name": "Anthropic",
+    "country": "美國",
+    "tier": "雲端與 AI",
+    "body": "2026 年 4 月參加資安計畫 Project Glasswing，試用未公開的 Claude 模型找軟體漏洞，是首批成員中唯一的銀行。",
+    "src": [
+     "glass"
+    ]
+   },
+   {
+    "name": "貝萊德",
+    "country": "美國",
+    "tier": "系統與資料",
+    "body": "租用它的 Aladdin 投資與風險管理系統，2025 年付了約 2,560 萬美元；貝萊德同時也是大股東。",
+    "src": [
+     "proxy"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "刷卡族",
+    "country": "美國",
+    "body": "2025 年底信用卡欠款 2,478 億美元。這一年有 3.31% 收不回來，靠高利息補貼。",
+    "src": [
+     "k25"
+    ]
+   },
+   {
+    "name": "買房的人",
+    "country": "美國",
+    "body": "2025 年底房貸與房屋淨值貸款 2,407 億美元，有房子抵押，呆帳幾乎是零。",
+    "src": [
+     "k25"
+    ]
+   },
+   {
+    "name": "中小企業與不動產業主",
+    "country": "美國",
+    "body": "商業銀行部門借出 2,221 億美元，其中 1,463 億美元是公寓、商場等商用不動產。",
+    "src": [
+     "k25"
+    ]
+   },
+   {
+    "name": "高資產家庭",
+    "country": "全球",
+    "body": "私人銀行借出 2,664 億美元，不少人拿股票等證券抵押，不必賣掉持股就有現金。",
+    "src": [
+     "k25",
+     "cu"
+    ]
+   },
+   {
+    "name": "買車的人",
+    "country": "美國",
+    "body": "車貸餘額 706 億美元，2025 年底有 1.33% 遲繳超過 30 天。",
+    "src": [
+     "k25"
+    ]
+   },
+   {
+    "name": "美國政府",
+    "country": "美國",
+    "body": "買下約 4,485 億美元的美國國債與政府機構債。急著要現金時，這些最容易變現。",
+    "src": [
+     "k25"
+    ]
+   },
+   {
+    "name": "蘋果",
+    "country": "美國",
+    "body": "約 2028 年初接手 Apple Card，估計帶來 200 多億美元卡片餘額，已先提列 22 億美元呆帳準備。",
+    "src": [
+     "apple",
+     "k25"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "收進存款",
+    "body": "存戶把薪水放進帳戶。2025 年平均每 100 美元存款，銀行一年付 1.80 美元利息。",
+    "place": "分行與手機 App"
+   },
+   {
+    "title": "留下備用的錢",
+    "body": "一部分存在央行，一部分買國債，讓存戶隨時領得到。",
+    "place": "總公司資金部"
+   },
+   {
+    "title": "審查借款人",
+    "body": "看收入、信用分數與房屋估價，算出還不出來的機率。",
+    "place": "房貸部門"
+   },
+   {
+    "title": "撥款買房",
+    "body": "錢匯給賣方，房子抵押給銀行，借款人開始分期償還。",
+    "place": "買房的人"
+   },
+   {
+    "title": "每月收本息",
+    "body": "利息是銀行的收入，減掉付給存戶的利息，剩下就是利差。",
+    "place": "銀行帳上"
+   },
+   {
+    "title": "留著或轉賣",
+    "body": "有些房貸賣給投資人，銀行只代收月付款，騰出錢再借給下一個人。",
+    "place": "投資人"
+   }
+  ],
+  "stepsProduct": "一筆房屋貸款",
+  "taiwan": {
+   "body": "1970 年在台灣開第一家分行，服務企業與投資機構，不做一般人的存款與信用卡。台北分行 2026 年 9 月底資產約新台幣 1,263 億元，放款 150 億元，一年前只有 33 億元（自結、未經查核）。中華電信在紐約的存託憑證由它擔任存託銀行。投審會 9 月底核准它對台灣的證券子公司增資新台幣 43 億元。",
+   "src": [
+    "twab",
+    "tw",
+    "cht",
+    "ctee"
+   ]
+  },
+  "risk": "最怕存戶同時搬錢。2023 年第一共和就是這樣倒的，最後由摩根大通接手。它自己握有約 1.5 兆美元現金與可變現證券來應付提領。系統是另一個弱點：2026 年 11 月 16 日一個軟體錯誤，讓查餘額與轉帳卡了大半天，連別家銀行的客戶都受影響。"
+ },
+ "strengths": [
+  {
+   "title": "存款又多又便宜",
+   "body": "零售存款市占 11.1%，全美第一。2025 年存款平均成本 1.80%，放款平均收 6.72%，差額是最大的收入來源。",
+   "src": [
+    "lob",
+    "k25"
+   ]
+  },
+  {
+   "title": "三大部門輪流賺錢",
+   "body": "2025 年企業與投資銀行賺 278 億美元，個人金融 182 億，資產與財富管理 65 億。股市熱或利率高，總有一塊受惠。",
+   "src": [
+    "k25"
+   ]
+  },
+  {
+   "title": "現金與資本夠厚",
+   "body": "2026 年 9 月底有約 1.5 兆美元現金與可變現證券，資本比率 14%。別家出事時，它有餘力接手。",
+   "src": [
+    "q3er",
+    "q3q"
+   ]
+  },
+  {
+   "title": "一年花 198 億美元在科技",
+   "body": "2026 年科技預算比前一年多 10%，花在雲端、資料與 AI。正式上線的 AI 應用在 2025 年增加一倍。",
+   "src": [
+    "cu",
+    "lob"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "景氣一差，呆帳先從信用卡爆",
+   "body": "2025 年提列 142 億美元呆帳費用，其中 115 億來自個人金融。信用卡呆帳率 3.31%，失業率上升就會往上走。",
+   "src": [
+    "k25"
+   ]
+  },
+  {
+   "title": "AI 代理可能幫客戶搬走存款",
+   "body": "2026 年秋天問世的個人 AI 代理，讓客戶更容易把錢移到高利帳戶。財務長說這種競爭不算新，但公司花很多時間應對。",
+   "src": [
+    "q3t"
+   ]
+  },
+  {
+   "title": "費用越長越快",
+   "body": "財務長 12 月說，2027 年費用約 1,160 億至 1,170 億美元，比 10 月提到的 1,140 億高，多出來的錢投入個人金融、基礎設施與資安。",
+   "src": [
+    "exp27",
+    "q3t"
+   ]
+  },
+  {
+   "title": "捲入「關戶」爭議",
+   "body": "川普控告它 2021 年因政治理由關閉帳戶，求償 50 億美元；銀行說不會因政治或宗教關戶。美國通貨監理署 10 月的報告也檢討了九家銀行，包括它在內。",
+   "src": [
+    "trump",
+    "q3q"
+   ]
+  },
+  {
+   "title": "70 歲執行長交棒",
+   "body": "Dimon 掌管 21 年，投資人習慣他的判斷。共同總裁兩人競爭，財務長 2027 年春天也要換人。",
+   "src": [
+    "copres",
+    "cfo",
+    "succ"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-10",
+   "title": "美國敲定新的銀行資本規定",
+   "body": "聯準會等機關通過最終版。最大型銀行的資本要求合計約降 4.1%，2028 年 1 月生效。",
+   "src": [
+    "basel"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "2027 年費用上看 1,170 億美元",
+   "body": "財務長說多出來的錢投入個人金融、基礎設施與資安，包括換成能抵擋量子電腦的加密法。",
+   "src": [
+    "exp27"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "title": "川普修改訴狀，不再告 Dimon 個人",
+   "body": "案子已移到紐約聯邦法院，被告只剩銀行，仍求償 50 億美元。銀行 2027 年 2 月 12 日前要提出駁回聲請。",
+   "src": [
+    "trump"
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "title": "同一週先當機，又傳供應商遭駭",
+   "body": "16 日軟體錯誤拖慢轉帳，當晚恢復。19 日再說，外部廠商保管的行銷資料被駭，可能含客戶姓名與電子郵件，兩件事無關。",
+   "src": [
+    "bug",
+    "hack"
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "title": "宣布下一任財務長 Bregje de Best",
+   "body": "她 2006 年進公司，現任企業與投資銀行財務長，2027 年第一季財報後接手。",
+   "src": [
+    "cfo",
+    "cfo2"
+   ]
+  },
+  {
+   "date": "2026-10-19",
+   "title": "國防與供應鏈投資計畫滿一年",
+   "body": "第一年協助融資約 2,300 億美元，另外直接入股 50 億美元，投資對象包括做自動化工廠與極音速飛彈的新創。",
+   "src": [
+    "sri"
+   ]
+  },
+  {
+   "date": "2026-10-13",
+   "title": "第三季淨利 153 億美元，年增 6%",
+   "body": "股票交易收入增加 49%，但賣債券虧損 6.6 億美元，費用也多 12%。買回股票縮到約 7 億美元，要留錢放款。",
+   "src": [
+    "q3er",
+    "q3t"
+   ]
+  },
+  {
+   "date": "2026-07-14",
+   "title": "第二季淨利 212 億美元，年增 41%",
+   "body": "含 46 億美元 Visa 股票收益與 10 億美元投資收益，扣掉後約 169 億美元，年增 13%。",
+   "src": [
+    "q3q",
+    "q2sum"
+   ]
+  }
+ ],
+ "sources": {
+  "k25": {
+   "title": "2025 Form 10-K",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2025/4th-quarter/corp-10k-2025.pdf",
+   "date": "2026-02"
+  },
+  "q3er": {
+   "title": "JPMorganChase Reports Third-Quarter 2026 Results",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/6c1f8114-1be4-4174-8292-f75bbb59bc21.pdf",
+   "date": "2026-10-13"
+  },
+  "q3q": {
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/corp-q3-2026.pdf",
+   "date": "2026-11"
+  },
+  "q3t": {
+   "title": "3Q26 Earnings Call Transcript",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/3q26-earnings-transcript.pdf",
+   "date": "2026-10-13"
+  },
+  "cu": {
+   "title": "2026 Company Update: Full Event Transcript",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2026-company-updates/company-update-full-event-transcript.pdf",
+   "date": "2026-02"
+  },
+  "lob": {
+   "title": "2025 Line of Business CEO Letters to Shareholders",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/line-of-business-ceo-letters-to-shareholders-2025.pdf",
+   "date": "2026-04"
+  },
+  "proxy": {
+   "title": "2026 Proxy Statement",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/proxy-statement2026.pdf",
+   "date": "2026-04-06"
+  },
+  "hist": {
+   "title": "Our History",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/about/our-history",
+   "date": null
+  },
+  "wmc": {
+   "title": "Manhattan Company",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Manhattan_Company",
+   "date": null
+  },
+  "wjpm": {
+   "title": "JPMorgan Chase",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/JPMorgan_Chase",
+   "date": null
+  },
+  "wjpmco": {
+   "title": "J.P. Morgan & Co.",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/J.P._Morgan_%26_Co.",
+   "date": null
+  },
+  "wchase": {
+   "title": "Chase Bank",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chase_Bank",
+   "date": null
+  },
+  "atm": {
+   "title": "First ATM opens for business",
+   "publisher": "HISTORY",
+   "url": "https://www.history.com/this-day-in-history/september-2/first-atm-opens-for-business",
+   "date": null
+  },
+  "ma": {
+   "title": "Mergers and Acquisitions: JPMorgan, Chase and Bank One",
+   "publisher": "Springer（IDEAS/RePEc 摘要）",
+   "url": "https://ideas.repec.org/h/spr/mgmchp/978-3-030-02363-8_17.html",
+   "date": null
+  },
+  "ar04": {
+   "title": "2004 Annual Report",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2004-AR-JPM.pdf",
+   "date": "2005"
+  },
+  "ar09": {
+   "title": "2009 Annual Report",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2009-AR.pdf",
+   "date": "2010"
+  },
+  "ar10": {
+   "title": "2010 Annual Report",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2010-JPMC-AnnualReport.pdf",
+   "date": "2011"
+  },
+  "fh11": {
+   "title": "2011 Annual Report: Financial Highlights",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/JPMC-2011-annual-report-finhighlights.pdf",
+   "date": "2012"
+  },
+  "fh13": {
+   "title": "2013 Annual Report: Financial Highlights",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2013AR-FinancialHighlights.pdf",
+   "date": "2014"
+  },
+  "fh16": {
+   "title": "2016 Annual Report: Financial Highlights",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2016-finhighlight.pdf",
+   "date": "2017"
+  },
+  "fh18": {
+   "title": "2018 Annual Report: Financial Highlights",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/financial-highlights-2018.pdf",
+   "date": "2019"
+  },
+  "fh20": {
+   "title": "2020 Annual Report: Financial Highlights",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/financial-highlights-2020.pdf",
+   "date": "2021"
+  },
+  "fh21": {
+   "title": "2021 Annual Report: Financial Highlights",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/financial-highlights-2021.pdf",
+   "date": "2022"
+  },
+  "fh23": {
+   "title": "2023 Annual Report: Financial Highlights",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/financial-highlights-2023.pdf",
+   "date": "2024"
+  },
+  "ar24": {
+   "title": "2024 Annual Report",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2024.pdf",
+   "date": "2025"
+  },
+  "cmc": {
+   "title": "JPMorgan Chase (JPM) - Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/jp-morgan-chase/marketcap/",
+   "date": "2026-12-31"
+  },
+  "hq": {
+   "title": "JPMorganChase Celebrates Grand Opening of New Global Headquarters at 270 Park Avenue",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/newsroom/press-releases/2025/grand-opening-270-park",
+   "date": "2025-10-21"
+  },
+  "apple": {
+   "title": "Chase to become new issuer of Apple Card",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/newsroom/press-releases/2026/chase-to-become-new-issuer-of-apple-card",
+   "date": "2026-01-07"
+  },
+  "copres": {
+   "title": "JPMorgan’s Lake exits as Petno, Rohrbaugh named co-presidents",
+   "publisher": "Banking Dive",
+   "url": "https://www.bankingdive.com/news/jpmorgans-lake-exits-petno-rohrbaugh-named-co-presidents/823738/",
+   "date": "2026-06-25"
+  },
+  "succ": {
+   "title": "As JPMorgan succession takes shape, insiders say this time it is for real",
+   "publisher": "Reuters（Investing.com 轉載）",
+   "url": "https://www.investing.com/news/stock-market-news/as-jpmorgan-succession-takes-shape-insiders-say-this-time-it-is-for-real-4764652",
+   "date": "2026-06-29"
+  },
+  "ceo25": {
+   "title": "2025 Chairman and CEO Letter to Shareholders",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/ceo-letter-to-shareholders-2025.pdf",
+   "date": "2026-04"
+  },
+  "amtw": {
+   "title": "業務據點",
+   "publisher": "摩根投信",
+   "url": "https://am.jpmorgan.com/tw/zh/asset-management/per/about-us/branch-offices/",
+   "date": null
+  },
+  "rto2": {
+   "title": "Jamie Dimon on employees fighting against the full-time RTO petition",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2025/02/13/jamie-dimon-popped-off-jpmorgan-employees-fighting-against-full-time-rto-petition/",
+   "date": "2025-02-13"
+  },
+  "cfo2": {
+   "title": "JPMorgan taps 20-year company veteran Bregje de Best as its next CFO",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/11/18/jpmorgan-taps-20-year-company-veteran-bregje-de-best-as-its-next-cfo/",
+   "date": "2026-11-18"
+  },
+  "cfo": {
+   "title": "JPMorganChase names Bregje de Best to succeed Jeremy Barnum as CFO",
+   "publisher": "JPMorganChase（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000019617/000001961726000407/jpmcpressrelease11172026.htm",
+   "date": "2026-11-17"
+  },
+  "de": {
+   "title": "Chase launches in Germany with top rate savings account",
+   "publisher": "Chase",
+   "url": "https://media.chase.com/news/chase-launches-in-germany-with-top-rate-savings-account",
+   "date": "2026-05-20"
+  },
+  "antipo": {
+   "title": "Anthropic’s IPO nets Goldman Sachs and Morgan Stanley $113 million apiece in fees",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/11/19/anthropics-ipo-nets-goldman-sachs-and-morgan-stanley-113-million-apiece-in-fees-eclipsing-their-spacex-paydays/",
+   "date": "2026-11-19"
+  },
+  "rto": {
+   "title": "JPMorgan Chase workers launch petition to halt 5-day back-to-office rule",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2025/02/11/jpmorgan-chase-workers-launch-petition-to-halt-5-day-back-to-office-rule/",
+   "date": "2025-02-11"
+  },
+  "aijob": {
+   "title": "Dimon says AI already eliminated 30 to 40 percent of jobs in some JPMorgan divisions",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/jpmorgan-dimon-ai-jobs-cuts-margins-q2-earnings",
+   "date": "2026-07-14"
+  },
+  "india": {
+   "title": "JPMorgan Chase Opens New Offices in Mumbai and Bengaluru",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/newsroom/press-releases/2023/jpmorgan-chase-opens-new-offices-in-mumbai-and-bengaluru",
+   "date": "2023-08-07"
+  },
+  "visa13": {
+   "title": "Visa Inc. and JPMorgan Chase Sign Letter of Intent for New and Expanded Partnership Agreement",
+   "publisher": "Visa",
+   "url": "https://investor.visa.com/news/news-details/2013/Visa-Inc-and-JPMorgan-Chase-Sign-Letter-of-Intent-for-New-and-Expanded-Partnership-Agreement/default.aspx",
+   "date": "2013-02"
+  },
+  "aws": {
+   "title": "AWS and OpenAI partner to help enterprises secure, build, and scale AI",
+   "publisher": "Amazon",
+   "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+   "date": "2026-12-01"
+  },
+  "prime": {
+   "title": "Chase reaches multi-year co-brand card extension with Amazon",
+   "publisher": "Chase",
+   "url": "https://media.chase.com/news/chase-reaches-multi-year-co-brand-card-extension-with-amazon",
+   "date": "2022-03-31"
+  },
+  "nbc": {
+   "title": "JPMorgan Chase is giving its employees an AI assistant powered by ChatGPT maker OpenAI",
+   "publisher": "NBC News／CNBC",
+   "url": "https://www.nbcnews.com/business/business-news/jpmorgan-chase-giving-employees-ai-assistant-powered-chatgpt-maker-ope-rcna166045",
+   "date": "2024-08-09"
+  },
+  "glass": {
+   "title": "Project Glasswing",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/project/glasswing",
+   "date": "2026-04-07"
+  },
+  "tw": {
+   "title": "摩根大通銀行台北分行財務報表（2026 年 9 月 30 日，未經查核）",
+   "publisher": "J.P. Morgan",
+   "url": "https://www.jpmorgan.com/content/dam/jpm/global/disclosures/TW/financial-statements-sep-30-2026.pdf",
+   "date": "2026-09-30"
+  },
+  "twab": {
+   "title": "J.P. Morgan in Taiwan",
+   "publisher": "J.P. Morgan",
+   "url": "https://www.jpmorgan.com/TW/en/about-us",
+   "date": null
+  },
+  "ctee": {
+   "title": "投審會核准十大案 摩根、美林、大摩斥 139 億加碼台灣",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260930700118-430104",
+   "date": "2026-09-30"
+  },
+  "cht": {
+   "title": "J.P. Morgan re-appointed depositary bank by Chunghwa Telecom Co., Ltd.",
+   "publisher": "RCR Wireless",
+   "url": "https://www.rcrwireless.com/20101227/carriers/j-p-morgan-re-appointed-depositary-bank-by-chunghwa-telecom-co-ltd",
+   "date": "2010-12-27"
+  },
+  "basel": {
+   "title": "Fact Sheet on Draft Final Rules to Modernize the Regulatory Capital Framework",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/fact-sheet-20261210.pdf",
+   "date": "2026-12-10"
+  },
+  "exp27": {
+   "title": "JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion as Investment Plans Grow",
+   "publisher": "MarketBeat（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-raises-2027-181229810.html",
+   "date": "2026-12-09"
+  },
+  "trump": {
+   "title": "Trump’s JPMorgan suit drops Jamie Dimon as defendant",
+   "publisher": "Banking Dive",
+   "url": "https://www.bankingdive.com/news/trump-jpmorgan-debanking-lawsuit-dimon-dropped-as-defendant/885923/",
+   "date": "2026-12-15"
+  },
+  "bug": {
+   "title": "JPMorgan Chase faces fresh scrutiny after banking disruption",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/jpmorgan-chase-faces-fresh-scrutiny-053700975.html",
+   "date": "2026-11"
+  },
+  "hack": {
+   "title": "JPMorganChase, Mastercard, Visa report cyberattack on third-party service providers",
+   "publisher": "ABC News",
+   "url": "https://abcnews.com/US/jpmorgan-chase-reports-cyberattack-party-service-providers/story?id=138287705",
+   "date": "2026-11-19"
+  },
+  "sri": {
+   "title": "JPMorgan Chase’s first $5 billion of defense investments",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/10/19/jpmorgan-security-defense-investments.html",
+   "date": "2026-10-19"
+  },
+  "q2sum": {
+   "title": "JPMorgan Chase (NYSE: JPM) earns $21.2B and 29% ROTCE in Q2 2026",
+   "publisher": "StockTitan（SEC 8-K）",
+   "url": "https://www.stocktitan.net/sec-filings/JPM/8-k-jpmorgan-chase-co-reports-material-event-1f2ddf4de037.html",
+   "date": "2026-07-14"
+  }
+ }
+}

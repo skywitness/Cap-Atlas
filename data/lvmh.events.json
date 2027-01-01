@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2027-01-01",
+  "title": "路易威登新任執行長上任",
+  "body": "Damien Bertrand 接手集團最大品牌。第三季時裝與皮件衰退 5%，看他如何拉回中國客人。",
+  "kind": "人事",
+  "pic": "handbag",
+  "sure": "確定",
+  "src": {
+   "title": "Louis Vuitton Appoints Damien Bertrand as Chief Executive Officer",
+   "publisher": "The Impression",
+   "url": "https://theimpression.com/louis-vuitton-appoints-damien-bertrand-as-chief-executive-officer/",
+   "date": "2026-12-01"
+  }
+ },
+ {
+  "date": "2027-01",
+  "title": "公布 2026 年全年財報",
+  "body": "看時裝與皮件的衰退有沒有止住，以及中國買氣。股東信只寫 1 月，沒寫哪一天。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "確定",
+  "src": {
+   "title": "Letter To Shareholders - July 2026",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/static/letter-to-shareholders-july-2026/",
+   "date": "2026-07"
+  }
+ },
+ {
+  "date": "2027-04",
+  "title": "公布 2027 年第一季營收",
+  "body": "看新年度開局。2026 年第三季有機成長只剩 1%。",
+  "kind": "財報",
+  "pic": "coins",
+  "sure": "確定",
+  "src": {
+   "title": "Letter To Shareholders - July 2026",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/static/letter-to-shareholders-july-2026/",
+   "date": "2026-07"
+  }
+ },
+ {
+  "date": "2027-04-22",
+  "title": "召開年度股東大會",
+  "body": "董事長 Bernard Arnault 2026 年被問接班時說「七、八年後再談」，股東會是觀察接班的場合。",
+  "kind": "活動",
+  "pic": "gavel",
+  "sure": "確定",
+  "src": {
+   "title": "Letter To Shareholders - July 2026",
+   "publisher": "LVMH",
+   "url": "https://www.lvmh.com/static/letter-to-shareholders-july-2026/",
+   "date": "2026-07"
+  }
+ },
+ {
+  "date": "2027-07-10",
+  "title": "路易威登冠名的美洲盃決賽開打",
+  "body": "第 38 屆美洲盃在義大利拿坡里舉行，決賽 7 月 10 日開始，預計 17 至 18 日分出勝負。",
+  "kind": "活動",
+  "pic": "ship",
+  "sure": "確定",
+  "src": {
+   "title": "Dates confirmed for 38th America's Cup",
+   "publisher": "Scuttlebutt Sailing News",
+   "url": "https://www.sailingscuttlebutt.com/2026/01/21/dates-confirmed-for-38th-americas-cup/",
+   "date": "2026-01-21"
+  }
+ }
+]

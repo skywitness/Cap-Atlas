@@ -1,0 +1,100 @@
+[
+ {
+  "date": "2027-01-20",
+  "title": "台北辦 Azure 台灣北部區域啟用活動",
+  "body": "這座資料中心區域已開放所有客戶使用，企業資料可以留在台灣境內。",
+  "kind": "活動",
+  "pic": "cloud",
+  "sure": "確定",
+  "src": {
+   "title": "微軟台灣北部資料中心區域正式開放使用",
+   "publisher": "Microsoft Source Asia",
+   "url": "https://news.microsoft.com/source/asia/2026/12/08/general-availability-of-taiwan-north-cloud-region/?lang=zh-hant",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "date": "2027-01-27",
+  "title": "公布 2027 財年第二季財報",
+  "body": "日期是 StockAnalysis 估的。看 Azure 能否維持上季 48% 的成長，以及資本支出花多少。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "報導",
+  "src": {
+   "title": "Microsoft Corporation (MSFT) Stock Price & Overview",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/msft/",
+   "date": "2027-01-01"
+  }
+ },
+ {
+  "date": "2027-06",
+  "title": "Azure 須符合歐盟守門人規範",
+  "body": "2026 年 12 月 8 日被依《數位市場法》指定，有六個月調整，要讓客戶更容易換雲。",
+  "kind": "政策",
+  "pic": "shield",
+  "sure": "預計",
+  "src": {
+   "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+   "date": "2026-12-08"
+  }
+ },
+ {
+  "date": "2027-10-12",
+  "title": "Windows 10 免費安全更新到期",
+  "body": "個人用戶的延長安全更新到這天為止，還沒升級的電腦之後收不到修補。",
+  "kind": "產品",
+  "pic": "laptop",
+  "sure": "確定",
+  "src": {
+   "title": "Microsoft Extends Free Windows 10 Extended Security Updates Through October 2027",
+   "publisher": "gHacks",
+   "url": "https://www.ghacks.net/2026/06/26/microsoft-extends-free-windows-10-extended-security-updates-through-october-2027/",
+   "date": "2026-06-26"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "次世代 Xbox 開發機交到遊戲工作室",
+  "body": "代號 Project Helix，可玩主機與 PC 遊戲。上市日期和價格都還沒公布。",
+  "kind": "產品",
+  "pic": "gamepad",
+  "sure": "預計",
+  "src": {
+   "title": "From GDC: Building the Next Generation of Xbox",
+   "publisher": "Xbox Wire",
+   "url": "https://news.xbox.com/en-us/2026/03/11/project-helix-building-next-generation-of-xbox/",
+   "date": "2026-03-11"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "自研 AI 晶片 Maia 300 量產部署",
+  "body": "改用台積電 N2P 製程和 HBM4 記憶體，公司想藉此少靠別人的 GPU。",
+  "kind": "產品",
+  "pic": "chip",
+  "sure": "預計",
+  "src": {
+   "title": "Microsoft to expand Azure Maia system to multi-gigawatt deployments",
+   "publisher": "Microsoft",
+   "url": "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+   "date": "2026-10-12"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "三哩島核電廠重啟供電給微軟",
+  "body": "835 MW，簽約 20 年。業者目標仍是 2027 年，但併網工程有延後風險。",
+  "kind": "基礎建設",
+  "pic": "powerplant",
+  "sure": "預計",
+  "src": {
+   "title": "Constellation seeks FERC help with Crane restart",
+   "publisher": "American Nuclear Society",
+   "url": "https://www.ans.org/news/2026-04-03/article-7905/constellation-seeks-ferc-help-with-crane-restart/",
+   "date": "2026-04-03"
+  }
+ }
+]

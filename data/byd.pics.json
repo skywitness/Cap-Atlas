@@ -1,0 +1,19 @@
+{
+  "eras": [["battery", "oldphone", "person"], ["oldcar", "hammer", "handshake"], ["bus", "taxi", "bell", "hourglass"], ["car", "battery", "engine", "team"], ["ship", "charger", "globe", "warning"]],
+  "products": [["car"], ["suv"], ["engine", "cable"], ["mountain", "suv"], ["crown", "car"], ["trophy", "car"], ["container", "bolt"], ["tablet", "server"], ["bus", "monorail"]],
+  "milestones": ["factory", "phone", "bell", "key", "oldcar", "puzzle", "cable", "handshake", "contract", "coins", "battery", "gas", "flag", "medal", "camera", "bank", "hardhat", "crown", "charger", "person"],
+  "strengths": ["battery", "globe", "tag", "container"],
+  "risks": ["map", "warehouse", "fence", "hardhat", "wallet"],
+  "recent": ["gavel", "search", "road", "chip", "thermometer", "team", "calendar", "factory"],
+  "points": ["team", "gradcap", "hourglass", "lock", "warning", "banknote"],
+  "upstream": ["battery", "motor", "transistor", "flask", "mountain", "drop", "camera", "gpu", "wafer", "monitor", "cable"],
+  "downstream": ["car", "globe", "tablet", "phone", "sun", "key", "taxi"],
+  "steps": ["flask", "battery", "robotarm", "conveyor", "ship", "store"],
+  "competitors": ["charger", "car", "tag", "battery", "phone", "engine"],
+  "deals": ["phone", "wafer", "chip", "oldcar", "crown", "robot", "factory"],
+  "faq": ["puzzle", "fence", "coins", "ship"],
+  "trivia": ["key", "signpost", "shield", "violin", "gamepad"],
+  "footprint": ["bolt", "factory", "road", "wind", "drop"],
+  "benefits": ["car", "house", "book", "stroller", "chart", "umbrella", "bus", "palm", "laptop"],
+  "sites": ["tower", "car", "battery", "conveyor", "flask", "truck", "hardhat", "palm", "factory", "crane2", "campus", "bus", "suv", "flag"]
+}

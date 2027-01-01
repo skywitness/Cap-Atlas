@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2027-02",
+  "title": "公布 2026 全年財報與股東信",
+  "body": "巴菲特過世後的第一份年報。看 Greg Abel 怎麼用手上逾 3,700 億美元的現金。時間依往年慣例估計。",
+  "kind": "財報",
+  "pic": "document",
+  "sure": "預計",
+  "src": {
+   "title": "Berkshire Hathaway Earnings Date Q4 2026",
+   "publisher": "Capital Markets Elite Group",
+   "url": "https://www.cmelitegroup.com/knowledge-hub/berkshire-hathaway-earnings-date/",
+   "date": "2027-01-01"
+  }
+ },
+ {
+  "date": "2027-05-01",
+  "title": "奧馬哈股東會，紀念巴菲特",
+  "body": "公司已宣布下次股東會將紀念巴菲特。5 月 1 日這個日期來自外部活動指南。",
+  "kind": "活動",
+  "pic": "mic",
+  "sure": "報導",
+  "src": {
+   "title": "Berkshire Hathaway annual meeting 2027: Date & tickets",
+   "publisher": "good-investing.net",
+   "url": "https://www.good-investing.net/berkshire-hathaway-annual-meeting/2027-may-01/",
+   "date": "2026-12-31"
+  }
+ },
+ {
+  "date": "2027-H1",
+  "title": "PacifiCorp 出售華盛頓州業務",
+  "body": "旗下電力公司以 19 億美元現金賣給 Portland General Electric，還要通過多項主管機關核准。",
+  "kind": "交易",
+  "pic": "utilitypole",
+  "sure": "預計",
+  "src": {
+   "title": "Form 10-Q for the quarterly period ended September 30, 2026",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+   "date": "2026-11-07"
+  }
+ },
+ {
+  "date": "2027-09",
+  "title": "野火官司排定再開損害賠償審判",
+  "body": "27 名原告的 PacifiCorp 案件排在 9 月開審，但目前暫緩，要等上訴程序有結果。",
+  "kind": "法律",
+  "pic": "gavel",
+  "sure": "預計",
+  "src": {
+   "title": "Form 10-Q for the quarterly period ended September 30, 2026",
+   "publisher": "Berkshire Hathaway",
+   "url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+   "date": "2026-11-07"
+  }
+ },
+ {
+  "date": "2027-H2",
+  "title": "鐵路大併購最快此時有裁決",
+  "body": "聯合太平洋想併諾福克南方。BNSF 反對，若獲准，它得設法保住通往美國東岸的路線。",
+  "kind": "政策",
+  "pic": "train",
+  "sure": "預計",
+  "src": {
+   "title": "The Union Pacific-Norfolk Southern Merger: A 2026 Recap",
+   "publisher": "Eno Center for Transportation",
+   "url": "https://enotrans.org/article/the-union-pacific-norfolk-southern-merger-a-2026-recap/",
+   "date": "2026-12"
+  }
+ }
+]

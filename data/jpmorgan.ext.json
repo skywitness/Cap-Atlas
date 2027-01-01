@@ -1,0 +1,1090 @@
+{
+ "slug": "jpmorgan",
+ "sites": {
+  "intro": "總部在紐約，最大的一棟建築卻在俄亥俄州哥倫布。全球辦公室與分行合計 7,420 萬平方英尺，其中 5,083 家分行都在美國。後勤與科技集中在印度、菲律賓，歐洲以倫敦為中心，正準備蓋更大的新大樓。",
+  "items": [
+   {
+    "name": "270 Park Avenue 總部",
+    "city": "紐約",
+    "country": "美國",
+    "lat": 40.7556,
+    "lng": -73.9754,
+    "kind": "總部",
+    "body": "2025 年 10 月啟用，60 層、高 423 公尺，容納 1 萬名員工。全棟只用電，不燒瓦斯或燃油。",
+    "src": [
+     "xhq"
+    ]
+   },
+   {
+    "name": "紐約市 Chase 分行網",
+    "city": "紐約",
+    "country": "美國",
+    "lat": 40.717,
+    "lng": -73.999,
+    "kind": "門市",
+    "body": "五個行政區共 290 家分行，服務 400 多萬個個人與小型企業客戶，近 40 家提供免費理財與職訓課程。",
+    "src": [
+     "xhq"
+    ]
+   },
+   {
+    "name": "McCoy Center",
+    "city": "哥倫布",
+    "country": "美國",
+    "lat": 40.145,
+    "lng": -82.987,
+    "kind": "辦公室",
+    "body": "全公司最大的一棟建築，只有四層樓，卻有 200 萬平方英尺，1.2 萬多人在這裡上班。",
+    "src": [
+     "xohio"
+    ]
+   },
+   {
+    "name": "芝加哥辦公室",
+    "city": "芝加哥",
+    "country": "美國",
+    "lat": 41.8817,
+    "lng": -87.6298,
+    "kind": "辦公室",
+    "body": "合計 280 萬平方英尺。2004 年併入的第一銀行，原本就以芝加哥為總部。",
+    "src": [
+     "xk25",
+     "xwjpm"
+    ]
+   },
+   {
+    "name": "普萊諾科技與營運園區",
+    "city": "普萊諾",
+    "country": "美國",
+    "lat": 33.08,
+    "lng": -96.83,
+    "kind": "研發",
+    "body": "達拉斯、沃斯堡與普萊諾一帶合計 250 萬平方英尺，普萊諾設有科技中心，開發軟體與系統。",
+    "src": [
+     "xk25",
+     "xplano"
+    ]
+   },
+   {
+    "name": "威明頓與紐華克辦公室",
+    "city": "威明頓",
+    "country": "美國",
+    "lat": 39.7459,
+    "lng": -75.5466,
+    "kind": "辦公室",
+    "body": "德拉瓦州兩地合計 210 萬平方英尺，在美國只小於紐約、哥倫布、芝加哥與達拉斯一帶。",
+    "src": [
+     "xk25"
+    ]
+   },
+   {
+    "name": "澤西市辦公室",
+    "city": "澤西市",
+    "country": "美國",
+    "lat": 40.718,
+    "lng": -74.034,
+    "kind": "辦公室",
+    "body": "隔著哈德遜河與曼哈頓相望，面積 150 萬平方英尺。",
+    "src": [
+     "xk25"
+    ]
+   },
+   {
+    "name": "倫敦 25 Bank Street",
+    "city": "倫敦",
+    "country": "英國",
+    "lat": 51.5025,
+    "lng": -0.0205,
+    "kind": "辦公室",
+    "body": "在金絲雀碼頭，面積 140 萬平方英尺，是歐洲、中東與非洲最大的單一據點。",
+    "src": [
+     "xk25"
+    ]
+   },
+   {
+    "name": "倫敦新總部（規畫中）",
+    "city": "倫敦",
+    "country": "英國",
+    "lat": 51.503,
+    "lng": -0.029,
+    "kind": "辦公室",
+    "body": "約 300 萬平方英尺，可容納 1.2 萬人。預計 2027 年初送件申請，公司還沒拍板是否動工。",
+    "src": [
+     "xlon"
+    ]
+   },
+   {
+    "name": "伯恩茅斯園區",
+    "city": "伯恩茅斯",
+    "country": "英國",
+    "lat": 50.748,
+    "lng": -1.838,
+    "kind": "辦公室",
+    "body": "5,300 人，是歐洲、中東與非洲第二大據點。2025 年宣布投入 3 億至 3.5 億英鎊擴建。",
+    "src": [
+     "xbou"
+    ]
+   },
+   {
+    "name": "Chase 德國",
+    "city": "柏林",
+    "country": "德國",
+    "lat": 52.52,
+    "lng": 13.405,
+    "kind": "辦公室",
+    "body": "2026 年 5 月啟用，150 多人經營純手機銀行，第一項產品是儲蓄帳戶。",
+    "src": [
+     "xde"
+    ]
+   },
+   {
+    "name": "孟買園區",
+    "city": "孟買",
+    "country": "印度",
+    "lat": 19.155,
+    "lng": 72.853,
+    "kind": "辦公室",
+    "body": "2023 年啟用，116 萬平方英尺。另在 Powai 籌備可容 3 萬人的園區，預計 2029 年完工。",
+    "src": [
+     "xind",
+     "xpow"
+    ]
+   },
+   {
+    "name": "班加羅爾園區",
+    "city": "班加羅爾",
+    "country": "印度",
+    "lat": 12.933,
+    "lng": 77.69,
+    "kind": "研發",
+    "body": "2023 年啟用，112 萬平方英尺，是全球最大的科技與營運中心之一。",
+    "src": [
+     "xind"
+    ]
+   },
+   {
+    "name": "馬尼拉 JPMorganChase Center",
+    "city": "馬尼拉",
+    "country": "菲律賓",
+    "lat": 14.5565,
+    "lng": 121.0535,
+    "kind": "辦公室",
+    "body": "2025 年 4 月啟用的 23 層大樓，可容 8,000 人，同一帶合計占用 15 萬平方公尺。",
+    "src": [
+     "xman"
+    ]
+   },
+   {
+    "name": "台北據點",
+    "city": "台北",
+    "country": "台灣",
+    "lat": 25.036,
+    "lng": 121.568,
+    "kind": "辦公室",
+    "body": "分行與證券公司服務企業和機構，分行資產約新台幣 1,263 億元。摩根投信賣基金，設在信義區。",
+    "src": [
+     "xtwab",
+     "xtw",
+     "xamtw"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "存款怎麼變成貸款",
+   "tag": "銀行的利差",
+   "lead": "存戶暫時用不到的錢，銀行借給買房和做生意的人，中間的利息差就是收入。",
+   "body": "存戶隨時想領錢，買房的人卻要借 30 年，銀行夾在中間調度。2025 年，摩根大通每收 100 美元存款，平均付 1.80 美元利息；每借出 100 美元，平均收 6.72 美元。它沒有把存款借光，年底只借出 58%，其餘有一部分放在央行、買國債，應付有人突然來領錢。借款人也可能還不出來，當年呆帳約占放款的 0.74%，所以要先提準備。最怕的是大家同時來領，放款再好，一時也收不回來。",
+   "why": "2025 年淨利息收入 954 億美元，占營收 52%。存款裡約四分之一不付利息，這種錢愈多，利差愈寬。",
+   "diagram": null,
+   "src": [
+    "xk25"
+   ]
+  },
+  {
+   "name": "JPM Coin 存款代幣",
+   "tag": "區塊鏈支付",
+   "lead": "把銀行存款換成能在區塊鏈上傳送的代幣，半夜和週末也能付錢。",
+   "body": "企業跨國付款常要經過好幾家銀行，碰到週末就得等。JPM Coin 把客戶存在摩根大通的美元換成區塊鏈上的代幣，幾乎即時轉給另一家企業，對方隨時能換回美元。它跟穩定幣的差別在發行人：代幣由銀行發行，代表銀行裡的存款。代幣放在公開的區塊鏈上，但只有審核過的機構能持有。2025 年 11 月先在 Base 上線，2026 年 10 月擴到以太坊。限制是一般人不能用，每週六下午還要停三小時，不能換入換出。",
+   "why": "它的區塊鏈平台 Kinexys 累計處理逾 4 兆美元，平均每天約 70 億美元。客戶把錢留在銀行也能全天候付款，不必為了快，把存款換成穩定幣。",
+   "diagram": {
+    "type": "flow",
+    "title": "一筆週末付款怎麼走",
+    "steps": [
+     {
+      "icon": "bank",
+      "label": "企業存入美元",
+      "note": "放進區塊鏈存款帳戶"
+     },
+     {
+      "icon": "coins",
+      "label": "換成 JPM Coin",
+      "note": "代幣代表銀行裡的存款"
+     },
+     {
+      "icon": "shield",
+      "label": "確認對方身分",
+      "note": "只有審核過的機構能收"
+     },
+     {
+      "icon": "globe",
+      "label": "在區塊鏈上轉帳",
+      "note": "全年無休，近乎即時"
+     },
+     {
+      "icon": "banknote",
+      "label": "對方換回美元",
+      "note": "隨時能贖回"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "xjpmd",
+    "xeth"
+   ]
+  },
+  {
+   "name": "LLM Suite",
+   "tag": "內部 AI 平台",
+   "lead": "給員工用的 AI 助理，寫程式、讀文件、擬草稿都在公司保護的環境裡做。",
+   "body": "銀行要保護客戶資料，2024 年夏天推出自己的平台，在受保護的環境裡接上大型語言模型，八個月就有 20 萬名員工開通。員工起初拿來發想和摘要，現在會透過內部介面把 AI 接進日常系統。企業與投資銀行部門超過九成工程師用 AI 寫程式；交易篩查的處理量加倍，人工複查減半。難處在算帳：Dimon 說省下的時間太難量，公司沒有把它算進效益。",
+   "why": "Dimon 2026 年 2 月說，每週有 15 萬人使用，員工自己估計每週省四小時。被 AI 取代的人，公司會提供其他職位。",
+   "diagram": {
+    "type": "hub",
+    "title": "AI 用在銀行的哪些地方",
+    "center": {
+     "icon": "brain",
+     "label": "銀行裡的 AI"
+    },
+    "spokes": [
+     {
+      "icon": "code",
+      "label": "寫程式",
+      "note": "投資銀行逾九成工程師使用"
+     },
+     {
+      "icon": "document",
+      "label": "讀文件、擬草稿",
+      "note": "員工最早的用法"
+     },
+     {
+      "icon": "search",
+      "label": "篩查交易",
+      "note": "處理量加倍，人工減半"
+     },
+     {
+      "icon": "shield",
+      "label": "抓詐騙",
+      "note": "找出可疑的登入"
+     },
+     {
+      "icon": "headset",
+      "label": "客服中心",
+      "note": "提高接聽與處理效率"
+     },
+     {
+      "icon": "chart",
+      "label": "預測現金流",
+      "note": "給企業財務部門的工具"
+     }
+    ]
+   },
+   "src": [
+    "xllm",
+    "xlob",
+    "xcu"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以美國員工為主，每週排班 20 小時以上就能加入多數方案。數字取自 2025 年福利手冊，育嬰假週數來自 2021 年公布的版本。",
+  "items": [
+   {
+    "cat": "醫療與保險",
+    "title": "看家庭醫生自付額",
+    "value": "15 美元",
+    "body": "看家庭醫生或心理健康門診，每次付 15 美元，多數服務沒有自負額，保費依薪水高低分級。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "公司裡就有診所",
+    "value": null,
+    "body": "較大的辦公室設有健康中心，護理師常駐，基本看診不收錢，不少據點也有醫師。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "免費諮商與教練",
+    "value": "14 次",
+    "body": "每年八次免費心理諮商，加上六次專業教練課，眷屬也能用，危機專線全天候。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "有薪育嬰假",
+    "value": "16 週",
+    "body": "主要照顧者 16 週、另一位六週，生產與收養都適用。這是 2021 年公布的週數。",
+    "src": [
+     "xben21",
+     "xben"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "臨時托育",
+    "value": null,
+    "body": "平常的保母或幼兒園臨時不能帶，可送到合作中心。沒用完的天數，能換成孩子的家教課。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "退休金一比一提撥",
+    "value": "5%",
+    "body": "滿一年後，員工存多少公司就配多少，上限是薪資的 5%；多數人另外再得 3%，不必自己先存。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "打折買公司股票",
+    "value": "95 折",
+    "body": "年薪 25 萬美元以下的員工每季可用 95 折買自家股票，一年最多 25,000 美元，免手續費。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "學費補助",
+    "value": "500 多種課程",
+    "body": "美國員工可申請學費，課程從證書、大學學位到碩士都有，還有教育顧問幫忙選。",
+    "src": [
+     "xsus"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "有薪時間做志工",
+    "value": "58 萬小時",
+    "body": "員工可用有薪假參加志工活動，2025 年約 8 萬人投入，合計約 58 萬小時。",
+    "src": [
+     "xsus"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "美國銀行",
+   "country": "美國",
+   "field": "零售與企業銀行",
+   "body": "規模最接近的全能銀行，存款也有 2 兆美元以上，在分行、信用卡與理財上正面競爭。",
+   "metric": {
+    "label": "2026 Q3 平均存款",
+    "value": "2.02 兆美元"
+   },
+   "src": [
+    "xbac"
+   ]
+  },
+  {
+   "name": "富國銀行",
+   "country": "美國",
+   "field": "零售與企業銀行",
+   "body": "2018 到 2025 年被聯準會限制擴大資產，這段期間摩根大通長大近六成。解禁後，它的存款一年增加 11%。",
+   "metric": {
+    "label": "2026 Q3 平均存款",
+    "value": "1.48 兆美元"
+   },
+   "src": [
+    "xwfc",
+    "xwjpm"
+   ]
+  },
+  {
+   "name": "花旗集團",
+   "country": "美國",
+   "field": "跨國收付款與託管",
+   "body": "替跨國企業調度現金、保管證券的主要對手。同一季，摩根大通收付款加託管的收入約 72 億美元。",
+   "metric": {
+    "label": "2026 Q3 服務部門收入",
+    "value": "66 億美元"
+   },
+   "src": [
+    "xc",
+    "xq3"
+   ]
+  },
+  {
+   "name": "高盛",
+   "country": "美國",
+   "field": "投資銀行與交易",
+   "body": "股票交易領先，同季摩根大通約 50 億美元。它退出個人金融，把 Apple Card 轉給 Chase。",
+   "metric": {
+    "label": "2026 Q3 股票交易收入",
+    "value": "64 億美元"
+   },
+   "src": [
+    "xgs",
+    "xq3",
+    "xapp"
+   ]
+  },
+  {
+   "name": "摩根士丹利",
+   "country": "美國",
+   "field": "財富管理與投資銀行",
+   "body": "1935 年從摩根商行分出去的公司，現在靠理財顧問吸收有錢客戶，單季淨流入 2,324 億美元。",
+   "metric": {
+    "label": "2026 Q3 客戶資產（財富＋投資管理）",
+    "value": "10.5 兆美元"
+   },
+   "src": [
+    "xms",
+    "xwjm"
+   ]
+  },
+  {
+   "name": "Revolut",
+   "country": "英國",
+   "field": "手機銀行",
+   "body": "純手機銀行，Dimon 在股東信裡點名它是從小處切入、快速擴張的對手。2026 年 3 月申請美國銀行執照。",
+   "metric": {
+    "label": "2025 年底個人客戶",
+    "value": "6,830 萬人"
+   },
+   "src": [
+    "xrev",
+    "xrev2",
+    "xceo"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "股權很分散，沒有創辦家族，也沒有單一控制者，普通股一股一票。最大的幾家是替散戶管指數基金的公司。比例以 2026 年 9 月底申報股數除以 26.56 億股計算；Dimon 的持股是 2 月底的數字。",
+  "asOf": "2026-09-30",
+  "items": [
+   {
+    "name": "先鋒集團",
+    "type": "機構",
+    "pct": 10.25,
+    "note": "旗下五個申報單位合計"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 7.66,
+    "note": null
+   },
+   {
+    "name": "道富",
+    "type": "機構",
+    "pct": 4.68,
+    "note": null
+   },
+   {
+    "name": "摩根士丹利",
+    "type": "機構",
+    "pct": 2.56,
+    "note": null
+   },
+   {
+    "name": "Geode Capital",
+    "type": "機構",
+    "pct": 2.34,
+    "note": null
+   },
+   {
+    "name": "美國銀行",
+    "type": "機構",
+    "pct": 1.85,
+    "note": null
+   },
+   {
+    "name": "北方信託",
+    "type": "機構",
+    "pct": 1.14,
+    "note": null
+   },
+   {
+    "name": "Jamie Dimon",
+    "type": "內部人",
+    "pct": 0.24,
+    "note": "約 627 萬股，2026-02-28"
+   }
+  ],
+  "src": [
+   "xsec",
+   "xins",
+   "xq3q",
+   "xproxy"
+  ]
+ },
+ "capital": {
+  "intro": "銀行的錢主要拿去放款，再把多的還給股東。五年買回 818 億美元股票，發出 713 億美元股利。2026 年第三季回購縮到約 7 億美元，Dimon 說把錢借出去的報酬更好。科技支出另計，2026 年預算約 198 億美元。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": null,
+    "capex": null,
+    "buyback": 184.1,
+    "dividend": 128.6
+   },
+   {
+    "fy": "FY2022",
+    "rnd": null,
+    "capex": null,
+    "buyback": 31.6,
+    "dividend": 135.6
+   },
+   {
+    "fy": "FY2023",
+    "rnd": null,
+    "capex": null,
+    "buyback": 98.2,
+    "dividend": 134.6
+   },
+   {
+    "fy": "FY2024",
+    "rnd": null,
+    "capex": null,
+    "buyback": 188.3,
+    "dividend": 147.8
+   },
+   {
+    "fy": "FY2025",
+    "rnd": null,
+    "capex": null,
+    "buyback": 315.9,
+    "dividend": 166.3
+   }
+  ],
+  "note": "取自現金流量表，股利含特別股。公司沒有單獨揭露研發費用與資本支出。",
+  "src": [
+   "xar22",
+   "xar24",
+   "xk25",
+   "xq3",
+   "xq3t",
+   "xlob"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2004",
+   "name": "第一銀行（Bank One）",
+   "value": 585,
+   "body": "芝加哥的大型銀行，全部用股票換。帶來中西部分行、信用卡，還有後來的執行長 Dimon。",
+   "src": [
+    "xar04",
+    "xwjpm"
+   ]
+  },
+  {
+   "year": "2000",
+   "name": "J.P. Morgan & Co.",
+   "value": 309,
+   "body": "大通用 3.7 股換對方一股，換到投資銀行業務與摩根的招牌。金額以宣布當天收盤價計算。",
+   "src": [
+    "xma"
+   ]
+  },
+  {
+   "year": "2023",
+   "name": "第一共和銀行",
+   "value": 106,
+   "body": "從政府手上接下。宣布時付 106 億美元現金，另開 500 億美元票據，換到 1,532 億美元貸款。",
+   "src": [
+    "xwjpm",
+    "xar24"
+   ]
+  },
+  {
+   "year": "2000",
+   "name": "Robert Fleming",
+   "value": 77,
+   "body": "倫敦的投資銀行，在亞洲有資產管理業務。由大通在併入 J.P. Morgan 前幾個月買下。",
+   "src": [
+    "xwjpm",
+    "xflem"
+   ]
+  },
+  {
+   "year": "2008",
+   "name": "華盛頓互惠銀行",
+   "value": 19,
+   "body": "美國史上最大的銀行倒閉案。買下後分行進入加州與佛州，股東的錢則全部歸零。",
+   "src": [
+    "xar09",
+    "xwjpm"
+   ]
+  },
+  {
+   "year": "2008",
+   "name": "貝爾斯登",
+   "value": 15,
+   "body": "華爾街第五大投資銀行，一個週末談成。起初開價每股 2 美元，股東反彈後提高到約 10 美元。",
+   "src": [
+    "xar09",
+    "xwjpm"
+   ]
+  },
+  {
+   "year": "2021",
+   "name": "Frank",
+   "value": 1.75,
+   "body": "學生貸款新創，號稱有 425 萬名用戶，名單其實是假的。創辦人 2025 年被判刑 85 個月，並提出上訴。",
+   "src": [
+    "xfra",
+    "xfra2"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "Apple Card 貸款組合",
+   "value": null,
+   "body": "2025 年底簽約，估計有 200 多億美元卡片餘額，約 2028 年初交割，還要主管機關核准。",
+   "src": [
+    "xapp",
+    "xk25"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "銀行自己的排放不多，大半來自辦公室與分行用電，買再生能源憑證後帳面上大減。放款與承銷對象的排放另外計算，不在這些數字裡。",
+  "items": [
+   {
+    "label": "2025 年外購電力",
+    "value": "19.4 億度",
+    "note": "全數用合約或憑證換成再生能源",
+    "src": [
+     "xsus"
+    ]
+   },
+   {
+    "label": "2025 年自家太陽能發電",
+    "value": "6,830 萬度",
+    "note": "一年增加 19%",
+    "src": [
+     "xsus"
+    ]
+   },
+   {
+    "label": "2025 年自身排放（範疇一加二）",
+    "value": "9.4 萬公噸",
+    "note": "依購電合約算；依電網算是 80.5 萬公噸",
+    "src": [
+     "xsus"
+    ]
+   },
+   {
+    "label": "2025 年買碳權抵減",
+    "value": "38 萬公噸",
+    "note": "比自身帳面排放還多",
+    "src": [
+     "xsus"
+    ]
+   },
+   {
+    "label": "2025 年回收電子廢棄物",
+    "value": "約 630 噸",
+    "note": "修好轉賣、捐出或回收",
+    "src": [
+     "xsus"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "摩根大通跟摩根士丹利是同一家嗎？",
+   "a": "不是，但出自同一家。1933 年美國立法，要求收存款的銀行不能再做證券承銷。當時的 J.P. Morgan & Co. 選擇留在存放款，幾位合夥人 1935 年出去另組摩根士丹利。兩家現在是競爭對手，都搶企業上市承銷與有錢人的理財生意。",
+   "src": [
+    "xwjm"
+   ]
+  },
+  {
+   "q": "在台灣可以到摩根大通開戶嗎？",
+   "a": "一般人不行。官網寫明，Chase 的個人銀行在台灣沒有據點，台北分行服務企業與金融機構。在台灣最常碰到它的方式，是買摩根投信的基金。官網也提醒，有人冒用 J.P. Morgan 的名義招攬投資，它在台灣的證券公司不跟個人做生意。",
+   "src": [
+    "xtwab",
+    "xamtw"
+   ]
+  },
+  {
+   "q": "手機就能轉帳，為什麼還一直開分行？",
+   "a": "因為分行帶來存款。公司說 2018 年以來開了 1,000 多家，2019 年後增加的存款市占約四成來自新分行；第一次找它投資的客戶，九成由分行轉介。2026 年計畫再開 160 多家，目標是讓全美 75% 的人口開車就能到一家分行，現在是 69%。",
+   "src": [
+    "xlob",
+    "xcu"
+   ]
+  },
+  {
+   "q": "這麼大的銀行會不會倒？",
+   "a": "大銀行也倒過，2008 年的華盛頓互惠就是例子，所以法規對愈大的銀行要求愈多資本。摩根大通 2026 年 9 月底的核心資本比率是 14%，有約 1.5 兆美元現金與可變現證券。萬一出事，美國存款保險對每位存戶在每家銀行至少保 25 萬美元。",
+   "src": [
+    "xq3q",
+    "xq3",
+    "xfdic",
+    "xwjpm"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "停了水，仍說自己是水公司",
+   "body": "曼哈頓公司到 1899 年還自稱水公司。水務委員會每年報告沒有拒絕過任何用水申請，開會時桌上真的放一壺水，確認水質。",
+   "src": [
+    "xwmc"
+   ]
+  },
+  {
+   "title": "收藏一對決鬥手槍",
+   "body": "1804 年 Burr 在決鬥中射殺 Hamilton，用的那對手槍在 1930 年被他創辦的銀行買下。1970 年代才發現，槍上藏著一碰就響的機關。",
+   "src": [
+    "xhist"
+   ]
+  },
+  {
+   "title": "大通的名字來自局外人",
+   "body": "大通國民銀行以前財政部長 Salmon P. Chase 命名。銀行 1877 年成立時他已過世四年，生前跟這家銀行毫無關係。",
+   "src": [
+    "xwch"
+   ]
+  },
+  {
+   "title": "大廳的國旗靠吹風飄",
+   "body": "新總部大廳有一根銅製旗桿，由建築師 Norman Foster 設計，頂端會噴出空氣，讓美國國旗在室內一直飄著。",
+   "src": [
+    "xw270"
+   ]
+  },
+  {
+   "title": "股價紀錄其實是化學銀行的",
+   "body": "1996 年化學銀行買下大通，改用對方的名字。所以摩根大通更早的股價歷史，沿用的是化學銀行，不是大通或摩根。",
+   "src": [
+    "xwjpm"
+   ]
+  }
+ ],
+ "sources": {
+  "xk25": {
+   "title": "2025 Form 10-K",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2025/4th-quarter/corp-10k-2025.pdf",
+   "date": "2026-02"
+  },
+  "xq3": {
+   "title": "JPMorganChase Reports Third-Quarter 2026 Results",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/6c1f8114-1be4-4174-8292-f75bbb59bc21.pdf",
+   "date": "2026-10-13"
+  },
+  "xq3q": {
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/corp-q3-2026.pdf",
+   "date": "2026-11"
+  },
+  "xq3t": {
+   "title": "3Q26 Earnings Call Transcript",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/3q26-earnings-transcript.pdf",
+   "date": "2026-10-13"
+  },
+  "xcu": {
+   "title": "2026 Company Update: Full Event Transcript",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2026-company-updates/company-update-full-event-transcript.pdf",
+   "date": "2026-02"
+  },
+  "xlob": {
+   "title": "2025 Line of Business CEO Letters to Shareholders",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/line-of-business-ceo-letters-to-shareholders-2025.pdf",
+   "date": "2026-04"
+  },
+  "xceo": {
+   "title": "2025 Chairman and CEO Letter to Shareholders",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/ceo-letter-to-shareholders-2025.pdf",
+   "date": "2026-04"
+  },
+  "xproxy": {
+   "title": "2026 Proxy Statement",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/proxy-statement2026.pdf",
+   "date": "2026-04-06"
+  },
+  "xsus": {
+   "title": "2025 Sustainability Report",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmorganchase/documents/about/jpmc-sustainability-report-2025.pdf",
+   "date": "2026"
+  },
+  "xar04": {
+   "title": "2004 Annual Report",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2004-AR-JPM.pdf",
+   "date": "2005"
+  },
+  "xar09": {
+   "title": "2009 Annual Report",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2009-AR.pdf",
+   "date": "2010"
+  },
+  "xar22": {
+   "title": "2022 Annual Report",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2022.pdf",
+   "date": "2023"
+  },
+  "xar24": {
+   "title": "2024 Annual Report",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2024.pdf",
+   "date": "2025"
+  },
+  "xhq": {
+   "title": "JPMorganChase Celebrates Grand Opening of New Global Headquarters at 270 Park Avenue",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/newsroom/press-releases/2025/grand-opening-270-park",
+   "date": "2025-10-21"
+  },
+  "xw270": {
+   "title": "270 Park Avenue",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/270_Park_Avenue_(2021%E2%80%93present)",
+   "date": null
+  },
+  "xohio": {
+   "title": "JPMorgan Chase unveils renovated Ohio headquarters",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/newsroom/press-releases/2023/ohio-headquarters-renovation",
+   "date": "2023-07-14"
+  },
+  "xlon": {
+   "title": "First look at JP Morgan’s £3bn Canary Wharf tower",
+   "publisher": "Construction Enquirer",
+   "url": "https://www.constructionenquirer.com/2026/12/11/first-look-at-jp-morgans-3bn-canary-wharf/",
+   "date": "2026-12-11"
+  },
+  "xbou": {
+   "title": "JPMorganChase Announces Major Investments in its Bournemouth Campus and the Community",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/newsroom/press-releases/2025/jpmc-bournemouth-investment",
+   "date": "2025-10-08"
+  },
+  "xde": {
+   "title": "Chase launches in Germany with top rate savings account",
+   "publisher": "Chase",
+   "url": "https://media.chase.com/news/chase-launches-in-germany-with-top-rate-savings-account",
+   "date": "2026-05-20"
+  },
+  "xind": {
+   "title": "JPMorgan Chase Opens New Offices in Mumbai and Bengaluru",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/newsroom/press-releases/2023/jpmorgan-chase-opens-new-offices-in-mumbai-and-bengaluru",
+   "date": "2023-08-07"
+  },
+  "xpow": {
+   "title": "JPMorgan plans Asia’s largest GCC in Mumbai with 30,000 employees",
+   "publisher": "People Matters",
+   "url": "https://www.peoplematters.in/news/business/jpmorgan-plans-asias-largest-gcc-in-mumbai-with-30000-employees-47772",
+   "date": "2025-12-19"
+  },
+  "xman": {
+   "title": "A look inside JPMorganChase’s next-gen Manila hub for 8,000 employees",
+   "publisher": "InsiderPH",
+   "url": "https://insiderph.com/a-look-inside-jpmorganchases-next-gen-manila-hub-for-8000-employees",
+   "date": "2025-04-25"
+  },
+  "xtwab": {
+   "title": "J.P. Morgan in Taiwan",
+   "publisher": "J.P. Morgan",
+   "url": "https://www.jpmorgan.com/TW/en/about-us",
+   "date": null
+  },
+  "xtw": {
+   "title": "摩根大通銀行台北分行財務報表（2026 年 9 月 30 日，未經查核）",
+   "publisher": "J.P. Morgan",
+   "url": "https://www.jpmorgan.com/content/dam/jpm/global/disclosures/TW/financial-statements-sep-30-2026.pdf",
+   "date": "2026-09-30"
+  },
+  "xamtw": {
+   "title": "業務據點",
+   "publisher": "摩根投信",
+   "url": "https://am.jpmorgan.com/tw/zh/asset-management/per/about-us/branch-offices/",
+   "date": null
+  },
+  "xjpmd": {
+   "title": "JPM Coin",
+   "publisher": "J.P. Morgan Kinexys",
+   "url": "https://www.jpmorgan.com/kinexys/digital-payments/jpm-coin",
+   "date": null
+  },
+  "xeth": {
+   "title": "JPM Coin goes live on Ethereum",
+   "publisher": "J.P. Morgan Payments",
+   "url": "https://www.jpmorgan.com/payments/newsroom/jpm-coin-live-on-ethereum",
+   "date": "2026-10-19"
+  },
+  "xllm": {
+   "title": "LLM Suite named 2025 Innovation of the Year by American Banker",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/about/technology/blog/llmsuite-ab-award",
+   "date": "2025"
+  },
+  "xben": {
+   "title": "An overview of the 2025 JPMorgan Chase U.S. Benefits Program",
+   "publisher": "JPMorganChase",
+   "url": "https://myhealth.jpmorganchase.com/api/office365/1.0/downloadFile/2025USBenefitsOverview.pdf?appType=MH",
+   "date": "2025"
+  },
+  "xben21": {
+   "title": "JPMorgan Chase U.S. benefits and programs (2021)",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/content/dam/jpm/corporate/hr/2021_benefits.pdf",
+   "date": "2021"
+  },
+  "xbac": {
+   "title": "Bank of America Q3 Revenue Rises 3% To $30 Billion",
+   "publisher": "Pulse 2.0",
+   "url": "https://pulse2.com/bank-of-america-q3-2026-results/",
+   "date": "2026-10-14"
+  },
+  "xwfc": {
+   "title": "Wells Fargo Q3 profit rises to $6bn",
+   "publisher": "Beinsure",
+   "url": "https://beinsure.com/news/wells-fargo-q3-profit-rises-to-6bn/",
+   "date": "2026-10"
+  },
+  "xc": {
+   "title": "Citigroup Q3 profit jumps, beating Wall Street estimates",
+   "publisher": "Beinsure",
+   "url": "https://beinsure.com/news/citigroup-q3-profit-jumps-beating-wall-street-estimates/",
+   "date": "2026-10"
+  },
+  "xgs": {
+   "title": "Goldman Sachs Q3 profit climbs 29% on equities boom",
+   "publisher": "Private Banker International",
+   "url": "https://www.privatebankerinternational.com/news/goldman-sachs-q3-profit-climbs-29-on-equities-boom",
+   "date": "2026-10"
+  },
+  "xms": {
+   "title": "Morgan Stanley Third Quarter 2026 Earnings Results",
+   "publisher": "Morgan Stanley（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000895421/000089542126000288/a3q26msearningsrelease.htm",
+   "date": "2026-10-14"
+  },
+  "xrev": {
+   "title": "Revolut 2025 Annual Report",
+   "publisher": "Revolut",
+   "url": "https://revolut.com/en-US/annual-report-2025",
+   "date": "2026-03"
+  },
+  "xwjpm": {
+   "title": "JPMorgan Chase",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/JPMorgan_Chase",
+   "date": null
+  },
+  "xwjm": {
+   "title": "J.P. Morgan & Co.",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/J.P._Morgan_%26_Co.",
+   "date": null
+  },
+  "xwmc": {
+   "title": "Manhattan Company",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_Manhattan_Company",
+   "date": null
+  },
+  "xwch": {
+   "title": "Chase Bank",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chase_Bank",
+   "date": null
+  },
+  "xhist": {
+   "title": "Our History",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/about/our-history",
+   "date": null
+  },
+  "xsec": {
+   "title": "Who Holds JPMorgan Chase (JPM)? Top 13F Holders at Q3 2026",
+   "publisher": "sec-api.io",
+   "url": "https://sec-api.io/insights/who-holds-jpmorgan-chase-jpm-top-13f-holders-at-q3-2026-vanguard-10-25-top-20-at-34-3-sec-filing-analysis",
+   "date": "2026-12-14"
+  },
+  "xins": {
+   "title": "JPMorgan Chase & Co (JPM) Institutional Shareholders",
+   "publisher": "InsiderSet",
+   "url": "https://www.insiderset.com/stocks/JPM/institutional-ownership",
+   "date": "2026-09-30"
+  },
+  "xma": {
+   "title": "Mergers and Acquisitions: JPMorgan, Chase and Bank One",
+   "publisher": "Springer（IDEAS/RePEc 摘要）",
+   "url": "https://ideas.repec.org/h/spr/mgmchp/978-3-030-02363-8_17.html",
+   "date": null
+  },
+  "xfra": {
+   "title": "Startup CEO Charlie Javice Sentenced To 85 Months In Prison For $175 Million Fraud",
+   "publisher": "美國司法部",
+   "url": "https://www.justice.gov/usao-sdny/pr/startup-ceo-charlie-javice-sentenced-85-months-prison-175-million-fraud",
+   "date": "2025-09-29"
+  },
+  "xapp": {
+   "title": "Chase to become new issuer of Apple Card",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/newsroom/press-releases/2026/chase-to-become-new-issuer-of-apple-card",
+   "date": "2026-01-07"
+  },
+  "xfdic": {
+   "title": "Deposit Insurance",
+   "publisher": "FDIC",
+   "url": "https://www.fdic.gov/resources/deposit-insurance/",
+   "date": null
+  },
+  "xplano": {
+   "title": "Veteran’s Unconventional Path to Landing her Dream Job in Tech",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/newsroom/stories/realizing-potential-through-perseverance",
+   "date": null
+  },
+  "xrev2": {
+   "title": "Revolut reports record profit of $2.3bn for 2025 as revenue surges to $6bn",
+   "publisher": "Revolut",
+   "url": "https://www.revolut.com/en-AT/news/revolut_reports_record_profit_of_2_3bn_for_2025_as_revenue_surges_to_6bn/",
+   "date": "2026-03-24"
+  },
+  "xflem": {
+   "title": "Chase to buy Fleming",
+   "publisher": "CNN",
+   "url": "https://money.cnn.com/2000/04/11/worldbiz/chase/index.htm",
+   "date": "2000-04-11"
+  },
+  "xfra2": {
+   "title": "Charlie Javice sentenced to 7 years in prison for fraudulent $175M sale of financial aid startup",
+   "publisher": "NBC News",
+   "url": "https://www.nbcnews.com/business/business-news/charlie-javice-sentenced-7-years-prison-fraudulent-175m-sale-financial-rcna234536",
+   "date": "2025-09-29"
+  }
+ }
+}

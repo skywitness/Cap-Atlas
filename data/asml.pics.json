@@ -1,0 +1,207 @@
+{
+ "eras": [
+  [
+   "shed",
+   "transistor",
+   "team"
+  ],
+  [
+   "euv",
+   "gear",
+   "bell"
+  ],
+  [
+   "laser",
+   "wafer",
+   "drop"
+  ],
+  [
+   "mirror",
+   "handshake",
+   "flask"
+  ],
+  [
+   "chip",
+   "fence",
+   "ship",
+   "chart"
+  ]
+ ],
+ "products": [
+  [
+   "euv",
+   "wafer"
+  ],
+  [
+   "mirror",
+   "chip"
+  ],
+  [
+   "drop",
+   "laser"
+  ],
+  [
+   "car",
+   "transistor"
+  ],
+  [
+   "package"
+  ],
+  [
+   "microscope"
+  ],
+  [
+   "search",
+   "flask"
+  ],
+  [
+   "hammer",
+   "gear"
+  ]
+ ],
+ "milestones": [
+  "shed",
+  "factory",
+  "gear",
+  "bank",
+  "euv",
+  "bell",
+  "contract",
+  "drop",
+  "flask",
+  "handshake",
+  "laser",
+  "microscope",
+  "mirror",
+  "trophy",
+  "stamp",
+  "plane",
+  "person",
+  "brain",
+  "chart",
+  "gavel"
+ ],
+ "strengths": [
+  "euv",
+  "hammer",
+  "calendar",
+  "puzzle"
+ ],
+ "risks": [
+  "fence",
+  "team",
+  "mirror",
+  "hourglass",
+  "flask"
+ ],
+ "recent": [
+  "memory",
+  "gavel",
+  "coins",
+  "chart",
+  "brain",
+  "easel",
+  "crane2",
+  "chip"
+ ],
+ "points": [
+  "desk",
+  "megaphone",
+  "globe",
+  "wallet",
+  "microscope"
+ ],
+ "upstream": [
+  "mirror",
+  "laser",
+  "robotarm",
+  "gear",
+  "hammer",
+  "factory",
+  "forklift",
+  "parcel",
+  "safe"
+ ],
+ "downstream": [
+  "wafer",
+  "foldphone",
+  "memory",
+  "cores",
+  "module",
+  "map"
+ ],
+ "steps": [
+  "puzzle",
+  "globe",
+  "mirror",
+  "euv",
+  "plane",
+  "team"
+ ],
+ "competitors": [
+  "camera",
+  "fan",
+  "microscope",
+  "factory",
+  "hammer",
+  "bolt"
+ ],
+ "deals": [
+  "laser",
+  "microscope",
+  "handshake",
+  "brain",
+  "mirror",
+  "vial",
+  "code"
+ ],
+ "faq": [
+  "puzzle",
+  "tag",
+  "stamp",
+  "house"
+ ],
+ "trivia": [
+  "container",
+  "signpost",
+  "mountain",
+  "clock",
+  "snow"
+ ],
+ "footprint": [
+  "bolt",
+  "truck",
+  "leaf",
+  "powerplant",
+  "recycle"
+ ],
+ "benefits": [
+  "palm",
+  "chart",
+  "calendar",
+  "laptop",
+  "hospital",
+  "bicycle",
+  "umbrella",
+  "gradcap",
+  "food"
+ ],
+ "sites": [
+  "campus",
+  "crane2",
+  "motor",
+  "microscope",
+  "mirror",
+  "gear",
+  "laser",
+  "code",
+  "hammer",
+  "gradcap",
+  "tower",
+  "recycle",
+  "factory",
+  "hardhat",
+  "desk",
+  "map"
+ ]
+}

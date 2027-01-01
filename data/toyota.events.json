@@ -1,0 +1,100 @@
+[
+ {
+  "date": "2027-01",
+  "title": "新設的 Toyota Robotics 開始上路",
+  "body": "生產長志賀武文兼管，先把機器人放進自家工廠，看能不能補上產線人力。",
+  "kind": "人事",
+  "pic": "robot",
+  "sure": "確定",
+  "src": {
+   "title": "トヨタ、全社直轄組織「トヨタロボティクス」を立ち上げて",
+   "publisher": "Car Watch",
+   "url": "https://car.watch.impress.co.jp/docs/news/2154612.html",
+   "date": "2026-11-08"
+  }
+ },
+ {
+  "date": "2027-02",
+  "title": "公布 2027 財年第三季財報",
+  "body": "Quartr 列 2 月 5 日。看關稅與材料漲價衝擊多大，全年營業利益預估 3.9 兆日圓。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "預計",
+  "src": {
+   "title": "Toyota Motor (7203) Investor Relations, Earnings Summary & Outlook",
+   "publisher": "Quartr",
+   "url": "https://quartr.com/companies/toyota-motor-corporation_10166",
+   "date": null
+  }
+ },
+ {
+  "date": "2027",
+  "title": "上海 Lexus 電動車廠預計投產",
+  "body": "豐田獨資，總投資逾 140 億人民幣，造電動車與電池，年產能 10 萬輛。",
+  "kind": "基礎建設",
+  "pic": "factory",
+  "sure": "預計",
+  "src": {
+   "title": "Toyota breaks ground on EV, battery plant in Jinshan",
+   "publisher": "Shanghai Municipal Government",
+   "url": "https://english.shanghai.gov.cn/en-ExpressNewsClips-Videos-WhatsNew/20250627/ab551bcc483c4d25801846d2abc6e4ab.html",
+   "date": "2025-06-27"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "全固態電池電動車力拚問世",
+  "body": "公司目標 2027 到 2028 年上市，Electrek 報導初期產量有限，接近 2030 年才會放大。",
+  "kind": "產品",
+  "pic": "battery",
+  "sure": "預計",
+  "src": {
+   "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+   "publisher": "Electrek",
+   "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "date": "2027-H2",
+  "title": "中國推出當地開發的新能源車",
+  "body": "11 月中國銷量年減 22%。豐田打算下半年拉高中國產能，用在地車款搶回買氣。",
+  "kind": "產品",
+  "pic": "car",
+  "sure": "預計",
+  "src": {
+   "title": "豐田2027全球產量目標1000萬輛　元町工廠將翻新導入AI",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/aopl/202612230227.aspx",
+   "date": "2026-12-23"
+  }
+ },
+ {
+  "date": "2027-Q4",
+  "title": "固態電解質試驗廠預計完工",
+  "body": "出光興產蓋的大型試驗廠，供應豐田全固態電池用的關鍵材料。",
+  "kind": "基礎建設",
+  "pic": "flask",
+  "sure": "預計",
+  "src": {
+   "title": "Toyota partner breaks ground on solid electrolytes plant for all-solid-state EV batteries",
+   "publisher": "Electrek",
+   "url": "https://electrek.co/2026/01/30/toyota-partner-breaks-ground-on-all-solid-state-ev-battery-plant/",
+   "date": "2026-01-30"
+  }
+ },
+ {
+  "date": "2028",
+  "title": "氫燃料電池版 Hilux 上市",
+  "body": "預計在歐洲與大洋洲開賣，讓中南美、非洲也熱賣的皮卡多一種動力選擇。",
+  "kind": "產品",
+  "pic": "pickup",
+  "sure": "預計",
+  "src": {
+   "title": "World Premiere of the New Hilux in Asia",
+   "publisher": "Toyota Motor Corporation",
+   "url": "https://global.toyota/en/newsroom/toyota/43512628.html",
+   "date": "2025-11-10"
+  }
+ }
+]

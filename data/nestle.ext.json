@@ -1,0 +1,1102 @@
+{
+ "slug": "nestle",
+ "sites": {
+  "intro": "總部與基礎研究在瑞士日內瓦湖邊，335 座工廠分散在美洲 121 座、亞洲大洋洲非洲 123 座、歐洲 91 座。美國最多，有 55 座，大中華區 24 座居次。近年蓋的新廠以咖啡與寵物濕糧為主。",
+  "items": [
+   {
+    "name": "雀巢全球總部",
+    "city": "沃韋",
+    "country": "瑞士",
+    "lat": 46.467,
+    "lng": 6.835,
+    "kind": "總部",
+    "body": "集團總部，Nespresso 的總部也在這裡。全瑞士共有 8,485 名員工與 9 座工廠。",
+    "src": [
+     "xrev",
+     "xnsp"
+    ]
+   },
+   {
+    "name": "雀巢研究中心",
+    "city": "洛桑",
+    "country": "瑞士",
+    "lat": 46.56,
+    "lng": 6.69,
+    "kind": "研發",
+    "body": "基礎研究據點，約 700 人，其中 300 名是科學家，部分研究所設在洛桑聯邦理工學院。",
+    "src": [
+     "xepfl"
+    ]
+   },
+   {
+    "name": "Nespresso Romont 工廠",
+    "city": "羅蒙",
+    "country": "瑞士",
+    "lat": 46.69,
+    "lng": 6.91,
+    "kind": "生產",
+    "body": "2015 年啟用，是大杯膠囊 Vertuo 的生產中心。2020 年宣布投資約 1.7 億美元加蓋廠房。",
+    "src": [
+     "xrom"
+    ]
+   },
+   {
+    "name": "約克工廠",
+    "city": "約克",
+    "country": "英國",
+    "lat": 53.973,
+    "lng": -1.076,
+    "kind": "生產",
+    "body": "KitKat 的誕生地，現在仍是生產與研發據點。前身是 Rowntree，1988 年併入雀巢。",
+    "src": [
+     "xyork",
+     "xkkw"
+    ]
+   },
+   {
+    "name": "沛綠雅水源與裝瓶廠",
+    "city": "韋爾熱茲",
+    "country": "法國",
+    "lat": 43.745,
+    "lng": 4.22,
+    "kind": "生產",
+    "body": "沛綠雅在這裡取水裝瓶。2025 年 12 月，兩口井獲准以天然礦泉水名義再生產 24 個月。",
+    "src": [
+     "xpfr"
+    ]
+   },
+   {
+    "name": "曼托瓦寵物食品廠",
+    "city": "曼托瓦",
+    "country": "義大利",
+    "lat": 45.16,
+    "lng": 10.79,
+    "kind": "生產",
+    "body": "2026 年 7 月宣布的新廠，投資 5.2 億瑞士法郎做貓狗濕糧，也設物流中心，2029 年投產。",
+    "src": [
+     "xman"
+    ]
+   },
+   {
+    "name": "普瑞納總部",
+    "city": "聖路易",
+    "country": "美國",
+    "lat": 38.61,
+    "lng": -90.2,
+    "kind": "辦公室",
+    "body": "超過 2,000 名員工、14 棟建築。除了辦公室，也替各工廠製造專用機器。",
+    "src": [
+     "xstl"
+    ]
+   },
+   {
+    "name": "格倫代爾飲料廠",
+    "city": "格倫代爾",
+    "country": "美國",
+    "lat": 33.54,
+    "lng": -112.4,
+    "kind": "生產",
+    "body": "2025 年 1 月啟用的奶精工廠兼物流中心，花費 6.75 億美元，占地 63 萬平方英尺。",
+    "src": [
+     "xgle"
+    ]
+   },
+   {
+    "name": "維拉克斯咖啡廠",
+    "city": "維拉克斯",
+    "country": "墨西哥",
+    "lat": 19.17,
+    "lng": -96.13,
+    "kind": "生產",
+    "body": "2022 年投產，投資 3.4 億美元。路透稱它是雀巢最大的即溶咖啡廠，每年處理 67 萬袋。",
+    "src": [
+     "xver"
+    ]
+   },
+   {
+    "name": "Vargeão 寵物濕糧廠",
+    "city": "瓦爾任",
+    "country": "巴西",
+    "lat": -26.86,
+    "lng": -52.16,
+    "kind": "生產",
+    "body": "2026 年 3 月啟用，投資 25 億里拉。全面運轉後，巴西的寵物濕糧產能接近翻倍。",
+    "src": [
+     "xvar"
+    ]
+   },
+   {
+    "name": "Tri An 咖啡廠",
+    "city": "同奈省",
+    "country": "越南",
+    "lat": 10.95,
+    "lng": 106.87,
+    "kind": "生產",
+    "body": "唯一能做全系列咖啡的工廠，供應 29 國以上，2024 到 2025 年加碼 1.75 億美元。",
+    "src": [
+     "xtri"
+    ]
+   },
+   {
+    "name": "北欖府 Nescafé 新廠",
+    "city": "北欖府",
+    "country": "泰國",
+    "lat": 13.6,
+    "lng": 100.7,
+    "kind": "生產",
+    "body": "興建中，投資約 7 億美元，預計 2028 年下半年投產，雇用 500 多人，兼設物流中心。",
+    "src": [
+     "xsam",
+     "xsam2"
+    ]
+   },
+   {
+    "name": "Sri Muda 工廠",
+    "city": "莎阿南",
+    "country": "馬來西亞",
+    "lat": 3.02,
+    "lng": 101.53,
+    "kind": "生產",
+    "body": "亞洲第一條濃縮咖啡液產線設在這裡，離咖啡產地近，就近供應亞洲的冰咖啡市場。",
+    "src": [
+     "xrev"
+    ]
+   },
+   {
+    "name": "青島萊西工廠",
+    "city": "青島",
+    "country": "中國",
+    "lat": 36.87,
+    "lng": 120.52,
+    "kind": "生產",
+    "body": "1994 年設立，做液態奶與即溶咖啡。2024 年再動工蓋高溫殺菌奶中心，投資 2.5 億人民幣。",
+    "src": [
+     "xqin"
+    ]
+   },
+   {
+    "name": "Sanand 泡麵廠",
+    "city": "古吉拉特邦",
+    "country": "印度",
+    "lat": 22.98,
+    "lng": 72.38,
+    "kind": "生產",
+    "body": "印度第九座工廠，投資超過 70 億盧比，主要做 Maggi 泡麵。第十座規畫設在奧里薩邦。",
+    "src": [
+     "xind"
+    ]
+   },
+   {
+    "name": "台灣雀巢",
+    "city": "台北",
+    "country": "台灣",
+    "lat": 25.08,
+    "lng": 121.57,
+    "kind": "辦公室",
+    "body": "辦公室在內湖，經營咖啡、奶粉、營養品與寵物食品，在台灣超過 40 年。",
+    "src": [
+     "xecc",
+     "xyam"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "冷凍乾燥即溶咖啡",
+   "tag": "即溶咖啡製程",
+   "lead": "把濃咖啡凍成冰、打碎，再抽真空讓冰直接變成水氣飄走，只留下咖啡。",
+   "body": "咖啡香氣怕熱。一般即溶咖啡用噴霧乾燥，把咖啡液噴進攝氏 250 度的熱風，快又便宜，但香氣散得多。冷凍乾燥改走低溫：先萃取並濃縮咖啡液，急凍到零下 40 至 45 度，打碎過篩，再送進真空室慢慢加溫。氣壓夠低時，冰不會先融化，而是直接變成水蒸氣，這叫昇華。留下的顆粒多孔，遇水就化開。一項研究測得它保住 77% 的揮發性物質，噴霧乾燥是 57%。代價是一批要 8 到 16 小時，設備也貴。",
+   "why": "冷凍乾燥咖啡的零售價約是噴霧乾燥的兩倍。雀巢又改良製程，讓顆粒在冷水裡也能溶解，用在日本推出的冰咖啡 Nescafé Iced Blend。",
+   "diagram": null,
+   "src": [
+    "xwip",
+    "xenc",
+    "xrev"
+   ]
+  },
+  {
+   "name": "離心萃取膠囊（Vertuo）",
+   "tag": "膠囊咖啡機",
+   "lead": "機器先讀膠囊上的條碼，再讓膠囊高速旋轉，用離心力把熱水甩過咖啡粉。",
+   "body": "原本的 Nespresso 靠幫浦把熱水推過膠囊，主要做小杯咖啡。2014 年先在北美推出的 Vertuo 換了做法：膠囊邊緣印有條碼，機器掃描後就知道水量、溫度、浸泡時間與轉速。熱水從圓頂上方注入，膠囊以每分鐘最多 7,000 轉旋轉，讓咖啡粉和水充分混合，表面帶出一層厚厚的咖啡油沫。同一台機器可以做五種杯量，從濃縮到馬克杯。限制是條碼只有 Nespresso 在用，其他廠牌的膠囊很難混用，運轉時也有明顯的嗡嗡聲。",
+   "why": "條碼把機器和自家膠囊綁在一起，賣出機器就帶來長期的膠囊生意。Nespresso 2025 年營收 78 億美元，成長主要來自 Vertuo 與北美。",
+   "diagram": {
+    "type": "flow",
+    "title": "一顆 Vertuo 膠囊怎麼變成咖啡",
+    "steps": [
+     {
+      "icon": "qrcode",
+      "label": "讀條碼",
+      "note": "水量、溫度、轉速都在裡面"
+     },
+     {
+      "icon": "drop",
+      "label": "注入熱水",
+      "note": "從圓頂上方進水，先浸濕粉"
+     },
+     {
+      "icon": "motor",
+      "label": "高速旋轉",
+      "note": "每分鐘最多 7,000 轉"
+     },
+     {
+      "icon": "coffee",
+      "label": "流出咖啡",
+      "note": "表面帶一層咖啡油沫"
+     },
+     {
+      "icon": "recycle",
+      "label": "回收膠囊",
+      "note": "鋁殼要另外收集回收"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "xtas",
+    "xtec",
+    "xvtu",
+    "xnsp",
+    "xrom",
+    "xcat"
+   ]
+  },
+  {
+   "name": "減少貓過敏原的飼料",
+   "tag": "寵物營養",
+   "lead": "在貓飼料外層裹上雞蛋裡的抗體，貓一咀嚼，口水裡的過敏原就被抓住。",
+   "body": "對貓過敏的人，多半是對一種叫 Fel d 1 的蛋白質起反應。它來自貓的口水與皮脂腺，貓舔毛時沾到身上，再隨毛屑飄散。普瑞納從雞蛋取得能認出 Fel d 1 的抗體，裹在乾糧表面。貓咀嚼時，抗體在嘴裡黏住過敏原，讓它失去作用，吞下後像一般蛋白質被消化。普瑞納主導的研究顯示，餵到第三週起，毛屑上的活性過敏原平均少 47%。它不會讓過敏原歸零，也不改變貓的體質，仍要搭配打掃等方法。",
+   "why": "有研究支持的高價飼料利潤較好。寵物食品 2025 年核心營業利益率 21.7%，高於集團平均的 16.1%，Pro Plan 是年報點名的成長主力。",
+   "diagram": {
+    "type": "compare",
+    "title": "貓吃下去之後，差在哪裡",
+    "left": {
+     "title": "一般飼料",
+     "icon": "cat",
+     "points": [
+      "口水裡的過敏原照樣有活性",
+      "舔毛時沾滿全身",
+      "跟著毛屑散到家裡"
+     ]
+    },
+    "right": {
+     "title": "裹上抗體的飼料",
+     "icon": "shield",
+     "points": [
+      "抗體在嘴裡抓住過敏原",
+      "第三週起平均少 47%",
+      "97% 的貓有下降，但不會歸零"
+     ]
+    }
+   },
+   "src": [
+    "xdvm",
+    "xlive",
+    "xcat",
+    "xrev"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "除另外註明，以下是雀巢美國徵才網站公布、2026 年起適用的全職員工方案。瑞士、台灣與其他國家依當地規定另訂，育嬰假則有全球最低標準。",
+  "items": [
+   {
+    "cat": "育兒與家庭",
+    "title": "全薪育嬰假",
+    "value": "18 週",
+    "body": "主要照顧者 18 週全薪，可再請最多 8 週無薪假。不分性別，台灣雀巢也給 18 週。",
+    "src": [
+     "xben",
+     "xpar",
+     "xyam"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "收養與代孕補助",
+    "value": "1 萬美元",
+    "body": "每次收養或代孕，符合規定的費用最多可以核銷 1 萬美元。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "生育治療與凍卵",
+    "value": null,
+    "body": "保險涵蓋生育治療，也包括非醫療必要的生育力保存，例如先凍卵。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "心理諮商很快排到",
+    "value": "2 天內",
+    "body": "除了員工協助方案，另有治療師名單，公司說兩天內就能開始諮商。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "帶薪國定假日",
+    "value": "11 天",
+    "body": "通常一年 11 天，多數據點再加幾天浮動假日。特休另計，任何理由都能用。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "員工優惠",
+    "title": "每年一筆自由花的錢",
+    "value": null,
+    "body": "可以拿去做 spa、購物、買機票或上語言課，只要有助身心或財務健康。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "員工優惠",
+    "title": "迎接新寵物補助",
+    "value": "200 美元",
+    "body": "家裡新添一隻貓或狗，符合資格的員工可以核銷 200 美元。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "每天帶貓狗上班",
+    "value": null,
+    "body": "普瑞納聖路易總部允許同事帶貓狗進辦公室，園區還有一座叫 Barkyard 的狗公園。",
+    "src": [
+     "xpur"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "401(k) 退休帳戶",
+    "value": null,
+    "body": "可選稅前或稅後提撥，公司另外提撥一份；網站沒有寫比例。",
+    "src": [
+     "xben"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "瑪氏",
+   "country": "美國",
+   "field": "寵物食品與巧克力",
+   "body": "旗下有寶路、偉嘉與皇家，是普瑞納最大的對手；巧克力有 M&M's 與士力架。家族持有，沒有上市。",
+   "metric": {
+    "label": "2025 年合併淨銷售（含 Kellanova）",
+    "value": "逾 650 億美元"
+   },
+   "src": [
+    "xmars"
+   ]
+  },
+  {
+   "name": "JDE Peet's",
+   "country": "荷蘭",
+   "field": "咖啡",
+   "body": "2026 年 4 月被 Keurig Dr Pepper 買下，之後要獨立成一家咖啡公司，營收約是雀巢咖啡的三成七。",
+   "metric": {
+    "label": "2025 年營收（99.2 億歐元換算）",
+    "value": "112 億美元"
+   },
+   "src": [
+    "xjde",
+    "xkdp",
+    "xfx"
+   ]
+  },
+  {
+   "name": "達能",
+   "country": "法國",
+   "field": "嬰兒奶粉與醫療營養",
+   "body": "Aptamil 奶粉的母公司，也捲入 2026 年的奶粉召回。2025 年有機成長 4.5%，比雀巢的 3.5% 快。",
+   "metric": {
+    "label": "2025 年營收（272.8 億歐元換算）",
+    "value": "308 億美元"
+   },
+   "src": [
+    "xdan",
+    "xrec",
+    "xfx"
+   ]
+  },
+  {
+   "name": "億滋",
+   "country": "美國",
+   "field": "巧克力與餅乾",
+   "body": "Cadbury 與 Toblerone 的母公司。2025 年可可漲價，公司跟著調價，銷量少 3.7%。",
+   "metric": {
+    "label": "2025 年營收",
+    "value": "385 億美元"
+   },
+   "src": [
+    "xmdz",
+    "xmdf"
+   ]
+  },
+  {
+   "name": "聯合利華食品",
+   "country": "英國",
+   "field": "湯塊與醬料",
+   "body": "康寶（Knorr）和 Maggi 正面競爭。2026 年 3 月宣布併入美國香料商 McCormick，預計隔年中完成。",
+   "metric": {
+    "label": "兩家合計 2025 財年營收",
+    "value": "200 億美元"
+   },
+   "src": [
+    "xuni"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "沒有控股股東，持股最多的都是代客戶操作的資產管理公司。每股一票，但章程規定，單一股東最多只能以 5% 的股份登記投票權。依瑞士規定，持股超過 3% 才要申報，所以名單很短。花旗銀行名下的 6.48% 是替美國存託憑證保管，不是最終股東。",
+  "asOf": "2025-12-31",
+  "items": [
+   {
+    "name": "瑞銀基金管理（UBS）",
+    "type": "機構",
+    "pct": 5.55,
+    "note": "2024-05-07 申報"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 5.04,
+    "note": "2022-01-03 申報"
+   },
+   {
+    "name": "資本集團",
+    "type": "機構",
+    "pct": 3.01,
+    "note": "2025-01-20 申報"
+   },
+   {
+    "name": "雀巢庫藏股",
+    "type": "公司",
+    "pct": 0.2,
+    "note": "2025 年底"
+   }
+  ],
+  "src": [
+   "xown",
+   "xfs25"
+  ]
+ },
+ "capital": {
+  "intro": "五年來股利最穩定，每年約 80 億到 95 億美元。2022 年啟動 200 億瑞士法郎的買回計畫，2024 年做完後就停了，改以降低負債為優先。研發費用約占營收 1.8%，資本支出在 2025 年明顯縮減。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": 18.3,
+    "capex": 53.4,
+    "buyback": 71.6,
+    "dividend": 84.0
+   },
+   {
+    "fy": "FY2022",
+    "rnd": 17.8,
+    "capex": 53.4,
+    "buyback": 111.8,
+    "dividend": 79.8
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 18.4,
+    "capex": 63.6,
+    "buyback": 58.3,
+    "dividend": 87.1
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 18.9,
+    "capex": 64.0,
+    "buyback": 53.1,
+    "dividend": 88.7
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 19.4,
+    "capex": 54.5,
+    "buyback": 2.6,
+    "dividend": 94.5
+   }
+  ],
+  "note": "曆年制，由瑞士法郎依當年平均匯率自行換算。資本支出是購置不動產、廠房與設備的現金支出，不含租賃。買回是買進庫藏股減去賣出後的淨額。",
+  "src": [
+   "xfs25",
+   "xfs24",
+   "xfs23",
+   "xfs22",
+   "xfx",
+   "xfx2"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2012",
+   "name": "輝瑞嬰兒營養事業",
+   "value": 119,
+   "body": "前身是惠氏營養品，讓雀巢在新興市場的奶粉更強，出價贏過達能與美強生。",
+   "src": [
+    "xwen",
+    "xwde"
+   ]
+  },
+  {
+   "year": "2001",
+   "name": "Ralston Purina",
+   "value": 103,
+   "body": "美國寵物食品商。買下後改組成普瑞納，現在一年營收約 222 億美元。",
+   "src": [
+    "xwde",
+    "xhls",
+    "xcat"
+   ]
+  },
+  {
+   "year": "2018",
+   "name": "星巴克包裝咖啡銷售權",
+   "value": 71.5,
+   "body": "買的是全球銷售權，不是公司。門市仍由星巴克自己經營。",
+   "src": [
+    "xwde",
+    "xwen"
+   ]
+  },
+  {
+   "year": "2021",
+   "name": "Bountiful 維他命品牌",
+   "value": 57.5,
+   "body": "Nature's Bounty 等維他命。2026 年底以 10 億美元賣掉平價品牌。",
+   "src": [
+    "xwen",
+    "xvms"
+   ]
+  },
+  {
+   "year": "2007",
+   "name": "Gerber 嬰兒食品",
+   "value": 55,
+   "body": "從諾華手上買下美國最知名的嬰兒副食品品牌，近年銷售走弱。",
+   "src": [
+    "xwen",
+    "xcat"
+   ]
+  },
+  {
+   "year": "1988",
+   "name": "Rowntree",
+   "value": 45,
+   "body": "英國糖果公司，帶來 KitKat、Aero 與 Smarties，也帶來約克的工廠。",
+   "src": [
+    "xwen",
+    "xkkw"
+   ]
+  },
+  {
+   "year": "2010",
+   "name": "卡夫的冷凍披薩事業",
+   "value": 37,
+   "body": "拿到 DiGiorno 等品牌，成為冷凍披薩全球龍頭，美國需求近年轉弱。",
+   "src": [
+    "xwen",
+    "xwde",
+    "xcat"
+   ]
+  },
+  {
+   "year": "1985",
+   "name": "Carnation",
+   "value": 30,
+   "body": "美國乳品公司，帶來三花奶水、Coffee mate 奶精與 Friskies 貓食。",
+   "src": [
+    "xhls",
+    "xwen"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "碳排放超過九成來自供應鏈，主要是農場，不在自家工廠。公司 2025 年達成減碳與再生農業的階段目標，但減少原生塑膠、零毀林與全用綠電三項沒有達標。",
+  "items": [
+   {
+    "label": "溫室氣體淨減量（比 2018 年）",
+    "value": "24.5%",
+    "note": "2025 年，目標 20%；含碳移除",
+    "src": [
+     "xrev"
+    ]
+   },
+   {
+    "label": "總排放量",
+    "value": "7,469 萬公噸",
+    "note": "2024 年，範疇三占 7,135 萬公噸",
+    "src": [
+     "xnfs"
+    ]
+   },
+   {
+    "label": "工廠用再生電力比例",
+    "value": "98.6%",
+    "note": "2025 年，原訂目標 100%",
+    "src": [
+     "xgre"
+    ]
+   },
+   {
+    "label": "原生塑膠減量（比 2018 年）",
+    "value": "28.0%",
+    "note": "2025 年，目標是減三分之一",
+    "src": [
+     "xrev"
+    ]
+   },
+   {
+    "label": "主要原料確認沒有毀林",
+    "value": "96.7%",
+    "note": "2025 年，目標 100%",
+    "src": [
+     "xrev"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "美國的 KitKat 為什麼不是雀巢做的？",
+   "a": "因為一紙老合約。KitKat 是英國 Rowntree 在 1935 年推出的，1970 年授權好時在美國生產。雀巢 1988 年買下 Rowntree，也得接受這份合約。維基百科整理，只要好時沒被賣掉，授權就一直有效，所以美國的 KitKat 由對手製造。",
+   "src": [
+    "xkkw"
+   ]
+  },
+  {
+   "q": "星巴克是雀巢的嗎？",
+   "a": "不是。雀巢在 2018 年付 71.5 億美元，買下在門市以外銷售星巴克咖啡的權利，包括超市的咖啡豆、膠囊、即溶包與濃縮液。星巴克門市仍由星巴克自己經營。2026 年雙方又推出冰咖啡用的濃縮液，先在日本、南韓、英國等地上市。",
+   "src": [
+    "xwen",
+    "xtea"
+   ]
+  },
+  {
+   "q": "2026 年的奶粉召回是怎麼回事？",
+   "a": "雀巢在荷蘭工廠例行檢查時驗出微量的仙人掌桿菌毒素，追查到供應商的花生四烯酸油，2026 年 1 月擴大召回。達能等同業也用到受汙染的原料。swissinfo 在 2 月報導，歐洲估計約 100 名兒童出現吻合的症狀。台灣預防性下架兩批啟賦。",
+   "src": [
+    "xrec",
+    "xbiz"
+   ]
+  },
+  {
+   "q": "雀巢為什麼一直賣掉事業？",
+   "a": "公司說要把錢集中在咖啡、寵物、營養、食品與零食，這四塊市占與獲利較好。2026 年賣掉 Blue Bottle 咖啡店與平價維他命，冰淇淋陸續交給 Froneri，水事業也要賣一半。執行長 2 月說，冰淇淋「強但小」，會讓公司分心。",
+   "src": [
+    "xfy",
+    "xh1",
+    "xvms",
+    "xice"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "41 萬條 KitKat 失竊",
+   "body": "2026 年復活節前，約 12 公噸的 KitKat 在義大利往波蘭途中被偷。品牌做了追蹤網頁請大家找，這波宣傳還拿下坎城創意節大獎。",
+   "src": [
+    "xhei"
+   ]
+  },
+  {
+   "title": "創辦人也賣過水泥",
+   "body": "Henri Nestlé 是藥房學徒出身，做嬰兒食品以前，賣過油、利口酒、醋、肥料與人造礦泉水，還發明了製造水泥的方法，成績平平。",
+   "src": [
+    "xhlh"
+   ]
+  },
+  {
+   "title": "鳥巢商標其實是姓氏",
+   "body": "Nestle 在德國施瓦本方言是「小鳥巢」。創辦人 1868 年把家族紋章改成商標，當時瑞士連全國性的商標法都還沒有。",
+   "src": [
+    "xwip2",
+    "xwde"
+   ]
+  },
+  {
+   "title": "靈感來自羅馬一家咖啡館",
+   "body": "1975 年，員工 Eric Favre 發現萬神殿旁一家店人特別多，因為店員多壓幾次幫浦，把空氣打進咖啡。這催生了 Nespresso。",
+   "src": [
+    "xnsp"
+   ]
+  },
+  {
+   "title": "KitKat 出自員工意見箱",
+   "body": "約克工廠一名工人投書建議，做一款男人能放進便當帶去上班的巧克力。1935 年上市時叫 Chocolate Crisp，兩年後才改名。",
+   "src": [
+    "xkkw"
+   ]
+  }
+ ],
+ "sources": {
+  "xrev": {
+   "title": "Annual Review 2025",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/annual-report/2026/77429947/",
+   "date": "2026-02-19"
+  },
+  "xfs25": {
+   "title": "Consolidated Financial Statements of the Nestlé Group 2025",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/annual-report/2026/60407082/",
+   "date": "2026-02-19"
+  },
+  "xfs24": {
+   "title": "Consolidated Financial Statements of the Nestlé Group 2024",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/annual-report/2025/60407081/",
+   "date": "2025-02-13"
+  },
+  "xfs23": {
+   "title": "Consolidated Financial Statements of the Nestlé Group 2023",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/annual-report/2024/60407080/",
+   "date": "2024-02-22"
+  },
+  "xfs22": {
+   "title": "Consolidated Financial Statements of the Nestlé Group 2022",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/annual-report/2023/60407079/",
+   "date": "2023-02-16"
+  },
+  "xfx": {
+   "title": "Foreign Exchange Rates - G.5A Annual",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/g5a/current/",
+   "date": "2026-01-05"
+  },
+  "xfx2": {
+   "title": "Foreign Exchange Rates - G.5A Annual（2022 年版）",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/g5a/20220103/",
+   "date": "2022-01-03"
+  },
+  "xepfl": {
+   "title": "PhD Excellence Program visits Nestlé Research",
+   "publisher": "EPFL",
+   "url": "https://actu.epfl.ch/news/phd-excellence-program-visits-nestle-research/",
+   "date": null
+  },
+  "xrom": {
+   "title": "Nespresso Invests CHF 160 Million in the Expansion of Its Romont Production Center",
+   "publisher": "Nespresso（PR Newswire）",
+   "url": "https://www.prnewswire.com/ae/news-releases/nespresso-invests-chf-160-million-in-the-expansion-of-its-romont-production-center-in-switzerland-to-meet-growing-consumer-demand-worldwide-832683009.html",
+   "date": "2020-07-08"
+  },
+  "xyork": {
+   "title": "KitKat's rise continues, as the flagship British brand celebrates 90th birthday",
+   "publisher": "Confectionery Production",
+   "url": "https://www.confectioneryproduction.com/news/54439/kitkats-rise-continues-as-the-flagship-british-brand-continues-to-thrive-after-90-years/",
+   "date": "2025"
+  },
+  "xkkw": {
+   "title": "Kit Kat",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kit_Kat",
+   "date": null
+  },
+  "xpfr": {
+   "title": "Scandale des eaux Perrier : le préfet donne son feu vert à l'exploitation des forages dans le Gard",
+   "publisher": "franceinfo",
+   "url": "https://www.franceinfo.fr/sante/alimentation/scandale-des-eaux-en-bouteille/info-franceinfo-scandale-des-eaux-perrier-le-prefet-donne-son-feu-vert-a-l-exploitation-malgre-les-contaminations-averees_7689802.html",
+   "date": "2025-12-19"
+  },
+  "xman": {
+   "title": "Nestlé Purina PetCare: CHF 520 million investment in new integrated pet food plant in Italy",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/regulatory-filings/2026/50599723/",
+   "date": "2026-07-20"
+  },
+  "xstl": {
+   "title": "St. Louis, Missouri",
+   "publisher": "Nestlé Careers",
+   "url": "https://www.nestlejobs.com/locations/st-louis",
+   "date": null
+  },
+  "xgle": {
+   "title": "Nestlé Opens $675 Million Beverage Factory and Distribution Center in Arizona",
+   "publisher": "Food Processing",
+   "url": "https://www.foodprocessing.com/business-of-food-beverage/capital-spending/news/55263941/nestle-opens-675-million-beverage-factory-and-distribution-center-in-arizona",
+   "date": "2025-01-28"
+  },
+  "xver": {
+   "title": "Nestle opens $340 mln coffee plant in Mexico",
+   "publisher": "Reuters（Euronews）",
+   "url": "https://www.euronews.com/2022/07/27/coffee-mexico-nestle",
+   "date": "2022-07-27"
+  },
+  "xvar": {
+   "title": "Nestlé Purina opens a CHF 370 million pet food factory in Brazil",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/regulatory-filings/2026/50599848/",
+   "date": "2026-03-04"
+  },
+  "xtri": {
+   "title": "Nestlé Vietnam announces new investment in flagship coffee plant",
+   "publisher": "The Investor",
+   "url": "https://theinvestor.vn/nestle-vietnam-announces-new-investment-in-flagship-coffee-plant-d15547.html",
+   "date": "2025-04"
+  },
+  "xsam": {
+   "title": "Nestlé is investing half a billion in Nescafé in Thailand",
+   "publisher": "Swissinfo",
+   "url": "https://www.swissinfo.ch/eng/global-trade/nestl%C3%A9-is-investing-half-a-billion-in-nescaf%C3%A9-in-thailand/91722093",
+   "date": "2026-07-09"
+  },
+  "xsam2": {
+   "title": "Nestlé to build Thailand coffee factory",
+   "publisher": "Just Drinks",
+   "url": "https://www.just-drinks.com/news/nestle-thailand-coffee-factory/",
+   "date": "2026-07-09"
+  },
+  "xqin": {
+   "title": "Nestle eyes sweet success in Qingdao",
+   "publisher": "China Daily",
+   "url": "https://govt.chinadaily.com.cn/s/202404/16/WS664eb278498ed2d7b7eae56b/nestle-eyes-sweet-success-in-qingdao.html",
+   "date": "2024-04-16"
+  },
+  "xind": {
+   "title": "Nestlé India to invest Rs 4,200 crore by 2025 to ramp up capacity",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/latest/corporate/story/nestle-india-to-invest-rs-4200-crore-by-2025-to-ramp-up-capacity-391733-2023-07-28",
+   "date": "2023-07-28"
+  },
+  "xecc": {
+   "title": "會員名錄：Nestlé Taiwan",
+   "publisher": "歐洲在台商務協會",
+   "url": "https://www.ecct.com.tw/membership/?compId=20",
+   "date": null
+  },
+  "xwip": {
+   "title": "A brief history of instant coffee",
+   "publisher": "Works in Progress",
+   "url": "https://worksinprogress.co/issue/a-brief-history-of-instant-coffee/",
+   "date": null
+  },
+  "xenc": {
+   "title": "Instant Coffee（How Products Are Made）",
+   "publisher": "Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/manufacturing/news-wires-white-papers-and-books/instant-coffee",
+   "date": null
+  },
+  "xtas": {
+   "title": "What Makes Nespresso Vertuo Coffee Machines Unique?",
+   "publisher": "Tasting Table",
+   "url": "https://www.tastingtable.com/1525848/what-are-nespresso-vertuo-machines/",
+   "date": null
+  },
+  "xtec": {
+   "title": "How Nespresso machines work",
+   "publisher": "TechRadar",
+   "url": "https://www.techradar.com/news/how-nespresso-machines-work",
+   "date": null
+  },
+  "xvtu": {
+   "title": "Vertuo coffee redefined",
+   "publisher": "Nespresso",
+   "url": "https://www.nespresso.com/sa/en/vertuo-coffee-redefined",
+   "date": null
+  },
+  "xnsp": {
+   "title": "Nespresso",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nespresso",
+   "date": null
+  },
+  "xcat": {
+   "title": "Press Release: Nestle: Full-year results 2025（類別與區域明細）",
+   "publisher": "Nestlé（finanzen.net 轉載）",
+   "url": "https://www.finanzen.net/nachricht/aktien/press-release-nestle-full-year-results-2025-and-5-15502182",
+   "date": "2026-02-19"
+  },
+  "xdvm": {
+   "title": "Game-changing feline diet promises relief for people allergic to cats",
+   "publisher": "dvm360",
+   "url": "https://www.dvm360.com/view/game-changing-feline-diet-promises-relief-for-people-allergic-to-cats",
+   "date": "2020"
+  },
+  "xlive": {
+   "title": "Managing cat allergens",
+   "publisher": "Purina",
+   "url": "https://www.purina.co.uk/meet-purina/our-science/managing-cat-allergens",
+   "date": null
+  },
+  "xben": {
+   "title": "Nestlé in the U.S.: Benefits",
+   "publisher": "Nestlé Careers",
+   "url": "https://www.nestlejobs.com/nestle-in-the-us-benefits",
+   "date": "2026-01-01"
+  },
+  "xpur": {
+   "title": "5 reasons to join Nestlé Purina",
+   "publisher": "Nestlé Careers",
+   "url": "https://www.nestlejobs.com/nestle-purina/blog/5-reasons-to-join-nestle-purina",
+   "date": null
+  },
+  "xpar": {
+   "title": "Nestlé Launches New Parental Leave Policy",
+   "publisher": "Checkout",
+   "url": "https://www.checkout.ie/a-brands/nestle-launches-new-parental-leave-policy-83968",
+   "date": "2019-12"
+  },
+  "xyam": {
+   "title": "深耕台灣40年 雀巢再獲首屆「友善家庭職場獎」殊榮",
+   "publisher": "蕃新聞",
+   "url": "https://n.yam.com/Article/20231214709180",
+   "date": "2023-12-14"
+  },
+  "xmars": {
+   "title": "Mars Petcare serves up holiday favorites for dogs and cats",
+   "publisher": "Mars（PR Newswire）",
+   "url": "https://www.prnewswire.com/news-releases/mars-petcare-serves-up-holiday-favorites-for-dogs-and-cats-302960865.html",
+   "date": "2026-12"
+  },
+  "xjde": {
+   "title": "JDE Peet's reports full-year results 2025",
+   "publisher": "JDE Peet's（Euronext）",
+   "url": "https://live.euronext.com/en/products/equities/company-news/2026-02-24-jde-peets-reports-full-year-results-2025",
+   "date": "2026-02-24"
+  },
+  "xkdp": {
+   "title": "Keurig Dr Pepper acquires JDE Peet's",
+   "publisher": "Grocery Gazette",
+   "url": "https://www.grocerygazette.co.uk/2026/04/02/keurig-dr-pepper-acquires-jde-peets/",
+   "date": "2026-04-02"
+  },
+  "xdan": {
+   "title": "Danone reports US$32.2B sales in full year 2025",
+   "publisher": "Food Business Middle East & Africa",
+   "url": "https://www.foodbusinessmea.com/danone-reports-us32-15b-sales-in-full-year-2025/",
+   "date": "2026-02"
+  },
+  "xrec": {
+   "title": "Infant formula recall: is trying to copy breastmilk increasing risk of contamination?",
+   "publisher": "Swissinfo",
+   "url": "https://www.swissinfo.ch/eng/food-safety/infant-formula-recall-is-trying-to-copy-breastmilk-increasing-risk-of-contamination/90968778",
+   "date": "2026-02"
+  },
+  "xmdz": {
+   "title": "Mondelēz International Reports Q4 and FY 2025 Results",
+   "publisher": "Mondelēz International",
+   "url": "https://ir.mondelezinternational.com/node/30361/pdf",
+   "date": "2026-02-03"
+  },
+  "xmdf": {
+   "title": "Mondelēz puts hopes in volume growth as cocoa prices ease",
+   "publisher": "FoodNavigator",
+   "url": "https://www.foodnavigator.com/Article/2026/02/04/mondelez-reports-2025-full-year-results/",
+   "date": "2026-02-04"
+  },
+  "xuni": {
+   "title": "McCormick combines with Unilever's food division",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/03/31/mccormick-combines-unilevers-food-division/",
+   "date": "2026-03-31"
+  },
+  "xown": {
+   "title": "Who Owns Nestlé? Ownership & Brand Portfolio（引述 2025 年公司治理報告）",
+   "publisher": "The Brand Hopper",
+   "url": "https://thebrandhopper.com/?p=29134",
+   "date": "2026"
+  },
+  "xwen": {
+   "title": "Nestlé",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nestl%C3%A9",
+   "date": null
+  },
+  "xwde": {
+   "title": "Nestlé",
+   "publisher": "Wikipedia（德文）",
+   "url": "https://de.wikipedia.org/wiki/Nestl%C3%A9",
+   "date": null
+  },
+  "xhls": {
+   "title": "Nestlé",
+   "publisher": "Historisches Lexikon der Schweiz",
+   "url": "https://hls-dhs-dss.ch/de/articles/041776/2010-09-07/",
+   "date": "2010-09-07"
+  },
+  "xhlh": {
+   "title": "Nestlé, Henri",
+   "publisher": "Historisches Lexikon der Schweiz",
+   "url": "https://hls-dhs-dss.ch/de/articles/028895/2024-08-16/",
+   "date": "2024-08-16"
+  },
+  "xvms": {
+   "title": "Nestlé completes billion-dollar supplements sale",
+   "publisher": "FoodNavigator",
+   "url": "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/",
+   "date": "2026-12-02"
+  },
+  "xgre": {
+   "title": "Nestle Sustainability Strategy 2025",
+   "publisher": "GreentechLead",
+   "url": "https://greentechlead.com/sustainability/nestle-sustainability-strategy-2025-climate-progress-regenerative-agriculture-and-circular-packaging-drive-impact-53043",
+   "date": "2026"
+  },
+  "xnfs": {
+   "title": "Non-Financial Statement 2024",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/environmental-social-information/2025/75744377/",
+   "date": "2025-04-02"
+  },
+  "xtea": {
+   "title": "Nestlé and Starbucks unveil Starbucks Coffee Craft concentrate",
+   "publisher": "Tea & Coffee Trade Journal",
+   "url": "https://www.teaandcoffee.net/news/39182/nestle-and-starbucks-unveil-starbucks-coffee-craft-concentrate/",
+   "date": "2026-04"
+  },
+  "xfy": {
+   "title": "Press Release: Nestle: Full-year results 2025 and strategic update",
+   "publisher": "Nestlé（finanzen.net 轉載）",
+   "url": "https://www.finanzen.net/nachricht/aktien/press-release-nestle-full-year-results-2025-and-strategic-update-strong-momentum-accelerating-strategic-change-15502178",
+   "date": "2026-02-19"
+  },
+  "xh1": {
+   "title": "Half-year results 2026: execution driving RIG",
+   "publisher": "Nestlé（MFN 轉載）",
+   "url": "https://mfn.se/all/a/nestle/half-year-results-2026-execution-driving-rig-cd1bd6cd",
+   "date": "2026-07-23"
+  },
+  "xice": {
+   "title": "Nestlé sells Malaysia ice cream",
+   "publisher": "Just Food",
+   "url": "https://www.just-food.com/news/nestle-sells-malaysia-ice-cream/",
+   "date": "2026-12-17"
+  },
+  "xwip2": {
+   "title": "From Milkmaids to Multinational Markets: Nestlé's Branding Story",
+   "publisher": "WIPO Magazine",
+   "url": "https://www.wipo.int/en/web/wipo-magazine/articles/from-milkmaids-to-multinational-markets-nestles-branding-story-39663",
+   "date": null
+  },
+  "xhei": {
+   "title": "KitKat breaks through at Cannes Lions, wins Grand Prix for 'The KitKat Heist'",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/regulatory-filings/2026/50599741/",
+   "date": "2026-06-25"
+  },
+  "xbiz": {
+   "title": "雀巢奶粉回收，啟賦「兩批號」逾8.3萬罐下架",
+   "publisher": "今周刊",
+   "url": "https://www.businesstoday.com.tw/article/category/183030/post/202601090008/",
+   "date": "2026-01-09"
+  }
+ }
+}

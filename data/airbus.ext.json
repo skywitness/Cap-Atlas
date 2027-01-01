@@ -1,0 +1,1125 @@
+{
+  "slug": "airbus",
+  "sites": {
+    "intro": "員工有三分之二在法國與德國，這兩國和英國、西班牙分工做機身、機翼與尾翼。客機組裝線分在土魯斯、漢堡、天津、莫比爾與加拿大的米拉貝爾五地。直升機與軍機另有自己的工廠。",
+    "items": [
+      {
+        "name": "總部與土魯斯組裝線",
+        "city": "土魯斯",
+        "country": "法國",
+        "lat": 43.629,
+        "lng": 1.363,
+        "kind": "總部",
+        "body": "組裝 A320、A330 與 A350。造 A380 的舊廠房改成 A320 產線，將有近 1,500 人。",
+        "src": [
+          "x5",
+          "x14"
+        ]
+      },
+      {
+        "name": "漢堡芬肯韋爾德廠",
+        "city": "漢堡",
+        "country": "德國",
+        "lat": 53.535,
+        "lng": 9.835,
+        "kind": "生產",
+        "body": "德國最大據點，有四條 A320 家族組裝線，也做 A330 與 A350 的機身段和客艙設計。",
+        "src": [
+          "x6"
+        ]
+      },
+      {
+        "name": "布勞頓機翼廠",
+        "city": "布勞頓",
+        "country": "英國",
+        "lat": 53.171,
+        "lng": -2.977,
+        "kind": "生產",
+        "body": "約 6,000 人，做 A220 以外各款客機的機翼。舊的 A380 機翼廠房改做 A321。",
+        "src": [
+          "x13",
+          "x51"
+        ]
+      },
+      {
+        "name": "菲爾頓研發中心",
+        "city": "布里斯托",
+        "country": "英國",
+        "lat": 51.52,
+        "lng": -2.58,
+        "kind": "研發",
+        "body": "設計機翼、燃油系統與起落架，「明日之翼」研究計畫也在這裡，另組裝 A400M 機翼。",
+        "src": [
+          "x7",
+          "x13"
+        ]
+      },
+      {
+        "name": "貝爾法斯特機翼廠",
+        "city": "貝爾法斯特",
+        "country": "英國",
+        "lat": 54.62,
+        "lng": -5.88,
+        "kind": "生產",
+        "body": "2025 年底從 Spirit AeroSystems 接手，做 A220 的機翼與中段機身。",
+        "src": [
+          "x7",
+          "x44"
+        ]
+      },
+      {
+        "name": "赫塔菲廠",
+        "city": "馬德里近郊",
+        "country": "西班牙",
+        "lat": 40.3,
+        "lng": -3.72,
+        "kind": "生產",
+        "body": "西班牙總部，做客機水平尾翼，組裝颱風戰機，並把 A330 改裝成加油機。",
+        "src": [
+          "x8"
+        ]
+      },
+      {
+        "name": "塞維亞聖巴勃羅廠",
+        "city": "塞維亞",
+        "country": "西班牙",
+        "lat": 37.42,
+        "lng": -5.89,
+        "kind": "生產",
+        "body": "組裝 A400M 與 C295 軍用運輸機，旁邊有軍機國際訓練中心。",
+        "src": [
+          "x8"
+        ]
+      },
+      {
+        "name": "馬里尼亞訥直升機廠",
+        "city": "馬里尼亞訥",
+        "country": "法國",
+        "lat": 43.44,
+        "lng": 5.21,
+        "kind": "生產",
+        "body": "直升機事業在全球最大的據點，靠近馬賽，設有組裝線。",
+        "src": [
+          "x63"
+        ]
+      },
+      {
+        "name": "多瑙沃特直升機廠",
+        "city": "多瑙沃特",
+        "country": "德國",
+        "lat": 48.71,
+        "lng": 10.78,
+        "kind": "生產",
+        "body": "逾 7,000 人，組裝 H135、H145 與 NH90，也做客機艙門。",
+        "src": [
+          "x6"
+        ]
+      },
+      {
+        "name": "曼興軍機廠",
+        "city": "曼興",
+        "country": "德國",
+        "lat": 48.72,
+        "lng": 11.53,
+        "kind": "生產",
+        "body": "組裝德國訂的颱風戰機並試飛，也維修龍捲風戰機與 A400M。",
+        "src": [
+          "x6"
+        ]
+      },
+      {
+        "name": "奧托布倫園區",
+        "city": "慕尼黑近郊",
+        "country": "德國",
+        "lat": 48.06,
+        "lng": 11.66,
+        "kind": "研發",
+        "body": "做衛星太陽能板與光學儀器，氫燃料電池的地面測試設備也設在這裡。",
+        "src": [
+          "x6",
+          "x25"
+        ]
+      },
+      {
+        "name": "米拉貝爾 A220 總部",
+        "city": "蒙特婁近郊",
+        "country": "加拿大",
+        "lat": 45.68,
+        "lng": -74.04,
+        "kind": "生產",
+        "body": "A220 計畫總部與主要組裝線，約 4,600 人。魁北克省政府持有計畫 25%。",
+        "src": [
+          "x9",
+          "x16"
+        ]
+      },
+      {
+        "name": "莫比爾廠",
+        "city": "阿拉巴馬州莫比爾",
+        "country": "美國",
+        "lat": 30.63,
+        "lng": -88.07,
+        "kind": "生產",
+        "body": "組裝 A320 家族與 A220，交給北美客戶。A320 產線有兩條。",
+        "src": [
+          "x12",
+          "x14"
+        ]
+      },
+      {
+        "name": "金斯頓廠",
+        "city": "北卡羅來納州金斯頓",
+        "country": "美國",
+        "lat": 35.33,
+        "lng": -77.62,
+        "kind": "生產",
+        "body": "做 A350 機身與翼樑，原屬 Spirit。2026 年 12 月動工擴建五成，再聘 300 人。",
+        "src": [
+          "x15",
+          "x44"
+        ]
+      },
+      {
+        "name": "天津組裝線",
+        "city": "天津",
+        "country": "中國",
+        "lat": 39.12,
+        "lng": 117.35,
+        "kind": "生產",
+        "body": "2008 年啟用，是歐洲以外的第一條 A320 組裝線，現在有兩條。中國員工約 2,300 人。",
+        "src": [
+          "x10",
+          "x14"
+        ]
+      },
+      {
+        "name": "班加羅爾工程中心",
+        "city": "班加羅爾",
+        "country": "印度",
+        "lat": 12.99,
+        "lng": 77.69,
+        "kind": "研發",
+        "body": "印度共約 3,900 人，做工程、數位與客戶服務，每年向當地採購逾 16 億美元。",
+        "src": [
+          "x11"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "線傳飛控",
+      "tag": "飛行控制",
+      "lead": "飛行員推側桿，電腦算好動作，再用電線通知機翼和尾翼上的舵面。",
+      "body": "傳統客機用鋼索與連桿，把駕駛桿的動作傳到舵面。線傳飛控改用電訊號：側桿告訴飛控電腦想往哪裡飛，電腦算出副翼、升降舵等舵面該動多少，再命令油壓致動器去推。飛得太慢、傾斜太大或超速時，電腦會擋住危險動作。一架飛機有五到七台飛控電腦，每台又分成下令與監督兩半，結果不合就退出，由備用機接手。限制是很吃軟體與感測器：速度等資料不可靠時，保護功能會減少；2025 年約 6,000 架 A320 因飛控資料可能被太陽輻射干擾，必須修改。",
+      "why": "各機型操作起來很像，飛行員換機種不必從頭學，航空公司省下訓練、零件與維修費。年報把這點列為重要的競爭優勢。",
+      "diagram": null,
+      "src": [
+        "x17",
+        "x18",
+        "x19",
+        "x20",
+        "x1"
+      ]
+    },
+    {
+      "name": "碳纖維機身與機翼",
+      "tag": "機體材料",
+      "lead": "用浸了樹脂的碳纖維一層層疊出機身，再送進爐裡烤硬，又輕又不怕鏽蝕。",
+      "body": "機身越輕越省油。A350 有 53% 的重量是複合材料，機身、機翼與尾翼都是。工廠用機器把浸過樹脂的碳纖維帶鋪在模具上，再和補強長條一起送進高壓爐烤成一體。西班牙伊列斯卡斯廠做的後機身，一圈長 5.7 公尺，用掉 589 公斤碳纖維料。機翼上蒙皮長 32 公尺、寬 6 公尺，2015 年是民航機上最大的單件碳纖維零件。不過 A320neo 的機身與機翼是幾十年前設計的，仍用金屬。公司正在英國測試不必進高壓爐的機翼做法。",
+      "why": "A350 靠輕量機身與新引擎，比上一代長程客機省油約 25%，是它賣給航空公司的主要理由。到 2025 年底累計賣出 1,529 架。",
+      "diagram": {
+        "type": "bars",
+        "title": "複合材料占飛機重量的比例",
+        "unit": "%",
+        "items": [
+          {
+            "label": "波音 767（1983 年）",
+            "value": 6
+          },
+          {
+            "label": "波音 777（1995 年）",
+            "value": 11
+          },
+          {
+            "label": "A380（2007 年）",
+            "value": 23
+          },
+          {
+            "label": "波音 787（2011 年）",
+            "value": 50
+          },
+          {
+            "label": "A350（2014 年）",
+            "value": 53
+          }
+        ],
+        "note": "赫氏年報，年份為投入服務或首次交機；787 是超過 50%"
+      },
+      "src": [
+        "x21",
+        "x22",
+        "x23",
+        "x13",
+        "x61",
+        "x62",
+        "x60",
+        "x1"
+      ]
+    },
+    {
+      "name": "氫燃料電池飛機",
+      "tag": "未來動力",
+      "lead": "不燒油，讓氫和氧在燃料電池裡反應發電，帶動螺旋槳，排出來的只有水。",
+      "body": "要讓客機飛行時不排碳，得把燒油的引擎換掉。空中巴士 2020 年啟動 ZEROe 計畫，2025 年選定燃料電池：把氫降到攝氏零下 253 度變成液體，裝進隔熱槽；用的時候送進燃料電池，和空氣中的氧反應產生電，再推動四具電動螺旋槳。公布的概念機可載 100 人，飛 1,850 公里。2023 年地面測試功率達到 1.2 百萬瓦。難題是各地機場還沒有液態氫的供應設備，法規也沒有準備好，公司已把上市時間延到 2035 年以後。",
+      "why": "做成的話，就能在 100 人座的短程市場賣不排碳的飛機。公司打算和引擎廠 MTU 合資開發這套動力，預計 2027 年開始運作。",
+      "diagram": {
+        "type": "flow",
+        "title": "氫怎麼變成推力",
+        "steps": [
+          {
+            "icon": "hydrogen",
+            "label": "液態氫槽",
+            "note": "零下 253 度保存"
+          },
+          {
+            "icon": "battery",
+            "label": "燃料電池",
+            "note": "氫與氧反應，產生電"
+          },
+          {
+            "icon": "motor",
+            "label": "電動馬達",
+            "note": "電力帶動馬達旋轉"
+          },
+          {
+            "icon": "fan",
+            "label": "螺旋槳",
+            "note": "四具，各有燃料電池"
+          },
+          {
+            "icon": "drop",
+            "label": "排出水",
+            "note": "飛行時不排二氧化碳"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "x24",
+        "x25",
+        "x26",
+        "x1"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "各國制度不同，下面標出適用地區。資料來自公司年報、各國徵才頁與德國就業局刊登的職缺。",
+    "items": [
+      {
+        "cat": "股票與退休",
+        "title": "買公司股票送配股",
+        "value": "約 40%",
+        "body": "2025 年員工認購公司股票，公司另外配送股票，相當於打六折。總量上限 350 萬股，各國符合資格的員工都能參加。",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "英國帶薪育嬰假",
+        "value": "最多 23 週",
+        "body": "英國員工的產假與共享育嬰假，最多可有 23 週領全薪，比法定標準好。",
+        "src": [
+          "x29"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "德國特休",
+        "value": "30 天",
+        "body": "漢堡等地的職缺列出每年 30 天有薪假，依團體協約是每週 35 小時工時，特殊事由另給假。",
+        "src": [
+          "x27",
+          "x28"
+        ]
+      },
+      {
+        "cat": "工作方式",
+        "title": "在家上班",
+        "value": "每週約 2 天",
+        "body": "2026 年公司想縮減成每週一天，遭工會反對後暫緩，由主管和各地協議決定。產線職務多半要到廠。",
+        "src": [
+          "x31",
+          "x28"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "線上課程隨選",
+        "value": "2 萬門",
+        "body": "英國徵才頁列出可隨時上的線上課。全公司 2025 年平均每人受訓 15.4 小時，另有自辦的領導力大學。",
+        "src": [
+          "x29",
+          "x1",
+          "x30"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "心理諮詢與廠醫",
+        "value": null,
+        "body": "職業健康團隊提供諮商，線上身心健康服務連家人也能用。部分德國廠區有駐廠醫師與運動課程。",
+        "src": [
+          "x1",
+          "x28"
+        ]
+      },
+      {
+        "cat": "飲食與交通",
+        "title": "員工餐廳與通勤補助",
+        "value": null,
+        "body": "漢堡的職缺列出員工餐廳、咖啡廳與交通津貼，廠區附近有幼兒園。",
+        "src": [
+          "x27"
+        ]
+      },
+      {
+        "cat": "員工優惠",
+        "title": "租車與保險折扣",
+        "value": null,
+        "body": "漢堡員工可用優惠價長租汽車，保險也有團體條件，另享合作商店折扣。",
+        "src": [
+          "x27"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "波音",
+      "country": "美國",
+      "field": "客機",
+      "body": "737 對上 A320，787 對上 A350。2026 年 11 月底待交訂單 7,010 架，比空中巴士少四分之一。",
+      "metric": {
+        "label": "2026 年 1–11 月交機",
+        "value": "569 架"
+      },
+      "src": [
+        "x32"
+      ]
+    },
+    {
+      "name": "中國商飛",
+      "country": "中國",
+      "field": "單走道客機",
+      "body": "C919 與 A320neo 同級。產量卡在美國核准的引擎，空中巴士認為 2030 年代才會成為較大威脅。",
+      "metric": {
+        "label": "2026 年交機估計",
+        "value": "約 15 架"
+      },
+      "src": [
+        "x33",
+        "x1"
+      ]
+    },
+    {
+      "name": "巴西航空工業",
+      "country": "巴西",
+      "field": "150 人以下客機",
+      "body": "E195-E2 和最小的 A220 搶客戶。空中巴士自稱在這個級距拿下 56% 訂單，對手 E2 系列占 26%。",
+      "metric": {
+        "label": "2026 年 1–9 月客機交機",
+        "value": "52 架"
+      },
+      "src": [
+        "x34",
+        "x35"
+      ]
+    },
+    {
+      "name": "李奧納多",
+      "country": "義大利",
+      "field": "直升機",
+      "body": "民用直升機的主要對手，同時在颱風戰機、ATR 客機與衛星合併案上是夥伴。",
+      "metric": {
+        "label": "2025 年直升機交機",
+        "value": "182 架"
+      },
+      "src": [
+        "x36",
+        "x1",
+        "x37"
+      ]
+    },
+    {
+      "name": "達梭航太",
+      "country": "法國",
+      "field": "戰鬥機",
+      "body": "做飆風戰機。和空中巴士合作的下一代戰機因主導權談不攏，2026 年 6 月各走各路。",
+      "metric": null,
+      "src": [
+        "x38"
+      ]
+    },
+    {
+      "name": "SpaceX",
+      "country": "美國",
+      "field": "衛星與火箭",
+      "body": "自己造星鏈衛星、自己發射。傳統大型通訊衛星的訂單減少，歐洲三家公司打算合併衛星業務來對抗。",
+      "metric": null,
+      "src": [
+        "x37",
+        "x1"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "法國、德國、西班牙政府合計約 26%，其餘 74% 在市場上流通。章程規定任何股東持股都不能超過 15%，法德兩國各約 11%，沒有誰能單獨作主。",
+    "asOf": "2025-12-31",
+    "items": [
+      {
+        "name": "法國政府（Sogepa）",
+        "type": "政府",
+        "pct": 10.83,
+        "note": null
+      },
+      {
+        "name": "德國政府（GZBV）",
+        "type": "政府",
+        "pct": 10.82,
+        "note": "透過國有的德國復興信貸銀行"
+      },
+      {
+        "name": "Capital Research",
+        "type": "機構",
+        "pct": 9.9,
+        "note": "表決權比例，2026 年 2 月申報"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 5.06,
+        "note": "2026 年 2 月申報"
+      },
+      {
+        "name": "西班牙政府（SEPI）",
+        "type": "政府",
+        "pct": 4.08,
+        "note": null
+      },
+      {
+        "name": "TCI 基金",
+        "type": "機構",
+        "pct": 3.02,
+        "note": "2026 年 2 月申報"
+      }
+    ],
+    "src": [
+      "x1"
+    ]
+  },
+  "capital": {
+    "intro": "研發每年穩定在 32 億到 36 億美元。設備投資三年從 26 億增加到 45 億美元，主要用來擴產。過去買回股票只是為了發給員工，2026 年 11 月才開始 50 億歐元的註銷計畫。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": 32.5,
+        "capex": 22.8,
+        "buyback": 0.3,
+        "dividend": 0.0
+      },
+      {
+        "fy": "FY2022",
+        "rnd": 32.4,
+        "capex": 25.9,
+        "buyback": 0.4,
+        "dividend": 12.4
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 35.2,
+        "capex": 33.0,
+        "buyback": 3.6,
+        "dividend": 15.4
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 35.2,
+        "capex": 39.7,
+        "buyback": 3.0,
+        "dividend": 24.0
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 35.6,
+        "capex": 44.8,
+        "buyback": 6.4,
+        "dividend": 26.8
+      }
+    ],
+    "note": "原始數字是歐元，用歐洲央行各年平均匯率自行換算。研發是自費部分。資本支出包含無形資產，不含出租飛機。買回股票是現金流量表的庫藏股淨變動，已扣掉員工繳的認購款；2025 年買進總額是 9.16 億歐元。2021 年因疫情沒有發股利。",
+    "src": [
+      "x2",
+      "x3",
+      "x4",
+      "x56"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2006",
+      "name": "空中巴士剩下的 20% 股權",
+      "value": 34.5,
+      "body": "EADS 付 27.5 億歐元，向英國航太系統買下，從此完全持有空中巴士。",
+      "src": [
+        "x39",
+        "x4"
+      ]
+    },
+    {
+      "year": "2011",
+      "name": "Vizada",
+      "value": 9.4,
+      "body": "花 6.73 億歐元買下衛星通訊服務商，2016 年賣給投資基金，改名 Marlink。",
+      "src": [
+        "x41",
+        "x42",
+        "x4"
+      ]
+    },
+    {
+      "year": "2020",
+      "name": "龐巴迪在 A220 的股份",
+      "value": 5.9,
+      "body": "2018 年先取得過半股權，2020 年再付 5.91 億美元，把持股提高到 75%。",
+      "src": [
+        "x40"
+      ]
+    },
+    {
+      "year": "2023",
+      "name": "Aubert & Duval",
+      "value": 1.0,
+      "body": "與賽峰、Tikehau 合買高溫合金與鈦件廠，企業價值 9,500 萬歐元。",
+      "src": [
+        "x43",
+        "x4"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "Spirit AeroSystems 的工廠",
+      "value": null,
+      "body": "接手美國、北愛爾蘭等地的零件廠，空中巴士反而收到 4.39 億美元補償。",
+      "src": [
+        "x44"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Unical Aviation",
+      "value": null,
+      "body": "旗下 Satair 買下二手航材商，拆解退役飛機取得可用零件，金額未公布。",
+      "src": [
+        "x45",
+        "x1"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "空中巴士的碳排有 99% 以上來自賣出去的飛機日後燒掉的油，工廠與自家飛行只占很小一塊。公司目標是 2030 年把自身排放比 2015 年減少 63%。",
+    "items": [
+      {
+        "label": "2025 年自身排放（範疇一加二）",
+        "value": "61.5 萬公噸",
+        "note": "市場基礎，2030 年目標 47.3 萬公噸",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "label": "2025 年交出產品的終身排放",
+        "value": "4.93 億公噸",
+        "note": "範疇三，假設未來永續燃油會增加",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "label": "新客機每人每公里排碳",
+        "value": "60.6 公克",
+        "note": "2025 年交付的客機",
+        "src": [
+          "x46"
+        ]
+      },
+      {
+        "label": "2025 年總用電與燃料",
+        "value": "38.9 億度",
+        "note": "其中約三成二來自再生能源",
+        "src": [
+          "x1"
+        ]
+      },
+      {
+        "label": "自家用的永續航空燃油比例",
+        "value": "21%",
+        "note": "全球航空業 2025 年只有 0.6%",
+        "src": [
+          "x1"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "空中巴士到底是哪一國的公司？",
+      "a": "登記在荷蘭，總部在法國土魯斯旁，股票在巴黎、法蘭克福與西班牙掛牌。法國與德國政府各持約 11%，西班牙約 4%。員工也分散：法國與德國各約 6 萬人，英國與西班牙各約 1.4 萬人。它從 1970 年起就是多國合組，所以很難說屬於哪一國。",
+      "src": [
+        "x1",
+        "x7",
+        "x8"
+      ]
+    },
+    {
+      "q": "訂了飛機為什麼要等好幾年？",
+      "a": "訂單太多，零件太少。2026 年 11 月底還有 9,366 架沒交，以一年約 800 架的速度要十年以上才交得完。最缺的是引擎：空中巴士指普惠沒有交足約定的數量，做好的新飛機只好停在廠區等。其他零件晚到，也會卡住整架飛機。",
+      "src": [
+        "x32",
+        "x54",
+        "x55"
+      ]
+    },
+    {
+      "q": "A380 那麼大，為什麼停產？",
+      "a": "買的人太少。最大客戶阿聯酋航空 2019 年檢討機隊，以飛機與引擎技術進步為由，把訂單從 162 架減到 123 架，改訂 70 架較小的機型。其他航空公司也沒有新訂單，空中巴士就決定收掉，2021 年底交出第 251 架後停產。",
+      "src": [
+        "x47",
+        "x48"
+      ]
+    },
+    {
+      "q": "線傳飛控會不會跟飛行員搶著飛？",
+      "a": "平常照側桿的動作飛，只有快要失速、超速或傾斜太大時才會擋。感測器失效時，保護會減少，要靠飛行員判斷。2009 年法航 447 空難就牽涉空速管結冰、讀數不可靠，法國法院 2026 年認定空中巴士低估風險，公司已上訴。",
+      "src": [
+        "x17",
+        "x18",
+        "x19",
+        "x59"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "為了躲橄欖球賽，首飛延一天",
+      "body": "A320 原訂 1987 年 2 月 21 日週六首飛，剛好撞上幾場重要的橄欖球賽。公司怕媒體不來，改成隔天才飛。",
+      "src": [
+        "x50"
+      ]
+    },
+    {
+      "title": "每架空中巴士都先坐過波音",
+      "body": "早期運機身的大肚飛機 Super Guppy，是拿波音 1940 年代的客機改的。業界開玩笑說，空中巴士第一次飛都靠波音的翅膀。",
+      "src": [
+        "x51"
+      ]
+    },
+    {
+      "title": "鯨魚笑臉是員工票選的",
+      "body": "運輸機 BelugaXL 機頭畫了白鯨的眼睛與笑容，由近 2.1 萬名員工投票選出。六架都只在公司的工廠之間飛。",
+      "src": [
+        "x52"
+      ]
+    },
+    {
+      "title": "總組裝只占 4% 的工作量",
+      "body": "第一架 A300 的機身段送到土魯斯前，管線與設備都已裝好。組裝線上的工作，包含最後地面測試，不到全部的 4%。",
+      "src": [
+        "x49"
+      ]
+    },
+    {
+      "title": "免費借四架，借出美國市場",
+      "body": "1977 年，空中巴士讓美國東方航空免費試飛四架 A300 半年。對方總裁是阿波羅 8 號指揮官，隔年訂了 23 架。",
+      "src": [
+        "x58",
+        "x53"
+      ]
+    }
+  ],
+  "sources": {
+    "x1": {
+      "title": "Report of the Board of Directors 2025",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2026-02/airbus_se_report_of_the_board_of_directors_fy_2025_1.pdf",
+      "date": "2026-02-18"
+    },
+    "x2": {
+      "title": "Airbus SE Financial Statements 2025",
+      "publisher": "Airbus（德國聯邦議院遊說登記處存檔）",
+      "url": "https://www.lobbyregister.bundestag.de/media/8c/58/788507/airbus_fy_2025_financial_statements.pdf",
+      "date": "2026-02-18"
+    },
+    "x3": {
+      "title": "Airbus Annual Report 2023",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2024-03/Airbus-Annual-Report-2023.pdf",
+      "date": "2024-03"
+    },
+    "x4": {
+      "title": "Euro foreign exchange reference rates: US dollar, annual average（EXR.A.USD.EUR.SP00.A）",
+      "publisher": "歐洲央行",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.USD.EUR.SP00.A?format=csvdata",
+      "date": null
+    },
+    "x5": {
+      "title": "Airbus in France",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-france",
+      "date": null
+    },
+    "x6": {
+      "title": "Airbus in Germany",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-germany",
+      "date": null
+    },
+    "x7": {
+      "title": "Airbus in the United Kingdom",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-the-united-kingdom",
+      "date": null
+    },
+    "x8": {
+      "title": "Airbus in Spain",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-spain",
+      "date": null
+    },
+    "x9": {
+      "title": "Airbus in Canada",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-americas/airbus-in-canada",
+      "date": null
+    },
+    "x10": {
+      "title": "Airbus in China",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-asia-pacific/airbus-in-china",
+      "date": null
+    },
+    "x11": {
+      "title": "Airbus in India",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-asia-pacific/airbus-in-india",
+      "date": null
+    },
+    "x12": {
+      "title": "Working at Airbus in the United States",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/careers/life-at-airbus/working-here/working-at-airbus-in-the-us",
+      "date": null
+    },
+    "x13": {
+      "title": "Airbus Invests in Broughton, U.K. Site, Supports Global Wing Production Ramp-Up",
+      "publisher": "CompositesWorld",
+      "url": "https://www.compositesworld.com/news/airbus-invests-in-broughton-uk-site-supports-global-wing-production-ramp-up",
+      "date": "2026"
+    },
+    "x14": {
+      "title": "A320: Airbus boosts production with a second assembly line in Toulouse",
+      "publisher": "Air Journal",
+      "url": "https://www.air-journal.fr/en/2026-06-16-a320-airbus-boosts-production-with-a-second-assembly-line-in-toulouse-5282986.html",
+      "date": "2026-06-16"
+    },
+    "x15": {
+      "title": "Airbus expands operations at its Kinston, North Carolina facility",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-expands-operations-at-its-kinston-north-carolina-facility",
+      "date": "2026-12-15"
+    },
+    "x16": {
+      "title": "A220-500: Ottawa is pressing Airbus to launch a longer version of the aircraft",
+      "publisher": "Air Journal",
+      "url": "https://www.air-journal.fr/en/2026-12-11-a220-500-ottawa-is-pressing-airbus-to-launch-a-longer-version-of-the-aircraft-whilst-its-customers-airasia-and-airbaltic-are-struggling-5280540.html",
+      "date": "2026-12-11"
+    },
+    "x17": {
+      "title": "Airbus Fly-by-Wire: A Process Toward Total Dependability（25th ICAS Congress）",
+      "publisher": "Airbus 工程師 Traverse、Lacaze、Souyris（ICAS）",
+      "url": "https://icas.org/ICAS_ARCHIVE/ICAS2006/PAPERS/050.PDF",
+      "date": "2006"
+    },
+    "x18": {
+      "title": "Safety innovation #7: Flight envelope protection",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/stories/2023-02-safety-innovation-7-flight-envelope-protection",
+      "date": "2023-02"
+    },
+    "x19": {
+      "title": "ANALYSIS: How A320 changed the world for commercial pilots",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/analysis/analysis-how-a320-changed-the-world-for-commercial-pilots/122976.article",
+      "date": "2017-02-20"
+    },
+    "x20": {
+      "title": "Airbus issues major A320 recall after flight control incident",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2025/11/28/airbus-issues-major-a320-recall-after-flight-control-incident",
+      "date": "2025-11-28"
+    },
+    "x21": {
+      "title": "Airbus A350F Freighter Begins Flight Testing",
+      "publisher": "CompositesWorld",
+      "url": "https://www.compositesworld.com/news/airbus-a350f-freighter-begins-flight-testing",
+      "date": "2026-09-30"
+    },
+    "x22": {
+      "title": "Airbus A350 - program supplier guide",
+      "publisher": "Airframer",
+      "url": "https://www.airframer.com/program/a350",
+      "date": null
+    },
+    "x23": {
+      "title": "Largest-ever civil aircraft composite part: A350-1000 wingskin",
+      "publisher": "CompositesWorld",
+      "url": "https://compositesworld.com/articles/largest-ever-civil-aircraft-composite-part-a350-1000-wingskin",
+      "date": "2015-09-30"
+    },
+    "x24": {
+      "title": "ZEROe: our hydrogen-powered aircraft",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/innovation/energy-transition/hydrogen/zeroe-our-hydrogen-powered-aircraft",
+      "date": null
+    },
+    "x25": {
+      "title": "Airbus confirms feasibility of 100-seat ZEROe hydrogen fuel cell aircraft concept",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/air-transport/airbus-confirms-feasibility-of-100-seat-zeroe-hydrogen-fuel-cell-aircraft-concept/166719.article",
+      "date": "2026-03-19"
+    },
+    "x26": {
+      "title": "Airbus and MTU Aero Engines to create a joint venture to develop a fully electric hydrogen fuel cell engine",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2026-07-airbus-and-mtu-aero-engines-to-create-a-joint-venture-to-develop-a-fully-electric-hydrogen-fuel-cell",
+      "date": "2026-07-07"
+    },
+    "x27": {
+      "title": "Aircraft Manager (d/f/m)，Airbus Aerostructures 漢堡職缺",
+      "publisher": "德國聯邦就業局",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-990876139-S",
+      "date": null
+    },
+    "x28": {
+      "title": "Technical Services Engineer (d/f/m)，Airbus Operations 職缺",
+      "publisher": "德國聯邦就業局",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-990824196-S",
+      "date": null
+    },
+    "x29": {
+      "title": "Working at Airbus in the UK",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/careers/life-at-airbus/working-here/working-at-airbus-in-the-uk",
+      "date": null
+    },
+    "x30": {
+      "title": "Investing in your future: Benefits",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/careers/benefits",
+      "date": null
+    },
+    "x31": {
+      "title": "Airbus backs down on return to office after protests, sources say",
+      "publisher": "路透（CP24）",
+      "url": "https://www.cp24.com/news/world/2026/08/21/airbus-backs-down-on-return-to-office-after-protests-sources-say/",
+      "date": "2026-08-21"
+    },
+    "x32": {
+      "title": "Airbus And Boeing Report November 2026 Commercial Aircraft Orders and Deliveries",
+      "publisher": "Forecast International",
+      "url": "https://flightplan.forecastinternational.com/2026/12/11/airbus-and-boeing-report-november-2026-commercial-aircraft-orders-and-deliveries/",
+      "date": "2026-12-11"
+    },
+    "x33": {
+      "title": "With no American engines available, the C919 is making slow progress",
+      "publisher": "Air Journal",
+      "url": "https://www.air-journal.fr/en/2026-11-27-with-no-american-engines-available-the-c919-is-making-slow-progress-5280558.html",
+      "date": "2026-11-27"
+    },
+    "x34": {
+      "title": "Embraer commercial jet deliveries rise 10% in third quarter",
+      "publisher": "Air Data News",
+      "url": "https://www.airdatanews.com/embraer-commercial-jet-deliveries-rise-10-in-third-quarter/",
+      "date": "2026-10-02"
+    },
+    "x35": {
+      "title": "Canada's champion: How the A220 has adapted under Airbus ownership",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/archive/2026/07/canadas-champion-how-the-a220-has-adapted-under-airbus-ownership/",
+      "date": "2026-07-14"
+    },
+    "x36": {
+      "title": "Leonardo Maintains Growth Trajectory for All Segments",
+      "publisher": "AIN Online",
+      "url": "https://backend.ainonline.com/aviation-news/business-aviation/2026-03-10/leonardo-maintains-growth-trajectory-all-segments",
+      "date": "2026-03-10"
+    },
+    "x37": {
+      "title": "Airbus, Leonardo and Thales Press Brussels to Clear 'Project Bromo'",
+      "publisher": "Grosswald",
+      "url": "https://www.grosswald.org/europe-space-merger-project-bromo-airbus-leonardo-thales-ohb-opposition/",
+      "date": "2026-06-24"
+    },
+    "x38": {
+      "title": "Germany, France abandon joint FCAS fighter after industry deadlock",
+      "publisher": "AeroTime",
+      "url": "https://www.aerotime.aero/articles/germany-france-abandon-joint-fcas-fighter",
+      "date": "2026-06-08"
+    },
+    "x39": {
+      "title": "EADS gets control of Airbus",
+      "publisher": "AFP（Dawn）",
+      "url": "https://www.dawn.com/news/214735",
+      "date": "2006-10-14"
+    },
+    "x40": {
+      "title": "Airbus takes 75% of A220 programme as Bombardier exits",
+      "publisher": "FlightGlobal",
+      "url": "https://flightglobal.com/news/airbus-takes-75-of-a220-programme-as-bombardier-exits/136722.article",
+      "date": "2020-02-13"
+    },
+    "x41": {
+      "title": "Astrium + Vizada: acquisition completed",
+      "publisher": "SatNews",
+      "url": "https://satnews.com/2011/12/19/astrium-vizada-acquiring-minds-wish-to-know-2/",
+      "date": "2011-12-19"
+    },
+    "x42": {
+      "title": "Apax Partners Closes Marlink Acquisition",
+      "publisher": "Via Satellite",
+      "url": "https://www.satellitetoday.com/connectivity/2016/06/03/apax-partners-closes-marlink-acquisition/",
+      "date": "2016-06-03"
+    },
+    "x43": {
+      "title": "Airbus and Safran finalise acquisition of troubled strategic parts firm Aubert & Duval",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/airframers/2023/04/airbus-and-safran-finalise-acquisition-of-troubled-strategic-parts-firm-aubert-duval/",
+      "date": "2023-04-28"
+    },
+    "x44": {
+      "title": "Airbus completes acquisition of Spirit AeroSystems' sites",
+      "publisher": "Airbus（ADS Group 轉載）",
+      "url": "https://www.adsgroup.org.uk/knowledge/industry-member-news/airbus-completes-acquisition-of-spirit-aerosystems-sites/",
+      "date": "2025-12-08"
+    },
+    "x45": {
+      "title": "Satair finalises acquisition of Unical Aviation and ecube",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2026-05-satair-finalises-acquisition-of-unical-aviation-and-ecube",
+      "date": "2026-05-11"
+    },
+    "x46": {
+      "title": "Airbus Annual Review 2025",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/sites/default/files/2026-04/airbus_annual_review.pdf",
+      "date": "2026-04"
+    },
+    "x47": {
+      "title": "Airbus A380",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Airbus_A380",
+      "date": null
+    },
+    "x48": {
+      "title": "Airbus scraps A380 superjumbo",
+      "publisher": "RTÉ",
+      "url": "https://www.rte.ie/news/business/2019/0214/1029501-airbus-a380-superjumbo/",
+      "date": "2019-02-14"
+    },
+    "x49": {
+      "title": "28 October, 50th anniversary of the first flight of Airbus' first aircraft, the A300",
+      "publisher": "Airbus（Aviation24.be 轉載）",
+      "url": "https://www.aviation24.be/manufacturers/airbus/airbus-a300/28-october-50th-anniversary-of-the-first-flight-of-airbus-first-aircraft-the-a300/amp/",
+      "date": "2022-10-28"
+    },
+    "x50": {
+      "title": "Airbus A320: A medium-haul bestseller for almost 40 years",
+      "publisher": "AEROREPORT（MTU）",
+      "url": "https://aeroreport.de/en/good-to-know/airbus-a320-a-medium-haul-bestseller-for-almost-40-years",
+      "date": "2025-11-13"
+    },
+    "x51": {
+      "title": "How Airbus has optimised its Beluga operation",
+      "publisher": "FlightGlobal",
+      "url": "https://flightglobal.com/aerospace/how-airbus-has-optimised-its-beluga-operation/137185.article",
+      "date": "2020-03-11"
+    },
+    "x52": {
+      "title": "BelugaXL: An iconic aircraft for oversized cargo",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/products-services/commercial-aircraft/freighter-family/belugaxl",
+      "date": null
+    },
+    "x53": {
+      "title": "Airbus founding father and visionary, Roger Béteille, passes away",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/882edb9a72485d0b8dca410ee34e91ca_EN-Roger-B%C3%A9teille-obituary-notice.pdf",
+      "date": "2019-06-25"
+    },
+    "x54": {
+      "title": "Airbus to launch legal claim against Pratt & Whitney over GTF delays",
+      "publisher": "Aerospace Global News",
+      "url": "https://aerospaceglobalnews.com/news/airbus-pratt-whitney-gtf-engine-delays-legal-claim/",
+      "date": "2026-03-19"
+    },
+    "x55": {
+      "title": "How long does it take Airbus to build an A320neo?",
+      "publisher": "Aerospace Global News",
+      "url": "https://aerospaceglobalnews.com/news/how-long-build-airbus-a320-neo",
+      "date": "2026-08-29"
+    },
+    "x56": {
+      "title": "Airbus concludes first tranche of multi-year share buyback programme",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-concludes-first-tranche-of-multi-year-share-buyback-programme",
+      "date": "2026-12-28"
+    },
+    "x58": {
+      "title": "12/13/1977: Eastern Airlines Introduces the A300 in the US",
+      "publisher": "Airways Magazine",
+      "url": "https://www.airwaysmag.com/new-post/eastern-introduces-a300-us",
+      "date": "2026-12-08"
+    },
+    "x59": {
+      "title": "AF447: Paris Court of Appeal finds Airbus and Air France guilty of manslaughter",
+      "publisher": "Air Journal",
+      "url": "https://www.air-journal.fr/en/2026-05-22-af447-paris-court-of-appeal-finds-airbus-and-air-france-guilty-of-manslaughter-5283260.html",
+      "date": "2026-05-22"
+    },
+    "x61": {
+      "title": "2025 Hexcel Annual Report",
+      "publisher": "Hexcel",
+      "url": "https://investors.hexcel.com/files/doc_financials/2025/ar/2025-Hexcel-Annual-Report.pdf",
+      "date": "2026"
+    },
+    "x62": {
+      "title": "The A350 XWB – Advanced Materials and Design",
+      "publisher": "AZoM",
+      "url": "https://www.azom.com/article.aspx?ArticleID=7858",
+      "date": null
+    },
+    "x63": {
+      "title": "Working at Airbus in France",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/careers/life-at-airbus/working-here/working-at-airbus-in-france",
+      "date": null
+    },
+    "x60": {
+      "title": "華航與空巴簽約增購五架空中巴士 A350-1000 客機",
+      "publisher": "時報資訊（旺得富）",
+      "url": "https://wantrich.chinatimes.com/news/20251219900419-420101",
+      "date": "2025-12-19"
+    }
+  }
+}

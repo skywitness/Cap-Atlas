@@ -119,7 +119,7 @@
     {"name": "Threads", "tag": "文字社群", "body": "2023 年 7 月推出的文字型社群，直接對打 X（原 Twitter）。Zuckerberg 在 2026 年 10 月法說會上說，Threads 的月活躍用戶已經超過 X，但沒有公布最新人數。", "stat": null, "src": ["wiki", "call"]},
     {"name": "Muse", "tag": "個人 AI 代理", "body": "2026 年 9 月在美國推出，能替用戶瀏覽網頁、填表、購物與議價，寄信或付款前會先請人確認。每人有一台專屬的雲端虛擬機。超過四分之一的用戶拿它購物，平均每筆超過 200 美元。", "stat": {"value": "1,000 萬人以上", "label": "美加啟用人數（2026-10）"}, "src": ["muse", "call"]},
     {"name": "Muse 系列模型", "tag": "大型語言模型", "body": "取代 Llama 的新一代模型。能力最強的 Muse Wonder 2026 年 10 月推出，不公開權重；Muse Spark Open 與小型的 Muse Glimmer 則可下載自行執行。它們驅動 Meta AI 助理，也以 API 賣給開發者。", "stat": {"value": "8,160 億", "label": "Muse Spark Open 參數量"}, "src": ["wonder", "sparkopen", "glimmer"]},
-    {"name": "Ray-Ban Meta 等 AI 眼鏡", "tag": "穿戴裝置", "body": "與眼鏡集團依視路陸遜梯卡合作，鏡框內有相機、麥克風與 Meta AI。對方公布 2025 年賣出超過 700 萬副。2026 年底前款式將超過 100 種。荷蘭法院 12 月以隱私為由下令停售。", "stat": {"value": "700 萬副以上", "label": "2025 年銷量"}, "src": ["glasses", "connect", "dutch"]},
+    {"name": "Ray-Ban Meta 等 AI 眼鏡", "tag": "穿戴裝置", "body": "與眼鏡集團依視路陸遜梯卡合作，鏡框內有相機、麥克風與 Meta AI。對方公布 2025 年賣出超過 700 萬副。公司原訂 2026 年底前款式超過 100 種。荷蘭法院 12 月以隱私為由下令停售。", "stat": {"value": "700 萬副以上", "label": "2025 年銷量"}, "src": ["glasses", "connect", "dutch"]},
     {"name": "Meta VR Glasses 與 Quest", "tag": "虛擬實境", "body": "2026 年 9 月發表的 VR 眼鏡重約 100 公克，主打看電影、球賽與當工作螢幕。Zuckerberg 說往後只在有重大突破時才推新的 VR 裝置，Reality Labs 的虧損預計 2027 年縮小到約 150 億美元。", "stat": {"value": "約 100 公克", "label": "VR 眼鏡重量"}, "src": ["connect", "call"]},
     {"name": "MTIA", "tag": "自研 AI 晶片", "body": "Meta 與博通共同開發的 AI 晶片，用來排序內容、推薦廣告與跑生成式 AI。2026 年 3 月公布 300、400、450、500 四代，約每半年換一代，已部署數十萬顆。", "stat": {"value": "1 GW 以上", "label": "與博通的首期承諾"}, "src": ["mtia", "avgo"]}
   ],

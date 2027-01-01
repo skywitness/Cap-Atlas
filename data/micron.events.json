@@ -1,0 +1,128 @@
+[
+  {
+    "date": "2027-01-14",
+    "title": "線上召開年度股東會",
+    "body": "選出 8 名董事，並表決高層薪酬、員工認股計畫修正案和兩項股東提案。2026 年 11 月 18 日收盤時有持股的人可投票。",
+    "kind": "活動",
+    "pic": "megaphone",
+    "sure": "確定",
+    "src": {
+      "title": "2026 Proxy Statement",
+      "publisher": "美光",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2026/ar/2026-Micron-Proxy-Statement.pdf",
+      "date": "2026-11-24"
+    }
+  },
+  {
+    "date": "2027-01",
+    "title": "桃園 515 名員工領第一次季度分潤",
+    "body": "自救會 2026 年 12 月 17 日與公司談成，適用新的分潤制度，代表說 1 月發放。桃園工會本身的調解則已破局。",
+    "kind": "人事",
+    "pic": "redenvelope",
+    "sure": "報導",
+    "src": {
+      "title": "美光桃園自救會調解達成協議 515 人適用新獎酬",
+      "publisher": "三立新聞網",
+      "url": "https://www.setn.com/news/1957492",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "date": "2027-03-24",
+    "title": "公布 2027 財年第二季財報",
+    "body": "公司預估營收 680 億美元、上下 15 億，毛利率約 87%。日期是 Wall Street Horizon 依往年推估，美光還沒公告。",
+    "kind": "財報",
+    "pic": "chart",
+    "sure": "報導",
+    "src": {
+      "title": "Micron Earnings Date, Report, Conference Call, Forecasted Dates (MU)",
+      "publisher": "Wall Street Horizon",
+      "url": "https://www.wallstreethorizon.com/micron-earnings-calendar",
+      "date": null
+    }
+  },
+  {
+    "date": "2027-06",
+    "title": "德國法院續審長江存儲專利案",
+    "body": "慕尼黑法院 6 月與 9 月處理其餘兩項新型專利與一項專利。美光 2026 年 10 月已在前兩項敗訴，正在上訴。",
+    "kind": "法律",
+    "pic": "gavel",
+    "sure": "確定",
+    "src": {
+      "title": "Form 10-K for fiscal year ended September 3, 2026",
+      "publisher": "美光",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2026/ar/2026-Q4-10-K-As-Filed.pdf",
+      "date": "2026-10-09"
+    }
+  },
+  {
+    "date": "2027-H2",
+    "title": "新一代 DRAM 與 400 層 NAND 放量",
+    "body": "1-delta DRAM 會用更多極紫外光曝光；G11 NAND 把兩片晶圓對貼，位元密度約是現在 G9 的兩倍。",
+    "kind": "產品",
+    "pic": "ladder",
+    "sure": "預計",
+    "src": {
+      "title": "Fiscal Q1 2027 Earnings Call Prepared Remarks",
+      "publisher": "美光",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "date": "2027",
+    "title": "波夕新廠產出第一批晶圓（年中）",
+    "body": "愛達荷 ID1 廠 2026 年秋天開始搬入設備。產出後還要幾季才會放大，紐約廠則要等到 2030 年。",
+    "kind": "基礎建設",
+    "pic": "hardhat",
+    "sure": "預計",
+    "src": {
+      "title": "Fiscal Q1 2027 Earnings Call Prepared Remarks",
+      "publisher": "美光",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+      "date": "2026-12-17"
+    }
+  },
+  {
+    "date": "2027",
+    "title": "苗栗銅鑼廠開始大量出貨（年中起）",
+    "body": "2026 年 3 月以 18 億美元向力積電買下，正在改裝成 DRAM 產線，旁邊另蓋一座差不多大的無塵室。",
+    "kind": "基礎建設",
+    "pic": "factory",
+    "sure": "預計",
+    "src": {
+      "title": "Form 10-K for fiscal year ended September 3, 2026",
+      "publisher": "美光",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2026/ar/2026-Q4-10-K-As-Filed.pdf",
+      "date": "2026-10-09"
+    }
+  },
+  {
+    "date": "2027",
+    "title": "下一代 HBM4E 進入量產",
+    "body": "改用 1-gamma 製程的 DRAM 晶粒，也能依客戶需求客製底層晶片。2027 年的 HBM 產能已全部賣完。",
+    "kind": "產品",
+    "pic": "memory",
+    "sure": "預計",
+    "src": {
+      "title": "Form 10-K for fiscal year ended September 3, 2026",
+      "publisher": "美光",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2026/ar/2026-Q4-10-K-As-Filed.pdf",
+      "date": "2026-10-09"
+    }
+  },
+  {
+    "date": "2028",
+    "title": "維吉尼亞廠開始替蘋果做記憶體",
+    "body": "用在蘋果自家的 5G 數據機，是美國首次生產 LPDDR5X。相關合約承諾約 85 億美元，供貨到 2030 年以後。",
+    "kind": "產品",
+    "pic": "phone",
+    "sure": "預計",
+    "src": {
+      "title": "Micron and Apple Expand Partnership with American-made Memory",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+      "date": "2026-12-16"
+    }
+  }
+]

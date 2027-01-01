@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2027-01-14",
+  "title": "公布 2026 年第四季與全年財報",
+  "body": "公司預估第四季利息收入約 280 億美元、費用約 275 億美元。同時會更新 2027 年的利息收入與費用預測。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "確定",
+  "src": {
+   "title": "JPMorganChase to Host Fourth-Quarter and Full-Year 2026 Earnings Call",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-to-host-fourth-quarter-and-full-year-2026-earnings-call",
+   "date": "2026-12-18"
+  }
+ },
+ {
+  "date": "2027-02-12",
+  "title": "回應川普「關戶」訴訟的期限",
+  "body": "銀行要在這天前提出駁回聲請，川普一方 3 月 29 日前回應。他求償 50 億美元，指銀行因政治理由關閉帳戶，銀行否認。",
+  "kind": "法律",
+  "pic": "gavel",
+  "sure": "確定",
+  "src": {
+   "title": "Trump’s JPMorgan suit drops Jamie Dimon as defendant",
+   "publisher": "Banking Dive",
+   "url": "https://www.bankingdive.com/news/trump-jpmorgan-debanking-lawsuit-dimon-dropped-as-defendant/885923/",
+   "date": "2026-12-15"
+  }
+ },
+ {
+  "date": "2027-02-22",
+  "title": "在紐約舉辦投資人日",
+  "body": "各部門主管一次說明策略與目標。上一次投資人日在 2025 年，這是兩位共同總裁 2026 年 6 月上任後的第一場。",
+  "kind": "活動",
+  "pic": "mic",
+  "sure": "確定",
+  "src": {
+   "title": "JPMorganChase Announces 2027 Investor Day",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-announces-2027-investor-day",
+   "date": "2026-06-15"
+  }
+ },
+ {
+  "date": "2027-04-13",
+  "title": "公布第一季財報，財務長隨後換人",
+  "body": "Jeremy Barnum 最後一次以財務長身分主持。之後由在公司待了 20 年的 Bregje de Best 接手，他轉任副董事長到 2028 年初。",
+  "kind": "財報",
+  "pic": "handshake",
+  "sure": "確定",
+  "src": {
+   "title": "JPMorganChase press release, November 17, 2026",
+   "publisher": "JPMorganChase（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000019617/000001961726000407/jpmcpressrelease11172026.htm",
+   "date": "2026-11-17"
+  }
+ },
+ {
+  "date": "2027-H1",
+  "title": "倫敦新總部送出建築申請",
+  "body": "產業媒體說預計 2027 年初送件。大樓約 300 萬平方英尺，容納 1.2 萬人，蓋六年，公司還沒決定是否動工。",
+  "kind": "基礎建設",
+  "pic": "crane2",
+  "sure": "報導",
+  "src": {
+   "title": "First look at JP Morgan’s £3bn Canary Wharf tower",
+   "publisher": "Construction Enquirer",
+   "url": "https://www.constructionenquirer.com/2026/12/11/first-look-at-jp-morgans-3bn-canary-wharf/",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "date": "2027-H1",
+  "title": "美國大銀行共用的存款代幣網路上線",
+  "body": "《華爾街日報》報導，它與花旗、美國銀行、富國等共有的清算所，最快上半年推出，讓存款全天候在銀行之間移動。",
+  "kind": "產品",
+  "pic": "blocks",
+  "sure": "報導",
+  "src": {
+   "title": "JPMorgan, Citi-backed consortium plans to launch tokenized deposit network in early 2027: WSJ",
+   "publisher": "The Block",
+   "url": "https://www.theblock.co/post/403701/jpmorgan-citi-major-banks-tokenized-deposit-network",
+   "date": "2026-06-04"
+  }
+ },
+ {
+  "date": "2027-07-01",
+  "title": "部分系統改用抗量子電腦的加密",
+  "body": "路透引述消息人士，Dimon 對同業執行長說，希望這天前先在部分業務啟用，整體更換不會這麼快完成。",
+  "kind": "基礎建設",
+  "pic": "lock",
+  "sure": "報導",
+  "src": {
+   "title": "JPMorgan targets July 2027 for post-quantum encryption rollout: Report",
+   "publisher": "Crypto Briefing（引述 Reuters）",
+   "url": "https://cryptobriefing.com/jpmorgan-post-quantum-encryption-2027/",
+   "date": "2026-12-18"
+  }
+ },
+ {
+  "date": "2028-01-01",
+  "title": "美國新的銀行資本規定生效",
+  "body": "最大型銀行的核心資本要求合計約降 4.1%，銀行能拿去放款或買回股票的錢會變多。新規定也不再要求最大的銀行算兩套資本比率。",
+  "kind": "政策",
+  "pic": "scale",
+  "sure": "確定",
+  "src": {
+   "title": "Fact Sheet on Draft Final Rules to Modernize the Regulatory Capital Framework",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/fact-sheet-20261210.pdf",
+   "date": "2026-12-10"
+  }
+ },
+ {
+  "date": "2028",
+  "title": "Apple Card 從高盛轉到 Chase",
+  "body": "2026 年 1 月宣布時說約需 24 個月，換算大約 2028 年初。估計有 200 多億美元餘額移轉，仍走萬事達卡網路。",
+  "kind": "交易",
+  "pic": "card",
+  "sure": "預計",
+  "src": {
+   "title": "Chase to become new issuer of Apple Card",
+   "publisher": "JPMorganChase",
+   "url": "https://www.jpmorganchase.com/newsroom/press-releases/2026/chase-to-become-new-issuer-of-apple-card",
+   "date": "2026-01-07"
+  }
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "date": "2027-01",
+  "title": "德州 Shackelford 園區開始交付",
+  "body": "公司說最後一張許可已到手，1 月起交付輝達 Vera Rubin 算力。蓋得快不快，直接決定營收何時入帳。",
+  "kind": "基礎建設",
+  "pic": "datacenter",
+  "sure": "預計",
+  "src": {
+   "title": "Oracle Q2 FY2027 Earnings Call Corrected Transcript",
+   "publisher": "Oracle 投資人關係",
+   "url": "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf",
+   "date": "2026-12-14"
+  }
+ },
+ {
+  "date": "2027-03-11",
+  "title": "公布 2027 財年第三季財報",
+  "body": "公司預估營收年增 36% 至 40%，調整後每股盈餘 2.03 至 2.11 美元。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "確定",
+  "src": {
+   "title": "Oracle Q2 FY2027 Earnings Call Corrected Transcript",
+   "publisher": "Oracle 投資人關係",
+   "url": "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf",
+   "date": "2026-12-14"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "開始出租 Google 的 TPU 晶片",
+  "body": "客戶在輝達之外多一種 AI 晶片可租。公司說 2027 年上線，之後分好幾年擴量。",
+  "kind": "產品",
+  "pic": "chip",
+  "sure": "預計",
+  "src": {
+   "title": "Oracle Brings Google TPUs to Oracle Cloud Infrastructure",
+   "publisher": "Oracle",
+   "url": "https://www.oracle.com/news/announcement/ai-world-oracle-brings-google-tpus-to-oracle-cloud-infrastructure-2026-10-27/",
+   "date": "2026-10-27"
+  }
+ },
+ {
+  "date": "2027-Q3",
+  "title": "密西根 Saline 機房開始交付",
+  "body": "公司說許可已齊，2027 年夏天起交付。三棟機房由甲骨文與 Related Digital 等合作興建。",
+  "kind": "基礎建設",
+  "pic": "crane",
+  "sure": "預計",
+  "src": {
+   "title": "Oracle Q2 FY2027 Earnings Call Corrected Transcript",
+   "publisher": "Oracle 投資人關係",
+   "url": "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf",
+   "date": "2026-12-14"
+  }
+ },
+ {
+  "date": "2027-10-18",
+  "title": "舉辦 Oracle AI World 大會",
+  "body": "10 月 18 至 21 日在拉斯維加斯舉行。雲端與資料庫的新產品通常在這裡發表。",
+  "kind": "活動",
+  "pic": "megaphone",
+  "sure": "確定",
+  "src": {
+   "title": "Oracle AI World 2027",
+   "publisher": "Oracle",
+   "url": "https://www.oracle.com/ai-world/",
+   "date": null
+  }
+ },
+ {
+  "date": "2028-H1",
+  "title": "現金流力拚轉正",
+  "body": "公司目標是在 2028 財年下半年，也就是 2027 年 12 月到 2028 年 5 月，自由現金流轉正。",
+  "kind": "財報",
+  "pic": "coins",
+  "sure": "預計",
+  "src": {
+   "title": "Oracle Q2 FY2027 Earnings Call Corrected Transcript",
+   "publisher": "Oracle 投資人關係",
+   "url": "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf",
+   "date": "2026-12-14"
+  }
+ }
+]

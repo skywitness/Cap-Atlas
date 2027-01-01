@@ -1,0 +1,1122 @@
+{
+ "slug": "cht",
+ "sites": {
+  "intro": "人和設備幾乎都在台灣：總部在台北，研發在桃園楊梅，國際海纜從淡水、頭城、枋山三個海邊小鎮上岸。機房原本集中在雙北與桃園，現在往電力較足的中南部移。海外據點跟著台商走，近年新開在鳳凰城、德州、德勒斯登和吉隆坡。",
+  "items": [
+   {
+    "name": "中華電信總部",
+    "city": "台北",
+    "country": "台灣",
+    "lat": 25.037,
+    "lng": 121.519,
+    "kind": "總部",
+    "body": "在信義路一段。2024 年就是從這裡連到東京近郊的 NTT 研究所，接通台日全光網路。",
+    "src": [
+     "xf20",
+     "xntt"
+    ]
+   },
+   {
+    "name": "電信研究院",
+    "city": "桃園楊梅",
+    "country": "台灣",
+    "lat": 24.95,
+    "lng": 121.17,
+    "kind": "研發",
+    "body": "研究 5G、雲端、資安與衛星網管。2025 年集團研發費用 1.4 億美元，占營收 1.8%。",
+    "src": [
+     "xar25",
+     "xf20",
+     "xtasti"
+    ]
+   },
+   {
+    "name": "板橋雲端資料中心",
+    "city": "新北板橋",
+    "country": "台灣",
+    "lat": 25.005,
+    "lng": 121.46,
+    "kind": "資料中心",
+    "body": "2016 年啟用，耗資新台幣 130 億元、蓋了 8 年，機櫃超過 4,000 座，先鎖定要搶快下單的證券商。",
+    "src": [
+     "xbq"
+    ]
+   },
+   {
+    "name": "崙坪 AI 資料中心園區",
+    "city": "桃園",
+    "country": "台灣",
+    "lat": 24.99,
+    "lng": 121.16,
+    "kind": "資料中心",
+    "body": "2026 年 8 月啟用，最大可供應 36 MW，主要給已簽約的大型雲端業者，推出就訂滿。",
+    "src": [
+     "xq2",
+     "xpeople",
+     "xsold"
+    ]
+   },
+   {
+    "name": "台中 AI 資料中心",
+    "city": "台中",
+    "country": "台灣",
+    "lat": 24.16,
+    "lng": 120.65,
+    "kind": "資料中心",
+    "body": "興建中。台灣證券交易所的專屬備援中心會設在這裡，預計 2029 年完成。",
+    "src": [
+     "xtwse",
+     "xchief"
+    ]
+   },
+   {
+    "name": "是方虎尾 AI 資料中心",
+    "city": "雲林虎尾",
+    "country": "台灣",
+    "lat": 23.71,
+    "lng": 120.43,
+    "kind": "資料中心",
+    "body": "子公司是方電訊的新機房，2026 年 10 月動工、2028 年啟用，才開工預約就超過五成。",
+    "src": [
+     "xaidc3",
+     "xchief"
+    ]
+   },
+   {
+    "name": "淡水海纜站",
+    "city": "新北淡水",
+    "country": "台灣",
+    "lat": 25.18,
+    "lng": 121.42,
+    "kind": "海纜站",
+    "body": "國際海纜上岸的地方之一，連往馬祖東引的台馬二號也從這裡出海。",
+    "src": [
+     "xbnc",
+     "xpts"
+    ]
+   },
+   {
+    "name": "頭城海纜站",
+    "city": "宜蘭頭城",
+    "country": "台灣",
+    "lat": 24.86,
+    "lng": 121.82,
+    "kind": "海纜站",
+    "body": "東北角的國際海纜站。連到美國加州的 E2A 海纜，預計 2028 年下半年在這裡上岸。",
+    "src": [
+     "xbnc",
+     "xasn"
+    ]
+   },
+   {
+    "name": "枋山衛星與海纜站",
+    "city": "屏東枋山",
+    "country": "台灣",
+    "lat": 22.25,
+    "lng": 120.65,
+    "kind": "海纜站",
+    "body": "台灣最南邊的國際海纜站，也有衛星天線。2006 年恆春地震震斷附近多條海纜。",
+    "src": [
+     "xbnc",
+     "xpts"
+    ]
+   },
+   {
+    "name": "中華精測",
+    "city": "桃園平鎮",
+    "country": "台灣",
+    "lat": 24.94,
+    "lng": 121.21,
+    "kind": "生產",
+    "body": "集團裡的製造業子公司，做晶片測試用的電路板與零件，因 AI 需求已啟動新廠建置。",
+    "src": [
+     "xar25",
+     "xpeople"
+    ]
+   },
+   {
+    "name": "鳳凰城辦公室",
+    "city": "亞利桑那州鳳凰城",
+    "country": "美國",
+    "lat": 33.69,
+    "lng": -112.1,
+    "kind": "辦公室",
+    "body": "2025 年開設，同年也在德州設點，就近服務到美國設廠的台灣客戶。",
+    "src": [
+     "xar25"
+    ]
+   },
+   {
+    "name": "德國子公司",
+    "city": "德勒斯登",
+    "country": "德國",
+    "lat": 51.05,
+    "lng": 13.74,
+    "kind": "辦公室",
+    "body": "歐洲的據點，設在德國東部的半導體重鎮，支援在當地設廠的客戶。",
+    "src": [
+     "xar25"
+    ]
+   },
+   {
+    "name": "新加坡子公司",
+    "city": "新加坡",
+    "country": "新加坡",
+    "lat": 1.298,
+    "lng": 103.854,
+    "kind": "辦公室",
+    "body": "2008 年成立，提供海纜專線與企業網路，也是進軍東南亞的基地。",
+    "src": [
+     "xar25",
+     "xf20"
+    ]
+   },
+   {
+    "name": "馬來西亞子公司",
+    "city": "吉隆坡",
+    "country": "馬來西亞",
+    "lat": 3.16,
+    "lng": 101.72,
+    "kind": "辦公室",
+    "body": "2025 年 6 月透過新加坡公司成立，替當地台商與企業做資通訊工程。",
+    "src": [
+     "xar25",
+     "xf20"
+    ]
+   },
+   {
+    "name": "日本子公司",
+    "city": "東京",
+    "country": "日本",
+    "lat": 35.62,
+    "lng": 139.72,
+    "kind": "辦公室",
+    "body": "2008 年成立，賣國際專線、企業網路與資通訊整合。2024 年起台日之間多了全光網路。",
+    "src": [
+     "xar25",
+     "xar08",
+     "xntt"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "海底電纜",
+   "tag": "國際網路",
+   "lead": "把比頭髮還細的玻璃纖維包進好幾層保護，鋪在海底，光帶著資料跑到對岸。",
+   "body": "電纜最中心是光纖，外面依序包著防水膠、銅管、鋼絲和塑膠外皮。銅管也負責送電，讓每隔一百多公里的放大器補強光訊號。深海沒有人打擾，電纜和花園水管差不多粗，直接躺在海床上；靠岸的淺海怕船錨和漁網，要多加鋼絲，再用犁埋進海床約 1.5 到 2 公尺。上岸後接進海纜站，轉到陸地光纖。斷了得派船用鉤子把兩頭撈上來，在船上重新接好，出海一天約新台幣 80 萬元，還要看天氣與排隊。",
+   "why": "台灣對外流量幾乎都靠它。中華電信投資 30 條國際海纜，14 條在台灣上岸，再把頻寬租給雲端和 AI 公司，國際電路營收 2026 年第三季年增 33%。",
+   "diagram": null,
+   "src": [
+    "xwikc",
+    "xtele",
+    "xpts",
+    "xbnc",
+    "xf20",
+    "xq3"
+   ]
+  },
+  {
+   "name": "全光網路（IOWN）",
+   "tag": "次世代光纖",
+   "lead": "訊號從頭到尾都用光跑，中途不換成電，就像高鐵不停站，又快又穩。",
+   "body": "現在的網路裡，資料每經過一台路由器或交換器，光就要先變成電、處理完再變回光。每換一次都要花一點時間和電力，延遲也忽長忽短。全光網路在兩地之間開一條專用的光波道，中間不再轉換。2024 年 8 月，中華電信和日本 NTT 接通台北到東京近郊約 3,000 公里的線路，單程約 17 毫秒，而且幾乎不抖動。限制是還在投資與建設初期，公司說離明顯營收還有一段時間，目前先用來串接自家在台灣的機房，再往越南等地延伸。",
+   "why": "公司說，AI 機房的投資很難全押在同一個地區。用全光網路把各地機房連成一座，算力就能分散蓋、合起來用，資料也能互相備援。",
+   "diagram": {
+    "type": "compare",
+    "title": "一般光纖網路和全光網路差在哪",
+    "left": {
+     "title": "一般光纖網路",
+     "icon": "router",
+     "points": [
+      "每經一站，光轉電再轉光",
+      "每次轉換都耗時耗電",
+      "延遲忽長忽短"
+     ]
+    },
+    "right": {
+     "title": "全光網路",
+     "icon": "fiber",
+     "points": [
+      "全程走光，中途不轉換",
+      "台北到東京單程約 17 毫秒",
+      "幾乎沒有抖動",
+      "還在投資與建設初期"
+     ]
+    }
+   },
+   "src": [
+    "xntt",
+    "xint",
+    "xpeople",
+    "xnet30"
+   ]
+  },
+  {
+   "name": "多軌道衛星備援",
+   "tag": "衛星通訊",
+   "lead": "海纜或基地台斷了，就改走天上；高度不同的衛星，各有快慢和用途。",
+   "body": "衛星飛得越高，一顆能照到的範圍越大，但訊號來回越久。同步衛星在 35,786 公里高，跟著地球一起轉，天線對準就好；中軌約 8,000 公里，來回約 150 毫秒；低軌約 1,200 公里，最快，但要上百顆接力才不會斷線。中華電信把幾種都買齊，再用自己寫的網管系統自動切換線路。最大限制是頻寬：公司說台灣能用的低軌總頻寬只有 1.2 到 1.6 Gbps，台馬海纜的容量就是它的上千倍，所以衛星只能保住政府、救災和基本通話。",
+   "why": "馬祖斷網後，政府與企業開始編預算買備援。到 2026 年第三季，公司累計簽下超過新台幣 2.5 億元的衛星合約，預期還會往上。",
+   "diagram": {
+    "type": "layers",
+    "title": "從天上到地面的備援線路",
+    "layers": [
+     {
+      "icon": "satellite",
+      "label": "同步衛星",
+      "note": "35,786 公里，ST-2"
+     },
+     {
+      "icon": "dish",
+      "label": "小型同步衛星",
+      "note": "Astranis，專供台灣，2027 年上線"
+     },
+     {
+      "icon": "globe",
+      "label": "中軌衛星",
+      "note": "約 8,000 公里，SES"
+     },
+     {
+      "icon": "rocket",
+      "label": "低軌衛星",
+      "note": "約 1,200 公里，OneWeb"
+     },
+     {
+      "icon": "antenna",
+      "label": "微波與基地台",
+      "note": "台灣到馬祖 12.6 Gbps"
+     }
+    ]
+   },
+   "src": [
+    "xses",
+    "xsesm",
+    "xone",
+    "xint",
+    "xtasti",
+    "xq3",
+    "xtm4",
+    "xitri"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以下適用母公司在台灣的員工，多數比勞動法令寬。工會認為退休金與薪資還不夠，正在談判。有幾項 2026 年才新增或加碼。",
+  "items": [
+   {
+    "cat": "育兒與家庭",
+    "title": "每胎生育補助",
+    "value": "8 萬元",
+    "body": "新台幣，約 2,500 美元。另外 0 到 6 歲子女每年補助 1.2 萬元，2025 年有 3,448 人領到。",
+    "src": [
+     "xben",
+     "xfx"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "帶小孩每天少上班",
+    "value": "1 小時",
+    "body": "家裡有未滿 6 歲孩子，每個工作天可少做 1 小時，薪水照給。夫妻都是員工可以一起用。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "公司辦的幼兒園",
+    "value": "10 處",
+    "body": "在六都設 10 處、共 18 班，收 2 到 6 歲的員工子女，下課後免費延長照顧。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "產假",
+    "value": "91 天",
+    "body": "全薪，含假日。陪產檢及陪產假 2026 年 9 月起從 7 天增加到 14 天。",
+    "src": [
+     "xben",
+     "xvote2"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "做滿 15 年的特休",
+    "value": "30 天",
+    "body": "勞基法是 21 天；滿 7 年就有 21 天。2026 年起新人到職也先給 3 天。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "休假",
+    "title": "生日假與身心調適假",
+    "value": "1+3 天",
+    "body": "2026 年新增。生日當月可休 1 天有薪假；心情需要喘口氣時，有 3 天身心調適假。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "買自家股票有補貼",
+    "value": "30%",
+    "body": "員工每月存錢買公司股票，公司再補三成。2025 年有 95% 的員工參加，集團共投入新台幣 24.2 億元。",
+    "src": [
+     "xf20",
+     "xben"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "退休金實質提撥",
+    "value": "9.75%",
+    "body": "公司把法定 6% 加上持股補貼算在一起，說 2027 年會到 10% 以上。工會要求直接提撥 15%。",
+    "src": [
+     "xvote"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "可以回家鄉上班",
+    "value": null,
+    "body": "各地設有共享辦公室，高雄也有研發據點，想離家近一點的員工可以申請到那裡工作。",
+    "src": [
+     "xf20"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "台灣大哥大",
+   "country": "台灣",
+   "field": "行動、寬頻與企業服務",
+   "body": "營收台灣第二。旗下有電商 momo，2026 年 11 月又把系統整合商精誠併進來，加碼搶企業客戶。",
+   "metric": {
+    "label": "2026 Q3 行動服務營收",
+    "value": "170.5 億元台幣"
+   },
+   "src": [
+    "xtwm",
+    "xncc5g",
+    "xnov"
+   ]
+  },
+  {
+   "name": "遠傳電信",
+   "country": "台灣",
+   "field": "行動與企業服務",
+   "body": "營收是三家中最小，但用戶升級最快。月租用戶一半以上已用 5G，平均每人每月用 51 GB，都比中華電信高。",
+   "metric": {
+    "label": "2026 年 11 月 5G 用戶",
+    "value": "約 399 萬"
+   },
+   "src": [
+    "xncc5g",
+    "xnov"
+   ]
+  },
+  {
+   "name": "凱擘等有線電視業者",
+   "country": "台灣",
+   "field": "家用寬頻與電視",
+   "body": "六大系統商掌握 427 萬有線電視戶的 83.6%，用較低價的寬頻搶家庭客戶，也和手機門號綁在一起賣。",
+   "metric": {
+    "label": "中華電信寬頻接取市占",
+    "value": "54.8%"
+   },
+   "src": [
+    "xar25",
+    "xf20"
+   ]
+  },
+  {
+   "name": "Netflix",
+   "country": "美國",
+   "field": "影視",
+   "body": "搶走看電視的時間，卻也上架在中華電信的 MOD 機上盒裡，既是對手也是夥伴。",
+   "metric": null,
+   "src": [
+    "xf20"
+   ]
+  },
+  {
+   "name": "安碁資訊",
+   "country": "台灣",
+   "field": "資安與機房",
+   "body": "宏碁集團的子公司，中華電信在年報裡把它列為機房與資安兩塊業務的主要對手。",
+   "metric": {
+    "label": "中華電信集團機房市占",
+    "value": "78%"
+   },
+   "src": [
+    "xf20",
+    "xidc78"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "交通部是最大股東。加上郵局、勞退基金等官方單位，2026 年 2 月政府合計約 40.8%，不到一半，所以是民營公司；不過董事長交接時，仍由交通部次長監交。工會也有一席董事。每股投票權相同。",
+  "asOf": "2026-07-11",
+  "items": [
+   {
+    "name": "交通部",
+    "type": "政府",
+    "pct": 35.29,
+    "note": "從 1996 年的全部持股一路釋出"
+   },
+   {
+    "name": "員工持股信託專戶",
+    "type": "內部人",
+    "pct": 3.77,
+    "note": "員工每月存錢買，公司補貼三成"
+   },
+   {
+    "name": "新光人壽",
+    "type": "機構",
+    "pct": 3.44,
+    "note": "2022 年時是 5.53%"
+   },
+   {
+    "name": "國泰人壽",
+    "type": "機構",
+    "pct": 2.53,
+    "note": null
+   },
+   {
+    "name": "美國存託憑證專戶",
+    "type": "機構",
+    "pct": 2.43,
+    "note": "摩根大通代管，紐約交易用"
+   },
+   {
+    "name": "中華郵政",
+    "type": "政府",
+    "pct": 2.06,
+    "note": "國營郵局"
+   },
+   {
+    "name": "新制勞工退休基金",
+    "type": "政府",
+    "pct": 1.92,
+    "note": "政府代管的退休金"
+   },
+   {
+    "name": "國泰台灣 ESG 永續高股息 ETF",
+    "type": "機構",
+    "pct": 1.31,
+    "note": null
+   }
+  ],
+  "src": [
+   "xhold",
+   "xf20",
+   "xchair"
+  ]
+ },
+ "capital": {
+  "intro": "2021 到 2025 年，蓋網路與機房花了約 52 億美元，發給股東約 60 億美元，股利還比投資多。5G 蓋得差不多了，資本支出連四年下降；2026 年公司計畫拉回約 10 億美元，錢改花在海纜、衛星和 AI 機房。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": 1.3,
+    "capex": 12.7,
+    "buyback": null,
+    "dividend": 12.0
+   },
+   {
+    "fy": "FY2022",
+    "rnd": 1.3,
+    "capex": 11.2,
+    "buyback": null,
+    "dividend": 12.0
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 1.2,
+    "capex": 9.9,
+    "buyback": null,
+    "dividend": 11.7
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 1.3,
+    "capex": 9.0,
+    "buyback": null,
+    "dividend": 11.5
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 1.4,
+    "capex": 8.9,
+    "buyback": null,
+    "dividend": 12.4
+   }
+  ],
+  "note": "資本支出是現金流量表的不動產、廠房及設備加無形資產，不含租約，2022 年含向亞太電信買的頻譜。新台幣按各年平均匯率換算。母公司五年間沒有買回庫藏股。",
+  "src": [
+   "xfs22",
+   "xfs23",
+   "xfs24",
+   "xfs25",
+   "xq4",
+   "xfx"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2023",
+   "name": "ST-2 衛星的接班衛星",
+   "value": 2.3,
+   "body": "和新加坡電信合作，合約 1.77 億歐元加 5,100 萬新幣。董事長說預定 2027 年提供服務。",
+   "src": [
+    "xfsq3",
+    "xf20",
+    "xst5",
+    "xg5a"
+   ]
+  },
+  {
+   "year": "2020",
+   "name": "將來銀行",
+   "value": 1.9,
+   "body": "台灣的純網路銀行，2022 年 3 月開業。減資後又增資，目前持股 46%，仍在虧損。",
+   "src": [
+    "xf20",
+    "xfs25",
+    "xfx"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "E2A 跨太平洋海纜",
+   "value": 1.5,
+   "body": "和 SK、軟銀、威訊合資，中華電信出新台幣 46 億元以上，2028 年下半年啟用。",
+   "src": [
+    "xnet30",
+    "xasn",
+    "xfx"
+   ]
+  },
+  {
+   "year": "2025",
+   "name": "Astranis 專屬衛星",
+   "value": 1.15,
+   "body": "訂下一顆只服務台灣的小型同步衛星。原本 2025 年底要發射，一再延後。",
+   "src": [
+    "xfsq3",
+    "xnet30",
+    "xint",
+    "xvia"
+   ]
+  },
+  {
+   "year": "2008",
+   "name": "光世代建設",
+   "value": 0.95,
+   "body": "自己成立的建設公司，把電信局時代留下的土地蓋成房子。2026 年桃園青山段交屋，推高營收。",
+   "src": [
+    "xjd",
+    "xar08",
+    "xfsq3",
+    "xfx"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "IOWN AI 基金",
+   "value": 0.2,
+   "body": "和 NTT、SK 集團、日本政策投資銀行一起投資光通訊與 AI 新創公司。",
+   "src": [
+    "xfsq3",
+    "xiown"
+   ]
+  },
+  {
+   "year": "2006",
+   "name": "是方電訊",
+   "value": 0.09,
+   "body": "花約新台幣 3 億元買下近七成股權。現在是機房主力，讓集團拿下台灣 78% 的市場。",
+   "src": [
+    "xjd",
+    "xidc78",
+    "xfx"
+   ]
+  },
+  {
+   "year": "2007",
+   "name": "神腦國際",
+   "value": null,
+   "body": "買下約 31.5% 股權並拿到過半董事席次。它的門市成為中華電信賣手機、辦門號的主力。",
+   "src": [
+    "xar08",
+    "xjd",
+    "xe10"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "電信公司的碳排幾乎都來自用電。公司的目標是 2030 年碳排比 2020 年少一半、機房全用綠電，2040 年全公司用綠電，2045 年淨零。下面是母公司的數字。",
+  "items": [
+   {
+    "label": "2025 年用電量",
+    "value": "13.1 億度",
+    "note": "灰電 12.2 億度，加綠電 0.9 億度",
+    "src": [
+     "xesg"
+    ]
+   },
+   {
+    "label": "2025 年綠電占比",
+    "value": "6.93%",
+    "note": "2022 年是 1.73%",
+    "src": [
+     "xesg"
+    ]
+   },
+   {
+    "label": "2025 年碳排（範疇一加二）",
+    "value": "59.7 萬公噸",
+    "note": "比 2020 年少 24.5%",
+    "src": [
+     "xesg"
+    ]
+   },
+   {
+    "label": "機房用電的綠電比例",
+    "value": "39.1%",
+    "note": "目標 2030 年達到 100%",
+    "src": [
+     "xesg"
+    ]
+   },
+   {
+    "label": "2025 年簽下的綠電長約",
+    "value": "46 億度",
+    "note": "分 20 年交付",
+    "src": [
+     "xq4",
+     "xf20"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "海底電纜全斷了，台灣會斷網嗎？",
+   "a": "連國外會變得非常慢。台灣有 15 條國際海纜，從好幾個地方上岸，斷一兩條時流量會自動繞路。真的全斷就只剩衛星，低軌總頻寬約 1.2 到 1.6 Gbps，要先留給政府與救災。島內的電話和網路走陸上光纖，不經過海纜。",
+   "src": [
+    "xmoda",
+    "xcable4",
+    "xint"
+   ]
+  },
+  {
+   "q": "中華電信是國營還是民營？",
+   "a": "法律上是民營。政府持股 2005 年 8 月 12 日降到 50% 以下，員工也不再有公務員身分。不過交通部還有 35.29%，是最大股東，加上其他官方單位約四成，所以 2024 年董事長交接時，是由交通部次長監交。",
+   "src": [
+    "xf20",
+    "xhold",
+    "xchair"
+   ]
+  },
+  {
+   "q": "電信公司為什麼會靠賣房子賺錢？",
+   "a": "它手上有不少從電信局時代留下、已經閒置的土地，2008 年成立光世代建設來活化。2026 年第三季桃園大園的預售屋交屋，認列新台幣 49.5 億元，約占那一季年增金額的一半，屬於一次性收入。",
+   "src": [
+    "xjd",
+    "xfsq3",
+    "xq3"
+   ]
+  },
+  {
+   "q": "跨年夜人擠人，手機訊號為什麼沒塞爆？",
+   "a": "2027 年跨年，它事先擴充一千多座基地台、加設近 400 處臨時站點，派出 30 部以上的行動基地台車，近千名工程師盯著流量調整。當晚數據流量是平日的 2.6 倍，全台超過一千萬人同時在線。",
+   "src": [
+    "xnye"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "股東會開到隔天凌晨",
+   "body": "2026 年股東會從早上 9 點開到隔天 3 點 28 分，共 18 小時 28 分，媒體說是台股最長。第二名也是它，發言的多半是員工。",
+   "src": [
+    "xagm"
+   ]
+  },
+  {
+   "title": "神明和歌舞伎隔海同台",
+   "body": "2025 年大阪萬博，台灣的「官將首」和日本「超歌舞伎」分別在兩地表演，靠全光網路同步，看起來像站在同一個舞台。",
+   "src": [
+    "xiown",
+    "xf20"
+   ]
+  },
+  {
+   "title": "電信局旁邊常有郵局",
+   "body": "1949 年 4 月以前，郵政和電信是同一家。分家後，台灣各地的電信門市和郵局，很多到現在還是隔壁鄰居。",
+   "src": [
+    "xpost",
+    "xpost49"
+   ]
+  },
+  {
+   "title": "基地台旁住著穿山甲",
+   "body": "苗栗三義的電信基地緊鄰火炎山保留區，旁邊發現穿山甲挖的覓食洞。2026 年 3 月它成為電信業第一個「保育共生地」。",
+   "src": [
+    "xbio"
+   ]
+  },
+  {
+   "title": "公司歌是陳明章寫的",
+   "body": "歌名叫〈牽一條線〉，由民歌手陳明章創作。電信網路本來就是一條一條線牽起來的。",
+   "src": [
+    "xsong"
+   ]
+  }
+ ],
+ "sources": {
+  "xf20": {
+   "title": "Form 20-F for the year ended December 31, 2025",
+   "publisher": "中華電信（SEC 申報）",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/annual-report/2025/cht-20f-2025_final.pdf?sc_lang=zh-tw",
+   "date": "2026-04"
+  },
+  "xntt": {
+   "title": "Chunghwa Telecom and NTT activate the world's first International IOWN APN between Taiwan and Japan",
+   "publisher": "NTT",
+   "url": "https://group.ntt/en/newsrelease/2024/08/29/240829a.html",
+   "date": "2024-08-29"
+  },
+  "xar25": {
+   "title": "2025 Annual Report（英文年報）",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/annual-report/2025/2025_annual-report_en_v3.pdf?sc_lang=zh-tw",
+   "date": null
+  },
+  "xtasti": {
+   "title": "三大電信齊聚太空年會，搶攻衛星通訊、強化網路韌性",
+   "publisher": "科技新報",
+   "url": "https://finance.technews.tw/2026/11/10/2026-tasti-telecom-operator/",
+   "date": "2026-11-10"
+  },
+  "xbq": {
+   "title": "臺灣第3座世界級機房，中華電信6千坪雲端資料中心啟用",
+   "publisher": "iThome",
+   "url": "https://www.ithome.com.tw/news/107540",
+   "date": null
+  },
+  "xq2": {
+   "title": "中華電信公布 2026 年第二季營運成果",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20260805/cht-operating-results-for-2q26ch0804.pdf?sc_lang=zh-tw",
+   "date": "2026-08-05"
+  },
+  "xpeople": {
+   "title": "AI基建熬出頭　中華電信迎收租潮",
+   "publisher": "民報",
+   "url": "https://www.peoplenews.tw/?p=48119",
+   "date": "2026-08-06"
+  },
+  "xsold": {
+   "title": "中華電崙坪AIDC 推出即完銷",
+   "publisher": "工商時報",
+   "url": "https://www.chinatimes.com/newspapers/20261222000250-260204",
+   "date": "2026-12-22"
+  },
+  "xtwse": {
+   "title": "證交所與中華電簽訂「新建備援資訊中心」合作備忘錄",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260730701761-430201",
+   "date": "2026-07-30"
+  },
+  "xchief": {
+   "title": "是方與中華電拓展跨國 AIDC",
+   "publisher": "經濟日報",
+   "url": "https://money.udn.com/money/story/5607/9827318",
+   "date": "2026-10-21"
+  },
+  "xaidc3": {
+   "title": "瞄準算力出租商機 電信三雄加碼建AIDC",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20261228700065-430502",
+   "date": "2026-12-28"
+  },
+  "xbnc": {
+   "title": "海底電纜——藏在台灣深海的網路護國神山",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/60585/taiwan-submarine-cable",
+   "date": "2020-12-17"
+  },
+  "xpts": {
+   "title": "水面下的台海危機？海底電纜：中國灰色地帶戰略新章",
+   "publisher": "公視 P# 新聞實驗室",
+   "url": "https://news.pts.org.tw/projects/taiwan-submarine-cable/",
+   "date": "2023-07-30"
+  },
+  "xasn": {
+   "title": "E2A Consortium Unveils Next-Generation Submarine Cable Connecting Asia and the United States",
+   "publisher": "Alcatel Submarine Networks",
+   "url": "https://www.asn.com/press-release/e2a-pacifc-submarine-cable/",
+   "date": "2025-03"
+  },
+  "xar08": {
+   "title": "2008 年報（公司沿革）",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/annual-report/2008/2008_980929.pdf?sc_lang=zh-tw",
+   "date": null
+  },
+  "xwikc": {
+   "title": "Submarine communications cable",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Submarine_communications_cable",
+   "date": null
+  },
+  "xtele": {
+   "title": "Submarine Cable FAQs",
+   "publisher": "TeleGeography",
+   "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions",
+   "date": null
+  },
+  "xq3": {
+   "title": "中華電信公布 2026 年第三季營運成果",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20261104/cht-operating-results-for-3q26ch1104.pdf?sc_lang=zh-tw",
+   "date": "2026-11-04"
+  },
+  "xint": {
+   "title": "簡志誠：中華電 啟動次世代通訊布局",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260723700080-430502",
+   "date": "2026-07-23"
+  },
+  "xnet30": {
+   "title": "中華電信HiNet迎30周年 持續聚焦「海地星空」投資",
+   "publisher": "鉅亨網（Yahoo 股市）",
+   "url": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1hinet%E8%BF%8E30%E5%91%A8%E5%B9%B4-%E6%8C%81%E7%BA%8C%E8%81%9A%E7%84%A6-%E6%B5%B7%E5%9C%B0%E6%98%9F%E7%A9%BA-%E6%8A%95%E8%B3%87-113752516.html",
+   "date": "2025-04-24"
+  },
+  "xses": {
+   "title": "How Does Orbital Altitude Affect Satellite Network Performance?",
+   "publisher": "SES",
+   "url": "https://www.ses.com/blog/how-does-orbital-altitude-affect-satellite-network-performance",
+   "date": null
+  },
+  "xsesm": {
+   "title": "Medium Earth Orbit (MEO) Network",
+   "publisher": "SES",
+   "url": "https://www.ses.com/network-and-technology/meo",
+   "date": null
+  },
+  "xone": {
+   "title": "Oneweb LEO Constellation",
+   "publisher": "Eutelsat",
+   "url": "https://www.eutelsat.com/satellite-network/oneweb-leo-constellation",
+   "date": null
+  },
+  "xtm4": {
+   "title": "中華電信完成「臺馬第四海纜」建設 斥資14億元",
+   "publisher": "旺得富理財網",
+   "url": "https://wantrich.chinatimes.com/news/20260918900477-420101",
+   "date": "2026-09-18"
+  },
+  "xitri": {
+   "title": "中華電信：台灣首顆自主衛星 預計2027年提供服務",
+   "publisher": "優分析",
+   "url": "https://uanalyze.com.tw/articles/8331256119",
+   "date": "2026-09-29"
+  },
+  "xben": {
+   "title": "福利措施",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/zh-tw/home/cht/esg/happy-workplace/benefits/benefits",
+   "date": null
+  },
+  "xfx": {
+   "title": "Foreign Exchange Rates - H.10, Historical Rates for the Taiwan Dollar",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm",
+   "date": "2026-12-28"
+  },
+  "xvote2": {
+   "title": "平均月薪7.3萬還不夠？中華電工會喊罷工、公司揭5大真相",
+   "publisher": "旺得富理財網",
+   "url": "https://wantrich.chinatimes.com/news/20261020900209-420101",
+   "date": "2026-10-20"
+  },
+  "xvote": {
+   "title": "中華電信工會啟動罷工投票 公司強調連五年加薪",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20261020700801-430502",
+   "date": "2026-10-20"
+  },
+  "xtwm": {
+   "title": "台灣大AI布局收成！資料中心營收飆140%、前3季EPS 4.26元",
+   "publisher": "旺得富理財網",
+   "url": "https://wantrich.chinatimes.com/news/20261112900459-420101",
+   "date": "2026-11-12"
+  },
+  "xncc5g": {
+   "title": "電信三雄5G用戶數 續攀升",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20261225700163-430502",
+   "date": "2026-12-25"
+  },
+  "xnov": {
+   "title": "電信三雄獲利大車拚！台灣大、中華電前11月EPS雙破5元",
+   "publisher": "旺得富理財網",
+   "url": "https://wantrich.chinatimes.com/news/20261211900053-420101",
+   "date": "2026-12-11"
+  },
+  "xidc78": {
+   "title": "中華電：集團在國內IDC中心市占已達78％",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260805701672-430502",
+   "date": "2026-08-05"
+  },
+  "xhold": {
+   "title": "主要股東（2026 年 7 月 11 日股東名簿）",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/zh-tw/home/cht/investors/shareholder-services/shareholder",
+   "date": "2026-07-11"
+  },
+  "xchair": {
+   "title": "中華電信高層交棒！新任董座簡志誠曝3大願景",
+   "publisher": "數位時代",
+   "url": "https://www.bnext.com.tw/article/80711/cht-new-chairman-and-president",
+   "date": "2024-10-01"
+  },
+  "xfs22": {
+   "title": "111 年度合併財務報告",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20230202/2022q4consolidated_cn.pdf?sc_lang=zh-tw",
+   "date": null
+  },
+  "xfs23": {
+   "title": "112 年度合併財務報告",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20240130/112q4consolidated-financial-statementschtifrs.pdf?sc_lang=zh-tw",
+   "date": null
+  },
+  "xfs24": {
+   "title": "113 年度合併財務報告",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20250123/3113q4chconsolidatedfinancialstatements.pdf?sc_lang=zh-tw",
+   "date": null
+  },
+  "xfs25": {
+   "title": "114 年度合併財務報告",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20260203/3114q4consolidated-financial-reportch.pdf?sc_lang=zh-tw",
+   "date": null
+  },
+  "xq4": {
+   "title": "中華電信公布 2025 年第四季營運成果",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20260203/cht-operating-results-for-4q250203m.pdf?sc_lang=zh-tw",
+   "date": "2026-02-03"
+  },
+  "xfsq3": {
+   "title": "115 年第三季合併財務報告",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/shareholder-services/ir-calendar/20261104/3115q3ch.pdf?sc_lang=zh-tw",
+   "date": null
+  },
+  "xst5": {
+   "title": "中華電信 加碼海地星空計畫",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20260128700190-430502",
+   "date": "2026-01-28"
+  },
+  "xg5a": {
+   "title": "Foreign Exchange Rates -- G.5A Annual",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/g5a/current/",
+   "date": null
+  },
+  "xvia": {
+   "title": "Astranis Plans Dedicated Falcon 9 to Launch 6 MicroGEO Satellites",
+   "publisher": "Via Satellite",
+   "url": "https://www.satellitetoday.com/launch/2026/10/26/astranis-plans-dedicated-falcon-9-to-launch-6-microgeo-satellites/",
+   "date": "2026-10-26"
+  },
+  "xjd": {
+   "title": "黃日燦看併購, 中華電信跨界轉型 穩坐龍頭寶座",
+   "publisher": "眾達國際法律事務所",
+   "url": "https://www.jonesday.com/zh-hant/insights/2013/07/%E9%BB%83%E6%97%A5%E7%87%A6%E7%9C%8B%E4%BD%B5%E8%B3%BC,-%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1%E8%B7%A8%E7%95%8C%E8%BD%89%E5%9E%8B-%E7%A9%A9%E5%9D%90%E9%BE%8D%E9%A0%AD%E5%AF%B6%E5%BA%A7",
+   "date": "2013-07-18"
+  },
+  "xiown": {
+   "title": "中華電信與日本NTT等夥伴 共組IOWN AI科技基金",
+   "publisher": "經濟日報（聯合新聞網）",
+   "url": "https://udn.com/news/story/7240/9558301",
+   "date": "2026-06-10"
+  },
+  "xe10": {
+   "title": "2010 Annual Report（含 Form 20-F）",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/investors/annual-report/2010/annual_report_2010_english.pdf?sc_lang=zh-tw",
+   "date": null
+  },
+  "xesg": {
+   "title": "2025 永續（ESG）報告書",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/home/cht/-/media/web/pdf/sustainability/csr-report-download/csr/2025/2025-esg-report-ch.pdf?sc_lang=zh-tw",
+   "date": null
+  },
+  "xmoda": {
+   "title": "數發部公布海纜損害報告 近四年平均每年發生7至8起",
+   "publisher": "經濟日報",
+   "url": "https://udn.com/news/story/7238/9427069",
+   "date": "2026-04-07"
+  },
+  "xcable4": {
+   "title": "海纜安全危機4／台灣成海纜樞紐 中華電信強化韌性備援多路齊發",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/aipl/202501100035.aspx",
+   "date": "2025-01-10"
+  },
+  "xnye": {
+   "title": "中華電信 2027 跨年流量再創新高",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/zh-tw/home/cht/messages/2027/0101-0300",
+   "date": "2027-01-01"
+  },
+  "xagm": {
+   "title": "史上最長！中華電信股東會「激戰18.5小時」戰到隔天創台股新紀錄",
+   "publisher": "ETtoday",
+   "url": "https://finance.ettoday.net/news/3174554",
+   "date": "2026-05-30"
+  },
+  "xpost": {
+   "title": "到底是電信局？還是郵局？",
+   "publisher": "電信國寶守護人（中華電信）",
+   "url": "https://www.chtmuseum.com.tw/%E5%88%B0%E5%BA%95%E6%98%AF%E9%9B%BB%E4%BF%A1%E5%B1%80%EF%BC%9F%E9%82%84%E6%98%AF%E9%83%B5%E5%B1%80%EF%BC%9F/",
+   "date": null
+  },
+  "xpost49": {
+   "title": "電信局與郵局分家日（1949年4月1日）",
+   "publisher": "電信國寶守護人（中華電信）",
+   "url": "https://www.chtmuseum.com.tw/%E9%9B%BB%E4%BF%A1%E5%B1%80%E8%88%87%E9%83%B5%E5%B1%80%E5%88%86%E5%AE%B6%E6%97%A5%EF%BC%881949%E5%B9%B44%E6%9C%881%E6%97%A5%EF%BC%89/",
+   "date": null
+  },
+  "xbio": {
+   "title": "中華電信用 AI 構築韌性　創島嶼迴聲共鳴",
+   "publisher": "中華電信",
+   "url": "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1222-1450",
+   "date": "2026-12-22"
+  },
+  "xsong": {
+   "title": "中華電信民營化的歷史瞬間 #1",
+   "publisher": "電信國寶守護人（中華電信）",
+   "url": "https://www.chtmuseum.com.tw/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1%E6%B0%91%E7%87%9F%E5%8C%96%E7%9A%84%E6%AD%B7%E5%8F%B2%E7%9E%AC%E9%96%931/",
+   "date": "2026-08-12"
+  }
+ }
+}

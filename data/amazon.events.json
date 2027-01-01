@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2027-02-04",
+  "title": "公布 2026 年第四季財報",
+  "body": "日期是 StockAnalysis 估的。公司預估營收 2,400 億至 2,470 億美元，AWS 增速是焦點。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "報導",
+  "src": {
+   "title": "Amazon.com, Inc. (AMZN) Stock Price & Overview",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/amzn/",
+   "date": "2027-01-01"
+  }
+ },
+ {
+  "date": "2027-03-29",
+  "title": "FTC 壟斷案開庭",
+  "body": "聯邦貿易委員會指控亞馬遜懲罰在別處賣更便宜的賣家。法官已駁回延期請求。",
+  "kind": "法律",
+  "pic": "gavel",
+  "sure": "確定",
+  "src": {
+   "title": "Amazon Loses Bid to Delay FTC Antitrust Trial as California Case Looms",
+   "publisher": "PYMNTS",
+   "url": "https://pymnts.com/cpi-posts/amazon-loses-bid-to-delay-ftc-antitrust-trial-as-california-case-looms",
+   "date": "2026-10-11"
+  }
+ },
+ {
+  "date": "2027-H2",
+  "title": "自研 AI 晶片 Trainium4 推出",
+  "body": "公司目標算力是 Trainium3 的 10 倍，而且還沒上市就有很大一部分被預訂。",
+  "kind": "產品",
+  "pic": "chip",
+  "sure": "預計",
+  "src": {
+   "title": "AWS Unveils SRAM-Based Trainium3SR, Deepening Competition with Cerebras",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/12/02/news-aws-unveils-sram-based-trainium3sr-deepening-competition-with-cerebras-as-nvidia-expands-ties/",
+   "date": "2026-12-02"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "併購衛星電信商 Globalstar 交割",
+  "body": "約 109 億美元，取得頻譜與手機直連衛星技術，用來跟 Starlink 競爭。",
+  "kind": "交易",
+  "pic": "satellite",
+  "sure": "預計",
+  "src": {
+   "title": "Form 10-Q for the quarter ended September 30, 2026",
+   "publisher": "Amazon（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+   "date": "2026-10-30"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "AWS 電力容量比 2025 年底翻倍",
+  "body": "2025 年新增 3.9 GW，公司說到 2027 年底總容量加倍，裝多少就賣多少。",
+  "kind": "基礎建設",
+  "pic": "datacenter",
+  "sure": "預計",
+  "src": {
+   "title": "2025 Letter to Shareholders（Form 8-K Exhibit 99.1）",
+   "publisher": "Amazon（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041034/tm263815d3_ex99-1.htm",
+   "date": "2026-04-09"
+  }
+ }
+]

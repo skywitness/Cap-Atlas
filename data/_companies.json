@@ -6,7 +6,7 @@
     "microsoft": {"label": "Microsoft", "cap": 3.43, "industry": "網路與軟體", "seed": 35, "zoom": 1.02, "shape": "window", "lo": "#A9CDF5", "hi": "#6EA5E8", "mark": "#3F7FD0", "wash": "#EDF4FD"},
     "nvidia": {"label": "NVIDIA", "cap": 3.36, "industry": "半導體", "seed": 48, "zoom": 1.28, "shape": "chip", "lo": "#C4E07F", "hi": "#86BC3A", "mark": "#669C24", "wash": "#F3F9E4"},
     "amazon": {"label": "Amazon", "cap": 2.96, "industry": "零售與電商", "seed": 53, "zoom": 1.14, "shape": null, "lo": "#FBC98C", "hi": "#F0983F", "mark": "#DB7B1C", "wash": "#FFF4E6"},
-    "spacex": {"label": "SpaceX", "cap": 2.1, "industry": "航太與通訊", "seed": 61, "zoom": 1.2, "shape": null, "lo": "#E9DDC6", "hi": "#C6B492", "mark": "#9C865A", "wash": "#F9F5EC"},
+    "spacex": {"label": "SpaceX", "cap": 2.1, "industry": "航太", "seed": 61, "zoom": 1.2, "shape": null, "lo": "#E9DDC6", "hi": "#C6B492", "mark": "#9C865A", "wash": "#F9F5EC"},
     "anthropic": {"label": "Anthropic", "cap": 2.01, "industry": "網路與軟體", "seed": 72, "zoom": 1.16, "shape": "bubble", "lo": "#FCEBDD", "hi": "#F0C6A8", "mark": "#C77B52", "wash": "#FDF5EE"},
     "broadcom": {"label": "Broadcom", "cap": 1.9, "industry": "半導體", "seed": 85, "zoom": 1.32, "shape": "hex", "lo": "#EE8093", "hi": "#BF2F4C", "mark": "#B52A47", "wash": "#FCEEF1"},
     "meta": {"label": "Meta", "cap": 1.85, "industry": "網路與軟體", "seed": 97, "zoom": 1.36, "shape": "twin", "lo": "#C6C1F7", "hi": "#8F88E8", "mark": "#6E65D6", "wash": "#F2F1FE"},
@@ -28,6 +28,17 @@
     "lvmh": {"capAsOf": "2026-12-30", "label": "LVMH", "cap": 0.193, "industry": "精品", "seed": 263, "zoom": 1.06, "shape": "gem", "lo": "#E2B7C1", "hi": "#7A2B43", "mark": "#74273E", "wash": "#FAF1F3"},
     "foxconn": {"capAsOf": "2026-12-30", "label": "Foxconn", "cap": 0.096, "industry": "電子製造", "seed": 271, "zoom": 1.05, "shape": "gear", "lo": "#F6D568", "hi": "#4A4F55", "mark": "#8A7410", "wash": "#FCF8E6", "bands": ["#F4CC3F", "#596067"]},
     "nintendo": {"capAsOf": "2026-12-30", "label": "Nintendo", "cap": 0.0699, "industry": "娛樂", "seed": 281, "zoom": 1.05, "shape": "dpad", "lo": "#F58E7F", "hi": "#2FA9D9", "mark": "#D9402C", "wash": "#FDF1EE", "bands": ["#EB5442", "#36B0DC"]},
-    "evergreen": {"capAsOf": "2026-12-30", "label": "Evergreen", "cap": 0.0177, "industry": "航運", "seed": 293, "zoom": 1.05, "shape": "hull", "lo": "#7CCB97", "hi": "#0F7A43", "mark": "#0C6E3B", "wash": "#EDF8F1"}
+    "evergreen": {"capAsOf": "2026-12-30", "label": "Evergreen", "cap": 0.0177, "industry": "航運", "seed": 293, "zoom": 1.05, "shape": "hull", "lo": "#7CCB97", "hi": "#0F7A43", "mark": "#0C6E3B", "wash": "#EDF8F1"},
+    "jpmorgan": {"capAsOf": "2026-12-31", "label": "JPMorgan", "cap": 0.811, "industry": "金融", "seed": 301, "zoom": 1.06, "shape": "note", "lo": "#C3D2D3", "hi": "#2F5D62", "mark": "#2A565B", "wash": "#F0F5F5"},
+    "micron": {"capAsOf": "2026-12-31", "label": "Micron", "cap": 0.769, "industry": "半導體", "seed": 311, "zoom": 1.06, "shape": "potato", "lo": "#CBC6EE", "hi": "#4A3BA8", "mark": "#43359A", "wash": "#F3F2FB"},
+    "asml": {"capAsOf": "2026-12-31", "label": "ASML", "cap": 0.522, "industry": "半導體", "seed": 323, "zoom": 1.06, "shape": "lens", "lo": "#F3EFFC", "hi": "#8466E8", "mark": "#6A4BD0", "wash": "#F5F2FD", "bands": ["#F3EFFC", "#8F73EA"]},
+    "tencent": {"capAsOf": "2026-12-31", "label": "Tencent", "cap": 0.403, "industry": "網路與軟體", "seed": 331, "zoom": 1.06, "shape": "qr", "lo": "#CFF3DC", "hi": "#34C471", "mark": "#1E9E56", "wash": "#EEFBF3"},
+    "nestle": {"capAsOf": "2026-12-31", "label": "Nestlé", "cap": 0.256, "industry": "食品飲料", "seed": 341, "zoom": 1.06, "shape": "nest", "lo": "#F8ECD8", "hi": "#9A6A48", "mark": "#8A5A3A", "wash": "#FBF5EC", "bands": ["#F8ECD8", "#A37350"]},
+    "mcdonalds": {"capAsOf": "2026-12-31", "label": "McDonald's", "cap": 0.204, "industry": "餐飲", "seed": 353, "zoom": 1.06, "shape": "bite", "lo": "#FFC83D", "hi": "#D9302C", "mark": "#C8281F", "wash": "#FFF8E6", "bands": ["#FFC83D", "#DD3A34"]},
+    "airbus": {"capAsOf": "2026-12-31", "label": "Airbus", "cap": 0.174, "industry": "航太", "seed": 367, "zoom": 1.05, "shape": "plane", "lo": "#E4F3FB", "hi": "#5FB0DA", "mark": "#2F86B8", "wash": "#EFF8FC"},
+    "byd": {"capAsOf": "2026-12-31", "label": "BYD", "cap": 0.108, "industry": "汽車", "seed": 373, "zoom": 1.05, "shape": "blade", "lo": "#58C0E0", "hi": "#26324F", "mark": "#26466E", "wash": "#EEF6FA", "bands": ["#2C3A5C", "#62C6E4"]},
+    "cht": {"capAsOf": "2026-12-31", "label": "Chunghwa Telecom", "cap": 0.0413, "industry": "電信", "seed": 383, "zoom": 1.05, "shape": "wave", "lo": "#EDF8FC", "hi": "#2FA6CC", "mark": "#1C86AC", "wash": "#EDF8FC", "bands": ["#EDF8FC", "#3AAFD4"]},
+    "quanta": {"capAsOf": "2026-12-31", "label": "Quanta", "cap": 0.0351, "industry": "電子製造", "seed": 397, "zoom": 1.05, "shape": "keycap", "lo": "#F4D2BC", "hi": "#C06A43", "mark": "#A85730", "wash": "#FCF3EE"},
+    "wiwynn": {"capAsOf": "2026-12-31", "label": "Wiwynn", "cap": 0.0279, "industry": "電子製造", "seed": 401, "zoom": 1.05, "shape": "tri", "lo": "#A5E35F", "hi": "#333C44", "mark": "#4F7A1E", "wash": "#F5FAEE", "bands": ["#39434C", "#A5E35F"]}
   }
 }

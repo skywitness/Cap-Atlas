@@ -1,0 +1,1053 @@
+{
+  "slug": "tencent",
+  "sites": {
+    "intro": "總部在深圳，微信團隊在廣州，新的總部園區正在海邊蓋。自建資料中心多放在電力便宜或天氣涼的省分；海外據點以雲端機房和買下的遊戲公司為主。騰訊沒有自己的工廠。",
+    "items": [
+      {
+        "name": "騰訊濱海大廈",
+        "city": "深圳南山",
+        "country": "中國",
+        "lat": 22.523,
+        "lng": 113.935,
+        "kind": "總部",
+        "body": "兩棟相連的高樓，2017 年啟用，是目前登記的總部。附近還有 2009 年落成的騰訊大廈。",
+        "src": [
+          "x1",
+          "x2",
+          "x41"
+        ]
+      },
+      {
+        "name": "「企鵝島」新總部園區",
+        "city": "深圳大鏟灣",
+        "country": "中國",
+        "lat": 22.535,
+        "lng": 113.868,
+        "kind": "總部",
+        "body": "總投資 319 億人民幣，2025 年 10 月起試用。全部完工可容 8 萬人，二期預計 2028 年底完成。",
+        "src": [
+          "x2",
+          "x3"
+        ]
+      },
+      {
+        "name": "微信總部大樓",
+        "city": "廣州琶洲",
+        "country": "中國",
+        "lat": 23.103,
+        "lng": 113.36,
+        "kind": "研發",
+        "body": "高 207 公尺、39 層，由法國建築師 Jean Nouvel 設計。微信是在廣州開發出來的。",
+        "src": [
+          "x4"
+        ]
+      },
+      {
+        "name": "清遠資料中心",
+        "city": "廣東清遠",
+        "country": "中國",
+        "lat": 23.7,
+        "lng": 113.03,
+        "kind": "資料中心",
+        "body": "2020 年啟用時是騰訊最大的機房群，設計可放 100 萬台以上伺服器，用積木式模組快速組成。",
+        "src": [
+          "x5"
+        ]
+      },
+      {
+        "name": "七星資料中心",
+        "city": "貴州貴安",
+        "country": "中國",
+        "lat": 26.4,
+        "lng": 106.63,
+        "kind": "資料中心",
+        "body": "挖在山洞裡，保管最重要的資料。2018 年試運轉、2020 年完工，已部署 30 萬台伺服器。",
+        "src": [
+          "x6",
+          "x7"
+        ]
+      },
+      {
+        "name": "懷來資料中心",
+        "city": "河北懷來",
+        "country": "中國",
+        "lat": 40.4,
+        "lng": 115.52,
+        "kind": "資料中心",
+        "body": "機房旁裝了約 11 百萬瓦太陽能板，加上風機與儲能組成小型電網，冷卻水也回收再用。",
+        "src": [
+          "x8",
+          "x9"
+        ]
+      },
+      {
+        "name": "中衛租用機房",
+        "city": "寧夏中衛",
+        "country": "中國",
+        "lat": 37.51,
+        "lng": 105.19,
+        "kind": "資料中心",
+        "body": "2025 年新租的機房，選在這裡是因為氣溫低、冷卻省電，附近又有大量風電與太陽能。",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "name": "香港雲端區域",
+        "city": "香港",
+        "country": "中國",
+        "lat": 22.32,
+        "lng": 114.17,
+        "kind": "資料中心",
+        "body": "3 個可用區（彼此獨立的機房群）。公司股票在香港交易所掛牌，也有登記辦公室。",
+        "src": [
+          "x10",
+          "x1"
+        ]
+      },
+      {
+        "name": "新加坡雲端區域",
+        "city": "新加坡",
+        "country": "新加坡",
+        "lat": 1.35,
+        "lng": 103.82,
+        "kind": "資料中心",
+        "body": "4 個可用區，是騰訊雲在中國以外機房最多的區域。",
+        "src": [
+          "x10"
+        ]
+      },
+      {
+        "name": "東京與大阪雲端區域",
+        "city": "大阪",
+        "country": "日本",
+        "lat": 34.69,
+        "lng": 135.5,
+        "kind": "資料中心",
+        "body": "東京有 2 個可用區、大阪 1 個，2026 年再擴充大阪容量，應付海外需求。",
+        "src": [
+          "x10",
+          "x13"
+        ]
+      },
+      {
+        "name": "新山雲端區域",
+        "city": "新山",
+        "country": "馬來西亞",
+        "lat": 1.49,
+        "lng": 103.74,
+        "kind": "資料中心",
+        "body": "2026 年 8 月宣布，是騰訊雲在馬來西亞的第一個區域，規畫最多 3 個可用區。",
+        "src": [
+          "x12",
+          "x10"
+        ]
+      },
+      {
+        "name": "法蘭克福雲端區域",
+        "city": "法蘭克福",
+        "country": "德國",
+        "lat": 50.11,
+        "lng": 8.68,
+        "kind": "資料中心",
+        "body": "2026 年 3 月宣布增設第三個可用區，是騰訊雲在歐洲唯一的據點。",
+        "src": [
+          "x11",
+          "x10"
+        ]
+      },
+      {
+        "name": "利雅德雲端區域",
+        "city": "利雅德",
+        "country": "沙烏地阿拉伯",
+        "lat": 24.71,
+        "lng": 46.68,
+        "kind": "資料中心",
+        "body": "騰訊雲在中東的據點，有 2 個可用區，2026 年擴充容量。",
+        "src": [
+          "x10",
+          "x13"
+        ]
+      },
+      {
+        "name": "Riot Games 總部",
+        "city": "洛杉磯",
+        "country": "美國",
+        "lat": 34.03,
+        "lng": -118.46,
+        "kind": "研發",
+        "body": "《英雄聯盟》與《特戰英豪》的家，有自己的電競館。公司由騰訊全資持有，經營獨立。",
+        "src": [
+          "x14",
+          "x43"
+        ]
+      },
+      {
+        "name": "Supercell 總部",
+        "city": "赫爾辛基",
+        "country": "芬蘭",
+        "lat": 60.17,
+        "lng": 24.94,
+        "kind": "研發",
+        "body": "約 900 人做出《部落衝突》與《皇室戰爭》，2025 年營收約 30 億美元，比前一年少 4%。",
+        "src": [
+          "x15",
+          "x16"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "多人遊戲怎麼同步",
+      "tag": "遊戲連線",
+      "lead": "伺服器每 66 毫秒收齊大家按了什麼，再發回每支手機，各自算出同一場戰鬥。",
+      "body": "十個人打一場《王者榮耀》，每支手機都要出現同樣的戰況。一種做法是讓伺服器算好結果再發下去，但畫面上最多有近百個單位，要傳的東西太多，開發也慢。騰訊改用「幀同步」：伺服器只收集十個人的操作，每秒打包 15 次發給所有人，每支手機照同一套規則各算一遍。為了算得一模一樣，程式不能用真正的亂數，也要避開小數誤差。弱點是一包都不能漏，所以每包會附上前三次的操作，漏接時能補回來。",
+      "why": "一場二十分鐘的對戰，操作紀錄只有約 3 MB，對手機網路負擔小。團隊約四個月就做到能對外測試，遊戲後來每日用戶破 1.39 億。",
+      "diagram": null,
+      "src": [
+        "x17",
+        "x18"
+      ]
+    },
+    {
+      "name": "免安裝的小程序",
+      "tag": "平台技術",
+      "lead": "掃一下 QR Code 就打開小應用，用完就離開，不必下載也不必刪除。",
+      "body": "一般 App 要先下載、占空間。小程序住在微信裡，開發者用接近網頁的語言寫，檔案切成小包，單包上限 2 MB，用到才抓下來。微信把它分成兩半：一半管畫面，一半管邏輯，兩邊不能直接碰到對方，付款、定位、相機都要經過微信轉交。這樣微信管得住它能做什麼，邏輯忙的時候畫面也比較不受影響。代價是兩半傳話要時間，資料一多就會變慢，商家也得遵守微信的規則。",
+      "why": "2024 年小程序促成約 8 兆人民幣（約 1.1 兆美元）的交易。客人留在微信裡買東西，騰訊就多了廣告、支付手續費與小店服務費。",
+      "diagram": {
+        "type": "compare",
+        "title": "一般 App 與小程序差在哪",
+        "left": {
+          "title": "一般 App",
+          "icon": "phone",
+          "points": [
+            "先到商店下載安裝",
+            "留在手機裡占空間",
+            "不用了要自己刪"
+          ]
+        },
+        "right": {
+          "title": "小程序",
+          "icon": "qrcode",
+          "points": [
+            "掃碼或搜尋就能打開",
+            "單包上限 2 MB，用到才抓",
+            "關掉就好，不必刪"
+          ]
+        }
+      },
+      "src": [
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x1"
+      ]
+    },
+    {
+      "name": "混合專家模型",
+      "tag": "AI 模型",
+      "lead": "模型裡住著幾百位專家，每處理一個字只叫醒最合適的幾位，省下大半計算。",
+      "body": "大型語言模型靠參數（可調整的數字）記住規律，參數越多通常越強，但每個字都全部算一遍，成本很高。混合專家模型把它切成許多小組。騰訊的 Hy4 有 7,700 億個參數、78 層，其中 77 層採這種設計，每層有 256 位專家與 1 位共用專家。每來一個詞元（文字的最小單位），就挑出 8 位最合適的，加上共用那位一起算，實際只動用約 490 億個參數，占 6% 左右。限制是整個模型仍要放進記憶體，機器不能太小。",
+      "why": "平價版 Hy4 flash 只動用 120 億個參數，公司說價格比 Hy4 低 95%。運算變省，WorkBuddy 才能送免費用量，也能改用中國晶片跑。",
+      "diagram": {
+        "type": "flow",
+        "title": "一個詞元怎麼被處理",
+        "steps": [
+          {
+            "icon": "document",
+            "label": "讀進詞元",
+            "note": "一個字或半個詞"
+          },
+          {
+            "icon": "funnel",
+            "label": "挑選專家",
+            "note": "從 256 位挑出 8 位"
+          },
+          {
+            "icon": "team",
+            "label": "分頭計算",
+            "note": "其他專家這次不動"
+          },
+          {
+            "icon": "puzzle",
+            "label": "合併結果",
+            "note": "再送往下一層，共 78 層"
+          },
+          {
+            "icon": "chat",
+            "label": "輸出下一個字",
+            "note": "接著處理下一個"
+          }
+        ],
+        "loop": true
+      },
+      "src": [
+        "x23",
+        "x24",
+        "x25"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下多半適用中國大陸的總部與直營子公司正職員工，法定假期天數依各地規定。資料主要來自 2025 年 ESG 報告。",
+    "items": [
+      {
+        "cat": "其他",
+        "title": "首購免息貸款",
+        "value": "逾 1.6 萬人",
+        "body": "名為「安居計畫」，符合資格的正職員工買第一間房，可向公司借免利息的錢。數字是到 2025 年底的受惠人數。",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "cat": "其他",
+        "title": "企鵝島員工公寓",
+        "value": "4,000 多間",
+        "body": "新總部旁的公寓，月租約 2,000 元人民幣起，最貴不到 3,000 元。優先給年輕、沒有房子的員工，租期兩年。",
+        "src": [
+          "x2"
+        ]
+      },
+      {
+        "cat": "飲食與交通",
+        "title": "免費早晚餐與班車",
+        "value": null,
+        "body": "公司供應早餐與晚餐，並有通勤接駁車。懷孕員工有專用取餐通道與優先座位。",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "全薪病假",
+        "value": "30 天",
+        "body": "請病假照領全薪，比法定保障多。另外還有半薪事假、春節特別假與長期服務假。",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "志工假",
+        "value": "1 天",
+        "body": "每年一天有薪假，讓員工參加公益活動，可在公司的小程序報名或自己發起。",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "產假與陪產假",
+        "value": "158–188 天",
+        "body": "產假天數依所在地法規，陪產假 10 到 20 天，育兒假每年 5 到 10 天。新生兒有禮金，產檢假全薪。",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "家人也能加保",
+        "value": null,
+        "body": "除了法定保險，另有商業醫療、重大疾病、意外與壽險，也可替配偶、子女與父母買客製方案。",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "全天候線上醫師",
+        "value": "24 小時",
+        "body": "家庭醫師線上諮詢，員工與家人都能用。另有年度健檢、物理治療與一對一心理諮商。",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "公司股票獎勵",
+        "value": "4,630 萬股",
+        "body": "2025 年實際發到員工手上的股數。當年股份酬勞費用約 319 億人民幣，退休時另有一次性獎金。",
+        "src": [
+          "x1"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "字節跳動",
+      "country": "中國",
+      "field": "短影音、廣告與 AI",
+      "body": "抖音在 2026 年 7 月的總使用時間首次超過微信。兩家也在 AI 助理與辦公 AI 上搶用戶。",
+      "metric": {
+        "label": "抖音占手機使用時間，2026-07",
+        "value": "19.4%"
+      },
+      "src": [
+        "x26"
+      ]
+    },
+    {
+      "name": "阿里巴巴",
+      "country": "中國",
+      "field": "雲端、支付與電商",
+      "body": "中國最大的雲端業者，華為 17% 居次，騰訊約 10% 排第三。它的 AI 助理千問也跟元寶搶用戶。",
+      "metric": {
+        "label": "中國雲端市占，2025 Q4",
+        "value": "37%"
+      },
+      "src": [
+        "x27",
+        "x41"
+      ]
+    },
+    {
+      "name": "網易",
+      "country": "中國",
+      "field": "遊戲",
+      "body": "騰訊在中國遊戲業的老對手，有《夢幻西遊》與《漫威爭鋒》。2025 年遊戲營收不到騰訊四成。",
+      "metric": {
+        "label": "2025 年遊戲相關營收",
+        "value": "921 億人民幣"
+      },
+      "src": [
+        "x28",
+        "x1"
+      ]
+    },
+    {
+      "name": "螞蟻集團",
+      "country": "中國",
+      "field": "行動支付",
+      "body": "支付寶的母公司，與微信支付分食中國行動支付。2023 年兩家同時被央行重罰，結束多年整頓。",
+      "metric": null,
+      "src": [
+        "x29"
+      ]
+    },
+    {
+      "name": "索尼",
+      "country": "日本",
+      "field": "主機遊戲",
+      "body": "靠 PlayStation 主機、遊戲與會員賺錢，騰訊則偏重手機與 PC。2026 年底騰訊重整部門，也想做主機遊戲。",
+      "metric": {
+        "label": "遊戲部門營收，到 2026-03",
+        "value": "4.69 兆日圓"
+      },
+      "src": [
+        "x30",
+        "x44"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "每股一票，沒有特別投票權。最大股東是南非 Naspers 旗下的荷蘭公司 Prosus，2001 年入股後一路持有，近年逐步賣出。創辦人馬化騰是第二大股東。前兩名依公司中期報告，機構持股依 Investing.com 彙整，日期略有不同。",
+    "asOf": "2026-06-30",
+    "items": [
+      {
+        "name": "Prosus（Naspers 旗下）",
+        "type": "公司",
+        "pct": 22.6,
+        "note": "透過 MIH 持有，2026-06-30"
+      },
+      {
+        "name": "馬化騰",
+        "type": "創辦人",
+        "pct": 8.85,
+        "note": "含基金會持有的約 1%"
+      },
+      {
+        "name": "先鋒集團",
+        "type": "機構",
+        "pct": 2.99,
+        "note": "2026-11-30"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 2.62,
+        "note": "2026-11-30"
+      },
+      {
+        "name": "挪威央行投資管理",
+        "type": "機構",
+        "pct": 1.37,
+        "note": "2026-06-30"
+      },
+      {
+        "name": "資本研究與管理公司",
+        "type": "機構",
+        "pct": 0.79,
+        "note": "2026-11-30"
+      }
+    ],
+    "src": [
+      "x31",
+      "x32"
+    ]
+  },
+  "capital": {
+    "intro": "2024 年是分水嶺：資本支出變成前一年的三倍多，買回股票也創新高。2026 年換成設備優先，前三季資本支出約 245 億美元，第三季只花約 70 億港元買回股票。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": 80.4,
+        "capex": 51.8,
+        "buyback": 3.4,
+        "dividend": 19.4
+      },
+      {
+        "fy": "FY2022",
+        "rnd": 91.2,
+        "capex": 26.8,
+        "buyback": 43.6,
+        "dividend": 19.2
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 90.5,
+        "capex": 33.7,
+        "buyback": 61.8,
+        "dividend": 29.6
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 98.2,
+        "capex": 106.7,
+        "buyback": 142.2,
+        "dividend": 40.1
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 119.3,
+        "capex": 110.2,
+        "buyback": 102.0,
+        "dividend": 52.2
+      }
+    ],
+    "note": "用各年平均匯率 6.451、6.729、7.081、7.196、7.188 人民幣自行換算。研發是當年費用，大部分是薪水。資本支出為公司公布的應計數，不含影視內容。股利只計現金，不含 2022 年發的京東與 2023 年發的美團股票。2026 年前三季依各季匯率換算。",
+    "src": [
+      "x35",
+      "x34",
+      "x33",
+      "x1",
+      "x36",
+      "x46",
+      "x45",
+      "x31"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2016",
+      "name": "Supercell",
+      "value": 86,
+      "body": "領軍買下約 84% 股權，遊戲有《部落衝突》與《皇室戰爭》，總部留在芬蘭，經營獨立。",
+      "src": [
+        "x37",
+        "x43"
+      ]
+    },
+    {
+      "year": "2020",
+      "name": "環球音樂",
+      "value": 70,
+      "body": "騰訊帶頭的財團分兩次各買 10%，估值都是 300 億歐元。金額是兩次報導數字相加。",
+      "src": [
+        "x38",
+        "x39"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "喜馬拉雅",
+      "value": 20.4,
+      "body": "旗下騰訊音樂買下的有聲書與播客平台，對價約 140 億人民幣，現金加股票。",
+      "src": [
+        "x31",
+        "x46"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "Vantage Studios",
+      "value": 13.3,
+      "body": "以 11.6 億歐元取得 Ubisoft 子公司 26.32%，旗下有《刺客教條》與《極地戰嚎》。",
+      "src": [
+        "x40"
+      ]
+    },
+    {
+      "year": "2011",
+      "name": "Riot Games",
+      "value": 2.3,
+      "body": "維基百科記載的金額，也有媒體報更高。當時買下約 93%，2015 年底全數取得。",
+      "src": [
+        "x41"
+      ]
+    },
+    {
+      "year": "2012",
+      "name": "Epic Games",
+      "value": null,
+      "body": "《要塞英雄》開發商，持股約 28%。2024 年因美國反壟斷調查，放棄指派董事的權利。",
+      "src": [
+        "x41",
+        "x42",
+        "x43"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "遊戲科學",
+      "value": null,
+      "body": "《黑神話：悟空》開發商。2026 年 5 月持股從 5% 提高到 24%，騰訊藉此加強單機遊戲。",
+      "src": [
+        "x44"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "騰訊的目標是 2030 年前全部用綠電並達到碳中和。2025 年用電暴增三成五，但綠電買得更快，自己的排放反而下降。",
+    "items": [
+      {
+        "label": "2025 年用電量",
+        "value": "86.7 億度",
+        "note": "年增 35%，AI 機房帶動",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "label": "綠電占比",
+        "value": "48.5%",
+        "note": "前一年 22%；自建機房 82.9%",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "label": "自身排放（範疇一加二）",
+        "value": "262.7 萬公噸",
+        "note": "市場基礎，年減 12%",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "label": "供應鏈排放（範疇三）",
+        "value": "333.8 萬公噸",
+        "note": "年增約 9%，含買進的設備",
+        "src": [
+          "x9"
+        ]
+      },
+      {
+        "label": "2025 年用水量",
+        "value": "1,215 萬公噸",
+        "note": "年增 17%",
+        "src": [
+          "x9"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "微信和 WeChat 是同一個 App 嗎？",
+      "a": "是兩個互通的姊妹版。微信給中國大陸用戶，WeChat 給其他地方的人，彼此可以加好友聊天，騰訊公布的 14.49 億月活躍帳號是兩者相加。功能不完全一樣，例如 2025 年先在微信測試的 DeepSeek 搜尋，當時 WeChat 就沒有。",
+      "src": [
+        "x22",
+        "x45",
+        "x53"
+      ]
+    },
+    {
+      "q": "騰訊最大的股東為什麼是南非公司？",
+      "a": "2001 年，南非媒體集團 Naspers 旗下的 MIH 向兩家早期創投與創辦人買下股份，成了第一大股東，當時 QQ 還沒找到穩定的收入。這筆投資後來放進荷蘭上市的 Prosus。多年來它陸續賣股，2026 年 6 月底還有 22.6%，是馬化騰的兩倍多。",
+      "src": [
+        "x52",
+        "x31",
+        "x1"
+      ]
+    },
+    {
+      "q": "中國小孩真的一週只能玩三小時？",
+      "a": "線上遊戲是。2021 年 9 月起，未成年人只能在週五、六、日與國定假日的晚上 8 點到 9 點登入。騰訊用實名認證執行，未滿 12 歲也不能花錢。家長可以用小程序管孩子的帳號，到 2025 年底累計有 8,000 多萬人用過。",
+      "src": [
+        "x47",
+        "x9"
+      ]
+    },
+    {
+      "q": "這麼會賺錢，現金怎麼變少了？",
+      "a": "因為付錢買算力。2026 年第三季淨利約 94 億美元，但買設備就付了約 97 億，又預付一大筆租算力的錢，自由現金流變成負 102.5 億美元。不算預付款則是正的 25 億。公司說，預付款接下來會減少，設備支出到 2027 年都在高點附近。",
+      "src": [
+        "x45",
+        "x25",
+        "x46"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "企鵝是站不穩才變胖",
+      "body": "QQ 企鵝原本很瘦。早年為了在深圳展覽推廣，找廠商做存錢筒，對方發現它站不住，就自己改胖，還加了黑圍巾，結果很快賣光。",
+      "src": [
+        "x48"
+      ]
+    },
+    {
+      "title": "微信擋掉自家的紅包",
+      "body": "2026 年春節，騰訊的 AI 助理元寶發 10 億人民幣紅包拉人。幾天後微信以「誘導分享」為由封了連結，騰訊股價當天下跌。",
+      "src": [
+        "x49"
+      ]
+    },
+    {
+      "title": "每年長高 10 公分的玩偶",
+      "body": "2016 年有人開會沒靈感，畫了一隻超長的企鵝，諧音「嫦娥」。後來做成玩偶，每年比前一年高約 10 公分，員工還會打賭尺寸。",
+      "src": [
+        "x50"
+      ]
+    },
+    {
+      "title": "新總部的玻璃貼滿圓點",
+      "body": "大鏟灣是候鳥南下的休息站。為了不讓鳥撞上玻璃，員工和志工一起貼防撞圓點膜，也掛巢箱，有一個不到 24 小時就有鳥入住。",
+      "src": [
+        "x51"
+      ]
+    },
+    {
+      "title": "用鵝的笑話公布機房",
+      "body": "騰訊外號「鵝廠」。貴州山洞機房第一次曝光時沒開記者會，而是混在一則玩笑裡，同時宣稱在研究鵝語翻譯與鵝的智慧腳環。",
+      "src": [
+        "x7"
+      ]
+    }
+  ],
+  "sources": {
+    "x1": {
+      "title": "Annual Report 2025",
+      "publisher": "Tencent Holdings",
+      "url": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf",
+      "date": "2026-04-09"
+    },
+    "x2": {
+      "title": "腾讯新总部“企鹅岛”曝光，预计将有8万人岛上办公！",
+      "publisher": "同花順財經",
+      "url": "https://news.10jqka.com.cn/20260526/c676987620.shtml",
+      "date": "2026-05-26"
+    },
+    "x3": {
+      "title": "企鹅岛完成30%！未来可容纳8万人，腾讯自建办公楼面积达48万平",
+      "publisher": "騰訊新聞",
+      "url": "https://news.qq.com/rain/a/20260530A03M2M00",
+      "date": "2026-05-30"
+    },
+    "x4": {
+      "title": "WeChat headquarters in Guangzhou lit up at night",
+      "publisher": "GDToday",
+      "url": "https://www.newsgd.com/node_99363c4f3b/aa4f98e421.shtml",
+      "date": "2024-09-24"
+    },
+    "x5": {
+      "title": "Tencent launches cloud computing data center",
+      "publisher": "深圳政府在線",
+      "url": "https://www.sz.gov.cn/en_szgov/business/news/content/post_7846637.html",
+      "date": "2020-07-06"
+    },
+    "x6": {
+      "title": "Guangdong Enterprises' Entry into Guizhou: A View from This Data Center",
+      "publisher": "Tiger Brokers",
+      "url": "https://www.itiger.com/news/1125811921",
+      "date": null
+    },
+    "x7": {
+      "title": "Tencent plans huge bomb shelter data center in Guizhou",
+      "publisher": "Data Center Dynamics",
+      "url": "https://www.datacenterdynamics.com/en/news/tencent-plans-huge-bomb-shelter-data-center-in-guizhou/",
+      "date": null
+    },
+    "x8": {
+      "title": "Carbon Neutrality Mid-Term Report",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/climate/assets/pdf/Tencent_Carbon_Neutrality_Mid-Term_Report_EN.pdf",
+      "date": "2026-08"
+    },
+    "x9": {
+      "title": "Environmental, Social and Governance Report 2025",
+      "publisher": "Tencent Holdings",
+      "url": "https://static.www.tencent.com/uploads/2026/04/09/34cdfa7393ee49cd5677b28f38c68d74.pdf",
+      "date": "2026-04-09"
+    },
+    "x10": {
+      "title": "Tencent Cloud Global Infrastructure",
+      "publisher": "Tencent Cloud",
+      "url": "https://intl.cloud.tencent.com/global-infrastructure",
+      "date": null
+    },
+    "x11": {
+      "title": "Tencent Cloud Launches New Availability Zone and Services in Europe to Power AI Growth",
+      "publisher": "AAP（PR Newswire）",
+      "url": "https://www.aap.com.au/aapreleases/cision20260302ae98793",
+      "date": "2026-03-02"
+    },
+    "x12": {
+      "title": "Tencent Cloud Deepens Commitment to Malaysia with New Cloud Region and AI Talent Development Initiatives",
+      "publisher": "AAP（PR Newswire）",
+      "url": "https://www.aap.com.au/aapreleases/cision20260818ae28526/",
+      "date": "2026-08-18"
+    },
+    "x13": {
+      "title": "Tencent Cloud Accelerates International Growth, Advances Enterprise AI, and Expands Global Partnerships",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships/",
+      "date": "2026-10-29"
+    },
+    "x14": {
+      "title": "Los Angeles, USA - Riot Games Global HQ",
+      "publisher": "Riot Games",
+      "url": "https://riotgames.com/en/work-with-us/offices/los-angeles",
+      "date": null
+    },
+    "x15": {
+      "title": "The best games haven't been made yet",
+      "publisher": "Supercell",
+      "url": "https://supercell.com/en/news/the-best-games-havent-been-made-yet/",
+      "date": "2026-02-10"
+    },
+    "x16": {
+      "title": "Supercell generates $3B in 2025 revenue, down 4%, while profits grew",
+      "publisher": "GamesBeat",
+      "url": "https://gamesbeat.com/supercell-generates-3b-in-2025-revenue-down-4-while-profits-grew/",
+      "date": "2026-02-10"
+    },
+    "x17": {
+      "title": "《王者荣耀》2亿用户量的背后：产品定位、技术架构、网络方案等",
+      "publisher": "騰訊雲開發者社區",
+      "url": "https://cloud.tencent.com/developer/article/1150959",
+      "date": null
+    },
+    "x18": {
+      "title": "Honor of Kings sets new record with 139 million daily active users",
+      "publisher": "CGTN",
+      "url": "https://news.cgtn.com/news/2025-10-27/Honor-of-Kings-sets-new-record-with-139-million-daily-active-users-1HO6FItdj6o/p.html",
+      "date": "2025-10-27"
+    },
+    "x19": {
+      "title": "逻辑层 App Service",
+      "publisher": "微信開放文檔",
+      "url": "https://developers.weixin.qq.com/miniprogram/dev/framework/app-service/",
+      "date": null
+    },
+    "x20": {
+      "title": "分包加载",
+      "publisher": "微信開放文檔",
+      "url": "https://developers.weixin.qq.com/miniprogram/dev/framework/subpackages.html",
+      "date": null
+    },
+    "x21": {
+      "title": "微信小程序开发：双线程模型下的架构、性能与工程实践",
+      "publisher": "騰訊雲開發者社區",
+      "url": "https://cloud.tencent.com/developer/article/2745612",
+      "date": null
+    },
+    "x22": {
+      "title": "Weixin & WeChat",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/products/weixin-wechat/",
+      "date": null
+    },
+    "x23": {
+      "title": "Hy4 README",
+      "publisher": "Tencent Hunyuan（GitHub）",
+      "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4/main/README.md",
+      "date": "2026-11-20"
+    },
+    "x24": {
+      "title": "Tencent Launches Hy4 flash to Power High-Speed, Cost-Efficient AI Deployment for Everyday Workflows",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
+      "date": "2026-11-16"
+    },
+    "x25": {
+      "title": "Tencent Holdings Q3 2026 Earnings Call Transcript",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/hkg/0700/transcripts/731168-q3-2026/",
+      "date": "2026-11-18"
+    },
+    "x26": {
+      "title": "Douyin Officially Emerges as the App with the Longest Daily Usage Time Among Chinese Users",
+      "publisher": "36Kr Europe",
+      "url": "https://eu.36kr.com/en/p/3976899911833478",
+      "date": "2026-09"
+    },
+    "x27": {
+      "title": "Mainland China cloud infrastructure spending rises 26% in Q4 2025, driven by AI and agent growth",
+      "publisher": "Omdia",
+      "url": "https://omdia.tech.informa.com/pr/2026/apr/mainland-china-cloud-infrastructure-spending-rises-26percent-in-q4-2025-driven-by-ai-and-agent-growth",
+      "date": "2026-04"
+    },
+    "x28": {
+      "title": "NetEase Announces Fourth Quarter and Fiscal Year 2025 Unaudited Financial Results",
+      "publisher": "NetEase（HKEXnews）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0211/2026021100732.pdf",
+      "date": "2026-02-11"
+    },
+    "x29": {
+      "title": "China wraps up fintech crackdown with big fines on Tencent, Alibaba",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2023/07/07/china-wraps-up-fintech-crackdown-with-big-fines-on-tencent-and-alibaba/",
+      "date": "2023-07-07"
+    },
+    "x30": {
+      "title": "Sony Posts Record Gaming Operating Profit, Though Bungie Impairment Casts a Shadow",
+      "publisher": "Inven Global",
+      "url": "https://www.invenglobal.com/articles/21682/sony-posts-record-gaming-operating-profit-though-bungie-impairment-casts-a-shadow",
+      "date": "2026-05"
+    },
+    "x31": {
+      "title": "Interim Report 2026",
+      "publisher": "Tencent Holdings",
+      "url": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IR.pdf",
+      "date": "2026-08-12"
+    },
+    "x32": {
+      "title": "Tencent Holdings (0700) Ownership",
+      "publisher": "Investing.com",
+      "url": "https://www.investing.com/equities/tencent-holdings-hk-ownership",
+      "date": "2026-11-30"
+    },
+    "x33": {
+      "title": "Annual Report 2024",
+      "publisher": "Tencent Holdings（HKEXnews）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0408/2025040800667.pdf",
+      "date": "2025-04-08"
+    },
+    "x34": {
+      "title": "Annual Report 2023",
+      "publisher": "Tencent Holdings（HKEXnews）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0408/2024040801822.pdf",
+      "date": "2024-04-08"
+    },
+    "x35": {
+      "title": "Annual Report 2021",
+      "publisher": "Tencent Holdings",
+      "url": "https://static.www.tencent.com/uploads/2022/04/07/7c31a327fb1c068906b70ba7ebede899.PDF",
+      "date": "2022-04-07"
+    },
+    "x36": {
+      "title": "Foreign Exchange Rates - G.5A Annual",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/releases/g5a/current/",
+      "date": "2026-01-05"
+    },
+    "x37": {
+      "title": "Tencent confirms deal to buy majority stake in Supercell from SoftBank for $8.6B",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2016/06/21/tencent-confirms-deal-to-buy-majority-stake-in-supercell-from-softbank-for-8-6b",
+      "date": "2016-06-21"
+    },
+    "x38": {
+      "title": "Vivendi Closes $3.3 Billion Sale of UMG to Tencent-Led Consortium",
+      "publisher": "Yahoo News（Variety）",
+      "url": "https://malaysia.news.yahoo.com/vivendi-closes-sale-10-umg-094449649.html",
+      "date": "2020-03-31"
+    },
+    "x39": {
+      "title": "Tencent-led consortium will lift stake in Universal Music to 20%",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2020/12/18/tencent-universal-music-20",
+      "date": "2020-12-18"
+    },
+    "x40": {
+      "title": "Ubisoft, Tencent agree 4 billion euro Vantage Studios tie-up",
+      "publisher": "The Star（Reuters）",
+      "url": "https://www.thestar.com.my/tech/tech-news/2025/11/22/ubisoft-tencent-agree-4-billion-euro-vantage-studios-tie-up",
+      "date": "2025-11-22"
+    },
+    "x41": {
+      "title": "Tencent",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tencent",
+      "date": null
+    },
+    "x42": {
+      "title": "Two directors of Epic Games, Tencent resign amid antitrust investigation",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2024/12/19/two-directors-of-epic-games-tencent-resign-amid-antitrust-investigation",
+      "date": "2024-12-19"
+    },
+    "x43": {
+      "title": "Trump administration reportedly reviews whether Tencent can retain stakes in US gaming companies",
+      "publisher": "TechNode（Reuters）",
+      "url": "https://technode.com/2026/03/04/trump-administration-reportedly-reviews-whether-tencent-can-retain-stakes-in-us-gaming-companies/",
+      "date": "2026-03-04"
+    },
+    "x44": {
+      "title": "Tencent turns to consoles for growth as its games business helps fund AI",
+      "publisher": "KrASIA",
+      "url": "https://kr-asia.com/tencent-turns-to-consoles-for-growth-as-its-games-business-helps-fund-ai",
+      "date": "2026-12-17"
+    },
+    "x45": {
+      "title": "Tencent Announces 2026 Third Quarter Results",
+      "publisher": "Tencent Holdings",
+      "url": "https://static.www.tencent.com/website-2026-upload/Tencent-Announces-2026-Third-Quarter-Results-1800-6d9a2a.pdf",
+      "date": "2026-11-18"
+    },
+    "x46": {
+      "title": "Chinese Yuan Renminbi to U.S. Dollar Spot Exchange Rate (DEXCHUS)",
+      "publisher": "FRED（Federal Reserve H.10）",
+      "url": "https://fred.stlouisfed.org/series/DEXCHUS",
+      "date": null
+    },
+    "x47": {
+      "title": "China restricts kids' online gaming to three hours a week",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2021/08/30/china-restricts-kids-online-gaming-to-three-hours-a-week",
+      "date": "2021-08-30"
+    },
+    "x48": {
+      "title": "互联网 IP 上限？鹅鹅鹅",
+      "publisher": "愛范兒",
+      "url": "https://www.ifanr.com/minapp/1381078",
+      "date": "2020-11-24"
+    },
+    "x49": {
+      "title": "騰訊股價下挫 微信封禁自家AI元寶紅包連結",
+      "publisher": "鉅亨網",
+      "url": "https://m.cnyes.com/news/id/6332085",
+      "date": "2026-02-04"
+    },
+    "x50": {
+      "title": "Tencent's Quirky, Accidental Mascot Turns 10",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/tencents-quirky-accidental-mascot-turns-10/",
+      "date": "2026-09-24"
+    },
+    "x51": {
+      "title": "How Design Is Saving Birds at Tencent's New Headquarters",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/how-design-is-saving-birds-at-tencents-new-headquarters/",
+      "date": "2026-05-07"
+    },
+    "x52": {
+      "title": "腾讯的三生三世",
+      "publisher": "36氪（何加鹽）",
+      "url": "https://www.36kr.com/p/1723990065153",
+      "date": "2019-07-10"
+    },
+    "x53": {
+      "title": "Tencent's messaging app Weixin tests AI search with DeepSeek-R1",
+      "publisher": "CGTN",
+      "url": "https://news.cgtn.com/news/2025-02-16/Tencent-s-chat-app-Weixin-launches-beta-test-of-DeepSeek-AI-search-1B2FxciAPAY/p.html",
+      "date": "2025-02-16"
+    }
+  }
+}

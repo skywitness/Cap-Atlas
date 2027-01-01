@@ -1,0 +1,114 @@
+[
+ {
+  "date": "2027-02",
+  "title": "公布 2027 財年第一季財報",
+  "body": "公司還沒公告日期，Wall Street Horizon 估 2 月 1 日。這也是公司不再單獨公布串流獲利後的第一季。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "預計",
+  "src": {
+   "title": "Disney Earnings Date & Event Calendar",
+   "publisher": "Wall Street Horizon",
+   "url": "https://www.wallstreethorizon.com/disney-earnings-calendar",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-02-14",
+  "title": "ESPN 首次轉播超級盃",
+  "body": "第 61 屆超級盃在 ESPN 與 ABC 播出，Disney+ 同步直播，是體育廣告與串流拉客的大場面。",
+  "kind": "活動",
+  "pic": "mic",
+  "sure": "確定",
+  "src": {
+   "title": "Super Bowl LXI to stream on Disney+",
+   "publisher": "The Walt Disney Company",
+   "url": "https://thewaltdisneycompany.com/news/super-bowl-disney-plus/",
+   "date": "2026"
+  }
+ },
+ {
+  "date": "2027-05-28",
+  "title": "《Star Wars: Starfighter》上映",
+  "body": "全新獨立故事，Ryan Gosling 主演，看星際大戰能不能靠新角色撐起票房。",
+  "kind": "產品",
+  "pic": "rocket",
+  "sure": "確定",
+  "src": {
+   "title": "D23 2026: Disney Reveals What’s Next in Entertainment",
+   "publisher": "The Walt Disney Company",
+   "url": "https://thewaltdisneycompany.com/news/d23-2026-disney-entertainment-showcase/",
+   "date": "2026-08-15"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "佛州樂園新園區陸續開放",
+  "body": "Animal Kingdom 的 Tropical Americas 預定開放，Hollywood Studios 的怪獸園區部分開放。",
+  "kind": "基礎建設",
+  "pic": "castle",
+  "sure": "預計",
+  "src": {
+   "title": "Annual Report on Form 10-K, fiscal year ended October 3, 2026",
+   "publisher": "The Walt Disney Company",
+   "url": "https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-10k.pdf",
+   "date": "2026-11-17"
+  }
+ },
+ {
+  "date": "2027-Q4",
+  "title": "新郵輪 Disney Believe 啟航",
+  "body": "公司預計 2027 年稍晚開航，是 2027 到 2030 年要下水的四艘新船之一。",
+  "kind": "產品",
+  "pic": "cruise",
+  "sure": "預計",
+  "src": {
+   "title": "Annual Report on Form 10-K, fiscal year ended October 3, 2026",
+   "publisher": "The Walt Disney Company",
+   "url": "https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-10k.pdf",
+   "date": "2026-11-17"
+  }
+ },
+ {
+  "date": "2027-11-16",
+  "title": "Disney+ 成本爭議股東官司開庭",
+  "body": "股東指控公司隱瞞 Disney+ 的實際成本與訂戶成長，公司說會全力應訴。",
+  "kind": "法律",
+  "pic": "gavel",
+  "sure": "確定",
+  "src": {
+   "title": "Annual Report on Form 10-K, fiscal year ended October 3, 2026",
+   "publisher": "The Walt Disney Company",
+   "url": "https://s206.q4cdn.com/979796730/files/content_files/q4-fy26-10k.pdf",
+   "date": "2026-11-17"
+  }
+ },
+ {
+  "date": "2027-11-24",
+  "title": "《冰雪奇緣 3》上映",
+  "body": "安娜與艾莎回歸，2026 年 8 月 D23 大會公布上映日，是年底感恩節檔期的動畫主力。",
+  "kind": "產品",
+  "pic": "snow",
+  "sure": "確定",
+  "src": {
+   "title": "D23 2026: Disney Reveals What’s Next in Entertainment",
+   "publisher": "The Walt Disney Company",
+   "url": "https://thewaltdisneycompany.com/news/d23-2026-disney-entertainment-showcase/",
+   "date": "2026-08-15"
+  }
+ },
+ {
+  "date": "2027-12-17",
+  "title": "《復仇者聯盟：秘密戰爭》上映",
+  "body": "接續《末日崛起》。前作全球開片 9.77 億美元，這集是漫威一整個篇章的收尾。",
+  "kind": "產品",
+  "pic": "film",
+  "sure": "確定",
+  "src": {
+   "title": "Upcoming Disney Movies in 2027: Every Confirmed Release Date",
+   "publisher": "Val Morgan",
+   "url": "https://motivatevalmorgan.com/2026/08/24/upcoming-disney-movies-2027/",
+   "date": "2026-08-24"
+  }
+ }
+]

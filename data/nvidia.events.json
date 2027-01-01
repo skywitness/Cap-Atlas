@@ -1,0 +1,84 @@
+[
+ {
+  "date": "2027-02-24",
+  "title": "公布 2027 財年第四季財報",
+  "body": "日期是 Catacal 估的。公司財測營收 1,300 億美元，毛利率降到 71% 至 72%。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "報導",
+  "src": {
+   "title": "NVIDIA Corporation (NVDA) Next Earnings Date (February 24, 2027) & Calendar",
+   "publisher": "Catacal",
+   "url": "https://www.catacal.com/earnings/nvda"
+  }
+ },
+ {
+  "date": "2027-03-15",
+  "title": "GTC 大會主題演講",
+  "body": "3 月 15 至 18 日在聖荷西舉行，是輝達公布新晶片與路線圖的主要場合。",
+  "kind": "活動",
+  "pic": "mic",
+  "sure": "確定",
+  "src": {
+   "title": "NVIDIA GTC",
+   "publisher": "NVIDIA",
+   "url": "https://www.nvidia.com/gtc/home.html"
+  }
+ },
+ {
+  "date": "2027-H1",
+  "title": "Nemotron 4 開放模型推出",
+  "body": "先推 Nemotron 4 Super，公司說 2027 年初上線，用免費模型帶動硬體銷售。",
+  "kind": "產品",
+  "pic": "brain",
+  "sure": "預計",
+  "src": {
+   "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+   "publisher": "NVIDIA",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+   "date": "2026-12-01"
+  }
+ },
+ {
+  "date": "2027-H1",
+  "title": "Hugging Face 收購案力拚完成",
+  "body": "歐盟接手審查、美國司法部也在查，約 130 億美元的交易要兩邊放行。",
+  "kind": "交易",
+  "pic": "handshake",
+  "sure": "預計",
+  "src": {
+   "title": "Nvidia’s $13 Billion Hugging Face Deal Faces EU Antitrust Review",
+   "publisher": "PYMNTS",
+   "url": "https://www.pymnts.com/cpi-posts/nvidias-13-billion-hugging-face-deal-faces-eu-antitrust-review/",
+   "date": "2026-12-21"
+  }
+ },
+ {
+  "date": "2027-Q2",
+  "title": "載板新產能開始投產",
+  "body": "供應商替輝達擴產的 GPU 載板產能陸續上線，2028 年中才滿載。",
+  "kind": "基礎建設",
+  "pic": "factory",
+  "sure": "預計",
+  "src": {
+   "title": "NVIDIA and Supply Chain Partners Expand Capacity to Accelerate AI Infrastructure Buildout",
+   "publisher": "NVIDIA",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+   "date": "2026-10-21"
+  }
+ },
+ {
+  "date": "2028",
+  "title": "Kyber 整櫃系統傳延到這年",
+  "body": "SemiAnalysis 稱電路板難量產，延後超過一年；輝達只回應路線圖沒變。",
+  "kind": "產品",
+  "pic": "server",
+  "sure": "報導",
+  "src": {
+   "title": "Nvidia's Kyber rack for Rubin Ultra slips to 2028",
+   "publisher": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/pc-components/gpus/nvidias-kyber-rack-for-rubin-ultra-slips-to-2028",
+   "date": "2026-07"
+  }
+ }
+]

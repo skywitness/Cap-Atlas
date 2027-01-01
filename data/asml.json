@@ -1,0 +1,1709 @@
+{
+ "slug": "asml",
+ "nameZh": "艾司摩爾",
+ "nameEn": "ASML",
+ "legal": "ASML Holding N.V.",
+ "ticker": "Euronext: ASML／NASDAQ: ASML",
+ "listed": true,
+ "ipo": {
+  "date": "1995-03",
+  "note": "在阿姆斯特丹與那斯達克同時掛牌，賣出 1,260 萬股"
+ },
+ "founded": "1984-04-01",
+ "founders": [
+  "飛利浦（Philips）",
+  "ASM International（Arthur del Prado）"
+ ],
+ "hq": {
+  "zh": "荷蘭費爾德霍芬",
+  "lat": 51.404,
+  "lng": 5.417
+ },
+ "ceo": {
+  "name": "Christophe Fouquet",
+  "since": "2024-04",
+  "note": "法國人，接替 Peter Wennink，任期到 2028 年"
+ },
+ "tagline": "賣印晶片線路的曝光機，再靠維修升級長年收費",
+ "summary": "艾司摩爾做的是曝光機，把電路圖案用光印到晶圓上。最先進的極紫外光（EUV）機型全世界只有它做得出來，台積電、三星電子、英特爾都得跟它買。2025 年營收約 369 億美元，2026 年第三季再創單季新高，公司說 2027、2028 年的產能都不夠賣。最大的變數是中國：美國剛通過的 MATCH Act 要把管制擴大到較舊的浸潤式機台。",
+ "asOf": "2026-12-31",
+ "facts": [
+  {
+   "label": "2025 年營收",
+   "value": "369.3 億美元",
+   "note": "326.7 億歐元，歐元計年增 15.6%",
+   "src": [
+    "fin",
+    "fx"
+   ]
+  },
+  {
+   "label": "2026 Q3 營收",
+   "value": "134.2 億美元",
+   "note": "116.6 億歐元，年增 55.2%，單季新高",
+   "src": [
+    "q3f",
+    "fxh"
+   ]
+  },
+  {
+   "label": "2025 年 EUV 交機",
+   "value": "48 台",
+   "note": "其中 4 台是最新的 High-NA；全球只有它能做",
+   "src": [
+    "tech25",
+    "ar"
+   ]
+  },
+  {
+   "label": "2025 年底在手訂單",
+   "value": "388 億歐元",
+   "note": "約 439 億美元，比當年全年營收還多",
+   "src": [
+    "q4",
+    "fx"
+   ]
+  },
+  {
+   "label": "員工",
+   "value": "45,759 人",
+   "note": "2026 年 9 月底，全職約當，含 1,078 名臨時人員",
+   "src": [
+    "q3f"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "5,220 億美元",
+   "note": "2026-12-31，全球第 26，比一年前多約 25%",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "艾司摩爾從飛利浦切出來時，只有幾十名工程師和一台技術過時的機器。它把零件外包、專心做整合，先靠模組化機型站穩，再用雙晶圓平台超越日本對手。之後花二十年押注 EUV，成為先進晶片繞不開的一關。",
+  "eras": [
+   {
+    "years": "1984–1990",
+    "title": "在飛利浦旁的木造工棚開工，差點撐不下去",
+    "body": "1984 年 4 月，飛利浦與荷蘭設備商 ASM International 合資成立 ASM Lithography。飛利浦的 50 名工程師有 47 人轉來，擠進恩荷芬廠區的木造工棚。第一款機器用油壓推動，客戶怕漏油不敢用。1985 年搬到費爾德霍芬。1988 年合資夥伴退出，靠飛利浦出手才活下來。",
+    "src": [
+     "found",
+     "ch2",
+     "hist"
+    ]
+   },
+   {
+    "years": "1991–2000",
+    "title": "PAS 5500 打開市場，上市後不再靠飛利浦",
+    "body": "1991 年推出的 PAS 5500 採模組設計，壞了能在現場快速換修，吸引美光、IBM 等客戶。1995 年 3 月在阿姆斯特丹與那斯達克上市，飛利浦賣出一半持股，之後幾年全數出清。有了自己的資金，公司擴建廠房，並在 1997 年開始研究極紫外光。1998 年營收約 7.8 億歐元，是 1994 年的三倍多。",
+    "src": [
+     "refu",
+     "wiki",
+     "hist",
+     "ch4",
+     "mkeuv"
+    ]
+   },
+   {
+    "years": "2001–2009",
+    "title": "雙晶圓平台與浸潤式，超越日本對手",
+    "body": "2001 年交出第一台 TWINSCAN：一片晶圓曝光時，另一片先在旁邊量測，機器不必空等。同年買下美國同業 Silicon Valley Group。2003 年推出浸潤式機台，在鏡頭與晶圓間加一層水，把線路印得更細。這段期間它超越日本對手，成為最大的微影設備商。2008 年底訂單驟減，裁員約 1,000 人。",
+    "src": [
+     "tw20",
+     "hist",
+     "svg",
+     "wiki"
+    ]
+   },
+   {
+    "years": "2010–2019",
+    "title": "客戶一起出錢，把 EUV 從實驗室推進工廠",
+    "body": "2010 年把第一台預量產 EUV 機送到三星，但光源一直不夠亮。2012 年英特爾、台積電、三星出資 38.5 億歐元入股約 23%，另出 13.8 億歐元研發費。2013 年併購光源廠 Cymer，2017 年入股蔡司的半導體光學部門。2018 年交出能大量生產的機型，隔年客戶開始賣出用它製造的產品。",
+    "src": [
+     "iotr",
+     "mkeuv",
+     "ccip",
+     "wiki",
+     "hist",
+     "eq25",
+     "ar"
+    ]
+   },
+   {
+    "years": "2020–2026",
+    "title": "AI 讓機台供不應求，對中國出口越管越嚴",
+    "body": "2023 年起，荷蘭要求先進浸潤式機台出口須申請許可；EUV 則從未賣進中國。另一頭，AI 擴產推高訂單，2026 年 1 月市值首度超過 5,000 億美元，第三季營收創新高，公司說 2027、2028 年都不夠賣。同年 12 月美國國會通過 MATCH Act，要管制所有浸潤式機台。",
+    "src": [
+     "nl24",
+     "sz",
+     "b500",
+     "q3",
+     "bill"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "1984-04-01",
+    "title": "ASM Lithography 開工",
+    "body": "飛利浦與 ASM International 合資，從恩荷芬廠區的木造工棚開始，當年只交出 1 台機器。",
+    "kind": "founding",
+    "src": [
+     "found",
+     "ch2"
+    ]
+   },
+   {
+    "date": "1985-08",
+    "title": "費爾德霍芬新廠完工",
+    "body": "從飛利浦廠區搬出來，總部一直留在這座小城。",
+    "kind": "infra",
+    "src": [
+     "ch2",
+     "hist"
+    ]
+   },
+   {
+    "date": "1986",
+    "title": "推出 PAS 2500，開始用蔡司鏡頭",
+    "body": "改用電動晶圓台，不再靠油壓，終於能和日本機台競爭。",
+    "kind": "product",
+    "src": [
+     "ch2",
+     "hist"
+    ]
+   },
+   {
+    "date": "1988",
+    "title": "合資夥伴退出，靠飛利浦續命",
+    "body": "ASM International 無力再投資，飛利浦安排銀行團支援。",
+    "kind": "finance",
+    "src": [
+     "ch2",
+     "hist"
+    ]
+   },
+   {
+    "date": "1991",
+    "title": "PAS 5500 上市",
+    "body": "第一款真正大賣的機型，至今幾乎都還在客戶工廠運轉。",
+    "kind": "product",
+    "src": [
+     "refu",
+     "ar"
+    ]
+   },
+   {
+    "date": "1995-03",
+    "title": "在阿姆斯特丹與那斯達克上市",
+    "body": "賣出 1,260 萬股，多數由美國投資人買下。",
+    "kind": "finance",
+    "src": [
+     "ch4"
+    ]
+   },
+   {
+    "date": "2001-05-22",
+    "title": "完成併購 Silicon Valley Group",
+    "body": "全數以股票支付，宣布時約值 16 億美元。",
+    "kind": "deal",
+    "src": [
+     "svg2",
+     "svg",
+     "hist"
+    ]
+   },
+   {
+    "date": "2003",
+    "title": "推出第一台浸潤式曝光機",
+    "body": "AT:1150i，讓光先穿過水再照到晶圓。",
+    "kind": "product",
+    "src": [
+     "hist"
+    ]
+   },
+   {
+    "date": "2006",
+    "title": "兩台 EUV 原型機交給研究機構",
+    "body": "一台在比利時 imec，一台在美國紐約州奧本尼。",
+    "kind": "product",
+    "src": [
+     "mkeuv"
+    ]
+   },
+   {
+    "date": "2012-07-09",
+    "title": "推出客戶共同投資計畫",
+    "body": "英特爾、台積電、三星入股並分攤研發費，加快 EUV 進度。",
+    "kind": "finance",
+    "src": [
+     "ccip"
+    ]
+   },
+   {
+    "date": "2013-05-30",
+    "title": "併購光源廠 Cymer",
+    "body": "把 EUV 最弱的一環收進自己手裡。",
+    "kind": "deal",
+    "src": [
+     "ma",
+     "hist"
+    ]
+   },
+   {
+    "date": "2016-11-22",
+    "title": "併購台灣漢微科",
+    "body": "取得電子束檢測技術，專找幾奈米大的瑕疵。",
+    "kind": "deal",
+    "src": [
+     "ma",
+     "hist",
+     "twj"
+    ]
+   },
+   {
+    "date": "2017-06-29",
+    "title": "取得蔡司半導體光學部門 24.9% 股權",
+    "body": "綁定唯一的光學供應商，一起開發 High-NA。",
+    "kind": "deal",
+    "src": [
+     "eq25",
+     "ar"
+    ]
+   },
+   {
+    "date": "2020",
+    "title": "第 100 台 EUV 出貨",
+    "body": "EUV 正式進入大量生產。",
+    "kind": "product",
+    "src": [
+     "hist"
+    ]
+   },
+   {
+    "date": "2023-03",
+    "title": "荷蘭宣布管制先進浸潤式機台出口",
+    "body": "公司證實，最先進的浸潤式 DUV 出口要先申請許可。",
+    "kind": "policy",
+    "src": [
+     "reg"
+    ]
+   },
+   {
+    "date": "2023-12-21",
+    "title": "第一台 High-NA EUV 運往英特爾",
+    "body": "每台要價超過 3 億美元。",
+    "kind": "product",
+    "src": [
+     "hna"
+    ]
+   },
+   {
+    "date": "2024-04-24",
+    "title": "Christophe Fouquet 接任執行長",
+    "body": "兩位共同總裁 Wennink 與 van den Brink 同日卸任。",
+    "kind": "people",
+    "src": [
+     "gov",
+     "ppl25"
+    ]
+   },
+   {
+    "date": "2025-09",
+    "title": "領投法國 AI 公司 Mistral AI",
+    "body": "投資 13 億歐元，持股約 11%，要把 AI 用在機台與研發。",
+    "kind": "deal",
+    "src": [
+     "ar",
+     "mis"
+    ]
+   },
+   {
+    "date": "2026-01-15",
+    "title": "市值首度超過 5,000 億美元",
+    "body": "台積電宣布擴大資本支出後，股價大漲。",
+    "kind": "finance",
+    "src": [
+     "b500"
+    ]
+   },
+   {
+    "date": "2026-12-27",
+    "title": "川普不簽署，MATCH Act 仍將成法律",
+    "body": "美國要在 150 天內把所有浸潤式 DUV 機台納入管制。",
+    "kind": "policy",
+    "src": [
+     "ap",
+     "bill"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "1996-12-31",
+   "value": 0.00185,
+   "note": "上市隔年底，約 18.5 億美元",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2008-12-31",
+   "value": 0.0078,
+   "note": "金融海嘯，一年少掉四成",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2019-12-31",
+   "value": 0.124,
+   "note": "EUV 開始量產，一年增加近九成",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2021-12-31",
+   "value": 0.325,
+   "note": "兩年內再漲逾一倍半",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2026-01-15",
+   "value": 0.5,
+   "note": "首度超過 5,000 億美元",
+   "src": [
+    "b500"
+   ]
+  },
+  {
+   "date": "2026-06-03",
+   "value": 0.668,
+   "note": "收盤創歐洲企業最高市值紀錄，超越諾和諾德",
+   "src": [
+    "eu1"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "value": 0.522,
+   "note": "從年中高點回落，仍比一年前高約 25%",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "財年為曆年。原始數字是歐元，用美國聯準會公布的當年平均匯率自行換成美元（2024 年 1 歐元兌 1.0820 美元，2025 年 1.1306 美元），所以美元漲跌會和公司公布的不同：2025 年以歐元計增加 15.6%，以美元計增加 20.8%。2026 年第三季用當季平均的 1.151。2016、2017 年採改用新收入準則後的重編數字。頁面上其他歐元金額，未另註明者也用當年平均匯率換算。",
+  "rows": [
+   {
+    "fy": "FY2014",
+    "revenue": 77.9,
+    "netIncome": 15.9
+   },
+   {
+    "fy": "FY2015",
+    "revenue": 69.8,
+    "netIncome": 15.4
+   },
+   {
+    "fy": "FY2016",
+    "revenue": 76.1,
+    "netIncome": 17.2
+   },
+   {
+    "fy": "FY2017",
+    "revenue": 101.3,
+    "netIncome": 23.4
+   },
+   {
+    "fy": "FY2018",
+    "revenue": 129.3,
+    "netIncome": 30.6
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 132.3,
+    "netIncome": 29.0
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 159.5,
+    "netIncome": 40.5
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 220.2,
+    "netIncome": 69.6
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 223.0,
+    "netIncome": 59.2
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 298.1,
+    "netIncome": 84.8
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 305.8,
+    "netIncome": 81.9
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 369.3,
+    "netIncome": 108.6
+   }
+  ],
+  "src": [
+   "rev",
+   "rev0",
+   "ni",
+   "fx",
+   "fxh"
+  ]
+ },
+ "latestQuarter": {
+  "label": "2026 Q3（6 月底至 9 月底，年增率以歐元計）",
+  "revenue": 134.2,
+  "yoy": 55.2,
+  "netIncome": 57.1,
+  "grossMargin": 57.5,
+  "opMargin": 44.4,
+  "src": [
+   "q3",
+   "q3f",
+   "fxh"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依產品別",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "EUV（NXE 機型）",
+     "value": 118.1,
+     "prev": 85.0,
+     "desc": "44 台。台積電等先進製程與 DRAM 廠為 AI 晶片擴產，又多買新機型 NXE:3800E。"
+    },
+    {
+     "name": "浸潤式 DUV",
+     "value": 116.6,
+     "prev": 104.6,
+     "desc": "131 台，台數最多的先進機型。隔著一層水曝光，負責 EUV 以外的多數精細線路。"
+    },
+    {
+     "name": "維護與升級服務",
+     "value": 92.6,
+     "prev": 70.3,
+     "desc": "替已賣出的機台維修、換零件、提速。機台越多、用得越兇，這塊就越大。"
+    },
+    {
+     "name": "乾式 DUV 與 i-line",
+     "value": 19.6,
+     "prev": 33.9,
+     "desc": "148 台，用在成熟製程。中國以外的需求偏弱，台數比前一年少了近四成。"
+    },
+    {
+     "name": "High-NA EUV（EXE 機型）",
+     "value": 13.1,
+     "prev": 5.0,
+     "desc": "認列 4 台，前一年 2 台。單價最高，客戶還在驗證，量產才剛起步。"
+    },
+    {
+     "name": "量測與檢測",
+     "value": 9.3,
+     "prev": 7.0,
+     "desc": "208 台，用光或電子束檢查印好的圖案，再把誤差回報給曝光機修正。"
+    }
+   ],
+   "note": "單位億美元，兩年分別用 1.1306 與 1.0820 換算，因此美元成長率比歐元高約 4.5 個百分點。",
+   "src": [
+    "tech25",
+    "fin",
+    "fx"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依地區",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "中國",
+     "value": 107.6,
+     "prev": 110.3,
+     "desc": "占 29%，前一年 36%。只能買 DUV，2024 年曾趕在管制前大量拉貨。"
+    },
+    {
+     "name": "台灣",
+     "value": 94.3,
+     "prev": 47.1,
+     "desc": "占 26%，金額將近翻倍，是成長最多的地區，因為 AI 晶片代工擴產。"
+    },
+    {
+     "name": "南韓",
+     "value": 92.3,
+     "prev": 69.3,
+     "desc": "占 25%，三星電子與 SK 海力士擴充高頻寬記憶體與新一代 DRAM 產能。"
+    },
+    {
+     "name": "美國",
+     "value": 46.2,
+     "prev": 48.9,
+     "desc": "占 13%，以歐元計減少約一成，當地客戶包括英特爾。"
+    },
+    {
+     "name": "日本",
+     "value": 16.1,
+     "prev": 12.5,
+     "desc": "占 4%，以歐元計增加 23%。在北海道、熊本、廣島等地都設有據點。"
+    },
+    {
+     "name": "新加坡",
+     "value": 6.9,
+     "prev": 3.1,
+     "desc": "占 2%，以歐元計增加逾一倍，但金額還不到南韓的十分之一。"
+    },
+    {
+     "name": "歐洲、中東與其他",
+     "value": 6.0,
+     "prev": 14.5,
+     "desc": "占不到 2%，比前一年少六成。總部所在的荷蘭只有 470 萬歐元。"
+    }
+   ],
+   "note": "公司揭露的地區別總營收，含機台與服務。",
+   "src": [
+    "reg25",
+    "fx",
+    "road",
+    "loc"
+   ]
+  },
+  {
+   "id": "enduse",
+   "title": "依用途",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "邏輯晶片",
+     "value": 181.5,
+     "prev": 142.8,
+     "desc": "364 台，用來做處理器與 AI 晶片。先進代工廠擴產，以歐元計增加 22%。"
+    },
+    {
+     "name": "記憶體",
+     "value": 95.2,
+     "prev": 92.8,
+     "desc": "171 台，以歐元計略減。2026 年記憶體缺貨，前三季占機台銷售約一半。"
+    },
+    {
+     "name": "維護與升級服務",
+     "value": 92.6,
+     "prev": 70.3,
+     "desc": "不分用途的售後收入，涵蓋零件、維修與升級，已占總營收四分之一。"
+    }
+   ],
+   "note": null,
+   "src": [
+    "tech25",
+    "fin",
+    "hub",
+    "fx"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "TWINSCAN NXE:3800E",
+   "tag": "EUV 曝光機",
+   "body": "目前的主力 EUV 機型，用波長 13.5 奈米的極紫外光印 2、3 奈米晶片與先進 DRAM 最細的幾層。每小時可曝光 230 片，前一代是 160 片。2026 年產能約 65 台，2027 年要再加三成。",
+   "stat": {
+    "value": "118.1 億美元",
+    "label": "2025 年 NXE 機型營收（44 台）"
+   },
+   "src": [
+    "ar",
+    "tech25",
+    "q2"
+   ]
+  },
+  {
+   "name": "TWINSCAN EXE:5200B",
+   "tag": "High-NA EUV 曝光機",
+   "body": "把鏡頭收光角度放大，能印到 8 奈米的線寬，原本要曝光好幾次的圖案一次完成。每小時 175 片，機身比雙層巴士還大。2026 年 7 月英特爾先把它用在部分處理器的量產，公司預計 2027 年起支援大量生產。",
+   "stat": {
+    "value": "逾 4 億美元",
+    "label": "一台售價（CNBC 報導）"
+   },
+   "src": [
+    "ar",
+    "p52",
+    "cnbc",
+    "ptl"
+   ]
+  },
+  {
+   "name": "TWINSCAN NXT 浸潤式",
+   "tag": "DUV 曝光機",
+   "body": "用 193 奈米的深紫外光，隔著一層純水曝光，負責先進晶片上 EUV 以外的多數線路。中國客戶能買到的最先進機型也在這一類，是美國新法要管的對象。2026 年產能約 130 台，2027 年要再加三成。",
+   "stat": {
+    "value": "131 台",
+    "label": "2025 年銷量"
+   },
+   "src": [
+    "ar",
+    "tech25",
+    "q2",
+    "bill"
+   ]
+  },
+  {
+   "name": "乾式 DUV 與 i-line",
+   "tag": "成熟製程曝光機",
+   "body": "鏡頭與晶圓間不加水，價格低、速度快，用在車用晶片、感測器與不那麼精細的線路層。2025 年客戶保守，三種機型合計 148 台，比前一年少近四成。年報說，DUV 的主要對手是尼康與佳能。",
+   "stat": {
+    "value": "19.6 億美元",
+    "label": "2025 年營收"
+   },
+   "src": [
+    "ar",
+    "tech25"
+   ]
+  },
+  {
+   "name": "TWINSCAN XT:260",
+   "tag": "先進封裝曝光機",
+   "body": "2025 年首度出貨，是公司第一款為先進封裝設計的機器。AI 晶片要把好幾顆小晶片接在一起，它負責印連接線路。鏡頭只縮小 2 倍而非 4 倍，一次能印更大面積，產量可達現有做法的四倍。",
+   "stat": {
+    "value": "最多 4 倍",
+    "label": "產量，相較現有做法"
+   },
+   "src": [
+    "ar",
+    "hub"
+   ]
+  },
+  {
+   "name": "YieldStar",
+   "tag": "光學量測",
+   "body": "用光照晶圓上的記號，從反射的圖案算出上下兩層有沒有對準，再把誤差傳回曝光機修正下一片。多半直接裝在生產線上，不必把晶圓拿出來量。2026 年第三季出貨新一代 YieldStar 550。",
+   "stat": {
+    "value": "208 台",
+    "label": "2025 年量測與檢測系統銷量"
+   },
+   "src": [
+    "ar",
+    "tech25",
+    "q3p"
+   ]
+  },
+  {
+   "name": "HMI eScan 1100",
+   "tag": "電子束檢測",
+   "body": "來自台灣漢微科的產品線。電子束看得比光更細，能找出幾奈米大的瑕疵，缺點是慢。這款改用 25 道電子束同時掃，速度比單束機種快十倍，客戶可以提早最多一個半月發現問題。",
+   "stat": {
+    "value": "25 道",
+    "label": "同時掃描的電子束"
+   },
+   "src": [
+    "ar",
+    "twj"
+   ]
+  },
+  {
+   "name": "維護與升級服務",
+   "tag": "售後",
+   "body": "約 1 萬名客服工程師在各地晶圓廠維持機台運轉，也賣零件和軟體讓舊機變快。工廠產能吃緊時，升級比等新機快，2026 年第三季單季收入 32.9 億歐元，年增 67.6%。",
+   "stat": {
+    "value": "92.6 億美元",
+    "label": "2025 年營收"
+   },
+   "src": [
+    "ar",
+    "q3f",
+    "fin"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "2026 年 9 月底有 4.58 萬名員工，2015 年只有 1.47 萬人。研發人員最多，其次是製造與駐廠客服。超過一半在荷蘭工作，台灣是亞洲最大據點。",
+  "headcount": [
+   {
+    "year": "2015",
+    "count": 14681,
+    "src": [
+     "ir19"
+    ]
+   },
+   {
+    "year": "2017",
+    "count": 19216,
+    "src": [
+     "ir19"
+    ]
+   },
+   {
+    "year": "2018",
+    "count": 23247,
+    "src": [
+     "ir19"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 24900,
+    "src": [
+     "ir19"
+    ]
+   },
+   {
+    "year": "2020",
+    "count": 28073,
+    "src": [
+     "ppl22"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 32016,
+    "src": [
+     "ppl22"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 39086,
+    "src": [
+     "ppl22"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 42416,
+    "src": [
+     "ppl25"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 44027,
+    "src": [
+     "ppl25"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 44209,
+    "src": [
+     "ppl25"
+    ]
+   },
+   {
+    "year": "2026",
+    "count": 45759,
+    "src": [
+     "q3f"
+    ]
+   }
+  ],
+  "headcountNote": "年底人數，以全職約當計，含臨時人員；2026 年為 9 月 27 日。",
+  "points": [
+   {
+    "title": "營收創新高，同時宣布精簡 1,700 個職位",
+    "body": "2026 年 1 月宣布縮編技術與資訊部門，理由是工程師嫌流程太慢。執行長說，計畫刪減 3,000 個管理與支援職，同時新增 1,400 個工程職。工會 6 月通過方案，2027 年 5 月 1 日前不強制裁員。",
+    "src": [
+     "ar",
+     "agm",
+     "nlt6"
+    ]
+   },
+   {
+    "title": "員工走出辦公室抗議",
+    "body": "2026 年 3 月 24 日，員工在費爾德霍芬廠區集會。工會 CNV 批評公司獲利創紀錄，卻讓員工承擔失業風險。5 月談妥，離職者每滿一年年資可領一個月薪水。路透 6 月引述工會說，實際裁員會比原計畫少。",
+    "src": [
+     "star",
+     "cnv",
+     "nlt5"
+    ]
+   },
+   {
+    "title": "一半員工到職不滿五年",
+    "body": "52% 的員工年資未滿五年，28% 在母國以外的地方工作，合計 143 個國籍。2021 年底到 2023 年底，兩年就多了約 1 萬人。2025 年離職率 4.1%。",
+    "src": [
+     "ar",
+     "ppl22",
+     "ppl25"
+    ]
+   },
+   {
+    "title": "平均每人人事費約 17 萬美元",
+    "body": "2025 年人事費用 66.1 億歐元，除以平均 43,267 名正職員工，每人約 15.3 萬歐元，含薪資、社會保險、退休金與股票獎勵（自行計算）。執行長薪酬是員工平均的 46 倍，前一年是 40 倍。",
+    "src": [
+     "ppl25",
+     "gov"
+    ]
+   },
+   {
+    "title": "超過三分之一的人做研發",
+    "body": "2025 年底有 16,448 名研發人員，占 37%，研發支出 47 億歐元。另有約 1 萬名客服工程師駐在各地晶圓廠，客戶的機台全年無休，出問題得立刻修。",
+    "src": [
+     "ppl25",
+     "ar",
+     "fin"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Christophe Fouquet",
+    "role": "總裁暨執行長",
+    "note": "法國人，2008 年加入，帶過 EUV 業務，之前在科磊與應用材料工作",
+    "src": [
+     "gov"
+    ]
+   },
+   {
+    "name": "Roger Dassen",
+    "role": "財務長",
+    "note": "荷蘭人，曾任 Deloitte 全球副主席，2018 年起任職，2026 年續任四年",
+    "src": [
+     "gov",
+     "agm"
+    ]
+   },
+   {
+    "name": "Marco Pieters",
+    "role": "技術長",
+    "note": "在公司超過 25 年，2026 年 4 月進經營團隊，接替 van den Brink",
+    "src": [
+     "agm",
+     "ar"
+    ]
+   },
+   {
+    "name": "Frédéric Schneider-Maunoury",
+    "role": "營運長",
+    "note": "法國人，2009 年從 Alstom 加入，2026 年續任兩年，負責把機台產量拉高",
+    "src": [
+     "gov",
+     "agm"
+    ]
+   },
+   {
+    "name": "Wayne Allan",
+    "role": "策略採購長",
+    "note": "美國人，1987 年在美光從生產線作業員做起，2018 年加入，負責供應商",
+    "src": [
+     "gov"
+    ]
+   },
+   {
+    "name": "Jim Koonmen",
+    "role": "客戶長",
+    "note": "2007 年隨 Brion 併購加入，帶過 Cymer，現在負責客戶團隊",
+    "src": [
+     "gov"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "intro": "艾司摩爾自己主要做設計與組裝，機台約八成的材料成本來自供應商。直接供應零件的廠商約 900 家，很多零件只有一家能做，其中蔡司的光學元件決定一年能出幾台。",
+  "upstream": [
+   {
+    "name": "蔡司半導體（Carl Zeiss SMT）",
+    "country": "德國",
+    "tier": "光學",
+    "body": "鏡頭、反射鏡與照明器的唯一供應商，1983 年合作至今。艾司摩爾持股 24.9%，2025 年向它採購 44 億歐元。",
+    "src": [
+     "ar",
+     "zei25",
+     "ch2"
+    ]
+   },
+   {
+    "name": "TRUMPF",
+    "country": "德國",
+    "tier": "光源",
+    "body": "供應打擊錫滴、產生 EUV 光的二氧化碳雷射，2005 年起合作。新一代雷射重逾 20 公噸、零件超過 45 萬個。",
+    "src": [
+     "trum",
+     "iotr"
+    ]
+   },
+   {
+    "name": "VDL",
+    "country": "荷蘭",
+    "tier": "模組與零件",
+    "body": "荷蘭家族企業，替半導體設備廠開發、製造複雜的機電系統，在新加坡與越南也有新廠。",
+    "src": [
+     "part",
+     "sea"
+    ]
+   },
+   {
+    "name": "NTS",
+    "country": "荷蘭",
+    "tier": "模組與零件",
+    "body": "艾司摩爾列為頂尖的機電系統供應商，為 EUV、DUV 與量測機台製造系統與精密零件。",
+    "src": [
+     "part"
+    ]
+   },
+   {
+    "name": "KMWE",
+    "country": "荷蘭",
+    "tier": "模組與零件",
+    "body": "精密加工廠，設計與製造高科技零件、模組與系統，正在東南亞擴充產能。",
+    "src": [
+     "part",
+     "sea"
+    ]
+   },
+   {
+    "name": "帆宣",
+    "country": "台灣",
+    "tier": "模組與零件",
+    "body": "替艾司摩爾代工 EUV 機台的次系統模組，也蓋晶圓廠廠務系統。2026 年中在手訂單逾 1,000 億台幣。",
+    "src": [
+     "mask",
+     "mic"
+    ]
+   },
+   {
+    "name": "WILVO",
+    "country": "荷蘭",
+    "tier": "搬運與包裝",
+    "body": "製造搬運機台的治具與鈑金組件，也維修、清潔艾司摩爾用過的運輸工具。",
+    "src": [
+     "part"
+    ]
+   },
+   {
+    "name": "HQ Pack",
+    "country": "荷蘭",
+    "tier": "搬運與包裝",
+    "body": "荷蘭包裝廠，為高科技設備設計包裝與搬運方案，讓機器安全送到世界各地。",
+    "src": [
+     "part"
+    ]
+   },
+   {
+    "name": "家登",
+    "country": "台灣",
+    "tier": "光罩傳送盒",
+    "body": "做 EUV 光罩的傳送盒，High-NA 版已通過艾司摩爾認證；改用 12 吋光罩後，盒子也得重新設計。",
+    "src": [
+     "mask"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "台積電",
+    "country": "台灣",
+    "body": "台灣占 2025 年營收 25.5%。台積電計畫 2030 年在先進製程量產導入 High-NA，並合推 12 吋光罩。",
+    "src": [
+     "ar",
+     "mask"
+    ]
+   },
+   {
+    "name": "三星電子",
+    "country": "南韓",
+    "body": "1995 年開始採購。計畫 2028 年前把 High-NA 用在 DRAM 量產，會是業界第一家。",
+    "src": [
+     "ch4",
+     "sam"
+    ]
+   },
+   {
+    "name": "SK 海力士",
+    "country": "南韓",
+    "body": "2026 年 3 月訂 11.95 兆韓元 EUV，路透稱是客戶公開過的最大單。12 月再訂 65.3 億歐元 DUV。",
+    "src": [
+     "skh3",
+     "hub"
+    ]
+   },
+   {
+    "name": "英特爾",
+    "country": "美國",
+    "body": "2023 年底收到首台 High-NA，2026 年起用來生產部分 Core Ultra 處理器，累計曝光逾百萬片。",
+    "src": [
+     "hna",
+     "intc"
+    ]
+   },
+   {
+    "name": "美光",
+    "country": "美國",
+    "body": "最早使用 PAS 5500 的公司，曾是艾司摩爾最大客戶。現任策略採購長也出身美光。",
+    "src": [
+     "wiki",
+     "gov"
+    ]
+   },
+   {
+    "name": "中國晶圓廠",
+    "country": "中國",
+    "body": "2025 年貢獻 95.2 億歐元，占 29%。買不到 EUV，較先進的浸潤式機台也要先拿到出口許可。",
+    "src": [
+     "reg25",
+     "ar",
+     "sz"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "拆成模組設計",
+    "body": "工程師把機台切成幾個大模組，各自訂規格，八成左右的材料交給供應商做。",
+    "place": "荷蘭費爾德霍芬",
+    "src": [
+     "six"
+    ]
+   },
+   {
+    "title": "四地分頭製造",
+    "body": "四大模組分別在美國康乃狄克州、加州、德國與荷蘭製造。",
+    "place": "美國、德國、荷蘭",
+    "src": [
+     "cnbc"
+    ]
+   },
+   {
+    "title": "裝上鏡子",
+    "body": "蔡司把反射鏡磨到不到一顆原子厚的平整度，再裝進真空腔。",
+    "place": "德國奧伯科亨",
+    "src": [
+     "lens",
+     "ch2"
+    ]
+   },
+   {
+    "title": "總組裝與測試",
+    "body": "在無塵室組成一台比雙層巴士還大的機器，測試合格才算驗收。",
+    "place": "荷蘭費爾德霍芬",
+    "src": [
+     "cnbc"
+    ]
+   },
+   {
+    "title": "拆開運送",
+    "body": "驗收後再拆開，用七架沒裝滿的波音 747，或至少 25 輛卡車運走。",
+    "place": "空運與海運",
+    "src": [
+     "cnbc",
+     "ar"
+    ]
+   },
+   {
+    "title": "在客戶工廠重組",
+    "body": "英特爾說，要動用 250 名工程師，花六個月才能裝好一台。",
+    "place": "美國奧勒岡州",
+    "src": [
+     "road"
+    ]
+   }
+  ],
+  "stepsProduct": "一台 High-NA EUV 曝光機",
+  "taiwan": {
+   "body": "台灣客戶 2025 年貢獻 83.4 億歐元，占營收四分之一。艾司摩爾在台灣有逾 4,700 名員工，每天超過 2,000 名工程師駐在客戶晶圓廠。全球八座工廠有兩座在台灣：林口翻修舊機台、做光罩傳送模組，另一座在台南，新北第三座正在興建。2016 年併購的漢微科，成為電子束檢測產品線。",
+   "src": [
+    "reg25",
+    "cna",
+    "twj"
+   ]
+  },
+  "risk": "年報直說，能做幾台機器取決於蔡司的光學產能；萬一蔡司停止供貨，艾司摩爾等於無法營業。最後組裝全在荷蘭，當地工廠若遇火災、停電或罷工，沒有別的地方能馬上接手。"
+ },
+ "strengths": [
+  {
+   "title": "EUV 只有它做得出來",
+   "body": "全世界只有它能做極紫外光曝光機，2025 年交出 48 台。最先進的處理器與記憶體，最細的幾層都得靠它。",
+   "src": [
+    "ar",
+    "tech25"
+   ]
+  },
+  {
+   "title": "賣出去的機器繼續帶來收入",
+   "body": "維護與升級占營收四分之一，2025 年以歐元計增加 26%。過去 30 年賣出的機台約 95% 還在使用，都需要零件與服務。",
+   "src": [
+    "ar",
+    "fin"
+   ]
+  },
+  {
+   "title": "訂單看得到好幾年後",
+   "body": "2025 年底在手訂單 388 億歐元，高於全年營收。2026 年 10 月公司說，有客戶想預訂 2029 年甚至 2030 年的機台。",
+   "src": [
+    "q4",
+    "q3"
+   ]
+  },
+  {
+   "title": "把最難的零件綁在身邊",
+   "body": "蔡司的微影光學元件獨家供應它，光源廠 Cymer 是子公司。對手就算有錢，也要同時湊齊光源、鏡子和晶圓台。",
+   "src": [
+    "ar",
+    "zei25",
+    "hist"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "中國生意可能被砍",
+   "body": "MATCH Act 要把所有浸潤式 DUV 納入管制，盟國不跟進，美國可直接管外國廠商。中國占 2025 年營收 29%，公司擔心連既有機台都不能維修。",
+   "src": [
+    "bill",
+    "io2",
+    "ar"
+   ]
+  },
+  {
+   "title": "四家客戶占了六成營收",
+   "body": "2025 年四家客戶合計占 61.2%，最大一家占 23.9%。任何一家延後擴廠，當年營收就會受影響。",
+   "src": [
+    "reg25",
+    "ar"
+   ]
+  },
+  {
+   "title": "產能卡在一家供應商",
+   "body": "蔡司是鏡頭與反射鏡的唯一來源。為了擴產，艾司摩爾借給它 19 億歐元，另預付 12 億歐元貨款。",
+   "src": [
+    "zei25",
+    "ar"
+   ]
+  },
+  {
+   "title": "High-NA 普及還要好幾年",
+   "body": "2025 年只認列 4 台。台積電計畫 2030 年才用在量產，三星是 2028 年。機器又貴又新，初期會拉低毛利率。",
+   "src": [
+    "tech25",
+    "mask",
+    "sam",
+    "fin"
+   ]
+  },
+  {
+   "title": "中國正在自己做",
+   "body": "路透 2025 年 12 月報導，深圳一處實驗室做出能發出 EUV 光的原型機，還沒產出可用晶片，官方目標是 2028 年。",
+   "src": [
+    "sz"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-30",
+   "title": "SK 海力士再訂 65.3 億歐元 DUV 機台",
+   "body": "約 69 億美元，兩年內分批交貨，最後一批預計 2028 年底前到。3 月才剛訂過約 80 億美元的 EUV。",
+   "src": [
+    "skh12",
+    "hub",
+    "skh3"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "title": "川普不簽字，MATCH Act 仍將成為法律",
+   "body": "美聯社報導，法案 2027 年 1 月 1 日自動生效。艾司摩爾說營運不會立刻改變，但擔心無法繼續服務中國客戶。",
+   "src": [
+    "ap",
+    "io2"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "title": "提早兩年買完庫藏股",
+   "body": "1 月宣布的計畫最高 120 億歐元，原訂做到 2028 年底。公司公告已完成，沒有說明總金額。",
+   "src": [
+    "bb",
+    "q4"
+   ]
+  },
+  {
+   "date": "2026-10-14",
+   "title": "第三季營收 116.6 億歐元創新高",
+   "body": "全年財測下限提高到 440 億歐元，上限 450 億不變。公司說規劃中的產能滿足不了 2027、2028 年的需求。",
+   "src": [
+    "q3"
+   ]
+  },
+  {
+   "date": "2026-09-10",
+   "title": "再投約 4 億歐元給 Mistral AI",
+   "body": "三星電子領投的 30 億歐元新一輪，艾司摩爾跟投以維持約 11% 持股，Mistral 估值升到 210 億歐元。",
+   "src": [
+    "mis"
+   ]
+  },
+  {
+   "date": "2026-09-08",
+   "title": "與台積電、三星、英特爾推 12 吋光罩",
+   "body": "High-NA 一次只能印半個面積，大晶片要拼接。光罩放大後不必拼，目標 2031 年有試產線、2033 年量產。",
+   "src": [
+    "mask",
+    "sam",
+    "intc"
+   ]
+  },
+  {
+   "date": "2026-09-08",
+   "title": "恩荷芬新園區動土，可容納 2 萬人",
+   "body": "占地 35 萬平方公尺，第一期預計 2029 年完工，最早一批員工 2028 年初進駐。荷蘭首相出席典禮。",
+   "src": [
+    "bic"
+   ]
+  },
+  {
+   "date": "2026-07-15",
+   "title": "High-NA 首度用於量產，產能再加三成",
+   "body": "英特爾用它生產部分 Core Ultra 處理器。公司同日宣布 2027 年 EUV 與浸潤式產能各增 30%。",
+   "src": [
+    "ptl",
+    "q2"
+   ]
+  }
+ ],
+ "sources": {
+  "ar": {
+   "title": "ASML Annual Report 2025 – Strategic report section",
+   "publisher": "ASML",
+   "url": "https://ourbrand.asml.com/m/8ab959d4926657b/original/asml-2025-annual-report-strategic-report-section.pdf",
+   "date": "2026-02-25"
+  },
+  "fin": {
+   "title": "ASML Annual Report 2025 – Financial performance section",
+   "publisher": "ASML",
+   "url": "https://ourbrand.asml.com/m/419103cb23dfeaa4/original/asml-2025-annual-report-financial-performance-section.pdf",
+   "date": "2026-02-25"
+  },
+  "gov": {
+   "title": "ASML Annual Report 2025 – Corporate governance section",
+   "publisher": "ASML",
+   "url": "https://ourbrand.asml.com/m/24fb6cd4a43aa039/original/asml-2025-annual-report-corporate-governance-section.pdf",
+   "date": "2026-02-25"
+  },
+  "tech25": {
+   "title": "ASML Form 20-F 2025 – Revenue from contracts with customers (Tables)",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R42.htm",
+   "date": "2026-02-25"
+  },
+  "reg25": {
+   "title": "ASML Form 20-F 2025 – Segment disclosure",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R14.htm",
+   "date": "2026-02-25"
+  },
+  "ppl25": {
+   "title": "ASML Form 20-F 2025 – Personnel expenses and employee information (Tables)",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R56.htm",
+   "date": "2026-02-25"
+  },
+  "zei25": {
+   "title": "ASML Form 20-F 2025 – Related parties and variable interest entities",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R37.htm",
+   "date": "2026-02-25"
+  },
+  "eq25": {
+   "title": "ASML Form 20-F 2025 – Equity method investments",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R20.htm",
+   "date": "2026-02-25"
+  },
+  "ppl22": {
+   "title": "ASML Form 20-F 2022 – Personnel expenses and employee information (Tables)",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796623000014/R53.htm",
+   "date": "2023-02-15"
+  },
+  "ir19": {
+   "title": "ASML Integrated Report 2019 (Form 20-F)",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796620000011/a2019integratedreportb.htm",
+   "date": "2020-02-12"
+  },
+  "rev": {
+   "title": "ASML XBRL company concept: Revenue from contracts with customers",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000937966/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+   "date": null
+  },
+  "rev0": {
+   "title": "ASML XBRL company concept: Sales revenue, net",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000937966/us-gaap/SalesRevenueNet.json",
+   "date": null
+  },
+  "ni": {
+   "title": "ASML XBRL company concept: Net income (loss)",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000937966/us-gaap/NetIncomeLoss.json",
+   "date": null
+  },
+  "fx": {
+   "title": "Foreign Exchange Rates – G.5A Annual（EUR/USD 年平均）",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/g5a/current/",
+   "date": null
+  },
+  "fxh": {
+   "title": "U.S. Dollars to Euro Spot Exchange Rate (AEXUSEU, DEXUSEU)",
+   "publisher": "FRED，聖路易聯邦準備銀行",
+   "url": "https://fred.stlouisfed.org/series/DEXUSEU",
+   "date": null
+  },
+  "q3": {
+   "title": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm",
+   "date": "2026-10-14"
+  },
+  "q3f": {
+   "title": "ASML Financial statements US GAAP Q3 2026",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm",
+   "date": "2026-10-14"
+  },
+  "q2": {
+   "title": "ASML reports €9.3 billion total net sales and €2.9 billion net income in Q2 2026",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/pressreleasefinancialresul.htm",
+   "date": "2026-07-15"
+  },
+  "q4": {
+   "title": "ASML reports €32.7 billion total net sales and €9.6 billion net income in 2025",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/pressreleasefinancialresul.htm",
+   "date": "2026-01-28"
+  },
+  "cmc": {
+   "title": "ASML (ASML) - Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/asml/marketcap/",
+   "date": "2026-12-31"
+  },
+  "b500": {
+   "title": "ASML tops $500 billion market cap as TSMC plans to spend more",
+   "publisher": "Reuters（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/news/asml-tops-500-billion-market-090946358.html",
+   "date": "2026-01-15"
+  },
+  "eu1": {
+   "title": "ASML becomes Europe's most valuable company ever as analysts bet on higher EUV output",
+   "publisher": "Tom's Hardware",
+   "url": "https://tomshardware.com/tech-industry/asml-beocmes-europes-most-valuable-company-ever-as-analysts-bet-on-higher-euv-output",
+   "date": "2026-06"
+  },
+  "hist": {
+   "title": "Our history",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/company/about-asml/history",
+   "date": null
+  },
+  "found": {
+   "title": "ASML's founding story: our roots in the semiconductor industry",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/news/stories/2024/asml-founding-story",
+   "date": "2024-04-03"
+  },
+  "ch2": {
+   "title": "ASML 20 year history, Chapter 2: 1984–1988",
+   "publisher": "ASML（chiphistory.org 收藏）",
+   "url": "https://www.chiphistory.org/exhibits/ex_se_asml_20yr_history/chapter2.pdf",
+   "date": "2004"
+  },
+  "ch4": {
+   "title": "ASML 20 year history, Chapter 4: 1994–1998",
+   "publisher": "ASML（chiphistory.org 收藏）",
+   "url": "https://www.chiphistory.org/exhibits/ex_se_asml_20yr_history/chapter4.pdf",
+   "date": "2004"
+  },
+  "wiki": {
+   "title": "ASML Holding",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/ASML_Holding",
+   "date": null
+  },
+  "refu": {
+   "title": "Refurbished systems",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/products/refurbished-systems",
+   "date": null
+  },
+  "tw20": {
+   "title": "TWINSCAN: 20 years of lithography innovation",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/news/stories/2021/twinscan-20-years-innovation",
+   "date": "2021-08-18"
+  },
+  "mkeuv": {
+   "title": "Making EUV: from lab to fab",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab",
+   "date": "2022-03-30"
+  },
+  "svg": {
+   "title": "ASM Lithography Holding N.V. to acquire Silicon Valley Group, Inc.",
+   "publisher": "SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/712752/000109581100003895/f66216ex99-1.txt",
+   "date": "2000-10-02"
+  },
+  "svg2": {
+   "title": "ASM Lithography N.V. completes acquisition of Silicon Valley Group, Inc.",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/news/press-releases/2001/asm-lithography-nv-completes-acquisition-of-silicon-valley-group-inc",
+   "date": "2001-05-22"
+  },
+  "q3p": {
+   "title": "ASML 2026 third-quarter results (investor presentation)",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm",
+   "date": "2026-10-14"
+  },
+  "loc": {
+   "title": "ASML locations",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/company/about-asml/locations",
+   "date": null
+  },
+  "ccip": {
+   "title": "ASML issues shares to TSMC in connection with customer co-investment program",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000937966/000119312512444096/d431549dex991.htm",
+   "date": "2012-10-31"
+  },
+  "ma": {
+   "title": "ASML XBRL company concept: Business combination, consideration transferred",
+   "publisher": "SEC EDGAR",
+   "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000937966/us-gaap/BusinessCombinationConsiderationTransferred1.json",
+   "date": null
+  },
+  "reg": {
+   "title": "Netherlands joins US blockade of Chinese chip industry",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/on-prem/2023/03/10/netherlands-joins-us-blockade-of-chinese-chip-industry/576876",
+   "date": "2023-03-10"
+  },
+  "nl24": {
+   "title": "Dutch government retakes export control over ASML's fab tools",
+   "publisher": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/dutch-government-retakes-export-control-over-asmls-fab-tools",
+   "date": "2024-09"
+  },
+  "sz": {
+   "title": "How China built its 'Manhattan Project' to rival the West in AI chips",
+   "publisher": "Reuters（VnExpress）",
+   "url": "https://e.vnexpress.net/news/tech/tech-news/how-china-built-its-manhattan-project-to-rival-the-west-in-ai-chips-4995515.html",
+   "date": "2025-12"
+  },
+  "hna": {
+   "title": "ASML ships first \"High NA\" lithography system to Intel - statement",
+   "publisher": "Reuters（The Star）",
+   "url": "https://thestar.com.my/tech/tech-news/2023/12/22/asml-ships-first-high-na-lithography-system-to-intel--statement",
+   "date": "2023-12-22"
+  },
+  "cnbc": {
+   "title": "Exclusive look at the making of High NA, ASML's new $400 million chipmaking colossus",
+   "publisher": "CNBC（NBC Washington）",
+   "url": "https://www.nbcwashington.com/news/business/money-report/exclusive-look-at-the-making-of-high-na-asmls-new-400-million-chipmaking-colossus/3919541/",
+   "date": "2025-05"
+  },
+  "road": {
+   "title": "ASML's roadmap for chipmaking lithography tools examined",
+   "publisher": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/asml-lithograpy-roadmap-examined-from-duv-to-hyper-na",
+   "date": "2026"
+  },
+  "ptl": {
+   "title": "Intel becomes the first company to ship high-volume logic chips made with ASML's High NA EUV",
+   "publisher": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-becomes-the-first-company-to-ship-high-volume-logic-chips-made-with-asmls-high-na-euv-select-panther-lake-layers-on-18a-are-now-dual-qualified-for-0-55-na-scanners",
+   "date": "2026-07-15"
+  },
+  "intc": {
+   "title": "Intel Foundry and ASML Collaborate to Accelerate Industry Readiness for High NA EUV",
+   "publisher": "Intel",
+   "url": "https://www.intc.com/news-events/press-releases/detail/1781/intel-foundry-and-asml-collaborate-to-accelerate-industry-readiness-for-high-na-euv",
+   "date": "2026-09-08"
+  },
+  "mask": {
+   "title": "台積電攜手 ASML 推進 High-NA EUV，台灣供應鏈完成卡位將進而受惠",
+   "publisher": "科技新報",
+   "url": "https://technews.tw/2026/09/09/tsmc-and-asml-advance-high-na-euv/",
+   "date": "2026-09-09"
+  },
+  "sam": {
+   "title": "Samsung, ASML expand partnership to introduce next-gen lithography by 2028",
+   "publisher": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/path/A2026090815520000969",
+   "date": "2026-09-08"
+  },
+  "skh3": {
+   "title": "SK Hynix to buy EUV scanners for $8 billion from ASML Korea",
+   "publisher": "Reuters（The Star）",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/03/24/sk-hynix-to-buy-euv-scanners-for-8-billion-from-asml-korea",
+   "date": "2026-03-24"
+  },
+  "skh12": {
+   "title": "SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028",
+   "publisher": "Investing.com（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/technology/articles/sk-hynix-buy-6-9-091107732.html",
+   "date": "2026-12-30"
+  },
+  "hub": {
+   "title": "ASML Stock Hub: news, EUV orders, earnings and China rules",
+   "publisher": "Merlintrader",
+   "url": "https://www.merlintrader.com/asml-holding-asml-stock-hub/",
+   "date": "2026-12-30"
+  },
+  "ap": {
+   "title": "Trump says he won't sign chips export control bill but it will become law without him",
+   "publisher": "美聯社（ClickOnDetroit）",
+   "url": "https://www.clickondetroit.com/news/politics/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+   "date": "2026-12-27"
+  },
+  "bill": {
+   "title": "S. 6088 Export Controls Modernization Act of 2026 (Enrolled Bill)",
+   "publisher": "美國政府出版局（GovInfo）",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+   "date": "2026-12"
+  },
+  "io2": {
+   "title": "ASML sticks to production plans despite the MATCH act",
+   "publisher": "IO+",
+   "url": "https://ioplus.nl/en/posts/asml-sticks-to-production-plans-despite-the-match-act",
+   "date": "2026-12-22"
+  },
+  "bb": {
+   "title": "ASML reports transactions and completion of its current share buyback program",
+   "publisher": "ASML（MFN）",
+   "url": "https://mfn.se/one/a/asml-holding/asml-reports-transactions-and-completion-of-its-current-share-buyback-program-3e49580b",
+   "date": "2026-12-21"
+  },
+  "mis": {
+   "title": "ASML maintains stake in Mistral with 400 million",
+   "publisher": "Techzine",
+   "url": "https://www.techzine.eu/news/applications/144205/asml-maintains-stake-in-mistral-with-400-million/",
+   "date": "2026-09-10"
+  },
+  "bic": {
+   "title": "ASML breaks ground on a 20,000-worker Eindhoven campus",
+   "publisher": "IO+",
+   "url": "https://ioplus.nl/en/posts/asml-breaks-ground-on-a-20000-worker-eindhoven-campus",
+   "date": "2026-09-09"
+  },
+  "agm": {
+   "title": "Report of the General Meeting of Shareholders, April 22, 2026",
+   "publisher": "ASML",
+   "url": "https://ourbrand.asml.com/asset/62929561-d673-4e68-83bb-416891eb51d8/ASML-Report-of-the-AGM-2026.pdf",
+   "date": "2026-04-22"
+  },
+  "nlt6": {
+   "title": "ASML and unions finalize social plan to address 1,700 job cuts",
+   "publisher": "NL Times",
+   "url": "https://nltimes.nl/2026/06/10/asml-unions-finalize-social-plan-address-1700-job-cuts",
+   "date": "2026-06-10"
+  },
+  "nlt5": {
+   "title": "ASML reaches deal with unions to reduce forced layoffs amid restructuring",
+   "publisher": "NL Times",
+   "url": "https://nltimes.nl/2026/05/13/asml-reaches-deal-unions-reduce-forced-layoffs-amid-restructuring",
+   "date": "2026-05-13"
+  },
+  "star": {
+   "title": "ASML to cut fewer jobs after talks with Dutch unions",
+   "publisher": "Reuters（The Star）",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/06/11/asml-to-cut-fewer-jobs-after-talks-with-dutch-unions",
+   "date": "2026-06-11"
+  },
+  "cnv": {
+   "title": "We stand together at ASML – and we walk out again!",
+   "publisher": "CNV 工會",
+   "url": "https://www.cnv.nl/industrie/metalektro/cao-metalektro/nieuws/we-stand-together-at-asml-and-we-walk-out-again-2026-03-19/",
+   "date": "2026-03-19"
+  },
+  "six": {
+   "title": "6 ingredients of a robust supply chain",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/company/stories/2023/6-ingredients-robust-supply-chain",
+   "date": "2023"
+  },
+  "part": {
+   "title": "Jobs at ASML's Brainport partners",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/careers/jobs-at-asml-partners",
+   "date": null
+  },
+  "trum": {
+   "title": "ASML honors TRUMPF for new EUV laser",
+   "publisher": "TRUMPF（Photonics Online）",
+   "url": "https://www.photonicsonline.com/doc/asml-honors-trumpf-for-new-euv-laser-0001",
+   "date": "2025-10-24"
+  },
+  "iotr": {
+   "title": "Without TRUMPF's lasers, there would be no ASML EUV machines",
+   "publisher": "IO+",
+   "url": "https://ioplus.nl/en/posts/without-trumpfs-lasers-there-would-be-no-asml-euv-machines",
+   "date": "2026-12"
+  },
+  "sea": {
+   "title": "ASML chain moves en masse to Southeast Asia: a sign of things to come?",
+   "publisher": "Techzine",
+   "url": "https://www.techzine.eu/news/infrastructure/133009/asml-chain-moves-en-masse-to-southeast-asia-a-sign-of-things-to-come",
+   "date": "2025-07"
+  },
+  "mic": {
+   "title": "台積、日月光、ASML 等訂單湧入 帆宣接單熱 忙到2027後",
+   "publisher": "聯合新聞網",
+   "url": "https://udn.com/news/story/7252/9652136",
+   "date": "2026-07"
+  },
+  "cna": {
+   "title": "晶圓廠趕工掀徵才狂潮 ASML在台招募逾千人【專訪】",
+   "publisher": "中央社",
+   "url": "https://www.cna.com.tw/news/afe/202608090046.aspx",
+   "date": "2026-08-09"
+  },
+  "twj": {
+   "title": "Working at ASML: Taiwan",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/careers/working-at-asml/taiwan",
+   "date": null
+  },
+  "p52": {
+   "title": "TWINSCAN EXE:5200B",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/products/euv-lithography-systems/twinscan-exe-5200b",
+   "date": null
+  },
+  "lens": {
+   "title": "Lenses & mirrors",
+   "publisher": "ASML",
+   "url": "https://www.asml.com/en/technology/lithography-principles/lenses-and-mirrors",
+   "date": null
+  }
+ }
+}

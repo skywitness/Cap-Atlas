@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2027-02-18",
+  "title": "公布 2027 財年第四季財報",
+  "body": "看全年成績和新年度預測，關稅退款過後獲利還撐不撐得住。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "確定",
+  "src": {
+   "title": "FY2027 Q4 Earnings Release",
+   "publisher": "Walmart",
+   "url": "https://corporate.walmart.com/news/events/fy2027-q4-earnings-release",
+   "date": "2027-01-01"
+  }
+ },
+ {
+  "date": "2027-02",
+  "title": "Flipkart 新執行長上任",
+  "body": "曾任 PhonePe 董事長的 Rohit Bhagat 2 月底接手，掌管沃爾瑪在印度的電商。",
+  "kind": "人事",
+  "pic": "person",
+  "sure": "確定",
+  "src": {
+   "title": "Rohit Bhagat Named Executive Chair and CEO of Flipkart Group",
+   "publisher": "Walmart",
+   "url": "https://corporate.walmart.com/news/2026/12/rohit-bhagat-named-ceo-of-flipkart-group",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "date": "2027-Q1",
+  "title": "PhonePe 力拚在印度掛牌",
+  "body": "沃爾瑪旗下印度最大手機支付，估值上看 150 億美元。路透引述消息人士，公司未公告日期。",
+  "kind": "交易",
+  "pic": "qrcode",
+  "sure": "報導",
+  "src": {
+   "title": "Walmart-backed PhonePe restarts IPO process, eyes up to $15 billion valuation in market debut, source says",
+   "publisher": "The Star（Reuters）",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/11/25/walmart-backed-phonepe-restarts-ipo-process-eyes-up-to-15-billion-valuation-in-market-debut-source-says",
+   "date": "2026-11-25"
+  }
+ },
+ {
+  "date": "2027-Q1",
+  "title": "電子貨架標籤鋪滿美國門市",
+  "body": "公司 2026 年 3 月說要在一年內裝完。改價更快，也引來哄抬價格的疑慮，公司承諾不因人定價。",
+  "kind": "產品",
+  "pic": "tag",
+  "sure": "預計",
+  "src": {
+   "title": "How the Shelf Got Smarter and Our Jobs Got Easier",
+   "publisher": "Walmart",
+   "url": "https://corporate.walmart.com/news/2026/03/02/how-the-shelf-got-smarter-and-our-jobs-got-easier",
+   "date": "2026-03-02"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "Wing 無人機配送點擴到逾 270 個",
+  "body": "與 Alphabet 旗下 Wing 合作，進軍洛杉磯、邁阿密等都會區，預計涵蓋逾 4,000 萬人。",
+  "kind": "基礎建設",
+  "pic": "drone",
+  "sure": "預計",
+  "src": {
+   "title": "Walmart, Wing to scale drone delivery operations to 270 stores",
+   "publisher": "Supply Chain Dive",
+   "url": "https://www.supplychaindive.com/news/walmart-wing-drone-delivery-coverage-expansion/809326/",
+   "date": "2026-01-12"
+  }
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2027-Q1",
+  "title": "休士頓開始生產貨櫃式 AI 機房",
+  "body": "鴻海是輝達 DSX POD 首家製造商，機櫃先裝好測好，場地備妥後最快 14 天就能啟用。",
+  "kind": "產品",
+  "pic": "container",
+  "sure": "預計",
+  "src": {
+   "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+   "publisher": "輝達",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+   "date": "2026-12-01"
+  }
+ },
+ {
+  "date": "2027-03",
+  "title": "公布 2026 全年財報與展望",
+  "body": "看 AI 機櫃成長能否兌現、股利發多少。月份依往年慣例推估，去年是 3 月 16 日。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "預計",
+  "src": {
+   "title": "Taiwan's Foxconn books 2% fall in fourth-quarter profit, lags forecasts",
+   "publisher": "Newswav（The Manila Times）",
+   "url": "https://newswav.com/article/taiwan-s-foxconn-books-2-fall-in-fourth-quarter-profit-lags-forecasts-A2603_znPEoh",
+   "date": "2026-03-17"
+  }
+ },
+ {
+  "date": "2027-04",
+  "title": "收購 Sony 車用相機模組完成交割",
+  "body": "價金 72.4 億日圓，拿到技術與客戶關係。公司預計 4 月底前完成。",
+  "kind": "交易",
+  "pic": "camera",
+  "sure": "預計",
+  "src": {
+   "title": "鴻海簽署協議收購Sony半導體車載相機模組事業",
+   "publisher": "鴻海",
+   "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2157",
+   "date": "2026-11-17"
+  }
+ },
+ {
+  "date": "2027-Q2",
+  "title": "波蘭電動車合資案完成交易",
+  "body": "合資公司 EMP Auto 資本額 18 億歐元，鴻海持股 32.6%，要做波蘭第一款自主研發電動車。",
+  "kind": "交易",
+  "pic": "car",
+  "sure": "預計",
+  "src": {
+   "title": "鴻海科技集團與波蘭ElectroMobility Poland簽署合資協議",
+   "publisher": "鴻海",
+   "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2175",
+   "date": "2026-12-17"
+  }
+ },
+ {
+  "date": "2027-10-01",
+  "title": "入股三菱電機車用事業預計完成",
+  "body": "出資 1,150 億日圓拿下 50% 股權，補電動車馬達與控制軟體，還要各國主管機關核准。",
+  "kind": "交易",
+  "pic": "motor",
+  "sure": "預計",
+  "src": {
+   "title": "鴻海與三菱電機簽訂策略聯盟 攜手經營汽車設備事業",
+   "publisher": "鴻海",
+   "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2123",
+   "date": "2026-10-16"
+  }
+ }
+]

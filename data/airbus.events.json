@@ -1,0 +1,128 @@
+[
+  {
+    "date": "2027-01",
+    "title": "公布 2026 年全年交機數",
+    "body": "目標約 870 架，前 11 月交出 709 架。彭博說可望略多於 850 架，落在公司容許的下緣。2026 年是 1 月 12 日公布。",
+    "kind": "產品",
+    "pic": "plane",
+    "sure": "預計",
+    "src": {
+      "title": "Airbus set for low-end 2026 delivery target of 850+ jets - report",
+      "publisher": "Investing.com（引述彭博）",
+      "url": "https://www.investing.com/news/stock-market-news/airbus-set-for-lowend-2026-delivery-target-of-850-jets--report-5107715",
+      "date": "2026-12-30"
+    }
+  },
+  {
+    "date": "2027-02-18",
+    "title": "公布 2026 全年財報與新年度目標",
+    "body": "看調整後營業利益有沒有到 75 億歐元，以及年底趕著交機後，現金能不能從負 13 億回到 45 億歐元。",
+    "kind": "財報",
+    "pic": "chart",
+    "sure": "確定",
+    "src": {
+      "title": "Events calendar（投資人活動行事曆）",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/investors/upcoming-events-presentations",
+      "date": null
+    }
+  },
+  {
+    "date": "2027-03",
+    "title": "德國決定下一代戰機跟誰合作",
+    "body": "法德合作的 FCAS 戰機 2026 年 6 月破局。選項是空中巴士主導的新機、英日義的 GCAP 或多買 F-35，3 月底前定案。",
+    "kind": "政策",
+    "pic": "shield",
+    "sure": "報導",
+    "src": {
+      "title": "FCAS Collapse: Germany Weighs GCAP, Airbus or More F-35s",
+      "publisher": "The Aviation Hub",
+      "url": "https://theaviationhub.co.uk/fcas-collapse-germany-weighs-gcap-airbus-or-more-f-35s/",
+      "date": "2026-12-10"
+    }
+  },
+  {
+    "date": "2027-04",
+    "title": "股東會表決艾司摩爾執行長當董事",
+    "body": "Christophe Fouquet 與米其林執行長 Florent Menegaux 尋求三年任期，董事長也要連任。",
+    "kind": "人事",
+    "pic": "team",
+    "sure": "確定",
+    "src": {
+      "title": "Airbus announces nominations to its Board of Directors",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2026-10-airbus-announces-nominations-to-its-board-of-directors",
+      "date": "2026-10-01"
+    }
+  },
+  {
+    "date": "2027-04",
+    "title": "首架超長程 A350-1000ULR 交給澳航",
+    "body": "澳洲航空要用它從雪梨直飛倫敦，預定 2027 年稍晚開航。同型機試飛時連續飛了 24 小時 24 分。",
+    "kind": "產品",
+    "pic": "globe",
+    "sure": "預計",
+    "src": {
+      "title": "Airbus A350-1000ULR for Qantas breaks world distance record",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2026-11-airbus-a350-1000ulr-for-qantas-breaks-world-distance-record",
+      "date": "2026-11-09"
+    }
+  },
+  {
+    "date": "2027-06-14",
+    "title": "巴黎航展開幕，到 6 月 20 日",
+    "body": "兩年一次的主場，飛機廠常在這裡宣布大訂單。公司也在評估加長版 A220 與 A350，還沒有決定推出。",
+    "kind": "活動",
+    "pic": "ticket",
+    "sure": "確定",
+    "src": {
+      "title": "Paris Air Show 2027",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/agenda/paris-air-show-2027/",
+      "date": null
+    }
+  },
+  {
+    "date": "2027-H2",
+    "title": "A350F 貨機投入營運",
+    "body": "可載 111 公噸，要搶波音領先的大型貨機市場，已有 115 架訂單。得先拿到歐洲認證，Leeham 說可能拖到 2028 年。",
+    "kind": "產品",
+    "pic": "container",
+    "sure": "預計",
+    "src": {
+      "title": "What to expect from Airbus in 2027",
+      "publisher": "Aerospace Global News",
+      "url": "https://aerospaceglobalnews.com/news/what-to-expect-from-airbus-2027",
+      "date": "2026-12-29"
+    }
+  },
+  {
+    "date": "2027-H2",
+    "title": "歐盟決定是否放行衛星業務合併",
+    "body": "空中巴士、泰雷茲與李奧納多要合組約 2.5 萬人的公司對抗 SpaceX。德國 OHB 反對，說核准的話會考慮提告。",
+    "kind": "交易",
+    "pic": "satellite",
+    "sure": "報導",
+    "src": {
+      "title": "Airbus, Leonardo and Thales Press Brussels to Clear 'Project Bromo'",
+      "publisher": "Grosswald（引述《金融時報》）",
+      "url": "https://www.grosswald.org/europe-space-merger-project-bromo-airbus-leonardo-thales-ohb-opposition/",
+      "date": "2026-06-24"
+    }
+  },
+  {
+    "date": "2027-Q4",
+    "title": "A320 家族月產量拉到 70 至 75 架",
+    "body": "原本要在 2027 年達到 75 架，因普惠引擎供應不足而下修。能不能做到，決定 7,500 多架訂單交得多快。",
+    "kind": "基礎建設",
+    "pic": "factory",
+    "sure": "預計",
+    "src": {
+      "title": "Airbus reports Nine-Month (9m) 2026 results",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2026-10-airbus-reports-nine-month-9m-2026-results",
+      "date": "2026-10-28"
+    }
+  }
+]

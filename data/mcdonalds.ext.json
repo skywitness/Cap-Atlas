@@ -1,0 +1,1125 @@
+{
+  "slug": "mcdonalds",
+  "sites": {
+    "intro": "總部在芝加哥，美國以外最大的辦公室之一在印度海德拉巴。食材由獨立供應商生產，公司的據點幾乎都是餐廳。下面挑的是有歷史或規模特別的店，以及各大市場的代表。",
+    "items": [
+      {
+        "name": "全球總部與漢堡大學",
+        "city": "芝加哥",
+        "country": "美國",
+        "lat": 41.884,
+        "lng": -87.653,
+        "kind": "總部",
+        "body": "2018 年 6 月啟用，約 2,000 人上班。漢堡大學也在裡面，每年有 5,000 多名店經理與加盟主來上課。",
+        "src": [
+          "xhqf",
+          "xhu",
+          "xwmcd"
+        ]
+      },
+      {
+        "name": "海德拉巴全球辦公室",
+        "city": "海德拉巴",
+        "country": "印度",
+        "lat": 17.447,
+        "lng": 78.378,
+        "kind": "辦公室",
+        "body": "2025 年 10 月啟用，四層樓、約 1.45 萬平方公尺，負責數據分析、科技、人資與財務。",
+        "src": [
+          "xhyd"
+        ]
+      },
+      {
+        "name": "創始店原址",
+        "city": "聖貝納迪諾",
+        "country": "美國",
+        "lat": 34.1255,
+        "lng": -117.2946,
+        "kind": "門市",
+        "body": "1940 年第一家麥當勞的位置。1998 年被一家烤雞連鎖買下當總部，旁邊設了非官方博物館。",
+        "src": [
+          "xwbro",
+          "xold"
+        ]
+      },
+      {
+        "name": "現存最老的麥當勞",
+        "city": "唐尼",
+        "country": "美國",
+        "lat": 33.9473,
+        "lng": -118.1182,
+        "kind": "門市",
+        "body": "1953 年 8 月開幕的第三家店，外觀幾乎沒變，1994 年差點拆掉，被列入瀕危古蹟後保留下來。",
+        "src": [
+          "xold"
+        ]
+      },
+      {
+        "name": "Kroc 的第一家店",
+        "city": "德斯普蘭斯",
+        "country": "美國",
+        "lat": 42.0469,
+        "lng": -87.885,
+        "kind": "門市",
+        "body": "1955 年 4 月 15 日開幕，公司以這天為創立日。原建築在 1984 年拆除。",
+        "src": [
+          "xwmcd",
+          "xwlist"
+        ]
+      },
+      {
+        "name": "全球最大的娛樂麥當勞",
+        "city": "奧蘭多",
+        "country": "美國",
+        "lat": 28.4497,
+        "lng": -81.4706,
+        "kind": "門市",
+        "body": "佛州的旗艦店，維基百科列為全球面積最大的麥當勞。",
+        "src": [
+          "xwlist"
+        ]
+      },
+      {
+        "name": "沃思堡自動化餐廳",
+        "city": "沃思堡",
+        "country": "美國",
+        "lat": 32.77,
+        "lng": -97.45,
+        "kind": "門市",
+        "body": "2023 年初開幕，沒有座位，用機台與 App 點餐，廚房裡仍有員工，是外帶實驗店。",
+        "src": [
+          "xwmcd"
+        ]
+      },
+      {
+        "name": "東京銀座首店",
+        "city": "東京",
+        "country": "日本",
+        "lat": 35.671,
+        "lng": 139.765,
+        "kind": "門市",
+        "body": "1971 年 7 月開在三越百貨，亞洲第一家。日本 2025 年底有 3,025 家店，麥當勞持股 35%。",
+        "src": [
+          "xwhist",
+          "xjp",
+          "xk25"
+        ]
+      },
+      {
+        "name": "深圳東門店",
+        "city": "深圳",
+        "country": "中國",
+        "lat": 22.546,
+        "lng": 114.118,
+        "kind": "門市",
+        "body": "1990 年 10 月開幕，中國內地第一家。中國現在有 7,700 多家，是美國以外最大的市場。",
+        "src": [
+          "xwhist",
+          "xwlist"
+        ]
+      },
+      {
+        "name": "台灣第一家店",
+        "city": "台北",
+        "country": "台灣",
+        "lat": 25.058,
+        "lng": 121.549,
+        "kind": "門市",
+        "body": "1984 年 1 月 28 日在民生東路三段開幕，曾創下麥當勞單週營業額的世界紀錄。",
+        "src": [
+          "xzhtw"
+        ]
+      },
+      {
+        "name": "和德昌總部",
+        "city": "台北",
+        "country": "台灣",
+        "lat": 25.044,
+        "lng": 121.522,
+        "kind": "辦公室",
+        "body": "台灣授權經營者的總公司，位在林森南路，管理 2025 年底的 430 家店。",
+        "src": [
+          "xzhtw",
+          "xtw104"
+        ]
+      },
+      {
+        "name": "Market Drayton 淨零餐廳",
+        "city": "馬基特德雷頓",
+        "country": "英國",
+        "lat": 52.904,
+        "lng": -2.485,
+        "kind": "門市",
+        "body": "2021 年 12 月啟用，英國第一家按綠建築協會標準查證的淨零碳排麥當勞。",
+        "src": [
+          "xwmcd"
+        ]
+      },
+      {
+        "name": "華沙 Plac Unii 店",
+        "city": "華沙",
+        "country": "波蘭",
+        "lat": 52.213,
+        "lng": 21.021,
+        "kind": "門市",
+        "body": "2026 年 11 月 5 日開幕，兩層樓近 950 平方公尺，有波蘭第一座新式遊戲區。",
+        "src": [
+          "xwar"
+        ]
+      },
+      {
+        "name": "特羅姆瑟店",
+        "city": "特羅姆瑟",
+        "country": "挪威",
+        "lat": 69.65,
+        "lng": 18.955,
+        "kind": "門市",
+        "body": "2024 年 1 月起成為全球最北的麥當勞。最南的一家在紐西蘭因弗卡吉爾。",
+        "src": [
+          "xwmcd",
+          "xwlist"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "廚房動線：從點餐到出餐",
+      "tag": "餐廳營運",
+      "lead": "把做漢堡拆成幾站，每個人只做一段，畫面告訴大家下一份做什麼。",
+      "body": "1948 年麥當勞兄弟把廚房改成生產線，後來設計新店，還在網球場用粉筆畫出設備位置來調動線。現在客人點完餐，內容跳到廚房螢幕，有人烤麵包、有人煎肉。煎台上下兩片一起夾住肉餅，一般肉餅 42 秒就熟。組裝台照單夾料、包裝，薯條另外炸，最後在出餐口集合。沒有其他訂單時，一個漢堡平均 112 秒做好。早年是先做一批放著等人買，1990 年代末改成點了才組裝，漢堡比較熱，但出餐變慢，加盟主也花了數億美元換設備。",
+      "why": "同一塊店面、同樣的人手，每小時能多做幾單，就多幾單的租金與抽成。2027 年起美國數百家店會換成新的廚房配置。",
+      "diagram": null,
+      "src": [
+        "xwhist",
+        "xflip",
+        "xbin",
+        "xnrn",
+        "xvan",
+        "xcall",
+        "xpbs"
+      ]
+    },
+    {
+      "name": "會聽、會秤的餐廳系統 ArchIQ",
+      "tag": "AI 與感測",
+      "lead": "AI 在得來速聽單，電子秤在出餐前檢查有沒有漏掉薯條。",
+      "body": "ArchIQ 是麥當勞用 Google 技術做的餐廳系統。語音助理 Archy 在得來速用英語和西班牙語點餐。出餐口的電子秤知道一袋餐點該多重，重量不對就提醒店員，公司說每天攔下約一成訂單重新檢查。食材箱貼藍牙標籤，庫存自動更新，鏡頭則看設備有沒有異狀。運算在店裡的小型伺服器完成，不必等遠方資料中心回應。限制是準確率還不夠高，公司說 Archy 超過九成，代表仍會聽錯。2024 年它才停掉和 IBM 合作、在 100 多家店試過的舊版。",
+      "why": "公司估計 Archy 每週替一家店省下 50 小時人力，食材浪費少 15%。加上改裝，平均每家美國店一年多出約 10 萬美元現金。",
+      "diagram": {
+        "type": "hub",
+        "title": "ArchIQ 在一家店裡管哪些事",
+        "center": {
+          "icon": "server",
+          "label": "店內伺服器",
+          "note": "在餐廳裡即時運算"
+        },
+        "spokes": [
+          {
+            "icon": "chat",
+            "label": "AI 聽單",
+            "note": "得來速英語、西班牙語"
+          },
+          {
+            "icon": "scale",
+            "label": "出餐秤重",
+            "note": "重量不對就重新檢查"
+          },
+          {
+            "icon": "tag",
+            "label": "庫存標籤",
+            "note": "藍牙回報還剩多少"
+          },
+          {
+            "icon": "camera",
+            "label": "鏡頭",
+            "note": "看品質與設備異狀"
+          },
+          {
+            "icon": "calendar",
+            "label": "排班",
+            "note": "依來客安排人手"
+          }
+        ]
+      },
+      "src": [
+        "xtnw",
+        "xpym",
+        "xcnbc",
+        "xcall",
+        "xinv"
+      ]
+    },
+    {
+      "name": "冷凍薯條",
+      "tag": "食品加工",
+      "lead": "馬鈴薯在工廠先炸一半再急速冷凍，到店裡再炸一次就好。",
+      "body": "早期每家店用新鮮馬鈴薯自己做。1960 年代起改用冷凍薯條，把費工的步驟搬到工廠。馬鈴薯洗淨削皮後，用時速約 120 公里的水柱衝過刀網，切成細條。光學掃描機挑掉有黑斑的，再沾葡萄糖讓顏色一致，加焦磷酸鈉避免冷凍後變灰。接著用約 200 度的油炸到半熟，送進 45 公尺長的冷凍隧道，幾分鐘內降到零下 12 度。限制在農業：美國主要只用四種馬鈴薯，收成不好就會受影響。",
+      "why": "薯條一年四季、每家店都一樣，店裡也少了削皮切條的人力。冷凍薯條後來成為利潤最高的品項之一。",
+      "diagram": {
+        "type": "flow",
+        "title": "一根薯條的路",
+        "steps": [
+          {
+            "icon": "potato",
+            "label": "洗淨削皮",
+            "note": "主要用四種馬鈴薯"
+          },
+          {
+            "icon": "waterpipe",
+            "label": "水柱切條",
+            "note": "時速約 120 公里衝過刀網"
+          },
+          {
+            "icon": "search",
+            "label": "光學挑選",
+            "note": "剔除有黑斑的"
+          },
+          {
+            "icon": "flame",
+            "label": "半炸",
+            "note": "約 200 度的油"
+          },
+          {
+            "icon": "snow",
+            "label": "急速冷凍",
+            "note": "45 公尺長的冷凍隧道"
+          },
+          {
+            "icon": "fries",
+            "label": "店裡再炸",
+            "note": "撒鹽後裝盒"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "xfries",
+        "xsup",
+        "xtime"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "公司只決定直營店與辦公室員工的福利，加盟店由老闆自己訂。下面分別列出美國、英國與台灣公開查得到的項目，台灣的由和德昌提供。",
+    "items": [
+      {
+        "cat": "學習成長",
+        "title": "店員念大學有補助",
+        "value": "2,500 美元",
+        "body": "美國符合資格的店員每年最高額度，店經理 3,000 美元，直營店經理 5,250 美元，直接付給學校。",
+        "src": [
+          "xarch"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "免費補完高中學歷",
+        "value": "2,200 多人",
+        "body": "美國店員可上網修高中文憑課程，有專人輔導，平均 12 到 14 個月念完，已有 2,200 多人畢業。",
+        "src": [
+          "xarch"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "401(k) 公司加碼",
+        "value": "6%",
+        "body": "美國員工提撥退休金，公司每個發薪期跟著提撥，委託書列出的配比上限是薪資的 6%。",
+        "src": [
+          "xk25",
+          "xpx"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "總部有帶薪長假制度",
+        "value": null,
+        "body": "芝加哥總部的職缺說明列出長假計畫、學費補助與彈性上班，長假天數沒有寫明。",
+        "src": [
+          "xjob"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "台灣滿十年放長假",
+        "value": "8 週",
+        "body": "台灣正職員工做滿 10 年，可以連續休 8 週，薪水照付。",
+        "src": [
+          "xnow",
+          "x100"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "台灣第一年就有特休",
+        "value": "10＋7 天",
+        "body": "正職從第一年起有 10 天特休，另加 7 天家庭日，都優於法定天數。",
+        "src": [
+          "xnow",
+          "x100"
+        ]
+      },
+      {
+        "cat": "飲食與交通",
+        "title": "台灣餐廳同仁免費員工餐",
+        "value": null,
+        "body": "在餐廳營運的同仁有免費員工餐，另有團體保險，壽險、意外與醫療都由公司付保費。",
+        "src": [
+          "x100"
+        ]
+      },
+      {
+        "cat": "工作方式",
+        "title": "英國可選保障工時",
+        "value": "4／16／30 小時",
+        "body": "英國店員可以選每週至少 4、16 或 30 小時的合約，也可以選完全彈性的合約，加盟店略有不同。",
+        "src": [
+          "xuk"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "百勝餐飲",
+      "country": "美國",
+      "field": "炸雞、塔可與披薩",
+      "body": "旗下有肯德基、塔可鐘與必勝客，店數 63,285 家比麥當勞多，銷售額約是一半。光肯德基一年就賣 364 億美元。",
+      "metric": {
+        "label": "2025 年全系統銷售",
+        "value": "683 億美元"
+      },
+      "src": [
+        "xyum"
+      ]
+    },
+    {
+      "name": "星巴克",
+      "country": "美國",
+      "field": "咖啡與早餐",
+      "body": "全球 41,607 家店，店數和麥當勞接近。2026 財年同店銷售成長 6.2%，同年賣出中國門市業務。",
+      "metric": {
+        "label": "2026 財年營收",
+        "value": "379 億美元"
+      },
+      "src": [
+        "xsbux"
+      ]
+    },
+    {
+      "name": "漢堡王（RBI）",
+      "country": "加拿大",
+      "field": "漢堡",
+      "body": "母公司另有 Tim Hortons 與 Popeyes。2025 年漢堡王美國銷售 111 億美元，約是麥當勞的五分之一。",
+      "metric": {
+        "label": "RBI 2025 年全系統銷售",
+        "value": "468 億美元"
+      },
+      "src": [
+        "xqsr",
+        "xq50"
+      ]
+    },
+    {
+      "name": "Chick-fil-A",
+      "country": "美國",
+      "field": "雞肉漢堡",
+      "body": "美國 3,287 家店賣出近 240 億美元，只輸麥當勞與星巴克。獨立店平均一家 920 萬美元，是麥當勞的兩倍多。",
+      "metric": {
+        "label": "2025 年美國銷售",
+        "value": "約 240 億美元"
+      },
+      "src": [
+        "xajc",
+        "xq50"
+      ]
+    },
+    {
+      "name": "蜜雪冰城",
+      "country": "中國",
+      "field": "飲料與冰淇淋",
+      "body": "全球店數最多的餐飲連鎖，營收幾乎都來自賣原料與設備給加盟店。2025 年進入美國。",
+      "metric": {
+        "label": "2025 年底全球店數",
+        "value": "近 6 萬家"
+      },
+      "src": [
+        "xmix",
+        "xmw"
+      ]
+    },
+    {
+      "name": "摩斯漢堡",
+      "country": "日本",
+      "field": "台灣的漢堡市場",
+      "body": "台灣第二大速食連鎖，2025 年底有 297 家，麥當勞是 430 家。兩家 2026 年都計畫淨增十家以上。",
+      "metric": {
+        "label": "2025 年底台灣店數",
+        "value": "297 家"
+      },
+      "src": [
+        "xtw104"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "只有一種有投票權的普通股，沒有控制股東。全體董事與主管合計只占約 0.25%。先鋒、道富與 Geode 三家指數基金公司合計約 18%。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "先鋒集團",
+        "type": "機構",
+        "pct": 9.76,
+        "note": "三個申報單位合計"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 7.83,
+        "note": "2026-06-30 的申報股數"
+      },
+      {
+        "name": "道富",
+        "type": "機構",
+        "pct": 5.23,
+        "note": null
+      },
+      {
+        "name": "摩根大通",
+        "type": "機構",
+        "pct": 3.53,
+        "note": "一季減少兩成二"
+      },
+      {
+        "name": "Geode Capital",
+        "type": "機構",
+        "pct": 2.97,
+        "note": null
+      },
+      {
+        "name": "摩根士丹利",
+        "type": "機構",
+        "pct": 2.1,
+        "note": null
+      },
+      {
+        "name": "資本研究",
+        "type": "機構",
+        "pct": 1.88,
+        "note": "一季增加近五成"
+      },
+      {
+        "name": "普徠仕",
+        "type": "機構",
+        "pct": 1.56,
+        "note": null
+      }
+    ],
+    "src": [
+      "xown",
+      "xpx"
+    ]
+  },
+  "capital": {
+    "intro": "股利年年增加，2025 年付出 51.2 億美元，是最大的一筆。資本支出三年增加 77%，多半拿去開新店，買回股票的錢跟著縮小。公司沒有單獨揭露研發費用。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": null,
+        "capex": 20.4,
+        "buyback": 8.5,
+        "dividend": 39.2
+      },
+      {
+        "fy": "FY2022",
+        "rnd": null,
+        "capex": 19.0,
+        "buyback": 39.0,
+        "dividend": 41.7
+      },
+      {
+        "fy": "FY2023",
+        "rnd": null,
+        "capex": 23.6,
+        "buyback": 30.5,
+        "dividend": 45.3
+      },
+      {
+        "fy": "FY2024",
+        "rnd": null,
+        "capex": 27.8,
+        "buyback": 28.2,
+        "dividend": 48.7
+      },
+      {
+        "fy": "FY2025",
+        "rnd": null,
+        "capex": 33.7,
+        "buyback": 20.6,
+        "dividend": 51.2
+      }
+    ],
+    "note": "曆年制，取自現金流量表。資本支出不含授權市場由當地業者出資的部分。2026 年預估約 37 億美元。",
+    "src": [
+      "xxbrl",
+      "xk25",
+      "xcall"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2017",
+      "name": "賣出中國與香港八成股權",
+      "value": 20.8,
+      "body": "賣給中信與凱雷，只留 20%。之後店數從兩千多家長到七千多家。",
+      "src": [
+        "xwmcd",
+        "xwlist",
+        "xchn"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "買回中國業務 28% 股權",
+      "value": 18,
+      "body": "從凱雷手上買回，持股變成 48%。金額是彭博報導，公司沒有公布。",
+      "src": [
+        "xblm",
+        "xcarl",
+        "xk25"
+      ]
+    },
+    {
+      "year": "1998",
+      "name": "Chipotle",
+      "value": 3.4,
+      "body": "先投 5,000 萬美元，八年共投入約 3.4 億，持股一度約九成。2006 年出清。",
+      "src": [
+        "xchi",
+        "xwmcd"
+      ]
+    },
+    {
+      "year": "2019",
+      "name": "Dynamic Yield",
+      "value": 3,
+      "body": "用 AI 依天氣與時段換得來速看板，彭博稱買價逾 3 億美元，2022 年賣給萬事達卡。",
+      "src": [
+        "xdy",
+        "xdy2",
+        "xk19"
+      ]
+    },
+    {
+      "year": "1999",
+      "name": "Boston Market",
+      "value": 1.7,
+      "body": "從破產程序買下烤雞連鎖，接手 750 多家店，2007 年賣給私募基金。",
+      "src": [
+        "xbos",
+        "xwmcd"
+      ]
+    },
+    {
+      "year": "1961",
+      "name": "創辦兄弟的全部權利",
+      "value": 0.027,
+      "body": "270 萬美元買斷品牌與系統，兩兄弟留下創始店的土地，送給老員工。",
+      "src": [
+        "xwhist",
+        "xwbro"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "以色列 225 家餐廳",
+      "value": null,
+      "body": "向經營 30 多年的 Alonyal 買下，5,000 名員工留任。當時多國出現抵制。",
+      "src": [
+        "xisr",
+        "xk25"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "碳排絕大多數來自牛肉等食材與加盟店，不在公司直接管得到的範圍。公司 2026 年承認，供應鏈與加盟店的 2030 年減碳目標達不到，2050 年淨零的目標不改。",
+    "items": [
+      {
+        "label": "自身排放比 2018 年減少",
+        "value": "51.8%",
+        "note": "直營店與辦公室，目標 50.4%",
+        "src": [
+          "xpla",
+          "xtre"
+        ]
+      },
+      {
+        "label": "供應鏈與加盟店排放變化",
+        "value": "約減 3%",
+        "note": "和 2018 年比，離目標很遠",
+        "src": [
+          "xtre"
+        ]
+      },
+      {
+        "label": "包材來自再生或認證來源",
+        "value": "95.8%",
+        "note": "2025 年底，目標是 100%",
+        "src": [
+          "xtre",
+          "xgoal"
+        ]
+      },
+      {
+        "label": "提供包材回收的餐廳",
+        "value": "96.9%",
+        "note": "限回收系統完善的市場",
+        "src": [
+          "xgoal"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "麥當勞其實是房地產公司嗎？",
+      "a": "一半是。公司買下或長租店面，再租給加盟主，2025 年租金收入 104.4 億美元，比品牌權利金 60.2 億多。它擁有合併市場裡約 56% 的土地、80% 的建築物。但租金是照營業額計算，漢堡賣不好，租金也會變少，所以它和一般房東不同，很在意店裡生意。",
+      "src": [
+        "xk25"
+      ]
+    },
+    {
+      "q": "冰淇淋機為什麼老是壞掉？",
+      "a": "美國九成以上的店用 Taylor 的機器，構造複雜，每兩週要拆開清洗。出錯時螢幕只顯示難懂的代碼，店家多半得等原廠認證的技師。維修團體 iFixit 估計，隨時約有一成機器不能用。2024 年 10 月美國放寬著作權規定，允許為了維修而破解這類餐飲設備的軟體鎖。",
+      "src": [
+        "xice",
+        "xfix",
+        "x404"
+      ]
+    },
+    {
+      "q": "台灣麥當勞是美國公司開的嗎？",
+      "a": "現在不是。1984 年由孫大強家族與美國總公司合資引進，1993 年改由美方直接管理。2017 年 6 月，李昌霖的德昱公司用新台幣 51 億元買下，改名和德昌，向美方付權利金，自己負責展店與營運。日本與中國也是授權模式，不過美國總公司還留有股份。",
+      "src": [
+        "xzhtw",
+        "xk25"
+      ]
+    },
+    {
+      "q": "它是全世界店最多的餐廳嗎？",
+      "a": "以店數來說不是。中國的蜜雪冰城 2025 年底有近 6 萬家，麥當勞當時是 45,356 家，2026 年 9 月底增加到 46,554 家。麥當勞各店 2025 年共賣出 1,394 億美元，蜜雪冰城的公司營收約 49 億美元，兩者算法不同。",
+      "src": [
+        "xmix",
+        "xmw",
+        "xk25",
+        "xq3q"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "麥香魚贏過鳳梨漢堡",
+      "body": "1962 年辛辛那提一位加盟主發現，天主教徒星期五不吃肉。Kroc 想推烤鳳梨夾起司，兩款同一天比銷量，魚堡大勝。",
+      "src": [
+        "xfof"
+      ]
+    },
+    {
+      "title": "雞塊只有四種形狀",
+      "body": "公司把它們叫鈴鐺、骨頭、球和靴子。形狀固定，每塊炸熟的時間才會一樣。",
+      "src": [
+        "xwnug"
+      ]
+    },
+    {
+      "title": "創始店被自己的名字打敗",
+      "body": "兄弟把原店改名 The Big M。Kroc 不滿沒拿到那塊地，在附近開了一家麥當勞，六年後 The Big M 關門。",
+      "src": [
+        "xwbro"
+      ]
+    },
+    {
+      "title": "用大麥克量各國幣值",
+      "body": "《經濟學人》1986 年開始比較各國大麥克售價，半開玩笑地檢查匯率合不合理，後來真的有經濟學教科書收錄。",
+      "src": [
+        "xbmi"
+      ]
+    },
+    {
+      "title": "拿維基百科當呈堂證供",
+      "body": "2019 年歐盟審查大麥克商標時，麥當勞交出的證據包括一份維基百科條目。歐盟認為證據不足，一度取消商標。",
+      "src": [
+        "xwbig"
+      ]
+    }
+  ],
+  "sources": {
+    "xk25": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2025",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+      "date": "2026-02-24"
+    },
+    "xxbrl": {
+      "title": "MCDONALDS CORP XBRL company facts（歷年營收、淨利、現金流）",
+      "publisher": "美國證券交易委員會（SEC）",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
+      "date": null
+    },
+    "xq3q": {
+      "title": "Form 10-Q for the quarter ended September 30, 2026",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm",
+      "date": "2026-11-06"
+    },
+    "xcall": {
+      "title": "McDonald's Corporation (MCD) Q3 2026 Earnings Call Transcript",
+      "publisher": "The Singju Post",
+      "url": "https://singjupost.com/mcdonalds-corporation-mcd-q3-2026-earnings-call-transcript/",
+      "date": "2026-11-04"
+    },
+    "xinv": {
+      "title": "McDonald's > NEXT Investor Update（8-K 附件）",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000076/exhibit991-investorupdate2.htm",
+      "date": "2026-09-23"
+    },
+    "xcnbc": {
+      "title": "McDonald's stock falls as it unveils plan to spend big on restaurant upgrades",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/23/mcdonalds-investor-day-remodels-training-chicken-growth-plans.html",
+      "date": "2026-09-23"
+    },
+    "xpx": {
+      "title": "2026 Notice of Annual Shareholders' Meeting and Proxy Statement",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm",
+      "date": "2026-04-07"
+    },
+    "xwhist": {
+      "title": "History of McDonald's",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_McDonald%27s",
+      "date": null
+    },
+    "xwmcd": {
+      "title": "McDonald's",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonald%27s",
+      "date": null
+    },
+    "xwbro": {
+      "title": "Richard and Maurice McDonald",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Richard_and_Maurice_McDonald",
+      "date": null
+    },
+    "xwlist": {
+      "title": "List of countries with McDonald's restaurants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_countries_with_McDonald%27s_restaurants",
+      "date": null
+    },
+    "xpbs": {
+      "title": "The Real McDonald's: The San Bernardino Origins of a Fast Food Empire",
+      "publisher": "PBS SoCal",
+      "url": "https://www.pbssocal.org/food-living/the-real-mcdonalds-the-san-bernardino-origins-of-a-fast-food-empire",
+      "date": "2016-08-05"
+    },
+    "xwbig": {
+      "title": "Big Mac",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Big_Mac",
+      "date": null
+    },
+    "xwnug": {
+      "title": "Chicken McNuggets",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chicken_McNuggets",
+      "date": null
+    },
+    "xzhtw": {
+      "title": "和德昌（台灣麥當勞）",
+      "publisher": "維基百科",
+      "url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%BA%A5%E7%95%B6%E5%8B%9E",
+      "date": null
+    },
+    "xtw104": {
+      "title": "速食四雄展店 喊增雙位數",
+      "publisher": "104 職場力（經濟日報）",
+      "url": "https://blog.104.com.tw/store-expansion-plans-of-4-major-fast-food-brands-2026/",
+      "date": "2026-03-26"
+    },
+    "xfries": {
+      "title": "McDonald's French Fries Are Made With Technology That Feels Like A Sci-Fi Movie",
+      "publisher": "Tasting Table",
+      "url": "https://www.tastingtable.com/2163034/how-make-mcdonalds-french-fries/",
+      "date": "2026-05-07"
+    },
+    "xsup": {
+      "title": "Who Supplies McDonald's With Its Signature Fast Food Items?",
+      "publisher": "Mashed",
+      "url": "https://www.mashed.com/2252003/who-supplies-mcdonalds-fast-food-items/",
+      "date": "2026-09-12"
+    },
+    "xice": {
+      "title": "Fighting for the right to repair McDonald's ice cream machines",
+      "publisher": "Freethink",
+      "url": "https://www.freethink.com/technology/mcdonalds-ice-cream-right-to-repair",
+      "date": null
+    },
+    "xtnw": {
+      "title": "McDonald's tests Archy, an AI drive-thru voice for English and Spanish",
+      "publisher": "The Next Web",
+      "url": "https://thenextweb.com/news/mcdonalds-archy-ai-drive-thru-english-spanish",
+      "date": "2026-09-26"
+    },
+    "xarch": {
+      "title": "Archways to Opportunity 10 Year Anniversary Report",
+      "publisher": "McDonald's USA（刊於聖塔克拉拉郡教育局網站）",
+      "url": "https://www.shcoe.org/wp-content/uploads/sites/4/2025/05/McDArchways10YearAnniversaryReport-2.pdf",
+      "date": "2025-05"
+    },
+    "xcarl": {
+      "title": "McDonald's increases its minority stake in China business with Carlyle deal",
+      "publisher": "NBC Chicago（CNBC）",
+      "url": "https://www.nbcchicago.com/news/national-international/mcdonalds-increases-its-minority-stake-in-china-business/3282939/",
+      "date": "2023-11-20"
+    },
+    "xjp": {
+      "title": "日本マクドナルドのKPI｜全店売上高・店舗数等の推移",
+      "publisher": "The社史",
+      "url": "https://the-shashi.com/tse/2702/kpi/",
+      "date": null
+    },
+    "xchn": {
+      "title": "McDonald's China eyes 10,000 outlets",
+      "publisher": "The Star（中國日報）",
+      "url": "https://www.thestar.com.my/business/business-news/2025/08/06/mcdonald039s-china-eyes-10000-outlets",
+      "date": "2025-08-06"
+    },
+    "xold": {
+      "title": "Oldest McDonald's restaurant",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oldest_McDonald%27s_restaurant",
+      "date": null
+    },
+    "xhu": {
+      "title": "Hamburger University",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hamburger_University",
+      "date": null
+    },
+    "xhyd": {
+      "title": "McDonald's opens one of its largest corporate offices outside US in Hyderabad",
+      "publisher": "Deccan Herald",
+      "url": "https://www.deccanherald.com/india/telangana/mcdonalds-opens-one-of-its-largest-corporate-offices-outside-us-in-hyderabad-3779386",
+      "date": "2025-10-29"
+    },
+    "xwar": {
+      "title": "McDonald's Opens One of Its Largest Restaurants in Poland Today. It's Returning After 20 Years.",
+      "publisher": "Ground News",
+      "url": "https://ground.news/article/mcdonalds-opens-one-of-its-largest-restaurants-in-poland-today-its-returning-after-20-years",
+      "date": "2026-11-05"
+    },
+    "xflip": {
+      "title": "The Reason McDonald's Doesn't Actually Flip Your Burgers",
+      "publisher": "The Takeout",
+      "url": "https://www.thetakeout.com/2307309/does-mcdonalds-flip-burgers/",
+      "date": "2026-11-08"
+    },
+    "xbin": {
+      "title": "Whatever Happened To McDonald's Premade Burger Bin System?",
+      "publisher": "Food Republic",
+      "url": "https://www.foodrepublic.com/2208170/what-happened-mcdonalds-premade-burger-bin-system/",
+      "date": "2026-07-11"
+    },
+    "xnrn": {
+      "title": "Kitchen synching?",
+      "publisher": "Nation's Restaurant News",
+      "url": "https://nrnfoodservicebeta.blogspot.com/2006/08/kitchen-synching.html",
+      "date": "2006-08"
+    },
+    "xvan": {
+      "title": "McDonald's: Give me a value meal and hold the AI（教學個案）",
+      "publisher": "范德堡大學歐文管理學院",
+      "url": "https://cdn.vanderbilt.edu/t2-main/blogsowen-prd/wp-content/uploads/sites/7/2025/05/McD-v4.pdf",
+      "date": "2025-04-22"
+    },
+    "xpym": {
+      "title": "McDonald's Puts AI in Charge of the Drive-Thru",
+      "publisher": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/mcdonalds-puts-ai-in-charge-of-the-drive-thru/",
+      "date": "2026-09"
+    },
+    "xjob": {
+      "title": "Manager, MarTech（芝加哥總部職缺）",
+      "publisher": "McDonald's Careers",
+      "url": "https://jobs.mcdonalds.com/job/Chicago-Manager%2C-MarTech-IL-60607/1363324700/",
+      "date": "2026-04-08"
+    },
+    "x100": {
+      "title": "麥當勞宣佈3/1調升正職薪，「無經驗」新鮮人可挑戰月薪4萬餐廳襄理職",
+      "publisher": "104 職場力",
+      "url": "https://blog.104.com.tw/?p=100282",
+      "date": null
+    },
+    "xnow": {
+      "title": "麥當勞招募千名正職！管理職調升起薪 「儲備幹部」漲逾8%",
+      "publisher": "NOWnews 今日新聞",
+      "url": "https://www.nownews.com/news/6702584",
+      "date": "2025-07-03"
+    },
+    "xuk": {
+      "title": "What contracts does McDonald's offer?",
+      "publisher": "McDonald's UK",
+      "url": "https://mcdonalds.com/gb/en-gb/help/faq/what-contracts-does-mcdonalds-offer.html",
+      "date": null
+    },
+    "xyum": {
+      "title": "Annual Report on Form 10-K for 2025",
+      "publisher": "Yum! Brands（Fortune 轉載）",
+      "url": "https://fortune.com/company-assets/1037/quartr/annual-report-10-k-8a132-2026-02-20-09-27-55.pdf",
+      "date": "2026-02-20"
+    },
+    "xsbux": {
+      "title": "Starbucks Reports Q4 and Full Fiscal Year 2026 Results（8-K 附件）",
+      "publisher": "Starbucks Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000829224/000082922426000154/sbux-09272026xearningsrele.htm",
+      "date": "2026-10-29"
+    },
+    "xqsr": {
+      "title": "Restaurant Brands International Reports Fourth Quarter and Full Year 2025 Results",
+      "publisher": "Restaurant Brands International",
+      "url": "https://s26.q4cdn.com/317237604/files/doc_financials/2025/q4/QSR_2025-12-31_Press-Release-vFinal.pdf",
+      "date": "2026-02-12"
+    },
+    "xajc": {
+      "title": "Chick-fil-A grew US sales to nearly $24B last year",
+      "publisher": "The Atlanta Journal-Constitution",
+      "url": "https://www.ajc.com/business/2026/04/chick-fil-a-grew-us-sales-to-nearly-24b-last-year",
+      "date": "2026-04"
+    },
+    "xq50": {
+      "title": "The QSR 50, 2026: Top 50 Fast-Food Chains Ranked by Sales",
+      "publisher": "QSR Magazine",
+      "url": "https://www.qsrmagazine.com/story/qsr-50-2026-top-50-fast-food-chains-ranked-by-sales/",
+      "date": "2026-08"
+    },
+    "xmix": {
+      "title": "Mixue Group posts strong results for 2025 on expanded store footprint",
+      "publisher": "The Star（中國日報）",
+      "url": "https://www.thestar.com.my/business/business-news/2026/04/14/mixue-group-posts-strong-results-for-2025-on-expanded-store-footprint",
+      "date": "2026-04-14"
+    },
+    "xown": {
+      "title": "Who Holds McDonald's (MCD)? Top 13F Holders at Q3 2026",
+      "publisher": "sec-api.io",
+      "url": "https://sec-api.io/insights/who-holds-mcdonald-s-mcd-top-13f-holders-at-q3-2026-vanguard-9-76-index-managers-21-0-sec-filing-analysis",
+      "date": "2026-12-22"
+    },
+    "xblm": {
+      "title": "Carlyle Sells McDonald's China Stake for $1.8 Billion",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2023-11-21/carlyle-exits-china-mcdonald-s-stake-with-6-7-times-return",
+      "date": "2023-11-21"
+    },
+    "xchi": {
+      "title": "McDonald's Once Owned 90% Of A Popular Restaurant Chain. Selling It Left Billions On The Table",
+      "publisher": "Money Digest",
+      "url": "https://www.moneydigest.com/2247570/mcdonalds-owned-popular-restaurant-chain-missed-billions-chipotle/",
+      "date": null
+    },
+    "xbos": {
+      "title": "The Restaurants You Didn't Realize Were Once Owned By McDonald's",
+      "publisher": "Mashed",
+      "url": "https://www.mashed.com/344239/the-restaurants-you-didnt-realize-were-once-owned-by-mcdonalds",
+      "date": null
+    },
+    "xdy": {
+      "title": "McDonald's Sells AI Startup Championed by Ex-CEO to Mastercard",
+      "publisher": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2021-12-21/mcdonald-s-sells-digital-unit-championed-by-ex-ceo-to-mastercard",
+      "date": "2021-12-21"
+    },
+    "xdy2": {
+      "title": "McDonald's completes sale of Dynamic Yield to Mastercard",
+      "publisher": "Nation's Restaurant News",
+      "url": "https://nrn.com/quick-service/mcdonald-s-completes-sale-dynamic-yield-mastercard",
+      "date": "2022-04"
+    },
+    "xk19": {
+      "title": "Annual Report on Form 10-K for the year ended December 31, 2019",
+      "publisher": "McDonald's Corporation（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390820000022/mcd-12312019x10k.htm",
+      "date": "2020-02-26"
+    },
+    "xisr": {
+      "title": "McDonald's buying back its franchises in Israel as boycott hurt sales",
+      "publisher": "CBS News",
+      "url": "https://cbsnews.com/news/mcdonalds-israel-gaza-war-franchiss-buyback-alonyal/",
+      "date": "2024-04"
+    },
+    "xtre": {
+      "title": "McDonald's warns it will miss 2030 emissions goal",
+      "publisher": "Trellis",
+      "url": "https://trellis.net/article/mcdonalds-warns-it-will-miss-2030-emissions-goal/",
+      "date": "2026-07-16"
+    },
+    "xpla": {
+      "title": "Our Planet",
+      "publisher": "McDonald's Corporation",
+      "url": "https://corporate.mcdonalds.com/corpmcd/our-purpose-and-impact/our-planet.html",
+      "date": null
+    },
+    "xgoal": {
+      "title": "Goal Performance & Reporting",
+      "publisher": "McDonald's Corporation",
+      "url": "https://corporate.mcdonalds.com/corpmcd/our-purpose-and-impact/performance-reports.html",
+      "date": null
+    },
+    "xfix": {
+      "title": "What's Inside That McDonald's Ice Cream Machine? Broken Copyright Law",
+      "publisher": "iFixit",
+      "url": "https://www.ifixit.com/News/80215",
+      "date": "2023-08"
+    },
+    "x404": {
+      "title": "It Is Now Legal to Hack McFlurry Machines (and Medical Devices) to Fix Them",
+      "publisher": "404 Media",
+      "url": "https://www.404media.co/it-is-now-legal-to-hack-mcflurry-machines-and-medical-devices-to-fix-them/",
+      "date": "2024-10-25"
+    },
+    "xhqf": {
+      "title": "McDonald's Headquarters is Back in Chicago after 47 Years",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2018/06/05/mcdonalds-new-chicago-headquarters/",
+      "date": "2018-06-05"
+    },
+    "xmw": {
+      "title": "The World's Largest Chain Restaurant (No, It's Not McDonald's)",
+      "publisher": "Food Republic",
+      "url": "https://www.foodrepublic.com/1975402/worlds-largest-chain-restaurant-mixue-ice-cream-and-tea/",
+      "date": null
+    },
+    "xfof": {
+      "title": "Filet-O-Fish",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Filet-O-Fish",
+      "date": null
+    },
+    "xbmi": {
+      "title": "Big Mac Index",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Big_Mac_Index",
+      "date": null
+    },
+    "xtime": {
+      "title": "How McDonald's put fries in the freezer and meals in motion to change the way the world eats",
+      "publisher": "TIME",
+      "url": "https://time.com/4643010/putting-the-fast-in-fast-food",
+      "date": null
+    }
+  }
+}

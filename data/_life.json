@@ -1,0 +1,302 @@
+[
+ {
+  "id": "home",
+  "img": "life-home",
+  "title": "家裡",
+  "lead": "冰箱、咖啡、遊戲機，還有手機裡的 AI。",
+  "alt": "一棟掀開屋頂的房子，看得到廚房、客廳、書房與車庫",
+  "spots": [
+   {
+    "a": "fridge",
+    "co": "samsung",
+    "item": "冰箱",
+    "pic": "fridge",
+    "say": "三星的家電部門做冰箱、洗衣機和電視，旁邊的部門則做手機和晶片。"
+   },
+   {
+    "a": "coffee",
+    "co": "nestle",
+    "item": "早上的咖啡",
+    "pic": "coffee",
+    "say": "雀巢咖啡和 Nespresso 膠囊都是雀巢的，貓狗飼料普瑞納也是。"
+   },
+   {
+    "a": "cola",
+    "co": "cocacola",
+    "item": "餐桌上的可樂",
+    "pic": "bottle",
+    "say": "可口可樂公司賣的是濃縮液，加水、裝瓶、送貨交給各地的裝瓶廠。"
+   },
+   {
+    "a": "tv",
+    "co": "disney",
+    "item": "電視上的動畫",
+    "pic": "tv",
+    "say": "迪士尼、皮克斯、漫威和星際大戰都在 Disney+ 上。"
+   },
+   {
+    "a": "console",
+    "co": "nintendo",
+    "item": "遊戲機",
+    "pic": "handheld",
+    "say": "任天堂的 Switch 拿在手上能玩，接上電視也能玩。"
+   },
+   {
+    "a": "router",
+    "co": "cht",
+    "item": "家裡的 Wi-Fi",
+    "pic": "router",
+    "say": "HiNet 光纖的另一頭，是中華電信的機房。"
+   },
+   {
+    "a": "vr",
+    "co": "meta",
+    "item": "頭戴裝置",
+    "pic": "headset",
+    "say": "Quest 是 Meta 的。手機裡的 Instagram、WhatsApp 也是。"
+   },
+   {
+    "a": "aichat",
+    "co": "openai",
+    "item": "問 ChatGPT 晚餐吃什麼",
+    "pic": "chat",
+    "say": "ChatGPT 是 OpenAI 的產品，2022 年底推出。"
+   },
+   {
+    "a": "assistant",
+    "co": "anthropic",
+    "item": "請 Claude 幫忙改文件",
+    "pic": "code",
+    "say": "Claude 是 Anthropic 做的 AI 助理，很多人拿來寫程式。"
+   },
+   {
+    "a": "office",
+    "co": "microsoft",
+    "item": "文書和簡報",
+    "pic": "laptop",
+    "say": "Windows、Word、Excel、Teams 都是微軟的。"
+   },
+   {
+    "a": "phone",
+    "co": "apple",
+    "item": "床頭的手機",
+    "pic": "phone",
+    "say": "iPhone 是蘋果營收最大的產品。"
+   },
+   {
+    "a": "bag",
+    "co": "lvmh",
+    "item": "手提包",
+    "pic": "handbag",
+    "say": "路易威登和 Dior 都屬於 LVMH 集團。"
+   },
+   {
+    "a": "medicine",
+    "co": "lilly",
+    "item": "一週打一次的注射筆",
+    "pic": "pen",
+    "say": "禮來的糖尿病藥和減重藥，用這種筆自己在家注射。"
+   },
+   {
+    "a": "car",
+    "co": "tesla",
+    "item": "車庫裡的電動車",
+    "pic": "car",
+    "say": "特斯拉賣車，也賣充電服務和家用電池。"
+   },
+   {
+    "a": "parcel",
+    "co": "amazon",
+    "item": "門口的包裹",
+    "pic": "parcel",
+    "say": "亞馬遜自己經營倉庫和送貨車隊，不只是購物網站。"
+   },
+   {
+    "a": "dish",
+    "co": "spacex",
+    "item": "屋頂的小天線",
+    "pic": "dish",
+    "say": "Starlink 的天線直接連到天上的衛星，不用拉線。"
+   }
+  ]
+ },
+ {
+  "id": "street",
+  "img": "life-street",
+  "title": "街上",
+  "lead": "從加油站到頭上飛過的客機。",
+  "alt": "一條街，有賣場、漢堡店、銀行、麵攤、加油站，後面有貨運鐵路",
+  "spots": [
+   {
+    "a": "market",
+    "co": "walmart",
+    "item": "大賣場",
+    "pic": "cart",
+    "say": "沃爾瑪超過一半的美國營收來自食品雜貨。"
+   },
+   {
+    "a": "burger",
+    "co": "mcdonalds",
+    "item": "漢堡店",
+    "pic": "burger",
+    "say": "多數麥當勞由加盟主經營，公司收權利金和房租。"
+   },
+   {
+    "a": "bank",
+    "co": "jpmorgan",
+    "item": "銀行和提款機",
+    "pic": "atm",
+    "say": "摩根大通用 Chase 這個品牌在美國開分行。"
+   },
+   {
+    "a": "card",
+    "co": "visa",
+    "item": "刷卡付錢",
+    "pic": "terminal",
+    "say": "Visa 不發卡也不放款，它經營銀行之間傳送交易的網路。"
+   },
+   {
+    "a": "qr",
+    "co": "tencent",
+    "item": "麵攤掃碼付款",
+    "pic": "qrcode",
+    "say": "在中國，掃這張 QR Code 用的多半是微信支付或支付寶。"
+   },
+   {
+    "a": "train",
+    "co": "berkshire",
+    "item": "後面的貨運列車",
+    "pic": "train",
+    "say": "北美大型鐵路 BNSF 是波克夏旗下的公司。"
+   },
+   {
+    "a": "bus",
+    "co": "byd",
+    "item": "電動公車",
+    "pic": "bus",
+    "say": "比亞迪除了轎車，也做電動巴士和單軌列車。"
+   },
+   {
+    "a": "suv",
+    "co": "toyota",
+    "item": "油電休旅車",
+    "pic": "suv",
+    "say": "豐田 1997 年推出第一款量產油電車 Prius。"
+   },
+   {
+    "a": "truck",
+    "co": "evergreen",
+    "item": "綠色貨櫃",
+    "pic": "container",
+    "say": "長榮的船把貨櫃載到港口，再由拖車接手。"
+   },
+   {
+    "a": "gas",
+    "co": "aramco",
+    "item": "加油站",
+    "pic": "gas",
+    "say": "汽油的源頭是原油，沙烏地阿美是產量最大的石油公司。"
+   },
+   {
+    "a": "billboard",
+    "co": "alphabet",
+    "item": "查路線、看廣告",
+    "pic": "search",
+    "say": "Google 搜尋、地圖和 YouTube 都屬於 Alphabet，主要靠廣告賺錢。"
+   },
+   {
+    "a": "plane",
+    "co": "airbus",
+    "item": "頭上的客機",
+    "pic": "plane",
+    "say": "空中巴士的機翼、機身在不同國家做好，再運到一起組裝。"
+   }
+  ]
+ },
+ {
+  "id": "back",
+  "img": "life-back",
+  "title": "螢幕背後",
+  "lead": "你按下傳送之後，東西其實跑到這裡。",
+  "alt": "機房、無塵室、組裝線與零件展示台",
+  "spots": [
+   {
+    "a": "litho",
+    "co": "asml",
+    "item": "曝光機",
+    "pic": "euv",
+    "say": "艾司摩爾是唯一做得出極紫外光曝光機的公司。"
+   },
+   {
+    "a": "foundry",
+    "co": "tsmc",
+    "item": "晶圓廠",
+    "pic": "wafer",
+    "say": "台積電不設計晶片，專門替別人製造。"
+   },
+   {
+    "a": "gpu",
+    "co": "nvidia",
+    "item": "顯示卡",
+    "pic": "gpu",
+    "say": "訓練 AI 的資料中心裡，用得最多的是輝達的晶片。"
+   },
+   {
+    "a": "cpu",
+    "co": "amd",
+    "item": "處理器",
+    "pic": "cores",
+    "say": "超微把一顆大晶片拆成幾顆小的，再接在一起。"
+   },
+   {
+    "a": "hbm",
+    "co": "skhynix",
+    "item": "疊起來的記憶體",
+    "pic": "memory",
+    "say": "SK 海力士做的 HBM 緊貼在 AI 晶片旁邊。"
+   },
+   {
+    "a": "module",
+    "co": "micron",
+    "item": "記憶體條",
+    "pic": "module",
+    "say": "美光是美國最大的記憶體廠，在台灣有工廠。"
+   },
+   {
+    "a": "switch",
+    "co": "broadcom",
+    "item": "網路交換器",
+    "pic": "switch",
+    "say": "機器之間傳資料要靠交換器，裡面的晶片常是博通的。"
+   },
+   {
+    "a": "assembly",
+    "co": "foxconn",
+    "item": "組裝線",
+    "pic": "robotarm",
+    "say": "鴻海組裝 iPhone，也組裝 AI 伺服器。"
+   },
+   {
+    "a": "laptop",
+    "co": "quanta",
+    "item": "代工筆電",
+    "pic": "laptop",
+    "say": "很多品牌的筆電由廣達製造，它也做伺服器。"
+   },
+   {
+    "a": "tank",
+    "co": "wiwynn",
+    "item": "泡在液體裡的伺服器",
+    "pic": "drop",
+    "say": "緯穎替雲端公司做伺服器，也開發液體散熱。"
+   },
+   {
+    "a": "database",
+    "co": "oracle",
+    "item": "資料庫",
+    "pic": "database",
+    "say": "銀行和航空公司的帳，常存在甲骨文的資料庫裡。"
+   }
+  ]
+ }
+]

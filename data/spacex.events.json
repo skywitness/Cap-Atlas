@@ -1,0 +1,86 @@
+[
+ {
+  "date": "2027-02-17",
+  "title": "公布 2026 年第四季財報",
+  "body": "日期是 StockAnalysis 估的。財務長已預估 2027 年第一季營收 330 億至 370 億美元。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "報導",
+  "src": {
+   "title": "Space Exploration Technologies Corp. (SPCX) Stock Price & Overview",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/spcx/",
+   "date": "2027-01-01"
+  }
+ },
+ {
+  "date": "2027-H1",
+  "title": "Starship 嘗試在軌道上加油",
+  "body": "這是飛月球必須過的關卡，公司說 2027 年初嘗試，同期也要讓飛船回收後再飛。",
+  "kind": "基礎建設",
+  "pic": "rocket",
+  "sure": "預計",
+  "src": {
+   "title": "SpaceX Third Quarter 2026 Webcast – Edited Transcript",
+   "publisher": "SpaceX（投資人關係）",
+   "url": "https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Third-Quarter-2026-Webcast-Transcript.pdf",
+   "date": "2026-10-20"
+  }
+ },
+ {
+  "date": "2027-06-12",
+  "title": "馬斯克持股解除閉鎖",
+  "body": "上市滿 366 天才能賣股。解禁的股數約 60 億股，市場會盯他賣不賣。",
+  "kind": "交易",
+  "pic": "lock",
+  "sure": "確定",
+  "src": {
+   "title": "Elon Musk faces stock sale restrictions until June 2027 as 6 billion shares loom over SpaceX market",
+   "publisher": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/musk-spacex-stock-lockup-2027/",
+   "date": "2026-08-16"
+  }
+ },
+ {
+  "date": "2027-H2",
+  "title": "Artemis III 地球軌道對接測試",
+  "body": "NASA 目標 2027 年底，讓 Orion 太空船與登月艙對接，為 2028 年登月做準備。",
+  "kind": "活動",
+  "pic": "capsule",
+  "sure": "預計",
+  "src": {
+   "title": "Artemis III aims for 'late 2027' for Earth orbit demonstration",
+   "publisher": "The Register",
+   "url": "https://www.theregister.com/offbeat/2026/05/01/artemis-iii-aims-for-late-2027-for-earth-orbit-demo/5225894",
+   "date": "2026-05-01"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "新增 10 GW AI 算力",
+  "body": "馬斯克說有把握一年內再上線 10 GW，晶片或電力設備晚到就會延後營收。",
+  "kind": "基礎建設",
+  "pic": "datacenter",
+  "sure": "預計",
+  "src": {
+   "title": "SpaceX Third Quarter 2026 Webcast – Edited Transcript",
+   "publisher": "SpaceX（投資人關係）",
+   "url": "https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Third-Quarter-2026-Webcast-Transcript.pdf",
+   "date": "2026-10-20"
+  }
+ },
+ {
+  "date": "2028-Q1",
+  "title": "第二代手機直連衛星開通服務",
+  "body": "一般手機不靠基地台上網。衛星 2027 年起用 Starship 發射，目標成為美國主要電信商。",
+  "kind": "產品",
+  "pic": "antenna",
+  "sure": "預計",
+  "src": {
+   "title": "SpaceX Third Quarter 2026 Webcast – Edited Transcript",
+   "publisher": "SpaceX（投資人關係）",
+   "url": "https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Third-Quarter-2026-Webcast-Transcript.pdf",
+   "date": "2026-10-20"
+  }
+ }
+]

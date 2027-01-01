@@ -1,0 +1,1736 @@
+{
+ "slug": "nestle",
+ "nameZh": "雀巢",
+ "nameEn": "Nestlé",
+ "legal": "Nestlé S.A.",
+ "ticker": "SWX: NESN",
+ "listed": true,
+ "ipo": {
+  "date": "1873-03-17",
+  "note": "前身英瑞煉乳公司的股票在蘇黎世掛牌；1905 年合併後，改由新公司的股票接著交易"
+ },
+ "founded": "1866",
+ "founders": [
+  "Henri Nestlé",
+  "Charles Page",
+  "George Page"
+ ],
+ "hq": {
+  "zh": "瑞士沃韋",
+  "lat": 46.467,
+  "lng": 6.835
+ },
+ "ceo": {
+  "name": "Philipp Navratil",
+  "since": "2025-09",
+  "note": "Nespresso 執行長出身，接替遭解職的 Laurent Freixe"
+ },
+ "tagline": "賣咖啡、寵物食品、奶粉與零食，靠一批全球品牌收錢",
+ "summary": "雀巢是全球最大的食品公司，旗下有 Nescafé、Nespresso、普瑞納與 KitKat，2025 年營收約 1,077 億美元，產品賣到 185 國。咖啡與可可漲價，加上瑞士法郎升值，淨利連兩年下滑。2025 年執行長與董事長先後換人，新團隊要裁掉 1.6 萬個職位，並出售維他命、冰淇淋與一半的水事業，專心做咖啡、寵物、營養與食品。",
+ "asOf": "2026-12-31",
+ "facts": [
+  {
+   "label": "2025 年營收",
+   "value": "1,077.5 億美元",
+   "note": "894.9 億瑞士法郎，年減 2.0%；扣除匯率與併購後成長 3.5%",
+   "src": [
+    "ar25",
+    "fy",
+    "fx"
+   ]
+  },
+  {
+   "label": "2025 年淨利",
+   "value": "108.8 億美元",
+   "note": "90.3 億瑞士法郎，年減 17.0%",
+   "src": [
+    "ar25",
+    "fy",
+    "fx"
+   ]
+  },
+  {
+   "label": "咖啡占營收",
+   "value": "29%",
+   "note": "2025 年約 250 億瑞士法郎，是最大的一塊；計算時不含水事業",
+   "src": [
+    "pres"
+   ]
+  },
+  {
+   "label": "工廠",
+   "value": "335 座",
+   "note": "2025 年底，美國就有 55 座",
+   "src": [
+    "rev25"
+   ]
+  },
+  {
+   "label": "員工",
+   "value": "27.1 萬人",
+   "note": "2025 年底，比前一年少 6,000 人",
+   "src": [
+    "ar25"
+   ]
+  },
+  {
+   "label": "市值",
+   "value": "2,560 億美元",
+   "note": "2026-12-31，全球第 63",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "history": {
+  "intro": "雀巢由一家煉乳廠與一款嬰兒奶麥粉合併而成。它先用巧克力與即溶咖啡擺脫對牛奶的依賴，再靠一連串收購長成全球最大的食品公司。近十年方向反過來，開始把不夠強的事業賣掉。",
+  "eras": [
+   {
+    "years": "1866–1904",
+    "title": "煉乳廠與嬰兒奶麥粉，兩家公司各自起步",
+    "body": "1866 年，美國的 Page 兄弟在瑞士 Cham 開了歐洲第一座煉乳廠。隔年，在沃韋做過油品、利口酒與水泥的德國移民 Henri Nestlé，用牛奶、小麥粉與糖做出嬰兒奶麥粉。1875 年這款產品已在二十多國賣出 110 萬包。他把公司連同姓氏與鳥巢商標，一起賣給三位當地商人。",
+    "src": [
+     "hls",
+     "hlsh",
+     "wde"
+    ]
+   },
+   {
+    "years": "1905–1946",
+    "title": "合併後買進巧克力，即溶咖啡進了美軍口糧",
+    "body": "1905 年兩家公司合併，當時約 3,000 名員工、20 座工廠。1929 年買下 Peter、Cailler、Kohler 巧克力集團。巴西咖啡生產過剩，請雀巢想辦法保存，化學家 Max Morgenthaler 研究七年，1938 年推出 Nescafé。二戰時部分高層搬到美國指揮，Nescafé 成了美軍口糧。",
+    "src": [
+     "hls",
+     "nesh"
+    ]
+   },
+   {
+    "years": "1947–1996",
+    "title": "一路收購，也因推銷奶粉遭到抵制",
+    "body": "1947 年併入 Maggi，之後買進罐頭、冷凍食品與礦泉水，1974 年入股化妝品公司萊雅。1977 年美國有團體不滿它在開發中國家推銷奶粉，發起抵制，世界衛生組織 1981 年訂出行銷守則。1985 年花 30 億美元買下美國 Carnation，1988 年再買英國 Rowntree，得到 KitKat。",
+    "src": [
+     "hls",
+     "wen",
+     "boy"
+    ]
+   },
+   {
+    "years": "1997–2016",
+    "title": "買進寵物食品與嬰兒食品，賣掉眼科公司",
+    "body": "2001 年用 103 億美元買下 Ralston Purina，成為寵物食品大廠。2007 年花 55 億美元買 Gerber，2012 年再花 119 億美元買輝瑞的嬰兒營養事業。眼科公司 Alcon 分兩次賣給諾華，共拿回約 387 億美元。Nespresso 也長大了，2011 年銷售額突破 30 億瑞士法郎。",
+    "src": [
+     "hls",
+     "wde",
+     "wen",
+     "wnsp"
+    ]
+   },
+   {
+    "years": "2017–2026",
+    "title": "股東施壓、兩度換執行長，開始瘦身",
+    "body": "2017 年避險基金 Third Point 買進 35 億美元股票，要求改革。隔年雀巢付 71.5 億美元，取得星巴克包裝咖啡銷售權。執行長 Mark Schneider 2024 年離開，繼任者一年後因隱瞞戀情遭解職。現任的 Philipp Navratil 宣布裁員 1.6 萬人，並出售維他命、冰淇淋與水事業。",
+    "src": [
+     "loeb",
+     "wde",
+     "frx",
+     "nav",
+     "cut",
+     "h1"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "date": "1866",
+    "title": "英瑞煉乳公司在 Cham 設廠",
+    "body": "歐洲第一座煉乳廠，創辦人是美國的 Page 兄弟。雀巢把這年當成公司起點。",
+    "kind": "founding",
+    "src": [
+     "hls",
+     "wde"
+    ]
+   },
+   {
+    "date": "1867",
+    "title": "Henri Nestlé 在沃韋做出嬰兒奶麥粉",
+    "body": "用牛奶、小麥粉加糖，給喝不到母奶的嬰兒，配方依照化學家李比希的研究。",
+    "kind": "product",
+    "src": [
+     "hlsh",
+     "hls"
+    ]
+   },
+   {
+    "date": "1873-03-17",
+    "title": "英瑞煉乳的股票在蘇黎世掛牌",
+    "body": "1905 年合併後，改由新公司的股票在蘇黎世交易。",
+    "kind": "finance",
+    "src": [
+     "qa"
+    ]
+   },
+   {
+    "date": "1875",
+    "title": "創辦人把公司賣給三位當地商人",
+    "body": "姓氏與鳥巢商標一起轉手，Henri Nestlé 從此退休。",
+    "kind": "deal",
+    "src": [
+     "hlsh",
+     "wde"
+    ]
+   },
+   {
+    "date": "1905",
+    "title": "與英瑞煉乳公司合併",
+    "body": "約 3,000 名員工、20 座工廠。公司至今仍同時在 Cham 與沃韋設註冊地。",
+    "kind": "deal",
+    "src": [
+     "hls",
+     "rev25"
+    ]
+   },
+   {
+    "date": "1929",
+    "title": "買下瑞士巧克力集團",
+    "body": "Peter、Cailler、Kohler 先前已合併，雀巢買下它，減少對牛奶生意的依賴。",
+    "kind": "deal",
+    "src": [
+     "hls"
+    ]
+   },
+   {
+    "date": "1938",
+    "title": "Nescafé 在瑞士上市",
+    "body": "起因是巴西咖啡生產過剩。公司說，一整年的存貨兩個月就賣光。",
+    "kind": "product",
+    "src": [
+     "nesh",
+     "hls"
+    ]
+   },
+   {
+    "date": "1947",
+    "title": "併入 Maggi，公司改名",
+    "body": "湯塊與調味料加入產品線，名稱改為 Nestlé Alimentana，1977 年才改成現名。",
+    "kind": "deal",
+    "src": [
+     "hls"
+    ]
+   },
+   {
+    "date": "1965",
+    "title": "推出冷凍乾燥的 Nescafé Gold",
+    "body": "比美國的 Maxwell House 晚兩年，用低溫真空抽乾水分，留住較多香氣。",
+    "kind": "product",
+    "src": [
+     "wip",
+     "nesh"
+    ]
+   },
+   {
+    "date": "1974",
+    "title": "入股化妝品公司萊雅",
+    "body": "第一次投資食品以外的公司，2025 年底仍持有 20.2%。",
+    "kind": "deal",
+    "src": [
+     "hls",
+     "ar25"
+    ]
+   },
+   {
+    "date": "1981",
+    "title": "世界衛生組織通過奶粉行銷守則",
+    "body": "起因是外界抵制雀巢等公司在開發中國家推銷奶粉。",
+    "kind": "policy",
+    "src": [
+     "hls",
+     "boy"
+    ]
+   },
+   {
+    "date": "1985",
+    "title": "30 億美元買下美國 Carnation",
+    "body": "三花乳品、Coffee mate 奶精與 Friskies 貓食一起進門。",
+    "kind": "deal",
+    "src": [
+     "hls",
+     "wen"
+    ]
+   },
+   {
+    "date": "1986",
+    "title": "成立 Nespresso",
+    "body": "膠囊咖啡先在日本試賣，同年在瑞士、法國、義大利與日本推出。",
+    "kind": "founding",
+    "src": [
+     "wnsp",
+     "wde"
+    ]
+   },
+   {
+    "date": "1988",
+    "title": "45 億美元買下英國 Rowntree",
+    "body": "拿到 KitKat、Aero 與 Smarties，美國版 KitKat 仍由好時生產。",
+    "kind": "deal",
+    "src": [
+     "wen",
+     "kkw"
+    ]
+   },
+   {
+    "date": "2001",
+    "title": "103 億美元買下 Ralston Purina",
+    "body": "改組成 Nestlé Purina PetCare，寵物食品現在占集團營收約兩成。",
+    "kind": "deal",
+    "src": [
+     "hls",
+     "wde",
+     "cat"
+    ]
+   },
+   {
+    "date": "2012-04-23",
+    "title": "119 億美元買輝瑞的嬰兒營養事業",
+    "body": "前身是惠氏營養品，出價高過達能與美強生的聯合競標。",
+    "kind": "deal",
+    "src": [
+     "wen"
+    ]
+   },
+   {
+    "date": "2018-05-07",
+    "title": "71.5 億美元取得星巴克包裝咖啡銷售權",
+    "body": "星巴克門市以外的咖啡豆、膠囊與濃縮液，由雀巢在全球銷售。",
+    "kind": "deal",
+    "src": [
+     "wde",
+     "wen"
+    ]
+   },
+   {
+    "date": "2025-09-01",
+    "title": "執行長 Laurent Freixe 遭解職",
+    "body": "調查認定他隱瞞與直屬部屬的戀情，違反公司準則，上任剛滿一年。",
+    "kind": "people",
+    "src": [
+     "nav"
+    ]
+   },
+   {
+    "date": "2025-10-16",
+    "title": "宣布裁員 1.6 萬人",
+    "body": "其中 1.2 萬人是白領，預計 2027 年底前完成。",
+    "kind": "people",
+    "src": [
+     "cut",
+     "fy"
+    ]
+   },
+   {
+    "date": "2026-01",
+    "title": "多國召回嬰兒奶粉",
+    "body": "供應商的花生四烯酸油驗出仙人掌桿菌毒素，達能等同業也受影響。",
+    "kind": "product",
+    "src": [
+     "cat",
+     "rec"
+    ]
+   }
+  ]
+ },
+ "capMilestones": [
+  {
+   "date": "2008-12-31",
+   "value": 0.144,
+   "note": "金融海嘯那年底，一年少 17%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2010-12-31",
+   "value": 0.191,
+   "note": "賣掉眼科公司 Alcon 的那一年底",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2017-12-31",
+   "value": 0.265,
+   "note": "Third Point 施壓、公司宣布買回股票，一年漲 20%",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2019-12-31",
+   "value": 0.312,
+   "note": "一年漲 29%，2001 年以來最大的年漲幅",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2021-12-31",
+   "value": 0.385,
+   "note": "目前最高的年底市值",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2024-12-31",
+   "value": 0.212,
+   "note": "三年少掉 45%，執行長在這一年換人",
+   "src": [
+    "cmc"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "value": 0.256,
+   "note": "比 2024 年底回升約兩成",
+   "src": [
+    "cmc"
+   ]
+  }
+ ],
+ "revenueAnnual": {
+  "note": "曆年制，財報以瑞士法郎編製。美元是自行換算，用美國聯準會 G.5A 的當年平均匯率，1 美元兌瑞士法郎依序為 0.9628、0.9848、0.9842、0.9784、0.9937、0.9389、0.9144、0.9550、0.8984、0.8808、0.8305。公司年報自己換算的 2025 年營收是 1,076.3 億美元，差不到 0.2%。2017 年用重編後數字。2021 年淨利含賣回萊雅股票的一次性利益。雀巢每季只公布營收，獲利半年才公布一次；2026 上半年淨利 34.7 億瑞士法郎，年減 31.4%。最新一季用該季日平均匯率 0.8126 換算，年增率以法郎計。",
+  "rows": [
+   {
+    "fy": "FY2015",
+    "revenue": 922.2,
+    "netIncome": 94.2
+   },
+   {
+    "fy": "FY2016",
+    "revenue": 908.5,
+    "netIncome": 86.6
+   },
+   {
+    "fy": "FY2017",
+    "revenue": 910.3,
+    "netIncome": 72.7
+   },
+   {
+    "fy": "FY2018",
+    "revenue": 934.6,
+    "netIncome": 103.6
+   },
+   {
+    "fy": "FY2019",
+    "revenue": 931.5,
+    "netIncome": 126.9
+   },
+   {
+    "fy": "FY2020",
+    "revenue": 898.3,
+    "netIncome": 130.3
+   },
+   {
+    "fy": "FY2021",
+    "revenue": 952.4,
+    "netIncome": 184.9
+   },
+   {
+    "fy": "FY2022",
+    "revenue": 988.7,
+    "netIncome": 97.1
+   },
+   {
+    "fy": "FY2023",
+    "revenue": 1035.2,
+    "netIncome": 124.8
+   },
+   {
+    "fy": "FY2024",
+    "revenue": 1037.2,
+    "netIncome": 123.6
+   },
+   {
+    "fy": "FY2025",
+    "revenue": 1077.5,
+    "netIncome": 108.8
+   }
+  ],
+  "src": [
+   "ar25",
+   "fs22",
+   "fs18",
+   "fx",
+   "fx2",
+   "fx3",
+   "rev25",
+   "h1"
+  ]
+ },
+ "latestQuarter": {
+  "label": "2026 Q3（2026-07 至 09）",
+  "revenue": 280.0,
+  "yoy": 5.2,
+  "netIncome": null,
+  "grossMargin": null,
+  "opMargin": null,
+  "src": [
+   "q3",
+   "fx3"
+  ]
+ },
+ "segments": [
+  {
+   "id": "product",
+   "title": "依產品別",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "粉狀與液態飲料",
+     "value": 302.8,
+     "prev": 279.3,
+     "desc": "以咖啡為主，還有美祿。有機成長 7.3%，其中 6.6 個百分點來自漲價。"
+    },
+    {
+     "name": "寵物食品",
+     "value": 221.6,
+     "prev": 214.4,
+     "desc": "普瑞納旗下的貓狗食品。貓食帶頭成長，狗糧偏弱，有機成長 2.2%。"
+    },
+    {
+     "name": "營養與健康科學",
+     "value": 172.2,
+     "prev": 171.9,
+     "desc": "NAN 奶粉、Gerber 副食品、醫療營養品與維他命。Gerber 轉弱，有機成長只有 0.6%。"
+    },
+    {
+     "name": "調理食品與佐料",
+     "value": 121.8,
+     "prev": 121.6,
+     "desc": "Maggi 湯塊與泡麵、Stouffer's 冷凍餐。美國冷凍食品需求疲弱，有機營收少 0.4%。"
+    },
+    {
+     "name": "乳品與冰淇淋",
+     "value": 116.8,
+     "prev": 118.0,
+     "desc": "奶粉、煉乳、奶精與冰淇淋。烹飪用煉乳賣得好，有機成長 1.3%。"
+    },
+    {
+     "name": "糖果巧克力",
+     "value": 104.7,
+     "prev": 95.9,
+     "desc": "KitKat 領軍。可可漲價後平均調高售價 8.8%，銷量少 0.7%，有機成長 8.2%。"
+    },
+    {
+     "name": "瓶裝水",
+     "value": 37.7,
+     "prev": 36.1,
+     "desc": "聖沛黎洛、沛綠雅與 Acqua Panna。有機成長 3.9%，2027 年起要交給合資公司經營。"
+    }
+   ],
+   "note": "用年報的七大類，兩年分別以 0.8305 與 0.8808 瑞士法郎換算；法郎升值，美元成長率會比法郎高。有機成長是扣除匯率與併購後的成長。2026 年起公司改分咖啡、寵物、營養、食品與零食四類，水另列。",
+   "src": [
+    "cat",
+    "ar25",
+    "fx"
+   ]
+  },
+  {
+   "id": "region",
+   "title": "依客戶所在地",
+   "period": "FY2025",
+   "prevPeriod": "FY2024",
+   "items": [
+    {
+     "name": "美國",
+     "value": 344.4,
+     "prev": 337.0,
+     "desc": "最大單一市場，占三成二。當地貨幣成長 2.1%，貓食與奶精帶動，冷凍食品仍弱。"
+    },
+    {
+     "name": "歐洲",
+     "value": 271.4,
+     "prev": 250.7,
+     "desc": "英國與法國是前兩大市場，咖啡與巧克力漲價。瑞士本國只占集團營收 1.1%。"
+    },
+    {
+     "name": "其他亞洲、大洋洲與非洲",
+     "value": 230.1,
+     "prev": 217.8,
+     "desc": "大中華區以外的部分。菲律賓與印度最大，印度當地貨幣成長 9.9%。"
+    },
+    {
+     "name": "美洲其他國家",
+     "value": 172.8,
+     "prev": 170.0,
+     "desc": "巴西與墨西哥最大，咖啡與巧克力漲價，巴西當地貨幣成長 8.4%。"
+    },
+    {
+     "name": "大中華區",
+     "value": 58.7,
+     "prev": 61.7,
+     "desc": "通縮加上出清通路庫存，當地貨幣少 4.6%。公司說 2026 年上半年已回穩。"
+    }
+   ],
+   "note": "依客戶所在地計算的年報數字；第三、四項由總數扣除大中華區與美國得出。",
+   "src": [
+    "ar25",
+    "rev25",
+    "h1",
+    "fx"
+   ]
+  }
+ ],
+ "products": [
+  {
+   "name": "Nescafé",
+   "tag": "即溶咖啡",
+   "body": "1938 年問世，賣到 180 多國。現在主打冰咖啡，2024 年推出濃縮咖啡液，倒進冰水或牛奶就能喝，2025 年底賣到 15 國。同年有 53% 的生豆，來自採用再生農法的咖啡農。",
+   "stat": {
+    "value": "6,000 杯",
+    "label": "全球每秒飲用量（2023 年公司說法）"
+   },
+   "src": [
+    "cup",
+    "cnbc",
+    "rev25",
+    "ncf"
+   ]
+  },
+  {
+   "name": "Nespresso",
+   "tag": "膠囊咖啡",
+   "body": "直接賣給消費者的膠囊咖啡與咖啡機，主要在瑞士三座工廠生產。2025 年有機成長 6.0%，靠北美的大杯系統 Vertuo 帶動，歐洲競爭激烈、市占承壓。2026 年前三季有機成長 3.7%。",
+   "stat": {
+    "value": "78.0 億美元",
+    "label": "2025 年營收"
+   },
+   "src": [
+    "cat",
+    "q3",
+    "wnsp",
+    "fx"
+   ]
+  },
+  {
+   "name": "星巴克包裝咖啡",
+   "tag": "授權品牌",
+   "body": "2018 年起由雀巢銷售星巴克門市以外的咖啡豆、即溶、膠囊與濃縮液。2026 年推出 Coffee Craft 濃縮液，先在日本、南韓與英國上市，台灣也在夏天開賣，2027 年擴大到歐洲與亞洲其他市場。",
+   "stat": {
+    "value": "71.5 億美元",
+    "label": "2018 年取得銷售權的價格"
+   },
+   "src": [
+    "wde",
+    "sbw",
+    "storm"
+   ]
+  },
+  {
+   "name": "普瑞納",
+   "tag": "寵物食品",
+   "body": "旗下有 Pro Plan、Friskies、Felix 與貓砂 Tidy Cats。公司說它在北美第一、全球第二，貓濕糧約占銷售三成。2026 年在巴西開了 25 億里拉的新廠，第三季有機成長 5.3%。",
+   "stat": {
+    "value": "221.6 億美元",
+    "label": "2025 年營收"
+   },
+   "src": [
+    "rev25",
+    "cat",
+    "q3",
+    "bra",
+    "fx"
+   ]
+  },
+  {
+   "name": "KitKat",
+   "tag": "巧克力",
+   "body": "1935 年在英國約克誕生的威化巧克力，1988 年隨 Rowntree 併入雀巢。賣到 85 國以上，口味超過 300 種，日本有抹茶、清酒與山葵。2025 年起成為 F1 官方巧克力，美國版由好時依授權生產。",
+   "stat": {
+    "value": "50 億條以上",
+    "label": "每年銷量"
+   },
+   "src": [
+    "kk",
+    "kkw",
+    "rev25"
+   ]
+  },
+  {
+   "name": "Maggi",
+   "tag": "湯塊與泡麵",
+   "body": "1947 年併入的瑞士調味品牌，賣湯塊、醬料與泡麵，各國口味不同。2025 年氣炸鍋調味粉鋪到 27 國，泡麵是當年食品類成長最多的品項。年報把 Maggi 列為亞洲、大洋洲與非洲區的成長主力。",
+   "stat": {
+    "value": "27 國",
+    "label": "2025 年底氣炸鍋系列上市國家"
+   },
+   "src": [
+    "rev25",
+    "hls"
+   ]
+  },
+  {
+   "name": "NAN 與嬰幼兒營養",
+   "tag": "奶粉",
+   "body": "有 NAN、illuma（啟賦）、Gerber 等品牌，公司說在它有賣的市場合計排第一。2026 年 1 月因供應商原料受汙染，在多國召回奶粉，上半年營養類有機營收少 1.2%。公司 7 月時預計年底前搶回市占。",
+   "stat": {
+    "value": "約 60 億美元",
+    "label": "2025 年嬰兒營養營收（50 億瑞士法郎）"
+   },
+   "src": [
+    "pres",
+    "cat",
+    "h1",
+    "fx"
+   ]
+  },
+  {
+   "name": "聖沛黎洛與沛綠雅",
+   "tag": "氣泡水",
+   "body": "年報稱聖沛黎洛是全球第一的氣泡水品牌。2026 年 7 月宣布把水事業放進合資公司 Peranel，和美國私募基金 Platinum Equity 各持一半。三十多個品牌賣到 120 國，預計 2027 年上半年完成。",
+   "stat": {
+    "value": "56 億美元",
+    "label": "Peranel 的企業價值（49 億歐元）"
+   },
+   "src": [
+    "rev25",
+    "per",
+    "pery"
+   ]
+  }
+ ],
+ "people": {
+  "intro": "2025 年底有 27.1 萬人，一半在工廠，一半在辦公室與業務。瑞士本國只有 8,485 人，占 3%。十年少了約 6.4 萬人，2027 年底前還要再減 1.6 萬個職位。",
+  "headcount": [
+   {
+    "year": "2011",
+    "count": 328000,
+    "src": [
+     "fs14"
+    ]
+   },
+   {
+    "year": "2012",
+    "count": 333000,
+    "src": [
+     "fs14"
+    ]
+   },
+   {
+    "year": "2013",
+    "count": 333000,
+    "src": [
+     "fs14"
+    ]
+   },
+   {
+    "year": "2014",
+    "count": 339000,
+    "src": [
+     "fs14"
+    ]
+   },
+   {
+    "year": "2015",
+    "count": 335000,
+    "src": [
+     "fs18"
+    ]
+   },
+   {
+    "year": "2016",
+    "count": 328000,
+    "src": [
+     "fs18"
+    ]
+   },
+   {
+    "year": "2017",
+    "count": 323000,
+    "src": [
+     "fs18"
+    ]
+   },
+   {
+    "year": "2018",
+    "count": 308000,
+    "src": [
+     "fs18"
+    ]
+   },
+   {
+    "year": "2019",
+    "count": 291000,
+    "src": [
+     "fs22"
+    ]
+   },
+   {
+    "year": "2020",
+    "count": 273000,
+    "src": [
+     "fs22"
+    ]
+   },
+   {
+    "year": "2021",
+    "count": 276000,
+    "src": [
+     "ar25"
+    ]
+   },
+   {
+    "year": "2022",
+    "count": 275000,
+    "src": [
+     "ar25"
+    ]
+   },
+   {
+    "year": "2023",
+    "count": 275000,
+    "src": [
+     "ar25"
+    ]
+   },
+   {
+    "year": "2024",
+    "count": 277000,
+    "src": [
+     "ar25"
+    ]
+   },
+   {
+    "year": "2025",
+    "count": 271000,
+    "src": [
+     "ar25"
+    ]
+   }
+  ],
+  "headcountNote": "各年底人數，公司只公布到千位。2021 與 2022 年以全職約當計，2023 年起以人頭計，前後不完全可比。",
+  "points": [
+   {
+    "title": "兩年裁 1.6 萬人，四分之三是白領",
+    "body": "2025 年 10 月宣布，1.2 萬人是辦公室職位，4,000 人在工廠與供應鏈，2027 年底前完成。法國計畫裁 180 個研發與支援職位，2027 年起分批進行；英國工會 GMB 說當地超過 450 人。",
+    "src": [
+     "cut",
+     "fy",
+     "cute"
+    ]
+   },
+   {
+    "title": "執行長因隱瞞辦公室戀情被解職",
+    "body": "董事會請外部律師協助調查，認定 Laurent Freixe 沒有揭露與直屬部屬的戀情，2025 年 9 月 1 日將他解職。兩週後，董事長 Paul Bulcke 也宣布提前退休，由 Pablo Isla 接任。",
+    "src": [
+     "nav",
+     "isla",
+     "isl2"
+    ]
+   },
+   {
+    "title": "全球一體適用的 18 週育嬰假",
+    "body": "2019 年宣布，目標 2022 年底前推到各國。主要照顧者至少 18 週全薪，原本是 14 週；另一位照顧者至少 4 週。男女都能申請，台灣雀巢也照這個天數給假。",
+    "src": [
+     "par",
+     "yam"
+    ]
+   },
+   {
+    "title": "績效文化：獎金先看銷量",
+    "body": "2026 年起年度獎金加了一道門檻，要看實質銷量成長，不能只靠漲價達標，個人目標改用共通指標。公司說，新文化要獎勵成果，也不再對績效差視而不見。",
+    "src": [
+     "fy"
+    ]
+   },
+   {
+    "title": "每月約 10 萬人用 AI 助理",
+    "body": "資訊長 Chris Wright 2026 年 1 月說，微軟 Copilot 每月約有 10 萬名員工使用。公司也在把全球系統升級到新版 SAP，第一階段涵蓋 112 國、5 萬人，目標兩年內全集團換完。",
+    "src": [
+     "ai",
+     "sap",
+     "rev25"
+    ]
+   },
+   {
+    "title": "管理職 48.2% 是女性",
+    "body": "2025 年底的數字，由會計師事務所做過有限確信。集團執行委員會裡，財務長、營運長、人資長與永續暨溝通長都是女性。",
+    "src": [
+     "rev25",
+     "wan"
+    ]
+   }
+  ],
+  "leaders": [
+   {
+    "name": "Pablo Isla",
+    "role": "董事長",
+    "note": "曾任服飾集團 Inditex 執行長，2018 年進董事會，2025 年 10 月接任",
+    "src": [
+     "isla",
+     "isl2"
+    ]
+   },
+   {
+    "name": "Philipp Navratil",
+    "role": "執行長",
+    "note": "2001 年從內部稽核做起，待過中美洲與墨西哥，2024 年起帶領 Nespresso",
+    "src": [
+     "nav"
+    ]
+   },
+   {
+    "name": "Anna Manz",
+    "role": "財務長",
+    "note": "2024 年 3 月加入，先前是倫敦證券交易所集團財務長",
+    "src": [
+     "manz"
+    ]
+   },
+   {
+    "name": "Jeff Hamilton",
+    "role": "美洲區執行長",
+    "note": "1991 年從普瑞納業務員做起，當過加拿大總裁與歐洲普瑞納執行長",
+    "src": [
+     "ham"
+    ]
+   },
+   {
+    "name": "Alfonso Gonzalez Loeschen",
+    "role": "Nespresso 執行長",
+    "note": "1992 年在墨西哥加入雀巢，2020 年起帶領北美 Nespresso",
+    "src": [
+     "alf"
+    ]
+   },
+   {
+    "name": "Antonia Wanner",
+    "role": "溝通與永續長",
+    "note": "1996 年以律師身分加入德國雀巢，待過採購與業務，2026 年 9 月進執行委員會",
+    "src": [
+     "wan"
+    ]
+   },
+   {
+    "name": "Manuela Bernasconi",
+    "role": "集團法務長",
+    "note": "2007 年加入，曾管 Nespresso 與美洲區法務，2027 年 1 月上任",
+    "src": [
+     "ber"
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "labels": {
+   "title": "從農田到餐桌",
+   "upstream": "上游：原料、包材與夥伴",
+   "downstream": "下游：賣到誰手上",
+   "customers": "通路與授權夥伴",
+   "local": "跟台灣的關係"
+  },
+  "intro": "雀巢的供應鏈從農田開始：咖啡、可可、牛奶、穀物與肉類，從各地農民與貿易商手上送進 335 座工廠，再賣到超市、網路與餐廳。最大的變數是天氣與原料價格，2025 年毛利率少了 1.1 個百分點，咖啡與可可漲價是主因之一。",
+  "upstream": [
+   {
+    "name": "咖啡農",
+    "country": "越南、巴西等",
+    "tier": "農產原料",
+    "body": "CNBC 報導，Nescafé 和 10 萬多名農民合作，每年買超過 1,300 萬袋生豆，也派農技人員駐 15 國。",
+    "src": [
+     "cnbc",
+     "ncf"
+    ]
+   },
+   {
+    "name": "酪農",
+    "country": "40 多國",
+    "tier": "農產原料",
+    "body": "直接合作的酪農超過 13 萬戶，另有 200 多家乳品供應商，用來做奶粉、煉乳與奶精。",
+    "src": [
+     "dai"
+    ]
+   },
+   {
+    "name": "恆天然（Fonterra）",
+    "country": "紐西蘭",
+    "tier": "農產原料",
+    "body": "全球大型乳品合作社。2025 年 6 月起，雀巢與瑪氏出錢，獎勵排放較低的紐西蘭酪農。",
+    "src": [
+     "fon"
+    ]
+   },
+   {
+    "name": "ofi",
+    "country": "新加坡",
+    "tier": "農產原料",
+    "body": "可可原料商。2025 年和雀巢簽下雙方最大的混農林計畫，輔導巴西、象牙海岸、奈及利亞約 2.5 萬名農民。",
+    "src": [
+     "ofi"
+    ]
+   },
+   {
+    "name": "百樂嘉利寶（Barry Callebaut）",
+    "country": "瑞士",
+    "tier": "農產原料",
+    "body": "全球大型可可與巧克力供應商，2023 年和雀巢合作，在象牙海岸推動 1.15 萬公頃混農林。",
+    "src": [
+     "bc"
+    ]
+   },
+   {
+    "name": "嘉必優（Cabio）",
+    "country": "中國",
+    "tier": "配方原料",
+    "body": "法國農業部指它供應了 2026 年奶粉召回事件中受汙染的花生四烯酸油。雀巢說已改用其他供應商。",
+    "src": [
+     "rec",
+     "cat"
+    ]
+   },
+   {
+    "name": "力拓（Rio Tinto）",
+    "country": "英國、澳洲",
+    "tier": "包材",
+    "body": "2018 年和 Nespresso 簽備忘錄，供應經第三方認證的鋁材，用來做咖啡膠囊。",
+    "src": [
+     "rio"
+    ]
+   },
+   {
+    "name": "Amcor",
+    "country": "瑞士",
+    "tier": "包材",
+    "body": "軟性包裝大廠，2020 年和雀巢推出可回收的高溫殺菌軟袋，先用在荷蘭的貓濕糧。",
+    "src": [
+     "amc"
+    ]
+   },
+   {
+    "name": "Eugster/Frismag",
+    "country": "瑞士",
+    "tier": "咖啡機",
+    "body": "代工多數 Nespresso 咖啡機，機身掛的是 Krups、Breville 等品牌。",
+    "src": [
+     "wnsp"
+    ]
+   },
+   {
+    "name": "星巴克",
+    "country": "美國",
+    "tier": "品牌授權",
+    "body": "授權雀巢在門市以外銷售它的咖啡。雀巢 2018 年付 71.5 億美元取得這項權利。",
+    "src": [
+     "wde",
+     "wen"
+    ]
+   },
+   {
+    "name": "SAP",
+    "country": "德國",
+    "tier": "資訊系統",
+    "body": "全球訂單、採購與工廠共用一套 SAP 系統。2025 年先完成 112 國的升級，雀巢稱是 SAP 史上最大規模。",
+    "src": [
+     "sap"
+    ]
+   },
+   {
+    "name": "微軟",
+    "country": "美國",
+    "tier": "資訊系統",
+    "body": "提供 Copilot 等生成式 AI 工具，每月約 10 萬名雀巢員工使用。",
+    "src": [
+     "ai"
+    ]
+   }
+  ],
+  "downstream": [
+   {
+    "name": "超市與量販店",
+    "country": "全球",
+    "body": "包括沃爾瑪與 Target。年報說，前五大客戶合占應收帳款 14%，沒有一家超過 5%。",
+    "src": [
+     "ar25",
+     "ai"
+    ]
+   },
+   {
+    "name": "電商",
+    "country": "全球",
+    "body": "2026 年前三季占集團營收 21.6%，第三季有機成長 15.3%，是成長最快的通路。",
+    "src": [
+     "q3"
+    ]
+   },
+   {
+    "name": "餐廳、旅館與辦公室",
+    "country": "全球",
+    "body": "由雀巢專業餐飲供應咖啡機、奶精與湯底。2025 年家外通路有機成長 5.4%，比零售快。",
+    "src": [
+     "rev25",
+     "ctee"
+    ]
+   },
+   {
+    "name": "Nespresso 直營店與會員",
+    "country": "全球",
+    "body": "不經過超市，直接賣給消費者。維基百科引述公司資料，2025 年有 802 家精品店。",
+    "src": [
+     "wnsp"
+    ]
+   },
+   {
+    "name": "動物醫院與飼主",
+    "country": "美國、歐洲等",
+    "body": "獸醫開立處方飼料，飼主可用連結向 Vet Direct 網站訂購並定期配送，在北美以兩位數成長。",
+    "src": [
+     "rev25"
+    ]
+   },
+   {
+    "name": "好時（Hershey）",
+    "country": "美國",
+    "body": "依 1970 年和 Rowntree 簽的授權，在美國生產 KitKat。雀巢買下 Rowntree 後仍須履約。",
+    "src": [
+     "kkw"
+    ]
+   },
+   {
+    "name": "Froneri",
+    "country": "英國",
+    "body": "雀巢持股 45.4% 的冰淇淋公司，陸續接手雀巢各國的冰淇淋事業，2026 年 12 月輪到馬來西亞。",
+    "src": [
+     "ice"
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "title": "種植與採收",
+    "body": "越南農民採收羅布斯塔咖啡果實，處理成生豆。雀巢派農技人員輔導施肥與間作。",
+    "place": "越南中部高原",
+    "src": [
+     "cnbc"
+    ]
+   },
+   {
+    "title": "烘焙與研磨",
+    "body": "生豆先高溫烘焙，再磨成粗顆粒，避免細粉堵住萃取用的咖啡柱。",
+    "place": "越南同奈省",
+    "src": [
+     "enc",
+     "tri"
+    ]
+   },
+   {
+    "title": "萃取",
+    "body": "熱水依序流過五到八支咖啡柱，泡出濃咖啡，再濃縮到約四成固形物。",
+    "place": "越南同奈省",
+    "src": [
+     "enc",
+     "tri"
+    ]
+   },
+   {
+    "title": "乾燥",
+    "body": "噴霧乾燥成本低；高價品改用冷凍乾燥，在真空中抽走冰，留住較多香氣。",
+    "place": "越南同奈省",
+    "src": [
+     "enc",
+     "tri"
+    ]
+   },
+   {
+    "title": "裝瓶出口",
+    "body": "咖啡粉怕潮，要在乾燥環境裝罐密封。Tri An 工廠的產品供應 29 國以上。",
+    "place": "越南同奈省",
+    "src": [
+     "enc",
+     "tri"
+    ]
+   },
+   {
+    "title": "上架與沖泡",
+    "body": "超市、電商與餐飲通路各有包裝。消費者倒一匙，加熱水攪開就能喝。",
+    "place": "各國市場",
+    "src": [
+     "cnbc"
+    ]
+   }
+  ],
+  "stepsProduct": "一罐 Nescafé 即溶咖啡（製程依百科與媒體的公開說明）",
+  "taiwan": {
+   "body": "台灣雀巢在 2023 年慶祝在台 40 年。《工商時報》報導，多家珍珠奶茶連鎖店指定用它的三花乳品。和愛之味合作十年的雀巢檸檬茶約 2025 年底到期，改攻餐飲通路。2026 年 1 月奶粉召回時，台灣預防性下架兩批啟賦共 83,496 罐，食藥署說沒有接到不良反應通報。",
+   "src": [
+    "yam",
+    "ctee",
+    "rtw",
+    "rtw2"
+   ]
+  },
+  "risk": "一種用量極小的原料就能讓全球停擺。2026 年 1 月，一家供應商的花生四烯酸油驗出毒素，雀巢得召回多國奶粉、停產換料，第一季有機成長少掉約 0.9 個百分點。咖啡與可可則集中在少數熱帶國家，天氣一差，成本就跳。"
+ },
+ "strengths": [
+  {
+   "title": "多數品類排第一",
+   "body": "公司說，在它有賣的市場，膠囊咖啡、即溶咖啡、奶精、貓食與嬰兒奶粉都排第一。咖啡、寵物與營養合占營收約七成。",
+   "src": [
+    "pres",
+    "fy"
+   ]
+  },
+  {
+   "title": "新興市場的量在成長",
+   "body": "2026 年第三季新興市場有機成長 6.8%，實質銷量多 4.3%，印度成長 20%。集團實質銷量成長 2.8%，比前一季的 1.8% 快。",
+   "src": [
+    "q3",
+    "h1"
+   ]
+  },
+  {
+   "title": "現金流穩，股利 66 年沒砍過",
+   "body": "2025 年自由現金流約 110 億美元，付出 94.5 億美元股利。以瑞士法郎計，每股股利連續 66 年持平或調高，2025 年度是 3.10 法郎。",
+   "src": [
+    "ar25",
+    "rev25",
+    "fx"
+   ]
+  },
+  {
+   "title": "還握著萊雅兩成股份",
+   "body": "1974 年入股，2025 年底持有 20.2%，市價 367 億瑞士法郎，相當於當時雀巢市值的 18%。Third Point 曾要求賣掉，公司沒有照做。",
+   "src": [
+    "ar25",
+    "loeb",
+    "hls"
+   ]
+  }
+ ],
+ "risks": [
+  {
+   "title": "咖啡、可可漲價吃掉毛利",
+   "body": "2025 年毛利率從 46.7% 降到 45.6%，核心營業利益率少 1.1 個百分點。公司靠漲價補回一部分，糖果銷量因此少 0.7%。",
+   "src": [
+    "fy",
+    "cat"
+   ]
+  },
+  {
+   "title": "瑞士法郎太強，營收被匯率吃掉",
+   "body": "營收只有約 1% 來自瑞士，帳卻用法郎記。2025 年匯率讓營收少 5.7%，2026 上半年又少 6.2%，有機成長全被抵銷。",
+   "src": [
+    "fy",
+    "h1",
+    "ar25"
+   ]
+  },
+  {
+   "title": "嬰兒奶粉的信任要重建",
+   "body": "召回讓 2026 上半年營養類營收下滑。民間組織 Public Eye 另在 2025 年 11 月指它在非洲的嬰兒米精加糖、歐洲卻沒有，雀巢否認有不當之處。",
+   "src": [
+    "h1",
+    "rec",
+    "sug"
+   ]
+  },
+  {
+   "title": "沛綠雅的水源許可只到 2027 年底",
+   "body": "法國加爾省長 2025 年 12 月准許兩口井繼續以天然礦泉水名義生產，期限 24 個月。報導說井水多次測到細菌，公司得提報告證明水源純淨。",
+   "src": [
+    "pfr"
+   ]
+  },
+  {
+   "title": "俄羅斯事業被接管",
+   "body": "俄國總統 2026 年 9 月下令，把當地雀巢交給臨時外部管理。它約占集團營收 2%，雀巢已把約 16 億瑞士法郎淨資產移出帳面。",
+   "src": [
+    "rus",
+    "q3"
+   ]
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-21",
+   "title": "泰國法院駁回 1,000 億泰銖求償",
+   "body": "前合資夥伴 Mahagitsiri 家族求償約 25 億瑞士法郎，法院認為雀巢沒有違約。其他訴訟仍在進行。",
+   "src": [
+    "tha"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "title": "馬來西亞冰淇淋事業賣給 Froneri",
+   "body": "價金 18 億令吉，約 4.3 億美元，預計 2027 年第三季完成。加拿大、中國等另外五個市場也要轉手。",
+   "src": [
+    "ice"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "承認員工與消費者資料遭駭",
+   "body": "兩個駭客組織宣稱偷走近百萬筆紀錄。公司沒有公布受影響人數，說營運照常，並已通知主管機關。",
+   "src": [
+    "cyb"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "10 億美元賣掉平價維他命事業",
+   "body": "Nature's Bounty 等七個品牌交給私募基金 Yellow Wood，比預定時程早，高價的 Solgar 留著。",
+   "src": [
+    "vms"
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "title": "第三季有機成長 4.0%，銷量加速",
+   "body": "營收約 280 億美元，實質銷量多 2.8%，優於前兩季。全年成長目標維持 3% 到 4%。",
+   "src": [
+    "q3",
+    "fx3"
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "title": "美國俄亥俄州 Solon 工廠將關閉",
+   "body": "軟袋產線搬到南卡羅來納州，2027 年底前關廠。同園區的研發與辦公室保留。",
+   "src": [
+    "sol"
+   ]
+  },
+  {
+   "date": "2026-09-17",
+   "title": "俄國總統下令接管當地雀巢",
+   "body": "雀巢仍是法律上的所有人，但不再能管理，9 月底起不列入合併報表，另認列約 14 億瑞士法郎匯兌損失。",
+   "src": [
+    "rus",
+    "q3"
+   ]
+  },
+  {
+   "date": "2026-07-23",
+   "title": "水事業一半賣給 Platinum Equity",
+   "body": "合資公司 Peranel 價值 56 億美元，雀巢可拿回約 34 億美元現金，預計 2027 年上半年完成。",
+   "src": [
+    "per",
+    "pery"
+   ]
+  }
+ ],
+ "sources": {
+  "ar25": {
+   "title": "Consolidated Financial Statements of the Nestlé Group 2025",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/annual-report/2026/60407082/",
+   "date": "2026-02-19"
+  },
+  "rev25": {
+   "title": "Annual Review 2025",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/annual-report/2026/77429947/",
+   "date": "2026-02-19"
+  },
+  "fs22": {
+   "title": "Consolidated Financial Statements of the Nestlé Group 2022",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/annual-report/2023/60407079/",
+   "date": "2023-02-16"
+  },
+  "fs18": {
+   "title": "Consolidated Financial Statements of the Nestlé Group 2018",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/annual-report/2019/60407075/",
+   "date": "2019-02-14"
+  },
+  "fs14": {
+   "title": "Consolidated Financial Statements of the Nestlé Group 2014",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/annual-report/2015/60407071/",
+   "date": "2015-02-19"
+  },
+  "fx": {
+   "title": "Foreign Exchange Rates - G.5A Annual",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/g5a/current/",
+   "date": "2026-01-05"
+  },
+  "fx2": {
+   "title": "Foreign Exchange Rates - G.5A Annual（2020、2022 年版）",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/g5a/20220103/",
+   "date": "2022-01-03"
+  },
+  "fx3": {
+   "title": "Foreign Exchange Rates - H.10, Switzerland（每日匯率）",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_sz.htm",
+   "date": null
+  },
+  "q3": {
+   "title": "Third-Quarter And Nine-Month 2026 Sales",
+   "publisher": "Nestlé（MENAFN 轉載）",
+   "url": "https://menafn.com/1111847704/Third-Quarter-And-Nine-Month-2026-Sales",
+   "date": "2026-10-22"
+  },
+  "h1": {
+   "title": "Half-year results 2026: execution driving RIG",
+   "publisher": "Nestlé（MFN 轉載）",
+   "url": "https://mfn.se/all/a/nestle/half-year-results-2026-execution-driving-rig-cd1bd6cd",
+   "date": "2026-07-23"
+  },
+  "fy": {
+   "title": "Press Release: Nestle: Full-year results 2025 and strategic update",
+   "publisher": "Nestlé（finanzen.net 轉載）",
+   "url": "https://www.finanzen.net/nachricht/aktien/press-release-nestle-full-year-results-2025-and-strategic-update-strong-momentum-accelerating-strategic-change-15502178",
+   "date": "2026-02-19"
+  },
+  "cat": {
+   "title": "Press Release: Nestle: Full-year results 2025（類別與區域明細）",
+   "publisher": "Nestlé（finanzen.net 轉載）",
+   "url": "https://www.finanzen.net/nachricht/aktien/press-release-nestle-full-year-results-2025-and-5-15502182",
+   "date": "2026-02-19"
+  },
+  "pres": {
+   "title": "Full-year Results 2025, Investor & analyst presentation",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/investor-presentation/2026/59194964/",
+   "date": "2026-02-19"
+  },
+  "cmc": {
+   "title": "Nestlé (NESN.SW) - Market capitalization",
+   "publisher": "CompaniesMarketCap",
+   "url": "https://companiesmarketcap.com/nestle/marketcap/",
+   "date": "2026-12-31"
+  },
+  "hls": {
+   "title": "Nestlé",
+   "publisher": "Historisches Lexikon der Schweiz",
+   "url": "https://hls-dhs-dss.ch/de/articles/041776/2010-09-07/",
+   "date": "2010-09-07"
+  },
+  "hlsh": {
+   "title": "Nestlé, Henri",
+   "publisher": "Historisches Lexikon der Schweiz",
+   "url": "https://hls-dhs-dss.ch/de/articles/028895/2024-08-16/",
+   "date": "2024-08-16"
+  },
+  "wde": {
+   "title": "Nestlé",
+   "publisher": "Wikipedia（德文）",
+   "url": "https://de.wikipedia.org/wiki/Nestl%C3%A9",
+   "date": null
+  },
+  "wen": {
+   "title": "Nestlé",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nestl%C3%A9",
+   "date": null
+  },
+  "qa": {
+   "title": "Questions and answers（個人股東）",
+   "publisher": "Nestlé",
+   "url": "https://www.nestle.com/investors/individual-shareholders/questions-and-answers",
+   "date": null
+  },
+  "nesh": {
+   "title": "NESCAFÉ history",
+   "publisher": "Nescafé",
+   "url": "https://www.nescafe.com/gb/coffee-culture/knowledge/nescafe-history",
+   "date": null
+  },
+  "wip": {
+   "title": "A brief history of instant coffee",
+   "publisher": "Works in Progress",
+   "url": "https://worksinprogress.co/issue/a-brief-history-of-instant-coffee/",
+   "date": null
+  },
+  "boy": {
+   "title": "1977 Nestlé boycott",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1977_Nestl%C3%A9_boycott",
+   "date": null
+  },
+  "wnsp": {
+   "title": "Nespresso",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nespresso",
+   "date": null
+  },
+  "loeb": {
+   "title": "Nestle plans $20.8 billion share buyback amid Third Point pressure",
+   "publisher": "Reuters（Yahoo Finance）",
+   "url": "https://uk.finance.yahoo.com/news/nestle-plans-20-8-billion-162002833.html",
+   "date": "2017-06-27"
+  },
+  "frx": {
+   "title": "Nestlé appoints Laurent Freixe as CEO of Nestlé S.A., Mark Schneider leaves the company",
+   "publisher": "Nestlé（MFN 轉載）",
+   "url": "https://mfn.se/all/a/nestle/nestle-appoints-laurent-freixe-as-ceo-of-nestle-s-a-mark-schneider-leaves-the-company-168e4f13",
+   "date": "2024-08-22"
+  },
+  "nav": {
+   "title": "Nestlé Board appoints Philipp Navratil as CEO following the departure of Laurent Freixe",
+   "publisher": "Nestlé（MFN 轉載）",
+   "url": "https://mfn.se/all/a/nestle/nestle-board-appoints-philipp-navratil-as-ceo-following-the-departure-of-laurent-freixe-10ff91c0",
+   "date": "2025-09-01"
+  },
+  "isla": {
+   "title": "Nestlé announces succession for the Chair of the Board",
+   "publisher": "Nestlé（MFN 轉載）",
+   "url": "https://mfn.se/all/a/nestle/nestle-announces-succession-for-the-chair-of-the-board-c012ccef",
+   "date": "2025-06-18"
+  },
+  "isl2": {
+   "title": "Nestlé Chairman Paul Bulcke decides to step down; Pablo Isla takes over as Chairman on October 1",
+   "publisher": "Nestlé（MFN 轉載）",
+   "url": "https://mfn.se/all/a/nestle/nestle-chairman-paul-bulcke-decides-to-step-down-pablo-isla-takes-over-as-chairman-on-october-1-690ac7c4",
+   "date": "2025-09-16"
+  },
+  "ham": {
+   "title": "Nestlé appoints Jeff Hamilton as CEO Zone Americas",
+   "publisher": "Nestlé（MFN 轉載）",
+   "url": "https://mfn.se/all/a/nestle/nestle-appoints-jeff-hamilton-as-ceo-zone-americas-steve-presley-to-retire-from-the-company-f4e3ae45",
+   "date": "2025-04-25"
+  },
+  "alf": {
+   "title": "Nestlé appoints Alfonso Gonzalez Loeschen as CEO of Nespresso",
+   "publisher": "Nestlé（MFN 轉載）",
+   "url": "https://mfn.se/all/a/nestle/nestle-appoints-alfonso-gonzalez-loeschen-as-ceo-of-nespresso-0f698dbb",
+   "date": "2025-09-25"
+  },
+  "wan": {
+   "title": "Nestlé appoints Antonia Wanner as Chief Communications and Sustainability Officer",
+   "publisher": "Nestlé（MFN 轉載）",
+   "url": "https://mfn.se/all/a/nestle/nestle-appoints-antonia-wanner-as-chief-communications-and-sustainability-officer-dad292f8",
+   "date": "2026-06-18"
+  },
+  "ber": {
+   "title": "Nestlé appoints Manuela Bernasconi as Group General Counsel",
+   "publisher": "Nestlé（MFN 轉載）",
+   "url": "https://mfn.se/all/a/nestle/nestle-appoints-manuela-bernasconi-as-group-general-counsel-leanne-geale-to-retire-at-year-end-b4479973",
+   "date": "2026-09-24"
+  },
+  "manz": {
+   "title": "Anna Manz（Most Powerful Women 2026）",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/ranking/most-powerful-women/2026/anna-manz/",
+   "date": "2026"
+  },
+  "cut": {
+   "title": "Nestlé to cut 16,000 jobs in Q3 results shake-up",
+   "publisher": "FoodNavigator",
+   "url": "https://www.foodnavigator.com/Article/2025/10/16/nestle-to-cut-16000-jobs-in-q3-results-shake-up/",
+   "date": "2025-10-16"
+  },
+  "cute": {
+   "title": "Nestlé job cull begins in Europe under plan to eliminate 16,000 positions",
+   "publisher": "Just Food（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nestl-job-cull-begins-europe-135641382.html",
+   "date": null
+  },
+  "par": {
+   "title": "Nestlé Launches New Parental Leave Policy",
+   "publisher": "Checkout",
+   "url": "https://www.checkout.ie/a-brands/nestle-launches-new-parental-leave-policy-83968",
+   "date": "2019-12"
+  },
+  "yam": {
+   "title": "深耕台灣40年 雀巢再獲首屆「友善家庭職場獎」殊榮",
+   "publisher": "蕃新聞",
+   "url": "https://n.yam.com/Article/20231214709180",
+   "date": "2023-12-14"
+  },
+  "ai": {
+   "title": "Nestlé's CIO says the value of AI investments goes beyond efficiency",
+   "publisher": "Fortune",
+   "url": "https://fortune.com/2026/01/07/nestles-cio-says-value-of-ai-investments-beyond-efficiency/",
+   "date": "2026-01-07"
+  },
+  "cup": {
+   "title": "NESCAFÉ has reached the threshold: 6,000 coffee cups consumed every second worldwide",
+   "publisher": "Business Review",
+   "url": "https://business-review.eu/lifestyle/food-and-drinks/nescafe-has-reached-the-threshold-6000-coffee-cups-consumed-every-second-worldwide-243701",
+   "date": "2023"
+  },
+  "cnbc": {
+   "title": "How Nescafé instant coffee is made",
+   "publisher": "CNBC（NBC Bay Area）",
+   "url": "https://www.nbcbayarea.com/news/business/money-report/how-nescafe-instant-coffee-is-made/3469472/",
+   "date": "2024"
+  },
+  "ncf": {
+   "title": "Nescafé sources over 50% of its coffee supplies from farmers adopting regenerative agriculture practices in 2025",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/report-publication-announcement/2026/50599747/",
+   "date": "2026-06-18"
+  },
+  "kk": {
+   "title": "Celebrating 90 years of KitKat breaks",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/regulatory-filings/2025/50599897/",
+   "date": "2025"
+  },
+  "kkw": {
+   "title": "Kit Kat",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kit_Kat",
+   "date": null
+  },
+  "sbw": {
+   "title": "Nestlé and Starbucks unveil Starbucks Coffee Craft concentrate",
+   "publisher": "Tea & Coffee Trade Journal",
+   "url": "https://www.teaandcoffee.net/news/39182/nestle-and-starbucks-unveil-starbucks-coffee-craft-concentrate/",
+   "date": "2026-04"
+  },
+  "storm": {
+   "title": "台灣雀巢攜手星巴克推「STARBUCKS COFFEE CRAFT 咖啡濃縮液」",
+   "publisher": "風傳媒",
+   "url": "https://www.storm.mg/article/11147906",
+   "date": "2026-06"
+  },
+  "per": {
+   "title": "Nestlé and Platinum Equity to create Peranel, a leading player in water and premium beverages",
+   "publisher": "Nestlé（MFN 轉載）",
+   "url": "https://mfn.se/all/a/nestle/nestle-and-platinum-equity-to-create-peranel-a-leading-player-in-water-and-premium-beverages-05d04ae2",
+   "date": "2026-07-23"
+  },
+  "pery": {
+   "title": "Nestlé to sell half of waters business to Platinum Equity",
+   "publisher": "Just Drinks（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nestl-sell-half-waters-business-104013799.html",
+   "date": "2026-07-23"
+  },
+  "pfr": {
+   "title": "Scandale des eaux Perrier : le préfet donne son feu vert à l'exploitation des forages dans le Gard",
+   "publisher": "franceinfo",
+   "url": "https://www.franceinfo.fr/sante/alimentation/scandale-des-eaux-en-bouteille/info-franceinfo-scandale-des-eaux-perrier-le-prefet-donne-son-feu-vert-a-l-exploitation-malgre-les-contaminations-averees_7689802.html",
+   "date": "2025-12-19"
+  },
+  "rus": {
+   "title": "Update on Nestlé's operations in Russia",
+   "publisher": "Nestlé（MFN 轉載）",
+   "url": "https://mfn.se/all/a/nestle/update-on-nestles-operations-in-russia-0195cb1e",
+   "date": "2026-09-18"
+  },
+  "vms": {
+   "title": "Nestlé completes billion-dollar supplements sale",
+   "publisher": "FoodNavigator",
+   "url": "https://www.foodnavigator.com/Article/2026/12/02/nestle-completes-1bn-mainstream-vitamins-minerals-and-supplements-sale/",
+   "date": "2026-12-02"
+  },
+  "ice": {
+   "title": "Nestlé sells Malaysia ice cream",
+   "publisher": "Just Food",
+   "url": "https://www.just-food.com/news/nestle-sells-malaysia-ice-cream/",
+   "date": "2026-12-17"
+  },
+  "tha": {
+   "title": "Nestlé wins case in Thailand: claim for billions in compensation dismissed",
+   "publisher": "Swissinfo",
+   "url": "https://www.swissinfo.ch/eng/various/nestl%C3%A9-wins-case-in-thailand-claim-for-billions-in-compensation-dismissed/92582523",
+   "date": "2026-12-22"
+  },
+  "cyb": {
+   "title": "Nestlé confirms data breach after two hacking groups claim to have stolen nearly one million records",
+   "publisher": "Security Affairs",
+   "url": "https://securityaffairs.com/205204/data-breach/nestle-confirms-data-breach-after-two-hacking-groups-claim-to-have-stolen-nearly-one-million-records.html",
+   "date": "2026-12"
+  },
+  "rec": {
+   "title": "Infant formula recall: is trying to copy breastmilk increasing risk of contamination?",
+   "publisher": "Swissinfo",
+   "url": "https://www.swissinfo.ch/eng/food-safety/infant-formula-recall-is-trying-to-copy-breastmilk-increasing-risk-of-contamination/90968778",
+   "date": "2026-02"
+  },
+  "rtw": {
+   "title": "疑涉仙人掌桿菌原料風險 台灣雀巢啟賦2批幼兒配方奶粉預防性下架",
+   "publisher": "食力 foodNEXT",
+   "url": "https://www.foodnext.net/news/newssafe/paper/6231142704",
+   "date": "2026-01"
+  },
+  "rtw2": {
+   "title": "雀巢奶粉回收，啟賦「兩批號」逾8.3萬罐下架",
+   "publisher": "今周刊",
+   "url": "https://www.businesstoday.com.tw/article/category/183030/post/202601090008/",
+   "date": "2026-01-09"
+  },
+  "ofi": {
+   "title": "Nestlé and ofi launch global agroforestry partnership in largest collaboration yet",
+   "publisher": "ofi",
+   "url": "https://www.ofi.com/en-us/news-and-events/press-release/nestle-and-ofi-launch-global-agroforestry-partnership-in-largest-collaboration-yet",
+   "date": "2025-04-23"
+  },
+  "bc": {
+   "title": "Barry Callebaut and Nestlé announce large-scale cocoa agroforestry project in Côte d'Ivoire",
+   "publisher": "FoodNavigator",
+   "url": "https://www.foodnavigator.com/Article/2023/03/27/barry-callebaut-and-nestle-announce-large-scale-cocoa-agroforestry-project-in-cote-d-ivoire/",
+   "date": "2023-03-27"
+  },
+  "rio": {
+   "title": "Nespresso to use responsible aluminium",
+   "publisher": "Rio Tinto",
+   "url": "https://www.riotinto.com/en/news/releases/2018/nespresso-to-use-responsible-aluminium",
+   "date": "2018-11"
+  },
+  "fon": {
+   "title": "Fonterra announces new incentives for farmers to reduce emissions",
+   "publisher": "Fonterra",
+   "url": "https://www.fonterra.com/americas/en/our-stories/media/fonterra-announces-new-incentives-for-farmers-to-reduce-emissions.html",
+   "date": "2025-02"
+  },
+  "amc": {
+   "title": "World-First Recyclable Retort Pouch for Pet Food",
+   "publisher": "Amcor",
+   "url": "https://www.amcor.com/news/recyclable-retort-pouch-pet-food",
+   "date": "2020"
+  },
+  "sap": {
+   "title": "Nestlé increases speed and consumer focus with landmark digital core upgrade",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/regulatory-filings/2025/50599894/",
+   "date": "2025"
+  },
+  "dai": {
+   "title": "Dairy farming that's better for farmers, cows, the planet and people",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/report-publication-announcement/2026/50599782/",
+   "date": "2026-06-01"
+  },
+  "tri": {
+   "title": "Nestlé Vietnam announces new investment in flagship coffee plant",
+   "publisher": "The Investor",
+   "url": "https://theinvestor.vn/nestle-vietnam-announces-new-investment-in-flagship-coffee-plant-d15547.html",
+   "date": "2025-04"
+  },
+  "enc": {
+   "title": "Instant Coffee（How Products Are Made）",
+   "publisher": "Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/manufacturing/news-wires-white-papers-and-books/instant-coffee",
+   "date": null
+  },
+  "ctee": {
+   "title": "台灣雀巢、愛之味十年約年底到期不再續 雀巢將主攻專業餐飲市場",
+   "publisher": "工商時報",
+   "url": "https://www.ctee.com.tw/news/20250930700773-430503",
+   "date": "2025-09-30"
+  },
+  "sug": {
+   "title": "Nestle accused of risking babies' health in Africa",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2025/11/18/nestle-accused-of-risking-baby-heath-in-africa-asia-and-latin-america",
+   "date": "2025-11-18"
+  },
+  "bra": {
+   "title": "Nestlé Purina opens a CHF 370 million pet food factory in Brazil",
+   "publisher": "Nestlé（FinancialFilings 收錄）",
+   "url": "https://financialfilings.com/filings/nestle-ag/regulatory-filings/2026/50599848/",
+   "date": "2026-03-04"
+  },
+  "sol": {
+   "title": "Nestlé to close Solon factory amid manufacturing consolidation drive",
+   "publisher": "FoodNavigator",
+   "url": "https://www.foodnavigator.com/Article/2026/10/23/nestle-to-close-solon-factory-amid-manufacturing-consolidation-drive/",
+   "date": "2026-10-23"
+  }
+ }
+}

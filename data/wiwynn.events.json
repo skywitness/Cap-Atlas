@@ -1,0 +1,114 @@
+[
+  {
+    "date": "2027-01",
+    "title": "公布 2026 全年營收",
+    "body": "12 月營收要在 1 月 10 日前公告。前 11 月已有新台幣 1.33 兆元，看全年能否逼近 1.5 兆元。",
+    "kind": "財報",
+    "pic": "chart",
+    "sure": "確定",
+    "src": {
+      "title": "股東服務：問答集與法人說明會",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/zh/investors/shareholders-services",
+      "date": null
+    }
+  },
+  {
+    "date": "2027-Q1",
+    "title": "公布 2026 年財報與股利",
+    "body": "最晚 3 月 31 日，過去兩年都在 2 月底。看毛利率守不守得住，也看除權後改配多少現金。",
+    "kind": "財報",
+    "pic": "coins",
+    "sure": "預計",
+    "src": {
+      "title": "股東服務：問答集與法人說明會",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/zh/investors/shareholders-services",
+      "date": null
+    }
+  },
+  {
+    "date": "2027-H1",
+    "title": "輝達與超微的新機櫃開始放量",
+    "body": "法人預期 Trainium 3 液冷機櫃、Vera Rubin 與 Helios 上半年起陸續大量出貨，估全年營收再增近七成。",
+    "kind": "產品",
+    "pic": "datacenter",
+    "sure": "報導",
+    "src": {
+      "title": "供應鏈進度疑慮　老AI營收高評比卻變調2檔",
+      "publisher": "三立新聞網",
+      "url": "https://inews.setn.com/news/1936162",
+      "date": "2026-11"
+    }
+  },
+  {
+    "date": "2027-Q2",
+    "title": "德州第二棟廠房投產",
+    "body": "面積約 4.4 萬平方公尺，比第一棟大兩成。整個園區長期規劃逾 15 萬平方公尺。",
+    "kind": "基礎建設",
+    "pic": "factory",
+    "sure": "預計",
+    "src": {
+      "title": "Wiwynn Strengthens Global Supply Chain Resilience with Grand Opening of Advanced Manufacturing Facility in Texas",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/wiwynn-strengthens-global-supply-chain-resilience-with-grand-opening-of-advanced-manufacturing-facility-in-texas",
+      "date": "2026-09-15"
+    }
+  },
+  {
+    "date": "2027-05-08",
+    "title": "150 億元可轉債的募集期限",
+    "body": "原本期限是 2 月，公司說近期股市變化不定，展延三個月。錢要用來周轉與長期投資。",
+    "kind": "交易",
+    "pic": "banknote",
+    "sure": "確定",
+    "src": {
+      "title": "公告本公司國內第一次無擔保轉換公司債申請延長募集期間三個月",
+      "publisher": "公開資訊觀測站（Yahoo 股市轉載）",
+      "url": "https://tw.stock.yahoo.com/news/%E7%B7%AF%E7%A9%8E-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%9C%8B%E5%85%A7%E7%AC%AC-%E6%AC%A1%E7%84%A1%E6%93%94%E4%BF%9D%E8%BD%89%E6%8F%9B%E5%85%AC%E5%8F%B8%E5%82%B5%E7%94%B3%E8%AB%8B%E5%BB%B6%E9%95%B7%E5%8B%9F%E9%9B%86%E6%9C%9F%E9%96%93%E4%B8%89%E5%80%8B%E6%9C%88-%E6%A5%AD%E7%B6%93%E9%87%91%E8%9E%8D%E7%9B%A3%E7%9D%A3%E7%AE%A1%E7%90%86%E5%A7%94%E5%93%A1%E6%9C%83%E5%87%86%E4%BA%88%E5%82%99%E6%9F%A5-081900280.html",
+      "date": "2026-12-16"
+    }
+  },
+  {
+    "date": "2027-05",
+    "title": "公布 2027 年第一季財報",
+    "body": "最晚 5 月 15 日。記憶體代買從 2026 年 4 月開始，這是最後一季和舊算法比較，年增率會偏低。",
+    "kind": "財報",
+    "pic": "module",
+    "sure": "確定",
+    "src": {
+      "title": "股東服務：問答集與法人說明會",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/zh/investors/shareholders-services",
+      "date": null
+    }
+  },
+  {
+    "date": "2027-10-04",
+    "title": "開放運算年會移師舊金山",
+    "body": "10 月 4 日到 7 日，會場從聖荷西搬來。2026 年緯穎在會上講了九場，還實機展示光纖連接的運算系統。",
+    "kind": "活動",
+    "pic": "fiber",
+    "sure": "確定",
+    "src": {
+      "title": "2027 OCP Global Summit",
+      "publisher": "Open Compute Project",
+      "url": "https://www.opencompute.org/events/ocp-summit/2027-ocp-global-summit/",
+      "date": null
+    }
+  },
+  {
+    "date": "2027",
+    "title": "德州廠年底前增加近千個職缺",
+    "body": "緯穎與亞馬遜說，2027 年底前會新增近 1,000 個製造工作，全廠超過 2,500 人。",
+    "kind": "人事",
+    "pic": "hardhat",
+    "sure": "預計",
+    "src": {
+      "title": "Amazon and Wiwynn announce expansion of advanced manufacturing facility in Texas",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/amazon-wiwynn-data-center-manufacturing-jobs-texas",
+      "date": "2026-09-10"
+    }
+  }
+]

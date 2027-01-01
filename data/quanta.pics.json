@@ -1,0 +1,19 @@
+{
+  "eras": [["garage","laptop","oldpc","person"],["factory","laptop","bell"],["server","cloud","monitor","handshake"],["watch","brain","conveyor"],["datacenter","gpu","coins","crane2"]],
+  "products": [["datacenter","gpu"],["server"],["cores","chip"],["laptop","keyboard"],["switch","ssd"],["car","motor"],["glasses"],["heart","hospital"]],
+  "milestones": ["house","oldpc","factory","handshake","bell","tv","ship","laptop","puzzle","gradcap","gavel","crane2","cloud","brain","trophy","chart","robotarm","banknote","globe","broken"],
+  "strengths": ["medal","calendar","bulb","map"],
+  "risks": ["team","scale","wallet","bolt","laptop"],
+  "recent": ["car","chart","warehouse","mic","hospital","broken","contract","globe"],
+  "points": ["conveyor","factory","signpost","banknote","restaurant","hourglass"],
+  "upstream": ["gpu","cores","chip","memory","ssd","module","charger","fiber","monitor","battery","pipeline"],
+  "downstream": ["chat","search","database","laptop","keyboard","suv"],
+  "steps": ["desk","chip","robotarm","datacenter","truck"],
+  "competitors": ["datacenter","gpu","cloud","laptop","server","phone"],
+  "deals": ["tv","molecule","snow","laser","glasses","satellite"],
+  "faq": ["scale","utilitypole","laptop","warehouse"],
+  "trivia": ["puzzle","bell","gradcap","gavel","hourglass"],
+  "footprint": ["bolt","wind","cloud","drop","leaf"],
+  "benefits": ["stroller","babybottle","clock","redenvelope","umbrella","hospital","heart","gift","book"],
+  "sites": ["tower","hardhat","factory","laptop","robotarm","conveyor","flame","warehouse","datacenter","truck","motor","switch","desk"]
+}

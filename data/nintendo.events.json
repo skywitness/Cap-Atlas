@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2027-01-28",
+  "title": "《Metroid Ravenous》發售",
+  "body": "Switch 2 新年第一波自家新作。12 月週銷量連四週成長，看年後有沒有遊戲接得上。",
+  "kind": "產品",
+  "pic": "gamepad",
+  "sure": "確定",
+  "src": {
+   "title": "Financial Results Explanatory Material: 2nd Quarter of FY Ending March 2027",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf",
+   "date": "2026-11-05"
+  }
+ },
+ {
+  "date": "2027-02-04",
+  "title": "公布前三季財報",
+  "body": "看年底旺季主機賣得如何。11 月日本整月銷量比前一年少 51%。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "確定",
+  "src": {
+   "title": "Investor Relations Information",
+   "publisher": "Nintendo",
+   "url": "https://www.nintendo.co.jp/ir/en/index.html",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-Q2",
+  "title": "卡比新作《World Beyond》發售",
+  "body": "公司表訂 2027 年春季推出，是上半年 Switch 2 的自家招牌角色新作。",
+  "kind": "產品",
+  "pic": "balloon",
+  "sure": "預計",
+  "src": {
+   "title": "Financial Results Explanatory Material: 2nd Quarter of FY Ending March 2027",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf",
+   "date": "2026-11-05"
+  }
+ },
+ {
+  "date": "2027-04-30",
+  "title": "《薩爾達傳說》真人電影在美國上映",
+  "body": "台灣 4 月 28 日、日本 29 日先上。任天堂出資一半以上，由索尼影業發行。",
+  "kind": "產品",
+  "pic": "clapper",
+  "sure": "確定",
+  "src": {
+   "title": "映画『ゼルダの伝説』の「オフィシャルトレーラー」および新たなキャストを公開",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/corporate/release/2026/261222.html",
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "《寶可夢》新作 Winds 與 Waves 發售",
+  "body": "寶可夢本傳新作只出在 Switch 2，通常能帶動主機銷量。確切日期還沒公布。",
+  "kind": "產品",
+  "pic": "handheld",
+  "sure": "確定",
+  "src": {
+   "title": "Financial Results Explanatory Material: 2nd Quarter of FY Ending March 2027",
+   "publisher": "任天堂",
+   "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf",
+   "date": "2026-11-05"
+  }
+ }
+]

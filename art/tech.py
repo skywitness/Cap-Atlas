@@ -288,4 +288,4 @@ def walmart():
 
 if __name__ == "__main__":
     for a in sys.argv[1:] if sys.argv[1:] != ["all"] else [k for k in CFG if k in globals()]:
-        import tech2; kit.reset(); print(">>", a); (globals().get(a) or getattr(tech2, a))(); render("tech-" + a)
+        import tech2, tech3; kit.reset(); print(">>", a); (globals().get(a) or getattr(tech2, a, None) or getattr(tech3, a))(); render("tech-" + a)

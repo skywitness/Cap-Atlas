@@ -1,0 +1,1067 @@
+{
+  "slug": "micron",
+  "sites": {
+    "intro": "總部與研發在愛達荷州波夕，但工廠大多在亞洲。台灣、日本做 DRAM，新加坡做 NAND，馬來西亞、中國與印度負責封裝測試。長期資產帳面價值以台灣的 276 億美元最多，美國 145 億美元居次。",
+    "items": [
+      {
+        "name": "總部與 ID1 晶圓廠",
+        "city": "波夕",
+        "country": "美國",
+        "lat": 43.527,
+        "lng": -116.147,
+        "kind": "總部",
+        "body": "總部與製程研發所在地。旁邊新蓋的 ID1 廠已開始搬入設備，2027 年中產出第一批晶圓。",
+        "src": [
+          "xk26",
+          "xrem"
+        ]
+      },
+      {
+        "name": "馬納薩斯廠",
+        "city": "馬納薩斯",
+        "country": "美國",
+        "lat": 38.742,
+        "lng": -77.512,
+        "kind": "生產",
+        "body": "做車用、國防與醫療用的長壽命 DRAM。2028 年起替蘋果數據機生產低功耗記憶體。",
+        "src": [
+          "xvir",
+          "xapl"
+        ]
+      },
+      {
+        "name": "紐約巨型廠",
+        "city": "克萊",
+        "country": "美國",
+        "lat": 43.19,
+        "lng": -76.16,
+        "kind": "生產",
+        "body": "最多蓋四座 DRAM 廠，2026 年 7 月灌下第一車混凝土，預計 2030 年產出第一批晶圓。",
+        "src": [
+          "xk26",
+          "xny"
+        ]
+      },
+      {
+        "name": "馬西先進封裝廠",
+        "city": "馬西",
+        "country": "美國",
+        "lat": 43.14,
+        "lng": -75.23,
+        "kind": "生產",
+        "body": "2026 年 12 月宣布投資 250 億美元，做 HBM 封裝，預計 2031 年左右投入生產。",
+        "src": [
+          "xmar",
+          "xrem"
+        ]
+      },
+      {
+        "name": "台中后里園區",
+        "city": "台中",
+        "country": "台灣",
+        "lat": 24.306,
+        "lng": 120.723,
+        "kind": "生產",
+        "body": "美光在台最大基地，從 DRAM 晶圓做到封裝測試。2026 年 10 月啟用第二座先進封測廠。",
+        "src": [
+          "xtn",
+          "xat2"
+        ]
+      },
+      {
+        "name": "桃園廠（Fab 11）",
+        "city": "桃園",
+        "country": "台灣",
+        "lat": 25.06,
+        "lng": 121.372,
+        "kind": "生產",
+        "body": "前身是華亞科。2026 年 7 月動土蓋 Fab 11E，專為極紫外光曝光機設計，預計 2028 年營運。",
+        "src": [
+          "xtn",
+          "xino"
+        ]
+      },
+      {
+        "name": "銅鑼廠",
+        "city": "苗栗銅鑼",
+        "country": "台灣",
+        "lat": 24.468,
+        "lng": 120.777,
+        "kind": "生產",
+        "body": "2026 年 3 月向力積電買下，正在改裝成 DRAM 廠，2027 年中起出貨，旁邊另蓋第二座無塵室。",
+        "src": [
+          "xton",
+          "xk26"
+        ]
+      },
+      {
+        "name": "台南廠",
+        "city": "台南",
+        "country": "台灣",
+        "lat": 23.1,
+        "lng": 120.28,
+        "kind": "生產",
+        "body": "2024 年買下友達的舊廠，把 11 公尺高的倉庫改建成三層無塵室，2026 年 9 月搬入設備。",
+        "src": [
+          "xtn"
+        ]
+      },
+      {
+        "name": "廣島廠",
+        "city": "東廣島",
+        "country": "日本",
+        "lat": 34.39,
+        "lng": 132.7,
+        "kind": "生產",
+        "body": "2013 年隨爾必達併入的 DRAM 廠。2026 年 7 月動工擴建無塵室，預計 2028 年底產出。",
+        "src": [
+          "xelp",
+          "xk26"
+        ]
+      },
+      {
+        "name": "新加坡 NAND 基地",
+        "city": "新加坡",
+        "country": "新加坡",
+        "lat": 1.45,
+        "lng": 103.8,
+        "kind": "生產",
+        "body": "NAND 主力產地。新廠 10 年投資約 240 億美元，同一園區的 HBM 封裝廠 2027 年放量。",
+        "src": [
+          "xsgf",
+          "xsgh"
+        ]
+      },
+      {
+        "name": "西安封測廠",
+        "city": "西安",
+        "country": "中國",
+        "lat": 34.2,
+        "lng": 108.9,
+        "kind": "生產",
+        "body": "負責組裝與測試。美光說它是全球生產網的重要一環，中國另有上海、北京、深圳的客戶實驗室。",
+        "src": [
+          "xcns"
+        ]
+      },
+      {
+        "name": "檳城封測廠",
+        "city": "檳城",
+        "country": "馬來西亞",
+        "lat": 5.28,
+        "lng": 100.45,
+        "kind": "生產",
+        "body": "做晶片與記憶體模組的組裝和測試。美光在馬來西亞的用電全部採再生電力。",
+        "src": [
+          "xk26",
+          "xsr"
+        ]
+      },
+      {
+        "name": "薩南德封測廠",
+        "city": "薩南德",
+        "country": "印度",
+        "lat": 22.99,
+        "lng": 72.38,
+        "kind": "生產",
+        "body": "2026 年 2 月啟用，與政府合計投資約 27.5 億美元，美光稱是印度第一座半導體封測廠。",
+        "src": [
+          "xind"
+        ]
+      },
+      {
+        "name": "聖荷西研發中心",
+        "city": "聖荷西",
+        "country": "美國",
+        "lat": 37.41,
+        "lng": -121.94,
+        "kind": "研發",
+        "body": "矽谷的研發據點。美光另在印度、義大利、德國與墨西哥等地設研發中心。",
+        "src": [
+          "xk26"
+        ]
+      },
+      {
+        "name": "Micron Research Labs",
+        "city": "波夕",
+        "country": "美國",
+        "lat": 43.56,
+        "lng": -116.2,
+        "kind": "研發",
+        "body": "2026 年 8 月宣布成立的長期研究院，計畫 10 年投入約 100 億美元，研究十年後的記憶體。",
+        "src": [
+          "xmrl"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "3D NAND 立體堆疊",
+      "tag": "快閃記憶體",
+      "lead": "把存資料的小格子往上疊幾百層，像蓋大樓，同一塊地就能住進更多資料。",
+      "body": "大約 2014 年起，業界改往上蓋。先在晶圓上交替鋪上氧化矽與氮化矽，一層層疊高；再用電漿往下鑽出幾十億個細孔，孔徑約 100 奈米，深度可達 10 微米。孔壁鋪上能抓住電荷的薄膜，一個孔就串起上百個儲存格。每層導線的邊緣切成階梯，讓接點逐層接上，控制電路則藏在底下。難處是孔越深越容易歪，所以常分兩疊蓋再對準。美光的 G9 有 276 層，下一代 G11 改把兩片晶圓對貼，超過 400 層，預計 2027 年下半年放量。",
+      "why": "層數越多，一片晶圓存得越多，每單位成本越低。2026 財年美光 NAND 營收 317.9 億美元，是前一年的 3.7 倍，245 TB 硬碟就用 G9 做成。",
+      "diagram": null,
+      "src": [
+        "xcry",
+        "xrem",
+        "xk26",
+        "xion"
+      ]
+    },
+    {
+      "name": "1-gamma DRAM 製程",
+      "tag": "記憶體製程",
+      "lead": "DRAM 每格像會漏電的小電池，要不停補電；格子做得越小，一片晶圓塞得越多。",
+      "body": "DRAM 每一格只有一個電晶體和一個電容。電容有電代表 1，沒電代表 0，但電會慢慢漏光，所以要不斷讀出再重寫，叫做刷新；一關機資料就沒了。廠商要多出貨，就得把格子縮小。1-gamma 是美光第六代 10 奈米級製程，也是第一代用上極紫外光曝光的 DRAM，每片晶圓能做出的位元比前一代多三成以上，也更省電。2026 年底它占美光 DRAM 產出三分之二以上，下一代 1-delta 預計 2027 年下半年放量。限制是曝光機得先付錢排隊。",
+      "why": "同一座廠換上新製程，每片晶圓就多出三成以上的貨，不必等新廠蓋好。2026 財年 DRAM 營收 1,006.8 億美元，占全公司 76%。",
+      "diagram": {
+        "type": "flow",
+        "title": "一格 DRAM 怎麼記住資料",
+        "steps": [
+          {
+            "icon": "bolt",
+            "label": "寫入",
+            "note": "替電容充電，有電代表 1"
+          },
+          {
+            "icon": "battery",
+            "label": "暫存",
+            "note": "電留在電容裡，像小電池"
+          },
+          {
+            "icon": "drop",
+            "label": "漏電",
+            "note": "電荷慢慢流失"
+          },
+          {
+            "icon": "clock",
+            "label": "刷新",
+            "note": "趁還讀得出來，讀出再重寫"
+          }
+        ],
+        "loop": true
+      },
+      "src": [
+        "xdrm",
+        "xgam",
+        "xrem",
+        "xk26"
+      ]
+    },
+    {
+      "name": "會看會聽的智慧工廠",
+      "tag": "生產管理",
+      "lead": "廠裡裝了六十萬個感測器，AI 幫忙看照片、聽聲音、量溫度，早點抓出問題。",
+      "body": "一片晶圓要走數百道工序，刮痕、氣泡或機器零件磨損，都可能讓晶片報廢。每片晶圓在曝光過程會拍 30 到 40 張照片，靠人眼看容易疲勞漏掉。美光用電腦視覺找小孔與刮痕，再自動分類；在幫浦和機械手臂旁裝麥克風，聽出零件快壞的怪聲；也用熱影像量溫度。公司 2025 年說，每週有 1 億張晶圓影像送進 AI 模型。這套系統要先累積幾百萬張影像和幾週的正常聲音，才有東西可以比對。",
+      "why": "產能全滿時，多救回一片晶圓就多一份貨可賣。公司說 2026 財年花在 AI 的錢回收超過十倍，主要來自良率與產出提升。",
+      "diagram": {
+        "type": "hub",
+        "title": "AI 在晶圓廠裡做什麼",
+        "center": {
+          "icon": "factory",
+          "label": "晶圓廠"
+        },
+        "spokes": [
+          {
+            "icon": "camera",
+            "label": "看",
+            "note": "從影像找小孔、刮痕、氣泡"
+          },
+          {
+            "icon": "mic",
+            "label": "聽",
+            "note": "幫浦怪聲代表零件快壞"
+          },
+          {
+            "icon": "thermometer",
+            "label": "量溫度",
+            "note": "熱影像盯住關鍵零件"
+          },
+          {
+            "icon": "robot",
+            "label": "搬運",
+            "note": "天花板軌道車載著晶圓跑"
+          },
+          {
+            "icon": "monitor",
+            "label": "遠端中控",
+            "note": "工程師在控制室監看調整"
+          }
+        ]
+      },
+      "src": [
+        "xsmt",
+        "xrem",
+        "xttw"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "美國與台灣的制度不同，下面分開標示。台灣的數字來自台灣美光官網；2026 年 10 月與台中工會簽的新協議又調高部分項目。",
+    "items": [
+      {
+        "cat": "股票與退休",
+        "title": "打折買自家股票",
+        "value": "85 折",
+        "body": "員工可用八五折買美光股票，每年開放兩次登記。台灣符合資格的員工也能參加折價認購。",
+        "src": [
+          "xsr",
+          "xbus",
+          "xbtw"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "每季分潤獎金",
+        "value": "2027 財年起",
+        "body": "依稅後淨利扣掉下一季預估資本支出計算，一半現金一半股票，全球符合資格的員工都適用。",
+        "src": [
+          "xmgr"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "台灣勞退提撥",
+        "value": "10%",
+        "body": "官網原訂公司每月提撥 8%，高於法定的 6%；2026 年 10 月的新方案再提高到 10%。",
+        "src": [
+          "xbtw",
+          "xmgr",
+          "xcna"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "台灣育兒補助",
+        "value": "每月 5,000 元",
+        "body": "正職員工每名未滿 7 歲的子女，每月領新台幣 5,000 元，隨薪水發到孩子滿 7 歲。",
+        "src": [
+          "xbtw"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "台灣全薪病假",
+        "value": "80 小時",
+        "body": "每年 80 小時病假照領全薪。特休從到職當月就開始給，滿一年有 10 天。",
+        "src": [
+          "xbtw"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "美國特休",
+        "value": "約 138 小時",
+        "body": "全職員工每兩週累積 5.31 小時，一年約 138 小時（自行換算），之後逐年增加。",
+        "src": [
+          "xbus"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "美國退休金相對提撥",
+        "value": "5%",
+        "body": "員工存進 401(k) 退休帳戶，公司相對提撥，最多到薪資的 5%。",
+        "src": [
+          "xbus"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "免費癌症早期篩檢",
+        "value": "50 多種癌症",
+        "body": "美國 50 歲以上、有投保公司醫療險的員工，可免費做一次抽血篩檢，檢查 50 多種癌症。",
+        "src": [
+          "xbg"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "總部托兒中心",
+        "value": null,
+        "body": "波夕設有托兒中心，印度據點附近也有合作的托兒所，其他地區依當地需要提供。",
+        "src": [
+          "xsr"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "三星電子",
+      "country": "南韓",
+      "field": "DRAM、HBM 與 NAND",
+      "body": "DRAM 與 NAND 都排第一。TrendForce 預估 2027 年它會重回 HBM 營收第一，占 40%。",
+      "metric": {
+        "label": "2026 Q3 DRAM 市占",
+        "value": "37.8%"
+      },
+      "src": [
+        "xtfd",
+        "xtfn",
+        "xtfh"
+      ]
+    },
+    {
+      "name": "SK 海力士",
+      "country": "南韓",
+      "field": "HBM 與 DRAM",
+      "body": "HBM 領先者，2026 年占全球 HBM 營收 45%，美光是 21%。DRAM 市占也多美光 8 個百分點。",
+      "metric": {
+        "label": "2026 Q3 DRAM 市占",
+        "value": "28.7%"
+      },
+      "src": [
+        "xtfd",
+        "xtfh"
+      ]
+    },
+    {
+      "name": "長鑫存儲",
+      "country": "中國",
+      "field": "一般型 DRAM",
+      "body": "中國最大的 DRAM 廠，2026 年 7 月在上海上市。主要賣給中國客戶，正從手機轉向伺服器記憶體。",
+      "metric": {
+        "label": "2026 Q1 DRAM 市占",
+        "value": "7.6%"
+      },
+      "src": [
+        "xtfc"
+      ]
+    },
+    {
+      "name": "鎧俠",
+      "country": "日本",
+      "field": "NAND",
+      "body": "前身是東芝的記憶體部門，只做 NAND。2026 年第三季營收大增四成，把美光擠到第四名。",
+      "metric": {
+        "label": "2026 Q3 NAND 市占",
+        "value": "15%"
+      },
+      "src": [
+        "xtfn"
+      ]
+    },
+    {
+      "name": "Sandisk",
+      "country": "美國",
+      "field": "NAND",
+      "body": "美光執行長 Mehrotra 當年共同創辦的公司，現在是 NAND 第五大廠，也搶 AI 伺服器硬碟訂單。",
+      "metric": {
+        "label": "2026 Q3 NAND 市占",
+        "value": "11.0%"
+      },
+      "src": [
+        "xtfn",
+        "xk26"
+      ]
+    },
+    {
+      "name": "長江存儲",
+      "country": "中國",
+      "field": "3D NAND",
+      "body": "中國最大的 NAND 廠。2023 年起在美國、中國與歐洲控告美光侵犯專利，德國一審部分勝訴。",
+      "metric": null,
+      "src": [
+        "xk26",
+        "xq10"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "一股一票，沒有特別投票權，也沒有控制股東。法人合計約持有八成。創辦人早已離開，執行長 Mehrotra 持有約 96 萬股，不到 0.1%。先鋒集團改用兩家子公司申報，所以分成兩列。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 9.27,
+        "note": null
+      },
+      {
+        "name": "先鋒資本管理",
+        "type": "機構",
+        "pct": 6.54,
+        "note": "先鋒集團子公司"
+      },
+      {
+        "name": "道富",
+        "type": "機構",
+        "pct": 4.52,
+        "note": null
+      },
+      {
+        "name": "景順",
+        "type": "機構",
+        "pct": 3.22,
+        "note": null
+      },
+      {
+        "name": "富達",
+        "type": "機構",
+        "pct": 3.14,
+        "note": null
+      },
+      {
+        "name": "Geode 資本管理",
+        "type": "機構",
+        "pct": 2.5,
+        "note": null
+      },
+      {
+        "name": "先鋒投資組合管理",
+        "type": "機構",
+        "pct": 2.2,
+        "note": "先鋒集團另一家子公司"
+      },
+      {
+        "name": "摩根大通",
+        "type": "機構",
+        "pct": 1.98,
+        "note": null
+      }
+    ],
+    "src": [
+      "xyho",
+      "xpx"
+    ]
+  },
+  "capital": {
+    "intro": "錢幾乎都拿去蓋廠和買設備。2026 財年資本支出 307 億美元，是兩年前的 3.7 倍，同年回饋股東只有 12.6 億美元。之後方向變了：2026 年 12 月 9 日到 17 日，美光用 191 億美元買回自家股票，遠多於 2018 年以來累計的 78 億美元。",
+    "rows": [
+      {
+        "fy": "FY2022",
+        "rnd": 31.2,
+        "capex": 120.7,
+        "buyback": 24.3,
+        "dividend": 4.6
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 31.1,
+        "capex": 76.8,
+        "buyback": 4.3,
+        "dividend": 5.0
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 34.3,
+        "capex": 83.9,
+        "buyback": 3.0,
+        "dividend": 5.1
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 38.0,
+        "capex": 158.6,
+        "buyback": 0,
+        "dividend": 5.2
+      },
+      {
+        "fy": "FY2026",
+        "rnd": 56.5,
+        "capex": 307.1,
+        "buyback": 6.5,
+        "dividend": 6.1
+      }
+    ],
+    "note": "資本支出未扣政府補助；扣除補助後 FY2026 為 273.7 億美元。買回股票只算公開買回計畫，不含替員工繳稅扣下的股票。",
+    "src": [
+      "xfin",
+      "xk26",
+      "xq4",
+      "xq10"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2016",
+      "name": "華亞科",
+      "value": 40,
+      "body": "買下原本與南亞科合資的台灣 DRAM 廠其餘三分之二股權，就是現在的桃園廠。",
+      "src": [
+        "xino",
+        "xwiki"
+      ]
+    },
+    {
+      "year": "2013",
+      "name": "爾必達",
+      "value": 25,
+      "body": "出資 2,000 億日圓接手破產的日本 DRAM 廠，美元以簽約時 80 日圓換算。",
+      "src": [
+        "xel2",
+        "xelp"
+      ]
+    },
+    {
+      "year": "1998",
+      "name": "德州儀器記憶體事業",
+      "value": 18.3,
+      "body": "付 8.8 億美元股票和面額 9.5 億美元票據；德儀另借 5.5 億美元給美光改造工廠。",
+      "src": [
+        "xdti"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "力積電銅鑼廠",
+      "value": 18,
+      "body": "現金買下現成的 12 吋無塵室，省去從頭蓋廠的時間，預計 2027 年中起出貨。",
+      "src": [
+        "xton",
+        "xk26"
+      ]
+    },
+    {
+      "year": "2010",
+      "name": "Numonyx",
+      "value": 12.7,
+      "body": "用股票買下英特爾與意法半導體合資的快閃記憶體公司，補上 NOR 產品。",
+      "src": [
+        "xsnl",
+        "xwiki",
+        "xtlm"
+      ]
+    },
+    {
+      "year": "2006",
+      "name": "Lexar",
+      "value": 8.5,
+      "body": "買下記憶卡品牌，2017 年收掉零售業務，品牌轉賣給中國的江波龍。",
+      "src": [
+        "xsnl",
+        "xwiki"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "環球晶德州廠",
+      "value": 5,
+      "body": "計畫提供資金幫它擴產，換取 10 年矽晶圓供貨，正式合約仍待簽訂。",
+      "src": [
+        "xeco"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Wolfspeed",
+      "value": 2,
+      "body": "入股碳化矽晶片商，並租用它在紐約州的無塵室，先練 HBM 封裝。",
+      "src": [
+        "xmar"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "晶圓廠 24 小時運轉，很耗水電，蝕刻用的氣體也會造成溫室效應。美光連三年減少自身直接排放，但製程越來越複雜，總用電與用水都還在增加。",
+    "items": [
+      {
+        "label": "2025 財年能源用量",
+        "value": "124 億度",
+        "note": "含天然氣等燃料，比前一年多 5%",
+        "src": [
+          "xsr"
+        ]
+      },
+      {
+        "label": "自身直接排放（範疇一）",
+        "value": "228 萬公噸",
+        "note": "比 2020 年少 25%",
+        "src": [
+          "xsr"
+        ]
+      },
+      {
+        "label": "用電等間接排放（範疇二）",
+        "value": "382 萬公噸",
+        "note": "市場基礎",
+        "src": [
+          "xsr"
+        ]
+      },
+      {
+        "label": "取水量",
+        "value": "6,203 萬立方公尺",
+        "note": "18% 來自高度缺水地區",
+        "src": [
+          "xsr"
+        ]
+      },
+      {
+        "label": "回收、再用與復育的水",
+        "value": "71%",
+        "note": "2030 年目標 75%",
+        "src": [
+          "xsr"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "DRAM 和 NAND 差在哪裡？",
+      "a": "DRAM 像書桌，拿取很快，但一關機桌面就清空，電腦和手機的「記憶體」指的是它。NAND 像書櫃，慢一些，斷電後資料還在，手機容量與固態硬碟用的是它。美光兩種都做，2026 財年 DRAM 占營收 76%，NAND 占 24%。",
+      "src": [
+        "xk26",
+        "xdrm"
+      ]
+    },
+    {
+      "q": "為什麼店裡買不到 Crucial 記憶體了？",
+      "a": "美光 2025 年 12 月宣布退出經營 29 年的 Crucial 零售品牌，出貨到 2026 年 2 月為止。公司的理由是 AI 資料中心需求暴增，要把貨優先給大客戶。已買的產品仍有保固。美光還是會賣顆粒給模組廠，由它們做成記憶體條再賣。",
+      "src": [
+        "xcru",
+        "xk26"
+      ]
+    },
+    {
+      "q": "AI 這麼紅，為什麼連一般記憶體都漲價？",
+      "a": "因為搶同一批晶圓。HBM 晶粒比較大、工序多，做出同樣容量，HBM3E 要用掉約三倍的晶圓，HBM4E 接近四倍。晶圓拿去做 HBM，一般 DRAM 就少了，新廠又要好幾年才蓋得起來。2026 財年美光 DRAM 平均單價漲了約 180%。",
+      "src": [
+        "xrem",
+        "xk26"
+      ]
+    },
+    {
+      "q": "賺這麼多，以後還會虧錢嗎？",
+      "a": "歷史上常發生。美光 2023 財年虧 58 億美元，三年後賺 850 億。公司說這次有 29 份長約，多半訂了保底價，不買也要付錢。TrendForce 則在 2026 年 11 月警告，一般型 DRAM 合約價 2027 年下半年可能走平，2028 年轉跌。",
+      "src": [
+        "xfin",
+        "xk26",
+        "xrem",
+        "xtf8"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "第一代老闆賣馬鈴薯",
+      "body": "供應麥當勞薯條原料的愛達荷富豪 J.R. Simplot，1980 年拿 100 萬美元換美光四成股份，15 年後這些股票值 40 億美元。",
+      "src": [
+        "xqz"
+      ]
+    },
+    {
+      "title": "曾經賣電腦比賣記憶體多",
+      "body": "美光 1991 年跨足個人電腦。1998 財年電腦占營收 48%，記憶體只占 46%，還冠名過大學美式足球盃賽。2002 年退出。",
+      "src": [
+        "xfu",
+        "xwiki"
+      ]
+    },
+    {
+      "title": "台中控制室過年只掛綠色",
+      "body": "《Tom's Hardware》參觀台中廠時正好過完年，控制室的春節裝飾全是綠的。主管說，綠燈代表機器正常，工程師不愛看到紅色。",
+      "src": [
+        "xttw"
+      ]
+    },
+    {
+      "title": "員工餐廳裡有漢堡王和 7-11",
+      "body": "台中廠的美食街大到一眼看不到底，有星巴克、漢堡王、7-11 與各種小吃，廠區管制嚴格，只有裡面的人用得到。",
+      "src": [
+        "xttw"
+      ]
+    },
+    {
+      "title": "創辦人離職後滑水四年",
+      "body": "Ward Parkinson 1989 年離開美光，自稱滑水滑了四年，覺得無聊才去念法學院。接他位子的雙胞胎兄弟 Joe，本來就是律師。",
+      "src": [
+        "xdes"
+      ]
+    }
+  ],
+  "sources": {
+    "xk26": {
+      "title": "Form 10-K for fiscal year ended September 3, 2026",
+      "publisher": "美光",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2026/ar/2026-Q4-10-K-As-Filed.pdf",
+      "date": "2026-10-09"
+    },
+    "xrem": {
+      "title": "Fiscal Q1 2027 Earnings Call Prepared Remarks",
+      "publisher": "美光",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf",
+      "date": "2026-12-17"
+    },
+    "xvir": {
+      "title": "Micron Advances Made-in-America Memory With Manufacturing Expansion in Virginia",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Advances-Made-in-America-Memory-With-Manufacturing-Expansion-in-Virginia/default.aspx",
+      "date": "2026-05-22"
+    },
+    "xapl": {
+      "title": "Micron and Apple Expand Partnership with American-made Memory",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+      "date": "2026-12-16"
+    },
+    "xny": {
+      "title": "Micron Accelerates U.S. Investments, Pours First Concrete at New York Fab",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Accelerates-U-S--Investments-Pours-First-Concrete-at-New-York-Fab/default.aspx",
+      "date": "2026-07-09"
+    },
+    "xmar": {
+      "title": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+      "date": "2026-12-17"
+    },
+    "xtn": {
+      "title": "累計投資逾台幣 1.6 兆元！美光深耕台灣四大廠區持續擴建因應市場需求",
+      "publisher": "科技新報",
+      "url": "https://technews.tw/2026/10/01/micron-continues-to-expand-its-four-major-manufacturing-facilities-in-taiwan-to-meet-market-demand/",
+      "date": "2026-10-01"
+    },
+    "xat2": {
+      "title": "台中廠剛啟用 美光台中新廠明年產能被訂光",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7240/9817851",
+      "date": "2026-10-16"
+    },
+    "xino": {
+      "title": "Micron Completes Acquisition of Inotera Memories of Taiwan",
+      "publisher": "美光（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312516000290/ex991pressreleasedecember6.htm",
+      "date": "2016-12-06"
+    },
+    "xton": {
+      "title": "Micron Completes Acquisition of PSMC's Tongluo P5 Site in Taiwan",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Completes-Acquisition-of-PSMCs-Tongluo-P5-Site-in-Taiwan-03-15-2026/default.aspx",
+      "date": "2026-03-15"
+    },
+    "xelp": {
+      "title": "Micron and Elpida Announce Closing of Sponsor Agreement Transactions",
+      "publisher": "美光（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312513000133/exh991-pr.htm",
+      "date": "2013-07-31"
+    },
+    "xsgf": {
+      "title": "Micron Breaks Ground on Advanced Wafer Fabrication Facility in Singapore",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Breaks-Ground-on-Advanced-Wafer-Fabrication-Facility-in-Singapore-01-26-2026/default.aspx",
+      "date": "2026-01-27"
+    },
+    "xsgh": {
+      "title": "Micron Breaks Ground on New HBM Advanced Packaging Facility in Singapore",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2025/Micron-Breaks-Ground-on-New-HBM-Advanced-Packaging-Facility-in-Singapore-01-08-2025/default.aspx",
+      "date": "2025-01-08"
+    },
+    "xcns": {
+      "title": "Statement on Data Center Business in China",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2025/Statement-on-Data-Center-Business-in-China-10-17-2025/default.aspx",
+      "date": "2025-10-17"
+    },
+    "xsr": {
+      "title": "2026 Sustainability Report",
+      "publisher": "美光",
+      "url": "https://in.micron.com/content/dam/micron/global/public/programs/sustainability/documents/micron-technology-2026-sustainability-report.pdf",
+      "date": "2026"
+    },
+    "xind": {
+      "title": "Micron Celebrates Opening of India's First Semiconductor Assembly and Test Facility",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Celebrates-Opening-of-Indias-First-Semiconductor-Assembly-and-Test-Facility-02-28-2026/default.aspx",
+      "date": "2026-02-28"
+    },
+    "xmrl": {
+      "title": "Micron Unveils Micron Research Labs",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Unveils-Micron-Research-Labs-a-U-S--Based-Long-Horizon-Innovation-Hub-to-Shape-the-Future-of-Memory-and-AI/default.aspx",
+      "date": "2026-08-20"
+    },
+    "xcry": {
+      "title": "Cryogenic Etch: A Key Enabler Of 3D NAND",
+      "publisher": "Semiconductor Engineering",
+      "url": "https://semiengineering.com/cryogenic-etch-a-key-enabler-of-3d-nand/",
+      "date": "2026-01-05"
+    },
+    "xion": {
+      "title": "Industry-Leading 245TB Micron 6600 ION Data Center SSD Now Shipping",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2026/Industry-Leading-245TB-Micron-6600-ION-Data-Center-SSD-Now-Shipping/default.aspx",
+      "date": "2026-05-05"
+    },
+    "xdrm": {
+      "title": "Dynamic random-access memory",
+      "publisher": "維基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_random-access_memory",
+      "date": null
+    },
+    "xgam": {
+      "title": "Micron Announces Shipment of 1γ (1-gamma) DRAM",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2025/Micron-Announces-Shipment-of-1-1-gamma-DRAM-Pioneering-Memory-Technology-Advancements-for-Future-Compute-Needs-02-25-2025/default.aspx",
+      "date": "2025-02-25"
+    },
+    "xsmt": {
+      "title": "Smart manufacturing at Micron: AI at enterprise scale",
+      "publisher": "美光",
+      "url": "https://www.micron.com/about/blog/applications/ai/smart-manufacturing-at-micron-ai-at-enterprise-scale",
+      "date": "2025-09-12"
+    },
+    "xttw": {
+      "title": "Inside Micron's most advanced memory fab - we visited the colossal control room and newest A3 fab in Taiwan",
+      "publisher": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/ram/inside-microns-most-advanced-memory-fab-we-visited-the-colossal-control-room-and-newest-a3-fab-in-taiwan",
+      "date": "2024-03-22"
+    },
+    "xbus": {
+      "title": "Benefits: U.S. compensation and benefits",
+      "publisher": "美光",
+      "url": "https://www.micron.com/about/careers/benefits",
+      "date": null
+    },
+    "xbtw": {
+      "title": "台灣美光員工福利：保險、休假、育兒補助與健康促進",
+      "publisher": "台灣美光",
+      "url": "https://tw.micron.com/about/careers/benefits",
+      "date": null
+    },
+    "xmgr": {
+      "title": "台灣美光罷工│台中工會簽約拿下季度分潤、基層薪資跳 3 倍",
+      "publisher": "經理人",
+      "url": "https://www.managertoday.com.tw/articles/view/73154",
+      "date": "2026-10-23"
+    },
+    "xcna": {
+      "title": "美光：盼桃園工會 12/7 前回覆獎酬方案 確認首季獎金",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612040181.aspx",
+      "date": "2026-12-04"
+    },
+    "xbg": {
+      "title": "Micron 2027 U.S. Benefits Guide",
+      "publisher": "美光",
+      "url": "https://www.micron.com/content/dam/micron/global/public/corporate/benefits/2027-benefits/2027-benefit-guide.pdf",
+      "date": "2026-11"
+    },
+    "xtfd": {
+      "title": "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+      "date": "2026-12-01"
+    },
+    "xtfn": {
+      "title": "Global Top Five NAND Flash Suppliers' Combined Revenue Rose by 25.2% QoQ in 3Q26",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261202-13336.html",
+      "date": "2026-12-02"
+    },
+    "xtfh": {
+      "title": "Samsung Poised to Reclaim HBM Revenue Leadership in 2027",
+      "publisher": "TrendForce",
+      "url": "https://trendforce.com/presscenter/news/20261224-13372.html",
+      "date": "2026-12-24"
+    },
+    "xtfc": {
+      "title": "CXMT's 471% STAR Debut Makes It China's Top-Listed Firm",
+      "publisher": "TrendForce News",
+      "url": "https://www.trendforce.com/news/2026/07/27/news-cxmts-471-star-debut-makes-it-chinas-top-listed-firm-reshaping-global-memory-dynamics/",
+      "date": "2026-07-27"
+    },
+    "xq10": {
+      "title": "Form 10-Q for the quarter ended December 3, 2026",
+      "publisher": "美光（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000044/mu-20261203.htm",
+      "date": null
+    },
+    "xyho": {
+      "title": "Micron Technology, Inc. (MU) Stock Major Holders",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MU/holders/",
+      "date": null
+    },
+    "xpx": {
+      "title": "2026 Proxy Statement",
+      "publisher": "美光",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2026/ar/2026-Micron-Proxy-Statement.pdf",
+      "date": "2026-11-24"
+    },
+    "xfin": {
+      "title": "Micron Technology (CIK 0000723125) XBRL company facts",
+      "publisher": "美國證券交易委員會（SEC EDGAR）",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
+      "date": null
+    },
+    "xq4": {
+      "title": "Micron Technology, Inc. Reports Record Fiscal Fourth-Quarter and Full-Year 2026 Results",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx",
+      "date": "2026-09-30"
+    },
+    "xwiki": {
+      "title": "Micron Technology",
+      "publisher": "維基百科（英文）",
+      "url": "https://en.wikipedia.org/wiki/Micron_Technology",
+      "date": null
+    },
+    "xel2": {
+      "title": "Micron and Elpida Announce Sponsor Agreement",
+      "publisher": "美光（SEC EDGAR）",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312512000079/exh99-1pr.htm",
+      "date": "2012-07-02"
+    },
+    "xdti": {
+      "title": "Micron completes the purchase of Texas Instruments division",
+      "publisher": "Deseret News",
+      "url": "https://www.deseret.com/1998/10/6/19405384/micron-completes-the-purchase-of-texas-instruments-division/",
+      "date": "1998-10-06"
+    },
+    "xsnl": {
+      "title": "History: All Acquisitions of Micron",
+      "publisher": "StorageNewsletter",
+      "url": "https://www.storagenewsletter.com/2019/02/26/history-all-acquisitions-of-micron/",
+      "date": "2019-02-26"
+    },
+    "xtlm": {
+      "title": "Company timeline",
+      "publisher": "美光",
+      "url": "https://www.micron.com/about/company/company-timeline",
+      "date": null
+    },
+    "xeco": {
+      "title": "Micron Announces Up to $3 Billion Strategic Investment to Strengthen U.S. Semiconductor Ecosystem",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Announces-Up-to-3-Billion-Strategic-Investment-to-Strengthen-U-S--Semiconductor-Ecosystem/default.aspx",
+      "date": "2026-07-09"
+    },
+    "xcru": {
+      "title": "Micron Announces Exit from Crucial Consumer Business",
+      "publisher": "美光",
+      "url": "https://investors.micron.com/news/press-release/2025/Micron-Announces-Exit-from-Crucial-Consumer-Business-12-03-2025/default.aspx",
+      "date": "2025-12-03"
+    },
+    "xtf8": {
+      "title": "Limited Demand Visibility and Growing Supply Chain Caution Heighten Risk of DRAM Contract Price Declines in 2028",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html",
+      "date": "2026-11-27"
+    },
+    "xqz": {
+      "title": "From potato farming to a $23 billion Chinese takeover target: Micron Technology and the history of tech in America",
+      "publisher": "Quartz",
+      "url": "https://qz.com/457910/from-potato-farming-to-a-23-billion-chinese-takeover-target-micron-technology-and-the-history-of-tech-in-america",
+      "date": "2015-07-21"
+    },
+    "xfu": {
+      "title": "Micron Technology, Inc. History",
+      "publisher": "FundingUniverse",
+      "url": "https://www.fundinguniverse.com/company-histories/micron-technology-inc-history/",
+      "date": null
+    },
+    "xdes": {
+      "title": "Micron founder likes Utah site, but his heart's still in Logan",
+      "publisher": "Deseret News",
+      "url": "https://www.deseret.com/1995/3/20/19165306/micron-founder-likes-utah-site-but-his-heart-s-still-in-logan/",
+      "date": "1995-03-20"
+    }
+  }
+}

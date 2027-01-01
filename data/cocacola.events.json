@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2027-02",
+  "title": "公布 2026 年第四季與全年財報",
+  "body": "公司還沒公告日期。投資網站 Public.com 列 2 月 9 日，屆時會給 2027 年全年預測。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "預計",
+  "src": {
+   "title": "Coca-Cola (KO) Earnings",
+   "publisher": "Public.com",
+   "url": "https://public.com/stocks/ko/earnings",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-04-02",
+  "title": "新任財務長 David Elkins 上任",
+  "body": "原任必治妥施貴寶財務長。現任 John Murphy 續任總裁，打算 2027 年內退休。",
+  "kind": "人事",
+  "pic": "person",
+  "sure": "確定",
+  "src": {
+   "title": "The Coca-Cola Company Names David Elkins as Incoming Chief Financial Officer",
+   "publisher": "The Coca-Cola Company",
+   "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1178/the-coca-cola-company-names-david-elkins-as-incoming-chief-financial-officer",
+   "date": "2026-11-23"
+  }
+ },
+ {
+  "date": "2027-06-24",
+  "title": "女足世界盃在巴西開踢",
+  "body": "旗下 Powerade 是官方運動飲料。賽事到 7 月 25 日，是公司 2027 年的大型行銷舞台。",
+  "kind": "活動",
+  "pic": "trophy",
+  "sure": "確定",
+  "src": {
+   "title": "Powerade Welcomes Kerolin as Brand Ambassador for the FIFA Women's World Cup 2027",
+   "publisher": "Coca-Cola",
+   "url": "https://www.coca-colacompany.com/media-center/powerade-kerolin-brand-ambassador-fifa-womens-world-cup-2027",
+   "date": null
+  }
+ },
+ {
+  "date": "2027",
+  "title": "印度裝瓶公司預計掛牌上市",
+  "body": "打算募約 10 億美元、估值約 100 億美元，錢歸賣股方。時程要看主管機關與市場。",
+  "kind": "交易",
+  "pic": "bank",
+  "sure": "報導",
+  "src": {
+   "title": "Coca-Cola Bottler Eyes $1B India IPO at $10B Valuation",
+   "publisher": "India Weekly",
+   "url": "https://www.indiaweekly.biz/coca-cola-india-bottler-1bn-ipo-10bn-valuation/",
+   "date": "2026-10-27"
+  }
+ },
+ {
+  "date": "2028-Q1",
+  "title": "密西根 fairlife 廠兩條新產線完工",
+  "body": "fairlife 是公司的牛奶品牌，Coopersville 廠正在擴產，預計 2028 年初蓋好。",
+  "kind": "基礎建設",
+  "pic": "factory",
+  "sure": "預計",
+  "src": {
+   "title": "Fairlife",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fairlife",
+   "date": null
+  }
+ }
+]

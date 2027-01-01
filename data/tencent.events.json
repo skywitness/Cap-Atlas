@@ -1,0 +1,114 @@
+[
+  {
+    "date": "2027-01",
+    "title": "《英雄聯盟》擴大賽公布新賽制",
+    "body": "騰訊旗下 Riot 把 2027 年的 First Stand 擴大，更多隊伍參加，地點從東南亞改到中國，細節說好 1 月公布。",
+    "kind": "活動",
+    "pic": "trophy",
+    "sure": "預計",
+    "src": {
+      "title": "From Nagoya to Seoul... 2027 LoL World Championship to Be Co-Hosted by Korea and Japan",
+      "publisher": "Inven Global",
+      "url": "https://www.invenglobal.com/articles/28578/from-nagoya-to-seoul-2027-lol-world-championship-to-be-co-hosted-by-korea-and-japan",
+      "date": "2026-11-13"
+    }
+  },
+  {
+    "date": "2027-02-17",
+    "title": "海外機房供應中國算力，許可證到期限",
+    "body": "海外業者若已替中國企業提供大量高階算力，想繼續就得在這天前拿到美國許可證。騰訊說部分合約已因此取消。",
+    "kind": "政策",
+    "pic": "datacenter",
+    "sure": "確定",
+    "src": {
+      "title": "US Commerce Department Adopts Rule Restricting Remote Access to Advanced AI Chips",
+      "publisher": "Latham & Watkins",
+      "url": "https://www.lw.com/en/insights/us-commerce-department-adopts-rule-restricting-remote-access-to-advanced-ai-chips",
+      "date": null
+    }
+  },
+  {
+    "date": "2027-03-17",
+    "title": "公布 2026 全年業績與股利",
+    "body": "董事會當天審議。看第四季自由現金流能否轉正，前兩季都是負數；上一年度股利是每股 5.3 港元。",
+    "kind": "財報",
+    "pic": "chart",
+    "sure": "確定",
+    "src": {
+      "title": "Date of Board Meeting",
+      "publisher": "Tencent Holdings",
+      "url": "https://www.tencent.com/wp-content/uploads/2026/12/E_Date-of-Board-Meeting.pdf",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "date": "2027",
+    "title": "《英雄聯盟》大改版 New Dawn 上線",
+    "body": "Riot 要重做登入程式、地圖畫面與部分玩法，不是續作。這是騰訊海外遊戲的招牌之一，確切日期未公布。",
+    "kind": "產品",
+    "pic": "castle",
+    "sure": "確定",
+    "src": {
+      "title": "Riot rebuilds League of Legends from the client up with New Dawn in 2027",
+      "publisher": "Gaming Trend",
+      "url": "https://gamingtrend.com/news/riot-games-unveils-league-of-legends-new-dawn-a-sweeping-update-due-in-2027/",
+      "date": "2026-11-16"
+    }
+  },
+  {
+    "date": "2027-06-30",
+    "title": "美國國防採購禁令擴大到間接採購",
+    "body": "騰訊在美國「中國軍事企業」名單上。這天起，國防部也不能買含名單公司產品或服務的商品。",
+    "kind": "政策",
+    "pic": "stamp",
+    "sure": "確定",
+    "src": {
+      "title": "Pentagon Drops Chinese Chipmaker CXMT From Military List, but Federal Chip Ban Still Names It",
+      "publisher": "Tech Times",
+      "url": "https://techtimes.com/articles/333087/20261228/pentagon-drops-chinese-chipmaker-cxmt-military-list-federal-chip-ban-still-names-it.htm",
+      "date": "2026-12-28"
+    }
+  },
+  {
+    "date": "2027",
+    "title": "《火影忍者》手遊推出全球版",
+    "body": "騰訊魔方工作室的格鬥遊戲，2016 年起只在中國營運，改名《Naruto: Ninja Duel》後開放 iPhone 與 Android。",
+    "kind": "產品",
+    "pic": "gamepad",
+    "sure": "確定",
+    "src": {
+      "title": "MoreFun Studios brings NARUTO: Ninja Duel to Europe and other regions in 2027",
+      "publisher": "eGamers.io",
+      "url": "https://egamers.io/morefun-studios-brings-naruto-ninja-duel-to-europe-and-other-regions-in-2027/",
+      "date": "2026-12-20"
+    }
+  },
+  {
+    "date": "2027-10",
+    "title": "《英雄聯盟》世界賽在日韓舉行",
+    "body": "韓國電競協會暫定 10 月 15 日開打、11 月 14 日決賽，Riot 還沒公布正式日期。這是日本第一次合辦。",
+    "kind": "活動",
+    "pic": "headset",
+    "sure": "預計",
+    "src": {
+      "title": "LOL Worlds 2027 Tentative Dates Shared by KeSPA",
+      "publisher": "Insider Gaming",
+      "url": "https://insider-gaming.com/lol-worlds-2027-tentative-dates-shared-by-kespa-as-host-city-search-begins/",
+      "date": "2026-03-12"
+    }
+  },
+  {
+    "date": "2027-12-31",
+    "title": "馬化騰的三年服務合約到期",
+    "body": "創辦人兼執行長的合約從 2025 年 1 月起算，年報寫明期滿可以續約。他持有公司約 8.85% 股份。",
+    "kind": "人事",
+    "pic": "contract",
+    "sure": "確定",
+    "src": {
+      "title": "Annual Report 2025",
+      "publisher": "Tencent Holdings",
+      "url": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf",
+      "date": "2026-04-09"
+    }
+  }
+]

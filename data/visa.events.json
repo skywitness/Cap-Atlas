@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2027-01-26",
+  "title": "召開年度股東大會，執行長兼任董事長",
+  "body": "Ryan McInerney 在會後兼任董事長，經營與董事會的主導權集中到同一人手上。",
+  "kind": "人事",
+  "pic": "person",
+  "sure": "確定",
+  "src": {
+   "title": "Visa 2027 Proxy Statement",
+   "publisher": "Visa",
+   "url": "https://s1.q4cdn.com/050606653/files/doc_financials/2026/ar/V_PXY_2027_WKV_WO82_WR.pdf",
+   "date": "2026-12-09"
+  }
+ },
+ {
+  "date": "2027-01",
+  "title": "公布 2027 財年第一季財報",
+  "body": "公司還沒公告日期，第三方網站 Investz 估 1 月 27 日。看刷卡量與給大客戶的優惠增加多少。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "預計",
+  "src": {
+   "title": "Visa Inc. (V) Earnings: Next Report Date, EPS History and Beats",
+   "publisher": "Investz",
+   "url": "https://investz.com/stocks/V/earnings",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-02-17",
+  "title": "ATM 手續費和解案最終聽證",
+  "body": "Visa 與 Mastercard 的 1.675 億美元和解案，法院要決定是否核准。美國消費者 2 月 10 日前可申請賠償。",
+  "kind": "法律",
+  "pic": "gavel",
+  "sure": "確定",
+  "src": {
+   "title": "Visa and Mastercard Agree to $167.5 Million ATM Fee Settlement: Do You Qualify?",
+   "publisher": "Kiplinger",
+   "url": "https://www.kiplinger.com/personal-finance/banking/visa-and-mastercard-167-5-million-atm-fee-settlement-do-you-qualify",
+   "date": "2026-10-03"
+  }
+ },
+ {
+  "date": "2027-03",
+  "title": "華沙技術中心啟用",
+  "body": "開發 AI、資安與支付系統，正在裝修 14 層樓，是 Visa 在歐洲擴大投資的一部分。",
+  "kind": "基礎建設",
+  "pic": "tower",
+  "sure": "確定",
+  "src": {
+   "title": "Visa Strengthens Long-Term Commitment to Europe with New €500m Investment in Regional Infrastructure, Growth and Innovation",
+   "publisher": "Visa",
+   "url": "https://www.visa.co.uk/about-visa/newsroom/press-releases.3450557.html",
+   "date": "2026-05-27"
+  }
+ },
+ {
+  "date": "2028-Q3",
+  "title": "法國的歐盟資料中心啟用",
+  "body": "公司預計 2028 年夏天啟用，歐洲的交易可以留在歐盟境內處理。",
+  "kind": "基礎建設",
+  "pic": "datacenter",
+  "sure": "預計",
+  "src": {
+   "title": "Visa chooses France for EU data centre",
+   "publisher": "Visa",
+   "url": "https://corporate.visa.com/en/sites/visa-perspectives/company-news/visa-chooses-france-for-eu-data-centre.html",
+   "date": "2026-12-10"
+  }
+ }
+]

@@ -1,0 +1,1094 @@
+{
+  "slug": "byd",
+  "sites": {
+    "intro": "總部在深圳坪山，中國有西安、鄭州等多座整車廠，員工九成以上在中國。2024 年起陸續在泰國、巴西、印尼開廠，匈牙利廠預計 2027 年量產，目的是避開關稅與運費。",
+    "items": [
+      {
+        "name": "比亞迪全球總部",
+        "city": "深圳坪山",
+        "country": "中國",
+        "lat": 22.68,
+        "lng": 114.36,
+        "kind": "總部",
+        "body": "總部六角大樓所在地，旁邊有自家的雲巴市政路線。園區屋頂太陽能 2025 年發電逾 500 萬度。",
+        "src": [
+          "x_esg",
+          "x_bon"
+        ]
+      },
+      {
+        "name": "西安基地",
+        "city": "西安",
+        "country": "中國",
+        "lat": 34.11,
+        "lng": 108.73,
+        "kind": "生產",
+        "body": "集團最大的造車基地，規畫四期、年產能 150 萬輛，2024 年產量破百萬輛，也是 2003 年造車起點。",
+        "src": [
+          "x_xa",
+          "x_q03"
+        ]
+      },
+      {
+        "name": "西咸電池基地",
+        "city": "西安西咸新區",
+        "country": "中國",
+        "lat": 34.4,
+        "lng": 108.8,
+        "kind": "生產",
+        "body": "第二代刀片電池首批生產基地，2025 年 10 月第一條線下線，2026 年 9 月全面投產。",
+        "src": [
+          "x_xb"
+        ]
+      },
+      {
+        "name": "鄭州基地",
+        "city": "鄭州航空港區",
+        "country": "中國",
+        "lat": 34.5,
+        "lng": 113.85,
+        "kind": "生產",
+        "body": "2023 年投產，2025 年生產 60 萬輛，約 50 秒一輛，媒體報導產業工人約 6 萬名。",
+        "src": [
+          "x_zz"
+        ]
+      },
+      {
+        "name": "重慶璧山電池廠",
+        "city": "重慶",
+        "country": "中國",
+        "lat": 29.59,
+        "lng": 106.23,
+        "kind": "生產",
+        "body": "刀片電池最早量產的工廠，初期規畫年產 20 GWh。分析機構稱全固態電池產線也設在璧山。",
+        "src": [
+          "x_wk",
+          "x_smm"
+        ]
+      },
+      {
+        "name": "淮安卡車廠",
+        "city": "淮安",
+        "country": "中國",
+        "lat": 33.55,
+        "lng": 119.05,
+        "kind": "生產",
+        "body": "生產電動卡車，2026 年 10 月在這裡造出集團第 15 萬輛商用新能源車。",
+        "src": [
+          "x_trk"
+        ]
+      },
+      {
+        "name": "巴西廠",
+        "city": "卡馬薩里",
+        "country": "巴西",
+        "lat": -12.7,
+        "lng": -38.32,
+        "kind": "生產",
+        "body": "原福特廠址，2025 年 7 月投產。員工破 1 萬人，三班全天生產，累計 16 萬輛。",
+        "src": [
+          "x_bra",
+          "x_rio"
+        ]
+      },
+      {
+        "name": "泰國廠",
+        "city": "羅勇府",
+        "country": "泰國",
+        "lat": 12.98,
+        "lng": 101.11,
+        "kind": "生產",
+        "body": "第一座海外獨資乘用車廠，2024 年 7 月啟用，年產能 15 萬輛，也出口到歐洲。",
+        "src": [
+          "x_th"
+        ]
+      },
+      {
+        "name": "印尼廠",
+        "city": "梳邦",
+        "country": "印尼",
+        "lat": -6.5,
+        "lng": 107.75,
+        "kind": "生產",
+        "body": "2026 年 9 月正式開幕，投資約 11.6 兆印尼盾，年產能 15 萬輛，員工約 5,000 人。",
+        "src": [
+          "x_id"
+        ]
+      },
+      {
+        "name": "匈牙利廠",
+        "city": "塞格德",
+        "country": "匈牙利",
+        "lat": 46.28,
+        "lng": 20.08,
+        "kind": "生產",
+        "body": "在歐洲的第一座乘用車廠，目前只有試產，預計 2027 年量產，第一期年產 15 萬輛。",
+        "src": [
+          "x_hu"
+        ]
+      },
+      {
+        "name": "歐洲總部與研發中心",
+        "city": "布達佩斯",
+        "country": "匈牙利",
+        "lat": 47.47,
+        "lng": 19.05,
+        "kind": "研發",
+        "body": "2025 年 5 月宣布設立，負責銷售、售後、車輛認證與在地化設計，先做智慧化與電動化兩項研發。",
+        "src": [
+          "x_bud",
+          "x_ar"
+        ]
+      },
+      {
+        "name": "科馬羅姆電動巴士廠",
+        "city": "科馬羅姆",
+        "country": "匈牙利",
+        "lat": 47.74,
+        "lng": 18.12,
+        "kind": "生產",
+        "body": "2017 年起替歐洲市場組裝電動巴士，公司正與匈牙利政府討論擴建。",
+        "src": [
+          "x_ele",
+          "x_hu2"
+        ]
+      },
+      {
+        "name": "烏茲別克合資廠",
+        "city": "吉扎克",
+        "country": "烏茲別克",
+        "lat": 40.12,
+        "lng": 67.84,
+        "kind": "生產",
+        "body": "與當地車廠合資，年產能 5 萬輛，2026 年已生產逾 4.1 萬輛，2027 年目標 6 萬輛。",
+        "src": [
+          "x_uz"
+        ]
+      },
+      {
+        "name": "蘭卡斯特電動巴士廠",
+        "city": "加州蘭卡斯特",
+        "country": "美國",
+        "lat": 34.7,
+        "lng": -118.14,
+        "kind": "生產",
+        "body": "員工近 1,000 人，客戶有史丹佛大學與洛杉磯。美國新法可能讓它難以繼續生產。",
+        "src": [
+          "x_la"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "刀片電池",
+      "tag": "電池",
+      "lead": "把電池做成又長又薄的片狀，直接一片片插進車底，省下外殼占的空間。",
+      "body": "一般電動車先把電芯裝進模組，再把模組裝進電池包，層層外殼占掉空間，電芯只占電池包體積約 40%。刀片電池把磷酸鐵鋰電芯做成約 96 公分長、9 公分寬的薄片，不用模組，直接排進電池包，占比拉高到約 60%。長條電芯橫跨整個電池包，兼當支撐的橫梁；面積大、散熱快，比亞迪公布的針刺測試中沒有冒煙起火。難題是快充與存電量通常互相牽制，第二代改善後又遇到產能不足，2027 年第一季才可望補齊。",
+      "why": "不含鈷與鎳，材料較便宜，又能全部自己做。2026 年前 10 月車用電池全球市占 15.6%，還能改成大尺寸賣給電網儲能。",
+      "diagram": null,
+      "src": [
+        "x_ie",
+        "x_wk",
+        "x_bl",
+        "x_2g",
+        "x_sep",
+        "x_sne",
+        "x_ar"
+      ]
+    },
+    {
+      "name": "閃充",
+      "tag": "充電",
+      "lead": "充電站先把電慢慢存起來，車一來再一口氣灌進去，充電時間接近加油。",
+      "body": "每支充電槍最高輸出 1,500 kW，一般電網很難隨時供應這麼大的電力。比亞迪在站裡放兩座各 185 度的儲能櫃，平時用較小的電力慢慢充滿，車子插上後再放出來。搭配第二代刀片電池，10% 充到 97% 約 9 分鐘，零下 30 度從 20% 充到 97% 約 12 分鐘。限制在尖峰時段：有拆解估算，兩輛車同時全速充電，儲能約 14 分鐘就用完，之後退回 300 kW 以上的一般快充。能吃下這種功率的，也只有新款車。",
+      "why": "快充是國內新車的主要賣點，9 月有約 25 萬張訂單在排隊。8 月底充電網已有逾 183 萬名用戶，近三分之一開的是別家的車。",
+      "diagram": {
+        "type": "flow",
+        "title": "9 分鐘充飽的電從哪裡來",
+        "steps": [
+          {
+            "icon": "utilitypole",
+            "label": "電網",
+            "note": "用較小的電力持續供電"
+          },
+          {
+            "icon": "battery",
+            "label": "站內儲能櫃",
+            "note": "兩座各 185 度，先把電存好"
+          },
+          {
+            "icon": "charger",
+            "label": "閃充槍",
+            "note": "最高 1,500 kW 瞬間放電"
+          },
+          {
+            "icon": "car",
+            "label": "第二代刀片電池",
+            "note": "10% 到 97% 約 9 分鐘"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "x_sto",
+        "x_2g",
+        "x_3k",
+        "x_sep",
+        "x_10k"
+      ]
+    },
+    {
+      "name": "DM-i 插電混動",
+      "tag": "動力系統",
+      "lead": "平常靠馬達開車，引擎多半只負責發電，而且只在最省油的狀態下運轉。",
+      "body": "傳統汽油車的引擎要應付起步、塞車、爬坡等各種狀況，很難一直省油。DM-i 讓馬達負責大部分駕駛，引擎主要帶動發電機，高速或急加速時才直接出力。工程師說，引擎現在只需處理兩成的工況，可以專心把效率做高，第五代熱效率達 46.06%，意思是汽油熱量有近一半變成動力。2026 年的秦 PLUS 沒電時，公司測得每百公里耗油 2.58 公升（NEDC）。限制是一台車要裝引擎又裝電池，充電也比閃充純電車慢；油耗是公司公布的測試值，不等於實際路況。",
+      "why": "不找充電樁也能開，秦 PLUS 限時價 7.69 萬人民幣起，吸引想省油的家庭。2026 年前 11 月插電混動賣出 179.7 萬輛，占乘用車 44%。",
+      "diagram": {
+        "type": "compare",
+        "title": "引擎的工作變少了",
+        "left": {
+          "title": "汽油車",
+          "icon": "engine",
+          "points": [
+            "引擎直接帶動車輪",
+            "起步、塞車、爬坡都要應付",
+            "很難一直待在省油區間"
+          ]
+        },
+        "right": {
+          "title": "DM-i 插電混動",
+          "icon": "motor",
+          "points": [
+            "馬達負責大部分駕駛",
+            "引擎主要用來發電",
+            "第五代引擎熱效率 46.06%",
+            "電用完仍能繼續開"
+          ]
+        }
+      },
+      "src": [
+        "x_kr",
+        "x_dm",
+        "x_qin",
+        "x_nov"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下以中國員工為主，取自 2025 年永續報告書與媒體報導，海外各廠依當地規定。《界面新聞》2026 年 9 月報導，公司近月調整了住房補貼與園區充電優惠，部分福利可能變動。",
+    "items": [
+      {
+        "cat": "員工優惠",
+        "title": "員工購車方案",
+        "value": "免頭期款",
+        "body": "員工買自家車可以不付頭期款。2026 年部分園區原本免費的員工慢充設施改為收費。",
+        "src": [
+          "x_esg",
+          "x_bon"
+        ]
+      },
+      {
+        "cat": "其他",
+        "title": "宿舍與福利房",
+        "value": null,
+        "body": "提供員工宿舍、人才公寓、租屋補貼，並有福利購房方案。公司沒有公布價格與名額。",
+        "src": [
+          "x_esg"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "亞迪學校",
+        "value": null,
+        "body": "公司設立的學校，收員工子女，引進國際教育資源；部分地區也協助安排當地小學入學。",
+        "src": [
+          "x_esg"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "有薪育兒假",
+        "value": "22,411 人",
+        "body": "2025 年請假人數，男性 12,930 人比女性 9,481 人多。女性合計請 46.8 萬天，男性 14.1 萬天。",
+        "src": [
+          "x_esg"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "2025 年員工持股計畫",
+        "value": "41 億人民幣",
+        "body": "資金上限，最多 2.5 萬名員工參加，分三期解鎖，要達成營收成長目標才拿得到。",
+        "src": [
+          "x_cn",
+          "x_esg"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "五險一金",
+        "value": "逾 200 億人民幣",
+        "body": "公司稱 2025 年繳納的社會保險費總額，產線工人也納保。養老保險占其中 130 億以上。",
+        "src": [
+          "x_itb"
+        ]
+      },
+      {
+        "cat": "飲食與交通",
+        "title": "通勤巴士",
+        "value": null,
+        "body": "園區巴士全面換成新能源車，員工可用手機查即時位置與到站提醒。另有員工餐廳與餐補。",
+        "src": [
+          "x_esg"
+        ]
+      },
+      {
+        "cat": "休假",
+        "title": "特休當年休完",
+        "value": null,
+        "body": "原則上不能跨年累積，部門要替沒休完的人安排補休，主管的考核也納入員工休假情形。",
+        "src": [
+          "x_esg"
+        ]
+      },
+      {
+        "cat": "工作方式",
+        "title": "颱風停工照領薪",
+        "value": null,
+        "body": "2025 年颱風期間，產線停工、薪資照正常工時發給，辦公室人員改在家工作。",
+        "src": [
+          "x_esg"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "特斯拉",
+      "country": "美國",
+      "field": "純電車與儲能",
+      "body": "2025 年純電車銷量被比亞迪超過。2026 年前 9 月交車 132.5 萬輛，比亞迪純電乘用車賣了 163.0 萬輛。",
+      "metric": {
+        "label": "2026 年前 9 月交車",
+        "value": "132.5 萬輛"
+      },
+      "src": [
+        "x_ts"
+      ]
+    },
+    {
+      "name": "吉利",
+      "country": "中國",
+      "field": "平價新能源車",
+      "body": "中國新能源車零售第二名，11 月市占約是比亞迪的一半。出口成長更快，11 月年增約四倍。",
+      "metric": {
+        "label": "2026 年 11 月中國零售市占",
+        "value": "10.9%"
+      },
+      "src": [
+        "x_shr",
+        "x_exp"
+      ]
+    },
+    {
+      "name": "零跑",
+      "country": "中國",
+      "field": "平價純電與增程車",
+      "body": "11 月在中國零售 8.3 萬輛，年增 36%，排第三。跟比亞迪一樣主打平價，搶重視價格的客人。",
+      "metric": {
+        "label": "2026 年 11 月中國零售市占",
+        "value": "6.7%"
+      },
+      "src": [
+        "x_shr"
+      ]
+    },
+    {
+      "name": "寧德時代",
+      "country": "中國",
+      "field": "車用電池",
+      "body": "全球最大車用電池廠，賣給各家車廠；比亞迪的電池大多裝在自家車上，市占差距約 23 個百分點。",
+      "metric": {
+        "label": "2026 年前 10 月全球市占",
+        "value": "38.4%"
+      },
+      "src": [
+        "x_sne",
+        "x_cn15"
+      ]
+    },
+    {
+      "name": "小米",
+      "country": "中國",
+      "field": "純電轎車與休旅車",
+      "body": "11 月在中國交出 5.1 萬輛，年增 11%。它同時是比亞迪電池的最大外部客戶，既競爭又合作。",
+      "metric": {
+        "label": "2026 年 11 月中國零售市占",
+        "value": "4.1%"
+      },
+      "src": [
+        "x_shr",
+        "x_xm"
+      ]
+    },
+    {
+      "name": "豐田",
+      "country": "日本",
+      "field": "全球銷量與混動車",
+      "body": "全球最大車廠，靠油電車賺錢。2026 上半年全球市占 11%，比亞迪是 4.8%、排第六，差距仍有兩倍多。",
+      "metric": {
+        "label": "2026 上半年全球市占",
+        "value": "11%"
+      },
+      "src": [
+        "x_cui"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "三位早期創辦與出資人王傳福、呂向陽、夏佐全合計持有約三成三，年報沒有列出特別投票權股份。王傳福是最大個人股東。香港 H 股約占 40%，多由券商代為登記。波克夏曾持有約一成，2025 年第一季前已全數賣出。",
+    "asOf": "2026-09-30",
+    "items": [
+      {
+        "name": "王傳福",
+        "type": "創辦人",
+        "pct": 16.9,
+        "note": "董事長兼總裁，不含資管計畫持股"
+      },
+      {
+        "name": "呂向陽",
+        "type": "創辦人",
+        "pct": 7.87,
+        "note": "副董事長，王傳福的表哥"
+      },
+      {
+        "name": "融捷投資",
+        "type": "公司",
+        "pct": 5.11,
+        "note": "呂向陽夫妻的投資公司"
+      },
+      {
+        "name": "貝萊德",
+        "type": "機構",
+        "pct": 2.74,
+        "note": "H 股，2026 年 6 月底申報"
+      },
+      {
+        "name": "夏佐全",
+        "type": "內部人",
+        "pct": 2.72,
+        "note": "1997 年加入，非執行董事"
+      },
+      {
+        "name": "摩根大通",
+        "type": "機構",
+        "pct": 2.41,
+        "note": "H 股好倉，2026 年 6 月底"
+      },
+      {
+        "name": "香港中央結算",
+        "type": "機構",
+        "pct": 1.99,
+        "note": "陸股通投資人合計"
+      },
+      {
+        "name": "全國社保基金一一四組合",
+        "type": "機構",
+        "pct": 0.6,
+        "note": null
+      }
+    ],
+    "src": [
+      "x_q3",
+      "x_h1",
+      "x_ar",
+      "x_buf"
+    ]
+  },
+  "capital": {
+    "intro": "五年研發費用變成六倍多，資本支出在 2025 年衝到 218 億美元的新高，海外的長期資產一年內增加一倍。買回股票不多，主要拿來發給員工。現金股利跟著獲利成長，2025 年發出 16.8 億美元。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": 12.4,
+        "capex": 57.9,
+        "buyback": null,
+        "dividend": 0.7
+      },
+      {
+        "fy": "FY2022",
+        "rnd": 27.7,
+        "capex": 144.8,
+        "buyback": 2.7,
+        "dividend": 0.5
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 55.9,
+        "capex": 172.4,
+        "buyback": null,
+        "dividend": 4.7
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 73.9,
+        "capex": 135.3,
+        "buyback": 0.6,
+        "dividend": 12.5
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 80.7,
+        "capex": 218.2,
+        "buyback": 5.5,
+        "dividend": 16.8
+      }
+    ],
+    "note": "用各年平均匯率 6.45、6.73、7.08、7.20、7.19 人民幣自行換算。研發是認列為費用的部分，2025 年加上資本化為 634 億人民幣。資本支出是購建固定資產等支付的現金。股利依發放年度歸屬。2024 年那筆買回用於註銷，2022 與 2025 年用於員工持股。",
+    "src": [
+      "x_ar",
+      "x_h24",
+      "x_h23",
+      "x_h22",
+      "x_fx"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2023",
+      "name": "捷普行動裝置製造事業",
+      "value": 22,
+      "body": "由比亞迪電子以約 158 億人民幣買下成都、無錫廠，接手替既有客戶做零組件的生意。",
+      "src": [
+        "x_h23"
+      ]
+    },
+    {
+      "year": "2023",
+      "name": "成都 12 吋晶圓廠",
+      "value": 2.2,
+      "body": "媒體報導以 15.9 億人民幣收購，原本規畫做快閃記憶體，現在用來做車用晶片。",
+      "src": [
+        "x_a3",
+        "x_fx"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "地平線股份",
+      "value": 0.5,
+      "body": "智駕晶片商。認購約 3.9 億港元新股，另有認股權證，還要對方股東會通過。",
+      "src": [
+        "x_hor"
+      ]
+    },
+    {
+      "year": "2003",
+      "name": "秦川汽車",
+      "value": 0.3,
+      "body": "以 2.695 億人民幣買下 77% 股權，取得造車資格，就是今天的西安基地。",
+      "src": [
+        "x_q03",
+        "x_fx"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "騰勢剩餘 10%",
+      "value": null,
+      "body": "賓士退出合資，騰勢成為比亞迪全資品牌，金額沒有公布。",
+      "src": [
+        "x_dz"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "帕西尼感知",
+      "value": null,
+      "body": "做機器人觸覺感測器的深圳新創。2026 年 8 月再簽約，在比亞迪工廠試用機器人。",
+      "src": [
+        "x_pax"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "法國昂巴克汽車廠",
+      "value": null,
+      "body": "與 Ineos 獨家議約中，尚未成交。工廠約 900 名員工，做過 Smart 小車。",
+      "src": [
+        "x_ham"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "2025 年自身排放比前一年增加，公司說是新廠投產所致，電池是最大的排放來源。供應鏈與用車等外部排放中，64% 來自車主開車。公司目標是 2045 年全價值鏈碳中和。",
+    "items": [
+      {
+        "label": "2025 年能源用量",
+        "value": "278 億度",
+        "note": "含電、天然氣與燃油，年增 18%",
+        "src": [
+          "x_esg"
+        ]
+      },
+      {
+        "label": "2025 年自身排放（範疇一加二）",
+        "value": "1,226 萬公噸",
+        "note": "依所在地電網計算",
+        "src": [
+          "x_esg"
+        ]
+      },
+      {
+        "label": "2025 年價值鏈排放（範疇三）",
+        "value": "1.4 億公噸",
+        "note": "用車占 8,950 萬公噸",
+        "src": [
+          "x_esg"
+        ]
+      },
+      {
+        "label": "外購能源中的再生能源",
+        "value": "36.1%",
+        "note": "多靠買綠證，前一年 17.3%",
+        "src": [
+          "x_esg"
+        ]
+      },
+      {
+        "label": "2025 年用水量",
+        "value": "1.09 億噸",
+        "note": "自來水，年增 16%",
+        "src": [
+          "x_esg"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "比亞迪和比亞迪電子是同一家公司嗎？",
+      "a": "是母子公司，股票分開買賣。比亞迪電子 2007 年分拆到香港上市，代號 285，比亞迪持有 65.76%。母公司做汽車、電池與儲能；子公司組裝手機與平板，也做車用電子。子公司 2025 年營收 1,795 億人民幣，會併入母公司報表，其中一部分是賣給比亞迪自己。",
+      "src": [
+        "x_bye",
+        "x_ar"
+      ]
+    },
+    {
+      "q": "為什麼台灣路上看不到比亞迪？",
+      "a": "台灣禁止中國製整車直接進口；用中國零件在台灣組裝，也要達到在地化比率才能領牌。2025 年代理商太古想從泰國廠引進旗下品牌騰勢，經濟部以國家安全、資訊安全等理由表示會嚴格防堵，並研議管制第三地進口。",
+      "src": [
+        "x_tw"
+      ]
+    },
+    {
+      "q": "巴菲特買比亞迪賺了多少？",
+      "a": "波克夏 2008 年花 2.3 億美元買進 2.25 億股，推手是副董事長蒙格。之後 14 年一股沒賣，2022 年 8 月開始減碼，到 2025 年 3 月底持股歸零。CnEVPost 統計，這 17 年股價漲了約 3,890%。波克夏分批賣出，實際獲利沒有公布。",
+      "src": [
+        "x_buf"
+      ]
+    },
+    {
+      "q": "車廠為什麼要自己買船？",
+      "a": "出口太快，船不夠用。汽車運輸船的租金從 2025 年底每天 4.25 萬美元，漲到 2026 年 6 月的 7 萬美元。比亞迪 2022 年起訂造 8 艘，已全部投入營運，最大的一次能載 9,200 輛。2026 年 10 月又確認加訂 10 艘，船隊會增到 18 艘。",
+      "src": [
+        "x_ss",
+        "x_sep"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "老闆刮花自己的賓士",
+      "body": "剛開始造車時，王傳福叫工程師拆解他的全新賓士 S-Class，沒人敢動手。他拿鑰匙在車身刮出一道長痕，說現在沒有理由留著它了。",
+      "src": [
+        "x_big"
+      ]
+    },
+    {
+      "title": "BYD 原本沒有意思",
+      "body": "王傳福受訪時說，當初取名沒有特別含義，還開玩笑說是 Bring Your Dollars。現在官方的說法是 Build Your Dreams。",
+      "src": [
+        "x_big"
+      ]
+    },
+    {
+      "title": "幾週內變成口罩大廠",
+      "body": "2020 年初疫情爆發，3,000 多名工程師自己造機器，2 月開始生產口罩。到 3 月中日產 500 萬片，公司自稱是全球最大口罩廠。",
+      "src": [
+        "x_msk"
+      ]
+    },
+    {
+      "title": "車門上有可以彈的弦",
+      "body": "Atto 3 的車門置物格用幾條彈性繩擋住東西，造型像吉他，繃得夠緊，撥一下真的有聲音。英國車評說，塞車時可以彈出一段低音。",
+      "src": [
+        "x_at"
+      ]
+    },
+    {
+      "title": "第 1,000 萬輛的車主是誰",
+      "body": "2024 年 11 月下線的第 1,000 萬輛新能源車是騰勢 Z9，車主是遊戲《黑神話：悟空》製作人馮驥，由王傳福親手交出鑰匙。",
+      "src": [
+        "x_s30"
+      ]
+    }
+  ],
+  "sources": {
+    "x_ar": {
+      "title": "Annual Report 2025（2025 年報）",
+      "publisher": "BYD（港交所披露易）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032703008.pdf",
+      "date": "2026-03-27"
+    },
+    "x_h1": {
+      "title": "Interim Report 2026（2026 中期報告）",
+      "publisher": "BYD（巨潮資訊網）",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531849.PDF",
+      "date": "2026-08-29"
+    },
+    "x_q3": {
+      "title": "2026 年第三季度报告",
+      "publisher": "BYD（巨潮資訊網）",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF",
+      "date": "2026-10-30"
+    },
+    "x_esg": {
+      "title": "2025 BYD Sustainability Report",
+      "publisher": "BYD（港交所披露易）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032702828.pdf",
+      "date": "2026-03-27"
+    },
+    "x_cn": {
+      "title": "2025 年年度报告全文（A 股）",
+      "publisher": "BYD（深圳證券交易所）",
+      "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF",
+      "date": "2026-03-28"
+    },
+    "x_h22": {
+      "title": "Annual Report 2022",
+      "publisher": "BYD（巨潮資訊網）",
+      "url": "https://static.cninfo.com.cn/finalpage/2023-03-29/1216247856.PDF",
+      "date": "2023-03-29"
+    },
+    "x_h23": {
+      "title": "Annual Report 2023",
+      "publisher": "BYD（巨潮資訊網）",
+      "url": "https://static.cninfo.com.cn/finalpage/2024-04-27/1219862969.PDF",
+      "date": "2024-04-27"
+    },
+    "x_h24": {
+      "title": "Annual Report 2024",
+      "publisher": "BYD（港交所披露易）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0324/2025032401238.pdf",
+      "date": "2025-03-24"
+    },
+    "x_fx": {
+      "title": "China / U.S. Foreign Exchange Rate (DEXCHUS)",
+      "publisher": "Federal Reserve（FRED）",
+      "url": "https://fred.stlouisfed.org/series/DEXCHUS",
+      "date": null
+    },
+    "x_q03": {
+      "title": "Annual Report 2003：Notes to Financial Statements",
+      "publisher": "BYD（港交所披露易）",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2004/0305/01211/EWF113.pdf",
+      "date": "2004-03-05"
+    },
+    "x_bye": {
+      "title": "BYD Electronic Annual Report 2025",
+      "publisher": "比亞迪電子（港交所披露易）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042200748.pdf",
+      "date": "2026-04-22"
+    },
+    "x_xa": {
+      "title": "BYD launches mass hiring at its largest production base as output ramps up, exports surge",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/09/22/byd-launches-mass-hiring-xian-production-base/",
+      "date": "2026-09-22"
+    },
+    "x_xb": {
+      "title": "比亚迪西安新能源汽车动力电池项目全面建成投产，系第二代刀片电池首批生产基地",
+      "publisher": "IT之家（同花順轉載）",
+      "url": "https://stock.10jqka.com.cn/20260929/c680357710.shtml",
+      "date": "2026-09-29"
+    },
+    "x_zz": {
+      "title": "不靠海，不沿边，郑州靠什么造出一座汽车城？",
+      "publisher": "鈦媒體",
+      "url": "https://www.tmtpost.com/8043656.html",
+      "date": null
+    },
+    "x_smm": {
+      "title": "2027 Outlook: Solid-State Battery Signals from Beijing Auto Show",
+      "publisher": "Shanghai Metals Market",
+      "url": "https://news.metal.com/newscontent/103879541-2027-outlook-solid-state-battery-signals-from-beijing-auto-show-smm-analysis",
+      "date": "2026-04-29"
+    },
+    "x_wk": {
+      "title": "Blade battery",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Blade_battery",
+      "date": null
+    },
+    "x_trk": {
+      "title": "BYD reaches 150,000 commercial NEV production milestone as growth focus shifts to trucks",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/10/10/byd-150000-commercial-nev-production-focus-trucks/",
+      "date": "2026-10-10"
+    },
+    "x_bra": {
+      "title": "BYD’s Brazil plant surpasses 10,000 employees, with cumulative NEV production reaching 160,000 units",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/04/byd-brazil-plant-10000-employees-cumulative-production-160000/",
+      "date": "2026-12-04"
+    },
+    "x_rio": {
+      "title": "BYD Added to Brazil Slave Labor Registry",
+      "publisher": "The Rio Times",
+      "url": "https://www.riotimesonline.com/byd-brazil-slave-labor-dirty-list-camacari/",
+      "date": "2026-04-10"
+    },
+    "x_th": {
+      "title": "BYD Thailand plant tops 100,000 vehicles just over 2 years after opening",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/09/23/byd-thailand-plant-tops-100000-vehicles/",
+      "date": "2026-09-23"
+    },
+    "x_hu": {
+      "title": "BYD’s Hungary plant halts pre-production until January 11, report says",
+      "publisher": "CarNewsChina",
+      "url": "https://carnewschina.com/2026/12/23/byds-hungary-plant-halts-pre-production-until-january-11-report-says/",
+      "date": "2026-12-23"
+    },
+    "x_hu2": {
+      "title": "BYD’s EV plant in Hungary set to begin operations in 2027 with 300,000-unit capacity target",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/03/byd-ev-plant-hungary-begin-operations-2027/",
+      "date": "2026-12-03"
+    },
+    "x_bud": {
+      "title": "BYD commits to new HQ and R&D base in Hungary",
+      "publisher": "BYD Europe",
+      "url": "https://www.byd.com/eu/news-list/BYD_commits_to_new_HQ_and_RD_base_in_Hungary.html",
+      "date": "2025-05-15"
+    },
+    "x_ele": {
+      "title": "BYD puts Turkey plant plans on hold – and seeks alternative in Europe",
+      "publisher": "electrive",
+      "url": "https://www.electrive.com/2026/06/11/byd-puts-turkey-plant-plans-on-hold-and-seeks-alternative-in-europe/",
+      "date": "2026-06-11"
+    },
+    "x_id": {
+      "title": "BYD opens 150,000-unit Subang factory, eyes 60% local content by 2027",
+      "publisher": "IndoEVs",
+      "url": "https://indoevs.com/byd-opens-subang-factory-150000-units/",
+      "date": "2026-09-03"
+    },
+    "x_uz": {
+      "title": "BYD begins assembling Yuan Up in Uzbekistan and plans capacity expansion",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/23/byd-begins-assembling-yuan-up-uzbekistan-plans-capacity-expansion/",
+      "date": "2026-12-23"
+    },
+    "x_la": {
+      "title": "BYD’s Longtime California Bus Plant Threatened by China Car Ban",
+      "publisher": "Bloomberg Government",
+      "url": "https://news.bgov.com/capital-markets/byds-longtime-california-bus-plant-threatened-by-china-car-ban",
+      "date": "2026-12-14"
+    },
+    "x_bl": {
+      "title": "BYD’s revolutionary Blade Battery: all you need to know",
+      "publisher": "BYD Europe",
+      "url": "https://www.byd.com/eu/blog/BYDs-revolutionary-Blade-Battery-all-you-need-to-know.html",
+      "date": null
+    },
+    "x_ie": {
+      "title": "BYD Reveals Ultra-Safe Blade Battery: Pierces It With A Nail",
+      "publisher": "InsideEVs",
+      "url": "https://insideevs.com/news/406839/byd-blade-battery/",
+      "date": "2020-03-30"
+    },
+    "x_2g": {
+      "title": "BYD Unveils 2nd Generation Blade Battery and FLASH Charging Technology",
+      "publisher": "BYD",
+      "url": "https://www.byd.com/za/news-list/byd-unveils-2nd-generation-blade-battery-and-flash-charging-technologyw",
+      "date": "2026-03-05"
+    },
+    "x_sep": {
+      "title": "BYD targets over 2.5 million overseas sales in 2027, raises 2026 outlook",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/09/07/byd-targets-2-5-million-overseas-sales-2027/",
+      "date": "2026-09-07"
+    },
+    "x_sto": {
+      "title": "BYD spotted adding storage to busy flash chargers, but it still may not hold up",
+      "publisher": "CarNewsChina",
+      "url": "https://carnewschina.com/2026/11/27/byd-spotted-adding-storage-to-busy-flash-chargers-but-it-still-may-not-hold-up/",
+      "date": "2026-11-27"
+    },
+    "x_3k": {
+      "title": "BYD opens 3,000th highway flash-charging station in China, plans 3,000 more in 2027",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/26/byd-opens-3000th-highway-flash-charging-station-china/",
+      "date": "2026-12-26"
+    },
+    "x_10k": {
+      "title": "BYD’s flash charging network reaches 10,000 stations, halfway to full-year target",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/08/28/byd-flash-charging-10000-stations/",
+      "date": "2026-08-28"
+    },
+    "x_kr": {
+      "title": "What’s the secret to the fuel-saving capabilities of BYD’s latest hybrid system?",
+      "publisher": "KrASIA",
+      "url": "https://kr-asia.com/whats-the-secret-to-the-fuel-saving-capabilities-of-byds-latest-hybrid-system",
+      "date": "2024-06-10"
+    },
+    "x_dm": {
+      "title": "How BYD’s DM-i 5.0 PHEV system reportedly works",
+      "publisher": "CarNewsChina",
+      "url": "https://carnewschina.com/2024/05/29/how-byds-5th-generation-phev-system-may-work/",
+      "date": "2024-05-29"
+    },
+    "x_qin": {
+      "title": "BYD launches third-gen Qin Plus DM-i with larger body and longer electric range",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/10/27/byd-launches-3rd-gen-qin-plus-dm-i/",
+      "date": "2026-10-27"
+    },
+    "x_nov": {
+      "title": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026/",
+      "date": "2026-12-01"
+    },
+    "x_itb": {
+      "title": "比亚迪百万员工社保缴纳超200亿，产线操作工也在五险一金内",
+      "publisher": "ITBear科技資訊",
+      "url": "https://www.itbear.com.cn/html/2026-12/1618659.html",
+      "date": "2026-12"
+    },
+    "x_bon": {
+      "title": "比亚迪2025年度奖金发放尚未明确",
+      "publisher": "界面新聞",
+      "url": "https://m.jiemian.com/article/15088045.html",
+      "date": "2026-09"
+    },
+    "x_ts": {
+      "title": "Tesla beats Q3 delivery expectations but falls further behind BYD in BEV sales",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/10/02/tesla-q3-delivery-byd-bev-sales/",
+      "date": "2026-10-02"
+    },
+    "x_shr": {
+      "title": "Automakers’ share in China’s NEV market in November: BYD leads with 22%, Tesla returns to top 10",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/09/automakers-share-china-nev-market-nov-2026/",
+      "date": "2026-12-09"
+    },
+    "x_exp": {
+      "title": "Automakers’ November shares of China’s NEV exports: BYD leads with 30.7%, Tesla falls to 5.7%",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/09/automakers-nov-2026-shares-china-nev-exports/",
+      "date": "2026-12-09"
+    },
+    "x_sne": {
+      "title": "Global EV battery market share in January-October 2026: CATL 38.4%, BYD 15.6%",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/02/global-ev-battery-market-share-jan-oct-2026/",
+      "date": "2026-12-02"
+    },
+    "x_cn15": {
+      "title": "Top EV battery makers’ market share in China in November 2026: CATL 42.74%, BYD 18.65%",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/15/top-ev-battery-makers-share-china-nov-2026/",
+      "date": "2026-12-15"
+    },
+    "x_xm": {
+      "title": "BYD Supplies Nearly 18% of Xiaomi’s Batteries, Becoming Its Largest External Customer",
+      "publisher": "News18a",
+      "url": "https://english.news18a.com/m/news/english_241612.html",
+      "date": "2026-03"
+    },
+    "x_cui": {
+      "title": "BYD ranks 6th globally by auto market share in H1",
+      "publisher": "深圳市坪山區政府",
+      "url": "https://www.szpsq.gov.cn/english/News/LocalNews/content/post_12920156.html",
+      "date": "2026-08"
+    },
+    "x_a3": {
+      "title": "比亚迪璇玑A3：4nm是不是自己造的，哪些参数值得关注？",
+      "publisher": "EEWorld（騰訊新聞）",
+      "url": "https://view.inews.qq.com/a/20260602A02URQ00",
+      "date": "2026-06-02"
+    },
+    "x_hor": {
+      "title": "BYD to increase stake in Horizon Robotics, deepening smart driving and embodied AI ties",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/",
+      "date": "2026-12-27"
+    },
+    "x_dz": {
+      "title": "BYD now holds 100% of Denza as Mercedes exits",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2024/09/16/byd-holds-100-pct-denza/",
+      "date": "2024-09-16"
+    },
+    "x_pax": {
+      "title": "BYD deepens PaXini ties, opens auto factories to robots",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/08/31/byd-paxini-ties-auto-factories-robots/",
+      "date": "2026-08-31"
+    },
+    "x_ham": {
+      "title": "BYD targets acquisition of Ineos French plant as Macron confirms January details",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/11/25/byd-targets-acquisition-ineos-french-plant/",
+      "date": "2026-11-25"
+    },
+    "x_tw": {
+      "title": "比亞迪將大舉「攻佔」台灣？經濟部：嚴格防堵中國品牌車繞道進口",
+      "publisher": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6091971",
+      "date": "2025-08-05"
+    },
+    "x_buf": {
+      "title": "BYD mourns Warren Buffett, credits early backing for fueling its NEV push",
+      "publisher": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/02/byd-mourns-warren-buffett/",
+      "date": "2026-12-02"
+    },
+    "x_ss": {
+      "title": "出口得太多、船不够用了！官方确认：比亚迪又买10艘滚装船",
+      "publisher": "快科技（證券之星轉載）",
+      "url": "https://wap.stockstar.com/detail/IG2026101900029582",
+      "date": "2026-10-19"
+    },
+    "x_big": {
+      "title": "The Big Read: History of BYD",
+      "publisher": "CarNewsChina",
+      "url": "https://carnewschina.com/2021/08/01/the-big-read-history-of-byd/",
+      "date": "2021-08-01"
+    },
+    "x_msk": {
+      "title": "BYD Launches World’s Largest Face Mask Manufacturing Plant",
+      "publisher": "InsideEVs",
+      "url": "https://insideevs.com/news/404692/byd-world-largest-face-mask-factory/",
+      "date": "2020-03-17"
+    },
+    "x_at": {
+      "title": "BYD Atto 3 Review",
+      "publisher": "carwow",
+      "url": "https://www.carwow.co.uk/byd/atto-3",
+      "date": null
+    },
+    "x_s30": {
+      "title": "王传福分享比亚迪发展历程 迎来第1000万辆新能源汽车下线",
+      "publisher": "新浪汽車",
+      "url": "https://auto.sina.cn/news/2024-11-18/detail-incwnsqq3656951.d.html?vt=4",
+      "date": "2024-11-18"
+    }
+  }
+}

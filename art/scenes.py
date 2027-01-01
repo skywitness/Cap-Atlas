@@ -679,4 +679,4 @@ if __name__ == "__main__":
         if a.startswith("crowd-"):
             d = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", a[6:] + ".json"), encoding="utf-8")); crowd(a[6:], d["people"]["headcount"][-1]["count"], 5000); fit((900, 640), .02); render(a)
         else:
-            import scenes2; f = a.replace("-", "_"); (globals().get(f) or getattr(scenes2, f))(); render(a)
+            import scenes2, scenes3; f = a.replace("-", "_"); (globals().get(f) or getattr(scenes2, f, None) or getattr(scenes3, f))(); render(a)

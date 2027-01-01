@@ -1,0 +1,86 @@
+[
+ {
+  "date": "2027-02-03",
+  "title": "公布 2026 全年財報與新年展望",
+  "body": "看減重藥還能長多快、2027 年營收目標多高。日期為 Public.com 所列，公司尚未公告。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "預計",
+  "src": {
+   "title": "Eli Lilly (LLY) Earnings: Latest Report, Earnings Call & Financials",
+   "publisher": "Public.com",
+   "url": "https://public.com/stocks/lly/earnings",
+   "date": "2027-01-01"
+  }
+ },
+ {
+  "date": "2027-Q1",
+  "title": "新減重藥 retatrutide 送審",
+  "body": "863 人試驗中平均減重 25.7%，勝過現在主力 Zepbound 的 20.3%。送審後還要等核准。",
+  "kind": "產品",
+  "pic": "pen",
+  "sure": "預計",
+  "src": {
+   "title": "Lilly's retatrutide beats Zepbound for the obesity efficacy crown",
+   "publisher": "Drug Discovery & Development",
+   "url": "https://www.drugdiscoverytrends.com/lillys-retatrutide-beats-zepbound-for-the-obesity-efficacy-crown/",
+   "date": "2026-12-07"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "舊主力 Trulicity 美國專利到期",
+  "body": "這支糖尿病週針兩年間美國營收已近乎腰斬，2028 年起 Medicare 還會套用政府訂價。",
+  "kind": "法律",
+  "pic": "vial",
+  "sure": "確定",
+  "src": {
+   "title": "Eli Lilly and Company Form 10-K for the fiscal year ended December 31, 2025",
+   "publisher": "Eli Lilly（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000013/lly-20251231.htm",
+   "date": "2026-02-12"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "印第安納原料藥新廠預計啟用",
+  "body": "Lebanon 園區規劃投資逾 180 億美元。減重藥缺貨過，原料產能是擴量關鍵。",
+  "kind": "基礎建設",
+  "pic": "factory",
+  "sure": "預計",
+  "src": {
+   "title": "Eli Lilly opening — and growing — Lebanon manufacturing site",
+   "publisher": "Indiana Public Media",
+   "url": "https://www.ipm.org/news/2026-05-07/eli-lilly-opening-and-growing-lebanon-manufacturing-site",
+   "date": "2026-05-07"
+  }
+ },
+ {
+  "date": "2027-Q4",
+  "title": "德國 Alzey 注射劑廠啟用",
+  "body": "投資約 20 億美元。公司不滿德國壓低藥費，已把剩餘工程砍半。",
+  "kind": "基礎建設",
+  "pic": "hardhat",
+  "sure": "預計",
+  "src": {
+   "title": "1.800 Menschen arbeiten am Bau von Eli-Lilly-Werk in Alzey",
+   "publisher": "dpa-AFX（FinanzNachrichten）",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70463854-1-800-menschen-arbeiten-am-bau-von-eli-lilly-werk-in-alzey-016.htm",
+   "date": "2026-12"
+  }
+ },
+ {
+  "date": "2027-12",
+  "title": "Medicare 減重藥試辦到期",
+  "body": "符合條件的美國長者每月自付 50 美元的方案只做到 2027 年底，之後怎麼接續影響銷量。",
+  "kind": "政策",
+  "pic": "hourglass",
+  "sure": "確定",
+  "src": {
+   "title": "Medicare GLP-1 Bridge: GLP-1 drugs for $50 a month",
+   "publisher": "美國 Medicare",
+   "url": "https://www.medicare.gov/publications/12234-medicare-glp-1-bridge-glp-1-drugs-for-50-a-month.pdf",
+   "date": null
+  }
+ }
+]

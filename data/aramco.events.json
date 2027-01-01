@@ -1,0 +1,86 @@
+[
+ {
+  "date": "2027-03-08",
+  "title": "公布 2026 全年財報",
+  "body": "看戰爭對產量與出口的衝擊，以及股利能否維持。日期為 Investing.com 所列，公司尚未公告。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "報導",
+  "src": {
+   "title": "Saudi Arabian Oil Company (2222) Earnings",
+   "publisher": "Investing.com",
+   "url": "https://www.investing.com/equities/saudi-aramco-earnings",
+   "date": "2027-01-01"
+  }
+ },
+ {
+  "date": "2027-H2",
+  "title": "大型太陽能案開始陸續發電",
+  "body": "阿美參股 30% 的多座太陽能與風電廠合計最多 15 GW，太陽能 2027 下半年起，風電排到 2028 上半年。",
+  "kind": "基礎建設",
+  "pic": "solar",
+  "sure": "預計",
+  "src": {
+   "title": "Annual Report 2025",
+   "publisher": "Saudi Aramco",
+   "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf",
+   "date": "2026-03-10"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "S-Oil 大型石化廠開始商轉",
+  "body": "阿美長年持股的南韓 S-Oil 新廠已完工，每年增加約 320 萬噸石化產能，原油直接做化學品。",
+  "kind": "基礎建設",
+  "pic": "factory",
+  "sure": "預計",
+  "src": {
+   "title": "S-OIL celebrates 50th anniversary and Shaheen Project inauguration, pledges leap forward",
+   "publisher": "Hydrocarbon Processing",
+   "url": "https://hydrocarbonprocessing.com/news/2026/11/s-oil-celebrates-50th-anniversary-and-shaheen-project-inauguration-pledges-leap-forward/",
+   "date": "2026-11-25"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "達曼油田第二期完工",
+  "body": "原訂 2027 年完成，可增加每天 5 萬桶原油產能。第一期已在 2025 年底開始生產。",
+  "kind": "基礎建設",
+  "pic": "oilwell",
+  "sure": "預計",
+  "src": {
+   "title": "Annual Report 2025",
+   "publisher": "Saudi Aramco",
+   "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf",
+   "date": "2026-03-10"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "法迪利天然氣廠擴建完成",
+  "body": "每天增加 15 億立方英尺原料氣處理能力，是公司 2030 年售氣量拉高約八成計畫的一環。",
+  "kind": "基礎建設",
+  "pic": "gas",
+  "sure": "預計",
+  "src": {
+   "title": "Annual Report 2025",
+   "publisher": "Saudi Aramco",
+   "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf",
+   "date": "2026-03-10"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "Amiral 石化園區力拚投產",
+  "body": "與 TotalEnergies 合資、約 110 億美元。TotalEnergies 執行長說 2027 年底或 2028 年初啟用，戰事升高可能延後。",
+  "kind": "基礎建設",
+  "pic": "refinery",
+  "sure": "預計",
+  "src": {
+   "title": "TotalEnergies: Additional investments planned for the Amiral project in Saudi Arabia",
+   "publisher": "Arab News",
+   "url": "https://www.arabnews.pk/business/totalenergies-additional-investments-planned-for-the-amiral-project-in-saudi-arabia-3007903",
+   "date": "2026-11-24"
+  }
+ }
+]

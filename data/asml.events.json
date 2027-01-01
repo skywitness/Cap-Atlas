@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2027-01-27",
+  "title": "公布 2026 年第四季與全年財報",
+  "body": "公司預估第四季營收 142 億至 152 億歐元，照這樣會再創單季新高。當天也會首次給 2027 年財測。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "預計",
+  "src": {
+   "title": "ASML Stock Hub: news, EUV orders, earnings and China rules",
+   "publisher": "Merlintrader（引用 ASML 投資人行事曆）",
+   "url": "https://www.merlintrader.com/asml-holding-asml-stock-hub/",
+   "date": "2026-12-30"
+  }
+ },
+ {
+  "date": "2027-04",
+  "title": "美國列出禁賣中國的設備清單",
+  "body": "MATCH Act 生效後 90 天內，也就是 4 月 1 日前，商務部要交出清單。法案點名所有浸潤式 DUV 曝光機。",
+  "kind": "政策",
+  "pic": "fence",
+  "sure": "預計",
+  "src": {
+   "title": "S. 6088 Export Controls Modernization Act of 2026 (Enrolled Bill)",
+   "publisher": "美國政府出版局（GovInfo）",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+   "date": "2026-12"
+  }
+ },
+ {
+  "date": "2027-04-28",
+  "title": "公布 2027 年第一季財報",
+  "body": "看漲價有沒有反映到毛利率。公司說 2026 年談定的新價格，2027 年會先看到一部分效果。",
+  "kind": "財報",
+  "pic": "tag",
+  "sure": "預計",
+  "src": {
+   "title": "ASML Stock Hub: news, EUV orders, earnings and China rules",
+   "publisher": "Merlintrader（引用 ASML 投資人行事曆）",
+   "url": "https://www.merlintrader.com/asml-holding-asml-stock-hub/",
+   "date": "2026-12-30"
+  }
+ },
+ {
+  "date": "2027-04-29",
+  "title": "年度股東會",
+  "body": "股東要表決 2026 年的末期股利，通過後預計 5 月 12 日發放。前兩次期中股利各是每股 1.88 歐元。",
+  "kind": "活動",
+  "pic": "megaphone",
+  "sure": "預計",
+  "src": {
+   "title": "ASML Stock Hub: news, EUV orders, earnings and China rules",
+   "publisher": "Merlintrader（引用 ASML 投資人行事曆）",
+   "url": "https://www.merlintrader.com/asml-holding-asml-stock-hub/",
+   "date": "2026-12-30"
+  }
+ },
+ {
+  "date": "2027-05",
+  "title": "精簡職位開始生效",
+  "body": "與工會約定 5 月 1 日前不強制裁員。原計畫淨減 1,700 個職位，路透引述工會說實際會比較少。",
+  "kind": "人事",
+  "pic": "desk",
+  "sure": "確定",
+  "src": {
+   "title": "ASML to cut fewer jobs after talks with Dutch unions",
+   "publisher": "Reuters（The Star）",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/06/11/asml-to-cut-fewer-jobs-after-talks-with-dutch-unions",
+   "date": "2026-06-11"
+  }
+ },
+ {
+  "date": "2027-05-31",
+  "title": "美國認定荷蘭有沒有跟進管制",
+  "body": "MATCH Act 生效滿 150 天的期限。荷蘭若不跟進，美國可直接管制艾司摩爾；期限最多能再延 90 天。",
+  "kind": "政策",
+  "pic": "gavel",
+  "sure": "預計",
+  "src": {
+   "title": "S. 6088 Export Controls Modernization Act of 2026 (Enrolled Bill)",
+   "publisher": "美國政府出版局（GovInfo）",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm",
+   "date": "2026-12"
+  }
+ },
+ {
+  "date": "2027-06-10",
+  "title": "資本市場日，更新長期展望",
+  "body": "2024 年估 2030 年營收可達 440 億至 600 億歐元，2026 年就會碰到下緣，這次要更新展望。",
+  "kind": "活動",
+  "pic": "telescope",
+  "sure": "確定",
+  "src": {
+   "title": "ASML 2026 third-quarter results (investor presentation)",
+   "publisher": "ASML（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm",
+   "date": "2026-10-14"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "新款 EUV 機 NXE:3800F 開始出貨",
+  "body": "每小時可曝光 260 片晶圓，現在是 230 片。2027 年先少量交機，2028 年起才會明顯增加客戶產能。",
+  "kind": "產品",
+  "pic": "euv",
+  "sure": "預計",
+  "src": {
+   "title": "ASML Warns of 2027–28 Supply Shortfall Despite 30% Annual Capacity Hikes",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/10/14/news-asml-warns-of-2027-28-supply-shortfall-despite-planned-30-annual-capacity-hikes-pricing-impact-starts-in-2027/",
+   "date": "2026-10-14"
+  }
+ },
+ {
+  "date": "2028-H1",
+  "title": "恩荷芬新園區迎來第一批員工",
+  "body": "第二個大型廠區，年初先有員工進駐，第一期 2029 年完工後容納至少 3,000 人，最終可到 2 萬人。",
+  "kind": "基礎建設",
+  "pic": "crane2",
+  "sure": "預計",
+  "src": {
+   "title": "ASML breaks ground on a 20,000-worker Eindhoven campus",
+   "publisher": "IO+",
+   "url": "https://ioplus.nl/en/posts/asml-breaks-ground-on-a-20000-worker-eindhoven-campus",
+   "date": "2026-09-09"
+  }
+ }
+]

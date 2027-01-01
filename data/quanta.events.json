@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2027-01",
+  "title": "公布 2026 年 12 月與全年營收",
+  "body": "依法要在 1 月 10 日前公布。前 11 個月已有新台幣 3.68 兆元，年增 99%，12 月只要超過 3,150 億元，全年就破 4 兆。",
+  "kind": "財報",
+  "pic": "calendar",
+  "sure": "確定",
+  "src": {
+   "title": "證券交易法第 36 條",
+   "publisher": "全國法規資料庫",
+   "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0400001&flno=36",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-Q1",
+  "title": "Vera Rubin 機櫃開始放量出貨",
+  "body": "輝達新一代 AI 機櫃，第三季底試產、第四季小量出貨。公司說較大幅的出貨成長落在這一季。",
+  "kind": "產品",
+  "pic": "datacenter",
+  "sure": "預計",
+  "src": {
+   "title": "廣達Vera Rubin明年Q1放量，ASIC伺服器倍增",
+   "publisher": "MoneyDJ 理財網",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0378ea71-bf05-4769-891b-65aa4d1c2556",
+   "date": "2026-10-16"
+  }
+ },
+ {
+  "date": "2027-Q1",
+  "title": "公布 2026 全年財報與股利",
+  "body": "法定期限是 3 月 31 日，去年在 2 月 26 日公布。看毛利率能否守住 4.75%，公司預告第四季會略低。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "預計",
+  "src": {
+   "title": "證券交易法第 36 條",
+   "publisher": "全國法規資料庫",
+   "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0400001&flno=36",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-Q2",
+  "title": "召開年度股東會",
+  "body": "法規要求 6 月底前開完，去年是 5 月 29 日。日期要等董事會公告，股東會會報告盈餘與股利。",
+  "kind": "活動",
+  "pic": "mic",
+  "sure": "預計",
+  "src": {
+   "title": "證券交易法第 36 條",
+   "publisher": "全國法規資料庫",
+   "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0400001&flno=36",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-Q2",
+  "title": "公布第一季財報",
+  "body": "法定期限是 5 月 15 日。Vera Rubin 放量後的第一份成績單，可看營收與墊款各增加多少。",
+  "kind": "財報",
+  "pic": "document",
+  "sure": "預計",
+  "src": {
+   "title": "證券交易法第 36 條",
+   "publisher": "全國法規資料庫",
+   "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0400001&flno=36",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-09-16",
+  "title": "10 億美元可轉債滿三年",
+  "body": "從這天起，股價若 30 天內有 20 天高過轉換價三成，公司就能提前贖回。這批零利率債 2029 年到期。",
+  "kind": "交易",
+  "pic": "contract",
+  "sure": "確定",
+  "src": {
+   "title": "2025 Annual Report（英文版）：3.2 公司債發行狀況",
+   "publisher": "廣達（證交所電子書）",
+   "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2382&year=115&mtype=F&",
+   "date": "2026-05-08"
+  }
+ },
+ {
+  "date": "2027-H2",
+  "title": "更多客戶改為自己買 GPU",
+  "body": "公司說上半年仍以廣達先買再賣為主，之後會有更多專案改由客戶供料，營收認列變少，墊款也變少。",
+  "kind": "交易",
+  "pic": "gpu",
+  "sure": "預計",
+  "src": {
+   "title": "【廣達法說會重點內容備忘錄】未來展望趨勢 20261111",
+   "publisher": "富果直送",
+   "url": "https://blog.fugle.tw/post/earnings-call-2382-2026-11-11",
+   "date": "2026-11-11"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "筆電占營收首度降到個位數",
+  "body": "起家的筆電生意，出貨預估再減近一成；伺服器占比則升到 85% 至 90%。",
+  "kind": "產品",
+  "pic": "laptop",
+  "sure": "預計",
+  "src": {
+   "title": "【廣達法說會重點內容備忘錄】未來展望趨勢 20261111",
+   "publisher": "富果直送",
+   "url": "https://blog.fugle.tw/post/earnings-call-2382-2026-11-11",
+   "date": "2026-11-11"
+  }
+ },
+ {
+  "date": "2028",
+  "title": "越南二廠啟用",
+  "body": "投資加倍到 2.4 億美元。兩座廠合計一年可做 900 萬台電腦，是現在的兩倍。",
+  "kind": "基礎建設",
+  "pic": "factory",
+  "sure": "預計",
+  "src": {
+   "title": "Taiwan's Quanta Computer doubles investment in Vietnam to $240M",
+   "publisher": "TNGlobal",
+   "url": "https://technode.global/2026/05/27/taiwans-quanta-computer-doubles-investment-in-vietnam-to-240m/",
+   "date": "2026-05-27"
+  }
+ }
+]

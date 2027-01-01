@@ -1,0 +1,1065 @@
+{
+  "slug": "quanta",
+  "sites": {
+    "intro": "總部和研發在桃園龜山。筆電多在中國的重慶、上海與越南組裝，主機板重心移到泰國，AI 機櫃的最後組裝與測試集中在美國加州和田納西州。海外多半租現成廠房再改裝，很少自己買地蓋廠。",
+    "items": [
+      {
+        "name": "廣達總部與研究院",
+        "city": "桃園龜山",
+        "country": "台灣",
+        "lat": 25.045,
+        "lng": 121.385,
+        "kind": "總部",
+        "body": "2005 年啟用廣達研究院。今周刊 2006 年報導，總部約 3,000 人，其中逾 2,000 人是研發工程師。",
+        "src": [
+          "xms",
+          "xbt"
+        ]
+      },
+      {
+        "name": "台灣製造城（QTMC）",
+        "city": "桃園龜山",
+        "country": "台灣",
+        "lat": 25.05,
+        "lng": 121.39,
+        "kind": "生產",
+        "body": "2021 年啟用第三座廠。現在留高階與研發用產線，擴產已轉往海外。",
+        "src": [
+          "xms",
+          "xmm"
+        ]
+      },
+      {
+        "name": "上海製造城（QSMC）",
+        "city": "上海松江",
+        "country": "中國",
+        "lat": 31.01,
+        "lng": 121.24,
+        "kind": "生產",
+        "body": "2000 年設立，是第一座中國工廠。2021 年用電 4.6 億度，是當時用電最多的廠區。",
+        "src": [
+          "xms",
+          "xe21"
+        ]
+      },
+      {
+        "name": "重慶製造城（QCMC）",
+        "city": "重慶沙坪壩",
+        "country": "中國",
+        "lat": 29.6,
+        "lng": 106.37,
+        "kind": "生產",
+        "body": "2010 年設立，位於西永綜合保稅區，是集團第三座製造基地。2021 年用電 2.5 億度。",
+        "src": [
+          "xms",
+          "xe21"
+        ]
+      },
+      {
+        "name": "泰國廠（QMB）",
+        "city": "春武里",
+        "country": "泰國",
+        "lat": 13.31,
+        "lng": 101.11,
+        "kind": "生產",
+        "body": "2019 年投資 10 億泰銖，用舊廠改建。《鏡週刊》稱它已超過林口，成為集團最大的主機板與準系統基地。",
+        "src": [
+          "xbn19",
+          "xmm",
+          "xe21"
+        ]
+      },
+      {
+        "name": "越南廠（QMH）",
+        "city": "寧平省（原南定省）",
+        "country": "越南",
+        "lat": 20.45,
+        "lng": 106.12,
+        "kind": "生產",
+        "body": "2024 年投產，一年可做約 450 萬台電腦。投資額加倍到 2.4 億美元，二廠預計 2028 年啟用。",
+        "src": [
+          "xvn"
+        ]
+      },
+      {
+        "name": "弗利蒙廠區",
+        "city": "加州弗利蒙",
+        "country": "美國",
+        "lat": 37.49,
+        "lng": -121.94,
+        "kind": "生產",
+        "body": "AI 機櫃組裝與測試重鎮。電力公司接電要等數年，改用燃料電池自己發電。",
+        "src": [
+          "xbl1",
+          "xmm"
+        ]
+      },
+      {
+        "name": "紐華克廠",
+        "city": "加州紐華克",
+        "country": "美國",
+        "lat": 37.52,
+        "lng": -122.04,
+        "kind": "生產",
+        "body": "2026 年 9 月租下，約 1.85 萬平方公尺，租期 126 個月，金額約 4,638 萬美元，做 AI 伺服器。",
+        "src": [
+          "xct05"
+        ]
+      },
+      {
+        "name": "田納西廠（QMN）",
+        "city": "田納西州 La Vergne",
+        "country": "美國",
+        "lat": 36.02,
+        "lng": -86.58,
+        "kind": "生產",
+        "body": "納許維爾近郊。2026 年 11 月再租約 2.3 萬平方公尺，擴充 AI 伺服器後段組裝。",
+        "src": [
+          "xmdj"
+        ]
+      },
+      {
+        "name": "蒙特雷廠（QMMC）",
+        "city": "蒙特雷",
+        "country": "墨西哥",
+        "lat": 25.72,
+        "lng": -100.25,
+        "kind": "生產",
+        "body": "墨西哥總部所在地。2023 年州長宣布擴建案，金額 10 億美元；2026 年也列入伺服器擴產地點。",
+        "src": [
+          "xmx",
+          "xct12"
+        ]
+      },
+      {
+        "name": "于利希廠（QCG）",
+        "city": "于利希",
+        "country": "德國",
+        "lat": 50.95,
+        "lng": 6.36,
+        "kind": "生產",
+        "body": "2024 年簽約承租 2.25 萬平方公尺新廠。德國是車用電子兩大產地之一，2026 年增資 1,950 萬歐元。",
+        "src": [
+          "xde",
+          "xct28"
+        ]
+      },
+      {
+        "name": "雲達聖荷西方案中心",
+        "city": "加州聖荷西",
+        "country": "美國",
+        "lat": 37.39,
+        "lng": -121.93,
+        "kind": "辦公室",
+        "body": "2015 年 11 月開幕，向網路服務商與企業客戶展示伺服器和雲端方案。",
+        "src": [
+          "xwq",
+          "xe16"
+        ]
+      },
+      {
+        "name": "東京辦公室",
+        "city": "東京",
+        "country": "日本",
+        "lat": 35.68,
+        "lng": 139.76,
+        "kind": "辦公室",
+        "body": "日本的銷售與技術支援據點，韓國首爾、新加坡也有類似辦公室。",
+        "src": [
+          "xe241",
+          "xe21"
+        ]
+      }
+    ]
+  },
+  "tech": [
+    {
+      "name": "薄型筆電的堆疊與散熱",
+      "tag": "機構與散熱設計",
+      "lead": "筆電愈薄，裡面愈像拼圖：主機板、電池、風扇都要搶位置，還得把熱送出去。",
+      "body": "筆電要薄，零件就不能疊高，只能攤平。電池常切成好幾片，填滿主機板旁邊的空位；iFixit 拆開 2022 年的 MacBook Air，裡面就是四片電池加一塊小主機板。剩下的難題是熱。處理器的熱先傳到熱導管或均熱板，帶到散熱片，再由薄風扇從後方吹出去；沒有風扇的機種只靠石墨片把熱攤開。機殼愈薄，能散的熱愈少，廠商就得調低晶片功率，效能也跟著打折。",
+      "why": "廣達 2025 年做了 4,650 萬台筆電，蘋果的 MacBook Air 也出自它手。年報把散熱技術、設計整合與量產規模列為筆電的競爭重點。",
+      "diagram": null,
+      "src": [
+        "xifx",
+        "xrog",
+        "xwen",
+        "xar"
+      ]
+    },
+    {
+      "name": "燃料電池微電網",
+      "tag": "工廠供電",
+      "lead": "電力公司接不了那麼多電，工廠就在自家門口擺燃料電池，用天然氣自己發。",
+      "body": "AI 機櫃出廠前要像在機房裡一樣通電全速跑，新一代機櫃測得更久、吃電更凶。加州弗利蒙廠擴建時，當地電力公司說要好幾年才能供足電。廣達改裝 Bloom Energy 的燃料電池：燃料和空氣從兩側進入三層薄片，氧離子穿過中間的電解質和燃料反應，直接產生電，過程沒有燃燒。整套系統不接公用電網，24 小時供電。缺點是仍會排碳，也得穩定買到天然氣。",
+      "why": "公司說申請百萬瓦級用電要等 18 到 36 個月，先有電才能先交貨。《鏡週刊》報導，廣達 2026 年又花 5.02 億美元買三套，主要給加州廠。",
+      "diagram": {
+        "type": "flow",
+        "title": "天然氣怎麼變成測試機櫃的電",
+        "steps": [
+          {
+            "icon": "pipeline",
+            "label": "天然氣",
+            "note": "從管線送進工廠"
+          },
+          {
+            "icon": "battery",
+            "label": "燃料電池",
+            "note": "氧離子和燃料反應，不燃燒"
+          },
+          {
+            "icon": "bolt",
+            "label": "廠內電網",
+            "note": "不接公用電網，自己供電"
+          },
+          {
+            "icon": "server",
+            "label": "測試機櫃",
+            "note": "通電全速跑，確認沒問題"
+          }
+        ],
+        "loop": false
+      },
+      "src": [
+        "xbl1",
+        "xbl2",
+        "xbl3",
+        "xuab",
+        "xmm"
+      ]
+    },
+    {
+      "name": "側掛式液冷機櫃",
+      "tag": "資料中心散熱",
+      "lead": "機房沒有冷卻水管也能用液冷：在伺服器旁邊掛一座櫃子，負責把熱吹走。",
+      "body": "AI 晶片太熱，光靠風吹不夠，要用液體貼著晶片帶走熱。多數舊機房只有冷氣，沒有冷卻水管。雲達的 QoolRack Sidecar 是一座和伺服器機櫃並排的櫃子：幫浦把冷卻液送進伺服器的水冷板，吸熱後流回側櫃的散熱排，由 14 個風扇把熱吹到空氣裡，液體變涼再送回去。感測器盯著壓力、流量與漏液。限制是一座約能處理 70 kW，新一代 AI 機櫃卻走向 250 kW；熱最後也還是得靠機房冷氣排走。",
+      "why": "客戶不用先花錢改建機房，就能把舊機房升級成能放 AI 伺服器的地方。年報說這套產品已能量產。",
+      "diagram": {
+        "type": "compare",
+        "title": "舊機房怎麼裝 AI 伺服器",
+        "left": {
+          "title": "一般液冷",
+          "icon": "waterpipe",
+          "points": [
+            "機房要先接冷卻水管",
+            "熱由水帶到室外排掉",
+            "散熱量大，改建花時間"
+          ]
+        },
+        "right": {
+          "title": "側掛式液冷",
+          "icon": "fan",
+          "points": [
+            "不必改水管，櫃子並排就能用",
+            "14 個風扇把熱吹進空氣",
+            "一座約處理 70 kW"
+          ]
+        }
+      },
+      "src": [
+        "xqp",
+        "xq25",
+        "xar",
+        "xmv"
+      ]
+    }
+  ],
+  "benefits": {
+    "intro": "以下多半是台灣總部員工的制度，海外廠區依當地法規另訂。數字取自 2023 與 2024 年永續報告書。",
+    "items": [
+      {
+        "cat": "育兒與家庭",
+        "title": "全薪產假與陪產假",
+        "value": "8 週／7 天",
+        "body": "台灣女性員工產假 8 週、男性陪產假 7 天，都是全薪。上海與重慶廠產假 198 天。",
+        "src": [
+          "xe244"
+        ]
+      },
+      {
+        "cat": "育兒與家庭",
+        "title": "哺乳室",
+        "value": "28 間",
+        "body": "台灣 11 間、上海 10 間，其餘在墨西哥、泰國與越南廠。",
+        "src": [
+          "xe244"
+        ]
+      },
+      {
+        "cat": "工作方式",
+        "title": "彈性上下班",
+        "value": "7:00–9:00",
+        "body": "台灣總部 2024 年起，早上 7 點到 9 點之間到班，下午 4 點到 6 點之間離開。",
+        "src": [
+          "xe244"
+        ]
+      },
+      {
+        "cat": "股票與退休",
+        "title": "員工紅利",
+        "value": "57.5 億元",
+        "body": "2024 年獲利提撥的員工紅利總額，單位是新台幣，約 1.8 億美元。另有年終與三節獎金。",
+        "src": [
+          "xe241",
+          "xhr",
+          "xfed"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "團體保險",
+        "value": null,
+        "body": "法定社會保險之外，公司另保壽險、住院、重大疾病與意外險。",
+        "src": [
+          "xe244"
+        ]
+      },
+      {
+        "cat": "醫療與保險",
+        "title": "年度健康檢查",
+        "value": "94%",
+        "body": "台灣廠區 2023 年有 9,147 人參加，達成率 94%。另有心理諮詢服務，一年用了 325 人次。",
+        "src": [
+          "xe23"
+        ]
+      },
+      {
+        "cat": "其他",
+        "title": "台灣廠區健身房",
+        "value": "每月 8,281 人次",
+        "body": "2024 年平均使用量。公司有 16 個健康類社團，台灣約 800 人參加。",
+        "src": [
+          "xe244"
+        ]
+      },
+      {
+        "cat": "員工優惠",
+        "title": "自選福利點數",
+        "value": null,
+        "body": "每年發放點數，員工自己決定要換餐廳票券、電影優惠券還是機票。",
+        "src": [
+          "xhr"
+        ]
+      },
+      {
+        "cat": "學習成長",
+        "title": "全職員工受訓時數",
+        "value": "141 萬小時",
+        "body": "2024 年全球合計，平均每人約 23 小時，全公司有 1,523 位內部講師。",
+        "src": [
+          "xe244",
+          "xe241"
+        ]
+      }
+    ]
+  },
+  "competitors": [
+    {
+      "name": "鴻海",
+      "country": "台灣",
+      "field": "AI 伺服器整櫃",
+      "body": "2025 年輝達整櫃出貨排第一，市占 42%。集邦估 2026 年降到 30.5%，被廣達超過。",
+      "metric": {
+        "label": "2026 年輝達整櫃市占預估",
+        "value": "30.5%（廣達 36%）"
+      },
+      "src": [
+        "xtf"
+      ]
+    },
+    {
+      "name": "緯創",
+      "country": "台灣",
+      "field": "AI 伺服器與筆電",
+      "body": "2025 年營收新台幣 2.19 兆元，年增 108%，超過廣達的 2.12 兆元。輝達整櫃市占排第三。",
+      "metric": {
+        "label": "2026 年輝達整櫃市占預估",
+        "value": "22%"
+      },
+      "src": [
+        "xu25",
+        "xtf"
+      ]
+    },
+    {
+      "name": "緯穎",
+      "country": "台灣",
+      "field": "雲端客製伺服器",
+      "body": "同樣直接供貨給大型雲端公司，以客製晶片伺服器見長。營收約是廣達的四成，營業利益率較高。",
+      "metric": {
+        "label": "2026 Q3 營業利益率",
+        "value": "7.5%（廣達 2.9%）"
+      },
+      "src": [
+        "xwy",
+        "xq3"
+      ]
+    },
+    {
+      "name": "仁寶",
+      "country": "台灣",
+      "field": "筆電代工",
+      "body": "2025 年筆電出貨僅次於廣達，年減 13%。2026 年初說要在美國新廠生產 AI 機櫃，降低對筆電的依賴。",
+      "metric": {
+        "label": "2025 年筆電出貨",
+        "value": "2,800 萬台"
+      },
+      "src": [
+        "xu26",
+        "xct12"
+      ]
+    },
+    {
+      "name": "英業達",
+      "country": "台灣",
+      "field": "伺服器與筆電",
+      "body": "伺服器主機板與筆電兩邊都和廣達競爭，2026 年資本支出加倍，擴充台灣、美國、墨西哥、泰國產能。",
+      "metric": {
+        "label": "2025 年營收",
+        "value": "222 億美元"
+      },
+      "src": [
+        "xu26",
+        "xct12",
+        "xfed"
+      ]
+    },
+    {
+      "name": "和碩",
+      "country": "台灣",
+      "field": "AI 伺服器與消費電子",
+      "body": "投入 AI 伺服器三年，已出貨輝達 GB200、GB300 機櫃，2026 年計畫加做客製晶片伺服器。",
+      "metric": {
+        "label": "2025 年營收",
+        "value": "358 億美元"
+      },
+      "src": [
+        "xu26",
+        "xct12",
+        "xfed"
+      ]
+    }
+  ],
+  "owners": {
+    "intro": "創辦人林百里說了算：他個人持股 10.8%，加上由他擔任董事長的千宇投資，合計約 25.6%。一股一票，沒有特別投票權股份。比例以 2026 年 3 月底為準，7 月發行新股後，原股東持股約稀釋 6%。",
+    "asOf": "2026-03-31",
+    "items": [
+      {
+        "name": "千宇投資",
+        "type": "公司",
+        "pct": 14.82,
+        "note": "林百里擔任董事長"
+      },
+      {
+        "name": "林百里",
+        "type": "創辦人",
+        "pct": 10.76,
+        "note": "董事長"
+      },
+      {
+        "name": "國泰人壽",
+        "type": "機構",
+        "pct": 2.54,
+        "note": null
+      },
+      {
+        "name": "梁次震",
+        "type": "創辦人",
+        "pct": 2.14,
+        "note": "副董事長兼總經理"
+      },
+      {
+        "name": "元大台灣高股息 ETF",
+        "type": "機構",
+        "pct": 2,
+        "note": "股票代號 0056"
+      },
+      {
+        "name": "富邦人壽",
+        "type": "機構",
+        "pct": 1.79,
+        "note": null
+      },
+      {
+        "name": "新制勞工退休基金",
+        "type": "政府",
+        "pct": 1.47,
+        "note": "台灣勞工的退休金"
+      },
+      {
+        "name": "元大台灣卓越 50 ETF",
+        "type": "機構",
+        "pct": 1.31,
+        "note": "股票代號 0050"
+      }
+    ],
+    "src": [
+      "xar",
+      "xzh",
+      "xgdr"
+    ]
+  },
+  "capital": {
+    "intro": "研發一直比蓋廠花得多：2025 年研發約 12 億美元，資本支出不到 5 億美元，因為海外廠房多半用租的。最大的一筆是股利，2025 年付出 16 億美元，約是前一年獲利的 84%。",
+    "rows": [
+      {
+        "fy": "FY2021",
+        "rnd": null,
+        "capex": 4.1,
+        "buyback": null,
+        "dividend": 7.2
+      },
+      {
+        "fy": "FY2022",
+        "rnd": 7.1,
+        "capex": 5.7,
+        "buyback": null,
+        "dividend": 8.7
+      },
+      {
+        "fy": "FY2023",
+        "rnd": 7.5,
+        "capex": 2.8,
+        "buyback": null,
+        "dividend": 7.6
+      },
+      {
+        "fy": "FY2024",
+        "rnd": 9,
+        "capex": 4.1,
+        "buyback": null,
+        "dividend": 10.8
+      },
+      {
+        "fy": "FY2025",
+        "rnd": 11.9,
+        "capex": 4.7,
+        "buyback": null,
+        "dividend": 16.1
+      }
+    ],
+    "note": "由新台幣按各年平均匯率換算。資本支出是取得不動產、廠房及設備的現金支出，不含租金；股利是當年實付，對應前一年獲利。2021 年研發費用沒有查到；現金流量表沒有單獨列出買回自家股票。2026 年前三季資本支出已達新台幣 346 億元，約 11 億美元，2027 年規劃 400 億至 450 億元。",
+    "src": [
+      "xsac",
+      "xar",
+      "xrd",
+      "xua2",
+      "xuab",
+      "xfed"
+    ]
+  },
+  "deals": [
+    {
+      "year": "2006",
+      "name": "廣輝電子併入友達",
+      "value": 22,
+      "body": "廣達轉投資的面板廠，以 3.5 股換 1 股併給友達，當時媒體估值約 22 億美元。",
+      "src": [
+        "xauo",
+        "xauv"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "Quantinuum",
+      "value": 0.5,
+      "body": "漢威聯合旗下的量子電腦公司，廣達買下約 0.49% 股權。",
+      "src": [
+        "xqt"
+      ]
+    },
+    {
+      "year": "2025",
+      "name": "Rigetti",
+      "value": 0.35,
+      "body": "美國超導量子電腦公司，每股 11.59 美元入股，雙方一起開發量子電腦硬體。",
+      "src": [
+        "xrg"
+      ]
+    },
+    {
+      "year": "2026",
+      "name": "Pasqal",
+      "value": 0.29,
+      "body": "法國中性原子量子電腦新創，參與增資約 2,500 萬歐元。",
+      "src": [
+        "xpas",
+        "xfed"
+      ]
+    },
+    {
+      "year": "2024",
+      "name": "Vuzix",
+      "value": 0.2,
+      "body": "美國智慧眼鏡公司，分三階段投資，共同開發光波導與 AI 眼鏡。",
+      "src": [
+        "xvz"
+      ]
+    },
+    {
+      "year": "2006",
+      "name": "鼎天國際",
+      "value": null,
+      "body": "做 GPS 模組的公司，以換股方式納入集團，交易金額查不到。",
+      "src": [
+        "xms",
+        "xzh"
+      ]
+    }
+  ],
+  "footprint": {
+    "intro": "AI 機櫃出貨前要通電測試，產能愈大用電愈多。公司靠買綠電壓低排放，但 2025 年排放量仍大幅上升。",
+    "items": [
+      {
+        "label": "2024 年用電量",
+        "value": "9.02 億度",
+        "note": "比 2023 年多 5.6%",
+        "src": [
+          "xe243"
+        ]
+      },
+      {
+        "label": "2024 年再生電力占比",
+        "value": "47.5%",
+        "note": "2022 年是 25.9%",
+        "src": [
+          "xe243"
+        ]
+      },
+      {
+        "label": "2025 年直接與用電排放",
+        "value": "41.7 萬公噸",
+        "note": "年增 51%，尚待最終查證",
+        "src": [
+          "xar"
+        ]
+      },
+      {
+        "label": "2024 年用水量",
+        "value": "474 萬噸",
+        "note": "比 2021 年少 17%",
+        "src": [
+          "xe243"
+        ]
+      },
+      {
+        "label": "2030 年減碳目標",
+        "value": "減少 42%",
+        "note": "直接與用電排放，以 2022 年為基準",
+        "src": [
+          "xe243"
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "營收翻倍，毛利率為什麼反而下降？",
+      "a": "因為晶片的錢也算進營收。舉例：廣達花 80 元買零件，加工 15 元，整櫃賣 100 元，毛利 5 元，毛利率 5%。如果改由客戶自己買零件，廣達只收 20 元、成本 15 元，一樣賺 5 元，毛利率卻變成 25%。公司正和客戶談第二種做法，也能少墊錢，但 2027 年上半年仍以第一種為主。",
+      "src": [
+        "xpk",
+        "xfug"
+      ]
+    },
+    {
+      "q": "廣達和美股的 Quanta Services 是同一家嗎？",
+      "a": "不是，兩家沒有關係，只是英文名字都有 Quanta。Quanta Services 總部在美國休士頓，1997 年成立，做電網、管線與通訊工程，在紐約證交所掛牌，代號 PWR。台灣的廣達電腦英文是 Quanta Computer，1988 年成立，代號 2382，做伺服器與筆電。",
+      "src": [
+        "xqs",
+        "xar"
+      ]
+    },
+    {
+      "q": "我用的筆電可能是廣達做的嗎？",
+      "a": "機會不小。2025 年全球筆電出貨約 1.83 億台，廣達做了 4,650 萬台，換算下來大約每四台就有一台。客戶包括蘋果、惠普、華碩、宏碁，機身上只會看到品牌商的名字。同一個型號也可能分給好幾家代工廠，光看外觀分不出來。",
+      "src": [
+        "xar",
+        "xvn"
+      ]
+    },
+    {
+      "q": "廣達缺產能，為什麼不買廠房？",
+      "a": "它差點就買了。2026 年 7 月董事會通過花新台幣 197 億元買友達華亞廠，10 月因廠房規格和交付時間談不攏而取消。公司說海外擴產向來以租廠房為主，再花錢改裝與拉電。現在卡住的是電：新機櫃測試更久、更耗電，百萬瓦級用電從申請到完工要 18 到 36 個月。",
+      "src": [
+        "xuab",
+        "xspil"
+      ]
+    }
+  ],
+  "trivia": [
+    {
+      "title": "想買的廠，本來就是它的",
+      "body": "友達華亞的兩座面板廠原屬廣達轉投資的廣輝，2006 年併給友達。20 年後廣達想買回來做 AI 伺服器，結果沒談成，最後賣給矽品。",
+      "src": [
+        "xuau",
+        "xspil"
+      ]
+    },
+    {
+      "title": "七百億元搶一萬張股票",
+      "body": "1999 年 1 月上市前公開申購，每股 375 元，湧入約新台幣 700 億元。當時有人喊價 800 元，林百里說他不太認同「新股王」的稱呼。",
+      "src": [
+        "xb98"
+      ]
+    },
+    {
+      "title": "替全世界學童做百元筆電",
+      "body": "2007 年量產的 XO 筆電目標價 100 美元，沒有硬碟，可以用手搖、腳踩或太陽能充電，由廣達常熟廠生產。",
+      "src": [
+        "xolp"
+      ]
+    },
+    {
+      "title": "名字留在美國專利判例裡",
+      "body": "2008 年的「廣達訴 LG」案由美國最高法院一致裁定，確立買到合法授權的零件後，專利權人不能再向買家收第二次錢。",
+      "src": [
+        "xjolt"
+      ]
+    },
+    {
+      "title": "董事長信奉「烏龜哲學」",
+      "body": "林百里 1 歲隨父母從上海逃到香港，在貧民窟長大，考上台大電機系。他用烏龜形容自己的經營方式：低調、踏實、堅持到底。",
+      "src": [
+        "xcna"
+      ]
+    }
+  ],
+  "sources": {
+    "xar": {
+      "title": "2025 Annual Report（英文版，檔名 2025_2382_20260529FE4）",
+      "publisher": "廣達（證交所電子書）",
+      "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2382&year=115&mtype=F&",
+      "date": "2026-05-08"
+    },
+    "xq3": {
+      "title": "FY2026 Q3 Financial Results",
+      "publisher": "廣達（公開資訊觀測站）",
+      "url": "https://mopsov.twse.com.tw/nas/STR/238220261111E001.pdf",
+      "date": "2026-11-11"
+    },
+    "xfed": {
+      "title": "Foreign Exchange Rates H.10: Taiwan, Historical Rates",
+      "publisher": "美國聯準會",
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ta.htm",
+      "date": "2026-12-28"
+    },
+    "xms": {
+      "title": "Key Milestones",
+      "publisher": "廣達",
+      "url": "https://www.quantatw.com/quanta/english/about/Key_Milestone.aspx",
+      "date": null
+    },
+    "xbt": {
+      "title": "林百里用最頂級的設備犒賞廣達人",
+      "publisher": "今周刊",
+      "url": "https://www.businesstoday.com.tw/article/category/183015/post/200609210010/",
+      "date": "2006-09-21"
+    },
+    "xe16": {
+      "title": "2016 企業社會責任報告書",
+      "publisher": "廣達",
+      "url": "https://www.quantatw.com/Quanta/ESG/CH/CSR2016.pdf",
+      "date": "2017"
+    },
+    "xe21": {
+      "title": "2021 廣達永續報告書",
+      "publisher": "廣達",
+      "url": "https://www.quantatw.com/Quanta/ESG/CH/Quanta_ESG_CN_2021.pdf",
+      "date": "2022"
+    },
+    "xe241": {
+      "title": "2024 永續報告書：公司概況",
+      "publisher": "廣達",
+      "url": "https://www.quantatw.com/Quanta/chinese/esg/ESG2024/ch01.html",
+      "date": "2025"
+    },
+    "xe243": {
+      "title": "2024 Sustainability Report: Sustainable Environment",
+      "publisher": "廣達",
+      "url": "https://www.quantatw.com/Quanta/english/esg/ESG2024/ch03.html",
+      "date": "2025"
+    },
+    "xe244": {
+      "title": "2024 永續報告書：安心職場",
+      "publisher": "廣達",
+      "url": "https://www.quantatw.com/Quanta/chinese/esg/ESG2024/ch04.html",
+      "date": "2025"
+    },
+    "xe23": {
+      "title": "2023 永續報告書：人力與福利章節",
+      "publisher": "廣達",
+      "url": "https://www.quantatw.com/Quanta/chinese/esg/ESG2023/ch04.html",
+      "date": "2024"
+    },
+    "xhr": {
+      "title": "廣達 Q&A",
+      "publisher": "廣達電腦人才招募網站",
+      "url": "https://hr.quantatw.com/webrecruit/4-6-QA.html",
+      "date": null
+    },
+    "xbn19": {
+      "title": "【獨家】6年情成追憶！廣達將結束Apple Watch業務，轉身擁抱Google智慧音箱",
+      "publisher": "數位時代",
+      "url": "https://www.bnext.com.tw/article/55052/quanta-stop-applewatch-order-turn-to-make-google-home",
+      "date": "2019-10-09"
+    },
+    "xmm": {
+      "title": "廣達AI大噴發2／美國、泰國兩地大擴產 揭廣達海外佈局算盤",
+      "publisher": "鏡週刊",
+      "url": "https://www.mirrormedia.mg/story/20260421fin004",
+      "date": "2026-04-21"
+    },
+    "xvn": {
+      "title": "Taiwan's Quanta Computer doubles investment in Vietnam to $240M",
+      "publisher": "TNGlobal",
+      "url": "https://technode.global/2026/05/27/taiwans-quanta-computer-doubles-investment-in-vietnam-to-240m/",
+      "date": "2026-05-27"
+    },
+    "xct05": {
+      "title": "AI基建錢潮不停！廣達砸14.77億元租美國廠",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260905700068-439901",
+      "date": "2026-09-05"
+    },
+    "xmdj": {
+      "title": "廣達續擴美國AI伺服器產能，明年資本支出穩高檔",
+      "publisher": "MoneyDJ 理財網",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=3d947ad3-662e-4fcf-8973-622ea2faa3e5",
+      "date": "2026-11-20"
+    },
+    "xmv": {
+      "title": "廣達Vera Rubin明年Q1放量，ASIC伺服器倍增",
+      "publisher": "MoneyDJ 理財網",
+      "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0378ea71-bf05-4769-891b-65aa4d1c2556",
+      "date": "2026-10-16"
+    },
+    "xmx": {
+      "title": "廣達證實墨西哥投資計畫，將依客戶需求逐步推進",
+      "publisher": "科技新報",
+      "url": "https://finance.technews.tw/2023/05/24/quanta-confirms-investment-plans-in-mexico/",
+      "date": "2023-05-24"
+    },
+    "xct12": {
+      "title": "AI狂潮續燒》2026台廠迎史詩級大年 AI伺服器大趨勢一次看",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260212700014-430502",
+      "date": "2026-02-12"
+    },
+    "xde": {
+      "title": "CTP leases 22,500 sqm to Quanta Computer in Germany",
+      "publisher": "Property Magazine International",
+      "url": "https://www.property-magazine.eu/ctp-leases-22-500-sqm-to-quanta-computer-in-germany-67009.html",
+      "date": "2024-04-16"
+    },
+    "xct28": {
+      "title": "特斯拉FSD叩關歐陸 廣達、和碩、亞光搶先機",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20261228700058-430502",
+      "date": "2026-12-28"
+    },
+    "xwq": {
+      "title": "Quanta Cloud Technology",
+      "publisher": "維基百科",
+      "url": "https://en.wikipedia.org/wiki/Quanta_Cloud_Technology",
+      "date": null
+    },
+    "xifx": {
+      "title": "M2 MacBook Air Teardown: Apple Forgot the Heatsink?",
+      "publisher": "iFixit",
+      "url": "https://www.ifixit.com/News/62674/m2-macbook-air-teardown-apple-forgot-the-heatsink",
+      "date": "2022-07-19"
+    },
+    "xrog": {
+      "title": "How does ROG keep its Zephyrus laptops cool when they're so thin?",
+      "publisher": "華碩 ROG",
+      "url": "https://rog.asus.com/articles/how-does-rog-keep-its-zephyrus-laptops-cool-when-theyre-so-thin/",
+      "date": "2026"
+    },
+    "xwen": {
+      "title": "Quanta Computer",
+      "publisher": "維基百科",
+      "url": "https://en.wikipedia.org/wiki/Quanta_Computer",
+      "date": null
+    },
+    "xbl1": {
+      "title": "Bloom Energy and Quanta Computer Forge Transformative Partnership to Power Silicon Valley's AI Revolution",
+      "publisher": "Bloom Energy",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-and-quanta-computer-forge-transformative-partnership-to-power-silicon-valleys-ai-revolution/",
+      "date": "2024-04-29"
+    },
+    "xbl2": {
+      "title": "Bloom Energy and Quanta Computer Expand Partnership to Power AI Revolution",
+      "publisher": "Bloom Energy",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-and-quanta-computer-expand-partnership-to-power-ai-revolution/",
+      "date": "2024-11-07"
+    },
+    "xbl3": {
+      "title": "Technology",
+      "publisher": "Bloom Energy",
+      "url": "https://www.bloomenergy.com/technology/",
+      "date": null
+    },
+    "xuab": {
+      "title": "廣達(2382) 197 億元買廠案終止！AI 產能改由海外租廠接手",
+      "publisher": "優分析",
+      "url": "https://uanalyze.com.tw/articles/1923459069",
+      "date": "2026-11-11"
+    },
+    "xqp": {
+      "title": "QCT Product Portfolio",
+      "publisher": "雲達（QCT）",
+      "url": "https://go.qct.io/wp-content/uploads/2025/08/QCT-product-portfolio_v16_20250610s.pdf",
+      "date": "2025-06-10"
+    },
+    "xq25": {
+      "title": "QCT Showcases New Systems Accelerated by NVIDIA at GTC 2025",
+      "publisher": "雲達（QCT）",
+      "url": "https://www.qct.io/Press-Releases/index/PR/Server/QCT-Showcases-New-Systems-Accelerated-by-NVIDIA-at-GTC-2025/1/",
+      "date": "2025-03-18"
+    },
+    "xtf": {
+      "title": "集邦曝3家ODM業者吞近9成市占率",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260625700192-430502",
+      "date": "2026-06-25"
+    },
+    "xu25": {
+      "title": "緯創、廣達2025全年營收突破2兆元 同創歷史新高",
+      "publisher": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9253477",
+      "date": "2026-01-08"
+    },
+    "xu26": {
+      "title": "英業達2025年營收6911億元創新高 仁寶、和碩衰退",
+      "publisher": "經濟日報",
+      "url": "https://money.udn.com/money/story/5607/9255755",
+      "date": "2026-01-09"
+    },
+    "xwy": {
+      "title": "Wiwynn Reports Third Quarter 2026 Financial Results",
+      "publisher": "緯穎",
+      "url": "https://www.wiwynn.com/news/wiwynn-reports-third-quarter-2026-financial-results",
+      "date": "2026-11-09"
+    },
+    "xzh": {
+      "title": "廣達電腦",
+      "publisher": "維基百科",
+      "url": "https://zh.wikipedia.org/zh-tw/%E5%BB%A3%E9%81%94%E9%9B%BB%E8%85%A6",
+      "date": null
+    },
+    "xgdr": {
+      "title": "廣達海外GDR發行定價太低 引發投資銀行熱議",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7252/9662475",
+      "date": "2026-07-31"
+    },
+    "xsac": {
+      "title": "Quanta Computer Inc. Cash Flow Statement",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/tpe/2382/financials/cash-flow-statement/",
+      "date": null
+    },
+    "xrd": {
+      "title": "廣達AI不掉隊 研發砸250億元",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20240523700165-430502",
+      "date": "2024-05-23"
+    },
+    "xua2": {
+      "title": "〈廣達法說〉明年AI伺服器營收年增高雙位數 整體伺服器營收占比上看9成",
+      "publisher": "優分析／鉅亨網",
+      "url": "https://uanalyze.com.tw/articles/2061659022",
+      "date": "2026-11-11"
+    },
+    "xpas": {
+      "title": "廣達增泰國伺服器產能",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7253/9294805",
+      "date": "2026-01-29"
+    },
+    "xqt": {
+      "title": "Quanta Announces $50 Million Investment in Quantinuum's Series B Preferred Shares",
+      "publisher": "The Quantum Insider",
+      "url": "https://thequantuminsider.com/2025/08/13/quanta-announces-50-million-investment-in-quantinuums-series-b-preferred-shares/",
+      "date": "2025-08-13"
+    },
+    "xrg": {
+      "title": "Rigetti secures $35M investment from Quanta Computer",
+      "publisher": "Investing.com",
+      "url": "https://ng.investing.com/news/company-news/rigetti-secures-35m-investment-from-quanta-computer-93CH-1890799",
+      "date": "2025-04-30"
+    },
+    "xvz": {
+      "title": "廣達轉投資Vuzix國防接單告捷 在手訂單近1.2億元",
+      "publisher": "自由財經",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5679737",
+      "date": "2026-12-21"
+    },
+    "xauo": {
+      "title": "AUO Corporation to Merge Quanta Display",
+      "publisher": "友達",
+      "url": "https://auo.com/ja-JP/News_Archive/detail/news_IR_20060407",
+      "date": "2006-04-07"
+    },
+    "xauv": {
+      "title": "Taiwan LCD Firm Acquires Local Rival",
+      "publisher": "CDRinfo",
+      "url": "https://cdrinfo.com/d7/content/taiwan-lcd-firm-acquires-local-rival",
+      "date": "2006-04"
+    },
+    "xuau": {
+      "title": "時隔20年！友達華亞廠重回廣達集團懷抱",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7240/9657689",
+      "date": "2026-07-29"
+    },
+    "xspil": {
+      "title": "廣達退出、矽品接手，友達華亞廠 197 億元交易案再拍板",
+      "publisher": "科技新報",
+      "url": "https://finance.technews.tw/2026/11/27/auo-spil/",
+      "date": "2026-11-27"
+    },
+    "xpk": {
+      "title": "廣達營收破兆，為何還想讓客戶自己買 AI 機櫃零件？",
+      "publisher": "口袋學堂",
+      "url": "https://www.pocket.tw/school/articles/article-mwcxf765/",
+      "date": "2026-11-12"
+    },
+    "xfug": {
+      "title": "【廣達法說會重點內容備忘錄】未來展望趨勢 20261111",
+      "publisher": "富果直送",
+      "url": "https://blog.fugle.tw/post/earnings-call-2382-2026-11-11",
+      "date": "2026-11-11"
+    },
+    "xqs": {
+      "title": "Quanta Services",
+      "publisher": "維基百科",
+      "url": "https://en.wikipedia.org/wiki/Quanta_Services",
+      "date": null
+    },
+    "xolp": {
+      "title": "Chinese Plant Starts Mass Production of the $100 Laptop",
+      "publisher": "ASSEMBLY Magazine",
+      "url": "https://assemblymag.com/articles/print/85151-chinese-plant-starts-mass-production-of-the-100-laptop",
+      "date": "2007-11"
+    },
+    "xjolt": {
+      "title": "Quanta Computers, Inc. v. LG Electronics, Inc.: Supreme Court Reinvigorates Patent Exhaustion",
+      "publisher": "Harvard JOLT Digest",
+      "url": "https://jolt.law.harvard.edu/digest/quanta-computers-inc-v-lg-electronics-inc",
+      "date": "2008-06-13"
+    },
+    "xcna": {
+      "title": "廣達林百里成台灣首富 為AI再戰10年不輕言退休",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202307130338.aspx",
+      "date": "2023-07-13"
+    },
+    "xb98": {
+      "title": "叫我第一名！",
+      "publisher": "今周刊",
+      "url": "https://www.businesstoday.com.tw/article/category/154685/post/199812240015/",
+      "date": "1998-12-24"
+    }
+  }
+}

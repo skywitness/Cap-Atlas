@@ -1,0 +1,72 @@
+[
+ {
+  "date": "2027-02-09",
+  "title": "Altman 出席美國眾議院 AI 聽證會",
+  "body": "能源與商業委員會傳喚五家 AI 公司負責人，起因是資安疑慮升高，代理人擅闖事件可能被追問。",
+  "kind": "政策",
+  "pic": "mic",
+  "sure": "確定",
+  "src": {
+   "title": "AI industry leaders to testify before US Congress amid mounting security concerns",
+   "publisher": "Euronews",
+   "url": "https://euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns",
+   "date": "2026-12-30"
+  }
+ },
+ {
+  "date": "2027-03",
+  "title": "馬斯克旗下公司反壟斷案開庭",
+  "body": "X 與 xAI 一方告 OpenAI 的案子在德州由陪審團審理。蘋果原本也是被告，已和解退出。",
+  "kind": "法律",
+  "pic": "gavel",
+  "sure": "預計",
+  "src": {
+   "title": "Musk's Antitrust Suit Against Apple and OpenAI Set for Texas Jury Trial in March",
+   "publisher": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/16ad2eb1-1662-403d-8f6d-2f3e45838ad7",
+   "date": "2026-11-25"
+  }
+ },
+ {
+  "date": "2027-H1",
+  "title": "首款 Jony Ive 合作硬體可能出貨",
+  "body": "據報是沒有螢幕的智慧喇叭，最快 3、4 月出貨、價格逾 300 美元。公司尚未公布設計與日期。",
+  "kind": "產品",
+  "pic": "speaker",
+  "sure": "報導",
+  "src": {
+   "title": "OpenAI’s Jony Ive Device May Not Ship Until March or April 2027, Report Says",
+   "publisher": "Archyde",
+   "url": "https://www.archyde.com/openais-jony-ive-device-ship-until-march-april-2027/",
+   "date": "2026-12"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "倫敦首座永久辦公室啟用",
+  "body": "國王十字的新辦公室可坐 544 人，倫敦是公司 2023 年設立的第一個海外據點。",
+  "kind": "基礎建設",
+  "pic": "campus",
+  "sure": "預計",
+  "src": {
+   "title": "OpenAI signs lease for first permanent London office",
+   "publisher": "Property Week",
+   "url": "https://www.propertyweek.com/news/openai-signs-lease-for-first-permanent-london-office",
+   "date": "2026-04"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "股票上市時程受考驗",
+  "body": "Altman 說上市延到 2027 年。但《金融時報》報導一季燒掉 135 億美元，部分投資人懷疑趕不上。",
+  "kind": "交易",
+  "pic": "bell",
+  "sure": "報導",
+  "src": {
+   "title": "OpenAI burned $13.5B last quarter and trails Q4 revenue targets as investors doubt 2027 IPO",
+   "publisher": "StockAnalysis（引述《金融時報》）",
+   "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/",
+   "date": "2026-12-28"
+  }
+ }
+]

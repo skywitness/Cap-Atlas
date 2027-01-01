@@ -1,0 +1,128 @@
+[
+  {
+    "date": "2027-01",
+    "title": "公布 12 月與 2026 全年營收",
+    "body": "前 11 月已有新台幣 2,360.4 億元，和 2025 全年只差 0.7 億元，年營收確定再創新高。",
+    "kind": "財報",
+    "pic": "calendar",
+    "sure": "預計",
+    "src": {
+      "title": "電信三雄獲利大車拚！台灣大、中華電前11月EPS雙破5元",
+      "publisher": "旺得富理財網",
+      "url": "https://wantrich.chinatimes.com/news/20261211900053-420101",
+      "date": "2026-12-11"
+    }
+  },
+  {
+    "date": "2027-02-04",
+    "title": "公布 2026 年第四季財報",
+    "body": "日期是 Yahoo Finance 的估計，公司還沒公告。前一年同場公布了全年財測與 319 億元資本支出計畫。",
+    "kind": "財報",
+    "pic": "chart",
+    "sure": "報導",
+    "src": {
+      "title": "Chunghwa Telecom Co., Ltd. (CHT)",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CHT/",
+      "date": null
+    }
+  },
+  {
+    "date": "2027-Q1",
+    "title": "台灣第一顆專屬通訊衛星發射",
+    "body": "美國 Astranis 說這批衛星準備在第一季升空。中華電信原本預定 2026 年 8 月，已經延過。",
+    "kind": "產品",
+    "pic": "rocket",
+    "sure": "預計",
+    "src": {
+      "title": "Astranis Plans Dedicated Falcon 9 to Launch 6 MicroGEO Satellites",
+      "publisher": "Via Satellite",
+      "url": "https://www.satellitetoday.com/launch/2026/10/26/astranis-plans-dedicated-falcon-9-to-launch-6-microgeo-satellites/",
+      "date": "2026-10-26"
+    }
+  },
+  {
+    "date": "2027-H1",
+    "title": "召開年度股東會",
+    "body": "日期未定，往年在 5 月底到 6 月。2026 年那場開了 18 小時 28 分，員工股東為加薪與退休金輪番發言。",
+    "kind": "活動",
+    "pic": "hourglass",
+    "sure": "預計",
+    "src": {
+      "title": "史上最長！中華電信股東會「激戰18.5小時」戰到隔天創台股新紀錄",
+      "publisher": "ETtoday",
+      "url": "https://finance.ettoday.net/news/3174554",
+      "date": "2026-05-30"
+    }
+  },
+  {
+    "date": "2027-06-30",
+    "title": "5G A+ 免費體驗到期",
+    "body": "月租 1,399 元以上的用戶，可免費用獨立組網的 5G 到這一天；之後怎麼收費，公司還沒公布。",
+    "kind": "產品",
+    "pic": "simcard",
+    "sure": "確定",
+    "src": {
+      "title": "中華電信 5G SA 網路「5G A+」服務正式啟用",
+      "publisher": "中華電信",
+      "url": "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1221-1000",
+      "date": "2026-12-21"
+    }
+  },
+  {
+    "date": "2027-H2",
+    "title": "專屬衛星開始提供服務",
+    "body": "8 Gbps 的頻寬全部給台灣用，是海纜斷線時的備援。時程要看發射是否順利，已從 2026 年延後。",
+    "kind": "基礎建設",
+    "pic": "satellite",
+    "sure": "報導",
+    "src": {
+      "title": "三大電信齊聚太空年會，搶攻衛星通訊、強化網路韌性",
+      "publisher": "科技新報",
+      "url": "https://finance.technews.tw/2026/11/10/2026-tasti-telecom-operator/",
+      "date": "2026-11-10"
+    }
+  },
+  {
+    "date": "2027",
+    "title": "第六年加薪，退休金提撥拉高",
+    "body": "公司說加薪不低於公務員的 4%，退休金實質提撥升到 10% 以上；工會要求 15%，還在談。",
+    "kind": "人事",
+    "pic": "redenvelope",
+    "sure": "預計",
+    "src": {
+      "title": "中華電擬調薪4%！福利加碼 卓揆讚「永遠走在最前面」",
+      "publisher": "經濟日報（聯合新聞網）",
+      "url": "https://udn.com/news/story/6656/9752278",
+      "date": "2026-09-14"
+    }
+  },
+  {
+    "date": "2027",
+    "title": "Hami Video 新增中職與男籃世界盃",
+    "body": "公司預告 2027 年會轉播中華職棒龍 TV、FIBA 男籃世界盃、NFL 與 UFC，細節還沒公布。",
+    "kind": "活動",
+    "pic": "tv",
+    "sure": "預計",
+    "src": {
+      "title": "三大國際賽轉播創佳績　中華電信持續打造首選運動平台",
+      "publisher": "中華電信",
+      "url": "https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1224-1600",
+      "date": "2026-12-24"
+    }
+  },
+  {
+    "date": "2028-H2",
+    "title": "E2A 跨太平洋海纜啟用",
+    "body": "長 12,500 公里，從宜蘭頭城連到南韓、日本與美國加州，中華電信出資超過新台幣 46 億元。",
+    "kind": "基礎建設",
+    "pic": "cabledrum",
+    "sure": "預計",
+    "src": {
+      "title": "E2A Consortium Unveils Next-Generation Submarine Cable Connecting Asia and the United States",
+      "publisher": "Alcatel Submarine Networks",
+      "url": "https://www.asn.com/press-release/e2a-pacifc-submarine-cable/",
+      "date": "2025-03"
+    }
+  }
+]

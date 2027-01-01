@@ -1,0 +1,1636 @@
+{
+  "slug": "tencent",
+  "nameZh": "騰訊",
+  "nameEn": "Tencent",
+  "legal": "Tencent Holdings Limited（騰訊控股有限公司）",
+  "ticker": "HKEX: 0700",
+  "listed": true,
+  "ipo": {
+    "date": "2004-06-16",
+    "note": "每股 3.70 港元，在香港掛牌；2014 年 1 股拆成 5 股"
+  },
+  "founded": "1998-11-11",
+  "founders": [
+    "馬化騰（Ma Huateng）",
+    "張志東（Zhang Zhidong）",
+    "許晨曄（Xu Chenye）",
+    "陳一丹（Chen Yidan）",
+    "曾李青（Zeng Liqing）"
+  ],
+  "hq": {
+    "zh": "中國廣東省深圳市",
+    "lat": 22.52,
+    "lng": 113.93
+  },
+  "ceo": {
+    "name": "馬化騰（Ma Huateng）",
+    "since": "1998-11",
+    "note": "共同創辦人，兼任董事會主席"
+  },
+  "tagline": "用微信聚人，靠遊戲、廣告、支付與雲端收錢",
+  "summary": "騰訊做出微信與 QQ，也是營收最大的遊戲公司。微信每月有 14.49 億個活躍帳號，聊天、付錢、買東西、看影片都在裡面。2025 年營收約 1,046 億美元，遊戲占三成多。2026 年起大舉買算力做 AI，第三季自由現金流為負 102.5 億美元，手上現金變得比借款少。美國又收緊晶片管制，這一年股價跌了約四成。",
+  "asOf": "2026-12-31",
+  "facts": [
+    {
+      "label": "2025 年營收",
+      "value": "1,045.9 億美元",
+      "note": "7,518 億人民幣，人民幣計年增 14%",
+      "src": [
+        "ar25",
+        "g5a"
+      ]
+    },
+    {
+      "label": "2025 年淨利",
+      "value": "312.8 億美元",
+      "note": "2,248 億人民幣，年增 16%",
+      "src": [
+        "ar25",
+        "g5a"
+      ]
+    },
+    {
+      "label": "微信月活躍帳號",
+      "value": "14.49 億",
+      "note": "2026 年 9 月底，含海外版 WeChat，年增 2%",
+      "src": [
+        "q3"
+      ]
+    },
+    {
+      "label": "單季資本支出付款",
+      "value": "96.6 億美元",
+      "note": "2026 Q3，651 億人民幣，年增 225%",
+      "src": [
+        "q3",
+        "h10"
+      ]
+    },
+    {
+      "label": "員工",
+      "value": "115,927 人",
+      "note": "2026 年 6 月底，含子公司",
+      "src": [
+        "ir26"
+      ]
+    },
+    {
+      "label": "市值",
+      "value": "4,030 億美元",
+      "note": "2026-12-31；比前一年底少約 43%",
+      "src": [
+        "cmc"
+      ]
+    }
+  ],
+  "history": {
+    "intro": "騰訊先有了幾億個聊天用戶，才慢慢找到收錢的方法：簡訊、虛擬衣服、遊戲，再到支付與廣告。2011 年的微信讓它從電腦走進手機。2018 年後接連碰上遊戲停發版號與反壟斷，現在把錢押在 AI。",
+    "eras": [
+      {
+        "years": "1998–2003",
+        "title": "借舞廳當辦公室，QQ 想賣 300 萬卻賣不掉",
+        "body": "馬化騰等五個朋友湊了 50 萬人民幣開公司，借舞廳辦公，天花板還掛著迪斯可燈球。1999 年推出聊天軟體 OICQ，九個月就有逾 100 萬人註冊，卻找不到收入。他們開價 300 萬想賣掉，有買家只肯出 60 萬。創投出手，加上手機簡訊分成，公司才活下來。",
+        "src": [
+          "kr",
+          "if1",
+          "b402"
+        ]
+      },
+      {
+        "years": "2004–2010",
+        "title": "香港上市，靠虛擬寶物與遊戲賺錢",
+        "body": "2004 年 6 月在香港掛牌，每股 3.70 港元。聊天免費，騰訊改賣 QQ 秀的虛擬衣服、會員與遊戲道具。2009 年成為中國最大線上遊戲平台，2010 年 QQ 同時上線突破 1 億人。2011 年營收約 44 億美元，淨利約 16 億美元。",
+        "src": [
+          "ipo",
+          "story",
+          "ar15",
+          "g5a"
+        ]
+      },
+      {
+        "years": "2011–2017",
+        "title": "不到十人做出微信，紅包帶動手機付款",
+        "body": "張小龍在廣州帶不到十人的團隊，不到 70 天做出微信第一版，2011 年 1 月上線。2014 年春節推出紅包，九天內逾 800 萬人領了約 4,000 萬個。之後買下《英雄聯盟》與《部落衝突》的開發商，2017 年再推出不用安裝的小程序。",
+        "src": [
+          "ten",
+          "story",
+          "riot",
+          "sc",
+          "zs"
+        ]
+      },
+      {
+        "years": "2018–2023",
+        "title": "遊戲停發版號，監管一路查到音樂與未成年",
+        "body": "2018 年中國暫停審批新遊戲，騰訊第三季遊戲營收少了 4%。2021 年監管機關禁止它簽獨家音樂版權，未成年人每週只能玩三小時。2022 年營收減少 1%，員工一年少了四千多人。公司把手上大部分的京東與美團股票發給股東。",
+        "src": [
+          "g18",
+          "samr",
+          "minor",
+          "ar21",
+          "ar23",
+          "rtc"
+        ]
+      },
+      {
+        "years": "2024–2026",
+        "title": "重建 AI 團隊，單季花 651 億人民幣買設備",
+        "body": "騰訊找來前 OpenAI 研究員姚順雨重建模型團隊，2026 年 3 月推出辦公 AI「WorkBuddy」，11 月發表 Hy4 模型。算力支出大增，第二、三季自由現金流連續為負。馬化騰 11 月對員工說，願意把一半的人移到 AI 新業務。",
+        "src": [
+          "yao",
+          "story",
+          "hy4",
+          "q3",
+          "half",
+          "k40"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "date": "1998-11-11",
+        "title": "馬化騰等五人在深圳創辦騰訊",
+        "body": "公司後來公布的首間辦公室，在華強北賽格科技園二棟東 B402。",
+        "kind": "founding",
+        "src": [
+          "if1",
+          "story"
+        ]
+      },
+      {
+        "date": "1999-02",
+        "title": "推出聊天軟體 OICQ",
+        "body": "九個月後註冊人數破 100 萬，早期馬化騰自己也當過客服。",
+        "kind": "product",
+        "src": [
+          "story",
+          "kr",
+          "if1"
+        ]
+      },
+      {
+        "date": "2000-03-21",
+        "title": "輸掉 oicq.com 網域",
+        "body": "美國線上認為名稱與 ICQ 太像，仲裁人判騰訊交出兩個網域，後來改名 QQ。",
+        "kind": "policy",
+        "src": [
+          "naf",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2001-06",
+        "title": "南非 MIH 入股",
+        "body": "從兩家創投與創辦人手中買股，成為第一大股東，至今仍是。",
+        "kind": "deal",
+        "src": [
+          "story",
+          "kr"
+        ]
+      },
+      {
+        "date": "2004-06-16",
+        "title": "在香港交易所上市",
+        "body": "每股 3.70 港元，估計淨募資約 14.4 億港元。",
+        "kind": "finance",
+        "src": [
+          "ipo"
+        ]
+      },
+      {
+        "date": "2011-01-21",
+        "title": "微信上線",
+        "body": "廣州團隊原本做 QQ 郵箱，用不到 70 天完成第一版。",
+        "kind": "product",
+        "src": [
+          "wiki",
+          "ten"
+        ]
+      },
+      {
+        "date": "2011-02-04",
+        "title": "宣布買下 Riot Games 多數股權",
+        "body": "《英雄聯盟》開發商，2015 年底再買下其餘股份。",
+        "kind": "deal",
+        "src": [
+          "riot",
+          "wiki"
+        ]
+      },
+      {
+        "date": "2013-08",
+        "title": "微信支付推出",
+        "body": "綁定銀行卡就能在微信裡付款。",
+        "kind": "product",
+        "src": [
+          "story",
+          "pay"
+        ]
+      },
+      {
+        "date": "2014-01",
+        "title": "微信紅包上線",
+        "body": "除夕到初八，逾 800 萬人領了約 4,000 萬個紅包。",
+        "kind": "product",
+        "src": [
+          "story",
+          "ten"
+        ]
+      },
+      {
+        "date": "2016-06-21",
+        "title": "領軍以 86 億美元收購 Supercell",
+        "body": "向軟銀等股東買下《部落衝突》開發商約 84% 股權。",
+        "kind": "deal",
+        "src": [
+          "sc"
+        ]
+      },
+      {
+        "date": "2017-01-09",
+        "title": "小程序上線",
+        "body": "不必下載安裝，掃碼或搜尋就能打開的小型應用。",
+        "kind": "product",
+        "src": [
+          "zs",
+          "story"
+        ]
+      },
+      {
+        "date": "2018-12-21",
+        "title": "中國恢復審批新遊戲",
+        "body": "停發大半年，騰訊當時有 15 款遊戲拿到收費許可等著上線。",
+        "kind": "policy",
+        "src": [
+          "g18"
+        ]
+      },
+      {
+        "date": "2020-01",
+        "title": "視頻號推出",
+        "body": "微信裡的短影音，後來成為廣告成長主力。",
+        "kind": "product",
+        "src": [
+          "story"
+        ]
+      },
+      {
+        "date": "2021-07-24",
+        "title": "被禁止簽獨家音樂版權",
+        "body": "市場監管機關認定收購中國音樂集團後競爭不公，並罰款。",
+        "kind": "policy",
+        "src": [
+          "samr"
+        ]
+      },
+      {
+        "date": "2021-08-30",
+        "title": "未成年人每週限玩三小時",
+        "body": "只能在週五、六、日的晚上 8 點到 9 點玩線上遊戲。",
+        "kind": "policy",
+        "src": [
+          "minor"
+        ]
+      },
+      {
+        "date": "2021-12-23",
+        "title": "宣布把京東股票發給股東",
+        "body": "發出約 4.57 億股，每 21 股騰訊配 1 股京東。",
+        "kind": "deal",
+        "src": [
+          "ar21"
+        ]
+      },
+      {
+        "date": "2023-09",
+        "title": "公布自家大型語言模型「混元」",
+        "body": "後來對外改稱 Hy，是各種 AI 產品的底層。",
+        "kind": "product",
+        "src": [
+          "story"
+        ]
+      },
+      {
+        "date": "2025-01-07",
+        "title": "被美國國防部列入中國軍事企業名單",
+        "body": "騰訊當天發自願公告回應；到 2026 年底仍在名單上。",
+        "kind": "policy",
+        "src": [
+          "wiki",
+          "cml",
+          "list"
+        ]
+      },
+      {
+        "date": "2026-03",
+        "title": "推出辦公 AI「WorkBuddy」",
+        "body": "能替人查資料、做簡報，半年多後每日用戶破 1,000 萬。",
+        "kind": "product",
+        "src": [
+          "story",
+          "q3"
+        ]
+      },
+      {
+        "date": "2026-11-04",
+        "title": "發表 Hy4 模型",
+        "body": "第一次能看懂圖片、操作電腦，並公開模型權重。",
+        "kind": "product",
+        "src": [
+          "hy4"
+        ]
+      }
+    ]
+  },
+  "capMilestones": [
+    {
+      "date": "2013-12-31",
+      "value": 0.119,
+      "note": "微信推出支付與遊戲中心，一年翻一倍",
+      "src": [
+        "cmc",
+        "story"
+      ]
+    },
+    {
+      "date": "2017-12-31",
+      "value": 0.493,
+      "note": "11 月成為首家破 5,000 億美元的亞洲公司",
+      "src": [
+        "cmc",
+        "wiki"
+      ]
+    },
+    {
+      "date": "2018-12-31",
+      "value": 0.382,
+      "note": "中國停發遊戲版號那年，少掉兩成多",
+      "src": [
+        "cmc",
+        "g18"
+      ]
+    },
+    {
+      "date": "2020-12-31",
+      "value": 0.7,
+      "note": "一年多了五成",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2022-12-31",
+      "value": 0.405,
+      "note": "比兩年前少了四成，當年營收也減 1%",
+      "src": [
+        "cmc",
+        "ar25"
+      ]
+    },
+    {
+      "date": "2025-12-31",
+      "value": 0.706,
+      "note": "目前最高的年底市值",
+      "src": [
+        "cmc"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "value": 0.403,
+      "note": "一年少約 43%，回到 2022 年底的水準",
+      "src": [
+        "cmc"
+      ]
+    }
+  ],
+  "revenueAnnual": {
+    "note": "財年為 1 月到 12 月。財報以人民幣編製，美元是用美國聯準會 G.5A 公布的年平均匯率自行換算，例如 2022 年 6.729、2023 年 7.081、2024 年 7.196、2025 年 7.188 人民幣兌 1 美元。2026 年各季用聯準會每日匯率的季平均：第一季 6.92、第二季 6.80、第三季 6.74。淨利為歸屬母公司股東的部分，2020 至 2021 年含大筆投資收益。年增率以人民幣計。",
+    "rows": [
+      {
+        "fy": "FY2011",
+        "revenue": 44.1,
+        "netIncome": 15.8
+      },
+      {
+        "fy": "FY2012",
+        "revenue": 69.6,
+        "netIncome": 20.2
+      },
+      {
+        "fy": "FY2013",
+        "revenue": 98.3,
+        "netIncome": 25.2
+      },
+      {
+        "fy": "FY2014",
+        "revenue": 128.1,
+        "netIncome": 38.6
+      },
+      {
+        "fy": "FY2015",
+        "revenue": 163.7,
+        "netIncome": 45.8
+      },
+      {
+        "fy": "FY2016",
+        "revenue": 228.8,
+        "netIncome": 61.9
+      },
+      {
+        "fy": "FY2017",
+        "revenue": 351.9,
+        "netIncome": 105.8
+      },
+      {
+        "fy": "FY2018",
+        "revenue": 473.1,
+        "netIncome": 119.1
+      },
+      {
+        "fy": "FY2019",
+        "revenue": 546.2,
+        "netIncome": 135.1
+      },
+      {
+        "fy": "FY2020",
+        "revenue": 698.2,
+        "netIncome": 231.5
+      },
+      {
+        "fy": "FY2021",
+        "revenue": 868.3,
+        "netIncome": 348.5
+      },
+      {
+        "fy": "FY2022",
+        "revenue": 824.1,
+        "netIncome": 279.7
+      },
+      {
+        "fy": "FY2023",
+        "revenue": 860.1,
+        "netIncome": 162.7
+      },
+      {
+        "fy": "FY2024",
+        "revenue": 917.6,
+        "netIncome": 269.7
+      },
+      {
+        "fy": "FY2025",
+        "revenue": 1045.9,
+        "netIncome": 312.8
+      }
+    ],
+    "src": [
+      "ar15",
+      "ar20",
+      "ar25",
+      "g5a",
+      "h10"
+    ]
+  },
+  "latestQuarter": {
+    "label": "2026 Q3（2026-07 至 09）",
+    "revenue": 307.6,
+    "yoy": 7.5,
+    "netIncome": 94.4,
+    "grossMargin": 55.9,
+    "opMargin": 28.5,
+    "src": [
+      "q3",
+      "h10"
+    ]
+  },
+  "segments": [
+    {
+      "id": "product",
+      "title": "依業務",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "金融科技與企業服務",
+          "value": 319.2,
+          "prev": 294.6,
+          "desc": "微信支付手續費、理財與貸款分潤，加上騰訊雲。雲端需求與小店技術服務費帶動成長 8%。"
+        },
+        {
+          "name": "本土遊戲",
+          "value": 228.5,
+          "prev": 194.1,
+          "desc": "中國境內的遊戲。《三角洲行動》爆紅，《王者榮耀》與《和平精英》也增加，成長 18%。"
+        },
+        {
+          "name": "行銷服務",
+          "value": 201.7,
+          "prev": 168.7,
+          "desc": "廣告。AI 投放更準、視頻號看的人變多，單價與曝光一起漲，成長 19%。"
+        },
+        {
+          "name": "社交網路",
+          "value": 177.7,
+          "prev": 168.9,
+          "desc": "視頻號直播、音樂與影片會員、手遊道具。成長 5%，比其他業務慢。"
+        },
+        {
+          "name": "海外遊戲",
+          "value": 107.7,
+          "prev": 80.6,
+          "desc": "Supercell 與《PUBG MOBILE》等。首次突破 100 億美元，成長 33%。"
+        },
+        {
+          "name": "其他",
+          "value": 11.2,
+          "prev": 10.8,
+          "desc": "影視製作、周邊等零星收入，財報沒有逐項說明，只占約 1%。"
+        }
+      ],
+      "note": "兩年分別用 7.188 與 7.196 人民幣換算，成長率以人民幣計。2025 年遊戲合計約 336 億美元，公司稱是全球遊戲營收第一。",
+      "src": [
+        "ar25",
+        "ar24",
+        "co",
+        "g5a"
+      ]
+    },
+    {
+      "id": "region",
+      "title": "依地區",
+      "period": "FY2025",
+      "prevPeriod": "FY2024",
+      "items": [
+        {
+          "name": "中國大陸",
+          "value": 921.2,
+          "prev": 827.5,
+          "desc": "占 88%。微信、QQ、支付與廣告幾乎都在這裡賺錢。"
+        },
+        {
+          "name": "其他地區",
+          "value": 124.7,
+          "prev": 90.1,
+          "desc": "占 12%，人民幣計成長 38%。主力是海外遊戲，另有雲端與支付。"
+        }
+      ],
+      "note": "年報只分成中國大陸與其他地區兩類。",
+      "src": [
+        "ar25",
+        "g5a"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "微信與 WeChat",
+      "tag": "通訊與生活入口",
+      "body": "中國版叫微信，海外版叫 WeChat。除了聊天，還能付款、看影片、點餐與繳費。野村引用 QuestMobile 數據，2026 年 7 月每日 9.31 億人用。AI 助理「小微」也在裡面測試，每日約 3,000 萬人用。",
+      "stat": {
+        "value": "14.49 億",
+        "label": "2026 年 9 月底合併月活躍帳號"
+      },
+      "src": [
+        "q3",
+        "dy",
+        "call"
+      ]
+    },
+    {
+      "name": "QQ",
+      "tag": "即時通訊",
+      "body": "1999 年推出的聊天軟體，企鵝是它的招牌，形象定稿於同一年。2010 年同時上線人數破 1 億，2014 年破 2 億。靠會員、虛擬裝扮與遊戲收錢。微信崛起後它沒有消失，手機月活躍帳號近兩年大致持平。",
+      "stat": {
+        "value": "5.33 億",
+        "label": "2026 年 9 月底手機月活躍帳號"
+      },
+      "src": [
+        "q3",
+        "story",
+        "pen"
+      ]
+    },
+    {
+      "name": "《王者榮耀》與《三角洲行動》",
+      "tag": "中國遊戲",
+      "body": "《王者榮耀》是五對五手機對戰遊戲，2025 年 10 月宣布中國每日用戶破 1.39 億。2024 年推出的射擊遊戲《三角洲行動》，2026 年第三季每日用戶再創新高。本土遊戲當季營收約 70.6 億美元，成長 11%。",
+      "stat": {
+        "value": "228.5 億美元",
+        "label": "2025 年本土遊戲營收"
+      },
+      "src": [
+        "hok",
+        "q3",
+        "ar25"
+      ]
+    },
+    {
+      "name": "《英雄聯盟》與《部落衝突》",
+      "tag": "海外遊戲",
+      "body": "騰訊買下美國 Riot Games 與芬蘭 Supercell，讓它們各自經營，另外發行《PUBG MOBILE》。2026 年第三季海外遊戲約 28 億美元，減少 9%，公司說是前一年基期高、今年沒出買斷制新作。",
+      "stat": {
+        "value": "107.7 億美元",
+        "label": "2025 年海外遊戲營收"
+      },
+      "src": [
+        "ar25",
+        "q3",
+        "call",
+        "cf"
+      ]
+    },
+    {
+      "name": "微信支付",
+      "tag": "行動支付",
+      "body": "2013 年推出，掃 QR Code 就能付錢。騰訊說它連接 8 億多名用戶與 5,000 萬家中小商家，在 78 個市場可用、支援 36 種貨幣。2026 年推出給外國旅客的 TenPayGo，可綁海外信用卡。",
+      "stat": {
+        "value": "8 億多人",
+        "label": "使用人數，2025 年報告"
+      },
+      "src": [
+        "pay",
+        "esg",
+        "q3"
+      ]
+    },
+    {
+      "name": "視頻號",
+      "tag": "短影音",
+      "body": "微信裡的短影音與直播，2020 年上線，直接跟抖音競爭。2026 年第三季總觀看時間成長逾 20%，廣告曝光成長逾五成。公司承認，每人每日觀看時間還不到業界龍頭的一半。",
+      "stat": {
+        "value": "逾 20%",
+        "label": "2026 Q3 總觀看時間年增率"
+      },
+      "src": [
+        "q3",
+        "call"
+      ]
+    },
+    {
+      "name": "騰訊視頻與騰訊音樂",
+      "tag": "影音訂閱",
+      "body": "騰訊視頻是中國付費會員最多的長影音平台，海外叫 WeTV。騰訊音樂旗下有 QQ 音樂、酷狗與酷我，2026 年上半年再買下有聲平台喜馬拉雅。騰訊各類付費會員合計近一年減少 5%，公司說是大牌影集變少。",
+      "stat": {
+        "value": "2.53 億",
+        "label": "2026 Q3 各類付費會員訂閱數"
+      },
+      "src": [
+        "co",
+        "q3",
+        "ir26",
+        "umg"
+      ]
+    },
+    {
+      "name": "騰訊雲",
+      "tag": "雲端運算",
+      "body": "出租運算與儲存空間，也賣 AI 模型的使用量。全球有 25 個區域，服務 150 多國客戶。2026 年第三季雲端營收成長 35%，是近七季最快，靠 WorkBuddy、模型服務與 GPU 出租帶動。公司不公布金額。",
+      "stat": {
+        "value": "35%",
+        "label": "2026 Q3 雲端營收年增率"
+      },
+      "src": [
+        "cig",
+        "q3",
+        "co"
+      ]
+    },
+    {
+      "name": "WorkBuddy 與元寶",
+      "tag": "AI 應用",
+      "body": "WorkBuddy 是辦公 AI，能查資料、寫文件、做簡報，免費版有用量，不夠再買。公司稱它每日處理逾 100 兆個詞元（文字的最小單位），是中國用量最大的 AI 產品。元寶是聊天助理，騰訊已大幅減少對它的投入。",
+      "stat": {
+        "value": "逾 1,000 萬人",
+        "label": "WorkBuddy 每日活躍用戶"
+      },
+      "src": [
+        "q3",
+        "call"
+      ]
+    }
+  ],
+  "people": {
+    "intro": "2026 年 6 月底有 115,927 名員工，是 2015 年底的 3.8 倍。2022 到 2023 年曾少掉七千多人，近兩年又回升。2025 年研發支出有七成四是人事費用。",
+    "headcount": [
+      {
+        "year": "2014",
+        "count": 27690,
+        "src": [
+          "ar15"
+        ]
+      },
+      {
+        "year": "2015",
+        "count": 30641,
+        "src": [
+          "ar15"
+        ]
+      },
+      {
+        "year": "2016",
+        "count": 38775,
+        "src": [
+          "ar17"
+        ]
+      },
+      {
+        "year": "2017",
+        "count": 44796,
+        "src": [
+          "ar17"
+        ]
+      },
+      {
+        "year": "2018",
+        "count": 54309,
+        "src": [
+          "ar19"
+        ]
+      },
+      {
+        "year": "2019",
+        "count": 62885,
+        "src": [
+          "ar19"
+        ]
+      },
+      {
+        "year": "2020",
+        "count": 85858,
+        "src": [
+          "ar20"
+        ]
+      },
+      {
+        "year": "2021",
+        "count": 112771,
+        "src": [
+          "ar21"
+        ]
+      },
+      {
+        "year": "2022",
+        "count": 108436,
+        "src": [
+          "ar23"
+        ]
+      },
+      {
+        "year": "2023",
+        "count": 105417,
+        "src": [
+          "ar23"
+        ]
+      },
+      {
+        "year": "2024",
+        "count": 110558,
+        "src": [
+          "ar24"
+        ]
+      },
+      {
+        "year": "2025",
+        "count": 115849,
+        "src": [
+          "ar25"
+        ]
+      },
+      {
+        "year": "2026-06",
+        "count": 115927,
+        "src": [
+          "ir26"
+        ]
+      }
+    ],
+    "headcountNote": "各年 12 月底集團員工數，含子公司；2026 年為 6 月底。",
+    "points": [
+      {
+        "title": "馬化騰：願把一半的人移到 AI 新業務",
+        "body": "2026 年 11 月的員工大會上，他把舊業務比作陸軍、AI 比作海軍。網路隨即傳出裁員一半，公關總監張軍否認，說那是比喻，指人力重新分配。",
+        "src": [
+          "half"
+        ]
+      },
+      {
+        "title": "平均一人成本約 15.7 萬美元",
+        "body": "2025 年人事支出 1,307 億人民幣，除以年底人數約 112.8 萬人民幣。這包含薪水、獎金、股票、退休金與保險，不等於員工實拿的錢。",
+        "src": [
+          "ar25",
+          "sal",
+          "g5a"
+        ]
+      },
+      {
+        "title": "離職率三年從 23.9% 降到 15.9%",
+        "body": "2025 年的數字，含自願離開、解僱與退休。30 歲以下最高，為 21.5%。統計範圍是總部與直營子公司約 8.7 萬人。",
+        "src": [
+          "esg"
+        ]
+      },
+      {
+        "title": "27 歲的 AI 首席科學家",
+        "body": "2025 年 12 月，前 OpenAI 研究員姚順雨出任首席 AI 科學家，同時管語言模型與 AI 基礎設施。2026 年騰訊收掉成立近十年的 AI Lab，把研究併進模型團隊。",
+        "src": [
+          "yao",
+          "k40"
+        ]
+      },
+      {
+        "title": "一年開除九十多名舞弊員工",
+        "body": "2025 年查出七十多起違規，二十多人因涉嫌犯罪移送警方，另有三十多名外部人員一起被捕。騰訊把調查結果與個案公開。",
+        "src": [
+          "fraud"
+        ]
+      },
+      {
+        "title": "女性占三分之一，高層只有 8.6%",
+        "body": "總部與直營子公司有 28,600 名女性員工，占 32.7%。各級主管平均 26.8% 是女性，越往上越少。",
+        "src": [
+          "esg",
+          "ar25"
+        ]
+      }
+    ],
+    "leaders": [
+      {
+        "name": "馬化騰（Ma Huateng）",
+        "role": "董事會主席暨執行長",
+        "note": "共同創辦人，深圳大學電腦系畢業，創業前在呼叫器公司做研發",
+        "src": [
+          "ar25",
+          "team"
+        ]
+      },
+      {
+        "name": "劉熾平（Martin Lau）",
+        "role": "總裁",
+        "note": "2005 年從高盛加入，2006 年起任總裁，管日常營運與投資",
+        "src": [
+          "ar25",
+          "team"
+        ]
+      },
+      {
+        "name": "張小龍（Allen Zhang）",
+        "role": "微信事業群總裁",
+        "note": "1997 年獨力寫出 Foxmail 郵件軟體，2005 年加入，帶隊做出微信",
+        "src": [
+          "ar25",
+          "team"
+        ]
+      },
+      {
+        "name": "任宇昕（Mark Ren）",
+        "role": "營運長",
+        "note": "2000 年從華為加入，掌管遊戲與影音內容兩大事業群",
+        "src": [
+          "ar25",
+          "team"
+        ]
+      },
+      {
+        "name": "湯道生（Dowson Tong）",
+        "role": "雲與智慧產業事業群執行長",
+        "note": "2005 年加入，當過 QQ 與 QQ 音樂主管，現在管騰訊雲與元寶",
+        "src": [
+          "ar25",
+          "team"
+        ]
+      },
+      {
+        "name": "James Mitchell",
+        "role": "策略長",
+        "note": "前高盛媒體與網路分析師，2011 年加入，負責併購與對投資人說明",
+        "src": [
+          "ar25",
+          "team"
+        ]
+      },
+      {
+        "name": "姚順雨（Yao Shunyu）",
+        "role": "首席 AI 科學家",
+        "note": "1998 年生，清華與普林斯頓畢業，曾在 OpenAI 做 AI 代理",
+        "src": [
+          "yao",
+          "k40"
+        ]
+      }
+    ]
+  },
+  "supply": {
+    "labels": {
+      "title": "一支手機裡的生意",
+      "upstream": "誰提供晶片與內容",
+      "downstream": "錢從誰身上來",
+      "customers": "客戶與夥伴",
+      "local": "跟台灣的關係"
+    },
+    "intro": "騰訊幾乎不做硬體。它向外買晶片、租算力、取得遊戲與音樂授權，再放進微信這個入口，向廣告主、商家與玩家收錢。最大客戶只占營收 3.4%，生意很分散；現在最缺的是 AI 晶片。",
+    "upstream": [
+      {
+        "name": "輝達",
+        "country": "美國",
+        "tier": "晶片與記憶體",
+        "body": "AI 晶片。輝達已停止把 H200 賣到中國，路透 12 月報導另有四款也凍結，騰訊等三家的大筆訂單可能受影響。",
+        "src": [
+          "nvh"
+        ]
+      },
+      {
+        "name": "燧原科技",
+        "country": "中國",
+        "tier": "晶片與記憶體",
+        "body": "騰訊及關係人在它上市前持股約兩成。2025 年這家 AI 晶片商的營收約 84% 來自騰訊。",
+        "src": [
+          "enf"
+        ]
+      },
+      {
+        "name": "長鑫存儲",
+        "country": "中國",
+        "tier": "晶片與記憶體",
+        "body": "路透 2026 年 6 月引述知情人士，雙方簽下逾 200 億人民幣的長約，供應三到五年的伺服器記憶體。",
+        "src": [
+          "cxmt"
+        ]
+      },
+      {
+        "name": "超微",
+        "country": "美國",
+        "tier": "晶片與記憶體",
+        "body": "騰訊自行設計的第一款伺服器「星星海」，用的是超微第二代 EPYC 處理器，放進清遠資料中心。",
+        "src": [
+          "star"
+        ]
+      },
+      {
+        "name": "甲骨文",
+        "country": "美國",
+        "tier": "算力與模型",
+        "body": "《金融時報》報導，騰訊以約 70 億美元向它租用東南亞約 10 萬顆 AI 晶片，為期五年，先付三成。",
+        "src": [
+          "ora"
+        ]
+      },
+      {
+        "name": "深度求索（DeepSeek）",
+        "country": "中國",
+        "tier": "算力與模型",
+        "body": "2025 年 2 月起，微信搜尋讓部分用戶免費使用它的 R1 模型，補上當時自家模型的不足。",
+        "src": [
+          "ds"
+        ]
+      },
+      {
+        "name": "Nexon",
+        "country": "南韓",
+        "tier": "遊戲與音樂授權",
+        "body": "《地下城與勇士》的權利人，騰訊負責中國營運。2026 年 4 月，手機版的中國服務全交給騰訊。",
+        "src": [
+          "kg"
+        ]
+      },
+      {
+        "name": "Krafton",
+        "country": "南韓",
+        "tier": "遊戲與音樂授權",
+        "body": "《PUBG》的權利人。騰訊旗下工作室替它做手機版，在中國以《和平精英》為名推出。",
+        "src": [
+          "kg"
+        ]
+      },
+      {
+        "name": "環球音樂",
+        "country": "荷蘭",
+        "tier": "遊戲與音樂授權",
+        "body": "2024 年續簽多年授權，歌曲可在 QQ 音樂、酷狗、酷我與全民 K 歌播放。騰訊也投資了它。",
+        "src": [
+          "umg",
+          "wiki"
+        ]
+      }
+    ],
+    "downstream": [
+      {
+        "name": "廣告主",
+        "country": "中國",
+        "body": "消費品與本地服務是 2026 年第三季加碼最多的兩類。AI 自動投放工具 AIM+ 已處理三成以上的廣告預算。",
+        "src": [
+          "q3",
+          "co"
+        ]
+      },
+      {
+        "name": "微信支付商家",
+        "country": "中國",
+        "body": "約 5,000 萬家中小商家用它收款，騰訊抽手續費。近來交易筆數增加，但每筆金額變小。",
+        "src": [
+          "esg",
+          "call"
+        ]
+      },
+      {
+        "name": "雲端企業客戶",
+        "country": "全球",
+        "body": "中國前五百大企業有一半用 WorkBuddy。海外有印尼電信 XLSMART 等，把系統搬上騰訊雲。",
+        "src": [
+          "cig"
+        ]
+      },
+      {
+        "name": "騰訊投資的公司",
+        "country": "中國",
+        "body": "關係企業向騰訊買支付與雲端服務，2026 年上半年約 245 億人民幣，占金融科技與企業服務的兩成。",
+        "src": [
+          "ir26"
+        ]
+      },
+      {
+        "name": "Visa",
+        "country": "美國",
+        "body": "2026 年 10 月簽合作備忘錄，要讓旅客在微信支付與 Visa 的商家互通付款，並研究 AI 代理付款。",
+        "src": [
+          "visa"
+        ]
+      },
+      {
+        "name": "蘋果",
+        "country": "美國",
+        "body": "玩家在 iPhone 上買微信小遊戲的道具，蘋果抽 15%。雙方 2025 年 11 月談成，過去這塊沒有分潤。",
+        "src": [
+          "app"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "滑到一支影片",
+        "body": "看視頻號時，AI 從大量廣告中挑一則給你，廣告主先付一筆曝光費。",
+        "place": "視頻號"
+      },
+      {
+        "title": "點進小店",
+        "body": "按一下就打開商家的小程序，不用另外下載 App，看商品、選規格。",
+        "place": "小程序"
+      },
+      {
+        "title": "問朋友意見",
+        "body": "把商品連結丟進群組，朋友點開就是同一頁，也可能跟著買。",
+        "place": "微信群組"
+      },
+      {
+        "title": "微信支付扣款",
+        "body": "輸入密碼或按指紋，從綁定的銀行卡或零錢扣款，商家付手續費。",
+        "place": "微信支付"
+      },
+      {
+        "title": "商家出貨",
+        "body": "訂單、出貨通知與客服都留在微信裡，小店另外付技術服務費給騰訊。",
+        "place": "商家"
+      }
+    ],
+    "stepsProduct": "一次在微信裡的購物",
+    "taiwan": {
+      "body": "台灣玩家熟悉的《傳說對決》，由騰訊天美工作室與 Garena 合作開發，Garena 在台營運，2026 年辦了十週年演唱會。影音平台 WeTV 則碰壁：2020 年 9 月起，台灣禁止業者代理中國影音平台。AI 伺服器方面，券商認為甲骨文拿下騰訊訂單，鴻海、廣達、緯穎等可望受惠，屬間接關係。",
+      "src": [
+        "aov",
+        "dome",
+        "ott",
+        "odm"
+      ]
+    },
+    "risk": "最脆弱的是高階 AI 晶片。2026 年 11 月美國把管制延伸到海外機房的遠端租用，騰訊說已有合約因此取消，新一代模型的訓練會拖久一點。公司認為日常運算可改用中國晶片，但訓練仍要等本土供應鏈跟上。"
+  },
+  "strengths": [
+    {
+      "title": "每月 14 億個帳號打開的入口",
+      "body": "付錢、叫車、聊天都在微信裡，親友也都在上面，很難換掉。新功能放進去就有人用，AI 助理小微測試幾個月就有 3,000 萬人每天用。",
+      "src": [
+        "q3",
+        "call"
+      ]
+    },
+    {
+      "title": "老遊戲能一直賺",
+      "body": "《王者榮耀》上市超過十年，2026 年第三季玩家與營收仍成長。不計 AI 新產品，公司當季營業利益率維持 40%。",
+      "src": [
+        "q3",
+        "call"
+      ]
+    },
+    {
+      "title": "廣告還沒塞滿",
+      "body": "騰訊說自家的廣告量比同業低得多。2023 到 2025 年行銷服務營收平均每年成長兩成，2026 年第三季仍增加 19%。",
+      "src": [
+        "ar25",
+        "co",
+        "q3"
+      ]
+    },
+    {
+      "title": "手上有大筆投資",
+      "body": "2026 年 9 月底，持有的上市公司股票約值 750 億美元，另有帳面約 589 億美元的未上市股權。急用錢時可以賣。",
+      "src": [
+        "q3",
+        "h10"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "AI 花錢的速度超過賺錢",
+      "body": "2026 年第三季自由現金流為負 102.5 億美元，一季內從淨現金變成淨負債 20.3 億美元。AI 新產品單季拖累營業利益約 22.6 億美元。",
+      "src": [
+        "q3",
+        "h10"
+      ]
+    },
+    {
+      "title": "買不到最好的晶片",
+      "body": "美國限制出口，11 月又把海外租用納入管制。總裁劉熾平說，下一代模型可能要花更久才能推出。",
+      "src": [
+        "lw",
+        "call"
+      ]
+    },
+    {
+      "title": "抖音搶走使用時間",
+      "body": "野村引用 QuestMobile 數據，2026 年 7 月抖音占中國人手機使用時間 19.4%，第一次超過微信的 18.8%。",
+      "src": [
+        "dy"
+      ]
+    },
+    {
+      "title": "美國可能逼它賣遊戲公司",
+      "body": "路透 2026 年 3 月報導，美國政府討論騰訊能否繼續持有 Riot Games、Supercell 與 Epic Games，擔心玩家個資，尚無公開結論。",
+      "src": [
+        "cf"
+      ]
+    },
+    {
+      "title": "被列為中國軍事企業",
+      "body": "美國國防部 2025 年把騰訊列入名單。2026 年 6 月底起不能直接跟名單上的公司簽約，2027 年 6 月底起間接採購也受限。",
+      "src": [
+        "cml",
+        "list",
+        "dod"
+      ]
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-31",
+      "title": "全員信：2027 年核心業務都要用 AI 重做",
+      "body": "馬化騰與總裁劉熾平聯名發信，要求管理層先改變。信中說 2026 年核心業務穩定成長，AI 新業務有突破。",
+      "src": [
+        "let"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "重整中國遊戲發行部門，要做主機遊戲",
+      "body": "新設的 A3 部門負責射擊與主機遊戲。騰訊 5 月也把《黑神話：悟空》開發商的持股從 5% 提高到 24%。",
+      "src": [
+        "con"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "title": "美國開始管制海外機房的遠端算力",
+      "body": "海外業者若已替中國企業提供大量高階算力，2027 年 2 月 17 日前要拿到許可證。騰訊說部分合約已取消。",
+      "src": [
+        "lw",
+        "call"
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "title": "第三季營收增 8%，自由現金流為負",
+      "body": "營收約 307.6 億美元。扣除特殊項目的營業利益減少 6%，雲端成長加快到 35%。",
+      "src": [
+        "q3",
+        "h10"
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "title": "創立 28 週年，馬化騰提出陸軍海軍論",
+      "body": "他願意讓一半的人力投入 AI 新業務，並減少中階主管層級。公司隔天否認這代表裁員。",
+      "src": [
+        "half"
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "title": "發表 Hy4，能看圖也能操作電腦",
+      "body": "用在 WorkBuddy、元寶與企業微信。公司稱錯誤編造的比率從預覽版的 12.95% 降到 7.2%。",
+      "src": [
+        "hy4"
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "title": "與 Visa 簽合作備忘錄",
+      "body": "目標是讓中外旅客跨境付款更方便，並合作研究由 AI 代替人下單付款。",
+      "src": [
+        "visa"
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "title": "傳向甲骨文租 10 萬顆 AI 晶片",
+      "body": "《金融時報》報導，租約五年、約 70 億美元，先付三成，機房在東南亞。雙方都沒有公開證實。",
+      "src": [
+        "ora"
+      ]
+    }
+  ],
+  "sources": {
+    "ar25": {
+      "title": "Annual Report 2025",
+      "publisher": "Tencent Holdings",
+      "url": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf",
+      "date": "2026-04-09"
+    },
+    "ar24": {
+      "title": "Annual Report 2024",
+      "publisher": "Tencent Holdings（HKEXnews）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0408/2025040800667.pdf",
+      "date": "2025-04-08"
+    },
+    "ar23": {
+      "title": "Annual Report 2023",
+      "publisher": "Tencent Holdings（HKEXnews）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0408/2024040801822.pdf",
+      "date": "2024-04-08"
+    },
+    "ar21": {
+      "title": "Annual Report 2021",
+      "publisher": "Tencent Holdings",
+      "url": "https://static.www.tencent.com/uploads/2022/04/07/7c31a327fb1c068906b70ba7ebede899.PDF",
+      "date": "2022-04-07"
+    },
+    "ar20": {
+      "title": "Annual Report 2020",
+      "publisher": "Tencent Holdings（HKEXnews）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0408/2021040802045.pdf",
+      "date": "2021-04-08"
+    },
+    "ar19": {
+      "title": "Annual Report 2019",
+      "publisher": "Tencent Holdings（HKEXnews）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0402/2020040201883.pdf",
+      "date": "2020-04-02"
+    },
+    "ar17": {
+      "title": "Annual Report 2017",
+      "publisher": "Tencent Holdings（HKEXnews）",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0410/ltn20180410929.pdf",
+      "date": "2018-04-10"
+    },
+    "ar15": {
+      "title": "Annual Report 2015",
+      "publisher": "Tencent Holdings（HKEXnews）",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2016/0329/ltn201603291387.pdf",
+      "date": "2016-03-29"
+    },
+    "ir26": {
+      "title": "Interim Report 2026",
+      "publisher": "Tencent Holdings",
+      "url": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IR.pdf",
+      "date": "2026-08-12"
+    },
+    "q3": {
+      "title": "Tencent Announces 2026 Third Quarter Results",
+      "publisher": "Tencent Holdings",
+      "url": "https://static.www.tencent.com/website-2026-upload/Tencent-Announces-2026-Third-Quarter-Results-1800-6d9a2a.pdf",
+      "date": "2026-11-18"
+    },
+    "call": {
+      "title": "Tencent Holdings Q3 2026 Earnings Call Transcript",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/hkg/0700/transcripts/731168-q3-2026/",
+      "date": "2026-11-18"
+    },
+    "co": {
+      "title": "Corporate Overview, Nov 2026",
+      "publisher": "Tencent Holdings",
+      "url": "https://static.www.tencent.com/website-2026-upload/3Q26-Corporate-Overview-a7ba16.pdf",
+      "date": "2026-11-18"
+    },
+    "g5a": {
+      "title": "Foreign Exchange Rates - G.5A Annual（以 FRED 序列 AEXCHUS 取得歷年值）",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/releases/g5a/current/",
+      "date": "2026-01-05"
+    },
+    "h10": {
+      "title": "Chinese Yuan Renminbi to U.S. Dollar Spot Exchange Rate (DEXCHUS)",
+      "publisher": "FRED（Federal Reserve H.10）",
+      "url": "https://fred.stlouisfed.org/series/DEXCHUS",
+      "date": null
+    },
+    "cmc": {
+      "title": "Market capitalization of Tencent (TCEHY)",
+      "publisher": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/tencent/marketcap/",
+      "date": "2026-12-31"
+    },
+    "story": {
+      "title": "Our story",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/who-we-are/our-story/",
+      "date": null
+    },
+    "team": {
+      "title": "Our management team",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/who-we-are/our-team/",
+      "date": null
+    },
+    "kr": {
+      "title": "腾讯的三生三世",
+      "publisher": "36氪（何加鹽）",
+      "url": "https://www.36kr.com/p/1723990065153",
+      "date": "2019-07-10"
+    },
+    "b402": {
+      "title": "騰訊，請回答1998",
+      "publisher": "鉅亨號",
+      "url": "https://hao.cnyes.com/post/206485",
+      "date": "2025-11-11"
+    },
+    "if1": {
+      "title": "腾讯 27 周年：官方晒首间办公室照片，确认马化腾当过客服",
+      "publisher": "鳳凰網科技（IT之家）",
+      "url": "https://tech.ifeng.com/c/8oBqSM6Sqan",
+      "date": "2025-11-11"
+    },
+    "naf": {
+      "title": "America Online, Inc. v Tencent Communications Corporation, FA0002000093668",
+      "publisher": "National Arbitration Forum",
+      "url": "https://www.adrforum.com/domaindecisions/93668.htm",
+      "date": "2000-03-21"
+    },
+    "ipo": {
+      "title": "Tencent successfully listed on Hong Kong Stock Exchange",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/en-us/articles/1600069.html",
+      "date": "2004-06-16"
+    },
+    "wiki": {
+      "title": "Tencent",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tencent",
+      "date": null
+    },
+    "ten": {
+      "title": "《腾讯传》揭秘微信崛起风云：雷军的米聊曾经走在前面",
+      "publisher": "澎湃新聞",
+      "url": "https://m.thepaper.cn/newsDetail_forward_1610507",
+      "date": "2017-01-31"
+    },
+    "riot": {
+      "title": "Tencent Holdings Acquires Majority Stake in Game Publisher Riot Games",
+      "publisher": "Tencent",
+      "url": "https://static.www.tencent.com/storage/uploads/2019/11/09/7b7a52dbf0616864e5e25ff354b28aca.pdf",
+      "date": "2011-02-04"
+    },
+    "sc": {
+      "title": "Tencent confirms deal to buy majority stake in Supercell from SoftBank for $8.6B",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2016/06/21/tencent-confirms-deal-to-buy-majority-stake-in-supercell-from-softbank-for-8-6b",
+      "date": "2016-06-21"
+    },
+    "zs": {
+      "title": "张小龙首次全面阐述小程序，定档1月9日上线（内附演讲全文）",
+      "publisher": "人人都是產品經理",
+      "url": "https://www.woshipm.com/it/556212.html",
+      "date": "2016-12-28"
+    },
+    "g18": {
+      "title": "Winter is ending: China to restart game approvals",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2018/12/20/china-restarts-game-approval-process/",
+      "date": "2018-12-20"
+    },
+    "samr": {
+      "title": "China regulator bars Tencent from exclusive rights in online music",
+      "publisher": "Euronews（Reuters）",
+      "url": "https://www.euronews.com/2021/07/24/us-china-regulation-tencent",
+      "date": "2021-07-24"
+    },
+    "minor": {
+      "title": "China restricts kids' online gaming to three hours a week",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2021/08/30/china-restricts-kids-online-gaming-to-three-hours-a-week",
+      "date": "2021-08-30"
+    },
+    "rtc": {
+      "title": "Return of Capital to Shareholders",
+      "publisher": "Tencent Holdings",
+      "url": "https://static.www.tencent.com/website-2026-upload/Return-to-Shareholders_3Q26-128b2c.pdf",
+      "date": "2026-11-18"
+    },
+    "hy4": {
+      "title": "Tencent Launches Hy4, Joining the Ranks of the World's Leading Open-Source AI Models",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/",
+      "date": "2026-11-04"
+    },
+    "cig": {
+      "title": "Tencent Cloud Accelerates International Growth, Advances Enterprise AI, and Expands Global Partnerships",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships/",
+      "date": "2026-10-29"
+    },
+    "visa": {
+      "title": "Tencent and Visa Announce Strategic Partnership to Enhance Global Payment and Commerce Experiences Across Tencent's Ecosystem",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/tencent-and-visa-announce-strategic-partnership-to-enhance-global-payment-and-commerce-experiences/",
+      "date": "2026-10-29"
+    },
+    "half": {
+      "title": "Tencent's Pony Ma Calls Half of Staff to AI-Native Work as Company Denies Layoffs",
+      "publisher": "EastFrontier",
+      "url": "https://eastfrontier.com/2026/11/13/tencents-pony-ma-calls-half-of-staff-to-ai-native-work-as-company-denies-layoffs/",
+      "date": "2026-11-13"
+    },
+    "let": {
+      "title": "騰訊發布全員郵件：所有核心業務站在AI革命最前線 開啟新一輪創業",
+      "publisher": "聯合新聞網（中新社）",
+      "url": "https://udn.com/news/story/7333/9973999",
+      "date": "2026-12-31"
+    },
+    "con": {
+      "title": "Tencent turns to consoles for growth as its games business helps fund AI",
+      "publisher": "KrASIA",
+      "url": "https://kr-asia.com/tencent-turns-to-consoles-for-growth-as-its-games-business-helps-fund-ai",
+      "date": "2026-12-17"
+    },
+    "ora": {
+      "title": "[News] Tencent Reportedly Signs $7B Deal to Lease 100,000 AI Chips From Oracle in Southeast Asia",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/10/01/news-tencent-reportedly-signs-7b-deal-to-lease-100000-ai-chips-from-oracle-in-southeast-asia/",
+      "date": "2026-10-01"
+    },
+    "lw": {
+      "title": "US Commerce Department Adopts Rule Restricting Remote Access to Advanced AI Chips",
+      "publisher": "Latham & Watkins",
+      "url": "https://www.lw.com/en/insights/us-commerce-department-adopts-rule-restricting-remote-access-to-advanced-ai-chips",
+      "date": null
+    },
+    "cxmt": {
+      "title": "路透：騰訊、長鑫存儲簽下200億大單",
+      "publisher": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6516654",
+      "date": "2026-06-29"
+    },
+    "enf": {
+      "title": "又一国产GPU即将上市，腾讯包揽大股东、大客户",
+      "publisher": "鈦媒體",
+      "url": "https://www.tmtpost.com/8033314.html",
+      "date": null
+    },
+    "nvh": {
+      "title": "[News] NVIDIA Reportedly Halts Shipments of Export-Compliant AI Chips to China, Including RTX Pro 5000",
+      "publisher": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/15/news-nvidia-reportedly-halts-shipments-of-export-compliant-ai-chips-to-china-including-rtx-pro-5000/",
+      "date": "2026-12-15"
+    },
+    "star": {
+      "title": "Tencent launches cloud computing data center",
+      "publisher": "深圳政府在線",
+      "url": "https://www.sz.gov.cn/en_szgov/business/news/content/post_7846637.html",
+      "date": "2020-07-06"
+    },
+    "dy": {
+      "title": "Douyin Officially Emerges as the App with the Longest Daily Usage Time Among Chinese Users",
+      "publisher": "36Kr Europe",
+      "url": "https://eu.36kr.com/en/p/3976899911833478",
+      "date": "2026-09"
+    },
+    "cf": {
+      "title": "Trump administration reportedly reviews whether Tencent can retain stakes in US gaming companies",
+      "publisher": "TechNode（Reuters）",
+      "url": "https://technode.com/2026/03/04/trump-administration-reportedly-reviews-whether-tencent-can-retain-stakes-in-us-gaming-companies/",
+      "date": "2026-03-04"
+    },
+    "cml": {
+      "title": "Investor news（Voluntary Announcement on CMC List）",
+      "publisher": "Tencent Holdings",
+      "url": "https://www.tencent.com/investors/investor-news/",
+      "date": "2025-01-07"
+    },
+    "dod": {
+      "title": "Pentagon Drops Chinese Chipmaker CXMT From Military List, but Federal Chip Ban Still Names It",
+      "publisher": "Tech Times",
+      "url": "https://techtimes.com/articles/333087/20261228/pentagon-drops-chinese-chipmaker-cxmt-military-list-federal-chip-ban-still-names-it.htm",
+      "date": "2026-12-28"
+    },
+    "list": {
+      "title": "DoD §1260H — Chinese Military Companies — roster, changes & listed shares",
+      "publisher": "Congress on China",
+      "url": "https://congressonchina.com/restrictions/1260h/",
+      "date": null
+    },
+    "fraud": {
+      "title": "腾讯通报2025年度反舞弊情况 90余人被解聘 多人移送司法",
+      "publisher": "鳳凰網科技",
+      "url": "https://tech.ifeng.com/c/8q94ZqCy5DE",
+      "date": "2026-01-23"
+    },
+    "yao": {
+      "title": "騰訊首席 AI 科學家只有 27 歲 騰訊重組大模型研發架構",
+      "publisher": "unwire.hk",
+      "url": "https://unwire.hk/2025/12/21/tencent-ai-chief-scientist-shunyu-yao/ai/",
+      "date": "2025-12-21"
+    },
+    "k40": {
+      "title": "2026 Top 9 Major Industry Giants: 40 Rounds of Senior Management Reshuffles Without a Single CEO Replacement",
+      "publisher": "36Kr Europe",
+      "url": "https://eu.36kr.com/en/p/4102884382115585",
+      "date": "2026-12"
+    },
+    "sal": {
+      "title": "Tencent's Annual Report Reveals Average Employee Salary of Approximately 1.128 Million Yuan",
+      "publisher": "Tiger Brokers",
+      "url": "https://www.itiger.com/news/1149798430",
+      "date": "2026-03-18"
+    },
+    "esg": {
+      "title": "Environmental, Social and Governance Report 2025",
+      "publisher": "Tencent Holdings",
+      "url": "https://static.www.tencent.com/uploads/2026/04/09/34cdfa7393ee49cd5677b28f38c68d74.pdf",
+      "date": "2026-04-09"
+    },
+    "app": {
+      "title": "Apple's new 15% mini-app deal finally gets Tencent to cut Cupertino in",
+      "publisher": "The Register",
+      "url": "https://www.theregister.com/2025/11/15/apple_tencent_app_deal/",
+      "date": "2025-11-15"
+    },
+    "umg": {
+      "title": "Universal Music renews its licensing deal with Tencent",
+      "publisher": "CMU",
+      "url": "https://completemusicupdate.com/universal-renews-tencent-deal/",
+      "date": "2024-01-05"
+    },
+    "ds": {
+      "title": "Tencent's messaging app Weixin tests AI search with DeepSeek-R1",
+      "publisher": "CGTN",
+      "url": "https://news.cgtn.com/news/2025-02-16/Tencent-s-chat-app-Weixin-launches-beta-test-of-DeepSeek-AI-search-1B2FxciAPAY/p.html",
+      "date": "2025-02-16"
+    },
+    "kg": {
+      "title": "Tencent Classifies KRAFTON as 'Emerging Studio' and Nexon as 'Category Leading Partner'",
+      "publisher": "Inven Global",
+      "url": "https://www.invenglobal.com/articles/24732/tencent-classifies-krafton-as-emerging-studio-and-nexon-as-category-leading-partner",
+      "date": "2026-08-13"
+    },
+    "aov": {
+      "title": "傳說對決",
+      "publisher": "維基百科",
+      "url": "https://zh.wikipedia.org/zh-tw/傳說對決",
+      "date": null
+    },
+    "dome": {
+      "title": "《傳說對決》十週年演唱會第一波卡司、售票時程公開",
+      "publisher": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/81832/garena-aov-10th-anniversary-concert-announcement",
+      "date": "2026-09-03"
+    },
+    "ott": {
+      "title": "即日生效！經濟部正式公告「愛奇藝禁止條款」上路",
+      "publisher": "INSIDE",
+      "url": "https://www.inside.com.tw/article/20845-taiwan-government-bans-iqiyi-and-tencent-wetv-today",
+      "date": "2020-09-03"
+    },
+    "odm": {
+      "title": "甲骨文奪騰訊70億美元大單！鴻海、廣達、緯創、神達、緯穎...AI伺服器台鏈誰最受惠",
+      "publisher": "旺得富理財網",
+      "url": "https://wantrich.chinatimes.com/news/20261005900002-420101",
+      "date": "2026-10-05"
+    },
+    "pen": {
+      "title": "QQ为什么是一只企鹅？腾讯官方答案公布",
+      "publisher": "遊民星空",
+      "url": "https://www.gamersky.com/ent/201911/1235519.shtml",
+      "date": "2019-11-05"
+    },
+    "hok": {
+      "title": "Honor of Kings sets new record with 139 million daily active users",
+      "publisher": "CGTN",
+      "url": "https://news.cgtn.com/news/2025-10-27/Honor-of-Kings-sets-new-record-with-139-million-daily-active-users-1HO6FItdj6o/p.html",
+      "date": "2025-10-27"
+    },
+    "pay": {
+      "title": "Weixin Pay",
+      "publisher": "Tencent",
+      "url": "https://www.tencent.com/products/weixin-pay/",
+      "date": null
+    }
+  }
+}
