@@ -1,0 +1,1095 @@
+{
+ "slug": "inditex",
+ "sites": {
+  "intro": "總部、設計與主要工廠都在西班牙西北角的加利西亞，年輕品牌的辦公室在巴塞隆納附近。Zara 的貨由西班牙與荷蘭的幾座物流中心發往全球，門市分布在近一百個市場。",
+  "items": [
+   {
+    "name": "Inditex 與 Zara 總部",
+    "city": "阿爾泰修",
+    "country": "西班牙",
+    "lat": 43.32,
+    "lng": -8.49,
+    "kind": "總部",
+    "body": "設計、打版與商品團隊都在這裡。2022 年起加蓋 Zara 大樓，17 萬平方公尺，預算 2.8 億歐元。",
+    "src": [
+     "xdeb",
+     "xaa25"
+    ]
+   },
+   {
+    "name": "第一家 Zara",
+    "city": "拉科魯尼亞",
+    "country": "西班牙",
+    "lat": 43.364,
+    "lng": -8.409,
+    "kind": "門市",
+    "body": "1975 年 5 月在 Juan Flórez 街開幕，創業的成衣工廠 GOA 也在這座港口城市。",
+    "src": [
+     "xara"
+    ]
+   },
+   {
+    "name": "托爾代拉辦公室",
+    "city": "托爾代拉",
+    "country": "西班牙",
+    "lat": 41.7,
+    "lng": 2.72,
+    "kind": "辦公室",
+    "body": "Massimo Dutti、Bershka 等四個品牌的總部，離巴塞隆納 65 公里，將遷往聖阿德里亞。",
+    "src": [
+     "xzar",
+     "xsant"
+    ]
+   },
+   {
+    "name": "巴塞隆納新園區",
+    "city": "聖阿德里亞",
+    "country": "西班牙",
+    "lat": 41.43,
+    "lng": 2.22,
+    "kind": "辦公室",
+    "body": "和超市 Alcampo 換地，取得約 6.8 萬平方公尺，要蓋四棟辦公樓給四個品牌用。",
+    "src": [
+     "xsant"
+    ]
+   },
+   {
+    "name": "薩拉戈薩歐洲平台",
+    "city": "薩拉戈薩",
+    "country": "西班牙",
+    "lat": 41.63,
+    "lng": -0.99,
+    "kind": "物流",
+    "body": "2003 年啟用的 Zara 物流中心，約 32.5 萬平方公尺，設在 PLAZA 物流園區。",
+    "src": [
+     "xlog",
+     "xxat"
+    ]
+   },
+   {
+    "name": "薩拉戈薩二期",
+    "city": "薩拉戈薩",
+    "country": "西班牙",
+    "lat": 41.67,
+    "lng": -0.8,
+    "kind": "物流",
+    "body": "2025 年 8 月開始出貨，投資約 6 億歐元，六座自動倉最高 34 公尺，要雇 1,500 人。",
+    "src": [
+     "xzar",
+     "xxat"
+    ]
+   },
+   {
+    "name": "梅科物流中心",
+    "city": "梅科",
+    "country": "西班牙",
+    "lat": 40.55,
+    "lng": -3.33,
+    "kind": "物流",
+    "body": "2007 年啟用，在馬德里近郊，是 Zara 女裝的五座發貨中心之一。",
+    "src": [
+     "xxat",
+     "xzar"
+    ]
+   },
+   {
+    "name": "萊利斯塔德物流中心",
+    "city": "萊利斯塔德",
+    "country": "荷蘭",
+    "lat": 52.46,
+    "lng": 5.5,
+    "kind": "物流",
+    "body": "2020 年啟用，是西班牙以外唯一的大型中心，靠近史基浦機場，之後再擴建 12.3 萬平方公尺。",
+    "src": [
+     "xxat",
+     "xsagu"
+    ]
+   },
+   {
+    "name": "薩貢托物流中心",
+    "city": "薩貢托",
+    "country": "西班牙",
+    "lat": 39.66,
+    "lng": -0.24,
+    "kind": "物流",
+    "body": "替 Bershka 與 Tempe 蓋的兩座中心。工會 2026 年 12 月說，公司打算賣掉並外包經營。",
+    "src": [
+     "xsag",
+     "xsagu"
+    ]
+   },
+   {
+    "name": "Tempe 鞋業總部",
+    "city": "埃爾切",
+    "country": "西班牙",
+    "lat": 38.27,
+    "lng": -0.68,
+    "kind": "研發",
+    "body": "設計並供應集團各品牌的鞋子與配件，2025 財年底有 2,098 名員工。",
+    "src": [
+     "xtempe"
+    ]
+   },
+   {
+    "name": "Zara 鹿特丹店",
+    "city": "鹿特丹",
+    "country": "荷蘭",
+    "lat": 51.92,
+    "lng": 4.48,
+    "kind": "門市",
+    "body": "2023 年 11 月開幕時是全球最大的 Zara，約 9,000 平方公尺，前身是 C&A 大樓。",
+    "src": [
+     "xrot"
+    ]
+   },
+   {
+    "name": "Zara 第五大道店",
+    "city": "紐約",
+    "country": "美國",
+    "lat": 40.76,
+    "lng": -73.976,
+    "kind": "門市",
+    "body": "2012 年開幕，2026 年 11 月整修後重開，裝上美國首套自動辨識、分揀衣服的系統。",
+    "src": [
+     "xfifth"
+    ]
+   },
+   {
+    "name": "Bershka 邁阿密店",
+    "city": "邁阿密",
+    "country": "美國",
+    "lat": 25.957,
+    "lng": -80.142,
+    "kind": "門市",
+    "body": "2026 年 8 月開幕，是這個品牌在美國的首店，同商場也有 Zara。",
+    "src": [
+     "xbus"
+    ]
+   },
+   {
+    "name": "Lefties 利物浦店",
+    "city": "利物浦",
+    "country": "英國",
+    "lat": 53.404,
+    "lng": -2.988,
+    "kind": "門市",
+    "body": "2026 年 8 月開在 Liverpool One 商場，是低價品牌 Lefties 進英國的第一站。",
+    "src": [
+     "xleftuk"
+    ]
+   },
+   {
+    "name": "Zara 台北 101 店",
+    "city": "台北",
+    "country": "台灣",
+    "lat": 25.034,
+    "lng": 121.564,
+    "kind": "門市",
+    "body": "台灣首間 Zara 旗艦店，2022 年首次大改裝，兩層樓共約 500 坪，有感應式自助結帳。",
+    "src": [
+     "xtw"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "藏在衣服裡的 RFID 標籤",
+   "tag": "庫存與結帳",
+   "lead": "每件衣服帶一枚會回答編號的小晶片，店員隔空一掃，就知道哪裡缺貨。",
+   "body": "服飾店最怕倉庫有貨、架上卻缺尺寸。Inditex 替每件衣服裝一枚 RFID 晶片，晶片沒有電池，讀取器發出無線電波，它就回傳編號，一次能讀一整排，不必逐件對條碼。編號在物流中心寫入，到店點收、補貨、結帳都認同一組號碼。馬德里一家大店盤點，從 40 人花五小時，變成 10 人用一半時間。早期晶片藏在硬塑膠防盜扣裡，結帳時拆下回收；新的軟標籤藏進衣服，結帳時感應解除。弱點是標籤若被找到就可能拆掉，2023 年試用時就遇過。",
+   "why": "庫存看得準，就能少備貨、少打折。2019 年公司舉例，畢爾包一家新店庫存少兩成，賣得比原本四家店加起來還多。軟標籤在 2026 年春夏已用在九成商品。",
+   "diagram": null,
+   "src": [
+    "xrfid",
+    "xrfid2",
+    "xwsj",
+    "xinv",
+    "xbye",
+    "xsoft",
+    "xfy25",
+    "xfor"
+   ]
+  },
+  {
+   "name": "小量試賣、季中追加",
+   "tag": "快速反應供應鏈",
+   "lead": "開季前只決定一半的款式，剩下的看客人買什麼再做，賣不動就停。",
+   "body": "一般服飾公司提早半年到一年定款，猜錯就只能打折清倉。哈佛商學院學生的案例分析指出，Zara 開季時只選定約一半設計，其餘在季中依銷售與流行補上。白胚布先織好不染色，款式確定才染整，再交給西班牙、葡萄牙、摩洛哥與土耳其的工廠小批製作。店長每週下單兩次，貨通常 48 小時內從物流中心送到。T 恤這類基本款則走另一條路，提早約六個月在亞洲大量生產，走海運省成本。代價是單件製造與運費較高，空運也增加排放。",
+   "why": "衣服多以原價賣掉，2025 財年毛利率 58.3%。季底庫存只有 32.5 億歐元，是全年營收的 8%，過季清倉的壓力小。",
+   "diagram": {
+    "type": "compare",
+    "title": "一季的衣服怎麼決定",
+    "left": {
+     "title": "一般服飾公司",
+     "icon": "calendar",
+     "points": [
+      "提早半年以上定款",
+      "一次大量生產、走海運",
+      "猜錯就打折清倉"
+     ]
+    },
+    "right": {
+     "title": "Zara 的流行款",
+     "icon": "scissors",
+     "points": [
+      "開季時只定約一半",
+      "近岸工廠小批先試",
+      "賣得好再追加",
+      "每週到貨兩次"
+     ]
+    }
+   },
+   "src": [
+    "xhbs",
+    "xhbs2",
+    "xiese",
+    "xfy25",
+    "xmsa",
+    "xair"
+   ]
+  },
+  {
+   "name": "把廢布變回新布",
+   "tag": "紡織品回收",
+   "lead": "把舊尼龍布拆回最小的原料，再重新接成線，做出來和新的一樣。",
+   "body": "舊衣難回收，因為一件衣服常混了好幾種纖維、染料與助劑。Inditex 和化工廠巴斯夫推出 loopamid，把廢棄的尼龍布分解成原料，再重新聚合、抽絲、織布，做成新衣。混了彈性纖維也能處理，還能反覆回收，性質和原生尼龍相同。2024 年 Zara 用它做了一件外套，連鈕扣、拉鍊、魔鬼氈都是同一種材料。限制在產能：巴斯夫上海工廠一年只有 500 公噸，2025 年投產時原料多半是工廠的裁切廢料，舊衣要先拆掉拉鍊鈕扣。",
+   "why": "Inditex 訂下 2030 年紡織纖維全用低環境衝擊材料的目標，2025 年已達 88%。先和材料商合作並簽採購約，能提早卡位新纖維的產能。",
+   "diagram": {
+    "type": "flow",
+    "title": "loopamid 怎麼把廢布變新衣",
+    "steps": [
+     {
+      "icon": "tshirt",
+      "label": "收廢布",
+      "note": "裁切廢料與淘汰的尼龍衣"
+     },
+     {
+      "icon": "scissors",
+      "label": "拆掉配件",
+      "note": "舊衣先去掉拉鍊與鈕扣"
+     },
+     {
+      "icon": "flask",
+      "label": "化學分解",
+      "note": "拆回尼龍 6 的原料"
+     },
+     {
+      "icon": "thread",
+      "label": "重新抽絲",
+      "note": "聚合後紡成新的尼龍線"
+     },
+     {
+      "icon": "fabric",
+      "label": "織布做衣",
+      "note": "性質和原生尼龍相同"
+     }
+    ],
+    "loop": true
+   },
+   "src": [
+    "xbasf",
+    "xbasf2",
+    "xsoci",
+    "xfy25"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "各國依當地勞動條件另訂。除另外註明，以下是 2026 年 6 月和工會簽的西班牙門市協議，適用約 3 萬名店員，金額每年調高 4% 到 2028 年。",
+  "items": [
+   {
+    "cat": "員工優惠",
+    "title": "自家品牌員工折扣",
+    "value": "25%",
+    "body": "集團所有品牌都能用，每年上限 3,000 歐元。歐洲職工委員會 2026 年 9 月提議提高到 30%。",
+    "src": [
+     "xdis",
+     "xewc"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "門市業績獎金",
+    "value": "最高 1,500 歐元",
+    "body": "依門市目標達成率分四級，2026 年 2 月西班牙所有門市都拿到，2026 財年金額再加 3%。",
+    "src": [
+     "xbon"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "零利率個人貸款",
+    "value": "最高 1 萬歐元",
+    "body": "2027 年 2 月起上路，年資滿 18 個月可借 2,000 歐元，年資越長額度越高，最多分 90 期還。",
+    "src": [
+     "xcar",
+     "xugt"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "生育補助",
+    "value": "468 歐元",
+    "body": "2026 年標準，2028 年調到 506 歐元。收養孩子的補助是 624 歐元。",
+    "src": [
+     "xcar"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "大學學費補助",
+    "value": "520 歐元",
+    "body": "員工自己或子女念大學、高等職訓或必修的碩士都能申請，員工本人是 2026 年新增的對象。",
+    "src": [
+     "xcar",
+     "xugt"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "假日上班加給",
+    "value": "每小時 24.96 歐元",
+    "body": "2026 年國定假日出勤的時薪；若選擇補休，改領一半的錢再加放假。折扣季首日另加三成。",
+    "src": [
+     "xcar"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "內部升遷與訓練",
+    "value": "80%",
+    "body": "2025 財年八成職缺由內部補上，共 9,100 人升遷，全集團辦了 340 萬小時訓練。",
+    "src": [
+     "xfy25"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "主管的長期獎勵",
+    "value": null,
+    "body": "現金加股票，三年一期，四分之一看永續與環境目標，對象是經營團隊與部分員工。",
+    "src": [
+     "xaa25"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "Shein",
+   "country": "新加坡",
+   "field": "超低價網購時裝",
+   "body": "在中國生產、賣到全球，靠演算法抓流行。2026 年 9 月在香港上市，歐美對小包裹課稅後成長放慢。",
+   "metric": {
+    "label": "2025 年營收",
+    "value": "418.5 億美元"
+   },
+   "src": [
+    "xshe"
+   ]
+  },
+  {
+   "name": "迅銷（Uniqlo）",
+   "country": "日本",
+   "field": "基本款服飾",
+   "body": "主打長年販售的機能基本款，2026 財年海外 Uniqlo 營收成長 26%，歐洲成長近四成。",
+   "metric": {
+    "label": "2026 財年營收（3.96 兆日圓換算）",
+    "value": "約 253 億美元"
+   },
+   "src": [
+    "xfr",
+    "xjpy"
+   ]
+  },
+  {
+   "name": "H&M",
+   "country": "瑞典",
+   "field": "平價時裝",
+   "body": "長年的頭號對手。2025 財年以當地貨幣計只成長 2%，關店比開店多，營業利益率 8.1%。",
+   "metric": {
+    "label": "2025 財年營收（2,283 億瑞典克朗換算）",
+    "value": "232.8 億美元"
+   },
+   "src": [
+    "xhm",
+    "xfx"
+   ]
+  },
+  {
+   "name": "Primark",
+   "country": "愛爾蘭",
+   "field": "低價時裝",
+   "body": "Lefties 的直接對手，以門市為主，才要試辦宅配。2026 財年營業利益少 12%，同店營收少 2.6%。",
+   "metric": {
+    "label": "2026 財年營收（98.2 億英鎊換算）",
+    "value": "約 132 億美元"
+   },
+   "src": [
+    "xpri",
+    "xgbp"
+   ]
+  },
+  {
+   "name": "Mango",
+   "country": "西班牙",
+   "field": "中價位女裝",
+   "body": "巴塞隆納起家，走中高價路線。2025 年營收成長 13%，約三分之一來自網路，賣到 120 多國。",
+   "metric": {
+    "label": "2025 年營收（38 億歐元換算）",
+    "value": "約 43 億美元"
+   },
+   "src": [
+    "xman",
+    "xfx"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "創辦人 Amancio Ortega 透過兩家控股公司握有 59.3%，股東會由他決定。每股一票，沒有特別投票權。另一位大股東是他和前妻 Rosalía Mera 的女兒 Sandra Ortega，她不在董事會裡。",
+  "asOf": "2026-07-02",
+  "items": [
+   {
+    "name": "Pontegadea Inversiones",
+    "type": "創辦人",
+    "pct": 50.01,
+    "note": "Amancio Ortega 的控股公司"
+   },
+   {
+    "name": "Partler Participaciones",
+    "type": "創辦人",
+    "pct": 9.28,
+    "note": "同樣由 Ortega 控制"
+   },
+   {
+    "name": "Rosp Corunna",
+    "type": "創辦人",
+    "pct": 5.05,
+    "note": "創辦人之女 Sandra Ortega"
+   },
+   {
+    "name": "Inditex 庫藏股",
+    "type": "公司",
+    "pct": 0.05,
+    "note": "用來發給主管的獎勵股"
+   }
+  ],
+  "src": [
+   "xown",
+   "xgov"
+  ]
+ },
+ "capital": {
+  "intro": "股利是這幾項裡最大的支出，五年從 26 億增加到 59 億美元，近六成歸創辦人。公司幾乎不買回股票。資本支出在 2024 與 2025 財年明顯拉高，因為每年多花約 9 億歐元擴建物流。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": null,
+    "capex": 13.3,
+    "buyback": 0.8,
+    "dividend": 25.9
+   },
+   {
+    "fy": "FY2022",
+    "rnd": null,
+    "capex": 14.9,
+    "buyback": 0.6,
+    "dividend": 30.7
+   },
+   {
+    "fy": "FY2023",
+    "rnd": null,
+    "capex": 20.2,
+    "buyback": 0.0,
+    "dividend": 40.5
+   },
+   {
+    "fy": "FY2024",
+    "rnd": null,
+    "capex": 28.9,
+    "buyback": 0.0,
+    "dividend": 51.9
+   },
+   {
+    "fy": "FY2025",
+    "rnd": null,
+    "capex": 30.7,
+    "buyback": 0.0,
+    "dividend": 59.2
+   }
+  ],
+  "note": "財年到隔年 1 月底，由歐元依當年平均匯率自行換算。資本支出是購置有形與無形資產的現金支出，不含租約。公司說明有研發活動，但沒有公布金額。買回股票只用來發給主管的獎勵計畫。",
+  "src": [
+   "xaa21",
+   "xaa23",
+   "xfy24",
+   "xfy25",
+   "xfx",
+   "xfx2"
+  ]
+ },
+ "deals": [
+  {
+   "year": "1999",
+   "name": "Stradivarius",
+   "value": 1.2,
+   "body": "付 1.08 億歐元買下九成，2005 年買齊。營收從不到 1 億長到 30 億歐元。",
+   "src": [
+    "xstrad",
+    "xfy25"
+   ]
+  },
+  {
+   "year": "2024",
+   "name": "永續材料創投基金",
+   "value": 0.5,
+   "body": "委託 Mundi Ventures 管理 5,000 萬歐元，投資新纖維與染整技術的新創公司。",
+   "src": [
+    "xfund",
+    "xdtafs",
+    "xfx"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "供應商減碳基金",
+   "value": 0.5,
+   "body": "最多出 5,000 萬美元，和國際金融公司一起借錢給紡織廠換設備。",
+   "src": [
+    "xdtafs"
+   ]
+  },
+  {
+   "year": "1991",
+   "name": "Massimo Dutti",
+   "value": null,
+   "body": "先買 65%，1995 年買齊並加入女裝。2025 財年營收 20.2 億歐元。",
+   "src": [
+    "xwiki",
+    "xfy25"
+   ]
+  },
+  {
+   "year": "2022",
+   "name": "俄羅斯事業（賣出）",
+   "value": null,
+   "body": "五百多家店賣給阿聯 Daher 集團，提列 2.16 億歐元準備，保留以加盟方式重返的權利。",
+   "src": [
+    "xrus",
+    "xaa25"
+   ]
+  },
+  {
+   "year": "2024",
+   "name": "Infinited Fiber",
+   "value": null,
+   "body": "取得芬蘭再生纖維公司 11% 股份，金額沒有公布。",
+   "src": [
+    "xgaly"
+   ]
+  },
+  {
+   "year": "2022",
+   "name": "Circ",
+   "value": null,
+   "body": "參加美國棉聚酯混紡回收公司 3,000 萬美元的募資，是集團第一次投資環保科技公司。",
+   "src": [
+    "xcirc"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "碳排放 99% 以上來自供應鏈，不在自家門市與辦公室。2025 年用水與低衝擊纖維達到進度，但範疇三只比 2018 年少 7%，離 2030 年總量減 53% 的目標還遠。",
+  "items": [
+   {
+    "label": "2025 年溫室氣體總排放",
+    "value": "938 萬公噸",
+    "note": "自家直接與用電不到 1%",
+    "src": [
+     "xems"
+    ]
+   },
+   {
+    "label": "低環境衝擊纖維比例",
+    "value": "88%",
+    "note": "2025 年，其中回收料 47%",
+    "src": [
+     "xfy25"
+    ]
+   },
+   {
+    "label": "供應鏈用水減量",
+    "value": "26%",
+    "note": "2025 年和 2020 年相比",
+    "src": [
+     "xfy25"
+    ]
+   },
+   {
+    "label": "運輸與配送排放",
+    "value": "約 260 萬公噸",
+    "note": "2024 財年，年增 10%",
+    "src": [
+     "xair"
+    ]
+   },
+   {
+    "label": "範疇一與二減量",
+    "value": "88%",
+    "note": "2025 年和 2018 年相比",
+    "src": [
+     "xfy25"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "Inditex 和 Zara 是什麼關係？",
+   "a": "Inditex 是母公司，Zara 是它最大的品牌。1975 年先有 Zara，1985 年才成立 Inditex 統整各公司。旗下還有 Bershka、Massimo Dutti 等。Zara 加上 Zara Home 與 Lefties 占營收七成。",
+   "src": [
+    "xhist",
+    "xfy25"
+   ]
+  },
+  {
+   "q": "Zara 的衣服在哪裡做？",
+   "a": "2025 年有 6,684 座外部工廠替 Inditex 做貨，分布在 49 個市場，其中 4,133 座在亞洲與其他地區，914 座在歐盟，1,161 座在歐盟以外的歐洲，447 座在非洲。要趕流行的款式多在西班牙、葡萄牙、摩洛哥與土耳其做。",
+   "src": [
+    "xmsa",
+    "xhbs"
+   ]
+  },
+  {
+   "q": "店越關越多，生意為什麼變好？",
+   "a": "關的是小店。到 2025 財年為止的三年，店數少 6%，賣場總面積反而多 6%，營收多 22%。公司把小店併進黃金地段的大店，再讓門市替網購出貨和取貨。線上占營收的比例，也從 2018 財年的 12% 升到 27%。",
+   "src": [
+    "xfy25",
+    "xfor"
+   ]
+  },
+  {
+   "q": "Zara 為什麼很少打廣告？",
+   "a": "它把錢花在店面。哈佛商學院學生的案例分析說，Zara 幾乎不買傳統廣告，靠黃金地段的櫥窗讓人看見。每週兩次的新貨也讓客人常回來逛，維基百科引述的說法是，西班牙客人一年逛 Zara 17 次，一般服飾店只有 3 次。",
+   "src": [
+    "xhbs2",
+    "xwz"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "Zara 原本要叫 Zorba",
+   "body": "創辦人想用電影《希臘左巴》的名字，但已經被別人用走。據說字模都做好了，只好拿現有的字母重排成 Zara。",
+   "src": [
+    "xwz",
+    "xara"
+   ]
+  },
+  {
+   "title": "創業本錢 5,000 比塞塔",
+   "body": "Amancio Ortega 帶著這筆錢離開襯衫店創業。為了仿做睡袍，家人把一件加泰隆尼亞買來的成品拆開研究。",
+   "src": [
+    "xfu",
+    "xara"
+   ]
+  },
+  {
+   "title": "創業的工廠還在",
+   "body": "1963 年的 Confecciones Goa 沒有消失。在 2025 財年年報的子公司名單上，它仍替 Zara 做衣服。",
+   "src": [
+    "xaa25",
+    "xhist"
+   ]
+  },
+  {
+   "title": "創辦人一年領 32 億歐元",
+   "body": "2025 財年的股利，Ortega 可以分到 32.3 億歐元。他 2026 年 3 月滿 90 歲，仍常到總部和員工見面。",
+   "src": [
+    "xdiv"
+   ]
+  },
+  {
+   "title": "總部一樓是樣板店",
+   "body": "阿爾泰修的 Zara 新大樓，一樓規劃了女裝、男裝、童裝三間樣板店，和打版區放在一起，樓上才是設計與商品團隊。",
+   "src": [
+    "xdeb"
+   ]
+  }
+ ],
+ "sources": {
+  "xfy25": {
+   "title": "FY2025 Results",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/1da2c9d1-dbca-49fb-9563-982a8a27fae6/INDITEXFullYear2025.pdf?t=1778165179176",
+   "date": "2026-03-11"
+  },
+  "xaa25": {
+   "title": "Inditex Group Annual Report 2025 – Consolidated Annual Accounts",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/50ba1fc0-3862-4408-8da2-4f973f1be18e/AnnualAccountsDirectorsReportandAuditReportconsolidated.pdf?t=1785169856929",
+   "date": "2026-03-11"
+  },
+  "xgov": {
+   "title": "Annual Corporate Governance Report 2025",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/bc056846-807b-4924-b11c-c85797226a7f/IAGC2025_ENG.pdf?t=1773251265953",
+   "date": "2026-03-11"
+  },
+  "xaa23": {
+   "title": "Consolidated Annual Accounts Inditex Group 2023",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/d6fe6dfd-6e68-4fa7-a540-b187f3b582ba/Consolidated_Annual_Accounts_Inditex_Group%202023.pdf?t=1710505956773",
+   "date": "2024-03-13"
+  },
+  "xaa21": {
+   "title": "2021 Inditex Consolidated Annual Accounts",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/5d3b3aec-3d72-41a0-9abd-275f2ac4a14c/2021%20Inditex%20Consolidated%20Annual%20Accounts.pdf?t=1682612310257",
+   "date": "2022-03-16"
+  },
+  "xfy24": {
+   "title": "FY2024 Results",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/api/media/16843322-c524-4f36-b84f-133989e4e569/INDITEXFullYear2024Results.pdf?t=1741760450878",
+   "date": "2025-03-12"
+  },
+  "xfx": {
+   "title": "Foreign Exchange Rates - G.5A Annual",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/g5a/current/",
+   "date": null
+  },
+  "xfx2": {
+   "title": "Foreign Exchange Rates - G.5A Annual（2022 年 1 月版）",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/g5a/20220103/",
+   "date": "2022-01-03"
+  },
+  "xara": {
+   "title": "Fifty years of Zara, the fashion juggernaut",
+   "publisher": "Ara",
+   "url": "https://en.ara.cat/business/fifty-years-of-zara-the-fashion-juggernaut_130_5578215.html",
+   "date": "2025-11-29"
+  },
+  "xfu": {
+   "title": "Industria de Diseño Textil S.A. History",
+   "publisher": "FundingUniverse",
+   "url": "https://www.fundinguniverse.com/company-histories/industria-de-dise%C3%B1o-textil-s-a-history/",
+   "date": null
+  },
+  "xwiki": {
+   "title": "Inditex",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Inditex",
+   "date": null
+  },
+  "xwz": {
+   "title": "Zara (retailer)",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zara_(retailer)",
+   "date": null
+  },
+  "xrfid": {
+   "title": "Inditex CEO Announces RFID Expansion Plans",
+   "publisher": "RFID Journal",
+   "url": "https://www.rfidjournal.com/inditex-ceo-announces-rfid-expansion-plans",
+   "date": "2014-07"
+  },
+  "xrfid2": {
+   "title": "Tyco Wins Chain-wide Contract From Inditex",
+   "publisher": "RFID Journal",
+   "url": "https://www.rfidjournal.com/?p=74077",
+   "date": "2014-07"
+  },
+  "xlog": {
+   "title": "Inside Inditex’s $2 Billion Logistics Expansion",
+   "publisher": "Yahoo（Sourcing Journal）",
+   "url": "https://www.yahoo.com/lifestyle/inside-inditex-2-billion-logistics-165426177.html",
+   "date": "2024-03"
+  },
+  "xzar": {
+   "title": "Inditex culminará la construcción de su centro logístico de Zaragoza en verano de 2026",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresas/inditex-culminara-la-construccion-de-su-centro-logistico-de-zaragoza-en-verano-de-2026",
+   "date": "2025-10-23"
+  },
+  "xmsa": {
+   "title": "Inditex Group Modern Slavery and Human Trafficking in Supply Chain Statement FY2025",
+   "publisher": "Inditex（Zara 網站）",
+   "url": "https://static.zara.net/static/pdfs/CA/canada-act-on-supply-chains/canada-act-on-supply-chains-en_CA-20250604_V2.pdf",
+   "date": null
+  },
+  "xleftuk": {
+   "title": "Lefties se afianza en Reino Unido: aterriza en Essex con su segunda tienda",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresas/lefties-se-afianza-en-reino-unido-aterriza-en-essex-con-su-segunda-tienda",
+   "date": "2026-11-04"
+  },
+  "xbus": {
+   "title": "Inditex boosts Bershka in the US with its first store opening",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.com/news/retail/inditex-boosts-bershka-in-the-us-with-its-first-store-opening/2026081174020",
+   "date": "2026-08-11"
+  },
+  "xbon": {
+   "title": "Inditex “socializa” sus beneficios: reparte entre el personal de tienda un incentivo de 318 a 1.500 euros",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.es/noticias/empresas/inditex-socializa-sus-beneficios-reparte-entre-el-personal-de-tienda-un-incentivo-de-318-a-1-500-euros/2026022048435",
+   "date": "2026-02-20"
+  },
+  "xtempe": {
+   "title": "Inditex’s Footwear Fumbles: Tempe Faces Sales Decline and Profit Plateau in 2025",
+   "publisher": "Modaes Global",
+   "url": "https://www.modaes.com/global/companies/inditexs-footwear-division-stumbles-tempe-sees-sales-decline-and-profits-stagnate-in-2025",
+   "date": "2026-09-07"
+  },
+  "xbasf": {
+   "title": "BASF and Inditex make a breakthrough in textile-to-textile recycling with loopamid",
+   "publisher": "BASF",
+   "url": "https://www.basf.com/cn/en/media/news-releases/global/2024/02/p-24-109",
+   "date": "2024-02-06"
+  },
+  "xgaly": {
+   "title": "Inditex suma otra inversión next gen: entra en el capital de la estadounidense Galy",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresa/inditex-suma-otra-inversion-next-gen-entra-en-el-capital-de-la-estadounidense-galy",
+   "date": "2024-07-09"
+  },
+  "xtw": {
+   "title": "Zara進駐台灣11年！台北101旗艦店首次大改裝",
+   "publisher": "Bella 儂儂",
+   "url": "https://www.bella.tw/articles/news/36832",
+   "date": "2022"
+  },
+  "xhbs": {
+   "title": "Zara: Upscale, on-demand fashion",
+   "publisher": "哈佛商學院學生案例（D^3）",
+   "url": "https://d3.harvard.edu/platform-rctom/submission/zara-upscale-on-demand-fashion/",
+   "date": null
+  },
+  "xhbs2": {
+   "title": "ZARA: Sprinting past traditional retail",
+   "publisher": "哈佛商學院學生案例（D^3）",
+   "url": "https://d3.harvard.edu/platform-rctom/submission/zara-sprinting-past-traditional-retail/",
+   "date": null
+  },
+  "xair": {
+   "title": "Inditex ignores all criticism and increases climate damaging transport emissions",
+   "publisher": "Public Eye",
+   "url": "https://www.publiceye.ch/en/topics/fashion/inditex-ignores-all-criticism-and-increases-climate-damaging-transport-emissions",
+   "date": "2025"
+  },
+  "xhm": {
+   "title": "H & M Hennes & Mauritz AB Full-year report 2025",
+   "publisher": "H&M Group",
+   "url": "https://hmgroup.com/news/h-m-hennes-mauritz-ab-full-year-report-2025/",
+   "date": "2026-01-29"
+  },
+  "xrus": {
+   "title": "Zara owner Inditex sells Russian stores as it makes permanent exit",
+   "publisher": "Retail Gazette",
+   "url": "https://www.retailgazette.co.uk/blog/2022/10/zara-inditex-russian-stores/",
+   "date": "2022-10"
+  },
+  "xstrad": {
+   "title": "Stradivarius, veinte años en manos de Inditex: la cadena que más crece desde 2000",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresas/stradivarius-veinte-anos-en-manos-de-inditex-la-cadena-que-mas-crece-desde-2000-es",
+   "date": "2019-08-26"
+  },
+  "xsag": {
+   "title": "CCOO denuncia y buscará bloquear la venta de las plataformas logísticas de Inditex en Sagunto",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.es/noticias/empresas/ccoo-denuncia-y-buscara-bloquear-la-venta-de-las-plataformas-logisticas-de-inditex-en-sagunto/2026120951507",
+   "date": "2026-12-09"
+  },
+  "xdtafs": {
+   "title": "Inditex backs $400m fund to cut fashion supply chain emissions",
+   "publisher": "TheIndustry.fashion",
+   "url": "https://www.theindustry.fashion/inditex-backs-400m-fund-to-cut-fashion-supply-chain-emissions/",
+   "date": "2026-11-11"
+  },
+  "xfifth": {
+   "title": "Zara reopens New York Fifth Avenue store",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.com/news/retail/zara-reopens-new-york-fifth-avenue-store/2026111975874",
+   "date": "2026-11-19"
+  },
+  "xhist": {
+   "title": "History",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/es/en/group/history",
+   "date": null
+  },
+  "xown": {
+   "title": "Shareholder structure",
+   "publisher": "Inditex",
+   "url": "https://www.inditex.com/itxcomweb/es/en/investors/corporate-governance/shareholder-structure",
+   "date": "2026-07-02"
+  },
+  "xdeb": {
+   "title": "Así luce el edificio de 280 millones de Inditex tras casi tres años de obras",
+   "publisher": "El Debate",
+   "url": "https://www.eldebate.com/espana/galicia/la-coruna/20250102/asi-luce-edificio-280-millones-inditex-casi-tres-anos-obras_257521.html",
+   "date": "2025-01-02"
+  },
+  "xsant": {
+   "title": "Inditex Expands with New Mega Office Project on Barcelona’s Outskirts",
+   "publisher": "Modaes Global",
+   "url": "https://www.modaes.com/global/companies/inditex-moves-forward-in-its-sant-adria-macro-complex-land-swap-with-alcampo-and-construction-work-in-2027",
+   "date": "2025-10-24"
+  },
+  "xxat": {
+   "title": "Solo existen cuatro megacentros logísticos de Inditex en Europa. Zaragoza tenía uno y ahora tendrá otro en 2025",
+   "publisher": "Xataka",
+   "url": "https://www.xataka.com/empresas-y-economia/inditex-levanta-su-quinto-macrocentro-logistico-para-zara-repite-ubicacion-zaragoza",
+   "date": "2024-05-31"
+  },
+  "xsagu": {
+   "title": "Inditex potencia a Sagunto como nodo de su red de logística",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.es/noticias/empresas/inditex-potencia-a-sagunto-como-nodo-de-su-red-de-logistica/2025110747582",
+   "date": "2025-11-07"
+  },
+  "xrot": {
+   "title": "Zara opens biggest store in the world – in Rotterdam",
+   "publisher": "DutchNews",
+   "url": "https://dutchnews.nl/2023/11/zara-opens-biggest-store-in-the-world-in-rotterdam",
+   "date": "2023-11-17"
+  },
+  "xwsj": {
+   "title": "Wall Street Journal Article on Zara’s Use of RFID",
+   "publisher": "RFID Journal",
+   "url": "https://www.rfidjournal.com/?p=126854",
+   "date": "2014-09"
+  },
+  "xinv": {
+   "title": "Los secretos de las “alarmas invisibles” que Zara está probando",
+   "publisher": "El Independiente",
+   "url": "https://www.elindependiente.com/economia/2025/03/16/asi-funciona-nueva-alarma-invisible-zara/",
+   "date": "2025-03-16"
+  },
+  "xsoft": {
+   "title": "Zara finds shoplifters able to outsmart its new security system",
+   "publisher": "Apparel Resources",
+   "url": "https://apparelresources.com/business-news/retail/zara-finds-shoplifters-able-outsmart-new-security-system",
+   "date": "2023"
+  },
+  "xbye": {
+   "title": "Inditex dice adiós a las alarmas e introduce pagos sin pasar por caja",
+   "publisher": "Modaes",
+   "url": "https://www.modaes.com/empresas/inditex-dice-adios-a-las-alarmas-e-introduce-pagos-sin-pasar-por-caja",
+   "date": "2025-03-12"
+  },
+  "xiese": {
+   "title": "Fast fashion: the secrets behind Zara and H&M’s winning operations formula",
+   "publisher": "IESE Insight",
+   "url": "https://www.iese.edu/insight/?p=3598",
+   "date": null
+  },
+  "xbasf2": {
+   "title": "loopamid now commercially available: BASF starts up its first plant for recycled polyamide 6",
+   "publisher": "BASF",
+   "url": "https://www.basf.com/global/en/media/news-releases/2025/03/p-25-048",
+   "date": "2025-03-27"
+  },
+  "xsoci": {
+   "title": "BASF starts up first commercial-scale recycled polyamide 6 plant",
+   "publisher": "SCI（英國化工學會）",
+   "url": "https://www.soci.org/news/2025/3/basf-starts-up-first-commercial-scale-recycled-polyamide-6-plant",
+   "date": "2025-03"
+  },
+  "xcar": {
+   "title": "Nuevo Acuerdo de Retribuciones y otras condiciones sociales",
+   "publisher": "CCOO Servicios",
+   "url": "https://www.ccoo-servicios.es/archivos/CCOO_INDITEX-NUEVO_AR_2026-06-16.pdf",
+   "date": "2026-06-16"
+  },
+  "xugt": {
+   "title": "UGT firma el segundo acuerdo retributivo para las tiendas del Grupo Inditex",
+   "publisher": "FeSMC-UGT",
+   "url": "https://www.fesmcugt.org/sectores/comercio-y-grandes-almacenes/noticias/actualidad/ugt-firma-el-segundo-acuerdo-retributivo-para-las-tiendas-del-grupo-inditex-con-nuevas-mejoras-salariales-y-sociales",
+   "date": "2026-06"
+  },
+  "xdis": {
+   "title": "Descuento empleado Affinity Card",
+   "publisher": "CCOO Inditex",
+   "url": "https://ccoo.app/inditex/descuento-empleado/",
+   "date": null
+  },
+  "xewc": {
+   "title": "Comité de empresa europeo – Sept. 2026",
+   "publisher": "CCOO Inditex",
+   "url": "https://ccoo.app/inditex/comite-de-empresa-europeo-sept-2026/",
+   "date": "2026-09-29"
+  },
+  "xfr": {
+   "title": "Uniqlo Powers Ahead Again in 2026, Lifting Sales 16.6% and Profit 27.2%",
+   "publisher": "Modaes Global",
+   "url": "https://www.modaes.com/global/companies/uniqlo-unstoppable-once-again-in-2026-sales-rise-166-and-profits-increase-272",
+   "date": "2026-10"
+  },
+  "xjpy": {
+   "title": "Foreign Exchange Rates - H.10（日圓每日匯率）",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+   "date": null
+  },
+  "xgbp": {
+   "title": "Foreign Exchange Rates - H.10（英鎊每日匯率）",
+   "publisher": "美國聯準會",
+   "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm",
+   "date": null
+  },
+  "xshe": {
+   "title": "Shein business model: Into fashion’s top 15 at a 70 percent discount",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.ca/news/business/shein-business-model-into-fashions-top-15-at-a-70-discount/2026082946669",
+   "date": "2026-08-29"
+  },
+  "xpri": {
+   "title": "Primark operating profit falls 12 percent as retailer prepares for demerger",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.com/news/business/primark-operating-profit-falls-12-percent-as-retailer-prepares-for-demerger/2026110375528",
+   "date": "2026-11-03"
+  },
+  "xman": {
+   "title": "MANGO reports sales of 3.8bn euros, up 13%",
+   "publisher": "Mango",
+   "url": "https://mangofashiongroup.com/en/w/MANGO-reports-sales-of-3-8bn-euros-up-13-driving-record-investment-in-its-business-model",
+   "date": "2026-03"
+  },
+  "xcirc": {
+   "title": "Circular textile company Circ secures funding with backing from Inditex",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.com/news/business/circular-textile-company-circ-secures-funding-with-backing-from-inditex/2022071248603",
+   "date": "2022-07-12"
+  },
+  "xfund": {
+   "title": "Inditex crea un fondo de capital riesgo para invertir en startups de moda sostenible",
+   "publisher": "FashionUnited",
+   "url": "https://fashionunited.es/noticias/empresas/inditex-crea-un-fondo-de-capital-riesgo-para-invertir-en-startups-de-moda-sostenible/2024101144171",
+   "date": "2024-10-11"
+  },
+  "xems": {
+   "title": "Inditex’s $400 Million Push to Decarbonize Its Supply Chain",
+   "publisher": "Modaes Global",
+   "url": "https://www.modaes.com/global/companies/inditex-why-invest-400-million-to-decarbonize-its-factories",
+   "date": "2026-11-11"
+  },
+  "xdiv": {
+   "title": "Zara founder Amancio Ortega to receive record €3.23bn dividend from Inditex",
+   "publisher": "Retail Gazette",
+   "url": "https://www.retailgazette.co.uk/blog/2026/03/zara-founder-amancio-ortega-to-receive-record-e3-23bn-dividend-from-inditex/",
+   "date": "2026-03"
+  },
+  "xfor": {
+   "title": "Zara Owner Adopts Sewn-In Tags and Other Ways to Track and Slash Inventory",
+   "publisher": "Fortune（Bloomberg）",
+   "url": "https://fortune.com/2019/12/11/zara-sewn-in-tags-inventory/",
+   "date": "2019-12-11"
+  }
+ }
+}

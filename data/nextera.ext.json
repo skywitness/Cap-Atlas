@@ -1,0 +1,1021 @@
+{
+ "slug": "nextera",
+ "sites": {
+  "intro": "總部在佛州東岸，FPL 的電廠幾乎都在佛州。NEER 的電廠散布在美國 44 州和加拿大 4 省：風場多在德州、中西部與西部，太陽能多在西部與南部。",
+  "items": [
+   {
+    "name": "NextEra 總部",
+    "city": "朱諾海灘",
+    "country": "美國",
+    "lat": 26.88,
+    "lng": -80.053,
+    "kind": "總部",
+    "body": "集團、FPL 與 NEER 的總部都在這裡。若併購 Dominion 成功，里奇蒙會成為共同總部。",
+    "src": [
+     "xk",
+     "xq3"
+    ]
+   },
+   {
+    "name": "West County 天然氣電廠",
+    "city": "棕櫚灘郡",
+    "country": "美國",
+    "lat": 26.7,
+    "lng": -80.375,
+    "kind": "能源",
+    "body": "容量 3,750 MW，2009 年啟用，維基百科說是全美最大的天然氣電廠。",
+    "src": [
+     "xwc"
+    ]
+   },
+   {
+    "name": "Dania Beach 天然氣電廠",
+    "city": "丹尼亞灘",
+    "country": "美國",
+    "lat": 26.07,
+    "lng": -80.2,
+    "kind": "能源",
+    "body": "2022 年 6 月由老廠改建完成，約 1,260 MW，花 8.88 億美元，是 FPL 效率最高的電廠。",
+    "src": [
+     "xpmd",
+     "xge"
+    ]
+   },
+   {
+    "name": "土耳其角核電廠",
+    "city": "邁阿密戴德郡",
+    "country": "美國",
+    "lat": 25.434,
+    "lng": -80.331,
+    "kind": "能源",
+    "body": "兩部機組，佛州第一座核電廠。執照已延到 2052 與 2053 年，用長長的運河散熱。",
+    "src": [
+     "xk",
+     "xtp"
+    ]
+   },
+   {
+    "name": "聖露西核電廠",
+    "city": "哈欽森島",
+    "country": "美國",
+    "lat": 27.349,
+    "lng": -80.246,
+    "kind": "能源",
+    "body": "大西洋邊的兩部機組，合計約 1,820 MW。2021 年申請再延長執照 20 年。",
+    "src": [
+     "xk",
+     "xsl"
+    ]
+   },
+   {
+    "name": "Martin 光熱與燃氣電廠",
+    "city": "印第安敦",
+    "country": "美國",
+    "lat": 27.053,
+    "lng": -80.55,
+    "kind": "能源",
+    "body": "2011 年啟用，把太陽熱做成蒸汽，接進燃氣電廠發電，當時是全球第一座這種混合電廠。",
+    "src": [
+     "xmc",
+     "xkey"
+    ]
+   },
+   {
+    "name": "Manatee 儲能中心",
+    "city": "帕里什",
+    "country": "美國",
+    "lat": 27.6,
+    "lng": -82.35,
+    "kind": "能源",
+    "body": "409 MW 電池，能存 900 MWh，可供約 32.9 萬戶用兩個多小時，由太陽能充電。",
+    "src": [
+     "xcent"
+    ]
+   },
+   {
+    "name": "Cavendish 氫能示範廠",
+    "city": "奧基喬比郡",
+    "country": "美國",
+    "lat": 27.63,
+    "lng": -80.79,
+    "kind": "研發",
+    "body": "2023 年啟用，用太陽能電力製氫，拿去摻進旁邊的天然氣電廠燃燒。",
+    "src": [
+     "xkey",
+     "xcent"
+    ]
+   },
+   {
+    "name": "Horse Hollow 風場",
+    "city": "諾蘭郡",
+    "country": "美國",
+    "lat": 32.19,
+    "lng": -100.03,
+    "kind": "能源",
+    "body": "德州 430 座風機、735.5 MW，2006 年完工時是全球最大風場。",
+    "src": [
+     "xhh"
+    ]
+   },
+   {
+    "name": "Stateline 風場",
+    "city": "瓦拉瓦拉",
+    "country": "美國",
+    "lat": 46.037,
+    "lng": -118.807,
+    "kind": "能源",
+    "body": "2001 年啟用，454 座風機沿著俄勒岡與華盛頓州界的山脊排開，底下仍種麥放牛。",
+    "src": [
+     "xsw",
+     "xhist"
+    ]
+   },
+   {
+    "name": "Desert Sunlight 太陽能電廠",
+    "city": "沙漠中心",
+    "country": "美國",
+    "lat": 33.821,
+    "lng": -115.394,
+    "kind": "能源",
+    "body": "加州沙漠裡的 550 MW 太陽能電廠，與其他投資人共有，後來加裝兩期共 530 MW 電池。",
+    "src": [
+     "xds"
+    ]
+   },
+   {
+    "name": "Trans Bay 海底電纜",
+    "city": "舊金山",
+    "country": "美國",
+    "lat": 37.755,
+    "lng": -122.386,
+    "kind": "能源",
+    "body": "85 公里直流電纜從舊金山灣底穿過，最多能送市區尖峰用電的四成。",
+    "src": [
+     "xtb"
+    ]
+   },
+   {
+    "name": "Duane Arnold 核電廠",
+    "city": "帕洛",
+    "country": "美國",
+    "lat": 42.101,
+    "lng": -91.777,
+    "kind": "能源",
+    "body": "愛荷華州唯一的核電廠，615 MW。2020 年停機，能源部借 19 億美元協助重啟。",
+    "src": [
+     "xloan",
+     "xk"
+    ]
+   },
+   {
+    "name": "Point Beach 核電廠",
+    "city": "雙溪鎮",
+    "country": "美國",
+    "lat": 44.281,
+    "lng": -87.537,
+    "kind": "能源",
+    "body": "密西根湖畔兩部機組，合計約 1,190 MW。電已簽長約賣到 2050 年代，部分待州政府核准。",
+    "src": [
+     "xk",
+     "xpb",
+     "xq3"
+    ]
+   },
+   {
+    "name": "Seabrook 核電廠",
+    "city": "西布魯克",
+    "country": "美國",
+    "lat": 42.899,
+    "lng": -70.851,
+    "kind": "能源",
+    "body": "新罕布夏州一部機組，NextEra 持有約 88%，執照到 2050 年。",
+    "src": [
+     "xsb",
+     "xk"
+    ]
+   },
+   {
+    "name": "安德森郡電力園區（規畫中）",
+    "city": "安德森郡",
+    "country": "美國",
+    "lat": 31.81,
+    "lng": -95.65,
+    "kind": "能源",
+    "body": "美日貿易協議下的計畫，投資 160 億美元，蓋 5.2 GW 天然氣電廠供資料中心。",
+    "src": [
+     "xand"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "風力機怎麼把風變成電",
+   "tag": "風力發電",
+   "lead": "風像托起飛機那樣推著葉片慢慢轉，機艙裡的齒輪箱把轉速拉高，再帶動發電機。",
+   "body": "風吹過葉片時，兩側氣壓不同，產生和飛機機翼一樣的升力，推著三片葉片轉。葉片每分鐘只轉 8 到 20 圈，太慢，所以機艙裡先用齒輪箱把轉速拉高，再帶動發電機，讓銅線圈在磁場裡轉出電。機艙會跟著風向轉頭，葉片角度也能調。風太強時，葉片會轉成不吃風的角度，讓機器停下來。塔架越高，風越強也越穩。限制是沒風就沒電，以 Stateline 風場的機型來說，風速要在每小時 11 到 90 公里之間才能運轉。",
+   "why": "風電占 NEER 2025 年發電量的 62%。發電資產的售電合約平均還剩約 14 年；符合資格的風場，商轉後前十年能按發電量抵稅。",
+   "diagram": null,
+   "src": [
+    "xwt",
+    "xsw",
+    "xk"
+   ]
+  },
+  {
+   "name": "一份天然氣發兩次電（複循環）",
+   "tag": "天然氣發電",
+   "lead": "先燒天然氣推動燃氣渦輪，再用排出的熱氣煮水，推動第二台渦輪。",
+   "body": "只有一台燃氣渦輪時，熱能只有 20% 到 35% 變成電，其餘跟著高溫廢氣排掉。複循環把廢氣導進鍋爐，做出高壓蒸汽，再推一台蒸汽渦輪。FPL 的 Dania Beach 電廠用兩台燃氣渦輪配一台蒸汽渦輪，能供 1,260 MW，設備商 GE Vernova 說淨效率超過 64%，比原本的老廠最多少排七成汙染。限制是它仍然燒化石燃料、會排二氧化碳，也得靠管線一直送氣。",
+   "why": "FPL 2025 年有 68% 的電來自天然氣。發同樣的電少燒一點氣，帳單就低一點；公司說，2001 年以來的機組更新已替客戶省下超過 160 億美元燃料費。",
+   "diagram": {
+    "type": "flow",
+    "title": "一份天然氣，怎麼發兩次電",
+    "steps": [
+     {
+      "icon": "fan",
+      "label": "吸氣加壓",
+      "note": "壓縮機把空氣擠進燃燒室"
+     },
+     {
+      "icon": "flame",
+      "label": "點火燃燒",
+      "note": "燃燒溫度超過攝氏 1,000 度"
+     },
+     {
+      "icon": "jetengine",
+      "label": "燃氣渦輪",
+      "note": "熱氣推動葉片，第一次發電"
+     },
+     {
+      "icon": "tank",
+      "label": "廢熱煮水",
+      "note": "廢氣進鍋爐，做出高壓蒸汽"
+     },
+     {
+      "icon": "motor",
+      "label": "蒸汽渦輪",
+      "note": "蒸汽再推一次，第二次發電"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "xgt",
+    "xge",
+    "xpmd",
+    "xk",
+    "xpx"
+   ]
+  },
+  {
+   "name": "會自己繞路的電網",
+   "tag": "配電自動化",
+   "lead": "樹枝碰到電線時，開關先自己試電；線真的斷了，就只關掉壞的那一小段。",
+   "body": "傳統做法是變電所的斷路器一跳，整條線的用戶跟著閃一下；支線保險絲燒掉，還得派人去換。FPL 在主幹線裝了數千個自動開關，支線也換成會自己重接的開關。遇到樹枝碰線這類短暫故障，開關用很小的電流試探，沒事就恢復供電。如果線真的斷了，它只隔離故障那一小段，再從另一頭把電繞過來，設備商 S&C 說一分鐘內就能完成。它擋不住整排電桿倒下，所以 FPL 同時加固主幹線或改埋地下，2025 年約完成 82%。",
+   "why": "FPL 2024 年平均每戶停電 43.8 分鐘，不計重大風災。公司說，2026 年颶風 Isaias 期間，智慧電網避免了約 14 萬次停電，也少派人出門換保險絲。",
+   "diagram": {
+    "type": "compare",
+    "title": "樹枝打到電線，接下來會怎樣",
+    "left": {
+     "title": "傳統線路",
+     "icon": "utilitypole",
+     "points": [
+      "變電所一跳，整條線都閃",
+      "保險絲燒掉，要派人去換",
+      "修好之前，後段一直沒電"
+     ]
+    },
+    "right": {
+     "title": "裝了自動開關",
+     "icon": "bolt",
+     "points": [
+      "先用小電流試，沒事就復電",
+      "只關掉壞掉的那一小段",
+      "一分鐘內從另一頭繞路供電"
+     ]
+    }
+   },
+   "src": [
+    "xsnc",
+    "xpole",
+    "xda",
+    "xq3"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以下是公司徵才網站與委託書列出的福利，適用符合資格的員工與家屬，從到職第一天開始。網站多半沒有寫出天數與金額。",
+  "items": [
+   {
+    "cat": "股票與退休",
+    "title": "退休帳戶公司加碼",
+    "value": "4.75%",
+    "body": "員工自己存 401(k)，公司相對提撥，最高是薪水的 4.75%。",
+    "src": [
+     "xpx",
+     "xben"
+    ]
+   },
+   {
+    "cat": "股票與退休",
+    "title": "另外還有退休金",
+    "value": "滿 3 年",
+    "body": "退休金計畫幾乎涵蓋所有員工，做滿三年就保有領取資格。",
+    "src": [
+     "xpx"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "幫忙還學貸",
+    "value": "1,800 美元",
+    "body": "許多員工每年最多可領 1,800 美元償還學生貸款。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "進修學費補助",
+    "value": null,
+    "body": "進修大學以上學位可以申請學費補助，公司另有職涯發展課程。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "有薪育嬰假",
+    "value": null,
+    "body": "生產或收養孩子的新手爸媽都有給薪育嬰假，網站沒有寫週數。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "收養補助",
+    "value": null,
+    "body": "公司有收養協助計畫，父母也能請有薪育嬰假；補助金額沒有公開。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "到職第一天就有保險",
+    "value": "第 1 天",
+    "body": "包含醫療、牙科、視力、處方藥、失能與壽險，也能開健康儲蓄帳戶。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "公司裡有健身房和診間",
+    "value": null,
+    "body": "部分據點設有健身中心與醫療服務，另有心理諮詢與理財課程。",
+    "src": [
+     "xben"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "杜克能源（Duke Energy）",
+   "country": "美國",
+   "field": "地方供電",
+   "body": "供電給佛州、南北卡州、印第安納等六州 860 萬戶，在佛州和 FPL 比鄰而居，另賣天然氣給 170 萬戶。",
+   "metric": {
+    "label": "2026 年初自有發電容量",
+    "value": "55.1 GW"
+   },
+   "src": [
+    "xduk"
+   ]
+  },
+  {
+   "name": "南方公司（Southern Company）",
+   "country": "美國",
+   "field": "地方供電",
+   "body": "東南部的大型電力與天然氣公司。2019 年把佛州的 Gulf Power 賣給 NextEra。",
+   "metric": {
+    "label": "電力與天然氣用戶",
+    "value": "逾 900 萬"
+   },
+   "src": [
+    "xso",
+    "xgulf"
+   ]
+  },
+  {
+   "name": "星座能源",
+   "country": "美國",
+   "field": "長約賣電",
+   "body": "2026 年 1 月併入 Calpine 後，擁有大批核電與燃氣電廠，自稱全球最大的民營發電公司。",
+   "metric": {
+    "label": "發電容量",
+    "value": "55 GW"
+   },
+   "src": [
+    "xceg"
+   ]
+  },
+  {
+   "name": "Vistra",
+   "country": "美國",
+   "field": "長約賣電",
+   "body": "總部在德州，發電也直接賣電給家庭。2026 年 10 月買下 10 座燃氣電廠，繼續擴大規模。",
+   "metric": {
+    "label": "發電容量（含新購電廠）",
+    "value": "近 50 GW"
+   },
+   "src": [
+    "xvst"
+   ]
+  },
+  {
+   "name": "波克夏",
+   "country": "美國",
+   "field": "風力發電",
+   "body": "旗下 MidAmerican Energy 在愛荷華等四州供應電與天然氣，發電組合有 62% 是風電。",
+   "metric": {
+    "label": "MidAmerican 風電容量",
+    "value": "7.8 GW"
+   },
+   "src": [
+    "xmid"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "沒有大股東能單獨作主，前三大都是代客戶操作的資產管理公司。前 50 大股東合計約 56%，董事與主管加起來不到 1%。若併購 Dominion 完成，原 Dominion 股東會持有合併後公司的 25.5%。",
+  "asOf": "2026-03-23",
+  "items": [
+   {
+    "name": "先鋒集團",
+    "type": "機構",
+    "pct": 9.93,
+    "note": "2025 年 1 月底，後改由子公司申報"
+   },
+   {
+    "name": "貝萊德",
+    "type": "機構",
+    "pct": 7.26,
+    "note": "2023 年底持股"
+   },
+   {
+    "name": "道富",
+    "type": "機構",
+    "pct": 5.58,
+    "note": "2023 年底持股"
+   }
+  ],
+  "src": [
+   "xpx",
+   "xans"
+  ]
+ },
+ "capital": {
+  "intro": "錢幾乎都拿去蓋電廠與電網，一年約 250 億美元，超過營運賺進的現金，差額靠借款與發股票。股利每年約調高一成。買回庫藏股的授權從 2017 年放到 2025 年底，一股都沒動用。",
+  "rows": [
+   {
+    "fy": "FY2021",
+    "rnd": null,
+    "capex": 160.8,
+    "buyback": 0,
+    "dividend": 30.2
+   },
+   {
+    "fy": "FY2022",
+    "rnd": null,
+    "capex": 192.8,
+    "buyback": 0,
+    "dividend": 33.5
+   },
+   {
+    "fy": "FY2023",
+    "rnd": null,
+    "capex": 251.1,
+    "buyback": 0,
+    "dividend": 37.8
+   },
+   {
+    "fy": "FY2024",
+    "rnd": null,
+    "capex": 247.3,
+    "buyback": 0,
+    "dividend": 42.4
+   },
+   {
+    "fy": "FY2025",
+    "rnd": null,
+    "capex": 246.1,
+    "buyback": 0,
+    "dividend": 46.8
+   }
+  ],
+  "note": "曆年制。資本支出含核燃料與 NEER 的電廠投資，取現金流量表數字。公司不揭露研發費用。",
+  "src": [
+   "xk",
+   "xcf",
+   "xfin"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2026",
+   "name": "Dominion Energy（尚未完成）",
+   "value": 668,
+   "body": "換股併購維州與南北卡州的電力公司，360 萬電力用戶，預計 2027 年下半年完成。",
+   "src": [
+    "xap",
+    "xspc",
+    "xq3"
+   ]
+  },
+  {
+   "year": "2019",
+   "name": "Gulf Power 等佛州資產",
+   "value": 65,
+   "body": "向南方公司買下，帶來佛州西北部 45 萬用戶，金額含承接債務。",
+   "src": [
+    "xgulf"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "Caliber Resource Partners",
+   "value": 13,
+   "body": "路透報導的金額，買的是美國多處頁岩油氣井的部分權益，替燃氣電廠找氣源。",
+   "src": [
+    "xcal"
+   ]
+  },
+  {
+   "year": "2019",
+   "name": "Trans Bay 海底電纜",
+   "value": 10,
+   "body": "供電給舊金山的海底直流電纜，2018 年簽約，金額含承接債務。",
+   "src": [
+    "xtbd",
+    "xtb"
+   ]
+  },
+  {
+   "year": "2007",
+   "name": "Point Beach 核電廠",
+   "value": 9.24,
+   "body": "向威斯康辛電力公司買下兩部機組，原業主承諾買回電力。",
+   "src": [
+    "xwnn"
+   ]
+  },
+  {
+   "year": "2002",
+   "name": "Seabrook 核電廠 88% 權益",
+   "value": 8.37,
+   "body": "向新英格蘭多家電力公司買下多數股權，當時集團還叫 FPL Group。",
+   "src": [
+    "xsb"
+   ]
+  },
+  {
+   "year": "2026",
+   "name": "Symmetry Energy Solutions",
+   "value": 8.05,
+   "body": "供氣給約 5,500 家工商用戶的天然氣零售商，金額不含營運資金。",
+   "src": [
+    "xk"
+   ]
+  },
+  {
+   "year": "2021",
+   "name": "GridLiance",
+   "value": 6.6,
+   "body": "向黑石買下約 1,100 公里高壓輸電線，橫跨六州，金額含承接債務。",
+   "src": [
+    "xgl"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "每度電的碳排比美國平均低約一半，但發電量大，總排放量仍有四千多萬公噸。公司 2022 年喊出 2045 年營運零碳，2026 年委託書說已沒有任何減碳目標，理由是各種發電都有需求，看不到可行路徑。",
+  "items": [
+   {
+    "label": "自有電廠溫室氣體排放",
+    "value": "4,267 萬公噸",
+    "note": "2024 年，比前一年多 3.3%",
+    "src": [
+     "xda"
+    ]
+   },
+   {
+    "label": "每度電的碳排（比全美平均）",
+    "value": "低 52%",
+    "note": "2024 年，公司自算",
+    "src": [
+     "xpx"
+    ]
+   },
+   {
+    "label": "每度電碳排降幅（比 2005 年）",
+    "value": "62%",
+    "note": "到 2024 年；同期總排放量少 30%",
+    "src": [
+     "xpx",
+     "xes"
+    ]
+   },
+   {
+    "label": "電廠取水量",
+    "value": "78.4 億立方公尺",
+    "note": "2024 年，近 75% 是海水",
+    "src": [
+     "xda"
+    ]
+   },
+   {
+    "label": "2045 年零碳目標",
+    "value": "已取消",
+    "note": "2026 年委託書確認",
+    "src": [
+     "xpx"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "新紀元能源是綠電公司嗎？",
+   "a": "只有一部分是。NEER 的容量有六成是風電、近三成是太陽能；佛州的 FPL 卻有 68% 的電來自天然氣。Inside Climate News 報導，公司 2025 年起不再向主管機關自稱再生能源業者，但仍打算在 2032 年前再加 40 到 56 GW 風電與太陽能。",
+   "src": [
+    "xk",
+    "xicn"
+   ]
+  },
+  {
+   "q": "為什麼要買 Dominion？",
+   "a": "Dominion 供電的資料中心數量居全美之冠，用電需求漲得快。公司說，規模變大後採購與借錢都更便宜，能壓低電價。反對者擔心帳單變貴，也擔心 NextEra 不受管制的發電生意出事時，會拖累當地用戶。維州監管機關要在 2027 年 1 月決定。",
+   "src": [
+    "xap",
+    "xvm"
+   ]
+  },
+  {
+   "q": "沒有風的時候，電從哪裡來？",
+   "a": "電網會改用別的電廠。風場本來就不是全天發電，所以電力公司會搭配天然氣、核能、太陽能與電池。電池白天充電、傍晚放電，NextEra 正把部分舊案場從可放 4 小時延長到 8 小時。德州 Horse Hollow 風場多年平均，發電量約是滿載的三成。",
+   "src": [
+    "xfq",
+    "xhh",
+    "xk"
+   ]
+  },
+  {
+   "q": "颶風一來，佛州就會大停電嗎？",
+   "a": "還是會，但修得比較快。2017 年颶風 Irma 讓 FPL 440 萬用戶停電，十天後大致修復；2026 年 10 月的 Isaias 離境後三天，逾 97% 用戶已復電。公司說，地下線路的表現比架空線好約 14 倍。搶修費會加進帳單，2027 年每 1,000 度多收 3.48 美元。",
+   "src": [
+    "xtd",
+    "xq3",
+    "xnbc"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "35 頭騾子是公司資產",
+   "body": "1925 年成立時，FPL 名下除了電廠，還有冰淇淋工廠、採海綿的船與 35 頭騾子。2020 年，它把新創育成中心取名為 35 Mules。",
+   "src": [
+    "xcent"
+   ]
+  },
+  {
+   "title": "核電廠養出一大群鱷魚",
+   "body": "土耳其角核電廠的散熱運河，成了美洲鱷的家。CBS 2019 年報導，全美約四分之一住在這裡。2021 年一季就孵出 565 隻。",
+   "src": [
+    "xcroc",
+    "xcr2"
+   ]
+  },
+  {
+   "title": "每年撈回八百多隻海龜",
+   "body": "聖露西核電廠從海裡抽水冷卻，每年約有 800 到 950 隻海龜跟著游進水道，由專人撈起來做標記，再放回大海。",
+   "src": [
+    "xsl"
+   ]
+  },
+  {
+   "title": "員工全是電器推銷員",
+   "body": "1929 年起，FPL 要全體員工推銷吸塵器、咖啡壺與冰箱。大蕭條時連辦公室都改成電器展示間，用電的人多了，公司才有生意。",
+   "src": [
+    "xhist",
+    "xcent"
+   ]
+  },
+  {
+   "title": "20 座風機頂替 283 座",
+   "body": "加州 Golden Hills North 風場拆掉 283 座 30 年的老風機，只換上 20 座 2.3 MW 新機，發的電反而更多。",
+   "src": [
+    "xhist"
+   ]
+  }
+ ],
+ "sources": {
+  "xk": {
+   "title": "NextEra Energy 2025 Form 10-K",
+   "publisher": "NextEra Energy（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm",
+   "date": "2026-02-13"
+  },
+  "xq3": {
+   "title": "NextEra Energy reports third-quarter 2026 financial results",
+   "publisher": "NextEra Energy（Last10K 收錄）",
+   "url": "https://last10k.com/sec-filings/nee/0000753308-26-000077.htm",
+   "date": "2026-10-21"
+  },
+  "xpx": {
+   "title": "NextEra Energy 2026 Proxy Statement",
+   "publisher": "NextEra Energy",
+   "url": "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/2026%20Proxy.pdf",
+   "date": "2026-04-01"
+  },
+  "xcent": {
+   "title": "Celebrating 100 years of service",
+   "publisher": "Florida Power & Light",
+   "url": "https://www.fpl.com/landing/centennial.html",
+   "date": null
+  },
+  "xhist": {
+   "title": "A Century of Innovation",
+   "publisher": "NextEra Energy",
+   "url": "https://www.nexteraenergy.com/about-us/our-history.html",
+   "date": null
+  },
+  "xkey": {
+   "title": "Our History: Key Moments",
+   "publisher": "NextEra Energy",
+   "url": "https://www.nexteraenergy.com/about-us/our-history/key-moments.html",
+   "date": null
+  },
+  "xpmd": {
+   "title": "Dania Beach Clean Energy Center: A Vital Power Resource for Southeast Florida",
+   "publisher": "POWER",
+   "url": "https://www.powermag.com/dania-beach-clean-energy-center-a-vital-power-resource-for-southeast-florida/",
+   "date": "2023-07-05"
+  },
+  "xge": {
+   "title": "First commercial operation of 7HA.03 gas turbine at Florida Power & Light's Dania Beach Clean Energy Center",
+   "publisher": "GE Vernova",
+   "url": "https://www.gevernova.com/gas-power/resources/case-studies/first-7ha-florida-power-light",
+   "date": null
+  },
+  "xgt": {
+   "title": "How Gas Turbine Power Plants Work",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/hgeo/how-gas-turbine-power-plants-work",
+   "date": null
+  },
+  "xwt": {
+   "title": "How a Wind Turbine Works",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/eere/wind/how-wind-turbine-works-text-version",
+   "date": null
+  },
+  "xsnc": {
+   "title": "Case Study: A Comprehensive Commitment Challenges Power Reliability's Status Quo",
+   "publisher": "S&C Electric",
+   "url": "https://www.sandc.com/globalassets/sac-electric/documents/public---documents/sales-manual-library---external-view/case-study-461-1004.pdf",
+   "date": null
+  },
+  "xpole": {
+   "title": "From power poles to transmission lines, what FPL has hardened, buried and more",
+   "publisher": "USA TODAY NETWORK-Florida（Yahoo）",
+   "url": "https://www.yahoo.com/news/articles/power-poles-transmission-lines-fpl-100311205.html",
+   "date": "2025-10-23"
+  },
+  "xda": {
+   "title": "Sustainability Resources: Data Appendix",
+   "publisher": "NextEra Energy",
+   "url": "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/Sustainability/2025/Data%20Appendix.pdf",
+   "date": "2025-11"
+  },
+  "xben": {
+   "title": "Benefits",
+   "publisher": "NextEra Energy",
+   "url": "https://www.nexteraenergy.com/careers/life-at-nextera/benefits.html",
+   "date": null
+  },
+  "xwc": {
+   "title": "West County Energy Center",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/West_County_Energy_Center",
+   "date": null
+  },
+  "xtp": {
+   "title": "Turkey Point Nuclear Generating Station",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Turkey_Point_Nuclear_Generating_Station",
+   "date": null
+  },
+  "xsl": {
+   "title": "St. Lucie Nuclear Power Plant",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/St._Lucie_Nuclear_Power_Plant",
+   "date": null
+  },
+  "xsb": {
+   "title": "Seabrook Station Nuclear Power Plant",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Seabrook_Station_Nuclear_Power_Plant",
+   "date": null
+  },
+  "xpb": {
+   "title": "Point Beach Nuclear Plant",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Point_Beach_Nuclear_Plant",
+   "date": null
+  },
+  "xhh": {
+   "title": "Horse Hollow Wind Energy Center",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Horse_Hollow_Wind_Energy_Center",
+   "date": null
+  },
+  "xsw": {
+   "title": "Stateline Wind Farm",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stateline_Wind_Farm",
+   "date": null
+  },
+  "xtb": {
+   "title": "Trans Bay Cable",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Trans_Bay_Cable",
+   "date": null
+  },
+  "xds": {
+   "title": "Desert Sunlight Solar Farm",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Desert_Sunlight_Solar_Farm",
+   "date": null
+  },
+  "xmc": {
+   "title": "Martin Next Generation Solar Energy Center",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Martin_Next_Generation_Solar_Energy_Center",
+   "date": null
+  },
+  "xloan": {
+   "title": "Energy Department Closes $1.9 Billion Loan to Restart Duane Arnold Nuclear Plant",
+   "publisher": "U.S. Department of Energy",
+   "url": "https://www.energy.gov/articles/energy-department-closes-19-billion-loan-restart-duane-arnold-nuclear-plant",
+   "date": "2026-09-08"
+  },
+  "xand": {
+   "title": "Trump-Backed $16 Billion Natural Gas Hub Coming to Anderson County",
+   "publisher": "Texas Scorecard",
+   "url": "https://texasscorecard.com/local/trump-backed-16-billion-natural-gas-hub-coming-to-anderson-county/",
+   "date": "2026-03-26"
+  },
+  "xduk": {
+   "title": "Duke Energy nuclear fleet sets new all-time reliability record, delivers value for customers",
+   "publisher": "Duke Energy",
+   "url": "https://investors.duke-energy.com/news/news-details/2026/Duke-Energy-nuclear-fleet-sets-new-all-time-reliability-record-delivers-value-for-customers/default.aspx",
+   "date": "2026-02"
+  },
+  "xso": {
+   "title": "Our Business",
+   "publisher": "Southern Company",
+   "url": "https://www.southerncompany.com/about-us/our-business.html",
+   "date": null
+  },
+  "xceg": {
+   "title": "Constellation Completes Calpine Transaction",
+   "publisher": "Constellation Energy",
+   "url": "https://www.constellationenergy.com/newsroom/2026/01/constellation-completes-calpine-transaction-powering-americas-clean-energy-future.html",
+   "date": "2026-01-07"
+  },
+  "xvst": {
+   "title": "Vistra Completes Acquisition of Cogentrix Energy, Expanding Diverse Generation Fleet",
+   "publisher": "Vistra",
+   "url": "https://investor.vistracorp.com/news-events/news-releases/detail/345/vistra-completes-acquisition-of-cogentrix-energy-expanding-diverse-generation-fleet",
+   "date": "2026-10-30"
+  },
+  "xmid": {
+   "title": "MidAmerican Energy Fact Sheet",
+   "publisher": "MidAmerican Energy",
+   "url": "https://www.midamericanenergy.com/media/pdf/midamericanenergyfactsheet.pdf",
+   "date": null
+  },
+  "xcf": {
+   "title": "NextEra Energy Cash Flow Statement",
+   "publisher": "Stock Analysis",
+   "url": "https://stockanalysis.com/stocks/nee/financials/cash-flow-statement/",
+   "date": "2026-10-21"
+  },
+  "xfin": {
+   "title": "NextEra Energy (NEE) Financials Overview",
+   "publisher": "Stock Analysis",
+   "url": "https://stockanalysis.com/stocks/nee/financials/",
+   "date": "2026-10-21"
+  },
+  "xap": {
+   "title": "NextEra, Dominion want to create a massive power company as AI drives energy demand in the US",
+   "publisher": "AP（ABC7）",
+   "url": "https://abc7.com/post/nextera-dominion-want-create-massive-power-company-ai-drives-energy-demand-us/19130753/",
+   "date": "2026-05-18"
+  },
+  "xans": {
+   "title": "NextEra, Dominion to merge in major utilities announcement",
+   "publisher": "Nuclear Newswire（ANS）",
+   "url": "https://www.ans.org/news/article-8052/nextera-dominion-to-merge-in-major-utilities-announcement/",
+   "date": "2026-05-18"
+  },
+  "xspc": {
+   "title": "Dominion, NextEra reach $499M customer benefits settlement",
+   "publisher": "Spectrum News",
+   "url": "https://spectrumlocalnews.com/sc/south-carolina/news/2026/12/09/south-carolina-dominion-energy-nextera-merger",
+   "date": "2026-12-09"
+  },
+  "xvm": {
+   "title": "Public hearings for the NextEra-Dominion merger have begun. Here's what you need to know.",
+   "publisher": "Virginia Mercury",
+   "url": "https://virginiamercury.com/2026/11/05/public-hearings-for-the-nextera-dominion-merger-have-begun-heres-what-you-need-to-know/",
+   "date": "2026-11-05"
+  },
+  "xgulf": {
+   "title": "NextEra Completes $6.5B Gulf Power deal with Southern",
+   "publisher": "Power Engineering",
+   "url": "https://www.power-eng.com/gas/nextera-completes-6-5b-gulf-power-deal-with-southern/",
+   "date": "2019-01-03"
+  },
+  "xcal": {
+   "title": "NextEra energy agrees $1.3bn Caliber acquisition and shale JV with Quantum Capital",
+   "publisher": "Private Equity Wire",
+   "url": "https://www.privateequitywire.co.uk/nextera-energy-agrees-1-3bn-caliber-acquisition-and-shale-jv-with-quantum-capital/",
+   "date": "2026-05-21"
+  },
+  "xtbd": {
+   "title": "NextEra buys San Francisco transmission cable for $1B",
+   "publisher": "Utility Dive",
+   "url": "https://www.utilitydive.com/news/nextera-buys-san-francisco-transmission-cable-for-1b/542647/",
+   "date": "2018-11-20"
+  },
+  "xwnn": {
+   "title": "FPL completes purchase of Point Beach",
+   "publisher": "World Nuclear News",
+   "url": "https://world-nuclear-news.org/articles/fpl-completes-purchase-of-point-beach",
+   "date": "2007-10-02"
+  },
+  "xgl": {
+   "title": "NextEra Energy Transmission completes acquisition of independent transmission company",
+   "publisher": "NextEra Energy（PR Newswire）",
+   "url": "https://prnewswire.com/news-releases/nextera-energy-transmission-completes-acquisition-of-independent-transmission-company-301259930.html",
+   "date": "2021-03-31"
+  },
+  "xes": {
+   "title": "Sustainability Resource: Environmental Stewardship",
+   "publisher": "NextEra Energy",
+   "url": "https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/Sustainability/2025/Environmental%20Stewardship.pdf",
+   "date": "2025-11"
+  },
+  "xicn": {
+   "title": "How the World's Largest Electric Company Fell Quiet on Renewable Energy",
+   "publisher": "Inside Climate News",
+   "url": "https://insideclimatenews.org/news/15082026/nextera-energy-renewable/",
+   "date": "2026-08-15"
+  },
+  "xtd": {
+   "title": "FPL Completes Restoration to 4.4 Million Impacted by Historic Hurricane Irma",
+   "publisher": "T&D World",
+   "url": "https://www.tdworld.com/electric-utility-operations/article/20970245/fpl-completes-restoration-to-44-million-impacted-by-historic-hurricane-irma",
+   "date": "2017-09-28"
+  },
+  "xfq": {
+   "title": "NextEra Energy (NEE) Q1 2026 Earnings Transcript",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/04/23/nextera-energy-nee-q1-2026-earnings-transcript/",
+   "date": "2026-04-23"
+  },
+  "xcroc": {
+   "title": "Once Endangered American Crocodiles Continue Comeback Thanks To FPL 'Croc Team' At Turkey Point",
+   "publisher": "CBS Miami",
+   "url": "https://www.cbsnews.com/miami/news/turkey-point-fpl-american-crocodiles",
+   "date": "2019-07-19"
+  },
+  "xnbc": {
+   "title": "FPL says what customers could pay for electricity in 2027: Lower rate, but a new charge",
+   "publisher": "NBC 6 South Florida",
+   "url": "https://www.nbcmiami.com/news/local/fpl-says-what-customers-could-pay-for-electricity-in-2027-lower-rate-but-a-new-charge/",
+   "date": "2026-10-30"
+  },
+  "xcr2": {
+   "title": "Record-Breaking Nesting Season For American Crocodile Hatchlings At Turkey Point Power Plant",
+   "publisher": "CBS Miami",
+   "url": "https://www.cbsnews.com/miami/news/record-nesting-season-crocodile-hatchlings-turkey-point",
+   "date": "2022-03-08"
+  }
+ }
+}

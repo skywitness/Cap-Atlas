@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2027-01",
+  "title": "頂級碳板鞋 Nike Apex 開賣",
+  "body": "定價 350 美元，前掌疊了兩層氣墊。2026 年 11 月，選手穿它贏得紐約馬拉松，公司說彈性比 Alphafly 3 多四成。",
+  "kind": "產品",
+  "pic": "shoe",
+  "sure": "確定",
+  "src": {
+   "title": "Nike Debuts a Race-Day System of Speed Designed for Every Runner",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/newsroom/releases/nike-debuts-a-race-day-system-of-speed-designed-for-every-runner",
+   "date": "2026-11-17"
+  }
+ },
+ {
+  "date": "2027-01",
+  "title": "中國網路店改由耐吉自己賣",
+  "body": "天貓、京東、抖音改成官方旗艦店，多數經銷商的網路店停賣。公司想止住打折，大中華區營收才剛少了三成。",
+  "kind": "交易",
+  "pic": "phone",
+  "sure": "確定",
+  "src": {
+   "title": "How We're Reimagining the Marketplace in Greater China to Better Serve Athletes",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/magazine/how-nike-is-reimagining-the-marketplace-in-greater-china-to-better-serve-athletes",
+   "date": "2026-07-21"
+  }
+ },
+ {
+  "date": "2027-01-25",
+  "title": "美國開聽證會，討論對越南加徵關稅",
+  "body": "美國貿易代表署提議最高加徵 35%，若兩國談成協議則降到 20%。耐吉有 52% 的鞋在越南生產，稅率直接影響售價。",
+  "kind": "政策",
+  "pic": "gavel",
+  "sure": "確定",
+  "src": {
+   "title": "Notice of Determination and Request for Comments: Section 301 Investigation of Vietnam",
+   "publisher": "Federal Register（govinfo）",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24545.htm",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "date": "2027-02",
+  "title": "入門碳板鞋 Swooshfly 從中國開賣",
+  "body": "定價 145 美元，不到 Apex 的一半，給第一次跑馬拉松的人穿。中國跑者參與設計，春天再賣到其他國家。",
+  "kind": "產品",
+  "pic": "medal",
+  "sure": "確定",
+  "src": {
+   "title": "Nike's Race-Day System of Speed Is for Every Runner",
+   "publisher": "Sports Illustrated",
+   "url": "https://www.si.com/fannation/sneakers/off-court/nike-race-day-system-of-speed-is-for-every-runner",
+   "date": "2026-09-30"
+  }
+ },
+ {
+  "date": "2027-Q1",
+  "title": "德國足球隊第一件耐吉球衣亮相",
+  "body": "德國足協 2027 年 1 月 1 日起由愛迪達換成耐吉，合約到 2034 年。執行長說，2 月底前會推出首件球衣。",
+  "kind": "產品",
+  "pic": "tshirt",
+  "sure": "預計",
+  "src": {
+   "title": "Q2 2027 Transcript",
+   "publisher": "NIKE, Inc.",
+   "url": "https://investors.nike.com/financial-information/financial-results/transcript/9671/q2-2027-transcript",
+   "date": "2026-12-17"
+  }
+ },
+ {
+  "date": "2027-03",
+  "title": "公布 2027 財年第三季財報",
+  "body": "看大中華區與休閒鞋的跌幅有沒有縮小。公司還沒公布日期，Quartr 列在 3 月 30 日，其他網站估 3 月下旬。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "預計",
+  "src": {
+   "title": "Nike (NKE) Investor Relations, Earnings Summary & Outlook",
+   "publisher": "Quartr",
+   "url": "https://quartr.com/companies/nike-inc_3935",
+   "date": "2026-12"
+  }
+ },
+ {
+  "date": "2027-06-24",
+  "title": "女足世界盃在巴西開踢",
+  "body": "32 隊參賽，打到 7 月 25 日。2026 年男足世界盃球衣賣出上一屆的兩倍，公司要把同一套做法搬到巴西。",
+  "kind": "活動",
+  "pic": "soccerball",
+  "sure": "確定",
+  "src": {
+   "title": "FIFA Women's World Cup 2027: Dates, Teams, Schedule and How to Watch",
+   "publisher": "Netflix Tudum",
+   "url": "https://www.netflix.com/tudum/features/fifa-womens-world-cup-2027",
+   "date": null
+  }
+ },
+ {
+  "date": "2027",
+  "title": "Pace 改造計畫開始決定裁減職位",
+  "body": "執行長說職位會變少，但人數還沒定。公司也打算在 2027 年 6 月開始的新財年，把四大區併成三大區。",
+  "kind": "人事",
+  "pic": "desk",
+  "sure": "預計",
+  "src": {
+   "title": "NIKE, Inc. Announces Changes to Its Operating Model",
+   "publisher": "NIKE, Inc.",
+   "url": "https://about.nike.com/en/newsroom/releases/nike-inc-corporate-announcement-october-1-2026",
+   "date": "2026-10-01"
+  }
+ },
+ {
+  "date": "2028-H1",
+  "title": "新氣墊技術 Tuned Air 上市",
+  "body": "改用數位印刷做氣墊，可以依運動調整軟硬。跑者 2027 年初先試穿，2028 年初正式開賣，再用到休閒鞋。",
+  "kind": "產品",
+  "pic": "balloon",
+  "sure": "預計",
+  "src": {
+   "title": "Nike (NKE) Transcript: Investor Day 2026",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/stocks/nke/transcripts/780743-investor-day-2026/",
+   "date": "2026-11-17"
+  }
+ }
+]

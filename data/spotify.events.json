@@ -1,0 +1,86 @@
+[
+ {
+  "date": "2027-01",
+  "title": "新的高層分工上路",
+  "body": "兩位執行長成立小型決策會議 LTeam 管長期方向，Roman Wasenmüller 從 Podcast 轉去統管 Premium 的方案與定價。",
+  "kind": "人事",
+  "pic": "team",
+  "sure": "確定",
+  "src": {
+   "title": "An Update on December 2026 Organizational Changes",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+   "date": "2026-12-09"
+  }
+ },
+ {
+  "date": "2027-02-09",
+  "title": "公布 2026 全年財報",
+  "body": "公司預估第四季付費用戶 3.16 億、營收 52 億歐元，要看裁員費用吃掉多少獲利。日期是 Public.com 所列，公司還沒公告。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "報導",
+  "src": {
+   "title": "Spotify (SPOT) Earnings: Latest Report, Earnings Call & Financials",
+   "publisher": "Public.com",
+   "url": "https://public.com/stocks/spot/earnings",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-Q1",
+  "title": "AI 翻唱與混音工具上線",
+  "body": "《金融時報》引述知情人士，可能在葛萊美獎前後亮相，月費加購 4 到 5 美元。索尼與華納音樂還在談授權，時間可能再變。",
+  "kind": "產品",
+  "pic": "mic",
+  "sure": "報導",
+  "src": {
+   "title": "Spotify plans Q1 2027 launch for AI covers and remixes tool, weighing $4–$5 monthly price (report)",
+   "publisher": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/spotify-plans-q1-2027-launch-for-ai-covers-and-remixes-tool-weighing-4-5-monthly-price-report/",
+   "date": "2026-10-30"
+  }
+ },
+ {
+  "date": "2027-H1",
+  "title": "艾爾頓強倫敦演唱會影片上架",
+  "body": "2026 年 12 月 17 日只開放給鐵粉的十億俱樂部演出，唱了六首破 10 億次播放的歌。公司說 2027 年初可以在 Spotify 上觀看。",
+  "kind": "活動",
+  "pic": "clapper",
+  "sure": "預計",
+  "src": {
+   "title": "A Night With Elton John: Billions Club Live Comes to London",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-12-18/elton-john-billions-club-live-photos/",
+   "date": "2026-12-18"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "荷蘭關點、德國縮編的協商",
+  "body": "公司提議關閉荷蘭辦公室、縮小德國工程團隊，最多約 250 個職位受影響，要先和員工代表會協商才能定案。",
+  "kind": "人事",
+  "pic": "signpost",
+  "sure": "預計",
+  "src": {
+   "title": "An Update on December 2026 Organizational Changes",
+   "publisher": "Spotify Newsroom",
+   "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+   "date": "2026-12-09"
+  }
+ },
+ {
+  "date": "2027-12-31",
+  "title": "美國詞曲權利金現行費率到期",
+  "body": "2027 年的主要費率是串流營收的 15.35%。2028 到 2032 年的新費率正在審，Spotify 想維持不變，詞曲出版商要求提高到 20%。",
+  "kind": "政策",
+  "pic": "gavel",
+  "sure": "確定",
+  "src": {
+   "title": "Here’s exactly what Amazon, Spotify, Apple and other streaming services want to pay songwriters for 2028–2032",
+   "publisher": "Music Business Worldwide",
+   "url": "https://www.musicbusinessworldwide.com/heres-exactly-what-amazon-spotify-apple-and-other-streaming-services-want-to-pay-songwriters-for-2028-2032/",
+   "date": "2026-10-14"
+  }
+ }
+]

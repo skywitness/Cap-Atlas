@@ -1,0 +1,114 @@
+[
+ {
+  "date": "2027-01-11",
+  "title": "巴西推薦人佣金上限調降",
+  "body": "服飾、美妝與運動用品從 16% 降到 8%。Itaú BBA 估計當年可替公司省下約 1.13 億美元。",
+  "kind": "產品",
+  "pic": "megaphone",
+  "sure": "確定",
+  "src": {
+   "title": "Mercado Livre reduz comissões de afiliados em até 50% a partir de janeiro de 2027",
+   "publisher": "Gazeta Mercantil",
+   "url": "https://gazetamercantil.com/mercado-livre-afiliados-novas-comissoes-2027",
+   "date": "2026-12-26"
+  }
+ },
+ {
+  "date": "2027-02",
+  "title": "公布 2026 全年財報",
+  "body": "公司還沒公告日期，Quartr 行事曆列 2 月 22 日。看旺季訂單能不能填滿新倉庫，讓營業利益率從 6.3% 回升。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "報導",
+  "src": {
+   "title": "MercadoLibre (MELI) Investor Relations, Earnings Summary & Outlook",
+   "publisher": "Quartr",
+   "url": "https://quartr.com/companies/mercadolibre-inc_3791",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-04-01",
+  "title": "巴西 5% 數位稅開徵",
+  "body": "大型平台的抽成、廣告與資料收入要繳稅。美客多估 2027 年最多多付 15 億里拉，可能調高賣家費用。",
+  "kind": "政策",
+  "pic": "stamp",
+  "sure": "確定",
+  "src": {
+   "title": "Cide-Digital: taxas dos marketplaces vão subir?",
+   "publisher": "Central do Produto",
+   "url": "https://centraldoproduto.com.br/guias/cide-digital-taxas-marketplace",
+   "date": "2026-12-18"
+  }
+ },
+ {
+  "date": "2027-06",
+  "title": "年度股東會",
+  "body": "第二類董事任期屆滿，要重新選舉。2026 年那次在 6 月 9 日線上舉行，這次日期還沒公告。",
+  "kind": "人事",
+  "pic": "team",
+  "sure": "預計",
+  "src": {
+   "title": "2026 Proxy Statement（委託書）",
+   "publisher": "MercadoLibre（Boardroom Alpha 收錄）",
+   "url": "https://www.boardroomalpha.com/sec/meli-def-14a-2026-04-23-0001099590-26-000010/meli-20260423.htm",
+   "date": "2026-04-23"
+  }
+ },
+ {
+  "date": "2027-06-24",
+  "title": "女足世界盃在巴西開踢",
+  "body": "美客多是賽事贊助商，會在 18 國辦活動、賣授權商品。開幕戰在里約馬拉卡納球場，賽事到 7 月 25 日。",
+  "kind": "活動",
+  "pic": "soccerball",
+  "sure": "確定",
+  "src": {
+   "title": "Mercado Libre becomes a Tournament Supporter of the FIFA Women’s World Cup 2027",
+   "publisher": "Mercado Libre",
+   "url": "https://news.mercadolibre.com/en/mercado-libre-supporter-fifa-womens-world-cup-2027",
+   "date": "2026-12"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "伊達爾哥三座倉庫月出貨破 1,500 萬件",
+  "body": "墨西哥這個園區 2026 年 10 月啟用機器人倉庫時，每月處理 680 萬件。機器人會從 240 台逐步增加，目標 1,000 台。",
+  "kind": "基礎建設",
+  "pic": "robot",
+  "sure": "預計",
+  "src": {
+   "title": "Mercado Libre México abre su primer centro de distribución con robots autónomos",
+   "publisher": "Mobile Time Latinoamérica",
+   "url": "https://mobiletime.la/noticias/30/10/2026/mercado-libre-robots-autonomos/",
+   "date": "2026-10-30"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "智利第三座大型倉庫啟用",
+  "body": "在聖地牙哥北邊，5 萬平方公尺。公司要在 2026 到 2027 年把智利物流面積從 14 萬增加到 45 萬平方公尺。",
+  "kind": "基礎建設",
+  "pic": "warehouse",
+  "sure": "預計",
+  "src": {
+   "title": "Mercado Libre triplicará su capacidad logística en Chile",
+   "publisher": "Emol",
+   "url": "https://www.emol.com/noticias/Economia/2026/08/27/1209774/mercado-libre-capacidad-logistica.html",
+   "date": "2026-08-27"
+  }
+ },
+ {
+  "date": "2028-H2",
+  "title": "布宜諾斯艾利斯新辦公大樓完工",
+  "body": "和地產商 IRSA 合建，美客多用 1.2 萬平方公尺。2026 年 3 月動工，工期 30 個月，離創業的停車場不遠。",
+  "kind": "基礎建設",
+  "pic": "crane2",
+  "sure": "預計",
+  "src": {
+   "title": "Mercado Libre acelera en CABA: megaobra con IRSA en Polo DOT",
+   "publisher": "El Economista",
+   "url": "https://eleconomista.com.ar/negocios/mercado-libre-acelera-caba-megaobra-irsa-polo-dot-n93608",
+   "date": "2026-03-26"
+  }
+ }
+]

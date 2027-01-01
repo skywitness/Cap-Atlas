@@ -1,0 +1,206 @@
+{
+ "eras": [
+  [
+   "icecream",
+   "utilitypole",
+   "oldcar"
+  ],
+  [
+   "powerplant",
+   "bell",
+   "candle",
+   "flamingo"
+  ],
+  [
+   "umbrella",
+   "trophy",
+   "clock"
+  ],
+  [
+   "wind",
+   "gavel",
+   "palm"
+  ],
+  [
+   "datacenter",
+   "pylon",
+   "oilwell",
+   "handshake"
+  ]
+ ],
+ "products": [
+  [
+   "pylon",
+   "house"
+  ],
+  [
+   "wind"
+  ],
+  [
+   "solar"
+  ],
+  [
+   "batterybox"
+  ],
+  [
+   "powerplant"
+  ],
+  [
+   "pipeline",
+   "flame"
+  ],
+  [
+   "datacenter",
+   "bolt"
+  ],
+  [
+   "charger",
+   "car"
+  ]
+ ],
+ "milestones": [
+  "utilitypole",
+  "bell",
+  "house",
+  "powerplant",
+  "umbrella",
+  "trophy",
+  "wind",
+  "mountain",
+  "contract",
+  "stamp",
+  "palm",
+  "gavel",
+  "handshake",
+  "factory",
+  "barrel",
+  "scale",
+  "powerplant",
+  "datacenter",
+  "team"
+ ],
+ "strengths": [
+  "flamingo",
+  "tag",
+  "calendar",
+  "crane2"
+ ],
+ "risks": [
+  "fence",
+  "bank",
+  "gavel",
+  "hourglass",
+  "newspaper"
+ ],
+ "recent": [
+  "document",
+  "tag",
+  "scale",
+  "chart",
+  "utilitypole",
+  "powerplant",
+  "team",
+  "flame"
+ ],
+ "points": [
+  "banknote",
+  "hardhat",
+  "truck",
+  "tower",
+  "gradcap",
+  "powerplant"
+ ],
+ "upstream": [
+  "jetengine",
+  "engine",
+  "motor",
+  "wind",
+  "solar",
+  "batterybox",
+  "plc",
+  "pipeline",
+  "oilwell",
+  "crane2"
+ ],
+ "downstream": [
+  "house",
+  "search",
+  "phone",
+  "pylon",
+  "datacenter",
+  "factory"
+ ],
+ "steps": [
+  "wind",
+  "gear",
+  "bolt",
+  "pylon",
+  "utilitypole",
+  "house"
+ ],
+ "competitors": [
+  "utilitypole",
+  "powerplant",
+  "bulb",
+  "flame",
+  "wind"
+ ],
+ "deals": [
+  "datacenter",
+  "flamingo",
+  "oilwell",
+  "cabledrum",
+  "powerplant",
+  "contract",
+  "flame",
+  "pylon"
+ ],
+ "faq": [
+  "leaf",
+  "handshake",
+  "batterybox",
+  "warning"
+ ],
+ "trivia": [
+  "icecream",
+  "gator",
+  "fish",
+  "fridge",
+  "wind"
+ ],
+ "footprint": [
+  "factory",
+  "leaf",
+  "thermometer",
+  "drop",
+  "signpost"
+ ],
+ "benefits": [
+  "coins",
+  "safe",
+  "gradcap",
+  "book",
+  "stroller",
+  "heart",
+  "hospital",
+  "bicycle"
+ ],
+ "sites": [
+  "tower",
+  "flame",
+  "jetengine",
+  "gator",
+  "powerplant",
+  "mirror",
+  "batterybox",
+  "hydrogen",
+  "wind",
+  "mountain",
+  "solar",
+  "cabledrum",
+  "powerplant",
+  "drop",
+  "anchor",
+  "datacenter"
+ ]
+}

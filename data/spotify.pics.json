@@ -1,0 +1,205 @@
+{
+ "eras": [
+  [
+   "house",
+   "headphones",
+   "laptop"
+  ],
+  [
+   "flag",
+   "phone",
+   "coins"
+  ],
+  [
+   "calendar",
+   "bell",
+   "cassette"
+  ],
+  [
+   "mic",
+   "book",
+   "desk"
+  ],
+  [
+   "handshake",
+   "boombox",
+   "chart"
+  ]
+ ],
+ "products": [
+  [
+   "headphones",
+   "phone"
+  ],
+  [
+   "radio"
+  ],
+  [
+   "mic",
+   "camera"
+  ],
+  [
+   "book"
+  ],
+  [
+   "graph"
+  ],
+  [
+   "calendar",
+   "gift"
+  ],
+  [
+   "ticket"
+  ],
+  [
+   "megaphone"
+  ]
+ ],
+ "milestones": [
+  "house",
+  "globe",
+  "flag",
+  "phone",
+  "vinyl",
+  "cable",
+  "cassette",
+  "cloud",
+  "calendar",
+  "handshake",
+  "bell",
+  "mic",
+  "gavel",
+  "tag",
+  "desk",
+  "scale",
+  "trophy",
+  "team",
+  "contract",
+  "headphones"
+ ],
+ "strengths": [
+  "medal",
+  "tag",
+  "safe",
+  "graph"
+ ],
+ "risks": [
+  "gavel",
+  "robot",
+  "monitor",
+  "server",
+  "key"
+ ],
+ "recent": [
+  "warning",
+  "book",
+  "desk",
+  "calendar",
+  "robot",
+  "chart",
+  "gavel",
+  "headphones"
+ ],
+ "points": [
+  "desk",
+  "scissors",
+  "house",
+  "contract",
+  "code"
+ ],
+ "upstream": [
+  "vinyl",
+  "mic",
+  "guitar",
+  "cassette",
+  "laptop",
+  "document",
+  "radio",
+  "book",
+  "cloud",
+  "fiber",
+  "gpu",
+  "chat"
+ ],
+ "downstream": [
+  "headphones",
+  "megaphone",
+  "simcard",
+  "speaker",
+  "brain",
+  "ticket"
+ ],
+ "steps": [
+  "mic",
+  "mail",
+  "cloud",
+  "phone",
+  "coins",
+  "guitar"
+ ],
+ "competitors": [
+  "monitor",
+  "phone",
+  "chat",
+  "speaker",
+  "cassette"
+ ],
+ "deals": [
+  "megaphone",
+  "basketball",
+  "mic",
+  "phone",
+  "book",
+  "speaker",
+  "graph",
+  "handshake"
+ ],
+ "faq": [
+  "coins",
+  "tag",
+  "globe",
+  "robot"
+ ],
+ "trivia": [
+  "chat",
+  "vinyl",
+  "cards",
+  "laptop",
+  "snow"
+ ],
+ "footprint": [
+  "globe",
+  "conveyor",
+  "datacenter",
+  "megaphone",
+  "chart"
+ ],
+ "benefits": [
+  "stroller",
+  "babybottle",
+  "wallet",
+  "house",
+  "palm",
+  "handshake",
+  "heart",
+  "ticket",
+  "gift"
+ ],
+ "sites": [
+  "tower",
+  "headphones",
+  "mic",
+  "code",
+  "laptop",
+  "film",
+  "guitar",
+  "palm",
+  "desk",
+  "signpost",
+  "stamp",
+  "pin",
+  "boombox",
+  "phone",
+  "vinyl"
+ ]
+}

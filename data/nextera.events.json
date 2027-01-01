@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2027-01-01",
+  "title": "佛州電費第二階段調漲生效",
+  "body": "州監管機關已核准。每月用 1,000 度的家庭，帳單是 141.87 美元，比公司 2025 年的預估少 1.18 美元。",
+  "kind": "政策",
+  "pic": "house",
+  "sure": "確定",
+  "src": {
+   "title": "FPL Rates",
+   "publisher": "Florida Power & Light",
+   "url": "https://www.fpl.com/rates.html",
+   "date": "2026-12"
+  }
+ },
+ {
+  "date": "2027-01-11",
+  "title": "維州決定是否放行 Dominion 併購案",
+  "body": "多數報導說期限是 1 月 11 日，也有媒體寫 15 日。州監管人員建議加上更多約束，否則應該駁回。",
+  "kind": "交易",
+  "pic": "handshake",
+  "sure": "預計",
+  "src": {
+   "title": "Dominion-NextEra merger hearings wrap up at the SCC, decision expected by Jan. 11",
+   "publisher": "Virginia Mercury",
+   "url": "https://virginiamercury.com/2026/11/25/dominion-nextera-merger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11/",
+   "date": "2026-11-25"
+  }
+ },
+ {
+  "date": "2027-01-26",
+  "title": "公布 2026 全年財報",
+  "body": "公司還沒公告，日期是 Stock Analysis 的估計。看調整後每股盈餘能否達到 4.02 美元的目標上緣，以及併購進度。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "報導",
+  "src": {
+   "title": "NextEra Energy (NEE) Stock Price & Overview",
+   "publisher": "Stock Analysis",
+   "url": "https://stockanalysis.com/stocks/nee/",
+   "date": "2027-01-01"
+  }
+ },
+ {
+  "date": "2027-01-29",
+  "title": "南卡州裁決併購案的最後期限",
+  "body": "兩家公司答應由股東出 4.94 億美元，讓住宅用戶在併購成交後，不必再付沒蓋完的核電廠費用。",
+  "kind": "交易",
+  "pic": "document",
+  "sure": "預計",
+  "src": {
+   "title": "Dominion and NextEra to end VC Summer charge in revised merger deal, community orgs still weary",
+   "publisher": "South Carolina Public Radio",
+   "url": "https://www.southcarolinapublicradio.org/sc-news/2026-12-09/dominion-and-nextera-to-end-vc-summer-charge-in-revised-merger-deal-community-orgs-still-weary",
+   "date": "2026-12-09"
+  }
+ },
+ {
+  "date": "2027-02-23",
+  "title": "北卡州開庭聽取併購案專家證詞",
+  "body": "北卡是三州裡最晚審的。公用事業委員會排在上午 10 點，地點在羅里，聽兩家公司與各方專家說明。",
+  "kind": "法律",
+  "pic": "mic",
+  "sure": "確定",
+  "src": {
+   "title": "NCUC: Public Hearings",
+   "publisher": "North Carolina Utilities Commission",
+   "url": "https://www.ncuc.gov/hearings/hearings.html",
+   "date": null
+  }
+ },
+ {
+  "date": "2027-03-12",
+  "title": "佛州電價上訴案，監管機關答辯期限",
+  "body": "消費者律師要求州最高法院推翻 2026 到 2029 年的漲價方案。環保團體的律師估計，2028 年才會判決。",
+  "kind": "法律",
+  "pic": "gavel",
+  "sure": "報導",
+  "src": {
+   "title": "Appeals seek to overturn FPL rate hikes. Will it lower electric bills?",
+   "publisher": "USA TODAY NETWORK-Florida（Yahoo）",
+   "url": "https://www.yahoo.com/news/us/articles/appeals-seek-overturn-fpl-rate-110302375.html",
+   "date": "2026-12-15"
+  }
+ },
+ {
+  "date": "2027-04",
+  "title": "FPL 工會協約開始陸續到期",
+  "body": "約三成 FPL 員工由電氣工人工會代表，協約約三年一換，從 2027 年 4 月到 2028 年 1 月分批到期。",
+  "kind": "人事",
+  "pic": "hardhat",
+  "sure": "確定",
+  "src": {
+   "title": "NextEra Energy 2025 Form 10-K",
+   "publisher": "NextEra Energy（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm",
+   "date": "2026-02-13"
+  }
+ },
+ {
+  "date": "2027-H2",
+  "title": "Dominion 併購案預計完成",
+  "body": "約 668 億美元的換股併購。兩家股東已在 2026 年 9 月同意，還要聯邦與三個州核准，成交後 Dominion 併入 NextEra。",
+  "kind": "交易",
+  "pic": "pylon",
+  "sure": "預計",
+  "src": {
+   "title": "NextEra Energy reports third-quarter 2026 financial results",
+   "publisher": "NextEra Energy（Last10K 收錄）",
+   "url": "https://last10k.com/sec-filings/nee/0000753308-26-000077.htm",
+   "date": "2026-10-21"
+  }
+ },
+ {
+  "date": "2027-12-31",
+  "title": "風電、太陽能稅額抵減的商轉期限",
+  "body": "2026 年 7 月 5 日以後才動工的案子，要在這天以前開始發電，才拿得到聯邦稅額抵減。公司說，自家到 2030 年底商轉的案子都符合資格。",
+  "kind": "政策",
+  "pic": "wind",
+  "sure": "確定",
+  "src": {
+   "title": "NextEra Energy 2025 Form 10-K",
+   "publisher": "NextEra Energy（SEC EDGAR）",
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm",
+   "date": "2026-02-13"
+  }
+ }
+]

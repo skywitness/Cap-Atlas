@@ -1,0 +1,1069 @@
+{
+ "slug": "reliance",
+ "sites": {
+  "intro": "工廠集中在印度西岸的古吉拉特邦，油輪進港就能加工。總部與電信、零售的辦公室在孟買一帶，氣田在東岸的孟加拉灣。海外據點不多，主要是馬來西亞的聚酯廠與英國的玩具店。",
+  "items": [
+   {
+    "name": "信實工業總部",
+    "city": "孟買",
+    "country": "印度",
+    "lat": 18.926,
+    "lng": 72.824,
+    "kind": "總部",
+    "body": "在孟買南端的納里曼角，登記地址是 Maker Chambers IV 大樓，財報與公告都從這裡發出。",
+    "src": [
+     "xq2mr"
+    ]
+   },
+   {
+    "name": "研發中心",
+    "city": "新孟買",
+    "country": "印度",
+    "lat": 19.12,
+    "lng": 73.0,
+    "kind": "研發",
+    "body": "設有 24 間實驗室，2018 年時約 900 名研究人員。集團科學家與工程師在 2026 財年超過 1,000 人。",
+    "src": [
+     "xar18",
+     "xar26"
+    ]
+   },
+   {
+    "name": "賈姆納格爾煉油廠",
+    "city": "賈姆納格爾",
+    "country": "印度",
+    "lat": 22.348,
+    "lng": 69.869,
+    "kind": "生產",
+    "body": "兩座煉油廠每天能煉 140 萬桶，含專用碼頭。其中一座在經濟特區，專做出口。",
+    "src": [
+     "xrefm",
+     "xsez"
+    ]
+   },
+   {
+    "name": "安巴尼綠能超級園區",
+    "city": "賈姆納格爾",
+    "country": "印度",
+    "lat": 22.377,
+    "lng": 69.904,
+    "kind": "能源",
+    "body": "占地 5,000 英畝，做太陽能板、儲能電池與電解槽，預計創造 20 萬個工作機會。",
+    "src": [
+     "xar26"
+    ]
+   },
+   {
+    "name": "賈姆納格爾 AI 資料中心",
+    "city": "賈姆納格爾",
+    "country": "印度",
+    "lat": 22.3,
+    "lng": 69.95,
+    "kind": "資料中心",
+    "body": "自用機房先裝輝達 GB300。另替 Meta 蓋 168 MW，用再生電力，以淡化海水冷卻。",
+    "src": [
+     "xagm",
+     "xmetadc"
+    ]
+   },
+   {
+    "name": "哈吉拉廠",
+    "city": "蘇拉特",
+    "country": "印度",
+    "lat": 21.13,
+    "lng": 72.66,
+    "kind": "生產",
+    "body": "1991 年啟用，主要做聚酯，也在蓋碳纖維廠，產品要用在風電、航太與氫氣儲存。",
+    "src": [
+     "xhist",
+     "xar26",
+     "xagm"
+    ]
+   },
+   {
+    "name": "達黑廠",
+    "city": "達黑",
+    "country": "印度",
+    "lat": 21.7,
+    "lng": 72.56,
+    "kind": "生產",
+    "body": "石化園區，正在蓋年產 300 萬噸的 PTA 廠。PTA 是做聚酯的白色粉末原料。",
+    "src": [
+     "xmfg",
+     "xagm"
+    ]
+   },
+   {
+    "name": "納羅達紡織廠",
+    "city": "亞美達巴德",
+    "country": "印度",
+    "lat": 23.08,
+    "lng": 72.66,
+    "kind": "生產",
+    "body": "1966 年設立的第一座工廠，織 Vimal 西裝布與襯衫布，也做汽車座椅布。",
+    "src": [
+     "xtex",
+     "xbt2"
+    ]
+   },
+   {
+    "name": "帕塔甘加廠",
+    "city": "賴加德縣",
+    "country": "印度",
+    "lat": 18.88,
+    "lng": 73.18,
+    "kind": "生產",
+    "body": "1982 年投產的第一座聚酯絲廠，位在孟買東南方的工業區。",
+    "src": [
+     "xhist",
+     "xmfg"
+    ]
+   },
+   {
+    "name": "錫爾瓦薩廠",
+    "city": "錫爾瓦薩",
+    "country": "印度",
+    "lat": 20.27,
+    "lng": 73.01,
+    "kind": "生產",
+    "body": "生產全拉伸聚酯絲，這類紗不必再拉伸就能直接織布。",
+    "src": [
+     "xpoly",
+     "xmfg"
+    ]
+   },
+   {
+    "name": "KG-D6 陸上終端",
+    "city": "加迪莫加",
+    "country": "印度",
+    "lat": 16.73,
+    "lng": 82.3,
+    "kind": "能源",
+    "body": "孟加拉灣深海天然氣上岸處理的地方，2026 年 7 至 9 月平均每天 2,400 萬立方公尺。",
+    "src": [
+     "xmfg",
+     "xq2mr"
+    ]
+   },
+   {
+    "name": "喀奇再生能源基地",
+    "city": "喀奇",
+    "country": "印度",
+    "lat": 23.8,
+    "lng": 69.5,
+    "kind": "能源",
+    "body": "開發中，占地 55 萬英畝，規畫太陽能加儲能，另拉專用輸電線到賈姆納格爾。",
+    "src": [
+     "xar26",
+     "xagm"
+    ]
+   },
+   {
+    "name": "Jio World Plaza",
+    "city": "孟買",
+    "country": "印度",
+    "lat": 19.063,
+    "lng": 72.866,
+    "kind": "門市",
+    "body": "2023 年開幕的精品購物中心。集團在孟買還有 2022 年啟用的會議與展演場地 Jio World Centre。",
+    "src": [
+     "xhist"
+    ]
+   },
+   {
+    "name": "Recron Malaysia 聚酯廠",
+    "city": "汝來與麻六甲",
+    "country": "馬來西亞",
+    "lat": 2.81,
+    "lng": 101.8,
+    "kind": "生產",
+    "body": "前身是馬來西亞華隆，2007 年簽約買下時年產 50 萬噸聚酯，另有織布設備。",
+    "src": [
+     "xhual",
+     "xar26"
+    ]
+   },
+   {
+    "name": "Hamleys 攝政街旗艦店",
+    "city": "倫敦",
+    "country": "英國",
+    "lat": 51.513,
+    "lng": -0.14,
+    "kind": "門市",
+    "body": "1760 年創立的玩具店，2019 年由信實零售以 6,796 萬英鎊買下。",
+    "src": [
+     "xwham",
+     "xwrr"
+    ]
+   }
+  ]
+ },
+ "tech": [
+  {
+   "name": "聚酯纖維紡絲",
+   "tag": "石化與紡織",
+   "lead": "把石油做成的塑膠粒熔成糖漿狀，擠過細孔拉成絲，冷卻後捲成紗，就能織布。",
+   "body": "聚酯衣服的源頭是石油。煉油廠先從原油取出對二甲苯，做成白色粉末 PTA，再和乙二醇在約 280 度下反應，接成長長的聚酯分子。冷卻後切成小粒、烘乾，再加熱到 260 至 270 度熔成糖漿狀，壓過噴絲板上的細孔，出來就是一束細絲。剛出來的絲還軟，可以拉長到原來的五倍，分子因此排整齊，絲變得又細又韌，最後捲成紗錠送去織布。缺點是不太吸汗，原料也離不開石油；信實正研究用化學方法把舊衣分解回原料。",
+   "why": "信實從原油一路做到紗與瓶用聚酯，公司說全球只有它做到瓶料完全一條龍。2026 年 7 至 9 月，聚酯鏈利潤年增 33%，回到三年高點。",
+   "diagram": null,
+   "src": [
+    "xmh",
+    "xfint",
+    "xpoly",
+    "xar26",
+    "xq2mr"
+   ]
+  },
+  {
+   "name": "複雜煉油：渣油也能變柴油",
+   "tag": "煉油",
+   "lead": "便宜的重油很難煉。信實多蓋幾道設備，把留在鍋底的渣也變成油品和燃料氣。",
+   "body": "原油進廠先蒸餾，輕的變汽油、柴油，最重的渣油沉在底下，很難賣出好價錢。焦化設備把渣油加熱到約 475 度，讓大分子斷開，變出還能再加工成汽柴油的油氣，剩下的碳凝成石油焦，約占進料的兩到三成。賈姆納格爾再把石油焦氣化，變成一氧化碳與氫氣，回頭當燃料與原料。業界用「複雜度指數」衡量煉油廠有多少這類設備，這裡是 21.1，公司說是全球最高。代價是投資龐大，也要有便宜的重油可買才划算。",
+   "why": "能吃雜油就能挑便宜的買。這座廠處理過 216 種以上的原油，2026 年中東供應中斷時改買拉美與北美原油，當季 EBITDA 年增 68%。",
+   "diagram": {
+    "type": "flow",
+    "title": "一桶重油在賈姆納格爾怎麼被榨乾",
+    "steps": [
+     {
+      "icon": "barrel",
+      "label": "重油進廠",
+      "note": "價格低，但渣油多"
+     },
+     {
+      "icon": "refinery",
+      "label": "蒸餾",
+      "note": "先分出汽油、柴油等輕油"
+     },
+     {
+      "icon": "flame",
+      "label": "渣油焦化",
+      "note": "加熱到約 475 度，大分子斷開"
+     },
+     {
+      "icon": "gas",
+      "label": "再變汽柴油",
+      "note": "裂解出的油氣送去加工"
+     },
+     {
+      "icon": "factory",
+      "label": "石油焦氣化",
+      "note": "剩下的碳變成燃料氣與氫氣"
+     }
+    ],
+    "loop": false
+   },
+   "src": [
+    "xpsu",
+    "xrefm",
+    "xq2mr"
+   ]
+  },
+  {
+   "name": "免執照無線寬頻（UBR）",
+   "tag": "電信",
+   "lead": "不挖馬路拉光纖，在屋頂裝天線，用和 Wi-Fi 一樣免執照的頻段把網路送進家裡。",
+   "body": "印度有三億多戶家庭，最後一段光纖又貴又慢。Jio 的 UBR（免執照頻段無線電）由附近的基地台同時對許多住戶發訊號，屋頂或陽台的接收器收到後，再接到家裡的路由器。它用的是政府開放給 Wi-Fi 等用途的頻段，不必花錢標頻譜，也不占手機 5G 的頻寬。公司說方案可到 1 Gbps 以上，實測達 2.5 Gbps。2026 年 10 月有 581 萬戶使用，印度只有 Jio 回報這類用戶。限制是免執照頻段誰都能用，用的人多了可能擁擠。",
+   "why": "少挖路、少拉線，擴張就快。2026 年 10 月 Jio 新增的固定無線用戶，約 71% 走 UBR，有限的 5G 頻寬可以留給手機用戶。",
+   "diagram": {
+    "type": "compare",
+    "title": "網路怎麼進到家裡",
+    "left": {
+     "title": "拉光纖到府",
+     "icon": "fiber",
+     "points": [
+      "要挖路、拉線、進樓",
+      "最後一段又貴又慢",
+      "線路偶爾會被挖斷"
+     ]
+    },
+    "right": {
+     "title": "UBR 無線到府",
+     "icon": "antenna",
+     "points": [
+      "屋頂裝接收器就能用",
+      "一個基地台連多戶",
+      "頻段免執照，不占 5G"
+     ]
+    }
+   },
+   "src": [
+    "xubr",
+    "xcti",
+    "xtt10"
+   ]
+  }
+ ],
+ "benefits": {
+  "intro": "以母公司（煉油、石化與總部，約 3.8 萬名員工）的揭露與徵才網站為準，零售與 Jio 的方案可能不同。育兒假天數取自 2020-21 年報，之後的年報沒有再列出。",
+  "items": [
+   {
+    "cat": "育兒與家庭",
+    "title": "產假後半天班",
+    "value": "182 天",
+    "body": "產假 182 天，回來後還能再請六個月的半天假，讓新手媽媽慢慢銜接工作。",
+    "src": [
+     "xhc21"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "收養與代孕假",
+    "value": "84 天",
+    "body": "收養孩子或委託代孕的父母，可請 84 天。陪產假則是 5 天。",
+    "src": [
+     "xhc21"
+    ]
+   },
+   {
+    "cat": "育兒與家庭",
+    "title": "公司托兒所",
+    "value": "72%",
+    "body": "2026 財年，母公司 72% 的正職員工可使用托兒設施，女性員工是 91%。",
+    "src": [
+     "xbrsr"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "健康與意外險",
+    "value": "100%",
+    "body": "母公司正職與約聘員工都納入健康險與意外險。2026 財年員工照護支出超過 36 億盧比。",
+    "src": [
+     "xbrsr"
+    ]
+   },
+   {
+    "cat": "醫療與保險",
+    "title": "退休後醫療補助",
+    "value": null,
+    "body": "退休後仍有醫療補助；在職時，本人與配偶每年可做健康檢查。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "學習成長",
+    "title": "帶部分薪水去進修",
+    "value": null,
+    "body": "補助研究所與海外進修，除了學費與保險，也付部分薪水。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "工作方式",
+    "title": "彈性上班時間",
+    "value": null,
+    "body": "徵才網站列出彈性工時與多種假別，育兒期間也可以談彈性安排。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "員工優惠",
+    "title": "手機與結婚補助",
+    "value": null,
+    "body": "可核銷手機費用、拿公司門號，結婚有補助，也可以申請公司租的車。",
+    "src": [
+     "xben"
+    ]
+   },
+   {
+    "cat": "其他",
+    "title": "24 小時急難專線",
+    "value": "24 小時",
+    "body": "員工與家人遇到疾病、車禍、火災或治安問題，隨時能打電話求助。",
+    "src": [
+     "xben"
+    ]
+   }
+  ]
+ },
+ "competitors": [
+  {
+   "name": "巴帝電信（Airtel）",
+   "country": "印度",
+   "field": "電信",
+   "body": "Jio 最大的對手，用戶數緊追在後。2026 年 10 月新增 262 萬手機用戶，略多於 Jio 的 257 萬。",
+   "metric": {
+    "label": "2026 年 10 月手機用戶市占（Jio 39.3%）",
+    "value": "38.1%"
+   },
+   "src": [
+    "xtt10"
+   ]
+  },
+  {
+   "name": "印度石油（Indian Oil）",
+   "country": "印度",
+   "field": "煉油與加油站",
+   "body": "國營煉油商，九座煉油廠分散全國。總產能略高於信實；信實則集中在一個廠區，其中一座專做出口。",
+   "metric": {
+    "label": "2026 年 4 月煉油產能占比（信實 25.5%）",
+    "value": "26.3%"
+   },
+   "src": [
+    "xppac",
+    "xar26"
+   ]
+  },
+  {
+   "name": "Blinkit",
+   "country": "印度",
+   "field": "快速外送",
+   "body": "接單後很快送到的雜貨平台，2026 年 3 月有 2,243 個小型倉。JioMart 也用門市與倉庫做快送。",
+   "metric": {
+    "label": "FY2026 前三大平台訂單占比",
+    "value": "46.6%"
+   },
+   "src": [
+    "xsf",
+    "xq2mr"
+   ]
+  },
+  {
+   "name": "DMart",
+   "country": "印度",
+   "field": "超市",
+   "body": "以低價聞名的超市，2026 年 3 月有 500 家店，店數遠少於信實，營收約是信實零售的五分之一。",
+   "metric": {
+    "label": "FY2026 營收（換算）",
+    "value": "78.0 億美元"
+   },
+   "src": [
+    "xdm",
+    "xar26",
+    "xfx"
+   ]
+  },
+  {
+   "name": "可口可樂",
+   "country": "美國",
+   "field": "汽水",
+   "body": "和百事長期主導印度市場。信實用 10 盧比的 Campa 搶市，GlobalData 估計它一年從 2% 升到 7%。",
+   "metric": {
+    "label": "Campa 2025 年汽水市占（GlobalData 估計）",
+    "value": "7%"
+   },
+   "src": [
+    "xpa",
+    "xlab"
+   ]
+  },
+  {
+   "name": "阿達尼綠能",
+   "country": "印度",
+   "field": "再生能源",
+   "body": "自稱是印度最大的再生能源發電商，在古吉拉特邦蓋大型電場。信實的喀奇基地也在同一個邦，還在開發。",
+   "metric": {
+    "label": "2026 年 7 月營運中裝置容量",
+    "value": "逾 20 GW"
+   },
+   "src": [
+    "xagel",
+    "xar26"
+   ]
+  }
+ ],
+ "owners": {
+  "intro": "安巴尼家族透過一串合夥公司持有過半股份，每股一票，沒有特別投票權。Mukesh 本人名下只有 0.12%。外國機構合計約 16.7%，分散在約 1,500 個持有人；公眾股東有 507 萬戶。比例不含存託憑證。",
+  "asOf": "2026-09-30",
+  "items": [
+   {
+    "name": "安巴尼家族與旗下公司",
+    "type": "創辦人",
+    "pct": 50.44,
+    "note": "共 47 個持股人合計"
+   },
+   {
+    "name": "印度人壽保險公司（LIC）",
+    "type": "機構",
+    "pct": 7.11,
+    "note": "國營保險公司"
+   },
+   {
+    "name": "SBI 共同基金",
+    "type": "機構",
+    "pct": 2.54,
+    "note": null
+   },
+   {
+    "name": "ICICI Prudential 共同基金",
+    "type": "機構",
+    "pct": 1.85,
+    "note": null
+   },
+   {
+    "name": "印度國民年金信託（NPS Trust）",
+    "type": "機構",
+    "pct": 1.62,
+    "note": null
+   }
+  ],
+  "src": [
+   "xshp"
+  ]
+ },
+ "capital": {
+  "intro": "錢幾乎都拿去蓋東西。五年資本支出合計超過 800 億美元，從 5G 基地台、門市到太陽能廠；股利每年只有 6 億到 8 億美元，也沒有買回庫藏股。公司說 2026 財年的投資重點是石化與新能源。",
+  "rows": [
+   {
+    "fy": "FY2022",
+    "rnd": 3.5,
+    "capex": 195.1,
+    "buyback": 0,
+    "dividend": 5.8
+   },
+   {
+    "fy": "FY2023",
+    "rnd": 3.7,
+    "capex": 176.6,
+    "buyback": 0,
+    "dividend": 6.3
+   },
+   {
+    "fy": "FY2024",
+    "rnd": 4.4,
+    "capex": 159.2,
+    "buyback": 0,
+    "dividend": 7.4
+   },
+   {
+    "fy": "FY2025",
+    "rnd": 5.0,
+    "capex": 155.1,
+    "buyback": 0,
+    "dividend": 8.0
+   },
+   {
+    "fy": "FY2026",
+    "rnd": 5.3,
+    "capex": 163.3,
+    "buyback": 0,
+    "dividend": 8.4
+   }
+  ],
+  "note": "財年到 3 月 31 日，由盧比依財年平均匯率自行換算。資本支出用各年年報分部表的總額；研發含資本化與費用化兩部分；股利是當年實際付給母公司股東的現金。",
+  "src": [
+   "xar26",
+   "xar25",
+   "xar24",
+   "xar23",
+   "xar22",
+   "xfx"
+  ]
+ },
+ "deals": [
+  {
+   "year": "2011",
+   "name": "bp 入股油氣區塊",
+   "value": 72,
+   "body": "bp 買下信實 23 個油氣區塊的三成權益，包括 KG-D6。兩家後來又合開加油站。",
+   "src": [
+    "xbp",
+    "xar26"
+   ]
+  },
+  {
+   "year": "2020",
+   "name": "Meta 入股 Jio",
+   "value": 58.8,
+   "body": "Facebook 買下 Jio Platforms 9.99%，是 Jio 第一個大型外部股東。",
+   "src": [
+    "xwjio"
+   ]
+  },
+  {
+   "year": "2020",
+   "name": "Google 入股 Jio",
+   "value": 45.5,
+   "body": "買下約 7.7%。兩家後來在賈姆納格爾合作雲端，也一起推 Gemini 服務。",
+   "src": [
+    "xwjio",
+    "xar26"
+   ]
+  },
+  {
+   "year": "2024",
+   "name": "和迪士尼合併印度媒體",
+   "value": 14,
+   "body": "信實出 14 億美元現金，和旗下 Viacom18 合占 63%，合資公司估值 85 億美元。",
+   "src": [
+    "xtc"
+   ]
+  },
+  {
+   "year": "2021",
+   "name": "REC Solar",
+   "value": 7.7,
+   "body": "向中國藍星集團買下太陽能板廠 REC，是新能源事業的第一筆收購。",
+   "src": [
+    "xrec"
+   ]
+  },
+  {
+   "year": "2022",
+   "name": "麥德龍印度批發超市",
+   "value": 3.5,
+   "body": "花 285 億盧比買下 31 家批發賣場，主要客戶是街角雜貨店與機構。",
+   "src": [
+    "xmet",
+    "xfx"
+   ]
+  },
+  {
+   "year": "2022",
+   "name": "Campa Cola",
+   "value": 0.03,
+   "body": "只花 2.2 億盧比買下沉寂多年的老汽水品牌，2026 財年銷售額已超過 470 億盧比。",
+   "src": [
+    "xwcam",
+    "xar26"
+   ]
+  },
+  {
+   "year": "2007",
+   "name": "馬來西亞華隆",
+   "value": null,
+   "body": "從接管人手中買下聚酯與織布廠，金額未公開。現在叫 Recron Malaysia。",
+   "src": [
+    "xhual",
+    "xsoc"
+   ]
+  }
+ ],
+ "footprint": {
+  "intro": "公司目標是 2035 年達到淨零碳排，並在 2030 年前建立 100 GW 再生能源。以下除另外註明，只算母公司與油氣石化事業，不含燃料賣出後燃燒的排放。",
+  "items": [
+   {
+    "label": "溫室氣體排放（範疇一、二）",
+    "value": "4,552 萬公噸",
+    "note": "FY2026，前一年 4,576 萬公噸",
+    "src": [
+     "xar26"
+    ]
+   },
+   {
+    "label": "再生能源占總用能",
+    "value": "約 1%",
+    "note": "FY2026，540 萬 ÷ 5.17 億 GJ 換算",
+    "src": [
+     "xar26"
+    ]
+   },
+   {
+    "label": "取水量",
+    "value": "2.29 億立方公尺",
+    "note": "FY2026，47% 是海水或淡化水",
+    "src": [
+     "xar26"
+    ]
+   },
+   {
+    "label": "Jio 基地台太陽能",
+    "value": "237 MW",
+    "note": "裝在約 2.57 萬個站點",
+    "src": [
+     "xar26"
+    ]
+   },
+   {
+    "label": "沼氣燃料產量",
+    "value": "每天 270 公噸以上",
+    "note": "用稻稈等農業廢棄物做，35 座廠",
+    "src": [
+     "xar26"
+    ]
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "信實工業和 Reliance Group 是同一家嗎？",
+   "a": "不是。創辦人 2002 年過世後，兩個兒子爭產，2005 年由母親調解分家。哥哥 Mukesh 拿到石油與石化，就是現在的信實工業；弟弟 Anil 拿到電信、電力與金融，成立另一個 Reliance 集團。Jio 是哥哥 2016 年才重新做起來的電信商。",
+   "src": [
+    "xwril",
+    "xwjio"
+   ]
+  },
+  {
+   "q": "印度手機上網為什麼那麼便宜？",
+   "a": "轉折點是 2016 年。Jio 開台前，行動數據每 GB 約 228 盧比；Jio 一進場就送幾個月免費，之後低到約 50 盧比，對手只好跟進。到 2026 年 9 月，Jio 用戶每月平均用 44.2 GB，帳單約 219 盧比，折合 2.3 美元。",
+   "src": [
+    "xbtj",
+    "xdawn",
+    "xq2mr",
+    "xfx"
+   ]
+  },
+  {
+   "q": "信實還在買俄羅斯石油嗎？",
+   "a": "還有。公司 2025 年 11 月宣布，出口專用的那座廠改用非俄油，以符合歐盟禁令。研究機構 CREA 估計，2026 年 9 至 11 月整個賈姆納格爾廠區仍有三成進口原油來自俄羅斯。公司的季報沒有列出各國來源的比例。",
+   "src": [
+    "xsez",
+    "xcrea"
+   ]
+  },
+  {
+   "q": "7-Eleven 為什麼退出印度？",
+   "a": "信實零售 2021 年拿到授權，在孟買與浦那開店，最多約 60 家，2026 年 9 月 30 日關掉最後 31 家。兩家公司都沒有說明原因，媒體多半指向街角雜貨店與快速外送的競爭。信實為此認列 10.8 億盧比的一次性損失。",
+   "src": [
+    "xto7",
+    "xq2mr",
+    "xcall"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": "股東會開到足球場去",
+   "body": "散戶股東太多，會議廳坐不下。1985 年約 1.2 萬人在孟買的足球場聽創辦人講話，隔年移到廣場，約 3.5 萬人到場。",
+   "src": [
+    "xbt1"
+   ]
+  },
+  {
+   "title": "煉油廠旁邊有芒果園",
+   "body": "賈姆納格爾廠區種了約 10 萬棵芒果樹，超過 200 個品種。公司說這是亞洲最大的芒果園，紅樹林還吸引候鳥停留。",
+   "src": [
+    "xwjam",
+    "xar25"
+   ]
+  },
+  {
+   "title": "加油站裡的煉油夢",
+   "body": "創辦人 17 歲到葉門亞丁工作，後來負責管理港邊的加油站。官方小傳說，他在那裡開始夢想自己擁有一座煉油廠。",
+   "src": [
+    "xbio"
+   ]
+  },
+  {
+   "title": "研究室在做蜘蛛絲",
+   "body": "信實的生物團隊用合成生物學生產蜘蛛絲蛋白，也用藻類做農業產品，年報把這些列為重點研發。",
+   "src": [
+    "xar26"
+   ]
+  },
+  {
+   "title": "集團養了 15 萬隻動物",
+   "body": "信實在賈姆納格爾設立 Vantara 動物救援中心，年報說已經照顧超過 15 萬隻動物，也拿過印度最高等級的動物福利獎。",
+   "src": [
+    "xar26"
+   ]
+  }
+ ],
+ "sources": {
+  "xar26": {
+   "title": "Integrated Annual Report 2025-26",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/reports/RIL-Integrated-Annual-Report-2025-26.pdf",
+   "date": "2026-05-27"
+  },
+  "xar25": {
+   "title": "Integrated Annual Report 2024-25",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2025-08/RIL-Integrated-Annual-Report-2024-25.pdf",
+   "date": "2025-08"
+  },
+  "xar24": {
+   "title": "Integrated Annual Report 2023-24",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2024-08/RIL-Integrated-Annual-Report-2023-24.pdf",
+   "date": "2024-08"
+  },
+  "xar23": {
+   "title": "Integrated Annual Report 2022-23",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2023-08/RIL-Integrated-Annual-Report-2022-23.pdf",
+   "date": "2023-08"
+  },
+  "xar22": {
+   "title": "Integrated Annual Report 2021-22",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2022-12/AR_2021-22.pdf",
+   "date": "2022"
+  },
+  "xar18": {
+   "title": "Integrated Annual Report 2017-18",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2022-12/RIL-AR-2018.pdf",
+   "date": "2018"
+  },
+  "xbrsr": {
+   "title": "Business Responsibility & Sustainability Report 2025-26",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/ar2025-26/pdf/BRSR202526.pdf",
+   "date": "2026-04-24"
+  },
+  "xhc21": {
+   "title": "Human Capital（Integrated Annual Report 2020-21）",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/ar2020-21/human-capital.html",
+   "date": "2021"
+  },
+  "xagm": {
+   "title": "49th Annual General Meeting Transcript",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/sites/default/files/2026-07/49thAGM_Transcript.pdf",
+   "date": "2026-06-19"
+  },
+  "xq2mr": {
+   "title": "Consolidated Results for Quarter Ended 30th September, 2026",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-10/30102026_Media%20Release_RIL_Q2_FY2026-27_Financial_and_Operational_Performance.pdf",
+   "date": "2026-10-30"
+  },
+  "xcall": {
+   "title": "Reliance Industries Q2 2027 Earnings Call Transcript",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/quote/nse/RELIANCE/transcripts/707594-q2-26-27/",
+   "date": "2026-10-30"
+  },
+  "xmetadc": {
+   "title": "Reliance and Meta to Develop AI-Enabled Data Centre in Jamnagar, Gujarat",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-06/10062026_MR_Reliance_and_Meta_to_Develop_AI-Enabled_Data_Centre_in_Jamnagar_Gujarat.pdf",
+   "date": "2026-06-10"
+  },
+  "xhual": {
+   "title": "Reliance signs agreement to acquire assets in Malaysia",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/sites/default/files/2023-02/PR10092007.pdf",
+   "date": "2007-09-10"
+  },
+  "xshp": {
+   "title": "Shareholding Pattern as on 30th September 2026",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-10/SHP30092026.pdf",
+   "date": "2026-10"
+  },
+  "xhist": {
+   "title": "Our History",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/about/our-history",
+   "date": null
+  },
+  "xmfg": {
+   "title": "Manufacturing Locations",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/about/manufacturing-locations",
+   "date": null
+  },
+  "xrefm": {
+   "title": "Refining & Marketing",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/businesses/energy/refining-marketing",
+   "date": null
+  },
+  "xpoly": {
+   "title": "Polyesters",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/businesses/petrochemicals/polyesters",
+   "date": null
+  },
+  "xfint": {
+   "title": "Fibre Intermediates",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/businesses/petrochemicals/fibre-intermediates",
+   "date": null
+  },
+  "xtex": {
+   "title": "Textiles",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/businesses/petrochemicals/textiles",
+   "date": null
+  },
+  "xben": {
+   "title": "Employee Benefits",
+   "publisher": "Reliance Careers",
+   "url": "https://careers.ril.com/rilcareers/frmemployeebenefitsN.aspx",
+   "date": null
+  },
+  "xfx": {
+   "title": "Foreign Exchange Rates - H.10, India（每日匯率）",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_in.htm",
+   "date": null
+  },
+  "xwril": {
+   "title": "Reliance Industries",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reliance_Industries",
+   "date": null
+  },
+  "xwjam": {
+   "title": "Jamnagar refinery",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jamnagar_refinery",
+   "date": null
+  },
+  "xwrr": {
+   "title": "Reliance Retail",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Reliance_Retail",
+   "date": null
+  },
+  "xwjio": {
+   "title": "Jio Platforms",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jio_Platforms",
+   "date": null
+  },
+  "xwcam": {
+   "title": "Campa Cola",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Campa_Cola",
+   "date": null
+  },
+  "xwham": {
+   "title": "Hamleys",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hamleys",
+   "date": null
+  },
+  "xbio": {
+   "title": "Dhirubhai Ambani: Short Biography",
+   "publisher": "DA-IICT",
+   "url": "https://www.daiict.ac.in/themes/daiict/images/short-biography.pdf",
+   "date": null
+  },
+  "xbt1": {
+   "title": "Dhirubhai Ambani's 1977 IPO revolution: How dividends and bonus shares created India's equity cult",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/latest/corporate/story/dhirubhai-ambanis-1977-ipo-revolution-how-dividends-and-bonus-shares-created-indias-equity-cult-575951-2026-12-28",
+   "date": "2026-12-28"
+  },
+  "xbt2": {
+   "title": "The road from Aden to Jamnagar: How Dhirubhai Ambani built the Reliance empire",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/latest/corporate/story/the-road-from-aden-to-jamnagar-how-dhirubhai-ambani-built-the-reliance-empire-537929-2026-06-19",
+   "date": "2026-06-19"
+  },
+  "xbtj": {
+   "title": "From Rs 228 per GB to mass-market 5G: How Jio transformed India's data economy",
+   "publisher": "Business Today",
+   "url": "https://www.businesstoday.in/technology/news/story/from-rs-228-per-gb-to-mass-market-5g-how-jio-transformed-indias-data-economy-561850-2026-10-15",
+   "date": "2026-10-15"
+  },
+  "xdawn": {
+   "title": "Mukesh Ambani launches cheap 4G 'Reliance Jio' service in India",
+   "publisher": "Dawn",
+   "url": "https://www.dawn.com/news/1283069",
+   "date": "2016-09-05"
+  },
+  "xtt10": {
+   "title": "Jio, Airtel, Vi and BSNL Add Wireless Mobile Users in Oct 2026: TRAI",
+   "publisher": "TelecomTalk",
+   "url": "https://telecomtalk.info/jio-airtel-vi-bsnl-users-oct2026-trai/1014648/",
+   "date": "2026-12-02"
+  },
+  "xubr": {
+   "title": "Jio Claims Its UBR-Based Technology Is Better Than Fiber Due to Multiple Advantages",
+   "publisher": "TelecomTalk",
+   "url": "https://telecomtalk.info/jio-ubr-internet-service-better-than-fiber/997718/",
+   "date": "2025-08-10"
+  },
+  "xcti": {
+   "title": "Jio's home broadband growth is already moving beyond 5G gear",
+   "publisher": "Communications Today",
+   "url": "https://www.communicationstoday.co.in/jios-home-broadband-growth-is-already-moving-beyond-5g-gear/",
+   "date": "2026-12-23"
+  },
+  "xtc": {
+   "title": "Reliance, Disney complete India media merger valued at $8.5 billion",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2024/11/14/reliance-disney-complete-india-media-merger-valued-at-8-5-billion",
+   "date": "2024-11-14"
+  },
+  "xto7": {
+   "title": "7-Eleven closes all India stores after partnership with Reliance Retail ends",
+   "publisher": "Time Out India",
+   "url": "https://www.timeout.com/india/news/7-eleven-closes-all-india-stores-after-partnership-with-reliance-retail-ends-100826",
+   "date": "2026-10-08"
+  },
+  "xcrea": {
+   "title": "November 2026 — Monthly analysis of Russian fossil fuel exports and sanctions",
+   "publisher": "CREA（能源與潔淨空氣研究中心）",
+   "url": "https://energyandcleanair.org/november-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/",
+   "date": "2026-12-11"
+  },
+  "xsez": {
+   "title": "Reliance Halts Russian Oil Imports At Its Jamnagar Export Refinery",
+   "publisher": "IREF",
+   "url": "https://iref.net/news/reliance-halts-russian-oil-imports-at-its-jamnagar",
+   "date": "2025-11-21"
+  },
+  "xsoc": {
+   "title": "Malaysia: Multinational Hualon taken into receivership",
+   "publisher": "Socialist World",
+   "url": "https://www.socialistworld.net/2008/09/22/malaysia-multinational-hualon-taken-into-receivership/",
+   "date": "2008-09-22"
+  },
+  "xlab": {
+   "title": "Campa Cola's Comeback: How Reliance Restarted India's Cola War on Price",
+   "publisher": "LabsNMX",
+   "url": "https://labsnmx.com/blog/campa-cola-comeback-price-war/",
+   "date": "2026-11-18"
+  },
+  "xpa": {
+   "title": "Campa is no longer a nostalgia play — it is a margin weapon",
+   "publisher": "Press Alchemy",
+   "url": "https://pressalchemy.in/story/campa-is-no-longer-a-nostalgia-play-its-a-margin-weapon",
+   "date": "2026-06-22"
+  },
+  "xsf": {
+   "title": "Blinkit Market Share Hits 46.6% as Zepto Passes Instamart",
+   "publisher": "StartupFeed",
+   "url": "https://startupfeed.in/quick-commerce-war-2026-blinkit-zepto-instamart-amazon-flipkart/",
+   "date": "2026-06-07"
+  },
+  "xppac": {
+   "title": "Installed Refinery Capacity（2026-04-01）",
+   "publisher": "印度石油規劃分析局（PPAC）",
+   "url": "https://ppac.gov.in/infrastructure/installed-refinery-capacity",
+   "date": "2026-04-01"
+  },
+  "xmh": {
+   "title": "How polyester is made",
+   "publisher": "How Products Are Made",
+   "url": "http://www.madehow.com/Volume-2/Polyester.html",
+   "date": null
+  },
+  "xpsu": {
+   "title": "Delayed Coking（FSC 432: Petroleum Refining）",
+   "publisher": "Penn State University",
+   "url": "https://courses.ems.psu.edu/fsc432/node/699",
+   "date": null
+  },
+  "xbp": {
+   "title": "BP, Reliance team up in India",
+   "publisher": "Offshore Magazine",
+   "url": "https://www.offshore-mag.com/business-briefs/company-news/article/16777448/bp-reliance-team-up-in-india",
+   "date": "2011-02-21"
+  },
+  "xrec": {
+   "title": "Reliance Industries subsidiary buys REC Solar for $771M",
+   "publisher": "YourStory",
+   "url": "https://yourstory.com/2021/10/reliance-industries-new-energy-rec-solar/amp",
+   "date": "2021-10-10"
+  },
+  "xmet": {
+   "title": "Reliance Retail Acquires Metro Cash & Carry",
+   "publisher": "Entrepreneur India",
+   "url": "https://india.entrepreneur.com/news-and-trends/reliance-retail-acquires-metro-cash-carry/441630",
+   "date": "2022-12-22"
+  },
+  "xdm": {
+   "title": "D-Mart reports 19% Q4 profit growth",
+   "publisher": "Apparel Resources",
+   "url": "https://apparelresources.com/business-news/retail/d-mart-reports-19-q4-profit-growth/",
+   "date": "2026-05"
+  },
+  "xagel": {
+   "title": "Adani Green Energy Surpasses 20 GW Operational Capacity",
+   "publisher": "Adani Green Energy",
+   "url": "https://www.adanigreenenergy.com/newsroom/media-releases/adani-green-energy-surpasses-20-gw-operational-capacity-equals-14-of-india-s-utility-scale-solar",
+   "date": "2026-07-01"
+  }
+ }
+}

@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2027-01-23",
+  "title": "Jio 錨定投資人閉鎖期結束",
+  "body": "上市前先認購約 811 億盧比的機構，剩下一半股票可以賣了。信實持有 Jio 約 64.5%，股價漲跌會直接影響它的身價。",
+  "kind": "交易",
+  "pic": "lock",
+  "sure": "預計",
+  "src": {
+   "title": "Jio Platforms IPO Date, Price, Review, Details",
+   "publisher": "Chittorgarh",
+   "url": "https://www.chittorgarh.com/ipo/jio-platforms-ipo/3152/",
+   "date": "2026-12-30"
+  }
+ },
+ {
+  "date": "2027-Q1",
+  "title": "公布 FY2027 第三季財報",
+  "body": "看煉油高獲利能撐多久，零售能否靠節慶檔期回升。公司還沒公告日期，法規期限是 2 月 14 日，前一年在 1 月 16 日。",
+  "kind": "財報",
+  "pic": "chart",
+  "sure": "預計",
+  "src": {
+   "title": "Reliance Industries Q3 Results Date 2027 (Q3 FY27)",
+   "publisher": "MyAlgoMate",
+   "url": "https://myalgomate.com/tools/results-calendar/reliance",
+   "date": "2026-10-30"
+  }
+ },
+ {
+  "date": "2027-03",
+  "title": "Jio 手機資費可能調漲約 15%",
+  "body": "券商 Motilal Oswal 的推估，公司沒有宣布。Jio 每月帳單平均約 219 盧比，漲價會牽動印度 5 億多用戶。",
+  "kind": "產品",
+  "pic": "simcard",
+  "sure": "報導",
+  "src": {
+   "title": "Jio Tariff Hike: Mobile Plans Could Get 15% More Expensive in 2027",
+   "publisher": "Beebom",
+   "url": "https://gadgets.beebom.com/news/jio-tariff-hike-15-percent-march-2027-report",
+   "date": "2026-12-03"
+  }
+ },
+ {
+  "date": "2027-04",
+  "title": "付天然氣和解金第二期",
+  "body": "約 819 億盧比。付完後，KG-D6 氣田和政府打了十年的糾紛就算了結；夥伴 bp 的部分仍在另外談。",
+  "kind": "法律",
+  "pic": "gavel",
+  "sure": "確定",
+  "src": {
+   "title": "Gas Migration Dispute Settlement Agreement with RIL",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-12/11122026_MEDIA_RELEASE.pdf",
+   "date": "2026-12-11"
+  }
+ },
+ {
+  "date": "2027-05",
+  "title": "印度個資保護法規全面生效",
+  "body": "《數位個人資料保護法》細則分階段上路，到 2027 年 5 月全面適用。Jio、零售與串流握有數億人的資料，都受影響。",
+  "kind": "政策",
+  "pic": "shield",
+  "sure": "預計",
+  "src": {
+   "title": "Integrated Annual Report 2025-26",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/reports/RIL-Integrated-Annual-Report-2025-26.pdf",
+   "date": "2026-05-27"
+  }
+ },
+ {
+  "date": "2027-H1",
+  "title": "太陽能與儲能工廠擴產",
+  "body": "太陽能板與電池片目標拉到年產 20 GW，40 GWh 儲能櫃組裝廠也要投產。公司說從 2028 財年開始貢獻獲利。",
+  "kind": "基礎建設",
+  "pic": "solar",
+  "sure": "預計",
+  "src": {
+   "title": "Reliance Industries Q2 2027 Earnings Call Transcript",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/quote/nse/RELIANCE/transcripts/707594-q2-26-27/",
+   "date": "2026-10-30"
+  }
+ },
+ {
+  "date": "2027-H1",
+  "title": "IPL 板球轉播權重新招標",
+  "body": "信實旗下 JioStar 持有的轉播權即將續約。公司說一定想要，但要看價格；這是 JioHotstar 最會吸引觀眾的節目。",
+  "kind": "交易",
+  "pic": "cricket",
+  "sure": "報導",
+  "src": {
+   "title": "Reliance Industries Q2 2027 Earnings Call Transcript",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/quote/nse/RELIANCE/transcripts/707594-q2-26-27/",
+   "date": "2026-10-30"
+  }
+ },
+ {
+  "date": "2027",
+  "title": "第 50 屆股東大會",
+  "body": "Mukesh Ambani 習慣在這天宣布大計畫，2026 年就是在會上說要送件讓 Jio 上市。2026 年在 6 月 19 日開，新日期還沒公告。",
+  "kind": "活動",
+  "pic": "megaphone",
+  "sure": "預計",
+  "src": {
+   "title": "49th Annual General Meeting Transcript",
+   "publisher": "信實工業（RIL）",
+   "url": "https://www.ril.com/sites/default/files/2026-07/49thAGM_Transcript.pdf",
+   "date": "2026-06-19"
+  }
+ },
+ {
+  "date": "2028-H1",
+  "title": "替 Meta 蓋的 AI 資料中心交付",
+  "body": "2026 年 6 月簽約，說好兩年內完成 168 MW，地點在賈姆納格爾。這是 Meta 在印度第一座量身打造的機房。",
+  "kind": "基礎建設",
+  "pic": "datacenter",
+  "sure": "預計",
+  "src": {
+   "title": "Reliance and Meta to Develop AI-Enabled Data Centre in Jamnagar, Gujarat",
+   "publisher": "信實工業（RIL）",
+   "url": "https://rilstaticasset.akamaized.net/sites/default/files/2026-06/10062026_MR_Reliance_and_Meta_to_Develop_AI-Enabled_Data_Centre_in_Jamnagar_Gujarat.pdf",
+   "date": "2026-06-10"
+  }
+ }
+]

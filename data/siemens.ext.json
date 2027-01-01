@@ -930,8 +930,8 @@
   },
   "xrok": {
    "title": "Rockwell Automation Reports Fourth Quarter and Full Year 2026 Results",
-   "publisher": "Rockwell Automation",
-   "url": "https://www.rockwellautomation.com/en-us/company/news/press-releases/Rockwell-Automation-Reports-Fourth-Quarter-and-Full-Year-2026-Results-Introduces-Fiscal-2027-Guidance.html",
+   "publisher": "Rockwell Automation（Finviz 轉載）",
+   "url": "https://finviz.com/news/416788/rockwell-automation-reports-fourth-quarter-and-full-year-2026-results-introduces-fiscal-2027-guidance",
    "date": "2026-11-05"
   },
   "xals": {
@@ -949,7 +949,7 @@
   "xge": {
    "title": "GE HealthCare reports fourth quarter and full year 2025 financial results",
    "publisher": "GE HealthCare",
-   "url": "https://investor.gehealthcare.com/news-releases/news-release-details/ge-healthcare-reports-fourth-quarter-and-full-year-2025",
+   "url": "https://www.gehealthcare.com/about/newsroom/press-releases/ge-healthcare-reports-fourth-quarter-and-full-year-2025-financial-results",
    "date": "2026-02-04"
   },
   "xspr": {
@@ -1001,10 +1001,10 @@
    "date": null
   },
   "xugs": {
-   "title": "Siemens to Acquire UGS",
-   "publisher": "Automation World",
-   "url": "https://automationworld.com/products/control/news/13301971/siemens-to-acquire-ugs",
-   "date": "2007-01-25"
+   "title": "Surprise! Siemens to acquire UGS",
+   "publisher": "GfxSpeak（Engineering Automation Report）",
+   "url": "https://gfxspeak.com/archives/2007-surprise-siemens-to-acquire-ugs/",
+   "date": "2007-03"
   },
   "xbri": {
    "title": "Siemens acquires Brightly Software",
